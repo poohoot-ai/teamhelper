@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    image: teamhelper-backend:local
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    image: teamhelper-frontend:local
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
