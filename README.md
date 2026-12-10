@@ -62,7 +62,7 @@ cd frontend && npm run build     # 프론트엔드 빌드
 
 ## CI (GitHub Actions)
 
-`main`, `dev` 브랜치에 push 또는 PR 시 실행됩니다.
+`main`, `dev` 브랜치에 push 또는 PR 시 실행됩니다. 단, `docs/` 폴더 파일이나 `.md` 파일만 변경된 경우에는 실행되지 않습니다.
 
 1. **backend** – `pytest`
 2. **frontend** – `npm ci && npm run build`

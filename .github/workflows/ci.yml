@@ -3,8 +3,14 @@ name: CI
 on:
   push:
     branches: [main, dev]
+    paths-ignore: # 문서(회의록, README 등)만 변경된 경우 CI 생략
+      - "docs/**"
+      - "**/*.md"
   pull_request:
     branches: [main, dev]
+    paths-ignore:
+      - "docs/**"
+      - "**/*.md"
 
 concurrency:
   group: ci-${{ github.ref }}
