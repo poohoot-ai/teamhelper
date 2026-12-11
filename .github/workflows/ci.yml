@@ -64,7 +64,7 @@ jobs:
           curl -fsS http://localhost:8000/health
           curl -fsS http://localhost:8000/ | grep "Hello World"
           curl -fsS http://localhost:3000/api/health
-          curl -fsS http://localhost:3000/ | grep "Hello World"
+          curl -fsS http://localhost:3000/ | grep "크럼비"
       - name: Show logs on failure
         if: failure()
         run: docker compose logs
