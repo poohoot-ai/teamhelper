@@ -1,0 +1,48 @@
+name: 공용·인프라·문서
+description: 의존성, DB 스키마, 공용 컴포넌트, CI, Docker, 문서, 지침 파일 변경
+title: "[공용] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        공용 파일 변경은 **팀장이 담당하거나 팀장 승인**이 필요합니다.
+        다른 기능 작업과 섞지 말고 이 변경만 담은 PR로 올립니다.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류
+      options:
+        - 의존성 추가·업그레이드
+        - DB 스키마·마이그레이션
+        - 공용 레이아웃·컴포넌트·테마
+        - API 계약(스키마) 변경
+        - 인프라 (Docker, CI, 환경변수)
+        - 문서·지침 (AGENTS.md 등)
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 변경 이유
+      description: 왜 필요한지, 어떤 이슈가 이 변경을 기다리는지 적습니다.
+      placeholder: "#23 다이어리 API에 이미지 업로드용 python-multipart 필요"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 수정 범위
+      placeholder: |
+        - backend/requirements.txt
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: 영향 범위
+      description: 다른 팀원 작업에 미치는 영향 (rebase 필요, npm ci 재실행 필요 등)

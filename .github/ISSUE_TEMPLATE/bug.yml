@@ -1,0 +1,59 @@
+name: 버그
+description: 잘못 동작하는 것을 고친다
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **수정 범위**에 적은 폴더·파일만 이 작업의 담당 영역입니다. 오른쪽 Assignees에서 담당자 1명을 지정하세요.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 영역
+      options:
+        - backend
+        - frontend
+        - backend + frontend
+        - 인프라 / CI
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 재현 방법
+      placeholder: |
+        1. /diary 화면 접속
+        2. 반려동물 필터를 "전체"로 변경
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대 결과와 실제 결과
+      placeholder: |
+        기대: 모든 반려동물의 다이어리가 보인다
+        실제: 목록이 비어 있다
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 에러 메시지·로그
+      description: 비밀값, 개인정보는 지우고 붙여 넣습니다.
+      render: text
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 수정 범위
+      description: 고쳐도 되는 폴더·파일. 원인을 모르면 "원인 조사 후 갱신"이라고 적고, 확인한 뒤 이슈를 수정합니다.
+      placeholder: |
+        - frontend/app/(app)/diary/
+      render: text
+    validations:
+      required: true
