@@ -1,58 +1,40 @@
-import { categories, petById, type Category, type Photo, type Pet } from "../_mock/data";
-import { Icon } from "./Icon";
+"use client";
 
-export function PetAvatar({ pet, size = 40, ring = true }: { pet: Pet; size?: number; ring?: boolean }) {
+import { categories, petLabel, shortDate, speciesEmoji, type Category, type Pet, type Photo } from "../_mock/data";
+import { Icon } from "./Icon";
+import { usePet } from "./MockState";
+
+export function PetAvatar({ pet, size = 40 }: { pet: Pet; size?: number }) {
   return (
     <span
       className={`pet-avatar${pet.status !== "living" ? " is-memorial" : ""}`}
-      style={{ width: size, height: size, fontSize: size * 0.5, ["--ring" as string]: ring ? pet.colorVar : "transparent" }}
+      style={{ width: size, height: size, fontSize: size * 0.5, ["--ring" as string]: "var(--pet-1)" }}
       aria-label={pet.name}
       role="img"
     >
-      {pet.emoji}
+      {speciesEmoji[pet.species]}
     </span>
   );
 }
 
-export function PetName({ pet }: { pet: Pet }) {
-  return (
-    <span className="pet-name">
-      <span className="pet-dot" style={{ background: pet.colorVar }} aria-hidden="true" />
-      {pet.name}
-      {pet.status !== "living" && (
-        <span className="memorial-star" title="곁에 없음">
-          ✦
-        </span>
-      )}
-    </span>
-  );
-}
-
-export function PhotoThumb({ photo, showPets = true, ratio = "1 / 1" }: { photo: Photo; showPets?: boolean; ratio?: string }) {
-  const memorial = photo.petIds.some((id) => petById(id).status !== "living");
+export function PhotoThumb({ photo, ratio = "1 / 1" }: { photo: Photo; ratio?: string }) {
+  const pet = usePet();
   return (
     <div
-      className={`photo-thumb${memorial ? " is-memorial" : ""}`}
+      className="photo-thumb"
       style={{
         aspectRatio: ratio,
         background: `linear-gradient(135deg, hsl(${photo.hue} 70% 82%), hsl(${(photo.hue + 40) % 360} 60% 66%))`,
       }}
       role="img"
-      aria-label={`${photo.date} ${photo.petIds.map((id) => petById(id).name).join(", ")} - ${photo.comment}`}
+      aria-label={`${photo.date} ${petLabel(pet)} - ${photo.comment || "설명 없는 사진"}`}
     >
       <span className="photo-scene" aria-hidden="true">
         {photo.scene}
       </span>
       <span className="photo-pet-emoji" aria-hidden="true">
-        {photo.petIds.map((id) => petById(id).emoji).join("")}
+        {speciesEmoji[pet.species]}
       </span>
-      {showPets && photo.petIds.length > 1 && (
-        <span className="photo-pets">
-          {photo.petIds.slice(0, 3).map((id) => (
-            <PetAvatar key={id} pet={petById(id)} size={22} />
-          ))}
-        </span>
-      )}
     </div>
   );
 }
@@ -122,8 +104,8 @@ export function Mascot({ size = 36 }: { size?: number }) {
 
 const tapeColors = ["", " is-sky", " is-yellow"];
 
-export function Tape({ pos = "top", index = 0, memorial = false }: { pos?: "top" | "corner-tl" | "corner-tr"; index?: number; memorial?: boolean }) {
-  return <span className={`tape ${pos}${memorial ? " is-memorial" : tapeColors[index % 3]}`} aria-hidden="true" />;
+export function Tape({ pos = "top", index = 0 }: { pos?: "top" | "corner-tl" | "corner-tr"; index?: number }) {
+  return <span className={`tape ${pos}${tapeColors[index % 3]}`} aria-hidden="true" />;
 }
 
 /** 폴라로이드: 흰 프레임 + 손글씨 캡션 (+선택: 테이프) */
@@ -132,23 +114,55 @@ export function Polaroid({
   caption,
   tape,
   tapeIndex = 0,
-  ratio = "1 / 1",
-  showPets = true,
+  ratio,
 }: {
   photo: Photo;
   caption?: string | null;
   tape?: boolean;
   tapeIndex?: number;
   ratio?: string;
-  showPets?: boolean;
 }) {
-  const memorial = photo.petIds.some((id) => petById(id).status !== "living");
-  const cap = caption === undefined ? `${Number(photo.date.slice(5, 7))}.${Number(photo.date.slice(8))} ${photo.comment}` : caption;
+  const cap = caption === undefined ? `${shortDate(photo.date)} ${photo.comment}` : caption;
   return (
     <figure className={`polaroid${cap ? "" : " no-cap"}`} style={{ margin: 0 }}>
-      {tape && <Tape index={tapeIndex} memorial={memorial} />}
-      <PhotoThumb photo={photo} ratio={ratio} showPets={showPets} />
+      {tape && <Tape index={tapeIndex} />}
+      <PhotoThumb photo={photo} ratio={ratio} />
       {cap && <figcaption className="polaroid-cap">{cap}</figcaption>}
     </figure>
+  );
+}
+
+function focusOnMount(el: HTMLDivElement | null) {
+  if (el && !el.contains(document.activeElement)) el.focus();
+}
+
+/** 배경을 누르거나 Esc로 닫는 공통 모달 */
+export function Modal({
+  label,
+  wide,
+  alert,
+  onClose,
+  children,
+}: {
+  label: string;
+  wide?: boolean;
+  alert?: boolean;
+  onClose: () => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="modal-scrim" onClick={onClose} onKeyDown={(e) => e.key === "Escape" && onClose()}>
+      <div
+        className={`modal${wide ? " modal-wide" : ""}`}
+        role={alert ? "alertdialog" : "dialog"}
+        aria-modal="true"
+        aria-label={label}
+        tabIndex={-1}
+        ref={focusOnMount}
+        onClick={(e) => e.stopPropagation()}
+      >
+        {children}
+      </div>
+    </div>
   );
 }

@@ -3,13 +3,13 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../_components/Icon";
-import { PageHeader, PetName, Polaroid } from "../../_components/ui";
-import { diaries, petById, pets, photos } from "../../_mock/data";
+import { EmptyState, Modal, PageHeader, Polaroid } from "../../_components/ui";
+import { diaries, fmtDate, photoById } from "../../_mock/data";
 
 export default function DiaryListPage() {
-  const [filter, setFilter] = useState("all");
-  const [confirm, setConfirm] = useState<string | null>(null);
-  const list = diaries.filter((d) => filter === "all" || d.petId === filter);
+  const [items, setItems] = useState(diaries);
+  const [confirmId, setConfirmId] = useState<string | null>(null);
+  const target = items.find((d) => d.id === confirmId);
 
   return (
     <>
@@ -23,71 +23,63 @@ export default function DiaryListPage() {
         }
       />
 
-      <div className="notice is-warm" style={{ marginBottom: "var(--space-4)" }}>
-        <Icon name="sparkle" />
-        <span>
-          챗봇에 <b>“지난주 여행 다녀온 거 일지 만들어놔”</b>처럼 편하게 말하면 기간·주제를 알아듣고 초안을 보여드려요. 확인하고 저장한 다이어리만 여기에 모여요.
-        </span>
-      </div>
-
-      <div className="chip-row" style={{ marginBottom: "var(--space-4)" }}>
-        <button type="button" className={`chip${filter === "all" ? " is-on" : ""}`} onClick={() => setFilter("all")}>
-          전체
-        </button>
-        {pets.map((p) => (
-          <button key={p.id} type="button" className={`chip${filter === p.id ? " is-on" : ""}`} onClick={() => setFilter(p.id)}>
-            {p.name}
-            {p.status !== "living" && <span className="memorial-star">✦</span>}
-          </button>
-        ))}
-      </div>
-
-      <ul className="stack">
-        {list.map((d) => {
-          const pet = petById(d.petId);
-          return (
-            <li key={d.id} className={`card diary-card${pet.status !== "living" ? " is-memorial-card" : ""}`}>
-              <Link href={`/diary/${d.id}`} aria-label={`${d.title} 열기`} style={{ transform: "rotate(-2deg)" }}>
-                <Polaroid photo={photos.find((p) => p.id === d.photoIds[0])!} caption={null} showPets={false} />
-              </Link>
-              <Link href={`/diary/${d.id}`} className="stack" style={{ gap: 4, minWidth: 0 }}>
-                <strong className="ellipsis section-hand">
-                  {d.title}
-                </strong>
-                <span className="muted small num">
-                  {d.from.replaceAll("-", ".")} ~ {d.to.replaceAll("-", ".")}
-                </span>
-                <span className="row">
-                  <PetName pet={pet} />
-                  {d.topic && <span className="badge badge-info">#{d.topic}</span>}
-                  <span className="badge">{d.pov}</span>
-                </span>
-              </Link>
-              <button className="icon-btn" type="button" aria-label={`${d.title} 삭제`} onClick={() => setConfirm(d.id)}>
-                <Icon name="trash" size={18} />
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-
-      {confirm && (
-        <div className="modal-scrim" onClick={() => setConfirm(null)}>
-          <div className="modal" role="alertdialog" aria-modal="true" onClick={(e) => e.stopPropagation()}>
-            <h2>다이어리를 삭제할까요?</h2>
-            <p className="muted">
-              “{diaries.find((d) => d.id === confirm)!.title}”와 이 다이어리 전용 사진 사본이 삭제돼요. 사진첩의 원본 사진과 활동 기록은 그대로 남아요.
-            </p>
-            <div className="row" style={{ justifyContent: "flex-end" }}>
-              <button className="btn btn-ghost" type="button" onClick={() => setConfirm(null)}>
-                취소
-              </button>
-              <button className="btn btn-danger is-filled" type="button" onClick={() => setConfirm(null)}>
-                삭제하기
-              </button>
-            </div>
+      {items.length === 0 ? (
+        <EmptyState title="저장한 다이어리가 없어요" desc="챗봇에 “지난주 여행 일지 만들어줘”처럼 기간과 주제를 말해보세요." />
+      ) : (
+        <>
+          <div className="notice is-warm" style={{ marginBottom: "var(--space-4)" }}>
+            <Icon name="sparkle" />
+            <span>
+              챗봇에 <b>“지난주 여행 일지 만들어줘”</b>처럼 말하면 초안을 보여드려요. 확인하고 저장한 다이어리만 여기에 모여요.
+            </span>
           </div>
-        </div>
+          <ul className="stack">
+            {items.map((d) => (
+              <li key={d.id} className="card diary-card">
+                <Link href={`/diary/${d.id}`} aria-label={`${d.title} 열기`} style={{ transform: "rotate(-2deg)" }}>
+                  <Polaroid photo={photoById(d.photoIds[0])} caption={null} />
+                </Link>
+                <Link href={`/diary/${d.id}`} className="stack" style={{ gap: 4, minWidth: 0 }}>
+                  <strong className="ellipsis section-hand">{d.title}</strong>
+                  <span className="muted small num">
+                    {d.from.replaceAll("-", ".")} ~ {d.to.replaceAll("-", ".")}
+                  </span>
+                  <span className="row">
+                    {d.topic && <span className="badge badge-info">#{d.topic}</span>}
+                    <span className="muted small">{fmtDate(d.created)}에 만듦</span>
+                  </span>
+                </Link>
+                <button className="icon-btn" type="button" aria-label={`${d.title} 삭제`} onClick={() => setConfirmId(d.id)}>
+                  <Icon name="trash" size={18} />
+                </button>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {target && (
+        <Modal label="다이어리 삭제" alert onClose={() => setConfirmId(null)}>
+          <h2>다이어리를 삭제할까요?</h2>
+          <p className="muted">
+            “{target.title}”와 이 다이어리 전용 사진 사본이 삭제돼요. 사진첩의 원본 사진과 활동 기록은 그대로 남아요.
+          </p>
+          <div className="row" style={{ justifyContent: "flex-end" }}>
+            <button className="btn btn-ghost" type="button" onClick={() => setConfirmId(null)}>
+              취소
+            </button>
+            <button
+              className="btn btn-danger is-filled"
+              type="button"
+              onClick={() => {
+                setItems((xs) => xs.filter((x) => x.id !== target.id));
+                setConfirmId(null);
+              }}
+            >
+              삭제하기
+            </button>
+          </div>
+        </Modal>
       )}
     </>
   );
