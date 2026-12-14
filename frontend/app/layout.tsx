@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "../themes/crumbie-pet-theme/tokens.css";
 import "./mockup.css";
+import { MockStateProvider } from "./_components/MockState";
 
 export const metadata: Metadata = {
   title: "크럼비 · 반려동물 성장 기록",
@@ -29,7 +30,9 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nanum+Pen+Script&display=swap" />
       </head>
-      <body>{children}</body>
+      <body>
+        <MockStateProvider>{children}</MockStateProvider>
+      </body>
     </html>
   );
 }
