@@ -1,13 +1,13 @@
 "use client";
 
-import { categories, petLabel, shortDate, speciesEmoji, type Category, type Pet, type Photo } from "../_mock/data";
+import { categories, shortDate, speciesEmoji, type Category, type Pet, type Photo } from "../_mock/data";
 import { Icon } from "./Icon";
 import { usePet } from "./MockState";
 
 export function PetAvatar({ pet, size = 40 }: { pet: Pet; size?: number }) {
   return (
     <span
-      className={`pet-avatar${pet.status !== "living" ? " is-memorial" : ""}`}
+      className="pet-avatar"
       style={{ width: size, height: size, fontSize: size * 0.5, ["--ring" as string]: "var(--pet-1)" }}
       aria-label={pet.name}
       role="img"
@@ -27,7 +27,7 @@ export function PhotoThumb({ photo, ratio = "1 / 1" }: { photo: Photo; ratio?: s
         background: `linear-gradient(135deg, hsl(${photo.hue} 70% 82%), hsl(${(photo.hue + 40) % 360} 60% 66%))`,
       }}
       role="img"
-      aria-label={`${photo.date} ${petLabel(pet)} - ${photo.comment || "설명 없는 사진"}`}
+      aria-label={`${photo.date} ${pet.name} - ${photo.comment || "설명 없는 사진"}`}
     >
       <span className="photo-scene" aria-hidden="true">
         {photo.scene}
@@ -51,6 +51,15 @@ export function CatChip({ cat, label, dashed }: { cat: Category; label?: string;
 
 export function Tag({ children }: { children: React.ReactNode }) {
   return <span className="tag">#{children}</span>;
+}
+
+/** P1 확장 기능 표시. 목업에만 있으며 실제 서비스에서는 제거한다 */
+export function P1Badge() {
+  return (
+    <span className="badge" title="P1 확장 기능">
+      P1
+    </span>
+  );
 }
 
 export function PageHeader({ title, desc, actions }: { title: string; desc?: string; actions?: React.ReactNode }) {

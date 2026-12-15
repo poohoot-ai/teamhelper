@@ -4,20 +4,21 @@ import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../_components/Icon";
 import { useMockState } from "../../_components/MockState";
-import { PageHeader } from "../../_components/ui";
+import { P1Badge, PageHeader } from "../../_components/ui";
+import type { MailStatus } from "../../_mock/data";
 
 const leadOptions = ["정시", "1시간 전", "하루 전 오후 8시"];
+const mailLabel: Record<MailStatus, string> = { sent: "이메일 발송됨", failed: "이메일 발송 실패", none: "앱 알림만" };
 
-/** 받은 알림: 상단 우측 첫 번째 아이콘에서 들어온다 (FR-057~FR-059, FR-064) */
+/** 받은 알림: 상단 우측 첫 번째 아이콘에서 들어온다 (FR-051, FR-052, FR-058, FR-068) */
 export default function NotificationsPage() {
-  const { pet, email, notifications, setNotifications } = useMockState();
-  const [mail, setMail] = useState(true);
+  const { notifyEmail, notifications, setNotifications } = useMockState();
   const [lead, setLead] = useState(leadOptions[2]);
   const unread = notifications.filter((n) => !n.read).length;
 
   return (
     <>
-      <PageHeader title="받은 알림" desc="일정 알림을 확인하고 알림 시각을 정해요." />
+      <PageHeader title="받은 알림" desc="일정 알림을 확인해요." />
 
       <div className="stack-lg" style={{ maxWidth: 720 }}>
         <section className="card card-lg">
@@ -50,7 +51,7 @@ export default function NotificationsPage() {
                     <span className="small">{n.body}</span>
                     <span className="row">
                       <span className={`badge${n.read ? "" : " badge-info"}`}>{n.read ? "확인함" : "새 알림"}</span>
-                      <span className="badge">{n.mail === "sent" ? "이메일 발송됨" : "이메일 발송 실패"}</span>
+                      <span className="badge">{mailLabel[n.mail]}</span>
                       <span className="muted tiny num">{n.at}</span>
                     </span>
                   </div>
@@ -59,12 +60,12 @@ export default function NotificationsPage() {
               </li>
             ))}
           </ul>
-          {mail && notifications.some((n) => n.mail === "failed") && (
+          {notifyEmail?.enabled && notifications.some((n) => n.mail === "failed") && (
             <div className="notice" style={{ marginTop: "var(--space-3)" }}>
               <Icon name="alert" />
               <span>
                 이메일을 보내지 못한 알림이 있어요. 주소가 맞는지{" "}
-                <Link href="/account" className="link">
+                <Link href="/account#notify-email" className="link">
                   내 계정
                 </Link>
                 에서 확인해 주세요.
@@ -76,8 +77,8 @@ export default function NotificationsPage() {
         <section className="card card-lg stack">
           <h2>알림 받는 방법</h2>
           <div className="field">
-            <span className="small" style={{ fontWeight: 700 }}>
-              기본 알림 시각
+            <span className="small row" style={{ fontWeight: 700 }}>
+              기본 알림 시각 <P1Badge />
             </span>
             <div className="row" role="radiogroup" aria-label="기본 알림 시각">
               {leadOptions.map((o) => (
@@ -90,18 +91,22 @@ export default function NotificationsPage() {
           </div>
           <div className="row between" style={{ flexWrap: "nowrap" }}>
             <div>
-              <strong>이메일로도 받기</strong>
-              <div className="muted small">{mail ? `${email}로 보내요.` : "이메일 발송을 멈췄어요. 앱 안의 알림은 계속 받아요."}</div>
+              <strong>이메일 알림</strong>
+              <div className="muted small">
+                {!notifyEmail
+                  ? "등록한 이메일이 없어 앱 안에서만 알려드려요."
+                  : !notifyEmail.verified
+                    ? `${notifyEmail.address} 주소를 확인하기 전이라 앱 안에서만 알려드려요.`
+                    : notifyEmail.enabled
+                      ? `${notifyEmail.address}로도 보내요.`
+                      : "이메일 발송을 멈췄어요. 앱 안의 알림은 계속 받아요."}
+              </div>
             </div>
-            <button type="button" role="switch" aria-checked={mail} aria-label="이메일로도 받기" className="switch" onClick={() => setMail((v) => !v)} />
+            <Link href="/account#notify-email" className="btn btn-outline btn-sm" style={{ flex: "none" }}>
+              {notifyEmail ? "이메일 관리" : "이메일 등록"}
+            </Link>
           </div>
           <p className="help">이메일에는 “확인할 일정이 있어요”라고만 적고, 반려동물 이름이나 일정·건강 내용은 넣지 않아요.</p>
-          {pet && pet.status !== "living" && (
-            <div className="notice is-memorial">
-              <Icon name="bell" />
-              <span>앞으로의 일정 알림은 멈췄어요. 지난 알림은 계속 볼 수 있어요.</span>
-            </div>
-          )}
         </section>
       </div>
     </>

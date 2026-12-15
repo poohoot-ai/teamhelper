@@ -1,7 +1,7 @@
 import { TODAY, activityById, categories, type ActivityType, type Photo } from "./data";
 
 /**
- * 목업용 자연어 사진 검색 (FR-031). 실제 해석은 백엔드가 한다.
+ * 목업용 자연어 사진 검색 (FR-066). 실제 해석은 백엔드가 한다.
  * 날짜·코멘트·태그·연결 활동의 텍스트만 검색하고 이미지 내용은 보지 않는다.
  */
 export type Condition = { kind: "year" | "month" | "season" | "activity" | "word"; value: string; label: string };

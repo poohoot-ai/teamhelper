@@ -9,7 +9,7 @@ const statusText: Record<OccurrenceStatus, string> = { planned: "예정", done: 
 
 type Target = { kind: "activity"; item: Activity } | { kind: "schedule"; item: Schedule };
 
-/** 선택한 날짜의 활동·일정 상세. 일정 완료는 활동을 새로 만들지 않는다 (FR-054) */
+/** 선택한 날짜의 활동·일정 상세. 일정 완료는 활동을 새로 만들지 않는다 (FR-048) */
 export function DayDetail({
   date,
   focusId,

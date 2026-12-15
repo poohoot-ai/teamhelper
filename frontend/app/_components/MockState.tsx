@@ -1,7 +1,18 @@
 "use client";
 
 import { createContext, useContext, useState } from "react";
-import { accountEmail, initialPet, notifications as initialNotifications, type AppNotification, type Pet } from "../_mock/data";
+import {
+  initialAccount,
+  initialNotifyEmail,
+  initialPet,
+  notifications as initialNotifications,
+  type Account,
+  type AppNotification,
+  type NotifyEmail,
+  type Pet,
+  type Provider,
+  type ShareLink,
+} from "../_mock/data";
 
 /**
  * 목업 전용 화면 간 공유 상태. 새로고침하면 처음 값으로 돌아간다.
@@ -9,56 +20,66 @@ import { accountEmail, initialPet, notifications as initialNotifications, type A
  */
 type MockState = {
   pet: Pet | null;
-  /** 계정 존속 중 최초 등록 여부. 영구 삭제 후에도 남아 재등록을 막는다 (FR-005, FR-009) */
-  everRegistered: boolean;
-  /** 방금 탈퇴했는지 (로그인 화면 안내용, FR-004) */
+  /** 방금 탈퇴했는지 (로그인 화면 안내용, FR-059) */
   withdrawn: boolean;
-  email: string;
-  setEmail: (email: string) => void;
+  account: Account;
+  setAccount: React.Dispatch<React.SetStateAction<Account>>;
+  notifyEmail: NotifyEmail | null;
+  setNotifyEmail: React.Dispatch<React.SetStateAction<NotifyEmail | null>>;
   notifications: AppNotification[];
   setNotifications: React.Dispatch<React.SetStateAction<AppNotification[]>>;
+  /** 활성 공유 링크. 키는 photoShareKey·diaryShareKey로 만든다 (FR-023, FR-044) */
+  shares: Record<string, ShareLink>;
+  share: (key: string, link: ShareLink) => void;
+  /** 공유 해제. 원본을 삭제할 때도 부른다 */
+  unshare: (key: string) => void;
   login: () => void;
-  signup: () => void;
+  signup: (email: string) => void;
+  /** 소셜 로그인. 처음이면 이메일 없는 새 계정을 만든다 (FR-005, FR-006) */
+  socialLogin: (provider: Provider, isNew: boolean) => void;
   withdraw: () => void;
   savePet: (pet: Pet) => void;
-  deletePet: () => void;
 };
 
 const Ctx = createContext<MockState | null>(null);
 
 export function MockStateProvider({ children }: { children: React.ReactNode }) {
   const [pet, setPet] = useState<Pet | null>(initialPet);
-  const [everRegistered, setEverRegistered] = useState(true);
   const [withdrawn, setWithdrawn] = useState(false);
-  const [email, setEmail] = useState(accountEmail);
+  const [account, setAccount] = useState(initialAccount);
+  const [notifyEmail, setNotifyEmail] = useState<NotifyEmail | null>(initialNotifyEmail);
   const [notifications, setNotifications] = useState(initialNotifications);
+  const [shares, setShares] = useState<Record<string, ShareLink>>({});
 
-  const reset = (next: Pet | null, justWithdrawn = false) => {
-    setPet(next);
-    setEverRegistered(next !== null);
-    setWithdrawn(justWithdrawn);
-    setNotifications(next ? initialNotifications : []);
+  const start = (nextPet: Pet | null, nextAccount: Account, nextEmail: NotifyEmail | null) => {
+    setPet(nextPet);
+    setAccount(nextAccount);
+    setNotifyEmail(nextEmail);
+    setNotifications(nextPet ? initialNotifications.map((n) => (nextEmail ? n : { ...n, mail: "none" })) : []);
+    setShares({});
+    setWithdrawn(false);
   };
 
   const value: MockState = {
     pet,
-    everRegistered,
     withdrawn,
-    email,
-    setEmail,
+    account,
+    setAccount,
+    notifyEmail,
+    setNotifyEmail,
     notifications,
     setNotifications,
-    login: () => reset(initialPet),
-    signup: () => reset(null),
-    withdraw: () => reset(null, true),
-    savePet: (next) => {
-      setPet(next);
-      setEverRegistered(true);
+    shares,
+    share: (key, link) => setShares((xs) => ({ ...xs, [key]: link })),
+    unshare: (key) => setShares((xs) => Object.fromEntries(Object.entries(xs).filter(([k]) => k !== key))),
+    login: () => start(initialPet, initialAccount, initialNotifyEmail),
+    signup: (email) => start(null, { email, hasPassword: true, linked: [] }, null),
+    socialLogin: (provider, isNew) => start(isNew ? null : initialPet, { email: null, hasPassword: false, linked: [provider] }, null),
+    withdraw: () => {
+      start(null, initialAccount, null);
+      setWithdrawn(true);
     },
-    deletePet: () => {
-      setPet(null);
-      setNotifications([]);
-    },
+    savePet: setPet,
   };
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

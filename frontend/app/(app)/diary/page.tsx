@@ -3,10 +3,12 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../_components/Icon";
+import { useMockState } from "../../_components/MockState";
 import { EmptyState, Modal, PageHeader, Polaroid } from "../../_components/ui";
-import { diaries, fmtDate, photoById } from "../../_mock/data";
+import { diaries, diaryShareKey, fmtDate, photoById } from "../../_mock/data";
 
 export default function DiaryListPage() {
+  const { shares, unshare } = useMockState();
   const [items, setItems] = useState(diaries);
   const [confirmId, setConfirmId] = useState<string | null>(null);
   const target = items.find((d) => d.id === confirmId);
@@ -63,6 +65,7 @@ export default function DiaryListPage() {
           <h2>다이어리를 삭제할까요?</h2>
           <p className="muted">
             “{target.title}”와 이 다이어리 전용 사진 사본이 삭제돼요. 사진첩의 원본 사진과 활동 기록은 그대로 남아요.
+            {shares[diaryShareKey(target.id)] && " 카카오톡으로 공유한 링크는 바로 볼 수 없게 돼요."}
           </p>
           <div className="row" style={{ justifyContent: "flex-end" }}>
             <button className="btn btn-ghost" type="button" onClick={() => setConfirmId(null)}>
@@ -73,6 +76,7 @@ export default function DiaryListPage() {
               type="button"
               onClick={() => {
                 setItems((xs) => xs.filter((x) => x.id !== target.id));
+                unshare(diaryShareKey(target.id));
                 setConfirmId(null);
               }}
             >

@@ -5,9 +5,9 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Icon } from "./Icon";
 import { useMockState } from "./MockState";
-import { EmptyState, Mascot } from "./ui";
+import { EmptyState, Mascot, P1Badge } from "./ui";
 
-/** 사이드바 메뉴 (기획서 5.1). 알림·내 계정은 상단 우측 아이콘에서만 들어간다. */
+/** 사이드바 메뉴 (기획서 5.1). 알림·내 계정은 상단 우측 아이콘에서만 들어가고, 반려동물 관리는 내 계정 안에 있다. */
 const mainNav = [
   { href: "/", label: "홈", icon: "home" },
   { href: "/chat", label: "AI 챗봇", icon: "chat" },
@@ -16,7 +16,6 @@ const mainNav = [
   { href: "/health", label: "건강관리", icon: "heart" },
   { href: "/calendar", label: "캘린더", icon: "calendar" },
   { href: "/stats", label: "통계", icon: "chart" },
-  { href: "/settings", label: "환경설정", icon: "settings" },
 ];
 
 const tabNav = [
@@ -27,7 +26,7 @@ const tabNav = [
 ];
 
 /** 반려동물이 없어도 열 수 있는 화면 */
-const petFreePaths = ["/settings", "/notifications", "/account"];
+const petFreePaths = ["/notifications", "/account"];
 
 function isActive(path: string, href: string) {
   if (href === "/") return path === href;
@@ -36,7 +35,7 @@ function isActive(path: string, href: string) {
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
-  const { pet, everRegistered, notifications } = useMockState();
+  const { pet, notifications } = useMockState();
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
   const [collapsed, setCollapsed] = useState(false);
@@ -55,7 +54,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   const unread = notifications.filter((n) => !n.read).length;
   const isChat = isActive(path, "/chat");
-  const isRail = isChat && collapsed; // 접이식 사이드바는 챗봇에서만 (FR-021)
+  const isRail = isChat && collapsed; // 접이식 사이드바는 챗봇에서만 (FR-063)
   const needsPet = !petFreePaths.some((p) => isActive(path, p));
 
   const renderSidebar = (collapsible: boolean) => (
@@ -77,7 +76,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               }}
             >
               <Icon name="menu" />
-              <span className="nav-label">{collapsed ? "메뉴 펼치기" : "메뉴 접기"}</span>
+              <span className="nav-label">
+                {collapsed ? "메뉴 펼치기" : "메뉴 접기"} <P1Badge />
+              </span>
             </button>
           </li>
         )}
@@ -108,7 +109,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   );
 
   return (
-    <div className={`shell${isRail ? " is-rail" : ""}${pet && pet.status !== "living" ? " is-memorial-mode" : ""}`}>
+    <div className={`shell${isRail ? " is-rail" : ""}`}>
       {/* 접은 상태에서 마우스를 올리거나 키보드로 들어오면 메뉴명을 잠시 보여준다 */}
       <aside
         className={`shell-side${isRail && peek ? " is-peek" : ""}`}
@@ -137,7 +138,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <span>크럼비</span>
           </Link>
           <span className="mockup-badge">UI 목업</span>
-          {/* 첫 번째 알림, 두 번째 프로필 (FR-064, FR-003) */}
+          {/* 첫 번째 알림, 두 번째 프로필 (FR-058, FR-003) */}
           <div className="topbar-actions">
             <Link
               href="/notifications"
@@ -162,17 +163,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <main className="content">
           {!needsPet || pet ? (
             children
-          ) : everRegistered ? (
-            <EmptyState
-              title="반려동물 기록이 삭제됐어요"
-              desc="이 계정에서는 반려동물을 다시 등록할 수 없어요. 다른 아이를 기록하려면 새 계정이 필요해요."
-            />
           ) : (
             <EmptyState
               title="먼저 반려동물을 등록해 주세요"
               desc="이름·종류·나이만 알려주시면 바로 기록을 시작할 수 있어요."
               action={
-                <Link href="/settings/pets" className="btn btn-primary">
+                <Link href="/account/pets" className="btn btn-primary">
                   반려동물 등록하기
                 </Link>
               }

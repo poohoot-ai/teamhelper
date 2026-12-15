@@ -189,7 +189,7 @@ ul {
   box-shadow: 0 0 0 1px var(--color-border-strong);
 }
 
-/* 챗봇 전용 접이식 사이드바: 데스크톱에서만 (FR-021) */
+/* 챗봇 전용 접이식 사이드바: 데스크톱에서만 (FR-063) */
 @media (min-width: 1024px) {
   .shell.is-rail {
     grid-template-columns: 72px minmax(0, 1fr);
@@ -1424,6 +1424,7 @@ ul {
 .auth-form {
   display: grid;
   place-content: center;
+  justify-items: center;
   padding: var(--space-8) var(--space-4);
 }
 .auth-form .card {
