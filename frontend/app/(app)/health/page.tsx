@@ -12,11 +12,11 @@ import {
   healthProfile,
   measureSourceLabel,
   medicalVisits,
-  petLabel,
   shortDate,
   weights,
 } from "../../_mock/data";
 import { EditModal, type Field } from "./_components/EditModal";
+import { ExportPdf } from "./_components/ExportPdf";
 
 const kindBadge: Record<string, string> = { 검사: "badge-info", 접종: "badge-info" };
 
@@ -32,6 +32,7 @@ export default function HealthPage() {
   const [profile, setProfile] = useState(healthProfile);
   const [editing, setEditing] = useState<Editing | null>(null);
   const [deleting, setDeleting] = useState<Deleting | null>(null);
+  const [exporting, setExporting] = useState(false);
 
   const sorted = [...ws].sort((a, b) => a.date.localeCompare(b.date));
   const last = sorted.at(-1);
@@ -42,16 +43,21 @@ export default function HealthPage() {
     <>
       <PageHeader
         title="건강관리"
-        desc={`${petLabel(pet)}의 몸무게, 건강 메모, 진료 이력을 관리해요.`}
+        desc={`${pet.name}의 몸무게, 건강 메모, 진료 이력을 관리해요.`}
         actions={
-          <Link href="/chat" className="btn btn-primary">
-            <Icon name="file" /> 챗봇으로 건강 기록 남기기
-          </Link>
+          <>
+            <button className="btn btn-outline" type="button" onClick={() => setExporting(true)}>
+              <Icon name="download" /> PDF 내보내기
+            </button>
+            <Link href="/chat" className="btn btn-primary">
+              <Icon name="file" /> 챗봇으로 건강 기록 남기기
+            </Link>
+          </>
         }
       />
 
       <div className="stack-lg">
-        {/* 몸무게: 건강관리의 측정 항목은 몸무게만 있다 (FR-039, FR-040) */}
+        {/* 몸무게: 건강관리의 측정 항목은 몸무게만 있다 (FR-031, FR-032) */}
         <section className="card">
           <div className="card-head">
             <h2>몸무게 변화</h2>
@@ -127,7 +133,7 @@ export default function HealthPage() {
           )}
         </section>
 
-        {/* 건강 프로필: 미기록은 "없음"과 구분 (FR-038) */}
+        {/* 건강 프로필: 미기록은 "없음"과 구분 (FR-030) */}
         <section className="card">
           <div className="card-head">
             <h2>건강 프로필</h2>
@@ -171,7 +177,7 @@ export default function HealthPage() {
           </div>
         </section>
 
-        {/* 건강 메모 (FR-042) / 진료 이력 (FR-041) */}
+        {/* 건강 메모 (FR-034) / 진료 이력 (FR-033) */}
         <section className="card">
           <div className="seg" role="group" aria-label="기록 종류" style={{ marginBottom: "var(--space-3)" }}>
             <button type="button" aria-pressed={tab === "notes"} onClick={() => setTab("notes")}>
@@ -319,6 +325,7 @@ export default function HealthPage() {
         </div>
       </div>
 
+      {exporting && <ExportPdf weights={ws} notes={notes} visits={visits} onClose={() => setExporting(false)} />}
       {editing && <EditModal title={editing.title} fields={editing.fields} onSave={editing.save} onClose={() => setEditing(null)} />}
       {deleting && (
         <Modal label="건강 기록 삭제" alert onClose={() => setDeleting(null)}>

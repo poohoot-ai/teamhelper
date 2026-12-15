@@ -3,13 +3,15 @@
 import Link from "next/link";
 import { use, useState } from "react";
 import { Icon } from "../../_components/Icon";
-import { EmptyState, PageHeader, Polaroid } from "../../_components/ui";
-import { firstParam, fmtDate, photos, shortDate, type Photo, type SearchParams } from "../../_mock/data";
+import { useMockState } from "../../_components/MockState";
+import { EmptyState, P1Badge, PageHeader, Polaroid } from "../../_components/ui";
+import { firstParam, fmtDate, photoShareKey, photos, shortDate, type Photo, type SearchParams } from "../../_mock/data";
 import { matchPhoto, parseQuery, type Condition } from "../../_mock/photoSearch";
 import { PhotoDetail } from "./_components/PhotoDetail";
 
 export default function PhotosPage({ searchParams }: { searchParams: SearchParams }) {
   const initialId = firstParam(use(searchParams).photo);
+  const { unshare } = useMockState();
   const [items, setItems] = useState(photos);
   const [openId, setOpenId] = useState<string | null>(initialId ?? null);
   const [q, setQ] = useState("");
@@ -35,7 +37,7 @@ export default function PhotosPage({ searchParams }: { searchParams: SearchParam
         }
       />
 
-      {/* 자연어 복합 검색 (FR-031) */}
+      {/* 자연어 복합 검색 (FR-066) */}
       <div className="stack" style={{ marginBottom: "var(--space-5)", gap: "var(--space-2)" }}>
         <form
           className="composer-box"
@@ -61,6 +63,7 @@ export default function PhotosPage({ searchParams }: { searchParams: SearchParam
           <button type="submit" className="btn btn-secondary btn-sm">
             찾기
           </button>
+          <P1Badge />
         </form>
         {conditions.length > 0 && (
           <div className="row">
@@ -131,6 +134,7 @@ export default function PhotosPage({ searchParams }: { searchParams: SearchParam
           onSave={(next) => setItems((xs) => xs.map((x) => (x.id === next.id ? next : x)))}
           onDelete={() => {
             setItems((xs) => xs.filter((x) => x.id !== open.id));
+            unshare(photoShareKey(open.id)); // 원본을 지우면 공유 링크도 바로 막는다
             setOpenId(null);
           }}
         />

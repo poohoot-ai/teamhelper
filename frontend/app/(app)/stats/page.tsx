@@ -100,7 +100,7 @@ export default function StatsPage() {
           ))}
         </section>
 
-        {/* 미기록과 0회를 구분한다 (FR-056) */}
+        {/* 미기록과 0회를 구분한다 (FR-050) */}
         <div className="notice">
           <Icon name="info" />
           {hasRecord ? (

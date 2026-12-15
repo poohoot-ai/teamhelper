@@ -1,14 +1,12 @@
 /**
  * UI 목업 전용 정적 데이터. 백엔드·DB 연동 없음.
- * 실제 구현 시 API 응답으로 교체한다. 요구사항 ID는 기획서 v2.2 기준이다.
+ * 실제 구현 시 API 응답으로 교체한다. 요구사항 ID는 기획서 v2.5 기준이며, 화면에는 P0·P1 기능만 담는다.
  */
 
 export const TODAY = "2026-12-10";
 
-/* ---------- 반려동물: 계정당 한 마리 (FR-005, FR-006) ---------- */
+/* ---------- 반려동물: 계정당 한 마리 (FR-004, FR-008) ---------- */
 
-/** 생활 상태 (FR-007). 양도·분양은 moved, 사망은 deceased */
-export type PetStatus = "living" | "moved" | "deceased";
 export type AgeUnit = "year" | "month";
 
 export type Pet = {
@@ -18,7 +16,6 @@ export type Pet = {
   ageUnit: AgeUnit; // 세 / 개월
   ageBaseDate: string; // 나이 입력 기준일
   birth: string | null; // 생년월일 (선택)
-  status: PetStatus;
 };
 
 export const initialPet: Pet = {
@@ -28,21 +25,11 @@ export const initialPet: Pet = {
   ageUnit: "year",
   ageBaseDate: "2026-10-01",
   birth: "2023-04-02",
-  status: "living",
-};
-
-export const statusLabel: Record<PetStatus, string> = {
-  living: "함께 생활 중",
-  moved: "새 가족에게 갔어요",
-  deceased: "무지개다리를 건넜어요",
 };
 
 export const speciesLabel = { dog: "강아지", cat: "고양이" } as const;
 export const speciesEmoji = { dog: "🐶", cat: "🐱" } as const;
 export const ageUnitLabel: Record<AgeUnit, string> = { year: "세", month: "개월" };
-
-/** 화면에 보여줄 이름. 사망 상태일 때만 이름 뒤에 🌈를 붙인다 (FR-065) */
-export const petLabel = (pet: Pet) => (pet.status === "deceased" ? `${pet.name}🌈` : pet.name);
 
 /** 생년월일로 계산한 개월 수 (기준: TODAY) */
 export function monthsSince(birth: string) {
@@ -59,7 +46,7 @@ export function ageText(pet: Pet) {
 
 /* ---------- 활동·일정 ---------- */
 
-/** 활동은 산책·병원·미용 3종 (FR-056). health는 건강 메모·몸무게·투약 일정 표시에만 쓰고 통계에 넣지 않는다. */
+/** 활동은 산책·병원·미용 3종 (FR-050). health는 건강 메모·몸무게·투약 일정 표시에만 쓰고 통계에 넣지 않는다. */
 export type ActivityType = "walk" | "grooming" | "vet";
 export type Category = ActivityType | "health";
 
@@ -74,13 +61,13 @@ export const categories: Record<Category, { label: string; color: string; icon: 
 
 export type DateSource = "user" | "posting_default";
 
-/** 확정 활동. 챗봇에 글·음성 전사문으로 남긴 기록만 활동이 된다 (FR-032) */
+/** 확정 활동. 챗봇에 글·음성 전사문으로 남긴 기록만 활동이 된다 (FR-024) */
 export type Activity = {
   id: string;
   date: string;
   category: ActivityType;
   title: string;
-  slot: string | null; // 시간대. null = 미입력 (FR-034)
+  slot: string | null; // 시간대. null = 미입력 (FR-026)
   source: "text" | "voice";
 };
 
@@ -102,7 +89,7 @@ export const activities: Activity[] = [
   { id: "a15", date: "2025-07-12", category: "walk", title: "계곡 옆길 산책", slot: "아침", source: "text" },
 ];
 
-/** 반복 일정 회차 상태 (FR-053, FR-054) */
+/** 반복 일정 회차 상태 (FR-047, FR-048) */
 export type OccurrenceStatus = "planned" | "done" | "skipped";
 
 export type Schedule = {
@@ -133,11 +120,12 @@ export const schedules: Schedule[] = [
 export type Photo = {
   id: string;
   date: string; // 활동일 (화면에 표시하는 날짜)
-  takenAt: string | null; // 촬영일 (EXIF 참고값). null = 확인 안 됨
+  takenAt: string | null; // 촬영일 (참고값). null = 확인 안 됨
+  takenSource?: "user"; // 보호자가 직접 입력한 촬영일. 없으면 사진 정보(EXIF)에서 읽은 값 (P1, FR-064)
   postedAt: string; // 게시일
-  dateSource: DateSource; // 활동일 출처 (FR-027)
+  dateSource: DateSource; // 활동일 출처 (FR-020)
   activityId: string | null; // 연결된 활동
-  comment: string; // 빈 문자열 = 설명 없이 사진만 등록 (FR-022)
+  comment: string; // 빈 문자열 = 설명 없이 사진만 등록 (FR-016)
   tags: string[]; // 주제 태그 (활동 건수로 세지 않음)
   hue: number; // 플레이스홀더 그라데이션
   scene: string; // 플레이스홀더 이모지
@@ -161,7 +149,7 @@ export const photos: Photo[] = [
 
 /* ---------- 건강 ---------- */
 
-/** 몸무게 입력 출처 (FR-039) */
+/** 몸무게 입력 출처 (FR-031) */
 export type MeasureSource = "chat" | "document";
 export const measureSourceLabel: Record<MeasureSource, string> = { chat: "챗봇 입력", document: "진단서 추출" };
 
@@ -175,7 +163,7 @@ export const weights: Weight[] = [
   { id: "w6", date: "2026-12-09", kg: 4.2, source: "chat" },
 ];
 
-/** 진료 이력: 보호자가 승인한 진단서·검사결과지·처방전에서만 만든다 (FR-041). 통계에는 넣지 않는다 (FR-062) */
+/** 진료 이력: 보호자가 승인한 진단서·검사결과지·처방전에서만 만든다 (FR-033). 통계에는 넣지 않는다 (FR-056) */
 export type MedicalVisit = {
   id: string;
   date: string;
@@ -190,11 +178,11 @@ export const medicalVisits: MedicalVisit[] = [
   { id: "m3", date: "2026-06-11", hospital: "튼튼동물병원", kind: "검사", summary: "정기 건강검진", items: ["혈액검사", "심장사상충 검사"] },
 ];
 
-/** 건강 프로필 (FR-038). 빈 문자열 = 미기록. "없음"과 구분한다. */
+/** 건강 프로필 (FR-030). 빈 문자열 = 미기록. "없음"과 구분한다. */
 export type HealthProfile = { neutered: string; allergy: string; conditions: string };
 export const healthProfile: HealthProfile = { neutered: "중성화 완료", allergy: "", conditions: "없음 (보호자 확인)" };
 
-/** 건강 메모: 챗봇에 말한 증상·투약 등 보호자 진술 (FR-036, FR-042) */
+/** 건강 메모: 챗봇에 말한 증상·투약 등 보호자 진술 (FR-028, FR-034) */
 export type HealthNote = { id: string; date: string; type: "증상" | "투약"; text: string; visitId: string | null };
 export const healthNotes: HealthNote[] = [
   { id: "h1", date: "2026-12-09", type: "증상", text: "산책 다녀와서 기침을 두 번 했어요.", visitId: null },
@@ -265,14 +253,16 @@ export const chatSessions = [
   { id: "c2", title: "작년 여름 사진 찾기", date: "2026-12-10", group: "오늘" },
   { id: "c1", title: "첫눈 산책 기록", date: "2026-12-09", group: "이번 주" },
   { id: "c3", title: "지난주 여행 일지 만들기", date: "2026-12-09", group: "이번 주" },
+  { id: "c7", title: "슬개골 탈구가 뭔지 질문", date: "2026-12-09", group: "이번 주" },
   { id: "c4", title: "포도 먹어도 되는지 질문", date: "2026-12-08", group: "이번 주" },
   { id: "c5", title: "종합백신 일정 등록", date: "2026-12-07", group: "이번 주" },
   { id: "c6", title: "튼튼동물병원 진단서 정리", date: "2026-11-15", group: "지난달" },
 ];
 
-/* ---------- 알림 (FR-057~FR-059) ---------- */
+/* ---------- 알림 (FR-051, FR-052) ---------- */
 
-export type MailStatus = "sent" | "failed";
+/** 이메일 발송 상태. none = 확인된 알림용 이메일이 없어 앱 안에서만 알림 */
+export type MailStatus = "sent" | "failed" | "none";
 export type AppNotification = {
   id: string;
   title: string;
@@ -289,11 +279,35 @@ export const notifications: AppNotification[] = [
   { id: "n3", title: "11월 10일 20:00 심장사상충 예방약", body: "매월 10일에 반복하는 일정이에요.", at: "2026-11-09 20:00", read: true, mail: "sent", href: "/calendar?date=2026-11-10&item=s8" },
 ];
 
-export const accountEmail = "me@example.com";
+/* ---------- 계정 (FR-001~FR-007) ---------- */
+
+export type Provider = "kakao" | "google";
+export const providers: Provider[] = ["kakao", "google"];
+export const providerLabel: Record<Provider, string> = { kakao: "카카오", google: "구글" };
+
+export type Account = {
+  email: string | null; // 로그인 이메일. 소셜로 가입하면 없을 수 있다
+  hasPassword: boolean; // 이메일·비밀번호 로그인 수단이 있는지
+  linked: Provider[]; // 연결한 소셜 로그인
+};
+
+/** 알림용 이메일. 로그인 이메일과 별개이며 수신 확인을 마쳐야 발송한다 (FR-007, FR-051) */
+export type NotifyEmail = { address: string; verified: boolean; enabled: boolean };
+
+export const initialAccount: Account = { email: "me@example.com", hasPassword: true, linked: [] };
+export const initialNotifyEmail: NotifyEmail = { address: "me@example.com", verified: true, enabled: true };
+
+/* ---------- 카카오톡 공유 링크 (FR-023, FR-044) ---------- */
+
+export type ShareLink = { items: string[]; until: string };
+/** 링크 만료일 예시. 실제 유효 기간은 정해지지 않았다 */
+export const SHARE_UNTIL = "2026-12-17";
+export const photoShareKey = (id: string) => `photo:${id}`;
+export const diaryShareKey = (id: string) => `diary:${id}`;
 
 /* ---------- 공통 함수 ---------- */
 
-/** 목록 항목에서 상세로 이동하는 주소 (FR-010, FR-011) */
+/** 목록 항목에서 상세로 이동하는 주소 (FR-009) */
 export const photoHref = (id: string) => `/photos?photo=${id}`;
 export const calendarHref = (item: { id: string; date: string }) => `/calendar?date=${item.date}&item=${item.id}`;
 

@@ -2,26 +2,24 @@
 
 import { use, useState } from "react";
 import { Icon } from "../../_components/Icon";
-import { usePet } from "../../_components/MockState";
-import { Mascot, Modal } from "../../_components/ui";
+import { Mascot, Modal, P1Badge } from "../../_components/ui";
 import { chatSessions, firstParam, type SearchParams } from "../../_mock/data";
 import { sessionViews } from "./_components/sessions";
 
-/** 챗봇 시작 안내·입력 예시 (FR-012). session은 같은 입력의 예시 대화 */
+/** 챗봇 시작 안내·입력 예시 (FR-010). session은 같은 입력의 예시 대화 */
 const examples = [
   { icon: "📷", title: "사진 등록", text: "(사진 첨부) 공원에서 산책하다가 친구를 만났어", session: "c1" },
   { icon: "🐾", title: "활동 기록", text: "오늘 저녁에 40분 산책했어", session: "c1" },
   { icon: "⚖️", title: "건강 기록", text: "오늘 몸무게 4.2kg이고 기침을 두 번 했어", session: "c1" },
   { icon: "🗓️", title: "일정 등록", text: "다음 주 화요일 오후 3시에 발톱 정리 예약", session: "c5" },
   { icon: "📖", title: "다이어리 만들기", text: "지난주 여행 일지 만들어줘", session: "c3" },
-  { icon: "🔎", title: "사진 찾기", text: "작년 여름 바다 사진 찾아줘", session: "c2" },
+  { icon: "🔎", title: "사진 찾기", text: "작년 여름 바다 사진 찾아줘", session: "c2", p1: true },
   { icon: "🍇", title: "위험 음식 질문", text: "강아지가 포도 먹어도 돼?", session: "c4" },
+  { icon: "🩺", title: "질병 정보 질문", text: "슬개골 탈구가 뭐야?", session: "c7" },
 ];
-const memorialTitles = ["다이어리 만들기", "사진 찾기"];
 
 export default function ChatPage({ searchParams }: { searchParams: SearchParams }) {
   const requested = firstParam(use(searchParams).session);
-  const pet = usePet();
   const [sessions, setSessions] = useState(chatSessions);
   const [active, setActive] = useState(requested && sessionViews[requested] ? requested : "new");
   const [input, setInput] = useState("");
@@ -34,7 +32,6 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
   const isNew = active === "new";
   const SessionView = sessionViews[active];
   const deleting = sessions.find((s) => s.id === deletingId);
-  const shown = pet.status === "living" ? examples : examples.filter((e) => memorialTitles.includes(e.title));
 
   const openSession = (id: string) => {
     setActive(id);
@@ -45,8 +42,11 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
 
   return (
     <div className="chat-layout">
-      {/* 과거 대화 목록 (FR-016, FR-017) */}
+      {/* 과거 대화 목록 (FR-060, FR-061) */}
       <aside className={`card chat-sessions${showSessions ? " is-open" : ""}`} aria-label="대화 목록">
+        <strong className="row small">
+          대화 목록 <P1Badge />
+        </strong>
         <button className="btn btn-primary btn-block" type="button" onClick={() => openSession("new")}>
           <Icon name="plus" /> 새 대화
         </button>
@@ -98,23 +98,24 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
                   진단서 내용과 다이어리는 확인을 받은 뒤에 저장해요.
                 </p>
                 <div className="suggest-grid">
-                  {shown.map((s) => (
+                  {examples.map((s) => (
                     <button key={s.title} type="button" className="suggest-card" onClick={() => setInput(s.text)}>
                       <b>
                         <span aria-hidden="true">{s.icon}</span>
                         {s.title}
+                        {s.p1 && <P1Badge />}
                       </b>
                       <span className="muted">{s.text}</span>
                     </button>
                   ))}
                 </div>
-                <p className="help">위험 음식은 답해 드리지만, 질병 진단이나 치료 상담은 하지 않아요.</p>
+                <p className="help">위험 음식과 질병의 일반 정보는 답해 드리지만, 진단·처방·투약량은 안내하지 않아요.</p>
               </div>
             )}
           </div>
         </div>
 
-        {/* 입력창: 사진+글 / 글 / 음성 (FR-019, FR-022) */}
+        {/* 입력창: 사진+글 / 글 / 음성 (FR-014, FR-016) */}
         <div className="composer">
           <form
             className="composer-inner"

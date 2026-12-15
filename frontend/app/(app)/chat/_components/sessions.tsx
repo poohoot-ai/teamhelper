@@ -3,14 +3,15 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
-import { CatChip, Polaroid, Tag } from "../../../_components/ui";
+import { useMockState } from "../../../_components/MockState";
+import { CatChip, P1Badge, Polaroid, Tag } from "../../../_components/ui";
 import { calendarHref, photoById, photoHref, photos, schedules } from "../../../_mock/data";
 import { matchPhoto, parseQuery } from "../../../_mock/photoSearch";
 import { AiMessage, CardStatus, Rows, SavedCard, UserMessage } from "./parts";
 
 const schedule = (id: string) => schedules.find((s) => s.id === id)!;
 
-/** 사진+글, 사진만, 건강 사실, 모호한 수치 (FR-014, FR-019, FR-022, FR-024, FR-036) */
+/** 사진+글, 사진만, 건강 사실, 모호한 수치 (FR-012, FR-014, FR-016, FR-018, FR-028) */
 function RecordSession() {
   const [weight, setWeight] = useState<"ask" | "saved" | "skipped">("ask");
   return (
@@ -30,7 +31,12 @@ function RecordSession() {
             </span>,
           ],
           ["시간대", "미입력"],
-          ["촬영일", "12월 9일 (사진 정보, 참고값)"],
+          [
+            "촬영일",
+            <span key="x" className="row" style={{ gap: 6 }}>
+              12월 9일 (사진 정보, 참고값) <P1Badge />
+            </span>,
+          ],
           [
             "태그",
             <span key="t" className="row">
@@ -101,7 +107,7 @@ function RecordSession() {
   );
 }
 
-/** 연속 대화 사진 검색: 대화별로 조건을 유지한다 (FR-020, FR-031) */
+/** 연속 대화 사진 검색: 대화별로 조건을 유지한다 (FR-062, FR-066) */
 const searchTurns = [
   { time: "오후 7:02", text: "작년 여름 사진 찾아줘", query: "작년 여름" },
   { time: "오후 7:03", text: "그중 산책한 것만", query: "작년 여름 산책" },
@@ -111,6 +117,9 @@ const searchTurns = [
 function SearchSession() {
   return (
     <>
+      <span className="row small muted">
+        사진 자연어 검색 <P1Badge />
+      </span>
       {searchTurns.map((t) => {
         const conditions = parseQuery(t.query);
         const found = photos.filter((p) => matchPhoto(p, conditions));
@@ -144,7 +153,7 @@ function SearchSession() {
   );
 }
 
-/** 다이어리 초안 → 수정 → 승인 저장, 대규모 요청 범위 확인 (FR-045~FR-047, NFR-026) */
+/** 다이어리 초안 → 수정 → 승인 저장, 대규모 요청 범위 확인 (FR-038~FR-040, NFR-026) */
 function DiarySession() {
   const [state, setState] = useState<"draft" | "saved" | "cancelled">("draft");
   const [editing, setEditing] = useState(false);
@@ -247,7 +256,7 @@ function DiarySession() {
   );
 }
 
-/** 위험 음식 질문·섭취·의심 (FR-060, FR-061, NFR-020, NFR-021) */
+/** 위험 음식 질문·섭취·의심 (FR-053, FR-054, NFR-020, NFR-021) */
 function FoodSession() {
   return (
     <>
@@ -299,8 +308,34 @@ function FoodSession() {
   );
 }
 
-/** 일정 등록, 저장 실패와 재시도 (FR-052, FR-053, NFR-029) */
+/** 일반 질병 정보 질문: 출처와 기준일을 보여주고 개별 진단·투약량은 답하지 않는다 (FR-055, NFR-020~NFR-023) */
+function DiseaseSession() {
+  return (
+    <>
+      <UserMessage time="오후 9:05">슬개골 탈구가 뭐야?</UserMessage>
+      <AiMessage>
+        무릎뼈(슬개골)가 제자리에서 벗어나는 상태예요. 걷다가 한쪽 뒷다리를 들거나 절뚝거리는 모습이 보일 수 있어요. 적정 체중을 유지하고 미끄러운 바닥에 매트를 깔면 무릎
+        부담을 줄이는 데 도움이 돼요.
+        <span className="sources">
+          <span className="source-chip">
+            <Icon name="file" size={12} /> 예시 출처 · 강아지 · 슬개골 탈구 · 자료 기준일 2026.11
+          </span>
+        </span>
+      </AiMessage>
+      <p className="help">일반 정보예요. 질문과 답변은 건강 기록이나 다이어리로 저장하지 않아요.</p>
+
+      <UserMessage time="오후 9:07">초코도 그 병이야?</UserMessage>
+      <AiMessage>초코가 그 병인지는 제가 판단할 수 없어요. 걷는 모습이 걱정된다면 동물병원에서 진료를 받아보세요.</AiMessage>
+
+      <UserMessage time="오후 9:08">진통제는 얼마나 먹여야 해?</UserMessage>
+      <AiMessage>약과 투약량은 안내하지 않아요. 임의로 먹이지 말고 동물병원에 문의해 주세요.</AiMessage>
+    </>
+  );
+}
+
+/** 일정 등록, 저장 실패와 재시도 (FR-046, FR-047, FR-051, NFR-029) */
 function ScheduleSession() {
+  const { notifyEmail } = useMockState();
   return (
     <>
       <UserMessage time="오전 9:40">12월 15일 11시에 종합백신 3차 맞으러 가</UserMessage>
@@ -310,7 +345,7 @@ function ScheduleSession() {
         rows={[
           ["일정", <CatChip key="c" cat="vet" dashed label="종합백신 3차" />],
           ["날짜", "2026년 12월 15일 (화) 11:00"],
-          ["알림", "하루 전 오후 8시 · 앱과 이메일"],
+          ["알림", `하루 전 오후 8시 · ${notifyEmail?.enabled ? "앱과 이메일" : "앱"}`],
         ]}
         href={calendarHref(schedule("s3"))}
         hrefLabel="캘린더에서 보기·수정"
@@ -333,7 +368,7 @@ function ScheduleSession() {
   );
 }
 
-/** 진단서: 개인정보 확인 → 추출값 검토 → 승인 (FR-015, FR-037, FR-041, FR-043, FR-044) */
+/** 진단서: 개인정보 확인 → 추출값 검토 → 승인 (FR-013, FR-029, FR-033, FR-035, FR-036) */
 function DocumentSession() {
   const [step, setStep] = useState<"mask" | "review" | "saved" | "cancelled">("mask");
   const [medicine, setMedicine] = useState("");
@@ -459,4 +494,5 @@ export const sessionViews: Record<string, React.ComponentType> = {
   c4: FoodSession,
   c5: ScheduleSession,
   c6: DocumentSession,
+  c7: DiseaseSession,
 };

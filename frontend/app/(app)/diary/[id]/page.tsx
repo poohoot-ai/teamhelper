@@ -4,9 +4,10 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { use, useState } from "react";
 import { Icon } from "../../../_components/Icon";
-import { usePet } from "../../../_components/MockState";
-import { CatChip, EmptyState, Modal, Polaroid, Tape } from "../../../_components/ui";
-import { activities, activityById, activityTypes, calendarHref, categories, diaries, fmtDate, petLabel, photoById, type Activity, type Diary } from "../../../_mock/data";
+import { useMockState, usePet } from "../../../_components/MockState";
+import { SharePanel, ShareStatus, revokedMessage, sharedMessage, type ShareItem } from "../../../_components/SharePanel";
+import { CatChip, EmptyState, Modal, P1Badge, Polaroid, Tape } from "../../../_components/ui";
+import { activities, activityById, activityTypes, calendarHref, categories, diaries, diaryShareKey, fmtDate, photoById, type Activity, type Diary } from "../../../_mock/data";
 
 export default function DiaryDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -34,6 +35,14 @@ function DiaryDetail({ diary }: { diary: Diary }) {
   const [draft, setDraft] = useState<{ title: string; texts: string[] } | null>(null); // null이 아니면 수정 중
   const [evidence, setEvidence] = useState<Activity | null>(null);
   const [deleting, setDeleting] = useState(false);
+  const [sharing, setSharing] = useState(false);
+  const [message, setMessage] = useState("");
+  const { shares, unshare } = useMockState();
+  const shareKey = diaryShareKey(diary.id);
+  const shareItems: ShareItem[] = [
+    { id: "text", label: "본문", text: texts.join(" ") },
+    ...diary.photoIds.map((id, i) => ({ id, label: `사진 ${i + 1}`, photo: photoById(id) })),
+  ];
 
   const inPeriod = activities.filter((a) => a.date >= diary.from && a.date <= diary.to);
 
@@ -45,8 +54,18 @@ function DiaryDetail({ diary }: { diary: Diary }) {
         </Link>
         {!draft && (
           <div className="row">
+            <button
+              className="btn btn-outline btn-sm"
+              type="button"
+              onClick={() => {
+                setMessage("");
+                setSharing(true);
+              }}
+            >
+              <Icon name="send" size={16} /> 카카오톡 공유
+            </button>
             <button className="btn btn-outline btn-sm" type="button">
-              <Icon name="download" size={16} /> PDF 저장 <span className="badge">P1</span>
+              <Icon name="download" size={16} /> PDF 저장 <P1Badge />
             </button>
             <button className="btn btn-outline btn-sm" type="button" onClick={() => setDraft({ title, texts })}>
               <Icon name="pencil" size={16} /> 수정
@@ -57,6 +76,14 @@ function DiaryDetail({ diary }: { diary: Diary }) {
           </div>
         )}
       </div>
+
+      {message && (
+        <div className="notice" role="status">
+          <Icon name="check" />
+          <span>{message}</span>
+        </div>
+      )}
+      <ShareStatus shareKey={shareKey} onRevoked={() => setMessage(revokedMessage)} />
 
       {draft ? (
         <form
@@ -101,7 +128,7 @@ function DiaryDetail({ diary }: { diary: Diary }) {
             <Tape pos="corner-tl" />
             <Tape pos="corner-tr" index={1} />
             <div className="cover-photo">
-              <Polaroid photo={photoById(diary.photoIds[0])} caption={petLabel(pet)} />
+              <Polaroid photo={photoById(diary.photoIds[0])} caption={pet.name} />
             </div>
             <div className="stack" style={{ gap: "var(--space-2)" }}>
               {diary.topic && (
@@ -175,15 +202,42 @@ function DiaryDetail({ diary }: { diary: Diary }) {
         </Modal>
       )}
 
+      {sharing && (
+        <Modal label="다이어리 카카오톡 공유" onClose={() => setSharing(false)}>
+          <h2>카카오톡으로 공유</h2>
+          <SharePanel
+            shareKey={shareKey}
+            title={title}
+            items={shareItems}
+            hidden="근거 기록, 건강 기록, 다른 다이어리는 공유하지 않아요."
+            onCancel={() => setSharing(false)}
+            onDone={() => {
+              setMessage(sharedMessage);
+              setSharing(false);
+            }}
+          />
+        </Modal>
+      )}
+
       {deleting && (
         <Modal label="다이어리 삭제" alert onClose={() => setDeleting(false)}>
           <h2>다이어리를 삭제할까요?</h2>
-          <p className="muted">이 다이어리와 전용 사진 사본이 삭제돼요. 사진첩의 원본 사진과 활동 기록은 그대로 남아요.</p>
+          <p className="muted">
+            이 다이어리와 전용 사진 사본이 삭제돼요. 사진첩의 원본 사진과 활동 기록은 그대로 남아요.
+            {shares[shareKey] && " 카카오톡으로 공유한 링크는 바로 볼 수 없게 돼요."}
+          </p>
           <div className="row" style={{ justifyContent: "flex-end" }}>
             <button className="btn btn-ghost" type="button" onClick={() => setDeleting(false)}>
               취소
             </button>
-            <button className="btn btn-danger is-filled" type="button" onClick={() => router.push("/diary")}>
+            <button
+              className="btn btn-danger is-filled"
+              type="button"
+              onClick={() => {
+                unshare(shareKey);
+                router.push("/diary");
+              }}
+            >
               삭제하기
             </button>
           </div>
