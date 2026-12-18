@@ -7,6 +7,7 @@ import { Icon } from "../../_components/Icon";
 import { usePet } from "../../_components/MockState";
 import { Modal, PageHeader } from "../../_components/ui";
 import {
+  calendarHref,
   fmtDate,
   healthNotes,
   healthProfile,
@@ -249,7 +250,7 @@ export default function HealthPage() {
             </>
           ) : (
             <>
-              <p className="help">진단서·검사결과지·처방전에서 읽고 보호자가 승인한 내용이에요. 통계의 병원 방문 횟수에는 들어가지 않아요.</p>
+              <p className="help">진단서·검사결과지·처방전에서 읽고 보호자가 승인한 내용이에요. 승인한 진료는 병원 방문 1회로 세고, 같은 방문을 글로도 남겼다면 연결해 한 번만 세요.</p>
               <ul className="list">
                 {visits.map((r) => (
                   <li key={r.id} className="list-row" style={{ alignItems: "flex-start" }}>
@@ -263,7 +264,10 @@ export default function HealthPage() {
                         <strong>{r.summary}</strong>
                       </div>
                       <span className="muted small">
-                        {r.hospital} · {r.date.slice(0, 4)}년
+                        {r.hospital} · {r.date.slice(0, 4)}년 ·{" "}
+                        <Link href={calendarHref({ id: r.activityId, date: r.date })} className="link">
+                          병원 방문 활동과 연결됨
+                        </Link>
                       </span>
                       <ul className="small" style={{ paddingLeft: "var(--space-4)", listStyle: "disc" }}>
                         {r.items.map((it) => (
@@ -297,7 +301,7 @@ export default function HealthPage() {
                         onClick={() =>
                           setDeleting({
                             what: `${fmtDate(r.date)} ${r.hospital} 진료 이력`,
-                            note: "이 진료와 연결된 건강 메모는 남고 연결만 풀려요.",
+                            note: "연결된 건강 메모는 남고 연결만 풀려요. 연결된 병원 방문 활동도 캘린더와 통계에 남아요. 함께 지우려면 캘린더에서 그 활동을 삭제해 주세요.",
                             run: () => {
                               setVisits((xs) => xs.filter((x) => x.id !== r.id));
                               setNotes((xs) => xs.map((x) => (x.visitId === r.id ? { ...x, visitId: null } : x)));

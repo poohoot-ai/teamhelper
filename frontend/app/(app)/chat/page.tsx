@@ -18,6 +18,9 @@ const examples = [
   { icon: "🩺", title: "질병 정보 질문", text: "슬개골 탈구가 뭐야?", session: "c7" },
 ];
 
+/** 목업 전용: 말하는 동안 실시간으로 보여주는 전사문 예시 */
+const LIVE_TRANSCRIPT = "오늘 저녁 8시쯤 동네 한 바퀴";
+
 export default function ChatPage({ searchParams }: { searchParams: SearchParams }) {
   const requested = firstParam(use(searchParams).session);
   const [sessions, setSessions] = useState(chatSessions);
@@ -25,7 +28,7 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
   const [input, setInput] = useState("");
   const [showSessions, setShowSessions] = useState(false);
   const [recording, setRecording] = useState(false);
-  const [transcribed, setTranscribed] = useState(false);
+  const [voice, setVoice] = useState<"done" | "failed" | null>(null); // 음성 전사 결과 (FR-014)
   const [deletingId, setDeletingId] = useState<string | null>(null);
 
   const groups = Array.from(new Set(sessions.map((s) => s.group)));
@@ -37,7 +40,7 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
     setActive(id);
     setShowSessions(false);
     setInput("");
-    setTranscribed(false);
+    setVoice(null);
   };
 
   return (
@@ -132,17 +135,30 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
                   <i />
                   <i />
                 </span>
-                <span style={{ flex: 1 }}>듣고 있어요…</span>
+                <span className="stack" style={{ flex: 1, gap: 2 }}>
+                  <span aria-live="polite">{LIVE_TRANSCRIPT}…</span>
+                  <span className="muted tiny num">듣고 있어요 · 0:12 / 최대 0:30</span>
+                </span>
                 <button className="btn btn-ghost btn-sm" type="button" onClick={() => setRecording(false)}>
                   취소
+                </button>
+                <button
+                  className="btn btn-ghost btn-sm"
+                  type="button"
+                  onClick={() => {
+                    setRecording(false);
+                    setVoice("failed");
+                  }}
+                >
+                  인식 실패 <span className="badge">목업 확인용</span>
                 </button>
                 <button
                   className="btn btn-primary btn-sm"
                   type="button"
                   onClick={() => {
                     setRecording(false);
-                    setTranscribed(true);
-                    setInput("오늘 저녁 8시쯤 동네 한 바퀴 30분 산책했어");
+                    setVoice("done");
+                    setInput(`${LIVE_TRANSCRIPT} 30분 산책했어`);
                   }}
                 >
                   멈춤
@@ -172,7 +188,7 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
                   aria-label="음성으로 입력"
                   title="음성으로 입력"
                   onClick={() => {
-                    setTranscribed(false);
+                    setVoice(null);
                     setRecording(true);
                   }}
                 >
@@ -183,11 +199,20 @@ export default function ChatPage({ searchParams }: { searchParams: SearchParams 
                 </button>
               </div>
             )}
-            <p className="help" role={transcribed ? "status" : undefined}>
-              {transcribed
-                ? "음성을 글로 바꿨어요. 확인하고 고친 뒤 보내주세요. 보내기 전에는 기록하지 않고, 음성 원본은 폐기했어요."
-                : "진단서와 음성 원본은 처리한 뒤 바로 폐기해요."}
-            </p>
+            {voice === "failed" ? (
+              <p className="help is-error row" role="alert">
+                음성을 알아듣지 못했어요. 다시 말하거나 글로 입력해 주세요. 음성 원본은 폐기했어요.
+                <button className="btn btn-outline btn-sm" type="button" onClick={() => setRecording(true)}>
+                  다시 말하기
+                </button>
+              </p>
+            ) : (
+              <p className="help" role={voice ? "status" : undefined}>
+                {voice === "done"
+                  ? "음성을 글로 바꿨어요. 확인하고 고친 뒤 보내주세요. 보내기 전에는 기록하지 않고, 음성 원본은 폐기했어요."
+                  : "음성은 한 번에 30초까지 들을 수 있어요. 진단서와 음성 원본은 처리한 뒤 바로 폐기해요."}
+              </p>
+            )}
           </form>
         </div>
       </section>

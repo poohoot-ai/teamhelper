@@ -7,34 +7,20 @@ import { Icon } from "../../_components/Icon";
 import { useMockState } from "../../_components/MockState";
 import { Modal, P1Badge, PageHeader } from "../../_components/ui";
 import { ageText, providerLabel, speciesLabel } from "../../_mock/data";
-import { LoginMethods } from "./_components/LoginMethods";
 import { NotifyEmailCard } from "./_components/NotifyEmailCard";
 
-type Panel = "email" | "password" | null;
-
-/** 내 계정: 상단 우측 프로필에서 들어온다 (FR-003, FR-007, FR-059). 반려동물 관리 진입점도 여기에 둔다 (FR-008) */
+/** 내 계정: 상단 우측 프로필에서 들어온다 (FR-003, FR-007, FR-057, FR-059). 반려동물 관리 진입점도 여기에 둔다 (FR-008) */
 export default function AccountPage() {
   const router = useRouter();
-  const { account, pet, setAccount, withdraw } = useMockState();
-  const [panel, setPanel] = useState<Panel>(null);
-  const [message, setMessage] = useState("");
-  const [pw, setPw] = useState("");
-  const [pw2, setPw2] = useState("");
+  const { account, pet, withdraw } = useMockState();
   const [step, setStep] = useState<1 | 2 | null>(null); // 탈퇴 확인 단계
   const [agree, setAgree] = useState(false);
-  const [verified, setVerified] = useState(false); // 소셜 전용 계정의 탈퇴 전 본인 확인
-  const mismatch = pw2 !== "" && pw !== pw2;
-
-  const openPanel = (next: Panel) => {
-    setPanel(next);
-    setMessage("");
-    setPw("");
-    setPw2("");
-  };
+  const [verified, setVerified] = useState(false); // 탈퇴 전 카카오·구글 본인 확인
+  const provider = providerLabel[account.provider];
 
   return (
     <>
-      <PageHeader title="내 계정" desc="반려동물과 계정 정보, 로그인 수단, 알림용 이메일을 관리해요." />
+      <PageHeader title="내 계정" desc="반려동물과 계정 정보, 알림용 이메일을 관리해요." />
 
       <div className="stack-lg" style={{ maxWidth: 720 }}>
         <Link href="/account/pets" className="card row" style={{ flexWrap: "nowrap", gap: "var(--space-3)" }}>
@@ -52,108 +38,20 @@ export default function AccountPage() {
 
         <section className="card card-lg stack">
           <h2>계정 정보</h2>
-          {message && (
-            <div className="notice" role="status">
-              <Icon name="check" />
-              <span>{message}</span>
+          <div className="row between">
+            <div>
+              <div className="muted small">로그인 방법</div>
+              <strong>{provider} 간편로그인</strong>
             </div>
-          )}
-
-          {panel === "email" ? (
-            <form
-              className="stack"
-              onSubmit={(e) => {
-                e.preventDefault();
-                const email = String(new FormData(e.currentTarget).get("email"));
-                setAccount((a) => ({ ...a, email }));
-                openPanel(null);
-                setMessage("이메일을 바꿨어요. 이제 이 주소로 로그인해요. 알림용 이메일은 그대로예요.");
-              }}
-            >
-              <div className="field">
-                <label htmlFor="new-email">새 이메일</label>
-                <input id="new-email" name="email" className="input" type="email" required defaultValue={account.email ?? undefined} />
-                <span className="help">인증 메일은 보내지 않으니 정확히 입력해 주세요.</span>
-              </div>
-              <div className="field">
-                <label htmlFor="email-pw">현재 비밀번호</label>
-                <input id="email-pw" className="input" type="password" required autoComplete="current-password" />
-              </div>
-              <div className="row" style={{ justifyContent: "flex-end" }}>
-                <button className="btn btn-ghost" type="button" onClick={() => openPanel(null)}>
-                  취소
-                </button>
-                <button className="btn btn-primary" type="submit">
-                  변경하기
-                </button>
-              </div>
-            </form>
-          ) : (
-            <div className="row between">
-              <div>
-                <div className="muted small">로그인 이메일</div>
-                {account.email ? (
-                  <strong>{account.email}</strong>
-                ) : (
-                  <span className="muted">없음 · {account.linked.map((p) => providerLabel[p]).join(", ")} 로그인 사용 중</span>
-                )}
-              </div>
-              {account.hasPassword && (
-                <button className="btn btn-outline btn-sm" type="button" onClick={() => openPanel("email")}>
-                  이메일 변경
-                </button>
-              )}
-            </div>
-          )}
-
-          {panel === "password" ? (
-            <form
-              className="stack"
-              onSubmit={(e) => {
-                e.preventDefault();
-                if (pw !== pw2) return;
-                openPanel(null);
-                setMessage("비밀번호를 바꿨어요.");
-              }}
-            >
-              <div className="field">
-                <label htmlFor="cur-pw">현재 비밀번호</label>
-                <input id="cur-pw" className="input" type="password" required autoComplete="current-password" />
-              </div>
-              <div className="field">
-                <label htmlFor="new-pw">새 비밀번호</label>
-                <input id="new-pw" className="input" type="password" required autoComplete="new-password" value={pw} onChange={(e) => setPw(e.target.value)} />
-              </div>
-              <div className="field">
-                <label htmlFor="new-pw2">새 비밀번호 확인</label>
-                <input id="new-pw2" className="input" type="password" required autoComplete="new-password" aria-invalid={mismatch} value={pw2} onChange={(e) => setPw2(e.target.value)} />
-                {mismatch && (
-                  <span className="help is-error" role="alert">
-                    비밀번호가 서로 달라요. 다시 확인해 주세요.
-                  </span>
-                )}
-              </div>
-              <div className="row" style={{ justifyContent: "flex-end" }}>
-                <button className="btn btn-ghost" type="button" onClick={() => openPanel(null)}>
-                  취소
-                </button>
-                <button className="btn btn-primary" type="submit" disabled={mismatch}>
-                  변경하기
-                </button>
-              </div>
-            </form>
-          ) : account.hasPassword ? (
-            <div className="row between">
-              <div>
-                <div className="muted small">비밀번호</div>
-                <strong aria-label="숨겨진 비밀번호">••••••••</strong>
-              </div>
-              <button className="btn btn-outline btn-sm" type="button" onClick={() => openPanel("password")}>
-                비밀번호 변경
-              </button>
-            </div>
-          ) : null}
-
+            <span className="badge badge-saved">사용 중</span>
+          </div>
+          <div>
+            <div className="muted small">{provider} 계정 이메일</div>
+            {account.providerEmail ? <strong>{account.providerEmail}</strong> : <span className="muted">{provider}에서 제공하지 않음</span>}
+          </div>
+          <p className="help">
+            가입할 때 쓴 {provider} 계정으로만 로그인해요. 다른 로그인 방법을 연결하거나 다른 크럼비 계정과 기록을 합칠 수 없어요. 비밀번호는 {provider}에서 관리해요.
+          </p>
           <div>
             <Link href="/login" className="btn btn-ghost btn-sm">
               <Icon name="logout" size={18} /> 로그아웃
@@ -161,7 +59,6 @@ export default function AccountPage() {
           </div>
         </section>
 
-        <LoginMethods />
         <NotifyEmailCard />
 
         <section className="card card-lg stack">
@@ -195,11 +92,11 @@ export default function AccountPage() {
             <li>사진 원본, 다이어리와 다이어리 전용 사진 사본</li>
             <li>활동, 일정, 몸무게, 건강 메모, 진료 이력</li>
             <li>챗봇 대화, 받은 알림, 예약된 알림, 카카오톡 공유 링크</li>
-            <li>반려동물 정보와 등록 이력, 계정 정보와 로그인 수단 연결</li>
+            <li>반려동물 정보와 등록 이력, 계정 정보와 알림용 이메일</li>
           </ul>
           <div className="notice is-danger">
             <Icon name="alert" />
-            <span>유예기간이 없고 복구할 수 없어요. 이 계정으로 다시 로그인할 수도 없어요. 법에 따라 보관해야 하는 정보만 따로 보관해요.</span>
+            <span>유예기간이 없고 복구할 수 없어요. 탈퇴하는 즉시 로그인과 공유 링크가 막혀요. 백업에 남은 정보는 보관 기간이 지나면 사라지고, 법에 따라 보관해야 하는 정보만 따로 보관해요.</span>
           </div>
           <div className="row" style={{ justifyContent: "flex-end" }}>
             <button className="btn btn-ghost" type="button" onClick={() => setStep(null)}>
@@ -225,19 +122,12 @@ export default function AccountPage() {
               router.push("/login");
             }}
           >
-            {account.hasPassword ? (
-              <div className="field">
-                <label htmlFor="withdraw-pw">현재 비밀번호</label>
-                <input id="withdraw-pw" className="input" type="password" required autoComplete="current-password" />
-              </div>
-            ) : (
-              <div className="row between">
-                <span className="small">{verified ? "본인 확인을 마쳤어요." : "탈퇴하려면 본인 확인이 필요해요."}</span>
-                <button className="btn btn-outline btn-sm" type="button" disabled={verified} onClick={() => setVerified(true)}>
-                  {providerLabel[account.linked[0]]}로 본인 확인
-                </button>
-              </div>
-            )}
+            <div className="row between">
+              <span className="small">{verified ? "본인 확인을 마쳤어요." : "탈퇴하려면 본인 확인이 필요해요."}</span>
+              <button className="btn btn-outline btn-sm" type="button" disabled={verified} onClick={() => setVerified(true)}>
+                {provider}로 본인 확인
+              </button>
+            </div>
             <label className="row small" style={{ flexWrap: "nowrap", alignItems: "flex-start" }}>
               <input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} />
               <span>모든 기록이 바로 삭제되고 복구할 수 없다는 점을 확인했어요.</span>
@@ -246,7 +136,7 @@ export default function AccountPage() {
               <button className="btn btn-ghost" type="button" onClick={() => setStep(null)}>
                 취소
               </button>
-              <button className="btn btn-danger is-filled" type="submit" disabled={!agree || (!account.hasPassword && !verified)}>
+              <button className="btn btn-danger is-filled" type="submit" disabled={!agree || !verified}>
                 지금 탈퇴하기
               </button>
             </div>

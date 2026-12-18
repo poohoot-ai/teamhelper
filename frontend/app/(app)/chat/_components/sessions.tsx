@@ -245,7 +245,7 @@ function DiarySession() {
         <Rows
           rows={[
             ["기간", "2025년 7월 12일 ~ 2026년 12월 10일"],
-            ["기록", "활동 15건, 사진 13장, 건강 기록 12건"],
+            ["기록", "활동 17건, 사진 13장, 건강 기록 12건"],
             ["처리", "기간을 나눠 정리한 뒤 한 편으로 합쳐요"],
           ]}
         />
@@ -345,11 +345,11 @@ function ScheduleSession() {
         rows={[
           ["일정", <CatChip key="c" cat="vet" dashed label="종합백신 3차" />],
           ["날짜", "2026년 12월 15일 (화) 11:00"],
-          ["알림", `하루 전 오후 8시 · ${notifyEmail?.enabled ? "앱과 이메일" : "앱"}`],
+          ["알림", `당일 오전 6시 · ${notifyEmail?.verified && notifyEmail.enabled ? "앱과 이메일" : "앱"}`],
         ]}
         href={calendarHref(schedule("s3"))}
         hrefLabel="캘린더에서 보기·수정"
-        note="다녀온 뒤에는 챗봇에 글로 남겨야 병원 방문 횟수에 들어가요."
+        note="일정을 완료해도 병원 방문 횟수는 늘지 않아요. 다녀온 뒤 챗봇에 글로 남기거나 진료 문서를 승인하면 1회로 세요."
         deletedNote="일정과 예약된 알림을 삭제했어요."
       />
       <UserMessage time="오전 9:42">매주 토요일 10시에 산책 모임 있어</UserMessage>
@@ -368,11 +368,11 @@ function ScheduleSession() {
   );
 }
 
-/** 진단서: 개인정보 확인 → 추출값 검토 → 승인 (FR-013, FR-029, FR-033, FR-035, FR-036) */
+/** 진단서: 개인정보 확인 → 추출값 검토 → 같은 방문 확인 → 승인 (FR-013, FR-029, FR-033, FR-035, FR-036, FR-056) */
 function DocumentSession() {
   const [step, setStep] = useState<"mask" | "review" | "saved" | "cancelled">("mask");
   const [medicine, setMedicine] = useState("");
-  const [duplicate, setDuplicate] = useState(false);
+  const [visit, setVisit] = useState<"same" | "other" | null>(null); // 같은 날 병원 방문 기록과 같은 방문인지 (FR-035)
   return (
     <>
       <div className="msg msg-user">
@@ -455,26 +455,34 @@ function DocumentSession() {
           />
           {step === "review" ? (
             <>
-              <div className="notice is-warm">
-                <Icon name="info" />
-                <label className="row" style={{ flexWrap: "nowrap", alignItems: "flex-start" }}>
-                  <input type="checkbox" checked={duplicate} onChange={(e) => setDuplicate(e.target.checked)} />
-                  <span>같은 날 같은 병원의 진료 기록이 이미 있어요. 중복이 아닌지 확인했어요.</span>
+              <fieldset className="stack" style={{ gap: "var(--space-2)", border: 0, padding: 0, margin: 0 }}>
+                <legend className="notice is-warm" style={{ marginBottom: "var(--space-2)" }}>
+                  <Icon name="info" />
+                  <span>같은 날 기록한 병원 방문이 있어요: “튼튼동물병원 다녀옴” (11월 15일 아침). 이 문서와 같은 방문인가요?</span>
+                </legend>
+                <label className="row small" style={{ flexWrap: "nowrap" }}>
+                  <input type="radio" name="visit" checked={visit === "same"} onChange={() => setVisit("same")} />
+                  <span>같은 방문이에요. 기존 활동에 연결해요 (병원 방문 횟수 그대로)</span>
                 </label>
-              </div>
+                <label className="row small" style={{ flexWrap: "nowrap" }}>
+                  <input type="radio" name="visit" checked={visit === "other"} onChange={() => setVisit("other")} />
+                  <span>다른 방문이에요. 병원 방문을 1회 새로 기록해요</span>
+                </label>
+              </fieldset>
               <div className="row">
-                <button className="btn btn-primary btn-sm" type="submit" disabled={!duplicate}>
+                <button className="btn btn-primary btn-sm" type="submit" disabled={!visit}>
                   확인하고 저장하기
                 </button>
                 <button className="btn btn-ghost btn-sm" type="button" onClick={() => setStep("cancelled")}>
                   저장 안 함
                 </button>
               </div>
-              <p className="help">비워둔 값은 미기록으로 남겨요. 추측해서 채우지 않아요.</p>
+              <p className="help">비워둔 값은 미기록으로 남겨요. 추측해서 채우지 않아요. 승인하기 전에는 병원 방문 횟수에 들어가지 않아요.</p>
             </>
           ) : (
             <p className="help">
-              진료 이력에 저장하고 원본과 임시 파일을 폐기했어요. 병원 방문 횟수는 늘어나지 않아요.{" "}
+              진료 이력에 저장하고 원본과 임시 파일을 폐기했어요.{" "}
+              {visit === "same" ? "기존 병원 방문 활동에 연결해 방문 횟수는 그대로예요." : "병원 방문 1회를 새로 기록했어요."}{" "}
               <Link href="/health" className="link">
                 건강관리 보기
               </Link>
