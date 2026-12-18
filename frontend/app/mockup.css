@@ -189,7 +189,7 @@ ul {
   box-shadow: 0 0 0 1px var(--color-border-strong);
 }
 
-/* 챗봇 전용 접이식 사이드바: 데스크톱에서만 (FR-063) */
+/* 아이콘 사이드바: 데스크톱 모든 화면. 마우스 오버·키보드 포커스 시 메뉴명을 펼친다 */
 @media (min-width: 1024px) {
   .shell.is-rail {
     grid-template-columns: 72px minmax(0, 1fr);
@@ -215,6 +215,9 @@ ul {
   }
   .shell.is-rail .brand {
     padding-left: 7px;
+  }
+  .shell.is-rail .brand .mascot {
+    flex-shrink: 0;
   }
   .shell.is-rail .is-peek .sidebar {
     width: 248px;
