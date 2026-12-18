@@ -6,8 +6,8 @@ import { use, useState } from "react";
 import { Icon } from "../../../_components/Icon";
 import { useMockState, usePet } from "../../../_components/MockState";
 import { SharePanel, ShareStatus, revokedMessage, sharedMessage, type ShareItem } from "../../../_components/SharePanel";
-import { CatChip, EmptyState, Modal, P1Badge, Polaroid, Tape } from "../../../_components/ui";
-import { activities, activityById, activityTypes, calendarHref, categories, diaries, diaryShareKey, fmtDate, photoById, type Activity, type Diary } from "../../../_mock/data";
+import { EmptyState, Modal, P1Badge, Polaroid, Tape } from "../../../_components/ui";
+import { diaries, diaryShareKey, fmtDate, photoById, type Diary } from "../../../_mock/data";
 
 export default function DiaryDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -33,7 +33,6 @@ function DiaryDetail({ diary }: { diary: Diary }) {
   const [title, setTitle] = useState(diary.title);
   const [texts, setTexts] = useState(diary.body.map((b) => b.text));
   const [draft, setDraft] = useState<{ title: string; texts: string[] } | null>(null); // null이 아니면 수정 중
-  const [evidence, setEvidence] = useState<Activity | null>(null);
   const [deleting, setDeleting] = useState(false);
   const [sharing, setSharing] = useState(false);
   const [message, setMessage] = useState("");
@@ -43,8 +42,6 @@ function DiaryDetail({ diary }: { diary: Diary }) {
     { id: "text", label: "본문", text: texts.join(" ") },
     ...diary.photoIds.map((id, i) => ({ id, label: `사진 ${i + 1}`, photo: photoById(id) })),
   ];
-
-  const inPeriod = activities.filter((a) => a.date >= diary.from && a.date <= diary.to);
 
   return (
     <div className="stack-lg">
@@ -152,54 +149,13 @@ function DiaryDetail({ diary }: { diary: Diary }) {
             <article className="diary-body">
               {diary.body.map((b, i) => (
                 <div key={i} className="stack" style={{ gap: 36 }}>
-                  <p>
-                    {texts[i]}
-                    <button type="button" className="evidence" onClick={() => setEvidence(activityById(b.activityId))}>
-                      <Icon name="link" size={10} /> 근거
-                    </button>
-                  </p>
+                  <p>{texts[i]}</p>
                   {b.photoId && <Polaroid photo={photoById(b.photoId)} ratio="4 / 3" caption={photoById(b.photoId).comment} />}
                 </div>
               ))}
             </article>
           </div>
-
-          <section className="card">
-            <div className="card-head">
-              <h2>이 기간의 활동</h2>
-            </div>
-            <div className="row">
-              {activityTypes
-                .map((c) => ({ c, count: inPeriod.filter((a) => a.category === c).length }))
-                .filter((x) => x.count > 0)
-                .map(({ c, count }) => (
-                  <CatChip key={c} cat={c} label={`${categories[c].label} ${count}회`} />
-                ))}
-            </div>
-          </section>
         </>
-      )}
-
-      {evidence && (
-        <Modal label="원본 기록" onClose={() => setEvidence(null)}>
-          <div className="row between">
-            <h2>원본 기록</h2>
-            <button className="icon-btn" type="button" aria-label="닫기" onClick={() => setEvidence(null)}>
-              <Icon name="x" />
-            </button>
-          </div>
-          <div className="list-row">
-            <CatChip cat={evidence.category} />
-            <div className="grow">
-              <strong>{evidence.title}</strong>
-              <div className="muted small">{fmtDate(evidence.date, true)}</div>
-            </div>
-          </div>
-          <p className="help">다이어리는 저장된 기록을 바탕으로 만들었어요. 사실과 다르면 본문을 고칠 수 있어요.</p>
-          <Link href={calendarHref(evidence)} className="btn btn-secondary">
-            캘린더에서 보기
-          </Link>
-        </Modal>
       )}
 
       {sharing && (
