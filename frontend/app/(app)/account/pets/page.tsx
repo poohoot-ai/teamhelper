@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
 import { useMockState } from "../../../_components/MockState";
-import { Modal, PageHeader, PetAvatar } from "../../../_components/ui";
+import { Modal, PageHeader } from "../../../_components/ui";
 import { ageText, fmtDate, speciesLabel } from "../../../_mock/data";
 import { PetForm } from "./_components/PetForm";
 
@@ -26,22 +26,19 @@ export default function AccountPetsPage() {
         {pet ? (
           <>
             <section className="card card-lg">
-              <div className="row" style={{ flexWrap: "nowrap", gap: "var(--space-4)", alignItems: "flex-start" }}>
-                <PetAvatar pet={pet} size={64} />
-                <div className="stack" style={{ gap: "var(--space-2)", flex: 1 }}>
-                  <div className="row">
-                    <h2>{pet.name}</h2>
-                  </div>
-                  <p className="muted small">
-                    {speciesLabel[pet.species]} · {ageText(pet)}
-                    {pet.birth && ` · ${fmtDate(pet.birth, true)} 출생`}
-                    {pet.adoption && ` · ${fmtDate(pet.adoption, true)} 입양`}
-                  </p>
-                  <div className="row">
-                    <button className="btn btn-outline btn-sm" type="button" onClick={() => setEditing(true)}>
-                      <Icon name="pencil" size={16} /> 정보 수정
-                    </button>
-                  </div>
+              <div className="stack" style={{ gap: "var(--space-2)" }}>
+                <div className="row">
+                  <h2>{pet.name}</h2>
+                </div>
+                <p className="muted small">
+                  {speciesLabel[pet.species]} · {ageText(pet)}
+                  {pet.birth && ` · ${fmtDate(pet.birth, true)} 출생`}
+                  {pet.adoption && ` · ${fmtDate(pet.adoption, true)} 입양`}
+                </p>
+                <div className="row">
+                  <button className="btn btn-outline btn-sm" type="button" onClick={() => setEditing(true)}>
+                    <Icon name="pencil" size={16} /> 정보 수정
+                  </button>
                 </div>
               </div>
             </section>

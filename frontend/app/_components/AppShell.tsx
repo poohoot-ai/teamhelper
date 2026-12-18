@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Icon } from "./Icon";
 import { useMockState } from "./MockState";
-import { EmptyState, Mascot, P1Badge } from "./ui";
+import { EmptyState, Mascot } from "./ui";
 
 /** 사이드바 메뉴 (기획서 5.1). 알림·내 계정은 상단 우측 아이콘에서만 들어가고, 반려동물 관리는 내 계정 안에 있다. */
 const mainNav = [
@@ -38,7 +38,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const { pet, notifications } = useMockState();
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
-  const [collapsed, setCollapsed] = useState(false);
   const [peek, setPeek] = useState(false);
 
   useEffect(() => setOpen(false), [path]);
@@ -53,35 +52,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   const unread = notifications.filter((n) => !n.read).length;
-  const isChat = isActive(path, "/chat");
-  const isRail = isChat && collapsed; // 접이식 사이드바는 챗봇에서만 (FR-063)
   const needsPet = !petFreePaths.some((p) => isActive(path, p));
 
-  const renderSidebar = (collapsible: boolean) => (
+  const renderSidebar = () => (
     <nav className="sidebar" aria-label="주요 메뉴">
       <Link href="/" className="brand">
         <Mascot size={34} />
         <span className="nav-label">크럼비</span>
       </Link>
       <ul className="nav-list">
-        {collapsible && (
-          <li>
-            <button
-              type="button"
-              className="nav-item"
-              aria-expanded={!collapsed}
-              onClick={() => {
-                setCollapsed((v) => !v);
-                setPeek(false);
-              }}
-            >
-              <Icon name="menu" />
-              <span className="nav-label">
-                {collapsed ? "메뉴 펼치기" : "메뉴 접기"} <P1Badge />
-              </span>
-            </button>
-          </li>
-        )}
         {mainNav.map((n) => (
           <li key={n.href}>
             <Link
@@ -109,16 +88,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   );
 
   return (
-    <div className={`shell${isRail ? " is-rail" : ""}`}>
-      {/* 접은 상태에서 마우스를 올리거나 키보드로 들어오면 메뉴명을 잠시 보여준다 */}
+    <div className="shell is-rail">
+      {/* 데스크톱 사이드바는 아이콘만 보이고, 마우스를 올리거나 키보드로 들어오면 메뉴명을 펼쳐 보여준다 */}
       <aside
-        className={`shell-side${isRail && peek ? " is-peek" : ""}`}
+        className={`shell-side${peek ? " is-peek" : ""}`}
         onMouseEnter={() => setPeek(true)}
         onMouseLeave={() => setPeek(false)}
         onFocus={(e) => e.target.matches(":focus-visible") && setPeek(true)}
         onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setPeek(false)}
       >
-        {renderSidebar(isChat)}
+        {renderSidebar()}
       </aside>
 
       <div className={`drawer${open ? " is-open" : ""}`} inert={!open}>
@@ -127,7 +106,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <button className="icon-btn drawer-close" onClick={() => setOpen(false)} aria-label="메뉴 닫기" type="button">
             <Icon name="x" />
           </button>
-          {renderSidebar(false)}
+          {renderSidebar()}
         </div>
       </div>
 
