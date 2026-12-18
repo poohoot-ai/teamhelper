@@ -1,24 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
 import { Icon } from "../../_components/Icon";
 import { useMockState } from "../../_components/MockState";
 import { P1Badge, PageHeader } from "../../_components/ui";
 import type { MailStatus } from "../../_mock/data";
 
-const leadOptions = ["정시", "1시간 전", "하루 전 오후 8시"];
 const mailLabel: Record<MailStatus, string> = { sent: "이메일 발송됨", failed: "이메일 발송 실패", none: "앱 알림만" };
 
-/** 받은 알림: 상단 우측 첫 번째 아이콘에서 들어온다 (FR-051, FR-052, FR-058, FR-068) */
+/** 받은 알림: 상단 우측 첫 번째 아이콘에서 들어온다 (FR-051, FR-052, FR-058). P1 알림 유형은 FR-068 */
 export default function NotificationsPage() {
   const { notifyEmail, notifications, setNotifications } = useMockState();
-  const [lead, setLead] = useState(leadOptions[2]);
   const unread = notifications.filter((n) => !n.read).length;
 
   return (
     <>
-      <PageHeader title="받은 알림" desc="일정 알림을 확인해요." />
+      <PageHeader title="받은 알림" desc="일정 알림을 확인해요. 일정 알림은 그날 오전 6시에 보내요." />
 
       <div className="stack-lg" style={{ maxWidth: 720 }}>
         <section className="card card-lg">
@@ -47,7 +44,10 @@ export default function NotificationsPage() {
                     <Icon name="bell" size={20} />
                   </span>
                   <div className="grow stack" style={{ gap: 4 }}>
-                    <strong>{n.title}</strong>
+                    <strong className="row">
+                      {n.title}
+                      {n.p1 && <P1Badge />}
+                    </strong>
                     <span className="small">{n.body}</span>
                     <span className="row">
                       <span className={`badge${n.read ? "" : " badge-info"}`}>{n.read ? "확인함" : "새 알림"}</span>
@@ -64,7 +64,7 @@ export default function NotificationsPage() {
             <div className="notice" style={{ marginTop: "var(--space-3)" }}>
               <Icon name="alert" />
               <span>
-                이메일을 보내지 못한 알림이 있어요. 주소가 맞는지{" "}
+                이메일을 보내지 못한 알림이 있어요. 15분 뒤 한 번 더 보냈지만 실패했어요. 주소가 맞는지{" "}
                 <Link href="/account#notify-email" className="link">
                   내 계정
                 </Link>
@@ -76,19 +76,18 @@ export default function NotificationsPage() {
 
         <section className="card card-lg stack">
           <h2>알림 받는 방법</h2>
-          <div className="field">
-            <span className="small row" style={{ fontWeight: 700 }}>
-              기본 알림 시각 <P1Badge />
-            </span>
-            <div className="row" role="radiogroup" aria-label="기본 알림 시각">
-              {leadOptions.map((o) => (
-                <button key={o} type="button" role="radio" aria-checked={lead === o} className={`chip${lead === o ? " is-on" : ""}`} onClick={() => setLead(o)}>
-                  {o}
-                </button>
-              ))}
+          <div className="row between" style={{ flexWrap: "nowrap" }}>
+            <div>
+              <strong>알림 시각</strong>
+              <div className="muted small">일정이 있는 날 오전 6시(한국 시간)에 알려드려요. 반복 일정은 회차마다 한 번씩 알려드려요.</div>
             </div>
-            <span className="help">새로 등록하는 일정에 적용돼요. 반복 일정은 회차마다 한 번씩 알려드려요.</span>
+            <span className="badge" style={{ flex: "none" }}>
+              오전 6시 고정
+            </span>
           </div>
+          <p className="help">
+            기념일, 요청한 다이어리 완성, 오랜만의 방문 알림도 같은 수신함으로 받아요 <P1Badge />. 이미 보낸 알림은 일정을 바꾸거나 지워도 다시 보내지 않아요.
+          </p>
           <div className="row between" style={{ flexWrap: "nowrap" }}>
             <div>
               <strong>이메일 알림</strong>
@@ -106,7 +105,7 @@ export default function NotificationsPage() {
               {notifyEmail ? "이메일 관리" : "이메일 등록"}
             </Link>
           </div>
-          <p className="help">이메일에는 “확인할 일정이 있어요”라고만 적고, 반려동물 이름이나 일정·건강 내용은 넣지 않아요.</p>
+          <p className="help">이메일에는 “오늘 초코 미용하는 날이에요!”처럼 일정 종류와 날짜·시간만 적어요. 직접 쓴 일정 이름, 진료·건강 내용, 사진은 넣지 않아요.</p>
         </section>
       </div>
     </>

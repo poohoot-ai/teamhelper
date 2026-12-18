@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { SHARE_UNTIL, fmtDate, type Photo } from "../_mock/data";
+import { SHARE_DAYS, SHARE_UNTIL, fmtDate, type Photo } from "../_mock/data";
 import { Icon } from "./Icon";
 import { useMockState } from "./MockState";
 import { Polaroid } from "./ui";
@@ -79,7 +79,7 @@ export function SharePanel({
       <div className="notice">
         <Icon name="shield" />
         <span>
-          링크를 받은 사람은 로그인하지 않아도 {fmtDate(SHARE_UNTIL)}까지 볼 수 있어요. {hidden}
+          링크를 받은 사람은 로그인하지 않아도 {SHARE_DAYS}일 동안({fmtDate(SHARE_UNTIL)}까지) 볼 수 있어요. 다시 공유하면 새 링크로 {SHARE_DAYS}일이 다시 시작돼요. {hidden}
         </span>
       </div>
       <div className="row" style={{ justifyContent: "flex-end" }}>

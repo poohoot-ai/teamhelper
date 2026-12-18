@@ -13,7 +13,7 @@ export function NotifyEmailCard() {
   return (
     <section className="card card-lg stack" id="notify-email">
       <h2>알림용 이메일</h2>
-      <p className="muted small">일정 알림을 이메일로도 받을 수 있어요. 주소를 확인하기 전에는 앱 안에서만 알려드려요.</p>
+      <p className="muted small">일정 알림을 그날 오전 6시에 이메일로도 받을 수 있어요. 주소를 확인하기 전에는 앱 안에서만 알려드려요.</p>
       {message && (
         <div className="notice" role="status">
           <Icon name="check" />
@@ -34,7 +34,7 @@ export function NotifyEmailCard() {
           <div className="field">
             <label htmlFor="notify">알림 받을 이메일</label>
             <input id="notify" name="notify" className="input" type="email" required placeholder="you@example.com" defaultValue={notifyEmail?.address} />
-            <span className="help">로그인 이메일과 달라도 괜찮아요. 주소를 바꾸면 다시 확인해야 해요.</span>
+            <span className="help">로그인한 계정의 이메일과 달라도 괜찮아요. 주소를 바꾸면 다시 확인해야 해요. 확인을 마쳐도 로그인이나 계정 찾기에는 쓰지 않아요.</span>
           </div>
           <div className="row" style={{ justifyContent: "flex-end" }}>
             {notifyEmail && (
@@ -102,7 +102,7 @@ export function NotifyEmailCard() {
           )}
         </>
       )}
-      <p className="help">이메일에는 “확인할 일정이 있어요”라고만 적고, 반려동물 이름이나 일정·건강 내용은 넣지 않아요.</p>
+      <p className="help">이메일에는 “오늘 초코 미용하는 날이에요!”처럼 일정 종류와 날짜·시간만 적어요. 직접 쓴 일정 이름, 진료·건강 내용, 사진은 넣지 않아요.</p>
     </section>
   );
 }

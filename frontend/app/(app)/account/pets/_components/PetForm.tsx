@@ -3,13 +3,14 @@
 import { useState } from "react";
 import { TODAY, monthsSince, speciesEmoji, speciesLabel, type AgeUnit, type Pet } from "../../../../_mock/data";
 
-/** 반려동물 등록·정보 수정 폼 (FR-008). 이름·종류·나이는 필수, 생년월일은 선택 */
+/** 반려동물 등록·정보 수정 폼 (FR-008). 이름·종류·나이는 필수, 생년월일·입양일은 선택 */
 export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pet) => void; onCancel?: () => void }) {
   const [name, setName] = useState(pet?.name ?? "");
   const [species, setSpecies] = useState<Pet["species"] | null>(pet?.species ?? null);
   const [age, setAge] = useState(pet ? String(pet.age) : "");
   const [unit, setUnit] = useState<AgeUnit>(pet?.ageUnit ?? "year");
   const [birth, setBirth] = useState(pet?.birth ?? "");
+  const [adoption, setAdoption] = useState(pet?.adoption ?? "");
 
   const months = birth ? monthsSince(birth) : null;
   const fromBirth = months === null ? null : unit === "year" ? Math.floor(months / 12) : months;
@@ -30,6 +31,7 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
           ageUnit: unit,
           ageBaseDate: ageChanged ? TODAY : pet.ageBaseDate,
           birth: birth || null,
+          adoption: adoption || null,
         });
       }}
     >
@@ -75,7 +77,7 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
           </div>
         </div>
         <span id="age-help" className="help">
-          생년월일을 모르면 오늘 날짜를 기준으로 나이를 저장해요.
+          생년월일을 모르면 오늘을 기준으로 나이를 저장하고, 시간이 지나면 “약 2살”처럼 나이를 늘려 보여줘요. 12개월부터는 살로 표시해요.
         </span>
       </div>
       <div className="field">
@@ -87,6 +89,22 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
             {unit === "year" ? "세" : "개월"}예요. 나이나 생년월일을 확인해 주세요.
           </span>
         )}
+      </div>
+      <div className="field">
+        <label htmlFor="pet-adoption">입양일 (선택)</label>
+        <input
+          id="pet-adoption"
+          className="input"
+          type="date"
+          min={birth || undefined}
+          max={TODAY}
+          value={adoption}
+          onChange={(e) => setAdoption(e.target.value)}
+          aria-describedby="adoption-help"
+        />
+        <span id="adoption-help" className="help">
+          가족이 된 날이에요. 기념일 알림에 써요 (P1). 나이 계산에는 쓰지 않아요.
+        </span>
       </div>
       <div className="row" style={{ justifyContent: "flex-end" }}>
         {onCancel && (

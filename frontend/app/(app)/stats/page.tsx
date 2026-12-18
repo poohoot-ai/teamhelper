@@ -49,7 +49,7 @@ export default function StatsPage() {
 
   return (
     <>
-      <PageHeader title="통계" desc="챗봇에 글이나 음성으로 남긴 산책·병원·미용 활동을 세요." />
+      <PageHeader title="통계" desc="챗봇에 남긴 산책·병원·미용 활동과 승인한 진료 문서의 병원 방문을 세요." />
 
       <div className="row between" style={{ marginBottom: "var(--space-4)" }}>
         <div className="seg" role="group" aria-label="기간">
@@ -146,7 +146,7 @@ export default function StatsPage() {
           </section>
         </div>
 
-        <p className="help">진단서 업로드, 사진과 태그 수, 일정 완료 표시는 횟수에 들어가지 않아요.</p>
+        <p className="help">같은 병원 방문의 글과 진료 문서는 한 번만 세요. 승인 전 진료 문서, 사진과 태그 수, 일정 완료 표시는 횟수에 들어가지 않아요.</p>
       </div>
     </>
   );

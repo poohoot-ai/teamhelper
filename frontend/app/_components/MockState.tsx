@@ -33,9 +33,7 @@ type MockState = {
   share: (key: string, link: ShareLink) => void;
   /** 공유 해제. 원본을 삭제할 때도 부른다 */
   unshare: (key: string) => void;
-  login: () => void;
-  signup: (email: string) => void;
-  /** 소셜 로그인. 처음이면 이메일 없는 새 계정을 만든다 (FR-005, FR-006) */
+  /** 구글·카카오 간편로그인. 처음이면 반려동물이 없는 새 계정을 만든다 (FR-001, FR-005, FR-006) */
   socialLogin: (provider: Provider, isNew: boolean) => void;
   withdraw: () => void;
   savePet: (pet: Pet) => void;
@@ -72,9 +70,8 @@ export function MockStateProvider({ children }: { children: React.ReactNode }) {
     shares,
     share: (key, link) => setShares((xs) => ({ ...xs, [key]: link })),
     unshare: (key) => setShares((xs) => Object.fromEntries(Object.entries(xs).filter(([k]) => k !== key))),
-    login: () => start(initialPet, initialAccount, initialNotifyEmail),
-    signup: (email) => start(null, { email, hasPassword: true, linked: [] }, null),
-    socialLogin: (provider, isNew) => start(isNew ? null : initialPet, { email: null, hasPassword: false, linked: [provider] }, null),
+    socialLogin: (provider, isNew) =>
+      isNew ? start(null, { provider, providerEmail: null }, null) : start(initialPet, { ...initialAccount, provider }, initialNotifyEmail),
     withdraw: () => {
       start(null, initialAccount, null);
       setWithdrawn(true);

@@ -35,6 +35,7 @@ export default function AccountPetsPage() {
                   <p className="muted small">
                     {speciesLabel[pet.species]} · {ageText(pet)}
                     {pet.birth && ` · ${fmtDate(pet.birth, true)} 출생`}
+                    {pet.adoption && ` · ${fmtDate(pet.adoption, true)} 입양`}
                   </p>
                   <div className="row">
                     <button className="btn btn-outline btn-sm" type="button" onClick={() => setEditing(true)}>

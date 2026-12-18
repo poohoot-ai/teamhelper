@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
 import { CatChip, Modal } from "../../../_components/ui";
-import { TODAY, fmtDate, type Activity, type OccurrenceStatus, type Schedule } from "../../../_mock/data";
+import { TODAY, activitySourceLabel, fmtDate, type Activity, type OccurrenceStatus, type Schedule } from "../../../_mock/data";
 
 const statusText: Record<OccurrenceStatus, string> = { planned: "예정", done: "완료", skipped: "건너뜀" };
 
@@ -57,7 +57,7 @@ export function DayDetail({
             <div className="grow stack" style={{ gap: 4 }}>
               <strong>{a.title}</strong>
               <span className="muted small">
-                지난 활동 · {a.slot ?? "시간대 미입력"} · {a.source === "voice" ? "음성 입력" : "글 입력"}
+                지난 활동 · {a.slot ?? "시간대 미입력"} · {activitySourceLabel[a.source]}
               </span>
             </div>
             {tools({ kind: "activity", item: a })}

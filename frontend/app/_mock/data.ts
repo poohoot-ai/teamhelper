@@ -1,6 +1,6 @@
 /**
  * UI 목업 전용 정적 데이터. 백엔드·DB 연동 없음.
- * 실제 구현 시 API 응답으로 교체한다. 요구사항 ID는 기획서 v2.5 기준이며, 화면에는 P0·P1 기능만 담는다.
+ * 실제 구현 시 API 응답으로 교체한다. 요구사항 ID는 기획서 v2.9 기준이며, 화면에는 P0·P1 기능만 담는다.
  */
 
 export const TODAY = "2026-12-10";
@@ -14,8 +14,9 @@ export type Pet = {
   species: "dog" | "cat";
   age: number; // 입력한 나이 수치
   ageUnit: AgeUnit; // 세 / 개월
-  ageBaseDate: string; // 나이 입력 기준일
+  ageBaseDate: string; // 나이 입력 기준일 (추정 나이 계산용)
   birth: string | null; // 생년월일 (선택)
+  adoption: string | null; // 입양일 (선택). P1 기념일 알림에만 쓴다
 };
 
 export const initialPet: Pet = {
@@ -25,23 +26,35 @@ export const initialPet: Pet = {
   ageUnit: "year",
   ageBaseDate: "2026-10-01",
   birth: "2023-04-02",
+  adoption: "2023-12-10",
 };
 
 export const speciesLabel = { dog: "강아지", cat: "고양이" } as const;
 export const speciesEmoji = { dog: "🐶", cat: "🐱" } as const;
 export const ageUnitLabel: Record<AgeUnit, string> = { year: "세", month: "개월" };
 
-/** 생년월일로 계산한 개월 수 (기준: TODAY) */
-export function monthsSince(birth: string) {
-  const [y, m, d] = birth.split("-").map(Number);
+/**
+ * 기준일부터 TODAY까지 지난 개월 수. 기준일의 날짜가 없는 달(예: 31일 → 2월)은
+ * 그 달 말일에 한 달이 지난 것으로 본다 (기획서 1.2).
+ */
+export function monthsSince(from: string) {
+  const [y, m, d] = from.split("-").map(Number);
   const [ty, tm, td] = TODAY.split("-").map(Number);
-  return (ty - y) * 12 + (tm - m) - (td < d ? 1 : 0);
+  const lastDay = new Date(ty, tm, 0).getDate();
+  return (ty - y) * 12 + (tm - m) - (td < Math.min(d, lastDay) ? 1 : 0);
 }
 
+/** 지금 나이(개월). 생년월일이 있으면 생일 기준, 없으면 입력한 나이 + 기준일 이후 지난 개월 */
+export function ageMonths(pet: Pet) {
+  if (pet.birth) return monthsSince(pet.birth);
+  return pet.age * (pet.ageUnit === "year" ? 12 : 1) + monthsSince(pet.ageBaseDate);
+}
+
+/** 나이 표시: 0~11개월은 `N개월`, 12개월부터는 `N살`. 생년월일이 없으면 앞에 `약`을 붙인다 (FR-008) */
 export function ageText(pet: Pet) {
-  if (!pet.birth) return `${pet.age}${ageUnitLabel[pet.ageUnit]} (${pet.ageBaseDate.replaceAll("-", ".")} 입력 기준)`;
-  const months = monthsSince(pet.birth);
-  return months >= 12 ? `${Math.floor(months / 12)}세` : `${months}개월`;
+  const months = ageMonths(pet);
+  const text = months >= 12 ? `${Math.floor(months / 12)}살` : `${months}개월`;
+  return pet.birth ? text : `약 ${text}`;
 }
 
 /* ---------- 활동·일정 ---------- */
@@ -61,15 +74,20 @@ export const categories: Record<Category, { label: string; color: string; icon: 
 
 export type DateSource = "user" | "posting_default";
 
-/** 확정 활동. 챗봇에 글·음성 전사문으로 남긴 기록만 활동이 된다 (FR-024) */
+/**
+ * 확정 활동. 챗봇에 글·음성 전사문으로 남긴 기록, 그리고 승인한 진료 문서의 병원 방문이 활동이 된다 (FR-024, FR-056).
+ * 같은 방문의 글과 진료 문서는 활동 하나에 연결해 한 번만 센다.
+ */
 export type Activity = {
   id: string;
   date: string;
   category: ActivityType;
   title: string;
   slot: string | null; // 시간대. null = 미입력 (FR-026)
-  source: "text" | "voice";
+  source: "text" | "voice" | "document";
 };
+
+export const activitySourceLabel: Record<Activity["source"], string> = { text: "글 입력", voice: "음성 입력", document: "진료 문서 승인" };
 
 export const activities: Activity[] = [
   { id: "a1", date: "2026-12-09", category: "walk", title: "첫눈 산책 50분", slot: null, source: "text" },
@@ -87,6 +105,8 @@ export const activities: Activity[] = [
   { id: "a13", date: "2026-07-19", category: "walk", title: "여름밤 산책", slot: "저녁", source: "text" },
   { id: "a14", date: "2025-08-03", category: "walk", title: "바닷가 산책", slot: "오후", source: "text" },
   { id: "a15", date: "2025-07-12", category: "walk", title: "계곡 옆길 산책", slot: "아침", source: "text" },
+  { id: "a16", date: "2026-10-21", category: "vet", title: "튼튼동물병원 진료", slot: null, source: "document" },
+  { id: "a17", date: "2026-06-11", category: "vet", title: "튼튼동물병원 건강검진", slot: null, source: "document" },
 ];
 
 /** 반복 일정 회차 상태 (FR-047, FR-048) */
@@ -163,7 +183,10 @@ export const weights: Weight[] = [
   { id: "w6", date: "2026-12-09", kg: 4.2, source: "chat" },
 ];
 
-/** 진료 이력: 보호자가 승인한 진단서·검사결과지·처방전에서만 만든다 (FR-033). 통계에는 넣지 않는다 (FR-056) */
+/**
+ * 진료 이력: 보호자가 승인한 진단서·검사결과지·처방전에서만 만든다 (FR-033).
+ * 승인하면 같은 방문의 병원 활동에 연결하고, 없으면 병원 활동을 1건 만든다 (FR-056). 통계는 활동 기준으로 센다.
+ */
 export type MedicalVisit = {
   id: string;
   date: string;
@@ -171,11 +194,12 @@ export type MedicalVisit = {
   kind: "진료" | "검사" | "처방" | "접종";
   summary: string;
   items: string[];
+  activityId: string; // 같은 실제 방문의 병원 활동
 };
 export const medicalVisits: MedicalVisit[] = [
-  { id: "m1", date: "2026-11-15", hospital: "튼튼동물병원", kind: "접종", summary: "종합백신(DHPPL) 2차 접종", items: ["DHPPL 2차", "몸무게 4.1kg", "다음 접종 예정일 12/15"] },
-  { id: "m2", date: "2026-10-21", hospital: "튼튼동물병원", kind: "진료", summary: "귀 가려움으로 내원", items: ["외이도 세정", "귀 세정제 처방 (7일)"] },
-  { id: "m3", date: "2026-06-11", hospital: "튼튼동물병원", kind: "검사", summary: "정기 건강검진", items: ["혈액검사", "심장사상충 검사"] },
+  { id: "m1", date: "2026-11-15", hospital: "튼튼동물병원", kind: "접종", summary: "종합백신(DHPPL) 2차 접종", items: ["DHPPL 2차", "몸무게 4.1kg", "다음 접종 예정일 12/15"], activityId: "a10" },
+  { id: "m2", date: "2026-10-21", hospital: "튼튼동물병원", kind: "진료", summary: "귀 가려움으로 내원", items: ["외이도 세정", "귀 세정제 처방 (7일)"], activityId: "a16" },
+  { id: "m3", date: "2026-06-11", hospital: "튼튼동물병원", kind: "검사", summary: "정기 건강검진", items: ["혈액검사", "심장사상충 검사"], activityId: "a17" },
 ];
 
 /** 건강 프로필 (FR-030). 빈 문자열 = 미기록. "없음"과 구분한다. */
@@ -259,9 +283,9 @@ export const chatSessions = [
   { id: "c6", title: "튼튼동물병원 진단서 정리", date: "2026-11-15", group: "지난달" },
 ];
 
-/* ---------- 알림 (FR-051, FR-052) ---------- */
+/* ---------- 알림 (FR-051, FR-052, FR-068) ---------- */
 
-/** 이메일 발송 상태. none = 확인된 알림용 이메일이 없어 앱 안에서만 알림 */
+/** 이메일 발송 상태. none = 확인된 알림용 이메일이 없거나 수신을 꺼서 앱 안에서만 알림 */
 export type MailStatus = "sent" | "failed" | "none";
 export type AppNotification = {
   id: string;
@@ -271,37 +295,42 @@ export type AppNotification = {
   read: boolean;
   mail: MailStatus;
   href: string; // 관련 항목
+  p1?: boolean; // P1 알림 유형 (기념일·다이어리 생성 완료·미접속)
 };
 
+/** 일정 알림은 그날 오전 6시(KST)에 만든다. 앱 안에서는 일정 내용을 보여주고, 이메일에는 일정 종류와 날짜·시간만 넣는다 */
 export const notifications: AppNotification[] = [
-  { id: "n1", title: "12월 10일 20:00 심장사상충 예방약", body: "매월 10일에 반복하는 일정이에요.", at: "2026-12-09 20:00", read: false, mail: "sent", href: "/calendar?date=2026-12-10&item=s1" },
-  { id: "n2", title: "12월 3일 14:00 전체 미용 예약", body: "예약한 일정이 하루 남았어요.", at: "2026-12-02 20:00", read: false, mail: "failed", href: "/calendar?date=2026-12-03&item=s0" },
-  { id: "n3", title: "11월 10일 20:00 심장사상충 예방약", body: "매월 10일에 반복하는 일정이에요.", at: "2026-11-09 20:00", read: true, mail: "sent", href: "/calendar?date=2026-11-10&item=s8" },
+  { id: "n4", title: "오늘은 초코가 가족이 된 날이에요", body: "입양 3주년이에요. 함께한 날을 기록으로 남겨 보세요.", at: "2026-12-10 06:00", read: false, mail: "sent", href: "/chat", p1: true },
+  { id: "n1", title: "오늘 초코 심장사상충 예방약 먹는 날이에요", body: "20:00 심장사상충 예방약 · 매월 10일 반복", at: "2026-12-10 06:00", read: false, mail: "sent", href: "/calendar?date=2026-12-10&item=s1" },
+  { id: "n5", title: "요청한 다이어리 초안이 준비됐어요", body: "“지난주 여행 일지” 초안을 확인하고 저장해 주세요.", at: "2026-12-09 20:21", read: true, mail: "none", href: "/chat?session=c3", p1: true },
+  { id: "n2", title: "오늘 초코 미용하는 날이에요! 잊지 않으셨죠?", body: "14:00 전체 미용 예약", at: "2026-12-03 06:00", read: false, mail: "failed", href: "/calendar?date=2026-12-03&item=s0" },
+  { id: "n3", title: "오늘 초코 심장사상충 예방약 먹는 날이에요", body: "20:00 심장사상충 예방약 · 매월 10일 반복", at: "2026-11-10 06:00", read: true, mail: "sent", href: "/calendar?date=2026-11-10&item=s8" },
 ];
 
-/* ---------- 계정 (FR-001~FR-007) ---------- */
+/* ---------- 계정: 구글·카카오 간편로그인 전용 (FR-001~FR-007) ---------- */
 
 export type Provider = "kakao" | "google";
 export const providers: Provider[] = ["kakao", "google"];
 export const providerLabel: Record<Provider, string> = { kakao: "카카오", google: "구글" };
 
+/** 크럼비 계정 하나에는 가입할 때 쓴 소셜 로그인 하나만 있다. 다른 로그인 수단 연결·계정 병합은 없다 */
 export type Account = {
-  email: string | null; // 로그인 이메일. 소셜로 가입하면 없을 수 있다
-  hasPassword: boolean; // 이메일·비밀번호 로그인 수단이 있는지
-  linked: Provider[]; // 연결한 소셜 로그인
+  provider: Provider;
+  providerEmail: string | null; // 공급자가 알려준 이메일. 제공하지 않으면 없다. 계정을 합치는 데 쓰지 않는다
 };
 
-/** 알림용 이메일. 로그인 이메일과 별개이며 수신 확인을 마쳐야 발송한다 (FR-007, FR-051) */
+/** 알림용 이메일. 로그인과 별개이며 수신 확인을 마쳐야 발송한다 (FR-007, FR-051) */
 export type NotifyEmail = { address: string; verified: boolean; enabled: boolean };
 
-export const initialAccount: Account = { email: "me@example.com", hasPassword: true, linked: [] };
+export const initialAccount: Account = { provider: "kakao", providerEmail: "me@example.com" };
 export const initialNotifyEmail: NotifyEmail = { address: "me@example.com", verified: true, enabled: true };
 
 /* ---------- 카카오톡 공유 링크 (FR-023, FR-044) ---------- */
 
 export type ShareLink = { items: string[]; until: string };
-/** 링크 만료일 예시. 실제 유효 기간은 정해지지 않았다 */
-export const SHARE_UNTIL = "2026-12-17";
+/** 공유 링크는 만든 날부터 7일 동안 열린다. 다시 공유하면 새 7일 링크를 만든다 (FR-023, FR-044) */
+export const SHARE_DAYS = 7;
+export const SHARE_UNTIL = "2026-12-17"; // TODAY + 7일
 export const photoShareKey = (id: string) => `photo:${id}`;
 export const diaryShareKey = (id: string) => `diary:${id}`;
 
