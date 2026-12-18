@@ -7,6 +7,21 @@ import { PageHeader } from "../../_components/ui";
 import { TODAY, activities, categories, firstParam, fmtDate, schedules, toDate, toIso, type Category, type SearchParams } from "../../_mock/data";
 import { DayDetail } from "./_components/DayDetail";
 
+/** 범례용 일정 카테고리 (알림 및 일정 관리 정책 2절). 테마 토큰이 부족해 일부 색은 기존 토큰을 재사용한다. */
+const legendCategories = [
+  { label: "병원", color: "var(--cat-vet)" },
+  { label: "투약", color: "var(--cat-health)" },
+  { label: "접종", color: "var(--cat-schedule)" },
+  { label: "미용", color: "var(--cat-grooming)" },
+  { label: "위생", color: "var(--cat-play)" },
+  { label: "산책", color: "var(--cat-walk)" },
+  { label: "운동", color: "var(--cat-meal)" },
+  { label: "돌봄", color: "var(--cat-daycare)" },
+  { label: "교육", color: "var(--color-warning)" },
+  { label: "외출", color: "var(--color-memorial)" },
+  { label: "기타", color: "var(--color-text-muted)" },
+];
+
 export default function CalendarPage({ searchParams }: { searchParams: SearchParams }) {
   const params = use(searchParams);
   const date = firstParam(params.date);
@@ -56,17 +71,17 @@ export default function CalendarPage({ searchParams }: { searchParams: SearchPar
             <Icon name="right" />
           </button>
         </div>
-        <div className="legend" style={{ marginBottom: 0 }}>
+        <div className="legend" style={{ marginBottom: 0, gap: "var(--space-3)", justifyContent: "flex-end" }}>
           <span>
             <i style={{ background: "var(--color-text-muted)", borderRadius: "50%" }} /> 지난 활동
           </span>
           <span>
             <i style={{ boxShadow: "inset 0 0 0 2px var(--color-text-muted)", borderRadius: "50%" }} /> 일정
           </span>
-          {(Object.keys(categories) as Category[]).map((c) => (
-            <span key={c}>
-              <i style={{ background: categories[c].color }} />
-              {categories[c].label}
+          {legendCategories.map((c) => (
+            <span key={c.label}>
+              <i style={{ background: c.color }} />
+              {c.label}
             </span>
           ))}
         </div>
