@@ -1,9 +1,36 @@
 services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: crumbie
+      POSTGRES_USER: crumbie
+      # 내 PC에서만 쓰는 기본값. 배포 환경에서는 POSTGRES_PASSWORD를 반드시 지정한다.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-crumbie-local}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U crumbie -d crumbie"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
   backend:
     build: ./backend
     image: teamhelper-backend:local
+    environment:
+      DATABASE_URL: postgresql+psycopg://crumbie:${POSTGRES_PASSWORD:-crumbie-local}@db:5432/crumbie
     ports:
       - "8000:8000"
+    # 테이블 만들기: docker compose exec backend alembic upgrade head
+    volumes:
+      - ./backend/alembic.ini:/app/alembic.ini:ro
+      - ./backend/migrations:/app/migrations:ro
+    depends_on:
+      db:
+        condition: service_healthy
     restart: unless-stopped
 
   frontend:
@@ -15,3 +42,6 @@ services:
       backend:
         condition: service_healthy
     restart: unless-stopped
+
+volumes:
+  db-data:
