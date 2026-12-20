@@ -18,19 +18,16 @@ from app.ai.interfaces import AiServices
 from app.ai.schemas import ExtractedActivity, RecordContext, RecordExtraction
 from app.auth.models import User
 from app.chat import cards
+from app.chat.follow_up import ask_follow_up
 from app.chat.models import Conversation, Message
 from app.chat.schemas import Card
 from app.core.clock import KST
 from app.feed import service as feed
+from app.feed import uploads
+from app.feed.models import UploadBatch
 from app.health import service as health
 from app.pets.models import Pet
 
-# 활동에 자세한 내용이 없을 때 이어서 묻는 말. 증상을 듣고 진단을 유도하는 질문은 넣지 않는다.
-_FOLLOW_UP_QUESTIONS = {
-    "walk": "산책은 얼마나 했어요?",
-    "vet": "병원에서 무엇을 했어요?",
-    "grooming": "어떤 미용을 했어요?",
-}
 _UNIT_ANSWER = re.compile(
     r"\s*(?P<unit>kg|킬로그램|킬로|키로|g|그램)\s*(?:이야|이에요|예요|야|요|입니다)?\s*[.!]?\s*",
     re.IGNORECASE,
@@ -54,6 +51,7 @@ class Recorder:
         conversation: Conversation,
         message: Message,
         now: datetime,
+        batch: UploadBatch | None = None,
     ) -> None:
         self._session = session
         self._user = user
@@ -61,6 +59,7 @@ class Recorder:
         self._conversation = conversation
         self._message = message
         self._now = now
+        self._batch = batch
         self._today = now.astimezone(KST).date()
         self._result = Recorded()
 
@@ -71,9 +70,19 @@ class Recorder:
         self._conversation.pending_payload = None
         self._conversation.follow_up = None
 
-        if pending and (answer := _UNIT_ANSWER.fullmatch(self._message.content)):
+        if (
+            pending
+            and not self._batch
+            and (answer := _UNIT_ANSWER.fullmatch(self._message.content))
+        ):
             self._save_pending_weight(pending, answer["unit"].lower())
             return self._result
+
+        if self._batch:
+            self._result.cards.append(cards.photo_review(self._batch.id))
+            if not self._message.content:  # 사진만 보냈다.
+                uploads.hold_activities(self._session, self._batch, [])
+                return self._result
 
         target = self._follow_up_target(follow_up)
         extraction = ai.record_extractor.extract(
@@ -155,12 +164,21 @@ class Recorder:
                 )
             else:
                 self._notice("음식·질병 정보 안내는 아직 준비 중이에요.")
-        if saved and self._conversation.state == "idle":
-            self._ask_follow_up(saved)
+        question = ask_follow_up(self._conversation, saved)
+        if question:
+            self._result.cards.append(question)
 
     def _save_activities(self, items: list[ExtractedActivity]) -> list[Activity]:
         saved: list[Activity] = []
         past = [item for item in items if not self._is_future(item.occurred_on)]
+        if len(past) < len(items):
+            self._future_notice()
+        if self._batch:
+            # 사진과 함께 보낸 활동은 사진 그룹이 정해진 뒤 게시물과 함께 저장한다.
+            uploads.hold_activities(self._session, self._batch, past)
+            if past:
+                self._result.intents.append("activity")
+            return []
         for index, item in enumerate(past):
             activity = activities.add_from_message(
                 self._session,
@@ -178,8 +196,6 @@ class Recorder:
             self._result.cards.append(cards.saved_activity(activity))
         if saved:
             self._result.intents.append("activity")
-        if len(past) < len(items):
-            self._future_notice()
         return saved
 
     def _save_notes(self, extraction: RecordExtraction) -> None:
@@ -236,19 +252,6 @@ class Recorder:
             "source_message_id": str(self._message.id),
         }
         self._result.cards.append(cards.ask_weight_unit(value))
-
-    def _ask_follow_up(self, saved: list[Activity]) -> None:
-        for activity in saved:
-            question = _FOLLOW_UP_QUESTIONS.get(activity.activity_type)
-            if question is None or activity.description:
-                continue
-            self._conversation.follow_up = {
-                "target": {"type": "activity", "id": str(activity.id)},
-                "field": "description",
-                "question": question,
-            }
-            self._result.cards.append(cards.follow_up(activity.id, activity.occurred_on, question))
-            return
 
     def _is_future(self, day: date | None) -> bool:
         return day is not None and day > self._today

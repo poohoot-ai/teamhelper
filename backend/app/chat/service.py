@@ -14,9 +14,11 @@ from app.auth.models import User
 from app.chat import schemas
 from app.chat.models import Conversation, Message, MessageAttachment
 from app.chat.recorder import Recorder
+from app.chat.replies import add_reply
 from app.core.errors import ApiError
 from app.core.pagination import decode_cursor, encode_cursor
 from app.core.schemas import CursorQuery, Page
+from app.feed import uploads
 from app.feed.models import FeedPost, Photo, UploadBatch
 from app.health.models import HealthNote, MedicalVisit, TempDocument, WeightMeasurement
 from app.pets.models import Pet
@@ -166,13 +168,10 @@ def send_message(
     conversation = _owned(session, user, conversation_id, lock=True)
     now = datetime.now(UTC)
     _check_rate(session, user, now)
-    if body.photo_upload_id is not None:
-        # 사진 저장은 3단계에서 만든다. 그 전에는 올린 사진이 없으므로 항상 찾을 수 없다.
-        raise ApiError("not_found")
 
     content = body.content or ""
     if conversation.last_message_at is None:
-        conversation.title = " ".join(content.split())[:_TITLE_LENGTH]
+        conversation.title = " ".join(content.split())[:_TITLE_LENGTH] or "사진 기록"
     user_message = Message(
         conversation_id=conversation.id,
         role="user",
@@ -184,23 +183,23 @@ def send_message(
     session.flush()
 
     pet = session.get_one(Pet, conversation.pet_id)
+    batch = (
+        uploads.attach_message(session, pet, body.photo_upload_id, user_message)
+        if body.photo_upload_id
+        else None
+    )
     recorded = Recorder(
-        session, user=user, pet=pet, conversation=conversation, message=user_message, now=now
+        session,
+        user=user,
+        pet=pet,
+        conversation=conversation,
+        message=user_message,
+        now=now,
+        batch=batch,
     ).record(ai)
 
     user_message.intents = recorded.intents
-    # 조회할 때 답변이 항상 질문 뒤에 오도록 시각을 늦춘다.
-    answered_at = max(datetime.now(UTC), now + timedelta(milliseconds=1))
-    assistant_message = Message(
-        conversation_id=conversation.id,
-        role="assistant",
-        content=" ".join(_sentence(card.title) for card in recorded.cards),
-        result={"cards": [card.model_dump(mode="json") for card in recorded.cards], "sources": []},
-        created_at=answered_at,
-    )
-    session.add(assistant_message)
-    conversation.last_message_at = answered_at
-    session.flush()
+    assistant_message = add_reply(session, conversation, recorded.cards, after=now)
 
     user_out, assistant_out = _to_schemas(session, [user_message, assistant_message])
     return schemas.ChatReply(
@@ -208,7 +207,3 @@ def send_message(
         assistant_message=assistant_out,
         conversation_state=conversation.state,
     )
-
-
-def _sentence(text: str) -> str:
-    return text if text.endswith((".", "?", "!")) else f"{text}."
