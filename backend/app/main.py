@@ -1,6 +1,24 @@
 from fastapi import FastAPI
 
+from app.auth.router import me_router
+from app.auth.router import router as auth_router
+from app.chat.router import router as chat_router
+from app.core.config import get_settings
+from app.core.errors import register_error_handlers
+from app.core.health import router as health_router
+from app.core.openapi import use_crumbie_openapi
+from app.core.request_log import RequestLogMiddleware, configure_logging
+from app.feed.router import router as feed_router
+from app.health.router import router as health_records_router
+from app.pets.router import router as pets_router
+from app.stats.router import router as stats_router
+
+configure_logging(get_settings().log_level)
+
 app = FastAPI(title="TeamHelper API")
+app.add_middleware(RequestLogMiddleware)
+register_error_handlers(app)
+use_crumbie_openapi(app)
 
 
 @app.get("/")
@@ -8,7 +26,11 @@ def read_root() -> dict[str, str]:
     return {"message": "Hello World"}
 
 
-@app.get("/health")
-def health() -> dict[str, str]:
-    # 오토힐링(컨테이너 HEALTHCHECK, ALB/ECS 헬스체크)에서 사용하는 엔드포인트
-    return {"status": "ok"}
+app.include_router(health_router)
+app.include_router(auth_router)
+app.include_router(me_router)
+app.include_router(pets_router)
+app.include_router(chat_router)
+app.include_router(feed_router)
+app.include_router(health_records_router)
+app.include_router(stats_router)
