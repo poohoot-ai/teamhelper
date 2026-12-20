@@ -13,6 +13,7 @@ from datetime import datetime, timedelta
 from typing import Annotated, Any
 
 from fastapi import Header
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel
 from sqlalchemy import delete, func, select, update
 from sqlalchemy.dialects.postgresql import insert
@@ -38,6 +39,9 @@ class SavedResponse:
     status_code: int
     body: Any
     replayed: bool
+
+    def to_response(self) -> JSONResponse:
+        return JSONResponse(self.body, self.status_code)
 
 
 def hash_request(method: str, path: str, *parts: bytes) -> str:

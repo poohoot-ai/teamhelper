@@ -5,6 +5,7 @@ import uuid
 from collections.abc import Mapping, Sequence
 from datetime import date, timedelta
 from decimal import Decimal
+from typing import Literal
 
 from app.ai.interfaces import PHOTOS_PER_REVIEW, AiServices
 from app.ai.schemas import (
@@ -27,6 +28,7 @@ from app.ai.schemas import (
     RawDocumentImage,
     RecordContext,
     RecordExtraction,
+    TimeOfDay,
 )
 
 _ACTIVITIES: dict[str, tuple[ActivityType, str]] = {
@@ -34,44 +36,76 @@ _ACTIVITIES: dict[str, tuple[ActivityType, str]] = {
     "병원": ("vet", "병원 방문"),
     "미용": ("grooming", "미용"),
 }
-_SYMPTOMS = ("기침", "구토", "설사")
+_NOTES: dict[str, Literal["symptom", "medication"]] = {
+    "기침": "symptom",
+    "구토": "symptom",
+    "설사": "symptom",
+    "약 먹": "medication",
+    "투약": "medication",
+}
+_TIMES: dict[str, TimeOfDay] = {"아침": "morning", "오후": "afternoon", "저녁": "evening"}
 _FOODS = ("포도", "초콜릿", "양파")
-_WEIGHT = re.compile(r"(\d+(?:\.\d+)?)\s*(kg|킬로|g|그램)", re.IGNORECASE)
+_NUMBER = r"(\d+(?:\.\d+)?)"
+_WEIGHT = re.compile(_NUMBER + r"\s*(kg|킬로|키로|그램|g)", re.IGNORECASE)
+_BARE_NUMBER = re.compile(_NUMBER + r"(?![\d.]*\s*(?:분|시간|시|번|마리|살|개월|일|월|년|장))")
 
 
 def _first_activity(text: str) -> tuple[ActivityType, str] | None:
     return next((found for word, found in _ACTIVITIES.items() if word in text), None)
 
 
+def _weight(text: str, pet_name: str, day: date | None) -> ExtractedWeight | None:
+    if match := _WEIGHT.search(text):
+        unit = "g" if match[2].lower() in {"g", "그램"} else "kg"
+        return ExtractedWeight(value=Decimal(match[1]), unit=unit, measured_on=day)
+    # "초코 4.5", "몸무게 4.5"처럼 단위가 없으면 추측하지 않고 비워 둔다.
+    if ("몸무게" in text or text.startswith(pet_name)) and (match := _BARE_NUMBER.search(text)):
+        return ExtractedWeight(value=Decimal(match[1]), unit=None, measured_on=day)
+    return None
+
+
 class FakeRecordExtractor:
     def extract(self, text: str, context: RecordContext) -> RecordExtraction:
-        food = next((word for word in _FOODS if word in text), None)
-        if food and "?" in text:
-            return RecordExtraction(question=KnowledgeQuestion(category="food", subject=food))
+        day = None
+        if "어제" in text:
+            day = context.today - timedelta(days=1)
+        elif "내일" in text:
+            day = context.today + timedelta(days=1)
 
-        day = context.today - timedelta(days=1) if "어제" in text else None
-        weight = _WEIGHT.search(text)
-        return RecordExtraction(
+        food = next((word for word in _FOODS if word in text), None)
+        ate = food is not None and "먹었" in text
+        question = None
+        if food and (ate or "?" in text):
+            question = KnowledgeQuestion(category="food", subject=food, ate=ate)
+        if question and not ate:
+            return RecordExtraction(question=question)
+
+        time_of_day = next((value for word, value in _TIMES.items() if word in text), None)
+        note_type = next((kind for word, kind in _NOTES.items() if word in text), None)
+        result = RecordExtraction(
             activities=[
                 ExtractedActivity(
-                    activity_type=kind, title=title, description=text, occurred_on=day
+                    activity_type=kind, title=title, occurred_on=day, time_of_day=time_of_day
                 )
                 for word, (kind, title) in _ACTIVITIES.items()
                 if word in text
             ],
-            health_notes=[
-                ExtractedHealthNote(note_type="symptom", content=text, noted_on=day)
-                for word in _SYMPTOMS
-                if word in text
-            ][:1],
-            weight=ExtractedWeight(
-                value=Decimal(weight[1]),
-                unit="kg" if weight[2].lower() in {"kg", "킬로"} else "g",
-                measured_on=day,
-            )
-            if weight
-            else None,
+            health_notes=[ExtractedHealthNote(note_type=note_type, content=text, noted_on=day)]
+            if note_type
+            else [],
+            weight=_weight(text, context.pet_name, day),
+            question=question,
         )
+        if ate:
+            result.health_notes.append(
+                ExtractedHealthNote(note_type="other", content=text, noted_on=day)
+            )
+        has_record = bool(result.activities or result.health_notes or result.weight)
+        says_how_long = re.search(r"\d+\s*(분|시간)", text) is not None
+        result.answers_open_question = context.open_question is not None and (
+            says_how_long or not (has_record or "?" in text)
+        )
+        return result
 
 
 class FakePhotoReviewer:

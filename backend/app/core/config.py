@@ -1,24 +1,55 @@
 """환경변수 설정. 비밀값은 코드에 두지 않고 환경변수로만 받는다."""
 
+import secrets
 import tempfile
 from functools import lru_cache
 from pathlib import Path
+from typing import Literal, Self
 
-from pydantic import Field, SecretStr
+from pydantic import Field, SecretStr, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """환경변수 이름은 필드 이름의 대문자와 같다(DATABASE_URL, STORAGE_DIR, LOG_LEVEL)."""
+    """환경변수 이름은 필드 이름의 대문자와 같다(DATABASE_URL, AUTH_SECRET 등)."""
 
-    model_config = SettingsConfigDict(env_ignore_empty=True, extra="ignore")
+    # hide_input_in_errors: 설정 오류 문구에 비밀값이 찍히지 않게 한다.
+    model_config = SettingsConfigDict(
+        env_ignore_empty=True, extra="ignore", hide_input_in_errors=True
+    )
 
+    app_env: Literal["local", "production"] = "local"
+    log_level: str = "INFO"
     # 예: postgresql+psycopg://사용자:비밀번호@localhost:5432/crumbie
     database_url: SecretStr | None = None
     storage_dir: Path = Field(
         default_factory=lambda: Path(tempfile.gettempdir()) / "crumbie-storage"
     )
-    log_level: str = "INFO"
+
+    # 사용자가 접속하는 주소. 카카오·구글에 등록하는 redirect URI의 앞부분이다.
+    app_base_url: str = "http://localhost:3000"
+    # 로그인 토큰 서명 키. 없으면 서버를 켤 때마다 새로 만들어 기존 로그인이 풀린다.
+    auth_secret: SecretStr = Field(default_factory=lambda: SecretStr(secrets.token_urlsafe(48)))
+    kakao_client_id: str | None = None
+    kakao_client_secret: SecretStr | None = None
+    google_client_id: str | None = None
+    google_client_secret: SecretStr | None = None
+    # 카카오·구글 없이 로그인하는 개발용 API. 운영 환경에서는 켤 수 없다.
+    dev_login_enabled: bool = False
+
+    @model_validator(mode="after")
+    def _check_production(self) -> Self:
+        if self.app_env != "production":
+            return self
+        if self.dev_login_enabled:
+            raise ValueError("DEV_LOGIN_ENABLED must be off in production")
+        if "auth_secret" not in self.model_fields_set:
+            raise ValueError("AUTH_SECRET is required in production")
+        if len(self.auth_secret.get_secret_value()) < 32:
+            raise ValueError("AUTH_SECRET must be at least 32 characters")
+        if not self.app_base_url.startswith("https://"):
+            raise ValueError("APP_BASE_URL must start with https:// in production")
+        return self
 
 
 @lru_cache

@@ -5,10 +5,13 @@ from typing import Annotated
 
 from fastapi import APIRouter, File, Form, UploadFile
 
+from app.core.db import SessionDep
 from app.core.errors import ApiError, error_responses
 from app.core.idempotency import IdempotencyKeyHeader
 from app.core.schemas import CursorDep, DateRangeDep, Page
+from app.core.security import OwnedPet
 from app.core.stub import example, stub_summary
+from app.health import service
 from app.health.examples import (
     HEALTH_NOTES,
     MEDICAL_DOCUMENT,
@@ -31,21 +34,21 @@ router = APIRouter(prefix="/api/v1/pets/{pet_id}", tags=["health-records"])
 @router.get(
     "/weights",
     response_model=Page[Weight],
-    summary=stub_summary("API-043", "몸무게 조회"),
+    summary="몸무게 조회 (API-043)",
     responses={200: example(WEIGHTS), **error_responses(access="OWNER")},
 )
-def list_weights(pet_id: uuid.UUID, period: DateRangeDep) -> Page[Weight]:
-    return Page[Weight].model_validate(WEIGHTS)
+def list_weights(pet: OwnedPet, period: DateRangeDep, session: SessionDep) -> Page[Weight]:
+    return service.list_weights(session, pet, period)
 
 
 @router.get(
     "/health-notes",
     response_model=Page[HealthNote],
-    summary=stub_summary("API-046", "건강 메모 조회"),
+    summary="건강 메모 조회 (API-046)",
     responses={200: example(HEALTH_NOTES), **error_responses(access="OWNER")},
 )
-def list_health_notes(pet_id: uuid.UUID, page: CursorDep) -> Page[HealthNote]:
-    return Page[HealthNote].model_validate(HEALTH_NOTES)
+def list_health_notes(pet: OwnedPet, page: CursorDep, session: SessionDep) -> Page[HealthNote]:
+    return service.list_notes(session, pet, page)
 
 
 @router.get(

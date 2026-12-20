@@ -60,3 +60,9 @@ def test_document_is_masked_checked_then_extracted():
 def test_search_without_evidence_is_empty():
     query = KnowledgeQuery(category="disease", species="dog", subject="감기")
     assert ai.knowledge_searcher.search(query) == []
+
+
+def test_number_without_unit_is_not_guessed():
+    weight = ai.record_extractor.extract("초코 4.5", CONTEXT).weight
+    assert weight is not None and weight.unit is None
+    assert ai.record_extractor.extract("초코 30분 산책했어", CONTEXT).weight is None

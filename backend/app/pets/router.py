@@ -1,11 +1,15 @@
 """반려동물 API (API-016, 017)."""
 
-from fastapi import APIRouter
+from fastapi import APIRouter, Request
+from fastapi.responses import JSONResponse
 
+from app.core.db import SessionDep
 from app.core.errors import error_responses
-from app.core.idempotency import IdempotencyKeyHeader
+from app.core.idempotency import IdempotencyKeyHeader, hash_request, run_once
 from app.core.schemas import Page
-from app.core.stub import example, stub_summary
+from app.core.security import CurrentUser
+from app.core.stub import example
+from app.pets import service
 from app.pets.examples import PET, PETS
 from app.pets.schemas import Pet, PetCreate
 
@@ -15,18 +19,18 @@ router = APIRouter(prefix="/api/v1/pets", tags=["pets"])
 @router.get(
     "",
     response_model=Page[Pet],
-    summary=stub_summary("API-016", "반려동물 조회"),
+    summary="반려동물 조회 (API-016)",
     responses={200: example(PETS), **error_responses(access="USER")},
 )
-def list_pets() -> Page[Pet]:
-    return Page[Pet].model_validate(PETS)
+def list_pets(user: CurrentUser, session: SessionDep) -> Page[Pet]:
+    return Page[Pet](items=service.list_pets(session, user), next_cursor=None)
 
 
 @router.post(
     "",
     status_code=201,
     response_model=Pet,
-    summary=stub_summary("API-017", "반려동물 등록"),
+    summary="반려동물 등록 (API-017)",
     responses={
         201: example(PET),
         **error_responses(
@@ -38,5 +42,18 @@ def list_pets() -> Page[Pet]:
         ),
     },
 )
-def create_pet(body: PetCreate, idempotency_key: IdempotencyKeyHeader) -> Pet:
-    return Pet.model_validate(PET)
+def create_pet(
+    body: PetCreate,
+    idempotency_key: IdempotencyKeyHeader,
+    request: Request,
+    user: CurrentUser,
+    session: SessionDep,
+) -> JSONResponse:
+    request_hash = hash_request("POST", request.url.path, body.model_dump_json().encode())
+    return run_once(
+        session,
+        user.id,
+        idempotency_key,
+        request_hash,
+        lambda tx: (201, service.create_pet(tx, user, body)),
+    ).to_response()

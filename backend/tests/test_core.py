@@ -5,15 +5,24 @@ import logging
 import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
+from pydantic import ValidationError
 
 from app.ai.errors import AiTimeoutError, AiUnavailableError
+from app.core.config import Settings
 from app.core.errors import ApiError, register_error_handlers
 from app.core.ids import uuid7
 from app.core.request_log import RequestLogMiddleware
 from app.main import app
 
 client = TestClient(app)
-CONVERSATION = "/api/v1/conversations/0193a1b2-0031-7000-8000-000000000031/messages"
+PET = "/api/v1/pets/0193a1b2-0001-7000-8000-000000000001"
+VISITS = f"{PET}/medical-visits"
+VISIT = {
+    "visited_on": "2026-11-15",
+    "visit_type": "test",
+    "summary": "기침 검사",
+    "document_type": "other",
+}
 
 
 def _failing_client(error: Exception) -> TestClient:
@@ -30,30 +39,31 @@ def _failing_client(error: Exception) -> TestClient:
 
 def test_validation_error_is_400_in_common_format():
     response = client.post(
-        "/api/v1/pets",
+        VISITS,
         headers={"Idempotency-Key": str(uuid7())},
-        json={"name": " ", "species": "bird", "age_unit": "year"},
+        json={"visited_on": "2026-11-15", "summary": " ", "visit_type": "bird"},
     )
     assert response.status_code == 400
     error = response.json()["error"]
     assert error["code"] == "validation_error"
-    assert {detail["field"] for detail in error["details"]} == {"name", "species", "age_value"}
+    assert {detail["field"] for detail in error["details"]} == {
+        "summary",
+        "visit_type",
+        "document_type",
+    }
     assert error["request_id"] == response.headers["X-Request-ID"]
     assert "bird" not in response.text
 
 
 def test_idempotency_key_is_required():
-    response = client.post(
-        "/api/v1/pets",
-        json={"name": "초코", "species": "dog", "age_value": 3, "age_unit": "year"},
-    )
+    response = client.post(VISITS, json=VISIT)
     assert response.status_code == 400
     assert response.json()["error"]["details"][0]["field"] == "Idempotency-Key"
 
 
 def test_broken_json_is_400():
     response = client.post(
-        CONVERSATION,
+        VISITS,
         headers={"Idempotency-Key": str(uuid7()), "Content-Type": "application/json"},
         content="{",
     )
@@ -102,11 +112,7 @@ def test_log_has_no_query_or_body(caplog: pytest.LogCaptureFixture):
             "/api/v1/auth/oauth/kakao/callback?code=secret-code&state=secret-state",
             follow_redirects=False,
         )
-        client.post(
-            CONVERSATION,
-            headers={"Idempotency-Key": str(uuid7())},
-            json={"content": "기침을 했어", "input_source": "text"},
-        )
+        client.post(VISITS, headers={"Idempotency-Key": str(uuid7())}, json=VISIT)
     assert "/api/v1/auth/oauth/kakao/callback" in caplog.text
     assert "secret" not in caplog.text
     assert "기침" not in caplog.text
@@ -117,3 +123,22 @@ def test_uuid7_is_ordered():
     assert {item.version for item in ids} == {7}
     assert {item.variant for item in ids} == {"specified in RFC 4122"}
     assert [item.int >> 80 for item in ids] == sorted(item.int >> 80 for item in ids)
+
+
+def test_production_refuses_unsafe_settings():
+    safe = {
+        "app_env": "production",
+        "auth_secret": "s" * 32,
+        "app_base_url": "https://crumbie.example",
+    }
+    assert Settings(**safe).dev_login_enabled is False
+    for unsafe in (
+        {"dev_login_enabled": True},
+        {"auth_secret": "short-secret"},
+        {"app_base_url": "http://crumbie.example"},
+    ):
+        with pytest.raises(ValidationError) as error:
+            Settings(**safe | unsafe)
+        assert "short-secret" not in str(error.value)
+    with pytest.raises(ValidationError):
+        Settings(app_env="production", app_base_url="https://crumbie.example")
