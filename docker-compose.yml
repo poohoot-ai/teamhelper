@@ -22,6 +22,15 @@ services:
     image: teamhelper-backend:local
     environment:
       DATABASE_URL: postgresql+psycopg://crumbie:${POSTGRES_PASSWORD:-crumbie-local}@db:5432/crumbie
+      APP_ENV: ${APP_ENV:-local}
+      APP_BASE_URL: ${APP_BASE_URL:-http://localhost:3000}
+      AUTH_SECRET: ${AUTH_SECRET:-}
+      KAKAO_CLIENT_ID: ${KAKAO_CLIENT_ID:-}
+      KAKAO_CLIENT_SECRET: ${KAKAO_CLIENT_SECRET:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      # 카카오·구글 없이 로그인하는 개발용 API. 쓸 때만 true로 켠다.
+      DEV_LOGIN_ENABLED: ${DEV_LOGIN_ENABLED:-false}
     ports:
       - "8000:8000"
     # 테이블 만들기: docker compose exec backend alembic upgrade head

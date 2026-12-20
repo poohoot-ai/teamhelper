@@ -5,21 +5,16 @@ from typing import Any
 import pytest
 from fastapi.testclient import TestClient
 
-from app.auth.examples import ME
-from app.chat import examples as chat
 from app.core.clock import today_kst
 from app.core.ids import uuid7
 from app.feed import examples as feed
 from app.health import examples as health
 from app.main import app
-from app.pets import examples as pets
-from app.stats.examples import STATS
 
 client = TestClient(app, follow_redirects=False)
 
 ID = "0193a1b2-0001-7000-8000-000000000001"
 PET = f"/api/v1/pets/{ID}"
-TALK = f"/api/v1/conversations/{ID}/messages"
 UPLOAD = f"{PET}/photo-uploads/{ID}"
 DOCUMENT = f"{PET}/medical-documents/{ID}"
 IMAGE = ("a.jpg", b"image", "image/jpeg")
@@ -27,14 +22,6 @@ MANUAL_VISIT = health.MEDICAL_VISIT | {"entry_method": "manual"}
 
 # (API ID, 메서드, 경로, 요청, 상태 코드, 응답)
 CASES: list[tuple[str, str, str, dict[str, Any], int, Any]] = [
-    ("003", "POST", "/api/v1/auth/refresh", {}, 204, None),
-    ("004", "POST", "/api/v1/auth/logout", {}, 204, None),
-    ("007", "GET", "/api/v1/me", {}, 200, ME),
-    ("016", "GET", "/api/v1/pets", {}, 200, pets.PETS),
-    ("017", "POST", "/api/v1/pets", {"json": pets.PET_CREATE}, 201, pets.PET),
-    ("020", "POST", "/api/v1/conversations", {}, 201, chat.CONVERSATION),
-    ("024", "GET", TALK, {}, 200, chat.MESSAGES),
-    ("025", "POST", TALK, {"json": chat.MESSAGE_CREATE}, 200, chat.CHAT_REPLY),
     (
         "032",
         "POST",
@@ -57,8 +44,6 @@ CASES: list[tuple[str, str, str, dict[str, Any], int, Any]] = [
         feed.FEED_POST,
     ),
     ("087", "DELETE", f"{PET}/feed-posts/{ID}", {}, 204, None),
-    ("043", "GET", f"{PET}/weights", {}, 200, health.WEIGHTS),
-    ("046", "GET", f"{PET}/health-notes", {}, 200, health.HEALTH_NOTES),
     ("049", "GET", f"{PET}/medical-visits", {}, 200, health.MEDICAL_VISITS),
     (
         "095",
@@ -87,7 +72,6 @@ CASES: list[tuple[str, str, str, dict[str, Any], int, Any]] = [
         health.MEDICAL_VISIT,
     ),
     ("056", "DELETE", DOCUMENT, {}, 204, None),
-    ("075", "GET", f"{PET}/stats?period=week", {}, 200, STATS),
 ]
 
 
@@ -108,16 +92,6 @@ def test_stub_returns_design_example(
     assert (response.json() if response.content else None) == body
 
 
-def test_social_login_stub_redirects():
-    start = client.get("/api/v1/auth/oauth/kakao/start")
-    assert start.status_code == 302
-    finish = client.get(start.headers["location"])
-    assert (finish.status_code, finish.headers["location"]) == (302, "/login?result=logged_in")
-    cancelled = client.get("/api/v1/auth/oauth/google/callback?state=x&error=access_denied")
-    assert cancelled.headers["location"] == "/login?result=cancelled"
-    assert client.get("/api/v1/auth/oauth/naver/start").status_code == 400
-
-
 def test_photo_image_is_private_jpeg():
     response = client.get(f"{PET}/photos/{ID}/image?size=thumbnail")
     assert response.status_code == 200
@@ -133,8 +107,6 @@ VISIT = health.MEDICAL_APPROVAL
 @pytest.mark.parametrize(
     ("method", "path", "request_", "field"),
     [
-        ("POST", TALK, {"json": {"content": " ", "input_source": "text"}}, "content"),
-        ("POST", TALK, {"json": {"content": "가" * 2001, "input_source": "text"}}, "content"),
         ("POST", f"{PET}/photo-uploads", {"files": [("files", IMAGE)] * 11}, "files"),
         ("POST", f"{PET}/photo-uploads", {}, "files"),
         ("POST", f"{UPLOAD}/confirmation", {"json": {"groups": [GROUP, GROUP]}}, "groups"),
@@ -149,7 +121,6 @@ VISIT = health.MEDICAL_APPROVAL
         ("POST", f"{DOCUMENT}/approval", {"json": VISIT | {"weight_kg": 151}}, "weight_kg"),
         ("GET", f"{PET}/feed?date_from=2026-12-02&date_to=2026-12-01", {}, "date_to"),
         ("GET", f"{PET}/feed?limit=101", {}, "limit"),
-        ("GET", f"{PET}/stats", {}, "period"),
         ("GET", "/api/v1/pets/not-a-uuid/feed", {}, "pet_id"),
     ],
 )
@@ -183,10 +154,13 @@ def test_openapi_matches_contract():
         if path.startswith("/api/v1")
         for operation in methods.values()
     ]
-    expected = {case[0] for case in CASES} | {"005", "006", "035"}
+    stubs = {case[0] for case in CASES} | {"035"}
+    done = {"003", "004", "005", "006", "007", "016", "017", "020", "024", "025"}
+    expected = stubs | done | {"043", "046", "075"}
     assert len(operations) == len(expected)
     for api_id in expected:
         assert any(f"(API-{api_id})" in operation["summary"] for operation in operations)
     for operation in operations:
-        assert operation["summary"].startswith("[stub]")
+        is_stub = any(f"(API-{api_id})" in operation["summary"] for api_id in stubs)
+        assert operation["summary"].startswith("[stub]") == is_stub
         assert "422" not in operation["responses"]
