@@ -94,8 +94,9 @@ def _to_schemas(session: Session, rows: Sequence[Message]) -> list[schemas.Messa
     photo_ids: dict[uuid.UUID, list[uuid.UUID]] = {}
     for message_id, photo_id in session.execute(
         select(MessageAttachment.message_id, MessageAttachment.photo_id)
-        .where(MessageAttachment.message_id.in_(ids), MessageAttachment.photo_id.is_not(None))
-        .order_by(MessageAttachment.id)
+        .join(Photo, Photo.id == MessageAttachment.photo_id)
+        .where(MessageAttachment.message_id.in_(ids))
+        .order_by(Photo.batch_position)
     ):
         photo_ids.setdefault(message_id, []).append(photo_id)
     uploads = {

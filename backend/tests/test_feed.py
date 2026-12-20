@@ -618,3 +618,10 @@ def test_storage_key_cannot_leave_the_folder(storage: LocalStorage):
     for key in ("../secret", "/etc/passwd", "a/../../b", ""):
         with pytest.raises(ValueError):
             storage.read(key)
+
+
+def test_message_shows_photos_in_the_order_they_were_sent(member: Member):
+    upload_id, talk = _send(member, [PARK] * 10, "산책했어")
+    sent = [photo["id"] for photo in _read(member, upload_id)["photos"]]
+    message = member.get(f"/conversations/{talk}/messages").json()["items"][1]
+    assert message["photo_ids"] == sent
