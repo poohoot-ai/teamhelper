@@ -23,6 +23,7 @@ Claude Code는 `CLAUDE.md`의 `@AGENTS.md` 한 줄로 이 파일을 읽습니다
 ## Git 규칙
 
 - `main`, `dev`에 직접 커밋·푸시하지 않는다. 모든 변경은 PR로 `dev`에 머지한다. `main`은 릴리스용이다.
+- `dev`에는 백엔드와 연동된 코드를 반영한다. 백엔드 연동 전 프론트엔드 목업은 `mockup` 브랜치에 있다.
 - 이슈 1개 = 브랜치 1개 = PR 1개. 한 PR에 여러 기능을 섞지 않는다.
 - 브랜치 이름: `feature/<영역>-<이슈번호>-<기능>`, `fix/<영역>-<이슈번호>-<내용>`, `docs/<내용>` (영역: `be`, `fe`, `infra`)
   - 예: `feature/be-23-diary-api`, `fix/fe-31-photos-filter`
