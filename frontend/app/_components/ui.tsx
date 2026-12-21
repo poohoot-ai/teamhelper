@@ -1,21 +1,8 @@
 "use client";
 
-import { categories, speciesEmoji, type Category, type Pet, type Photo } from "../_mock/data";
+import { categories, speciesEmoji, type Category, type Photo } from "../_mock/data";
 import { Icon } from "./Icon";
 import { usePet } from "./MockState";
-
-export function PetAvatar({ pet, size = 40 }: { pet: Pet; size?: number }) {
-  return (
-    <span
-      className="pet-avatar"
-      style={{ width: size, height: size, fontSize: size * 0.5, ["--ring" as string]: "var(--pet-1)" }}
-      aria-label={pet.name}
-      role="img"
-    >
-      {speciesEmoji[pet.species]}
-    </span>
-  );
-}
 
 export function PhotoThumb({ photo, ratio = "1 / 1" }: { photo: Photo; ratio?: string }) {
   const pet = usePet();

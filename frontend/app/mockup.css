@@ -613,20 +613,6 @@ ul {
   box-shadow: var(--shadow-sm);
 }
 
-/* ---------- Pet ---------- */
-.pet-avatar {
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  border-radius: var(--radius-full);
-  background: var(--color-surface-muted);
-  box-shadow: 0 0 0 2px var(--color-surface), 0 0 0 4px var(--ring);
-  line-height: 1;
-}
-.pet-avatar.is-memorial {
-  filter: saturate(0.6) sepia(0.15);
-  box-shadow: 0 0 0 2px var(--color-surface), 0 0 0 4px var(--color-memorial);
-}
 /* ---------- Photos ---------- */
 .photo-thumb {
   container-type: inline-size;

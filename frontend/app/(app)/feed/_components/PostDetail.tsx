@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
 import { useMockState, usePet } from "../../../_components/MockState";
-import { CatChip, P1Badge, PetAvatar, Tag } from "../../../_components/ui";
+import { CatChip, P1Badge, Tag } from "../../../_components/ui";
 import { calendarHref, fmtDate, shortDate, type Post } from "../../../_mock/data";
 import styles from "../feed.module.css";
 import { PhotoCarousel } from "./PhotoCarousel";
@@ -80,7 +80,6 @@ export function PostDetail({ post, view, setView, onClose }: { post: Post; view:
       )}
       <div className={styles.panel}>
         <div className={styles.panelHead}>
-          <PetAvatar pet={pet} size={36} />
           <div className={styles.panelTitle}>
             <h2>{view === "edit" || view === "date" ? "게시물 수정" : pet.name}</h2>
             <p className="muted small num">{fmtDate(post.date, true)}</p>

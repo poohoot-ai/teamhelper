@@ -52,7 +52,7 @@ themes/crumbie-pet-theme/   # 디자인 테마 (공용)
 
 - 화면은 자기 담당 `app/(app)/<feature>/` 폴더 안에서만 만든다.
 - 그 화면에서만 쓰는 컴포넌트는 `app/(app)/<feature>/_components/`에 둔다. 공용 `app/_components/`에 넣지 않는다.
-- `app/_components/`의 기존 컴포넌트(`PageHeader`, `Polaroid`, `PetAvatar`, `EmptyState` 등)를 먼저 찾아서 재사용한다. 비슷한 컴포넌트를 새로 만들지 않는다.
+- `app/_components/`의 기존 컴포넌트(`PageHeader`, `Polaroid`, `EmptyState` 등)를 먼저 찾아서 재사용한다. 비슷한 컴포넌트를 새로 만들지 않는다.
 - 공용 컴포넌트에 기능을 추가해야 하면 기존 props를 깨지 않는 방향으로, 별도 PR로 올린다.
 
 ## 디자인
