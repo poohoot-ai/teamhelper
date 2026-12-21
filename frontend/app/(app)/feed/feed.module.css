@@ -1,39 +1,232 @@
-.feed {
+/* ---------- 그리드: 인스타그램 PC 화면처럼 세로 사진을 촘촘하게 ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+.tile {
+  position: relative;
+  display: grid;
+  aspect-ratio: 3 / 4;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: left;
+  cursor: pointer;
+}
+.tile:focus-visible {
+  z-index: 1;
+}
+.tile :global(.photo-thumb) {
+  height: 100%;
+  border-radius: 0;
+}
+.note {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+  align-self: center;
+  margin: var(--space-5);
+  overflow: hidden;
+  font: var(--text-hand);
+  overflow-wrap: anywhere;
+}
+.tile:has(.note) {
+  border: 1px solid var(--color-border);
+}
+.many {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+}
+/* 마우스를 올리거나 키보드로 고르면 날짜와 글을 보여준다 */
+.caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: grid;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  opacity: 0;
+  transition: opacity var(--motion-fast) var(--ease-out);
+}
+.tile:hover .caption,
+.tile:focus-visible .caption {
+  opacity: 1;
+}
+
+/* ---------- 상세 창: 왼쪽 사진, 오른쪽 기록 ---------- */
+/* 공용 Modal을 고치지 않고 이 화면에서만 넓힌다. transform이 있으면 .step의 고정 위치가 틀어져 등장 애니메이션을 끈다 */
+:global(.modal):has(.viewer) {
+  width: min(1180px, 100% - 2 * var(--space-12));
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  animation: none;
+}
+.viewer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
+  height: min(760px, 88dvh);
+}
+.stage {
+  position: relative;
+  display: grid;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--color-surface-muted);
+}
+.stage :global(.photo-thumb) {
+  height: 100%;
+  border-radius: 0;
+}
+.stageNote {
+  align-self: center;
+  max-height: 100%;
+  padding: var(--space-10);
+  overflow-y: auto;
+  font: var(--text-hand);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.panel {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  min-height: 0;
+  border-left: 1px solid var(--color-border);
+}
+.panelHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+.panelTitle {
+  flex: 1;
+  min-width: 0;
+}
+.panelBody {
   display: grid;
   gap: var(--space-4);
-}
-.post {
-  display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
-  gap: var(--space-5);
-  align-items: start;
-}
-.textOnly {
-  grid-template-columns: minmax(0, 1fr);
-}
-.body {
-  display: grid;
-  gap: var(--space-3);
   align-content: start;
+  padding: var(--space-5);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.panelFoot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid var(--color-border);
 }
 .text {
   font: var(--text-hand);
   overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }
-.carousel {
-  position: relative;
+
+/* ---------- 넘기기 버튼·순서 표시 ---------- */
+.round {
   display: grid;
-  gap: var(--space-2);
-  border-radius: var(--radius-sm);
+  place-items: center;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
 }
-.controls {
+.round:hover {
+  background: var(--color-surface-muted);
+}
+.round[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.prev,
+.next {
+  position: absolute;
+  top: calc(50% - var(--tap-min) / 2);
+}
+.prev {
+  left: var(--space-3);
+}
+.next {
+  right: var(--space-3);
+}
+.step {
+  position: fixed;
+  top: calc(50% - var(--tap-min) / 2);
+}
+.stepLeft {
+  left: var(--space-2);
+}
+.stepRight {
+  right: var(--space-2);
+}
+.count {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+}
+.dots {
+  position: absolute;
+  bottom: var(--space-3);
+  left: 50%;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-3);
+  gap: 6px;
+  padding: 6px var(--space-2);
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  transform: translateX(-50%);
+}
+.dot,
+.dotOn {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--color-border);
+}
+.dotOn {
+  background: var(--color-primary);
+}
+
+@media (max-width: 1023px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 @media (max-width: 767px) {
-  .post {
+  :global(.modal):has(.viewer) {
+    width: 100%;
+    max-height: 90dvh;
+    overflow-y: auto;
+  }
+  .viewer {
     grid-template-columns: minmax(0, 1fr);
+    height: auto;
+  }
+  .stage {
+    aspect-ratio: 1;
+  }
+  .panel {
+    border-left: 0;
+  }
+  .step {
+    display: none;
   }
 }

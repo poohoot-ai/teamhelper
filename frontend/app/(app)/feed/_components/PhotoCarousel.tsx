@@ -1,61 +1,57 @@
 "use client";
 
+import { useEffect } from "react";
 import { Icon } from "../../../_components/Icon";
-import { Polaroid, Tape } from "../../../_components/ui";
+import { PhotoThumb } from "../../../_components/ui";
 import type { Photo } from "../../../_mock/data";
 import styles from "../feed.module.css";
 
 /**
- * 한 게시물의 사진을 좌우로 넘겨 본다 (FR-037). 사진이 한 장이면 이동 버튼을 보여주지 않는다.
+ * 상세 창 왼쪽의 사진 영역. 한 게시물의 사진을 버튼과 좌우 방향키로 넘겨 본다 (FR-037).
  * 지금 몇 번째인지는 부모가 정해, 상세 화면이 보고 있는 사진을 다룰 수 있게 한다.
+ * locked: 수정·삭제 중에는 대상 사진이 바뀌지 않도록 넘기기를 막는다.
  */
-export function PhotoCarousel({
-  photos,
-  index,
-  onIndex,
-  ratio = "4 / 3",
-  tapeIndex,
-}: {
-  photos: Photo[];
-  index: number;
-  onIndex: (next: number) => void;
-  ratio?: string;
-  tapeIndex?: number;
-}) {
-  const many = photos.length > 1;
-  const move = (by: number) => {
-    const next = index + by;
-    if (next >= 0 && next < photos.length) onIndex(next);
-  };
+export function PhotoCarousel({ photos, index, onIndex, locked }: { photos: Photo[]; index: number; onIndex: (next: number) => void; locked: boolean }) {
+  const last = photos.length - 1;
+  const canMove = last > 0 && !locked;
+
+  useEffect(() => {
+    if (!canMove) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === "ArrowLeft" && index > 0) onIndex(index - 1);
+      else if (e.key === "ArrowRight" && index < last) onIndex(index + 1);
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [canMove, index, last, onIndex]);
+
   return (
-    <div
-      className={styles.carousel}
-      role="group"
-      aria-roledescription="사진 넘겨 보기"
-      aria-label={`사진 ${photos.length}장`}
-      tabIndex={many ? 0 : undefined}
-      onKeyDown={(e) => {
-        if (!many || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
-        e.preventDefault();
-        move(e.key === "ArrowLeft" ? -1 : 1);
-      }}
-    >
-      <div className="has-tape">
-        {tapeIndex !== undefined && <Tape index={tapeIndex} />}
-        <Polaroid photo={photos[index]} ratio={ratio} />
-      </div>
-      {many && (
-        <div className={styles.controls}>
-          <button className="icon-btn" type="button" aria-label="이전 사진" disabled={index === 0} onClick={() => move(-1)}>
+    <div className={styles.stage} role="group" aria-roledescription="사진 넘겨 보기" aria-label={`사진 ${photos.length}장`}>
+      <PhotoThumb photo={photos[index]} ratio="auto" />
+      {last > 0 && (
+        <span className={`${styles.count} small num`} aria-live="polite">
+          {index + 1} / {photos.length}
+        </span>
+      )}
+      {canMove && (
+        <>
+          <button className={`${styles.round} ${styles.prev}`} type="button" aria-label="이전 사진" aria-disabled={index === 0} onClick={() => index > 0 && onIndex(index - 1)}>
             <Icon name="left" />
           </button>
-          <span className="small num" aria-live="polite">
-            {index + 1} / {photos.length}
-          </span>
-          <button className="icon-btn" type="button" aria-label="다음 사진" disabled={index === photos.length - 1} onClick={() => move(1)}>
+          <button className={`${styles.round} ${styles.next}`} type="button" aria-label="다음 사진" aria-disabled={index === last} onClick={() => index < last && onIndex(index + 1)}>
             <Icon name="right" />
           </button>
-        </div>
+        </>
+      )}
+      {last > 0 && (
+        <span className={styles.dots} aria-hidden="true">
+          {photos.map((p, i) => (
+            <span key={p.id} className={i === index ? styles.dotOn : styles.dot} />
+          ))}
+        </span>
       )}
     </div>
   );

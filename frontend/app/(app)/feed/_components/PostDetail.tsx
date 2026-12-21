@@ -3,18 +3,18 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
-import { useMockState } from "../../../_components/MockState";
-import { CatChip, Modal, P1Badge, Tag } from "../../../_components/ui";
+import { useMockState, usePet } from "../../../_components/MockState";
+import { CatChip, P1Badge, PetAvatar, Tag } from "../../../_components/ui";
 import { calendarHref, fmtDate, shortDate, type Post } from "../../../_mock/data";
 import styles from "../feed.module.css";
 import { PhotoCarousel } from "./PhotoCarousel";
 
-type View = "detail" | "edit" | "date" | "link" | "photo" | "delete";
+export type View = "detail" | "edit" | "date" | "link" | "photo" | "delete";
 
-/** 게시물 상세: 조회, 글·태그·날짜 수정, 활동 연결(P1), 사진·게시물 삭제 (FR-029, FR-031~FR-034, FR-039, FR-040) */
-export function PostDetail({ post, onClose }: { post: Post; onClose: () => void }) {
+/** 게시물 상세: 왼쪽에 사진, 오른쪽에 글과 기록 정보. 조회, 글·태그·날짜 수정, 활동 연결(P1), 사진·게시물 삭제 (FR-029, FR-031~FR-034, FR-039, FR-040) */
+export function PostDetail({ post, view, setView, onClose }: { post: Post; view: View; setView: (next: View) => void; onClose: () => void }) {
+  const pet = usePet();
   const { posts, setPosts, activities, setActivities } = useMockState();
-  const [view, setView] = useState<View>("detail");
   const [index, setIndex] = useState(0);
   const [text, setText] = useState(post.text);
   const [tags, setTags] = useState(post.tags.join(", "));
@@ -70,17 +70,27 @@ export function PostDetail({ post, onClose }: { post: Post; onClose: () => void 
   const canSave = text.trim() !== "" || post.photos.length > 0;
 
   return (
-    <Modal label="게시물 상세" wide onClose={onClose}>
-      <div className={photo ? "grid-2" : "stack"} style={{ alignItems: "start" }}>
-        {photo && <PhotoCarousel photos={post.photos} index={at} onIndex={setIndex} ratio="1 / 1" />}
-        <div className="stack">
-          <div className="row between">
-            <h2>{view === "edit" || view === "date" ? "게시물 수정" : "게시물 상세"}</h2>
-            <button className="icon-btn" type="button" aria-label="닫기" onClick={onClose}>
-              <Icon name="x" />
-            </button>
+    <>
+      {photo ? (
+        <PhotoCarousel photos={post.photos} index={at} onIndex={setIndex} locked={view !== "detail"} />
+      ) : (
+        <div className={styles.stage}>
+          <p className={styles.stageNote}>{post.text}</p>
+        </div>
+      )}
+      <div className={styles.panel}>
+        <div className={styles.panelHead}>
+          <PetAvatar pet={pet} size={36} />
+          <div className={styles.panelTitle}>
+            <h2>{view === "edit" || view === "date" ? "게시물 수정" : pet.name}</h2>
+            <p className="muted small num">{fmtDate(post.date, true)}</p>
           </div>
+          <button className="icon-btn" type="button" aria-label="닫기" onClick={onClose}>
+            <Icon name="x" />
+          </button>
+        </div>
 
+        <div className={styles.panelBody}>
           {message && view === "detail" && (
             <div className="notice" role="status">
               <Icon name="check" />
@@ -191,7 +201,8 @@ export function PostDetail({ post, onClose }: { post: Post; onClose: () => void 
 
           {(view === "detail" || view === "photo" || view === "delete") && (
             <>
-              {post.text ? <p className={styles.text}>{post.text}</p> : <p className="muted small">설명 없이 올린 사진이에요. 장소나 한 일을 적어두면 나중에 찾기 쉬워요.</p>}
+              {/* 글만 있는 게시물은 왼쪽 종이에 이미 글이 보인다 */}
+              {photo && (post.text ? <p className={styles.text}>{post.text}</p> : <p className="muted small">설명 없이 올린 사진이에요. 장소나 한 일을 적어두면 나중에 찾기 쉬워요.</p>)}
               {post.tags.length > 0 && (
                 <div className="row">
                   {post.tags.map((t) => (
@@ -309,31 +320,31 @@ export function PostDetail({ post, onClose }: { post: Post; onClose: () => void 
               </div>
             </div>
           )}
-
-          {view === "detail" && (
-            <div className="row">
-              <button className="btn btn-secondary" type="button" onClick={openEdit}>
-                <Icon name="pencil" size={18} /> 수정하기
-              </button>
-              {photo && !onlyPhoto && (
-                <button className="btn btn-outline" type="button" onClick={() => setView("photo")}>
-                  이 사진 삭제
-                </button>
-              )}
-              <button
-                className="btn btn-danger"
-                type="button"
-                onClick={() => {
-                  setRemoveActivity(false);
-                  setView("delete");
-                }}
-              >
-                <Icon name="trash" size={18} /> 게시물 삭제
-              </button>
-            </div>
-          )}
         </div>
+
+        {view === "detail" && (
+          <div className={styles.panelFoot}>
+            <button className="btn btn-secondary btn-sm" type="button" onClick={openEdit}>
+              <Icon name="pencil" size={16} /> 수정하기
+            </button>
+            {photo && !onlyPhoto && (
+              <button className="btn btn-outline btn-sm" type="button" onClick={() => setView("photo")}>
+                이 사진 삭제
+              </button>
+            )}
+            <button
+              className="btn btn-danger btn-sm"
+              type="button"
+              onClick={() => {
+                setRemoveActivity(false);
+                setView("delete");
+              }}
+            >
+              <Icon name="trash" size={16} /> 게시물 삭제
+            </button>
+          </div>
+        )}
       </div>
-    </Modal>
+    </>
   );
 }
