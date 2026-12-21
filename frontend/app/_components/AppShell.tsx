@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { SessionProvider, useSession } from "../_lib/session";
 import { Icon } from "./Icon";
 import { useMockState } from "./MockState";
 import { EmptyState, Mascot } from "./ui";
@@ -33,7 +34,16 @@ function isActive(path: string, href: string) {
 }
 
 export function AppShell({ children }: { children: React.ReactNode }) {
+  return (
+    <SessionProvider>
+      <Shell>{children}</Shell>
+    </SessionProvider>
+  );
+}
+
+function Shell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
+  const { logout, logoutFailed } = useSession();
   const { pet, notifications } = useMockState();
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
@@ -78,10 +88,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <Icon name="sparkle" />
           <span className="nav-label">라이트/다크 전환</span>
         </button>
-        <Link href="/login" className="nav-item">
+        <button className="nav-item" onClick={logout} type="button">
           <Icon name="logout" />
           <span className="nav-label">로그아웃</span>
-        </Link>
+        </button>
       </div>
     </nav>
   );
@@ -139,6 +149,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
         </header>
         <main className="content">
+          {logoutFailed && (
+            <div className="notice is-warm" role="alert" style={{ marginBottom: "var(--space-4)" }}>
+              <Icon name="info" />
+              <span>로그아웃하지 못했어요. 아직 로그인된 상태예요. 잠시 뒤 다시 시도해 주세요.</span>
+            </div>
+          )}
           {!needsPet || pet ? (
             children
           ) : (
