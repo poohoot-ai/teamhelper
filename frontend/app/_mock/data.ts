@@ -206,17 +206,8 @@ export const mixedPhotos: Photo[] = shots("mix", "2026-12-10", [
 /* ---------- 일회성 앨범 (P1 잠정, FR-058~FR-063) ---------- */
 
 export type AlbumPage = { id: string; date: string; photos: Photo[]; text: string };
-export type Album = {
-  id: string;
-  title: string;
-  from: string;
-  to: string;
-  topic: string | null;
-  pages: AlbumPage[];
-  /** review = 검토 중(승인 전). 완료 후 24시간만 임시 보관하고 목록은 제공하지 않는다 */
-  status: "review" | "processing" | "failed" | "done" | "expired";
-  expiresAt: string | null;
-};
+/** 보관하지 않는다. 화면 안에서만 쓰고 PDF를 내려받으면 끝난다 (FR-060) */
+export type Album = { title: string; from: string; to: string; pages: AlbumPage[] };
 
 /** 확정된 피드 게시물에서 고른 사진과 사용자가 쓴 글만으로 앨범 쪽을 만든다 (FR-059) */
 export function albumPages(posts: Post[], photoIds: string[]): AlbumPage[] {
@@ -225,20 +216,6 @@ export function albumPages(posts: Post[], photoIds: string[]): AlbumPage[] {
     .filter((p) => p.photos.length > 0)
     .sort((a, b) => a.date.localeCompare(b.date));
 }
-
-export const initialAlbums: Album[] = [
-  {
-    id: "al1",
-    title: "초코와 속초 여행",
-    from: "2026-12-05",
-    to: "2026-12-06",
-    topic: "여행",
-    pages: albumPages(initialPosts, ["p5-1", "p5-2", "p5-3", "p6-1", "p6-3", "p6-9"]),
-    status: "done",
-    expiresAt: "2026-12-10 20:21",
-  },
-  { id: "al0", title: "단풍 산책", from: "2026-11-01", to: "2026-11-30", topic: "산책", pages: [], status: "expired", expiresAt: "2026-12-02 19:10" },
-];
 
 /* ---------- 건강 ---------- */
 
@@ -302,7 +279,7 @@ export const chatSessions = [
 
 /* ---------- 알림 (FR-070, FR-071, FR-072) ---------- */
 
-/** 이메일 발송 상태. none = 확인된 알림용 이메일이 없거나 수신을 꺼서 앱 안에서만 알림 */
+/** 이메일 발송 상태. none = 미발송(주소 미등록·미확인·수신 OFF)이며 발송 실패와 구분한다. 하루 일정은 한 통으로 묶고 그 상태를 각 알림에 표시한다 */
 export type MailStatus = "sent" | "failed" | "none";
 export type AppNotification = {
   id: string;
@@ -312,21 +289,19 @@ export type AppNotification = {
   read: boolean;
   mail: MailStatus;
   href: string; // 관련 항목
-  expired?: boolean; // 보관 기간이 지난 앨범 (FR-063)
-  p1?: boolean; // P1 알림 유형 (기념일·앨범 완료·미접속)
+  p1?: boolean; // P1 알림 유형 (기념일·7일 미접속). 앨범 완료 알림은 없다
 };
 
 /** 받은 알림은 30일 동안 보관하고 자동으로 지운다 (기획서 7.3) */
 export const NOTIFICATION_DAYS = 30;
 
-/** 일정 알림은 그날 오전 6시(KST)에 만든다. 앱 안에서는 일정 내용을 보여주고, 이메일에는 비민감 유형명이나 범용 문구만 넣는다 */
+/** 일정 알림은 그날 오전 6시(KST)에 만든다. 앱 안에서는 일정 내용을 보여주고, 이메일에는 안전한 유형명·날짜·시간이나 범용 문구만 넣는다 (알림 정책 4.2) */
 export const notifications: AppNotification[] = [
   { id: "n4", title: "오늘은 초코가 가족이 된 날이에요", body: "입양 3주년이에요. 함께한 날을 기록으로 남겨 보세요.", at: "2026-12-10 06:00", read: false, mail: "sent", href: "/account/pets", p1: true },
   { id: "n1", title: "오늘 초코 심장사상충 예방약 먹는 날이에요", body: "20:00 심장사상충 예방약 · 매월 10일 반복", at: "2026-12-10 06:00", read: false, mail: "sent", href: "/calendar?date=2026-12-10&item=s1" },
-  { id: "n5", title: "요청한 앨범이 준비됐어요", body: "“초코와 속초 여행” · 12월 10일 20:21까지 내려받을 수 있어요.", at: "2026-12-09 20:21", read: true, mail: "none", href: "/feed/album/al1", p1: true },
   { id: "n2", title: "오늘 초코 미용하는 날이에요! 잊지 않으셨죠?", body: "14:00 전체 미용 예약", at: "2026-12-03 06:00", read: false, mail: "failed", href: "/calendar?date=2026-12-03&item=s0" },
-  { id: "n6", title: "요청한 앨범이 준비됐어요", body: "“단풍 산책” · 보관 기간 24시간이 지났어요.", at: "2026-12-01 19:10", read: true, mail: "none", href: "/feed/album/al0", p1: true, expired: true },
   { id: "n3", title: "오늘 초코 귀 청소하는 날이에요", body: "19:00 귀 청소 · 매월 31일 반복 (31일이 없는 달은 말일)", at: "2026-11-30 06:00", read: true, mail: "sent", href: "/calendar?date=2026-11-30&item=s10" },
+  { id: "n7", title: "초코의 일주일이 궁금해요", body: "마지막으로 다녀간 지 7일이 됐어요. 요즘 모습을 남겨 보세요.", at: "2026-11-22 10:00", read: true, mail: "sent", href: "/", p1: true },
 ];
 
 /* ---------- 계정: 구글·카카오 간편로그인 전용 (FR-001~FR-007) ---------- */

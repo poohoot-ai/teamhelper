@@ -1,45 +1,13 @@
 "use client";
 
-import Link from "next/link";
-import { use, useState } from "react";
+import { useEffect, useState } from "react";
 import { Icon } from "../../../../_components/Icon";
-import { useMockState } from "../../../../_components/MockState";
-import { EmptyState, P1Badge, Polaroid, Tape } from "../../../../_components/ui";
+import { P1Badge, Polaroid, Tape } from "../../../../_components/ui";
 import { fmtDate, shortDate, type Album, type AlbumPage } from "../../../../_mock/data";
 import styles from "../album.module.css";
 
-const again = (
-  <Link href="/feed/album" className="btn btn-primary">
-    새 앨범 만들기
-  </Link>
-);
-
-/** 앨범 미리보기·출력 (P1 잠정, FR-060~FR-063). 완료 후 24시간 동안만 열 수 있고 목록은 없다 */
-export default function AlbumPreviewPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = use(params);
-  const { albums } = useMockState();
-  const album = albums.find((a) => a.id === id);
-  return (
-    <div className="stack-lg">
-      <div>
-        <Link href="/feed" className="btn btn-ghost btn-sm">
-          <Icon name="left" size={18} /> 통합 피드
-        </Link>
-      </div>
-      {!album ? (
-        <EmptyState title="앨범을 찾을 수 없어요" desc="주소가 바뀌었거나 보관 기간이 지났을 수 있어요." action={again} />
-      ) : album.status === "expired" ? (
-        <EmptyState
-          title="보관 기간이 지난 앨범이에요"
-          desc={`“${album.title}”은 완료하고 24시간이 지나 삭제했어요. 되살릴 수는 없지만 저장한 기록으로 새로 만들 수 있어요.`}
-          action={again}
-        />
-      ) : (
-        <AlbumPreview album={album} />
-      )}
-    </div>
-  );
-}
+/** review = 확정 전, processing = PDF 만드는 중, ready = 내려받기 전, downloaded = 임시 파일 정리됨 (FR-063) */
+type Status = "review" | "processing" | "failed" | "ready" | "downloaded";
 
 /** 목록에서 i번째 항목을 by만큼 옮긴다 */
 function moved<T>(xs: T[], i: number, by: number) {
@@ -49,66 +17,89 @@ function moved<T>(xs: T[], i: number, by: number) {
   return next;
 }
 
-function AlbumPreview({ album }: { album: Album }) {
-  const { updateAlbum, buildAlbum } = useMockState();
-  const [exported, setExported] = useState(false);
-  const editable = album.status === "review";
-  const setPages = (pages: AlbumPage[]) => updateAlbum(album.id, { pages });
+/** 앨범 미리보기·PDF (P1 잠정, FR-059~FR-063). 최종 확정하면 PDF를 만들어 바로 내려받는다. 보관·완료 알림·재진입은 없다 */
+export function AlbumPreview({ album, onChange, onRestart }: { album: Album; onChange: (next: Album) => void; onRestart: () => void }) {
+  const [status, setStatus] = useState<Status>("review");
+  const editable = status === "review" || status === "failed";
+  const setPages = (pages: AlbumPage[]) => onChange({ ...album, pages });
   const patch = (i: number, next: Partial<AlbumPage>) => setPages(album.pages.map((p, j) => (j === i ? { ...p, ...next } : p)));
+
+  // 목업: 3초 뒤에 준비된다. 화면을 벗어나거나 취소하면 만들기를 멈춘다
+  useEffect(() => {
+    if (status !== "processing") return;
+    const timer = setTimeout(() => setStatus("ready"), 3000);
+    return () => clearTimeout(timer);
+  }, [status]);
+
   const cover = album.pages.at(0)?.photos.at(0);
 
   return (
     <>
-      {album.status === "review" && (
+      {status === "review" && (
         <div className="notice is-warm">
           <Icon name="pencil" />
           <div className="row between" style={{ flex: 1 }}>
             <span>
-              이렇게 붙여봤어요. 순서와 글을 확인해 주세요. 만들기 전에는 저장하지 않아요. <P1Badge />
+              이렇게 붙여봤어요. 순서와 글을 확인해 주세요. 확정하기 전에는 PDF를 만들지 않아요. <P1Badge />
             </span>
             <span className="row">
-              <button className="btn btn-ghost btn-sm" type="button" onClick={() => updateAlbum(album.id, { status: "failed" })}>
+              <button className="btn btn-ghost btn-sm" type="button" onClick={() => setStatus("failed")}>
                 만들기 실패 <span className="badge">목업 확인용</span>
               </button>
-              <button className="btn btn-primary btn-sm" type="button" disabled={album.pages.length === 0} onClick={() => buildAlbum(album.id)}>
-                이대로 앨범 만들기
+              <button className="btn btn-ghost btn-sm" type="button" onClick={onRestart}>
+                사진 다시 고르기
+              </button>
+              <button className="btn btn-primary btn-sm" type="button" disabled={album.pages.length === 0} onClick={() => setStatus("processing")}>
+                확정하고 PDF 만들기
               </button>
             </span>
           </div>
         </div>
       )}
-      {album.status === "processing" && (
+      {status === "processing" && (
         <div className="notice" role="status">
           <span className="typing" aria-hidden="true">
             <i />
             <i />
             <i />
           </span>
-          <span>크럼비가 사진을 붙이고 있어요. 다른 화면으로 가도 계속 만들고, 다 되면 받은 알림으로 알려드려요.</span>
+          <div className="row between" style={{ flex: 1 }}>
+            <span>크럼비가 PDF를 만들고 있어요. 이 화면을 벗어나면 만들기가 취소돼요.</span>
+            <button className="btn btn-ghost btn-sm" type="button" onClick={() => setStatus("review")}>
+              취소하기
+            </button>
+          </div>
         </div>
       )}
-      {album.status === "failed" && (
+      {status === "failed" && (
         <div className="notice is-warm" role="alert">
           <Icon name="alert" />
           <div className="row between" style={{ flex: 1 }}>
-            <span>앨범을 만들지 못했어요. 고친 순서와 글은 그대로 있어요. 다시 시도해도 앨범이 두 개 생기지 않아요.</span>
-            <button className="btn btn-primary btn-sm" type="button" onClick={() => buildAlbum(album.id)}>
+            <span>PDF를 만들지 못했어요. 고친 순서와 글은 그대로 있어요. 다시 시도해도 앨범이 두 개 생기지 않아요.</span>
+            <button className="btn btn-primary btn-sm" type="button" disabled={album.pages.length === 0} onClick={() => setStatus("processing")}>
               다시 시도하기
             </button>
           </div>
         </div>
       )}
-      {album.status === "done" && (
+      {status === "ready" && (
         <div className="notice" role="status">
           <Icon name="check" />
           <div className="row between" style={{ flex: 1 }}>
-            <span className="num">
-              {exported
-                ? "앨범 PDF를 준비했어요. 목업에서는 실제 파일을 만들지 않아요."
-                : `앨범이 완성됐어요. ${album.expiresAt}까지 열고 내려받을 수 있고, 그 뒤에는 삭제돼요.`}
-            </span>
-            <button className="btn btn-primary btn-sm" type="button" onClick={() => setExported(true)}>
+            <span>앨범 PDF가 준비됐어요. 지금 내려받아 주세요. 이 화면을 벗어나면 다시 받을 수 없어요.</span>
+            <button className="btn btn-primary btn-sm" type="button" onClick={() => setStatus("downloaded")}>
               <Icon name="download" size={16} /> PDF 내려받기
+            </button>
+          </div>
+        </div>
+      )}
+      {status === "downloaded" && (
+        <div className="notice" role="status">
+          <Icon name="check" />
+          <div className="row between" style={{ flex: 1 }}>
+            <span>앨범 PDF를 내려받았어요. 크럼비에는 남겨두지 않아요. 목업에서는 실제 파일을 만들지 않아요.</span>
+            <button className="btn btn-outline btn-sm" type="button" onClick={onRestart}>
+              새 앨범 만들기
             </button>
           </div>
         </div>
@@ -125,7 +116,7 @@ function AlbumPreview({ album }: { album: Album }) {
         {editable ? (
           <div className="field" style={{ width: "min(360px, 100%)" }}>
             <label htmlFor="album-title">앨범 제목</label>
-            <input id="album-title" className="input" value={album.title} onChange={(e) => updateAlbum(album.id, { title: e.target.value })} />
+            <input id="album-title" className="input" value={album.title} onChange={(e) => onChange({ ...album, title: e.target.value })} />
           </div>
         ) : (
           <h1>
@@ -199,8 +190,8 @@ function AlbumPreview({ album }: { album: Album }) {
         </section>
       ))}
 
-      {album.pages.length === 0 && <p className="muted">남은 쪽이 없어요. 앨범 만들기에서 사진을 다시 골라주세요.</p>}
-      <p className="help">앨범은 따로 모아두지 않아요. 내려받은 파일은 나중에 기록을 고쳐도 바뀌지 않아요.</p>
+      {album.pages.length === 0 && <p className="muted">남은 쪽이 없어요. 사진을 다시 골라주세요.</p>}
+      <p className="help">앨범은 크럼비에 따로 모아두지 않아요. 이 화면을 벗어나면 고친 내용이 사라져요. 내려받은 파일은 나중에 기록을 고쳐도 바뀌지 않아요.</p>
     </>
   );
 }
