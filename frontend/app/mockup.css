@@ -227,13 +227,6 @@ ul {
     opacity: 1;
   }
 }
-.mockup-badge {
-  font: var(--text-tiny);
-  padding: 4px 10px;
-  border-radius: var(--radius-full);
-  background: var(--color-accent-soft);
-  color: var(--color-accent);
-}
 
 @media (max-width: 1023px) {
   .shell {
