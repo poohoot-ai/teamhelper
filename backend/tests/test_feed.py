@@ -194,6 +194,19 @@ def test_location_and_device_are_removed(member: Member):
             assert image.size == (40, 60)
 
 
+@pytest.mark.parametrize(
+    ("size", "stored"),
+    [((3000, 2000), (2048, 1365)), ((1200, 3072), (800, 2048)), ((800, 600), (800, 600))],
+)
+def test_original_is_kept_within_2048px(
+    size: tuple[int, int], stored: tuple[int, int], member: Member
+):
+    photo = _upload(member, [_image(*size)]).json()["photos"][0]
+    assert (photo["width"], photo["height"]) == stored
+    with Image.open(io.BytesIO(member.client.get(photo["image_url"]).content)) as image:
+        assert image.size == stored
+
+
 @pytest.mark.parametrize("kind", ["PNG", "WEBP"])
 def test_other_formats_become_jpeg(kind: str, member: Member):
     output = io.BytesIO()
