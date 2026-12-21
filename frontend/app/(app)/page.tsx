@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useMockState, usePet } from "../_components/MockState";
 import { Icon } from "../_components/Icon";
-import { CatChip, Mascot, PetAvatar, Polaroid, Tape } from "../_components/ui";
+import { CatChip, Mascot, Polaroid, Tape } from "../_components/ui";
 import {
   TODAY,
   ageText,
@@ -42,9 +42,11 @@ export default function HomePage() {
       <section className="card card-lg is-raised has-tape">
         <Tape pos="corner-tr" index={1} />
         <div className="row" style={{ gap: "var(--space-4)", flexWrap: "nowrap", alignItems: "flex-start" }}>
-          <div className="profile-polaroid">
-            {cover ? <Polaroid photo={cover} caption={pet.name} /> : <PetAvatar pet={pet} size={72} />}
-          </div>
+          {cover && (
+            <div className="profile-polaroid">
+              <Polaroid photo={cover} caption={pet.name} />
+            </div>
+          )}
           <div className="stack" style={{ gap: 4, justifyItems: "start" }}>
             <h2 className="section-hand" style={{ fontSize: "1.75rem" }}>
               {pet.name}
