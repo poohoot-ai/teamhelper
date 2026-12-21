@@ -89,7 +89,7 @@ export default function AccountPage() {
           </span>
           <h2>탈퇴하면 모두 삭제돼요</h2>
           <ul className="stack small" style={{ gap: "var(--space-2)", paddingLeft: "var(--space-4)", listStyle: "disc" }}>
-            <li>피드 게시물과 사진, 임시 보관 중인 앨범</li>
+            <li>피드 게시물과 사진, 만들던 앨범의 임시 파일</li>
             <li>활동, 일정, 몸무게, 건강 메모, 진료 이력</li>
             <li>챗봇 대화, 받은 알림, 예약된 알림</li>
             <li>반려동물 정보와 등록 이력, 계정 정보와 알림용 이메일</li>

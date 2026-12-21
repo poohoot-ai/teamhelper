@@ -4,14 +4,12 @@ import { createContext, useContext, useState } from "react";
 import {
   activities as initialActivities,
   initialAccount,
-  initialAlbums,
   initialNotifyEmail,
   initialPet,
   initialPosts,
   notifications as initialNotifications,
   type Account,
   type Activity,
-  type Album,
   type AppNotification,
   type NotifyEmail,
   type Pet,
@@ -38,12 +36,6 @@ type MockState = {
   setPosts: React.Dispatch<React.SetStateAction<Post[]>>;
   activities: Activity[];
   setActivities: React.Dispatch<React.SetStateAction<Activity[]>>;
-  /** 일회성 앨범 작업 (P1, FR-060, FR-063). 목록 화면은 없다 */
-  albums: Album[];
-  addAlbum: (album: Omit<Album, "id" | "status" | "expiresAt">) => string;
-  updateAlbum: (id: string, next: Partial<Album>) => void;
-  /** 승인한 앨범을 만든다. 다른 화면으로 가도 계속 처리하고, 결과물이 준비된 뒤에만 완료 알림을 보낸다 */
-  buildAlbum: (id: string) => void;
   /** 구글·카카오 간편로그인. 처음이면 반려동물이 없는 새 계정을 만든다 (FR-001, FR-005, FR-006) */
   socialLogin: (provider: Provider, isNew: boolean) => void;
   withdraw: () => void;
@@ -60,9 +52,6 @@ export function MockStateProvider({ children }: { children: React.ReactNode }) {
   const [notifications, setNotifications] = useState(initialNotifications);
   const [posts, setPosts] = useState(initialPosts);
   const [activities, setActivities] = useState(initialActivities);
-  const [albums, setAlbums] = useState(initialAlbums);
-
-  const updateAlbum = (id: string, next: Partial<Album>) => setAlbums((xs) => xs.map((x) => (x.id === id ? { ...x, ...next } : x)));
 
   const start = (nextPet: Pet | null, nextAccount: Account, nextEmail: NotifyEmail | null) => {
     setPet(nextPet);
@@ -71,7 +60,6 @@ export function MockStateProvider({ children }: { children: React.ReactNode }) {
     setNotifications(nextPet ? initialNotifications.map((n) => (nextEmail ? n : { ...n, mail: "none" })) : []);
     setPosts(initialPosts);
     setActivities(initialActivities);
-    setAlbums(initialAlbums);
     setWithdrawn(false);
   };
 
@@ -88,24 +76,6 @@ export function MockStateProvider({ children }: { children: React.ReactNode }) {
     setPosts,
     activities,
     setActivities,
-    albums,
-    addAlbum: (album) => {
-      const id = `al${albums.length + 1}`;
-      setAlbums((xs) => [...xs, { ...album, id, status: "review", expiresAt: null }]);
-      return id;
-    },
-    updateAlbum,
-    buildAlbum: (id) => {
-      const title = albums.find((x) => x.id === id)?.title ?? "앨범";
-      updateAlbum(id, { status: "processing" });
-      setTimeout(() => {
-        updateAlbum(id, { status: "done", expiresAt: "2026-12-11 14:30" });
-        setNotifications((xs) => [
-          { id: `n-${id}`, title: "요청한 앨범이 준비됐어요", body: `“${title}” · 12월 11일 14:30까지 내려받을 수 있어요.`, at: "2026-12-10 14:30", read: false, mail: "none", href: `/feed/album/${id}`, p1: true },
-          ...xs.filter((x) => x.id !== `n-${id}`),
-        ]);
-      }, 3000);
-    },
     socialLogin: (provider, isNew) =>
       isNew ? start(null, { provider, providerEmail: null }, null) : start(initialPet, { ...initialAccount, provider }, initialNotifyEmail),
     withdraw: () => {

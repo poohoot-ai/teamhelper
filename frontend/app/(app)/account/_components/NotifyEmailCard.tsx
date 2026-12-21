@@ -13,7 +13,7 @@ export function NotifyEmailCard() {
   return (
     <section className="card card-lg stack" id="notify-email">
       <h2>알림용 이메일</h2>
-      <p className="muted small">일정 알림을 그날 오전 6시에 이메일로도 받을 수 있어요. 주소를 확인하기 전에는 앱 안에서만 알려드려요.</p>
+      <p className="muted small">일정 알림을 그날 오전 6시에 이메일로도 받을 수 있어요. 확인된 주소로만 보내고, 앱 안의 알림은 항상 받아요.</p>
       {message && (
         <div className="notice" role="status">
           <Icon name="check" />
@@ -102,7 +102,7 @@ export function NotifyEmailCard() {
           )}
         </>
       )}
-      <p className="help">이메일에는 “오늘 초코 미용하는 날이에요!”처럼 일정 종류와 날짜·시간만 적어요. 직접 쓴 일정 이름, 진료·건강 내용, 사진은 넣지 않아요.</p>
+      <p className="help">이메일에는 “오늘 초코 미용하는 날이에요!”처럼 일정 종류와 날짜·시간만 적어요. 병원·투약·접종·기타는 종류도 적지 않아요. 직접 쓴 일정 이름, 진료·건강 내용, 사진은 넣지 않아요.</p>
     </section>
   );
 }

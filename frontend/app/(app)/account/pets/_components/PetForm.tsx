@@ -82,7 +82,10 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
       </div>
       <div className="field">
         <label htmlFor="pet-birth">생년월일 (선택)</label>
-        <input id="pet-birth" className="input" type="date" max={TODAY} value={birth} onChange={(e) => setBirth(e.target.value)} />
+        <input id="pet-birth" className="input" type="date" max={TODAY} value={birth} onChange={(e) => setBirth(e.target.value)} aria-describedby="birth-help" />
+        <span id="birth-help" className="help">
+          생일 알림에도 써요 (P1). 나이만 입력하면 생일 알림은 보내지 않아요.
+        </span>
         {mismatch && (
           <span className="help is-error" role="alert">
             생년월일로 계산하면 {fromBirth}
