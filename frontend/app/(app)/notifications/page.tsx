@@ -1,16 +1,18 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import { Icon } from "../../_components/Icon";
 import { useMockState } from "../../_components/MockState";
-import { P1Badge, PageHeader } from "../../_components/ui";
-import type { MailStatus } from "../../_mock/data";
+import { Modal, P1Badge, PageHeader } from "../../_components/ui";
+import { NOTIFICATION_DAYS, type MailStatus } from "../../_mock/data";
 
 const mailLabel: Record<MailStatus, string> = { sent: "이메일 발송됨", failed: "이메일 발송 실패", none: "앱 알림만" };
 
-/** 받은 알림: 상단 우측 첫 번째 아이콘에서 들어온다 (FR-051, FR-052, FR-058). P1 알림 유형은 FR-068 */
+/** 받은 알림: 상단 우측 첫 번째 아이콘에서 들어온다 (FR-070, FR-071, FR-077). P1 알림 유형은 FR-072 */
 export default function NotificationsPage() {
   const { notifyEmail, notifications, setNotifications } = useMockState();
+  const [clearing, setClearing] = useState(false);
   const unread = notifications.filter((n) => !n.read).length;
 
   return (
@@ -21,20 +23,27 @@ export default function NotificationsPage() {
         <section className="card card-lg">
           <div className="card-head">
             <h2>알림 목록</h2>
-            {unread > 0 && (
-              <button className="btn btn-ghost btn-sm" type="button" onClick={() => setNotifications((xs) => xs.map((n) => ({ ...n, read: true })))}>
-                모두 읽음
-              </button>
-            )}
+            <div className="row">
+              {unread > 0 && (
+                <button className="btn btn-ghost btn-sm" type="button" onClick={() => setNotifications((xs) => xs.map((n) => ({ ...n, read: true })))}>
+                  모두 읽음
+                </button>
+              )}
+              {notifications.length > 0 && (
+                <button className="btn btn-ghost btn-sm" type="button" onClick={() => setClearing(true)}>
+                  모두 삭제
+                </button>
+              )}
+            </div>
           </div>
           {notifications.length === 0 && <p className="muted small">받은 알림이 없어요. 챗봇으로 일정을 등록하면 알려드려요.</p>}
           <ul className="list">
             {notifications.map((n) => (
-              <li key={n.id}>
+              <li key={n.id} className="row" style={{ flexWrap: "nowrap", gap: 0 }}>
                 <Link
                   href={n.href}
                   className="list-row"
-                  style={{ alignItems: "flex-start" }}
+                  style={{ alignItems: "flex-start", flex: 1, minWidth: 0 }}
                   onClick={() => setNotifications((xs) => xs.map((x) => (x.id === n.id ? { ...x, read: true } : x)))}
                 >
                   <span
@@ -47,6 +56,7 @@ export default function NotificationsPage() {
                     <strong className="row">
                       {n.title}
                       {n.p1 && <P1Badge />}
+                      {n.expired && <span className="badge">만료됨</span>}
                     </strong>
                     <span className="small">{n.body}</span>
                     <span className="row">
@@ -57,9 +67,15 @@ export default function NotificationsPage() {
                   </div>
                   <Icon name="right" size={16} className="muted" />
                 </Link>
+                <button className="icon-btn" type="button" aria-label={`${n.title} 알림 삭제`} onClick={() => setNotifications((xs) => xs.filter((x) => x.id !== n.id))}>
+                  <Icon name="trash" size={16} />
+                </button>
               </li>
             ))}
           </ul>
+          <p className="help" style={{ marginTop: "var(--space-3)" }}>
+            알림은 {NOTIFICATION_DAYS}일 동안 보관해요. 알림을 지워도 일정과 기록은 그대로 남아요.
+          </p>
           {notifyEmail?.enabled && notifications.some((n) => n.mail === "failed") && (
             <div className="notice" style={{ marginTop: "var(--space-3)" }}>
               <Icon name="alert" />
@@ -79,14 +95,14 @@ export default function NotificationsPage() {
           <div className="row between" style={{ flexWrap: "nowrap" }}>
             <div>
               <strong>알림 시각</strong>
-              <div className="muted small">일정이 있는 날 오전 6시(한국 시간)에 알려드려요. 반복 일정은 회차마다 한 번씩 알려드려요.</div>
+              <div className="muted small">일정이 있는 날 오전 6시(한국 시간)에 알려드려요. 반복 일정은 회차마다 한 번씩 알려드려요. 산책 일정은 알리지 않아요.</div>
             </div>
             <span className="badge" style={{ flex: "none" }}>
               오전 6시 고정
             </span>
           </div>
           <p className="help">
-            기념일, 요청한 다이어리 완성, 오랜만의 방문 알림도 같은 수신함으로 받아요 <P1Badge />. 이미 보낸 알림은 일정을 바꾸거나 지워도 다시 보내지 않아요.
+            기념일, 요청한 앨범 완성, 오랜만의 방문 알림도 같은 수신함으로 받아요 <P1Badge />. 이미 보낸 알림은 일정을 바꾸거나 지워도 다시 보내지 않아요.
           </p>
           <div className="row between" style={{ flexWrap: "nowrap" }}>
             <div>
@@ -105,9 +121,31 @@ export default function NotificationsPage() {
               {notifyEmail ? "이메일 관리" : "이메일 등록"}
             </Link>
           </div>
-          <p className="help">이메일에는 “오늘 초코 미용하는 날이에요!”처럼 일정 종류와 날짜·시간만 적어요. 직접 쓴 일정 이름, 진료·건강 내용, 사진은 넣지 않아요.</p>
+          <p className="help">하루 일정은 이메일 한 통으로 묶어요. 미용·위생·운동·돌봄·교육·외출은 종류만 적고, 병원·투약·접종·기타는 “오늘 예정된 일정이 있어요!”라고만 적어요. 직접 쓴 일정 이름과 건강 내용은 넣지 않아요.</p>
         </section>
       </div>
+
+      {clearing && (
+        <Modal label="알림 모두 삭제" alert onClose={() => setClearing(false)}>
+          <h2>받은 알림을 모두 삭제할까요?</h2>
+          <p className="muted">알림만 지워져요. 일정과 피드 기록은 그대로 남아요.</p>
+          <div className="row" style={{ justifyContent: "flex-end" }}>
+            <button className="btn btn-ghost" type="button" onClick={() => setClearing(false)}>
+              취소
+            </button>
+            <button
+              className="btn btn-danger is-filled"
+              type="button"
+              onClick={() => {
+                setNotifications([]);
+                setClearing(false);
+              }}
+            >
+              모두 삭제하기
+            </button>
+          </div>
+        </Modal>
+      )}
     </>
   );
 }

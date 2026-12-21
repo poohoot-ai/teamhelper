@@ -49,7 +49,7 @@ export default function LoginPage() {
         <ul className="stack" style={{ gap: "var(--space-2)" }}>
           <li>📷 사진 한 장과 한 줄이면 기록 끝</li>
           <li>🎙️ 글·사진·음성, 편한 방법으로 알려주면 크럼비가 정리</li>
-          <li>📖 “지난주 여행 일지 만들어줘” 한마디로 성장 다이어리 완성</li>
+          <li>🩺 진료 문서와 몸무게도 확인하고 차곡차곡 정리</li>
         </ul>
       </section>
 
@@ -93,7 +93,7 @@ export default function LoginPage() {
             <li>가입할 때 쓴 방법으로 다시 로그인해 주세요. 이메일이 같아도 카카오와 구글은 서로 다른 크럼비 계정이에요.</li>
             <li>카카오·구글 계정에 로그인할 수 없다면 각 서비스의 계정 찾기를 이용해 주세요.</li>
           </ul>
-          <p className="help">기록은 로그인한 본인만 볼 수 있어요. 직접 공유한 사진과 다이어리만 링크로 볼 수 있어요.</p>
+          <p className="help">기록은 로그인한 본인만 볼 수 있어요.</p>
         </div>
       </section>
 

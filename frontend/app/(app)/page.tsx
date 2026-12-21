@@ -1,30 +1,34 @@
 "use client";
 
 import Link from "next/link";
-import { usePet } from "../_components/MockState";
+import { useMockState, usePet } from "../_components/MockState";
 import { Icon } from "../_components/Icon";
 import { CatChip, Mascot, PetAvatar, Polaroid, Tape } from "../_components/ui";
 import {
   TODAY,
-  activities,
   ageText,
   calendarHref,
-  diaries,
   fmtDate,
-  photoById,
-  photoHref,
-  photos,
+  healthNotes,
+  postHref,
   schedules,
   shortDate,
   speciesLabel,
   toDate,
+  weights,
 } from "../_mock/data";
 
 const dday = (date: string) => Math.round((toDate(date).getTime() - toDate(TODAY).getTime()) / 86_400_000);
 
+/** 홈: 최근 피드 게시물·활동·건강 기록과 다가오는 일정을 요약하고 상세로 잇는다 (FR-017) */
 export default function HomePage() {
   const pet = usePet();
-  const recentPhotos = photos.slice(0, 4);
+  const { posts, activities } = useMockState();
+  const byDate = (a: { date: string }, b: { date: string }) => b.date.localeCompare(a.date);
+  const recentPosts = [...posts].sort(byDate).slice(0, 4);
+  const recentActivities = [...activities].sort(byDate).slice(0, 4);
+  const cover = recentPosts.find((p) => p.photos.length > 0)?.photos[0];
+  const lastWeight = weights.at(-1);
   const upcoming = schedules.filter((s) => s.date >= TODAY).slice(0, 3);
 
   return (
@@ -39,7 +43,7 @@ export default function HomePage() {
         <Tape pos="corner-tr" index={1} />
         <div className="row" style={{ gap: "var(--space-4)", flexWrap: "nowrap", alignItems: "flex-start" }}>
           <div className="profile-polaroid">
-            {photos[0] ? <Polaroid photo={photos[0]} caption={pet.name} /> : <PetAvatar pet={pet} size={72} />}
+            {cover ? <Polaroid photo={cover} caption={pet.name} /> : <PetAvatar pet={pet} size={72} />}
           </div>
           <div className="stack" style={{ gap: 4, justifyItems: "start" }}>
             <h2 className="section-hand" style={{ fontSize: "1.75rem" }}>
@@ -64,7 +68,7 @@ export default function HomePage() {
           </span>
         </Link>
         <div className="chip-row" style={{ marginTop: "var(--space-3)" }}>
-          {["📷 사진 올리기", "🐾 활동 기록", "⚖️ 건강 기록", "🗓️ 일정 등록", "📖 다이어리 만들기"].map((label) => (
+          {["📷 사진 올리기", "🐾 활동 기록", "⚖️ 건강 기록", "🗓️ 일정 등록"].map((label) => (
             <Link key={label} href="/chat" className="chip">
               {label}
             </Link>
@@ -76,18 +80,36 @@ export default function HomePage() {
         <div className="stack">
           <section className="card">
             <div className="card-head">
-              <h2>최근 사진</h2>
-              <Link href="/photos" className="link-more">
-                사진첩 <Icon name="right" size={16} />
+              <h2>최근 기록</h2>
+              <Link href="/feed" className="link-more">
+                통합 피드 <Icon name="right" size={16} />
               </Link>
             </div>
-            <div className="tilt" style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0,1fr))", gap: "var(--space-4)", padding: "var(--space-2) var(--space-1)" }}>
-              {recentPhotos.map((p) => (
-                <Link key={p.id} href={photoHref(p.id)} aria-label={`${fmtDate(p.date)} 사진 상세 보기`}>
-                  <Polaroid photo={p} caption={shortDate(p.date)} />
-                </Link>
+            <ul className="list">
+              {recentPosts.map((p) => (
+                <li key={p.id}>
+                  <Link href={postHref(p.id)} className="list-row">
+                    <span style={{ width: 72, flex: "none" }}>
+                      {p.photos[0] ? (
+                        <Polaroid photo={p.photos[0]} />
+                      ) : (
+                        <span className="date-box">
+                          <Icon name="pencil" size={20} />
+                        </span>
+                      )}
+                    </span>
+                    <span className="grow stack" style={{ gap: 2 }}>
+                      <span className="ellipsis">{p.text || "설명 없는 사진"}</span>
+                      <span className="muted small num">
+                        {shortDate(p.date)}
+                        {p.photos.length > 1 && ` · 사진 ${p.photos.length}장`}
+                      </span>
+                    </span>
+                    <Icon name="right" size={16} className="muted" />
+                  </Link>
+                </li>
               ))}
-            </div>
+            </ul>
           </section>
 
           <section className="card">
@@ -98,7 +120,7 @@ export default function HomePage() {
               </Link>
             </div>
             <ul className="list">
-              {activities.slice(0, 4).map((a) => (
+              {recentActivities.map((a) => (
                 <li key={a.id}>
                   <Link href={calendarHref(a)} className="list-row">
                     <CatChip cat={a.category} />
@@ -142,27 +164,27 @@ export default function HomePage() {
 
           <section className="card">
             <div className="card-head">
-              <h2>최근 다이어리</h2>
-              <Link href="/diary" className="link-more">
-                전체 <Icon name="right" size={16} />
+              <h2>최근 건강 기록</h2>
+              <Link href="/health" className="link-more">
+                건강관리 <Icon name="right" size={16} />
               </Link>
             </div>
             <ul className="list">
-              {diaries.slice(0, 2).map((d) => (
-                <li key={d.id}>
-                  <Link href={`/diary/${d.id}`} className="list-row">
-                    <div style={{ width: 64, flex: "none", transform: "rotate(-2deg)" }}>
-                      <Polaroid photo={photoById(d.photoIds[0])} caption={null} />
-                    </div>
-                    <div className="grow">
-                      <strong className="ellipsis" style={{ display: "block" }}>
-                        {d.title}
-                      </strong>
-                      <span className="muted small num">
-                        {d.from.replaceAll("-", ".")} ~ {shortDate(d.to)}
-                      </span>
-                    </div>
-                    <Icon name="right" size={16} className="muted" />
+              {lastWeight && (
+                <li>
+                  <Link href="/health" className="list-row">
+                    <span className="badge">몸무게</span>
+                    <span className="grow num">{lastWeight.kg.toFixed(1)}kg</span>
+                    <span className="muted small num">{shortDate(lastWeight.date)}</span>
+                  </Link>
+                </li>
+              )}
+              {healthNotes.slice(0, 2).map((n) => (
+                <li key={n.id}>
+                  <Link href="/health" className="list-row">
+                    <span className="badge">{n.type}</span>
+                    <span className="grow ellipsis">{n.text}</span>
+                    <span className="muted small num">{shortDate(n.date)}</span>
                   </Link>
                 </li>
               ))}

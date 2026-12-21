@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
 import { useMockState } from "../../../_components/MockState";
 
-/** 알림용 이메일: 등록 → 수신 확인 → 발송·중지 (FR-007, FR-051, NFR-025) */
+/** 알림용 이메일: 등록 → 수신 확인 → 발송·중지 (FR-007, FR-070, NFR-025) */
 export function NotifyEmailCard() {
   const { notifyEmail, setNotifyEmail } = useMockState();
   const [editing, setEditing] = useState(false);

@@ -500,6 +500,10 @@ ul {
   color: var(--color-text-muted);
   cursor: pointer;
 }
+.icon-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
 .icon-btn:hover {
   background: var(--color-surface-muted);
   color: var(--color-text);
@@ -625,6 +629,7 @@ ul {
 }
 /* ---------- Photos ---------- */
 .photo-thumb {
+  container-type: inline-size;
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-sm);
@@ -638,46 +643,12 @@ ul {
   position: absolute;
   top: 10%;
   right: 12%;
-  font-size: clamp(14px, 3.5vw, 28px);
+  font-size: clamp(14px, 20cqw, 28px);
   opacity: 0.85;
 }
 .photo-pet-emoji {
-  font-size: clamp(28px, 7vw, 56px);
+  font-size: clamp(20px, 38cqw, 56px);
   filter: drop-shadow(0 4px 8px rgba(43, 35, 32, 0.2));
-}
-.photo-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: var(--space-1);
-}
-@media (max-width: 1023px) {
-  .photo-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-@media (max-width: 599px) {
-  .photo-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-.photo-grid button {
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  border-radius: var(--radius-sm);
-}
-.photo-card {
-  overflow: hidden;
-  padding: 0;
-}
-.photo-card .photo-thumb {
-  border-radius: 0;
-}
-.photo-card-body {
-  padding: var(--space-3) var(--space-4) var(--space-4);
-  display: grid;
-  gap: var(--space-1);
 }
 
 /* ---------- Lists ---------- */
@@ -1350,58 +1321,6 @@ ul {
   }
 }
 
-/* ---------- Diary ---------- */
-.diary-cover {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  gap: var(--space-6);
-  align-items: center;
-  padding: var(--space-6);
-  border-radius: var(--radius-lg);
-  background: var(--color-primary-soft);
-}
-.diary-cover h1 {
-  font: var(--text-display);
-}
-@media (max-width: 599px) {
-  .diary-cover {
-    grid-template-columns: minmax(0, 1fr);
-    padding: var(--space-4);
-  }
-}
-.diary-body {
-  max-width: 680px;
-  margin: 0 auto;
-  font-family: var(--font-diary);
-  font-size: 1.0625rem;
-  line-height: 1.85;
-  display: grid;
-  gap: var(--space-6);
-}
-.diary-body h2 {
-  font-family: var(--font-diary);
-}
-.evidence {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  margin-left: 4px;
-  padding: 0 6px;
-  border-radius: var(--radius-full);
-  background: var(--color-accent-soft);
-  color: var(--color-accent);
-  font: var(--text-tiny);
-  vertical-align: 2px;
-  border: 0;
-  cursor: pointer;
-}
-.diary-card {
-  display: grid;
-  grid-template-columns: 96px minmax(0, 1fr) auto;
-  gap: var(--space-4);
-  align-items: center;
-}
-
 /* ---------- Memorial ---------- */
 .is-memorial-card {
   background: color-mix(in srgb, var(--color-memorial) 8%, var(--color-surface));
@@ -1667,10 +1586,6 @@ ul {
   transform: rotate(0) scale(1.03);
   z-index: 3;
 }
-.photo-grid {
-  gap: var(--space-5) var(--space-4);
-  padding: var(--space-3) var(--space-1);
-}
 @media (prefers-reduced-motion: reduce) {
   .tilt .polaroid {
     transform: none !important;
@@ -1687,40 +1602,6 @@ ul {
 .msg-photos {
   grid-template-columns: repeat(2, 104px);
   gap: var(--space-3);
-}
-
-/* 다이어리: 줄노트 + 손글씨 */
-.diary-cover {
-  position: relative;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-}
-.diary-cover h1 .highlight {
-  padding: 0 4px;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-.diary-paper {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: var(--space-8) var(--space-6);
-  background-color: var(--color-surface);
-  background-image: repeating-linear-gradient(transparent 0 35px, var(--color-paper-grid) 35px 36px);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-}
-.diary-body {
-  font: var(--text-hand);
-  font-size: 1.5rem;
-  line-height: 36px;
-  gap: 36px;
-}
-.diary-body h2 {
-  font: 700 1.625rem/36px var(--font-display);
-}
-.diary-body .polaroid {
-  margin: 0 auto;
-  width: min(420px, 100%);
 }
 
 /* 홈 히어로: 테이프 붙인 프로필 */
@@ -1744,12 +1625,6 @@ ul {
   display: grid;
   place-items: center;
   color: var(--color-text-muted);
-}
-
-.cover-photo {
-  width: min(200px, 70%);
-  justify-self: center;
-  transform: rotate(-3deg);
 }
 
 .modal:focus {

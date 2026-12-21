@@ -8,7 +8,7 @@ import { TODAY, ageText, speciesLabel, type HealthNote, type MedicalVisit, type 
 
 type Props = { weights: Weight[]; notes: HealthNote[]; visits: MedicalVisit[]; onClose: () => void };
 
-/** 건강기록 PDF 내보내기 (FR-037). 고른 기간의 저장된 기록만 담는다. */
+/** 건강기록 PDF 내보내기 (FR-056). 고른 기간의 저장된 기록만 담는다. */
 export function ExportPdf({ weights, notes, visits, onClose }: Props) {
   const pet = usePet();
   const [from, setFrom] = useState("2026-09-01");

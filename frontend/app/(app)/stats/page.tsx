@@ -4,8 +4,9 @@ import Link from "next/link";
 import { useState } from "react";
 import { ColumnChart } from "../../_components/Charts";
 import { Icon } from "../../_components/Icon";
+import { useMockState } from "../../_components/MockState";
 import { PageHeader } from "../../_components/ui";
-import { TODAY, activities, activityTypes, categories, shortDate, toDate, toIso, type ActivityType } from "../../_mock/data";
+import { TODAY, activityTypes, categories, shortDate, toDate, toIso, type ActivityType } from "../../_mock/data";
 
 type Range = "week" | "month";
 type Period = { from: string; to: string; label: string };
@@ -24,20 +25,21 @@ function period(range: Range, offset: number): Period {
   return { from, to, label: `${shortDate(from)} ~ ${shortDate(to)}` };
 }
 
-const inPeriod = (p: Period) => activities.filter((a) => a.date >= p.from && a.date <= p.to);
-const count = (p: Period, c: ActivityType) => inPeriod(p).filter((a) => a.category === c).length;
-
-/** 기간 안에서 오늘까지 활동 기록이 하나도 없는 날 수 */
-function emptyDays(p: Period) {
-  const recorded = new Set(inPeriod(p).map((a) => a.date));
-  let n = 0;
-  for (const d = toDate(p.from); toIso(d) <= p.to && toIso(d) <= TODAY; d.setDate(d.getDate() + 1)) if (!recorded.has(toIso(d))) n++;
-  return n;
-}
-
 export default function StatsPage() {
+  const { activities } = useMockState();
   const [range, setRange] = useState<Range>("week");
   const [offset, setOffset] = useState(0);
+  const inPeriod = (p: Period) => activities.filter((a) => a.date >= p.from && a.date <= p.to);
+  const count = (p: Period, c: ActivityType) => inPeriod(p).filter((a) => a.category === c).length;
+
+  /** 기간 안에서 오늘까지 활동 기록이 하나도 없는 날 수 */
+  const emptyDays = (p: Period) => {
+    const recorded = new Set(inPeriod(p).map((a) => a.date));
+    let n = 0;
+    for (const d = toDate(p.from); toIso(d) <= p.to && toIso(d) <= TODAY; d.setDate(d.getDate() + 1)) if (!recorded.has(toIso(d))) n++;
+    return n;
+  };
+
   const now = period(range, offset);
   const hasRecord = inPeriod(now).length > 0;
   const counts = activityTypes.map((c) => ({ c, n: count(now, c) }));
@@ -100,7 +102,7 @@ export default function StatsPage() {
           ))}
         </section>
 
-        {/* 미기록과 0회를 구분한다 (FR-050) */}
+        {/* 미기록과 0회를 구분한다 (FR-069) */}
         <div className="notice">
           <Icon name="info" />
           {hasRecord ? (
@@ -146,7 +148,7 @@ export default function StatsPage() {
           </section>
         </div>
 
-        <p className="help">같은 병원 방문의 글과 진료 문서는 한 번만 세요. 승인 전 진료 문서, 사진과 태그 수, 일정 완료 표시는 횟수에 들어가지 않아요.</p>
+        <p className="help">같은 병원 방문의 글과 진료 문서는 한 번만 세요. 승인 전 진료 문서, 사진·게시물·태그 수, 일정 완료 표시는 횟수에 들어가지 않아요.</p>
       </div>
     </>
   );

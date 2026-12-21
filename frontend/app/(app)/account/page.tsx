@@ -9,7 +9,7 @@ import { Modal, P1Badge, PageHeader } from "../../_components/ui";
 import { ageText, providerLabel, speciesLabel } from "../../_mock/data";
 import { NotifyEmailCard } from "./_components/NotifyEmailCard";
 
-/** 내 계정: 상단 우측 프로필에서 들어온다 (FR-003, FR-007, FR-057, FR-059). 반려동물 관리 진입점도 여기에 둔다 (FR-008) */
+/** 내 계정: 상단 우측 프로필에서 들어온다 (FR-003, FR-007, FR-008, FR-009). 반려동물 관리 진입점도 여기에 둔다 (FR-010) */
 export default function AccountPage() {
   const router = useRouter();
   const { account, pet, withdraw } = useMockState();
@@ -89,14 +89,14 @@ export default function AccountPage() {
           </span>
           <h2>탈퇴하면 모두 삭제돼요</h2>
           <ul className="stack small" style={{ gap: "var(--space-2)", paddingLeft: "var(--space-4)", listStyle: "disc" }}>
-            <li>사진 원본, 다이어리와 다이어리 전용 사진 사본</li>
+            <li>피드 게시물과 사진, 임시 보관 중인 앨범</li>
             <li>활동, 일정, 몸무게, 건강 메모, 진료 이력</li>
-            <li>챗봇 대화, 받은 알림, 예약된 알림, 카카오톡 공유 링크</li>
+            <li>챗봇 대화, 받은 알림, 예약된 알림</li>
             <li>반려동물 정보와 등록 이력, 계정 정보와 알림용 이메일</li>
           </ul>
           <div className="notice is-danger">
             <Icon name="alert" />
-            <span>유예기간이 없고 복구할 수 없어요. 탈퇴하는 즉시 로그인과 공유 링크가 막혀요. 백업에 남은 정보는 보관 기간이 지나면 사라지고, 법에 따라 보관해야 하는 정보만 따로 보관해요.</span>
+            <span>유예기간이 없고 복구할 수 없어요. 탈퇴하는 즉시 로그인과 기록 접근이 막혀요. 백업에 남은 정보는 보관 기간이 지나면 사라져요.</span>
           </div>
           <div className="row" style={{ justifyContent: "flex-end" }}>
             <button className="btn btn-ghost" type="button" onClick={() => setStep(null)}>
