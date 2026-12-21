@@ -33,7 +33,7 @@ class Notification(Base):
             name="ck_notifications_schedule",
         ),
         CheckConstraint(
-            "notification_type IN ('schedule', 'anniversary', 'album_ready', 'inactive', 'memory_recall', 'stats_report')",
+            "notification_type IN ('schedule', 'anniversary', 'inactive', 'memory_recall', 'stats_report')",
             name="ck_notifications_type",
         ),
         ForeignKeyConstraint(
@@ -60,19 +60,12 @@ class Notification(Base):
             name="fk_notifications_email_id",
             ondelete="SET NULL",
         ),
-        ForeignKeyConstraint(
-            ["album_id"],
-            ["albums.id"],
-            name="fk_notifications_album_id",
-            ondelete="SET NULL",
-        ),
         Index("ix_notifications_user_created", "user_id", text("created_at DESC")),
         Index("ix_notifications_user_unread", "user_id", postgresql_where=text("read_at IS NULL")),
         Index("ix_notifications_occurrence_id", "occurrence_id"),
         Index("ix_notifications_pet_id", "pet_id"),
         Index("ix_notifications_email_id", "email_id"),
         Index("ix_notifications_created_at", "created_at"),
-        Index("ix_notifications_album_id", "album_id"),
     )
 
     id: Mapped[uuid.UUID] = mapped_column(Uuid, default=uuid7)
@@ -80,7 +73,6 @@ class Notification(Base):
     pet_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
     notification_type: Mapped[str] = mapped_column(String(20))
     occurrence_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
-    album_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
     email_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
     dedupe_key: Mapped[str] = mapped_column(String(100))
     remind_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))

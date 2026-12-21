@@ -1,4 +1,4 @@
-"""앨범(P1) 테이블 (crumbie_schema_v1.4.sql과 같다)."""
+"""앨범(P1) 테이블 (crumbie_schema_v1.4.sql(v1.5 반영)과 같다)."""
 
 import uuid
 from datetime import date, datetime
@@ -28,7 +28,7 @@ class Album(Base):
     __table_args__ = (
         PrimaryKeyConstraint("id", name="pk_albums"),
         CheckConstraint(
-            "status IN ('preparing', 'review', 'rendering', 'completed', 'failed', 'expired')",
+            "status IN ('preparing', 'review', 'rendering', 'completed', 'failed')",
             name="ck_albums_status",
         ),
         CheckConstraint(
@@ -50,7 +50,6 @@ class Album(Base):
             ondelete="CASCADE",
         ),
         Index("ix_albums_pet_id", "pet_id", text("created_at DESC")),
-        Index("ix_albums_expires_at", "expires_at", postgresql_where=text("status <> 'expired'")),
     )
 
     id: Mapped[uuid.UUID] = mapped_column(Uuid, default=uuid7)
@@ -66,7 +65,6 @@ class Album(Base):
     )
     storage_key: Mapped[str | None] = mapped_column(String(255))
     completed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
-    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
     error_code: Mapped[str | None] = mapped_column(String(50))
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=text("now()")

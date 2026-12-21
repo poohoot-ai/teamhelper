@@ -3,6 +3,7 @@
 import uuid
 from collections.abc import Callable
 from datetime import timedelta
+from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
@@ -22,7 +23,9 @@ from app.models import Base
 CATALOG = {
     "columns": """
         SELECT table_schema, table_name, column_name, udt_name, is_nullable, column_default,
-               character_maximum_length, numeric_precision, numeric_scale, ordinal_position
+               character_maximum_length, numeric_precision, numeric_scale,
+               -- 마이그레이션이 지운 열은 번호를 비워 두므로 번호 대신 순서를 비교한다.
+               row_number() OVER (PARTITION BY table_schema, table_name ORDER BY ordinal_position)
         FROM information_schema.columns
         WHERE table_schema IN ('public', 'knowledge') AND table_name <> 'alembic_version'""",
     "vector": """
@@ -36,6 +39,7 @@ CATALOG = {
         SELECT schemaname, tablename, indexname, indexdef FROM pg_indexes
         WHERE schemaname IN ('public', 'knowledge') AND tablename <> 'alembic_version'""",
 }
+DESIGN_SQL = Path(__file__).parents[2] / "docs/design/crumbie_schema_v1.4.sql"
 TRIGGERS = "SELECT count(*) FROM pg_trigger WHERE NOT tgisinternal"
 
 
@@ -82,6 +86,22 @@ def test_models_match_migration(new_database: Callable[[], str], migrated_url: s
     models, migration = _catalog(url), _catalog(migrated_url)
     for name in CATALOG:
         assert models[name] == migration[name], name
+
+
+def test_migration_matches_design_sql(new_database: Callable[[], str], migrated_url: str):
+    """마이그레이션을 모두 적용한 DB가 설계 SQL(docs/design)로 만든 DB와 같다."""
+    if not DESIGN_SQL.exists():
+        pytest.skip("설계 SQL 파일이 없음")
+    url = new_database()
+    engine = create_engine(url)
+    raw = engine.raw_connection()
+    raw.driver_connection.execute(DESIGN_SQL.read_text(encoding="utf-8"))
+    raw.commit()
+    raw.close()
+    engine.dispose()
+    design, migration = _catalog(url), _catalog(migrated_url)
+    for name in CATALOG:
+        assert design[name] == migration[name], name
 
 
 def test_updated_at_changes(engine: Engine):
