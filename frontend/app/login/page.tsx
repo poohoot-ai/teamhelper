@@ -6,6 +6,8 @@ import { Icon } from "../_components/Icon";
 import { useMockState } from "../_components/MockState";
 import { Mascot, Modal } from "../_components/ui";
 import { providerLabel, providers, type Provider } from "../_mock/data";
+import { ProviderLogo } from "./_components/ProviderLogo";
+import styles from "./login.module.css";
 
 /** 목업 전용: 실제로는 카카오·구글 인증 화면에서 돌아온 결과에 따라 나뉜다 */
 const socialResults = [
@@ -78,12 +80,13 @@ export default function LoginPage() {
               <button
                 key={p}
                 type="button"
-                className="btn btn-outline btn-block"
+                className={`btn btn-block ${styles.social} ${styles[p]}`}
                 onClick={() => {
                   setNotice(null);
                   setProvider(p);
                 }}
               >
+                <ProviderLogo provider={p} />
                 {providerLabel[p]}로 계속하기
               </button>
             ))}

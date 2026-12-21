@@ -1,0 +1,21 @@
+/* 카카오·구글 공식 버튼 지침의 고정 값. 브랜드 색이라 테마 토큰을 쓰지 않고, 라이트·다크 모드에서 똑같이 보인다.
+   카카오: https://developers.kakao.com/docs/latest/ko/kakaologin/design-guide
+   구글: https://developers.google.com/identity/branding-guidelines */
+.social {
+  border-radius: 12px;
+}
+
+.social:hover {
+  box-shadow: var(--shadow-photo);
+}
+
+.kakao {
+  background: #fee500;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.google {
+  background: #ffffff;
+  border-color: #747775;
+  color: #1f1f1f;
+}
