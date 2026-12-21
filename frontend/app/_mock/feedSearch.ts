@@ -1,15 +1,15 @@
-import { TODAY, activityById, categories, type ActivityType, type Photo } from "./data";
+import { TODAY, categories, type Activity, type ActivityType, type Post } from "./data";
 
 /**
- * 목업용 자연어 사진 검색 (FR-066). 실제 해석은 백엔드가 한다.
- * 날짜·코멘트·태그·연결 활동의 텍스트만 검색하고 이미지 내용은 보지 않는다.
+ * 목업용 통합 피드 자연어 검색 (P1, FR-041). 실제 해석은 백엔드가 한다.
+ * 날짜·설명·확정한 태그·연결 활동의 텍스트만 검색하고 사진 속 장면을 다시 추론하지 않는다.
  */
 export type Condition = { kind: "year" | "month" | "season" | "activity" | "word"; value: string; label: string };
 
 const thisYear = Number(TODAY.slice(0, 4));
 const seasons: Record<string, number[]> = { 봄: [3, 4, 5], 여름: [6, 7, 8], 가을: [9, 10, 11], 겨울: [12, 1, 2] };
 const activityWords: Record<string, ActivityType> = { 산책: "walk", 미용: "grooming", 병원: "vet" };
-const stopWords = new Set(["사진", "사진만", "찾아줘", "보여줘", "찍은", "간", "한", "했던", "때", "그중", "것만", "에서"]);
+const stopWords = new Set(["사진", "사진만", "기록", "찾아줘", "보여줘", "찍은", "간", "한", "했던", "때", "그중", "것만", "에서"]);
 
 export function parseQuery(query: string): Condition[] {
   const out: Condition[] = [];
@@ -30,8 +30,8 @@ export function parseQuery(query: string): Condition[] {
   return out;
 }
 
-export function matchPhoto(p: Photo, conditions: Condition[]) {
-  const activity = activityById(p.activityId);
+export function matchPost(p: Post, activities: Activity[], conditions: Condition[]) {
+  const activity = activities.find((a) => a.id === p.activityId);
   const month = Number(p.date.slice(5, 7));
   return conditions.every((c) => {
     switch (c.kind) {
@@ -44,7 +44,7 @@ export function matchPhoto(p: Photo, conditions: Condition[]) {
       case "activity":
         return activity?.category === c.value;
       case "word":
-        return [p.comment, ...p.tags, activity?.title ?? "", activity ? categories[activity.category].label : ""].some((t) => t.includes(c.value));
+        return [p.text, ...p.tags, activity?.title ?? "", activity ? categories[activity.category].label : ""].some((t) => t.includes(c.value));
     }
   });
 }

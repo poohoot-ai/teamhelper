@@ -58,7 +58,7 @@ export default function HealthPage() {
       />
 
       <div className="stack-lg">
-        {/* 몸무게: 건강관리의 측정 항목은 몸무게만 있다 (FR-031, FR-032) */}
+        {/* 몸무게: 건강관리의 측정 항목은 몸무게만 있다 (FR-050, FR-051) */}
         <section className="card">
           <div className="card-head">
             <h2>몸무게 변화</h2>
@@ -134,7 +134,7 @@ export default function HealthPage() {
           )}
         </section>
 
-        {/* 건강 프로필: 미기록은 "없음"과 구분 (FR-030) */}
+        {/* 건강 프로필: 미기록은 "없음"과 구분 (FR-049) */}
         <section className="card">
           <div className="card-head">
             <h2>건강 프로필</h2>
@@ -178,7 +178,7 @@ export default function HealthPage() {
           </div>
         </section>
 
-        {/* 건강 메모 (FR-034) / 진료 이력 (FR-033) */}
+        {/* 건강 메모 (FR-053) / 진료 이력 (FR-052) */}
         <section className="card">
           <div className="seg" role="group" aria-label="기록 종류" style={{ marginBottom: "var(--space-3)" }}>
             <button type="button" aria-pressed={tab === "notes"} onClick={() => setTab("notes")}>
@@ -250,7 +250,7 @@ export default function HealthPage() {
             </>
           ) : (
             <>
-              <p className="help">진단서·검사결과지·처방전에서 읽고 보호자가 승인한 내용이에요. 승인한 진료는 병원 방문 1회로 세고, 같은 방문을 글로도 남겼다면 연결해 한 번만 세요.</p>
+              <p className="help">진료 문서에서 읽거나 직접 입력하고 보호자가 승인한 내용이에요. 승인한 진료는 병원 방문 1회로 세고, 같은 방문을 글로도 남겼다면 연결해 한 번만 세요.</p>
               <ul className="list">
                 {visits.map((r) => (
                   <li key={r.id} className="list-row" style={{ alignItems: "flex-start" }}>
@@ -264,7 +264,7 @@ export default function HealthPage() {
                         <strong>{r.summary}</strong>
                       </div>
                       <span className="muted small">
-                        {r.hospital} · {r.date.slice(0, 4)}년 ·{" "}
+                        {r.hospital} · {r.date.slice(0, 4)}년 · {measureSourceLabel[r.source]} ·{" "}
                         <Link href={calendarHref({ id: r.activityId, date: r.date })} className="link">
                           병원 방문 활동과 연결됨
                         </Link>
@@ -323,7 +323,7 @@ export default function HealthPage() {
         <div className="notice">
           <Icon name="shield" />
           <span>
-            진단서 원본은 보관하지 않아요. 필요한 진료 항목만 저장하고 원본과 임시 파일은 바로 폐기해요. 크럼비는 질병 진단, 정상·이상 판정, 치료·투약량 추천을 하지
+            진료 문서 원본은 보관하지 않아요. 필요한 진료 항목만 저장하고 원본과 임시 파일은 바로 폐기해요. 크럼비는 질병 진단, 정상·이상 판정, 치료·투약량 추천을 하지
             않아요.
           </span>
         </div>

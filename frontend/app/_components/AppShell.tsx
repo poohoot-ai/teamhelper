@@ -7,12 +7,11 @@ import { Icon } from "./Icon";
 import { useMockState } from "./MockState";
 import { EmptyState, Mascot } from "./ui";
 
-/** 사이드바 메뉴 (기획서 5.1). 알림·내 계정은 상단 우측 아이콘에서만 들어가고, 반려동물 관리는 내 계정 안에 있다. */
+/** 사이드바 메뉴 (기획서 3.3, FR-078). 앨범 만들기는 통합 피드 안에서 시작한다. 알림·내 계정은 상단 우측 아이콘에서만 들어가고, 반려동물 관리는 내 계정 안에 있다. */
 const mainNav = [
   { href: "/", label: "홈", icon: "home" },
   { href: "/chat", label: "AI 챗봇", icon: "chat" },
-  { href: "/photos", label: "사진첩", icon: "image" },
-  { href: "/diary", label: "다이어리", icon: "book" },
+  { href: "/feed", label: "통합 피드", icon: "image" },
   { href: "/health", label: "건강관리", icon: "heart" },
   { href: "/calendar", label: "캘린더", icon: "calendar" },
   { href: "/stats", label: "통계", icon: "chart" },
@@ -20,7 +19,7 @@ const mainNav = [
 
 const tabNav = [
   { href: "/", label: "홈", icon: "home" },
-  { href: "/photos", label: "사진첩", icon: "image" },
+  { href: "/feed", label: "피드", icon: "image" },
   { href: "/chat", label: "챗봇", icon: "chat", center: true },
   { href: "/calendar", label: "캘린더", icon: "calendar" },
 ];
@@ -117,7 +116,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <span>크럼비</span>
           </Link>
           <span className="mockup-badge">UI 목업</span>
-          {/* 첫 번째 알림, 두 번째 프로필 (FR-058, FR-003) */}
+          {/* 첫 번째 알림, 두 번째 프로필 (FR-077, FR-003) */}
           <div className="topbar-actions">
             <Link
               href="/notifications"

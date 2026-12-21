@@ -72,7 +72,7 @@ export function Rows({ rows }: { rows: Row[] }) {
 }
 
 /**
- * 자동 저장 결과 카드 (FR-012, FR-027). 일반 기록은 승인 버튼 없이 저장하고,
+ * 자동 저장 결과 카드 (FR-020, FR-045). 일반 기록은 승인 버튼 없이 저장하고,
  * 저장한 뒤 상세·수정·삭제로 갈 수 있게 한다. 저장에 실패하면 다시 시도할 수 있다.
  */
 export function SavedCard({
@@ -83,6 +83,7 @@ export function SavedCard({
   note,
   deletedNote,
   startFailed,
+  onDelete,
 }: {
   title: string;
   rows: Row[];
@@ -91,6 +92,7 @@ export function SavedCard({
   note?: React.ReactNode;
   deletedNote: string;
   startFailed?: boolean;
+  onDelete?: () => void;
 }) {
   const [state, setState] = useState<"saved" | "failed" | "deleted">(startFailed ? "failed" : "saved");
   return (
@@ -119,7 +121,14 @@ export function SavedCard({
             <Link href={href} className="btn btn-outline btn-sm">
               {hrefLabel}
             </Link>
-            <button className="btn btn-ghost btn-sm" type="button" onClick={() => setState("deleted")}>
+            <button
+              className="btn btn-ghost btn-sm"
+              type="button"
+              onClick={() => {
+                onDelete?.();
+                setState("deleted");
+              }}
+            >
               삭제
             </button>
           </div>

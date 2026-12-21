@@ -1,15 +1,17 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
+import { useMockState } from "../../../_components/MockState";
 import { CatChip, Modal } from "../../../_components/ui";
-import { TODAY, activitySourceLabel, fmtDate, type Activity, type OccurrenceStatus, type Schedule } from "../../../_mock/data";
+import { TODAY, activitySourceLabel, fmtDate, hasReminder, postHref, type Activity, type OccurrenceStatus, type Schedule } from "../../../_mock/data";
 
 const statusText: Record<OccurrenceStatus, string> = { planned: "예정", done: "완료", skipped: "건너뜀" };
 
 type Target = { kind: "activity"; item: Activity } | { kind: "schedule"; item: Schedule };
 
-/** 선택한 날짜의 활동·일정 상세. 일정 완료는 활동을 새로 만들지 않는다 (FR-048) */
+/** 선택한 날짜의 활동·일정 상세. 일정 완료는 활동을 새로 만들지 않는다 (FR-067) */
 export function DayDetail({
   date,
   focusId,
@@ -25,6 +27,7 @@ export function DayDetail({
   onActivities: React.Dispatch<React.SetStateAction<Activity[]>>;
   onSchedules: React.Dispatch<React.SetStateAction<Schedule[]>>;
 }) {
+  const { posts, setPosts } = useMockState();
   const [editing, setEditing] = useState<Target | null>(null);
   const [deleting, setDeleting] = useState<Target | null>(null);
 
@@ -59,6 +62,13 @@ export function DayDetail({
               <span className="muted small">
                 지난 활동 · {a.slot ?? "시간대 미입력"} · {activitySourceLabel[a.source]}
               </span>
+              {posts
+                .filter((p) => p.activityId === a.id)
+                .map((p) => (
+                  <Link key={p.id} href={postHref(p.id)} className="link small ellipsis">
+                    {p.text || "설명 없는 사진"}
+                  </Link>
+                ))}
             </div>
             {tools({ kind: "activity", item: a })}
           </li>
@@ -66,7 +76,7 @@ export function DayDetail({
         {schedules.map((s) => {
           const status = s.status ?? "planned";
           const linked = activities.find((a) => a.id === s.activityId);
-          const candidates = activities.filter((a) => a.category === s.category);
+          const candidates = activities.filter((a) => a.category === (s.category === "vaccine" ? "vet" : s.category));
           return (
             <li key={s.id} className={`list-row${s.id === focusId ? " is-selected" : ""}`} style={{ alignItems: "flex-start" }}>
               <CatChip cat={s.category} dashed />
@@ -75,6 +85,7 @@ export function DayDetail({
                 <span className="muted small num">
                   일정 · {s.time ?? "시간 미정"} · {statusText[status]}
                   {s.repeat && ` · ${s.repeat} 반복`}
+                  {!hasReminder(s.category) && " · 알림 없음"}
                 </span>
                 {status === "done" &&
                   (linked ? (
@@ -117,7 +128,7 @@ export function DayDetail({
       </ul>
 
       <p className="help" style={{ marginTop: "var(--space-3)" }}>
-        일정 완료는 통계 횟수에 들어가지 않아요. 반복 일정은 회차마다 따로 표시해요.
+        일정 완료는 통계 횟수에 들어가지 않아요. 반복 일정은 회차마다 따로 표시하고, 지정한 날이 없는 달에는 말일로 잡아요. 산책 일정은 알림을 보내지 않아요.
       </p>
 
       {editing && (
@@ -181,7 +192,7 @@ export function DayDetail({
           <h2>{deleting.kind === "activity" ? "활동을 삭제할까요?" : "일정을 삭제할까요?"}</h2>
           <p className="muted">
             {deleting.kind === "activity"
-              ? `${deleting.item.title} 기록이 캘린더와 통계에서 사라져요. 저장한 다이어리와 사진은 그대로 남아요.`
+              ? `${deleting.item.title} 기록이 캘린더와 통계에서 사라져요. 연결된 피드 게시물과 사진은 그대로 남아요.`
               : `${deleting.item.title} 일정과 예약된 알림이 사라져요.${deleting.item.repeat ? " 이번 회차만 삭제하고 다른 회차는 남아요." : ""}`}
           </p>
           <div className="row" style={{ justifyContent: "flex-end" }}>
@@ -193,7 +204,10 @@ export function DayDetail({
               type="button"
               onClick={() => {
                 const { id } = deleting.item;
-                if (deleting.kind === "activity") onActivities((xs) => xs.filter((x) => x.id !== id));
+                if (deleting.kind === "activity") {
+                  onActivities((xs) => xs.filter((x) => x.id !== id));
+                  setPosts((xs) => xs.map((x) => (x.activityId === id ? { ...x, activityId: null } : x)));
+                }
                 else onSchedules((xs) => xs.filter((x) => x.id !== id));
                 setDeleting(null);
               }}

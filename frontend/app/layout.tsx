@@ -5,7 +5,7 @@ import { MockStateProvider } from "./_components/MockState";
 
 export const metadata: Metadata = {
   title: "크럼비 · 반려동물 성장 기록",
-  description: "AI 기반 반려동물 성장 기록·다이어리 및 생활 관리 플랫폼 (UI 목업)",
+  description: "AI 기반 반려동물 성장·건강 기록 관리 서비스 (UI 목업)",
 };
 
 export const viewport: Viewport = {

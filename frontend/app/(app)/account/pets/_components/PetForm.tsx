@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { TODAY, monthsSince, speciesEmoji, speciesLabel, type AgeUnit, type Pet } from "../../../../_mock/data";
 
-/** 반려동물 등록·정보 수정 폼 (FR-008). 이름·종류·나이는 필수, 생년월일·입양일은 선택 */
+/** 반려동물 등록·정보 수정 폼 (FR-010). 이름·종류·나이는 필수, 생년월일·입양일은 선택 */
 export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pet) => void; onCancel?: () => void }) {
   const [name, setName] = useState(pet?.name ?? "");
   const [species, setSpecies] = useState<Pet["species"] | null>(pet?.species ?? null);

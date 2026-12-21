@@ -3,24 +3,10 @@
 import Link from "next/link";
 import { use, useState } from "react";
 import { Icon } from "../../_components/Icon";
+import { useMockState } from "../../_components/MockState";
 import { PageHeader } from "../../_components/ui";
-import { TODAY, activities, categories, firstParam, fmtDate, schedules, toDate, toIso, type Category, type SearchParams } from "../../_mock/data";
+import { TODAY, categories, firstParam, fmtDate, schedules, toDate, toIso, type Category, type SearchParams } from "../../_mock/data";
 import { DayDetail } from "./_components/DayDetail";
-
-/** 범례용 일정 카테고리 (알림 및 일정 관리 정책 2절). 테마 토큰이 부족해 일부 색은 기존 토큰을 재사용한다. */
-const legendCategories = [
-  { label: "병원", color: "var(--cat-vet)" },
-  { label: "투약", color: "var(--cat-health)" },
-  { label: "접종", color: "var(--cat-schedule)" },
-  { label: "미용", color: "var(--cat-grooming)" },
-  { label: "위생", color: "var(--cat-play)" },
-  { label: "산책", color: "var(--cat-walk)" },
-  { label: "운동", color: "var(--cat-meal)" },
-  { label: "돌봄", color: "var(--cat-daycare)" },
-  { label: "교육", color: "var(--color-warning)" },
-  { label: "외출", color: "var(--color-memorial)" },
-  { label: "기타", color: "var(--color-text-muted)" },
-];
 
 export default function CalendarPage({ searchParams }: { searchParams: SearchParams }) {
   const params = use(searchParams);
@@ -29,7 +15,7 @@ export default function CalendarPage({ searchParams }: { searchParams: SearchPar
 
   const [selected, setSelected] = useState(initialDate);
   const [ym, setYm] = useState(() => ({ y: Number(initialDate.slice(0, 4)), m: Number(initialDate.slice(5, 7)) - 1 }));
-  const [acts, setActs] = useState(activities);
+  const { activities: acts, setActivities: setActs } = useMockState();
   const [plans, setPlans] = useState(schedules);
 
   const first = new Date(ym.y, ym.m, 1);
@@ -78,7 +64,7 @@ export default function CalendarPage({ searchParams }: { searchParams: SearchPar
           <span>
             <i style={{ boxShadow: "inset 0 0 0 2px var(--color-text-muted)", borderRadius: "50%" }} /> 일정
           </span>
-          {legendCategories.map((c) => (
+          {Object.values(categories).map((c) => (
             <span key={c.label}>
               <i style={{ background: c.color }} />
               {c.label}

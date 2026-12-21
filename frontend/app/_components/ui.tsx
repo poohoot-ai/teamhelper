@@ -1,6 +1,6 @@
 "use client";
 
-import { categories, shortDate, speciesEmoji, type Category, type Pet, type Photo } from "../_mock/data";
+import { categories, speciesEmoji, type Category, type Pet, type Photo } from "../_mock/data";
 import { Icon } from "./Icon";
 import { usePet } from "./MockState";
 
@@ -27,7 +27,7 @@ export function PhotoThumb({ photo, ratio = "1 / 1" }: { photo: Photo; ratio?: s
         background: `linear-gradient(135deg, hsl(${photo.hue} 70% 82%), hsl(${(photo.hue + 40) % 360} 60% 66%))`,
       }}
       role="img"
-      aria-label={`${photo.date} ${pet.name} - ${photo.comment || "설명 없는 사진"}`}
+      aria-label={`${pet.name} 사진 - ${photo.label}`}
     >
       <span className="photo-scene" aria-hidden="true">
         {photo.scene}
@@ -131,12 +131,11 @@ export function Polaroid({
   tapeIndex?: number;
   ratio?: string;
 }) {
-  const cap = caption === undefined ? `${shortDate(photo.date)} ${photo.comment}` : caption;
   return (
-    <figure className={`polaroid${cap ? "" : " no-cap"}`} style={{ margin: 0 }}>
+    <figure className={`polaroid${caption ? "" : " no-cap"}`} style={{ margin: 0 }}>
       {tape && <Tape index={tapeIndex} />}
       <PhotoThumb photo={photo} ratio={ratio} />
-      {cap && <figcaption className="polaroid-cap">{cap}</figcaption>}
+      {caption && <figcaption className="polaroid-cap">{caption}</figcaption>}
     </figure>
   );
 }
