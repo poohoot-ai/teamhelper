@@ -88,11 +88,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="shell is-rail">
-      {/* 데스크톱 사이드바는 아이콘만 보이고, 마우스를 올리거나 키보드로 들어오면 메뉴명을 펼쳐 보여준다 */}
+      {/* 데스크톱 사이드바는 아이콘만 보이고, 마우스를 올리거나 키보드로 들어오면 메뉴명을 펼쳐 보여준다.
+          터치는 펼치지 않고 바로 이동한다. 펼친 채로 남아 콘텐츠를 가리지 않게 하기 위해서다 (FR-078, NFR-028) */}
       <aside
         className={`shell-side${peek ? " is-peek" : ""}`}
-        onMouseEnter={() => setPeek(true)}
-        onMouseLeave={() => setPeek(false)}
+        onPointerEnter={(e) => e.pointerType !== "touch" && setPeek(true)}
+        onPointerLeave={(e) => setPeek(e.currentTarget.querySelector(":focus-visible") !== null)}
         onFocus={(e) => e.target.matches(":focus-visible") && setPeek(true)}
         onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setPeek(false)}
       >
@@ -115,7 +116,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Mascot size={28} />
             <span>크럼비</span>
           </Link>
-          <span className="mockup-badge">UI 목업</span>
           {/* 첫 번째 알림, 두 번째 프로필 (FR-077, FR-003) */}
           <div className="topbar-actions">
             <Link
