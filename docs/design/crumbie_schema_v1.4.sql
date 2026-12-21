@@ -1,4 +1,4 @@
--- Crumbie schema, generated from DB design v1.4.1 (draft, plan v3.0.6). PostgreSQL 16 + pgvector.
+-- Crumbie schema, generated from DB design v1.5 (draft, plan v3.0.6; audio kind removed for realtime STT). PostgreSQL 16 + pgvector.
 
 CREATE EXTENSION IF NOT EXISTS vector;
 
@@ -163,7 +163,7 @@ CREATE TABLE message_attachments (
   temp_document_id uuid,
   created_at timestamptz DEFAULT now() NOT NULL,
   CONSTRAINT pk_message_attachments PRIMARY KEY (id),
-  CONSTRAINT ck_message_attachments_kind CHECK (kind IN ('photo', 'document', 'audio')),
+  CONSTRAINT ck_message_attachments_kind CHECK (kind IN ('photo', 'document')),
   CONSTRAINT ck_message_attachments_target CHECK (CASE WHEN kind = 'photo' THEN temp_document_id IS NULL ELSE photo_id IS NULL END)
 );
 
@@ -386,7 +386,7 @@ CREATE TABLE temp_documents (
   created_at timestamptz DEFAULT now() NOT NULL,
   updated_at timestamptz DEFAULT now() NOT NULL,
   CONSTRAINT pk_temp_documents PRIMARY KEY (id),
-  CONSTRAINT ck_temp_documents_kind CHECK (kind IN ('medical_document', 'audio')),
+  CONSTRAINT ck_temp_documents_kind CHECK (kind IN ('medical_document')),
   CONSTRAINT ck_temp_documents_status CHECK (status IN ('uploaded', 'processing', 'needs_confirmation', 'review', 'completed', 'cancelled', 'failed', 'expired')),
   CONSTRAINT ck_temp_documents_disposed CHECK (status NOT IN ('completed', 'cancelled', 'failed', 'expired') OR (storage_key IS NULL AND masked_storage_key IS NULL AND draft IS NULL AND disposed_at IS NOT NULL))
 );
