@@ -8,20 +8,30 @@
 | 프로젝트명 | 크럼비(Crumbie) — AI 기반 반려동물 성장·건강 기록 관리 서비스 |
 | 팀 | AIO 2기 2팀 · 팀 헬퍼 |
 | 작성일 | 2026.12.20 |
-| 버전 | v1.4 (임시) |
+| 버전 | v1.4.1 (임시) |
 | DBMS | PostgreSQL + pgvector |
-| 기준 문서 | 프로젝트 기획서 및 요구사항 정의서 v3.0.6(팀 검토안, 2026.12.20), 알림 및 일정 관리 정책 v2.9. 두 문서가 다르면 기획서를 따른다 |
+| 기준 문서 | 프로젝트 기획서 및 요구사항 정의서 v3.0.6(팀 검토안, 2026.12.20), 알림 및 일정 관리 정책 v3.0.6. 두 문서가 다르면 기획서를 따른다 |
 | 설계 범위 | P0(필수)와 P1(확장) 전체. P2는 나중에 기록을 옮기지 않도록 필요한 컬럼과 테이블을 미리 두고, P3은 12장에 확장 방법을 적는다. |
 
 ### 변경 이력
 
 | 버전 | 날짜 | 작성자 | 변경 내용 |
 |---|---|---|---|
+| v1.4.1 (임시) | 2026.12.21 | 팀 헬퍼 | 앨범 24시간 보관·만료와 완성 알림 삭제. 자세한 내용은 아래 표 참조 |
 | v1.4 (임시) | 2026.12.20 | 팀 헬퍼 | 기획서 v3.0.6 반영. 다이어리·공유 삭제, 사진 상황 분류와 그룹 확인, 글만 있는 게시물, 일회성 앨범(P1), 진료 기록 직접 입력. 자세한 내용은 아래 표 참조 |
 | v1.3 (임시) | 2026.12.20 | 팀 헬퍼 | P2 대비. `pet_members`, `pet_invitations` 추가, 기록 테이블 8개에 `created_by`, `pets.status`, `knowledge_documents.life_stages`, P2 알림·안내 유형 추가. 다이어리 사진 수 제한을 서버로 옮김(DB는 10장까지). P0·P1 동작은 그대로 |
 | v1.2 (임시) | 2026.12.20 | 팀 헬퍼 | 기획서 v2.9와 4회차 멘토링 내용 반영 |
 | v1.1 | 2026.12.18 | 팀 헬퍼 | API 설계서에 맞춰 6.2절 JSONB 구조 보완(messages.result, temp_documents.draft, diaries.body). 테이블과 컬럼 변경 없음 |
 | v1.0 | 2026.12.18 | 팀 헬퍼 | 최초 작성 |
+
+### v1.4.1에서 바뀐 것
+
+| 바뀐 내용 | 대상 | 요구사항 |
+|---|---|---|
+| 앨범 만료 상태와 만료 시각 삭제 | `albums.expires_at`, `ix_albums_expires_at` 삭제, `ck_albums_status`에서 expired 제거 | FR-060, FR-063(P1) |
+| 앨범 완성 알림 삭제 | `notifications.album_id`, `fk_notifications_album_id`, `ix_notifications_album_id` 삭제, `ck_notifications_type`에서 album_ready 제거 | FR-072(P1) |
+
+`crumbie_schema_v1.4.sql`도 함께 바꿨다. 백엔드의 첫 마이그레이션(0001)과 모델은 아직 v1.4이며, #73과 #123에서 새 마이그레이션으로 맞춘다.
 
 ### v1.4에서 바뀐 것
 
@@ -32,7 +42,7 @@
 | 다이어리와 외부 공유 삭제 | `diaries`, `diary_photos`, `share_links` 삭제 | 기획서 2.2 |
 | 게시물을 사진 0~10장과 글로 확장. 날짜, 태그, 활동 연결을 사진에서 게시물로 옮김 | `photo_posts` → `feed_posts`, `photo_tags` → `feed_post_tags`, `activity_tags` 삭제 | FR-028, FR-029, FR-033, FR-046 |
 | 사진을 2장씩 AI로 검수해 상황별 그룹을 제안하고 확인 후 저장 | `upload_batches` 추가, `photos.batch_id`·`batch_position`·`analysis` | FR-030, FR-035, FR-036 |
-| 일회성 앨범과 24시간 보관(잠정) | `albums` 추가, `notifications.album_id` | FR-058~063(P1) |
+| 일회성 앨범 (v1.4.1에서 보관 방식 변경) | `albums` 추가 | FR-058~063(P1) |
 | 외부 전송 동의, 전송을 보류했을 때 직접 입력 | `temp_documents.consented_at`, `medical_visits.entry_method` | FR-048, NFR-007 |
 | 이메일에 병원·투약·접종·기타는 범용 문구만 사용 | 구조 변경 없음(`outbound_emails` 규칙) | 기획서 7.2, NFR-025 |
 
@@ -184,7 +194,6 @@ erDiagram
     schedule_occurrences |o--o{ notifications : "알림을 보낸다"
     pets |o--o{ notifications : "알림의 대상이 된다"
     outbound_emails |o--o{ notifications : "알림을 묶어 보낸다"
-    albums |o--o{ notifications : "완성을 알린다"
     users ||--o{ outbound_emails : "이메일을 받는다"
     knowledge_documents ||--o{ knowledge_chunks : "조각으로 나뉜다"
     pets ||--o{ guidance_events : "안내 대상이 된다"
@@ -520,7 +529,6 @@ erDiagram
         jsonb pages "쪽 구성"
         varchar storage_key "결과 파일 경로"
         timestamptz completed_at "완료 일시"
-        timestamptz expires_at "만료 일시"
         varchar error_code "실패 사유 코드"
     }
 ```
@@ -538,7 +546,6 @@ erDiagram
     schedule_occurrences |o--o{ notifications : "알림을 보낸다"
     pets |o--o{ notifications : "알림의 대상이 된다"
     outbound_emails |o--o{ notifications : "알림을 묶어 보낸다"
-    albums |o--o{ notifications : "완성을 알린다"
     users ||--o{ outbound_emails : "이메일을 받는다"
     schedules {
         uuid id PK "ID"
@@ -571,7 +578,6 @@ erDiagram
         uuid pet_id FK "반려동물 ID"
         varchar notification_type "알림 유형"
         uuid occurrence_id FK "일정 회차 ID"
-        uuid album_id FK "앨범 ID"
         uuid email_id FK "이메일 ID"
         varchar dedupe_key UK "중복 방지 키"
         timestamptz remind_at "알림 기준 일시"
@@ -719,7 +725,6 @@ erDiagram
 | `schedule_occurrences` | `notifications` | 1:N | `occurrence_id` → `id` | 일정을 지워도 받은 알림은 유지 |
 | `pets` | `notifications` | 1:N | `pet_id` → `id` | 계정 단위 알림은 반려동물 없이 존재 |
 | `outbound_emails` | `notifications` | 1:N | `email_id` → `id` | 같은 날 일정 알림 여러 건을 메일 한 통에 묶음 |
-| `albums` | `notifications` | 1:N | `album_id` → `id` | 앨범이 만료돼도 받은 알림은 유지 |
 | `users` | `outbound_emails` | 1:N | `user_id` → `id` | 회원 1명에게 날짜별로 여러 통 |
 | `knowledge_documents` | `knowledge_chunks` | 1:N | `document_id` → `id` | 문서를 교체하면 조각도 교체 |
 | `pets` | `guidance_events` | 1:N | `(pet_id, user_id)` → `(id, user_id)` | 반려동물 1마리에 안내 여러 건 |
@@ -1624,7 +1629,7 @@ erDiagram
 
 | 항목 | 내용 |
 |---|---|
-| 설명 | 통합 피드에서 요청한 일회성 앨범이다. 사진 배열과 문구를 제안하고, 보호자가 확인하면 PDF를 만들어 24시간만 보관한다. |
+| 설명 | 통합 피드에서 요청한 일회성 앨범이다. 사진 배열과 문구를 제안하고, 보호자가 최종 확정하면 PDF를 만들어 바로 내려받게 한다. 내려받거나 취소하면 파일과 행을 지운다. |
 | 관련 요구사항 | FR-058~063(P1) |
 | 접근 권한 | 본인 계정만 |
 
@@ -1635,15 +1640,14 @@ erDiagram
 | `id` | ID | uuid | N | 앱 생성(UUID v7) | PK | 앨범 요청을 구분하는 ID이다. |
 | `user_id` | 회원 ID | uuid | N | - | FK | 기록 주인인 회원의 ID(users.id)이다. |
 | `pet_id` | 반려동물 ID | uuid | N | - | FK | 기록 대상 반려동물의 ID(pets.id)이다. |
-| `status` | 처리 상태 | varchar(15) | N | `'preparing'` |  | preparing(구성 중), review(확인 대기), rendering(파일 만드는 중), completed(완료), failed(실패), expired(만료). |
+| `status` | 처리 상태 | varchar(15) | N | `'preparing'` |  | preparing(구성 중), review(확인 대기), rendering(파일 만드는 중), completed(내려받기 대기), failed(실패). |
 | `title` | 제목 | varchar(50) | N | - |  | 앨범 제목이다. 말하지 않으면 기간으로 정한다. |
 | `topic` | 주제 | varchar(50) | Y | - |  | 보호자가 고른 주제이다. 없으면 비운다. |
 | `period_start` | 기간 시작일 | date | N | - |  | 앨범에 담을 첫 날짜이다. |
 | `period_end` | 기간 종료일 | date | N | - |  | 앨범에 담을 마지막 날짜이다. |
-| `pages` | 쪽 구성 | jsonb | N | `'[]'` |  | 쪽마다 넣을 사진 ID와 문구이다. 만료되면 비운다. |
-| `storage_key` | 결과 파일 경로 | varchar(255) | Y | - |  | 만든 PDF의 저장소 키이다. 파일을 지우면 비운다. |
+| `pages` | 쪽 구성 | jsonb | N | `'[]'` |  | 쪽마다 넣을 사진 ID와 문구이다. 실패해도 남겨 다시 시도할 때 쓴다. |
+| `storage_key` | 결과 파일 경로 | varchar(255) | Y | - |  | 만든 PDF의 저장소 키이다. 내려받기를 기다리는 동안에만 있다. |
 | `completed_at` | 완료 일시 | timestamptz | Y | - |  | PDF를 다 만든 시각이다. |
-| `expires_at` | 만료 일시 | timestamptz | N | - |  | 요청이나 결과를 지우는 시각이다. 완료하면 완료 시각부터 24시간으로 다시 정한다(잠정). |
 | `error_code` | 실패 사유 코드 | varchar(50) | Y | - |  | 실패 사유이다. 기록 내용은 넣지 않는다. |
 | `created_at` | 생성 일시 | timestamptz | N | `now()` |  | 행이 만들어진 시각이다. |
 | `updated_at` | 수정 일시 | timestamptz | N | `now()` |  | 행을 마지막으로 고친 시각이다. DB 트리거가 자동으로 갱신한다. |
@@ -1652,7 +1656,7 @@ erDiagram
 
 | 제약명 | 조건 | 막는 것 |
 |---|---|---|
-| `ck_albums_status` | `status IN ('preparing', 'review', 'rendering', 'completed', 'failed', 'expired')` | 정해진 상태값만 허용 |
+| `ck_albums_status` | `status IN ('preparing', 'review', 'rendering', 'completed', 'failed')` | 정해진 상태값만 허용 |
 | `ck_albums_completed` | `(status = 'completed') = (storage_key IS NOT NULL) AND (status <> 'completed' OR completed_at IS NOT NULL)` | 완료일 때만 결과 파일이 존재 |
 | `ck_albums_period` | `period_start <= period_end` | 시작일이 종료일보다 늦을 수 없음 |
 | `ck_albums_pages` | `jsonb_typeof(pages) = 'array'` | 구성은 목록 형태로만 저장 |
@@ -1663,7 +1667,6 @@ erDiagram
 |---|---|---|---|
 | `pk_albums` | id | PK(자동) | ID로 1건 조회 |
 | `ix_albums_pet_id` | pet_id, created_at DESC | 일반 | 진행 중인 요청 확인, 중복 요청 억제 |
-| `ix_albums_expires_at` | expires_at (조건: `status <> 'expired'`) | 부분 | 만료된 결과 정리 작업 |
 
 > 영구 앨범 목록과 사진 사본은 두지 않는다. 원본 기록이 바뀌어도 이미 만든 파일은 바뀌지 않는다.
 >
@@ -1777,9 +1780,8 @@ erDiagram
 | `id` | ID | uuid | N | 앱 생성(UUID v7) | PK | 알림을 구분하는 ID이다. |
 | `user_id` | 회원 ID | uuid | N | - | FK, UK | 알림을 받은 회원의 ID(users.id)이다. |
 | `pet_id` | 반려동물 ID | uuid | Y | - | FK | 알림과 관련된 반려동물의 ID(pets.id)이다. 미접속처럼 계정에 보내는 알림은 비워 둔다. |
-| `notification_type` | 알림 유형 | varchar(20) | N | - |  | schedule(일정), anniversary(기념일, P1), album_ready(앨범 완성, P1), inactive(미접속, P1), memory_recall(추억 회고, P2 보류), stats_report(통계 리포트, P2). |
+| `notification_type` | 알림 유형 | varchar(20) | N | - |  | schedule(일정), anniversary(기념일, P1), inactive(미접속, P1), memory_recall(추억 회고, P2 보류), stats_report(통계 리포트, P2). |
 | `occurrence_id` | 일정 회차 ID | uuid | Y | - | FK | 알림 대상 회차의 ID(schedule_occurrences.id)이다. 일정을 지우면 비워진다. |
-| `album_id` | 앨범 ID | uuid | Y | - | FK | 완성한 앨범의 ID(albums.id)이다. 앨범을 지우면 비워진다. |
 | `email_id` | 이메일 ID | uuid | Y | - | FK | 이 알림이 담긴 이메일의 ID(outbound_emails.id)이다. 비어 있으면 앱 알림만 보낸 것이다. |
 | `dedupe_key` | 중복 방지 키 | varchar(100) | N | - | UK | 같은 알림을 알아보는 값이다(예: occurrence:<회차 ID>). |
 | `remind_at` | 알림 기준 일시 | timestamptz | N | - |  | 알림을 보내기로 한 시각이다. 일정과 기념일은 당일 오전 6시(한국 시각)이다. |
@@ -1794,7 +1796,7 @@ erDiagram
 | 제약명 | 조건 | 막는 것 |
 |---|---|---|
 | `ck_notifications_schedule` | `notification_type <> 'schedule' OR target_date IS NOT NULL` | 일정 알림에는 이동할 날짜가 반드시 존재 |
-| `ck_notifications_type` | `notification_type IN ('schedule', 'anniversary', 'album_ready', 'inactive', 'memory_recall', 'stats_report')` | 정해진 유형만 허용 |
+| `ck_notifications_type` | `notification_type IN ('schedule', 'anniversary', 'inactive', 'memory_recall', 'stats_report')` | 정해진 유형만 허용 |
 
 **인덱스**
 
@@ -1808,7 +1810,6 @@ erDiagram
 | `ix_notifications_pet_id` | pet_id | 일반 | 반려동물 삭제 시 알림 삭제 |
 | `ix_notifications_email_id` | email_id | 일반 | 메일에 묶인 알림 조회 |
 | `ix_notifications_created_at` | created_at | 일반 | 30일 지난 알림 정리 |
-| `ix_notifications_album_id` | album_id | 일반 | 앨범 삭제 시 연결 해제 |
 
 #### 5.6.4 outbound_emails (이메일 발송)
 
@@ -2063,7 +2064,7 @@ erDiagram
 | `photos.review_status` | pending → passed, needs_check, failed | failed는 다시 시도하면 pending으로 돌아간다. 보호자가 그룹을 확인하고 저장하면 needs_check와 failed도 passed로 바꾼다 |
 | `temp_documents.status` (음성) | uploaded → processing → completed | 전사문은 화면 입력란에만 돌려주고 DB에 저장하지 않는다. 보호자가 제출해야 메시지가 된다 |
 | `temp_documents.status` (중단) | 처리 중 어느 단계 → cancelled, failed, expired | 세 경우 모두 원본과 초안을 지운 뒤 상태를 바꾼다 |
-| `albums.status` (P1) | preparing → review → rendering → completed → expired | 실패하면 failed. 완료한 뒤 24시간이 지나면 파일과 쪽 구성을 지우고 expired로 바꾼다. 만료된 결과는 되살리지 않는다 |
+| `albums.status` (P1) | preparing → review → rendering → completed | 실패하면 failed이고 만들던 파일을 지운다. PDF 만들기에 실패했으면 다시 rendering으로 갈 수 있다. 내려받거나 취소하면 파일과 행을 지우며 되살리지 않는다 |
 | `schedule_occurrences.status` | planned ↔ done, planned ↔ skipped | 예정으로 되돌릴 때 연결한 활동도 해제한다 |
 | `outbound_emails.status` | pending → sent, failed, cancelled | 처음 실패하면 15분 뒤 1번만 다시 보내고, 또 실패하면 failed로 끝내고 운영 담당자에게 알린다. 이미 보낸 메일은 정정하지 않는다. 보내기 전의 일정 삭제, 알림 끄기, 탈퇴 때는 cancelled 처리하거나 행을 지운다 |
 | `conversations.state` | idle ↔ awaiting_clarification | 답을 받거나 다른 이야기를 하면 idle로 돌아간다 |
@@ -2151,7 +2152,7 @@ DB가 막는 규칙과 API 서버가 지켜야 하는 규칙을 나눴다. 서�
 | 빈 게시물 금지 | 서버 | 사진이 0장이면 글이 있어야 저장. 사진을 지울 때도 같은 규칙 적용 | FR-028, NFR-019 |
 | 사진 검수는 2장씩, 원본은 한 번만 전송 | 서버 | 올린 순서대로 2장씩 `jobs`에 나눠 넣음. 전체 비교에는 `photos.analysis` 요약만 사용 | FR-030, FR-035, NFR-044 |
 | 확인 전에는 게시물과 활동을 만들지 않음 | DB + 서버 | `photos.post_id`를 비워 두고 확인 API에서만 채움. `ck_photos_analysis`로 저장한 사진의 추정값 제거 | FR-036, NFR-016 |
-| 앨범은 완료 후 24시간만 보관(P1, 잠정) | DB + 서버 | `albums.expires_at`, `ck_albums_completed`. 정리 작업이 파일을 지움 | FR-060, FR-063 |
+| 앨범 결과물을 보관하지 않음(P1) | DB + 서버 | `ck_albums_completed`. 내려받기·실패·취소 때 서버가 `jobs`의 `file_delete`로 파일을 지움 | FR-060, FR-063 |
 | 다른 회원의 기록 접근 차단 | DB + 서버 | 복합 FK로 잘못된 연결을 막고, 조회·수정은 서버가 `user_id`를 검사 | NFR-001, NFR-004 |
 | 재전송해도 기록은 1건 | DB | `idempotency_keys` PK, `uq_activities_source_item`, `uq_health_notes_source_item` | FR-043, NFR-013 |
 | 게시물을 나눠도 활동은 1건 | DB | 여러 `feed_posts.activity_id`가 활동 1건을 가리킴. 통계는 `activities`만 셈 | FR-043, FR-046 |
@@ -2192,7 +2193,6 @@ DB가 막는 규칙과 API 서버가 지켜야 하는 규칙을 나눴다. 서�
 | 사진 삭제 | 없음 | `message_attachments` |
 | 진료 기록 삭제 | 없음 | `weight_measurements`, `health_notes`, `temp_documents` |
 | 임시 문서 정리 | 없음 | `message_attachments` |
-| 앨범 요청 정리 | 없음 | `notifications` |
 | 일정 삭제 | `schedule_occurrences` | 없음 |
 | 회차 삭제(일정 삭제에 따름) | 없음 | `notifications` |
 | 이메일 발송 기록 정리 | 없음 | `notifications` |
@@ -2228,7 +2228,7 @@ DB에서 행을 지워도 파일 저장소의 파일은 지워지지 않는다. 
 |---|---|---|
 | PostgreSQL `public` 스키마 | 회원, 기록, 일정, 앨범 요청, 알림, 작업 | 관계와 제약 조건이 필요한 영구 데이터 |
 | PostgreSQL `knowledge` 스키마 | 검수한 지식 문서와 임베딩 | 개인 기록과 분리해 접근 권한을 따로 관리하고, pgvector로 별도 벡터 DB 없이 검색 |
-| 파일 저장소 | 사진 원본·썸네일, 앨범 PDF(24시간), 임시 문서·음성 | 크기가 큰 파일은 DB에 넣지 않고 경로만 저장 |
+| 파일 저장소 | 사진 원본·썸네일, 앨범 PDF(내려받을 때까지), 임시 문서·음성 | 크기가 큰 파일은 DB에 넣지 않고 경로만 저장 |
 
 Redis는 사용하지 않는다. 로그인 세션, 중복 요청 방지, 작업 대기열을 PostgreSQL로 처리할 수 있고, 관리할 서버를 하나 줄일 수 있다. NFR-039 성능 측정에서 조회가 2초를 넘으면 캐시 도입을 다시 검토한다.
 
@@ -2237,7 +2237,7 @@ Redis는 사용하지 않는다. 로그인 세션, 중복 요청 방지, 작업 
 | 경로 | 내용 | 지우는 때 |
 |---|---|---|
 | `photos/{user_id}/{uuid}` | 사진 원본과 썸네일 | 사진 삭제, 업로드 취소·만료, 탈퇴 |
-| `albums/{user_id}/{uuid}` | 앨범 PDF(P1) | 완료 후 24시간(잠정), 탈퇴 |
+| `albums/{user_id}/{uuid}` | 앨범 PDF(P1) | 내려받은 뒤, 실패, 취소, 탈퇴 |
 | `temp/{user_id}/{uuid}` | 진료 문서 원본과 가린 이미지, 음성 원본 | 처리 완료·취소·실패 즉시, 늦어도 1시간 안 |
 
 - 파일은 모두 비공개로 두고 API가 주인을 확인한 뒤 내려준다. 로그인하지 않은 사람에게 보여주는 주소는 만들지 않는다.
@@ -2253,8 +2253,7 @@ Redis는 사용하지 않는다. 로그인 세션, 중복 요청 방지, 작업 
 | 임시 문서 처리 상태 행 | 7일 | 정리 작업이 삭제 |
 | 확인하지 않은 사진 묶음 | 7일 | 정리 작업이 사진 파일과 행을 삭제 |
 | 끝난 사진 묶음의 처리 이력 | 90일 | 정리 작업이 삭제. 사진은 남음 |
-| 앨범 결과 파일 | 완료 후 24시간(잠정) | 정리 작업이 `expires_at` 확인 |
-| 만료된 앨범 요청 | 30일 | 정리 작업이 삭제 |
+| 앨범 결과 파일과 요청 | 내려받거나 취소할 때까지 | 바로 삭제. 끝내지 않은 앨범은 새 앨범을 만들 때 삭제(그 밖의 때는 12.3절) |
 | 받은 알림, 이메일 발송 기록 | 30일 | 정리 작업이 `created_at` 확인 |
 | 중복 요청 방지 키 | 24시간 | 정리 작업이 `expires_at` 확인 |
 | 만료된 로그인 세션·이메일 확인 | 만료 후 30일 | 정리 작업이 삭제 |
@@ -2395,7 +2394,7 @@ P2는 기존 기록을 고치거나 옮기지 않고 기능만 붙일 수 있게
 |---|---|---|
 | 사진 검수를 확인하지 않고 나갔을 때 | 7일 뒤 사진까지 삭제 | 보관 기간. 기획서에 기준이 없음 |
 | 사진 AI 검수의 확신 기준 | 상황이 하나로 분명할 때만 바로 저장. 기준값은 설정으로 둠 | 프로토타입으로 신뢰도 기준과 정확도 목표(잠정 85%) 확정 |
-| 앨범 보관 | 완료 후 24시간(잠정) | P1 출시 전 보관 기간과 재다운로드 방식 확정 |
+| 내려받지 않은 앨범 | 새 앨범을 만들 때 지움 | 새로 만들지 않거나 내려받기가 끊겼을 때 임시 파일을 지우는 때. 기획서에 기준이 없음 |
 | 직접 입력한 진료 기록 | 승인한 문서와 같은 테이블에 저장하고 병원 방문 1회로 집계 | 집계에 넣을지. 기획서 12.1 그림에 따라 같은 승인 절차로 처리함 |
 | 일정 카테고리 | 11개로 저장(기획서 7.2) | 간결하게 묶을지. 화면에서만 묶으면 테이블은 그대로이다 |
 
