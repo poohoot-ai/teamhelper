@@ -176,7 +176,7 @@ def test_follow_up_to_deleted_record(member: Member, db: Session):
 # --- 저장하지 않는 경우 ---
 
 
-@pytest.mark.parametrize("text", ["안녕", "강아지가 포도 먹어도 돼?", "내일 산책할 거야"])
+@pytest.mark.parametrize("text", ["안녕", "내일 산책할 거야"])
 def test_notice_saves_nothing(text: str, member: Member, db: Session):
     assert _kinds(member.say(member.talk(), text)) == ["notice"]
     assert not _rows(db, Activity, member) and not _rows(db, HealthNote, member)

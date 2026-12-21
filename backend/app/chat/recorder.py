@@ -19,8 +19,9 @@ from app.ai.schemas import ExtractedActivity, RecordContext, RecordExtraction
 from app.auth.models import User
 from app.chat import cards
 from app.chat.follow_up import ask_follow_up
+from app.chat.guidance import guide
 from app.chat.models import Conversation, Message
-from app.chat.schemas import Card
+from app.chat.schemas import Card, Source
 from app.core.clock import KST
 from app.feed import service as feed
 from app.feed import uploads
@@ -39,6 +40,7 @@ _GRAM = {"g", "그램"}
 class Recorded:
     cards: list[Card] = field(default_factory=list)
     intents: list[str] = field(default_factory=list)
+    sources: list[Source] = field(default_factory=list)
 
 
 class Recorder:
@@ -96,7 +98,7 @@ class Recorder:
         )
         if target and extraction.answers_open_question:
             self._answer_follow_up(target, extraction)
-        self._save(extraction)
+        self._save(extraction, ai)
         if not self._result.cards:
             self._notice("산책, 병원, 미용, 건강 메모, 몸무게를 글로 남길 수 있어요.")
         return self._result
@@ -136,7 +138,7 @@ class Recorder:
 
     # --- 저장 ---
 
-    def _save(self, extraction: RecordExtraction) -> None:
+    def _save(self, extraction: RecordExtraction, ai: AiServices) -> None:
         saved = self._save_activities(extraction.activities)
         self._save_notes(extraction)
         if extraction.weight:
@@ -157,13 +159,16 @@ class Recorder:
                 )
         if extraction.question:
             self._result.intents.append("question")
-            if extraction.question.ate:
-                self._notice(
-                    "바로 동물병원에 연락해 주세요.",
-                    "음식 정보 안내는 준비 중이에요. 먹은 것과 양, 시간을 병원에 알려 주세요.",
-                )
-            else:
-                self._notice("음식·질병 정보 안내는 아직 준비 중이에요.")
+            guidance = guide(
+                self._session,
+                ai.embedder,
+                pet=self._pet,
+                message=self._message,
+                question=extraction.question,
+                today=self._today,
+            )
+            self._result.cards += guidance.cards
+            self._result.sources += guidance.sources
         question = ask_follow_up(self._conversation, saved)
         if question:
             self._result.cards.append(question)

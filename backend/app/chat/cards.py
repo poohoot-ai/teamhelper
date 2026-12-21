@@ -5,6 +5,7 @@ from datetime import date
 from decimal import Decimal
 
 from app.activities.models import Activity
+from app.ai.schemas import KnowledgeHit
 from app.chat.schemas import Card, CardDetail, CardKind
 from app.core.schemas import Ref
 from app.health.models import HealthNote
@@ -118,3 +119,38 @@ def follow_up(activity_id: uuid.UUID, day: date, question: str) -> Card:
 
 def notice(title: str, body: str | None = None) -> Card:
     return _card("notice", title, body=body)
+
+
+# --- 음식·질병 안내 (FR-073~075). 진단·처방·용량은 말하지 않는다. ---
+
+
+def _evidence(hit: KnowledgeHit) -> list[CardDetail]:
+    return [_text("출처", hit.source_org), _text("기준일", hit.source_updated_on.isoformat())]
+
+
+def answer(subject: str, excerpt: str, top: KnowledgeHit) -> Card:
+    return _card("answer", f"{subject} 관련 자료를 찾았어요", body=excerpt, details=_evidence(top))
+
+
+def no_evidence(subject: str) -> Card:
+    return _card(
+        "answer",
+        f"{subject}에 대한 확인된 자료가 없어요",
+        body="검수한 자료에서 찾지 못했어요. 걱정되면 동물병원에 물어봐 주세요.",
+    )
+
+
+def food_warning(subject: str, top: KnowledgeHit | None) -> Card:
+    body = "먹은 양과 시간을 함께 알려 주세요. 증상이 없어도 연락해 주세요."
+    details = [_text("먹은 것", subject)]
+    if top:
+        details += _evidence(top)
+    return _card("warning", "바로 동물병원에 연락해 주세요", body=body, details=details)
+
+
+def already_warned(subject: str) -> Card:
+    return _card(
+        "notice",
+        f"오늘 {subject} 안내는 앞에서 했어요",
+        body="걱정되면 바로 동물병원에 연락해 주세요.",
+    )

@@ -39,6 +39,12 @@ class Settings(BaseSettings):
     kakao_client_secret: SecretStr | None = None
     google_client_id: str | None = None
     google_client_secret: SecretStr | None = None
+    # RAG 임베딩. 키가 없으면 가짜 임베딩을 쓴다(시험·개발용).
+    openai_api_key: SecretStr | None = None
+    embedding_model: str = "text-embedding-3-small"
+    # 질문과 자료 조각의 거리(코사인)가 이보다 멀면 근거로 쓰지 않는다(잠정값).
+    knowledge_max_distance: float = Field(default=0.6, gt=0, le=2)
+
     # 카카오·구글 없이 로그인하는 개발용 API. 운영 환경에서는 켤 수 없다.
     dev_login_enabled: bool = False
 

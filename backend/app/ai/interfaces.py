@@ -8,8 +8,6 @@ from dataclasses import dataclass
 from typing import Protocol
 
 from app.ai.schemas import (
-    KnowledgeHit,
-    KnowledgeQuery,
     MaskedDocumentImage,
     MaskingResult,
     MedicalExtraction,
@@ -23,6 +21,7 @@ from app.ai.schemas import (
 )
 
 PHOTOS_PER_REVIEW = 2
+EMBEDDING_DIMENSIONS = 1536  # knowledge_chunks.embedding과 같아야 한다.
 
 
 class RecordExtractor(Protocol):
@@ -61,9 +60,12 @@ class MedicalDocumentExtractor(Protocol):
         ...
 
 
-class KnowledgeSearcher(Protocol):
-    def search(self, query: KnowledgeQuery, limit: int = 3) -> list[KnowledgeHit]:
-        """검수된 자료만 찾는다. 근거가 없으면 빈 목록을 준다."""
+class Embedder(Protocol):
+    def embed(self, texts: Sequence[str]) -> list[list[float]]:
+        """글마다 EMBEDDING_DIMENSIONS 길이의 벡터를 같은 순서로 준다.
+
+        개인 기록은 넣지 않는다. 질문은 종, 대상, 일반 상황만 보낸다.
+        """
         ...
 
 
@@ -75,4 +77,4 @@ class AiServices:
     document_masker: DocumentMasker
     privacy_checker: PrivacyChecker
     medical_extractor: MedicalDocumentExtractor
-    knowledge_searcher: KnowledgeSearcher
+    embedder: Embedder
