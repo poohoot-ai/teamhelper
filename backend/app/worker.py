@@ -12,6 +12,7 @@ from app.core.jobs import FILE_DELETE, JobContext, JobHandler, run_next
 from app.core.storage import get_storage
 from app.feed.review import PHOTO_GROUP, PHOTO_REVIEW
 from app.feed.uploads import delete_expired
+from app.health import documents
 
 logger = logging.getLogger("crumbie.jobs")
 
@@ -19,6 +20,7 @@ HANDLERS: Mapping[str, JobHandler] = {
     "file_delete": FILE_DELETE,
     "photo_review": PHOTO_REVIEW,
     "photo_group": PHOTO_GROUP,
+    documents.JOB_TYPE: documents.MEDICAL_DOCUMENT,
 }
 POLL_SECONDS = 1.0
 ERROR_WAIT_SECONDS = 30.0
@@ -68,5 +70,6 @@ class Worker:
         while not self._stop.wait(CLEANUP_SECONDS):
             try:
                 delete_expired(get_engine())
+                documents.expire(get_engine(), get_storage())
             except Exception as exc:
                 logger.error("cleanup error: %s", type(exc).__name__)

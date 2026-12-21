@@ -10,13 +10,30 @@ from pydantic import ValidationError
 from app.ai.errors import AiTimeoutError, AiUnavailableError
 from app.core.config import Settings
 from app.core.errors import ApiError, register_error_handlers
+from app.core.idempotency import IdempotencyKeyHeader
 from app.core.ids import uuid7
 from app.core.request_log import RequestLogMiddleware
+from app.health.schemas import MedicalVisitCreate
 from app.main import app
 
 client = TestClient(app)
-PET = "/api/v1/pets/0193a1b2-0001-7000-8000-000000000001"
-VISITS = f"{PET}/medical-visits"
+VISITS = "/visits"
+
+
+def _input_app() -> TestClient:
+    """DB 없이 입력 검사만 확인하는 앱. 실제 API와 같은 오류 처리기를 쓴다."""
+    checking = FastAPI()
+    checking.add_middleware(RequestLogMiddleware)
+    register_error_handlers(checking)
+
+    @checking.post(VISITS)
+    def create(body: MedicalVisitCreate, idempotency_key: IdempotencyKeyHeader) -> None:
+        return None
+
+    return TestClient(checking)
+
+
+input_client = _input_app()
 VISIT = {
     "visited_on": "2026-11-15",
     "visit_type": "test",
@@ -38,7 +55,7 @@ def _failing_client(error: Exception) -> TestClient:
 
 
 def test_validation_error_is_400_in_common_format():
-    response = client.post(
+    response = input_client.post(
         VISITS,
         headers={"Idempotency-Key": str(uuid7())},
         json={"visited_on": "2026-11-15", "summary": " ", "visit_type": "bird"},
@@ -56,13 +73,13 @@ def test_validation_error_is_400_in_common_format():
 
 
 def test_idempotency_key_is_required():
-    response = client.post(VISITS, json=VISIT)
+    response = input_client.post(VISITS, json=VISIT)
     assert response.status_code == 400
     assert response.json()["error"]["details"][0]["field"] == "Idempotency-Key"
 
 
 def test_broken_json_is_400():
-    response = client.post(
+    response = input_client.post(
         VISITS,
         headers={"Idempotency-Key": str(uuid7()), "Content-Type": "application/json"},
         content="{",
