@@ -16,6 +16,8 @@ from app.core.errors import ApiError
 MAX_BYTES = 10 * 1024 * 1024
 MAX_PIXELS = 50_000_000
 THUMBNAIL_SIDE = 480
+# 원본은 긴 변 2048px까지만 남긴다. 작은 사진은 키우지 않는다(팀 결정, 화면·앨범 PDF에 충분한 크기).
+ORIGINAL_SIDE = 2048
 _FORMATS = ("JPEG", "PNG", "WEBP")
 
 
@@ -81,10 +83,12 @@ def clean_image(data: bytes) -> CleanImage:
         ValueError,
     ) as exc:
         raise ApiError("unsupported_file_type") from exc
+    if max(image.size) > ORIGINAL_SIDE:
+        image.thumbnail((ORIGINAL_SIDE, ORIGINAL_SIDE), Image.Resampling.LANCZOS)
     thumbnail = image.copy()
     thumbnail.thumbnail((THUMBNAIL_SIDE, THUMBNAIL_SIDE))
     return CleanImage(
-        original=_jpeg(image, 90),
+        original=_jpeg(image, 85),
         thumbnail=_jpeg(thumbnail, 80),
         width=image.width,
         height=image.height,
