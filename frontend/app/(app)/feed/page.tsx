@@ -7,14 +7,14 @@ import { useMockState } from "../../_components/MockState";
 import { EmptyState, P1Badge, PageHeader } from "../../_components/ui";
 import { firstParam, type SearchParams } from "../../_mock/data";
 import { matchPost, parseQuery, type Condition } from "../../_mock/feedSearch";
-import { PostCard } from "./_components/PostCard";
-import { PostDetail } from "./_components/PostDetail";
+import { PostTile, tileId } from "./_components/PostTile";
+import { PostViewer } from "./_components/PostViewer";
 import styles from "./feed.module.css";
 
-const PAGE_SIZE = 6;
+const PAGE_SIZE = 12; // 4열·3열 그리드에서 모두 줄이 맞는 수
 const monthLabel = (ym: string) => `${ym.slice(0, 4)}년 ${Number(ym.slice(5, 7))}월`;
 
-/** 통합 피드: 사진과 기록을 최신순으로 한 목록에서 본다 (FR-028~FR-038, FR-041) */
+/** 통합 피드: 사진과 기록을 최신순 그리드로 보고, 누르면 상세 창이 열린다 (FR-028~FR-038, FR-041) */
 export default function FeedPage({ searchParams }: { searchParams: SearchParams }) {
   const initialId = firstParam(use(searchParams).post);
   const { posts, activities } = useMockState();
@@ -34,6 +34,11 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
   const search = (next: Condition[]) => {
     setConditions(next);
     setShown(PAGE_SIZE);
+  };
+
+  const close = () => {
+    if (openId) document.getElementById(tileId(openId))?.focus();
+    setOpenId(null);
   };
 
   return (
@@ -143,9 +148,9 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
         <EmptyState title="조건에 맞는 기록이 없어요" desc="기간이나 조건을 줄여보세요. 사진에 설명이나 태그를 적어두면 다음에 더 쉽게 찾을 수 있어요." />
       ) : (
         <div className="stack">
-          <div className={styles.feed}>
-            {visible.map((p, i) => (
-              <PostCard key={p.id} post={p} order={i} activity={activities.find((a) => a.id === p.activityId)} onOpen={() => setOpenId(p.id)} />
+          <div className={styles.grid}>
+            {visible.map((p) => (
+              <PostTile key={p.id} post={p} onOpen={() => setOpenId(p.id)} />
             ))}
           </div>
           {list.length > shown && (
@@ -156,7 +161,7 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
         </div>
       )}
 
-      {open && <PostDetail key={open.id} post={open} onClose={() => setOpenId(null)} />}
+      {open && <PostViewer post={open} list={list} onMove={setOpenId} onClose={close} />}
     </>
   );
 }
