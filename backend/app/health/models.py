@@ -249,7 +249,7 @@ class TempDocument(Base):
     __table_args__ = (
         PrimaryKeyConstraint("id", name="pk_temp_documents"),
         CheckConstraint(
-            "kind IN ('medical_document', 'audio')",
+            "kind IN ('medical_document')",
             name="ck_temp_documents_kind",
         ),
         CheckConstraint(

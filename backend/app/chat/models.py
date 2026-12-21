@@ -106,7 +106,7 @@ class MessageAttachment(Base):
     __table_args__ = (
         PrimaryKeyConstraint("id", name="pk_message_attachments"),
         CheckConstraint(
-            "kind IN ('photo', 'document', 'audio')",
+            "kind IN ('photo', 'document')",
             name="ck_message_attachments_kind",
         ),
         CheckConstraint(
