@@ -26,6 +26,11 @@ class Settings(BaseSettings):
         default_factory=lambda: Path(tempfile.gettempdir()) / "crumbie-storage"
     )
 
+    # 백그라운드 작업을 동시에 몇 개 처리할지. 0이면 이 서버에서는 처리하지 않는다.
+    job_workers: int = Field(default=3, ge=0, le=20)
+    # 사진 검수 신뢰도가 이보다 낮으면 바로 저장하지 않고 보호자에게 확인한다(잠정값).
+    photo_confidence_threshold: float = Field(default=0.7, ge=0, le=1)
+
     # 사용자가 접속하는 주소. 카카오·구글에 등록하는 redirect URI의 앞부분이다.
     app_base_url: str = "http://localhost:3000"
     # 로그인 토큰 서명 키. 없으면 서버를 켤 때마다 새로 만들어 기존 로그인이 풀린다.

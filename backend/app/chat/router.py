@@ -52,6 +52,7 @@ def list_messages(
     responses={
         200: example(CHAT_REPLY),
         **error_responses(
+            "invalid_status",
             "too_many_requests",
             "ai_unavailable",
             "ai_timeout",

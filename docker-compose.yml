@@ -22,6 +22,8 @@ services:
     image: teamhelper-backend:local
     environment:
       DATABASE_URL: postgresql+psycopg://crumbie:${POSTGRES_PASSWORD:-crumbie-local}@db:5432/crumbie
+      # 사진 파일 위치. 아래 backend-files 볼륨에 남는다.
+      STORAGE_DIR: /home/appuser/storage
       APP_ENV: ${APP_ENV:-local}
       APP_BASE_URL: ${APP_BASE_URL:-http://localhost:3000}
       AUTH_SECRET: ${AUTH_SECRET:-}
@@ -37,6 +39,8 @@ services:
     volumes:
       - ./backend/alembic.ini:/app/alembic.ini:ro
       - ./backend/migrations:/app/migrations:ro
+      # 이미지에서 appuser가 주인인 폴더라서 볼륨에도 쓸 수 있다.
+      - backend-files:/home/appuser
     depends_on:
       db:
         condition: service_healthy
@@ -54,3 +58,4 @@ services:
 
 volumes:
   db-data:
+  backend-files:

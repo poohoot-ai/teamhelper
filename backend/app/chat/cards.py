@@ -66,6 +66,21 @@ def saved_activity(activity: Activity, *, updated: bool = False) -> Card:
     return _card("saved", title, target=_activity_ref(activity), details=details)
 
 
+def saved_post(post_id: uuid.UUID, day: date, date_source: str) -> Card:
+    return _card(
+        "saved",
+        "사진을 피드에 저장했어요",
+        target=Ref(type="feed_post", id=post_id, date=day),
+        details=[_day("활동일", day, date_source == "posting_default")],
+    )
+
+
+def photo_review(upload_id: uuid.UUID) -> Card:
+    card = _card("photo_review", "사진을 확인하고 있어요")
+    card.photo_upload_id = upload_id
+    return card
+
+
 def saved_note(note: HealthNote, is_default_day: bool) -> Card:
     return _card(
         "saved",

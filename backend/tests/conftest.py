@@ -24,6 +24,7 @@ from sqlalchemy.orm import Session
 from app.core.config import get_settings
 from app.core.db import get_engine, get_session
 from app.core.ids import uuid7
+from app.core.storage import LocalStorage, get_storage
 from app.main import app
 
 BACKEND = Path(__file__).parents[1]
@@ -105,7 +106,14 @@ def settings_env(monkeypatch: pytest.MonkeyPatch) -> Iterator[pytest.MonkeyPatch
 
 
 @pytest.fixture
-def browser(engine: Engine, settings_env: pytest.MonkeyPatch) -> Iterator[Callable[[], TestClient]]:
+def storage(tmp_path: Path) -> LocalStorage:
+    return LocalStorage(tmp_path / "files")
+
+
+@pytest.fixture
+def browser(
+    engine: Engine, settings_env: pytest.MonkeyPatch, storage: LocalStorage
+) -> Iterator[Callable[[], TestClient]]:
     """로그인하지 않은 새 브라우저를 만든다. 쿠키가 Secure라서 https 주소를 쓴다."""
 
     def override() -> Iterator[Session]:
@@ -113,6 +121,7 @@ def browser(engine: Engine, settings_env: pytest.MonkeyPatch) -> Iterator[Callab
             yield session
 
     app.dependency_overrides[get_session] = override
+    app.dependency_overrides[get_storage] = lambda: storage
     yield lambda: TestClient(app, base_url="https://testserver", follow_redirects=False)
     app.dependency_overrides.clear()
 
@@ -127,12 +136,17 @@ class Member:
     def get(self, path: str, **params: Any) -> Response:
         return self.client.get(f"/api/v1{path}", params=params)
 
-    def post(self, path: str, json: Any = None, key: uuid.UUID | None = None) -> Response:
+    def send(
+        self, method: str, path: str, *, key: uuid.UUID | None = None, **request: Any
+    ) -> Response:
         headers = {
             "X-CSRF-Token": self.client.cookies["csrf_token"],
             "Idempotency-Key": str(key or uuid7()),
         }
-        return self.client.post(f"/api/v1{path}", json=json, headers=headers)
+        return self.client.request(method, f"/api/v1{path}", headers=headers, **request)
+
+    def post(self, path: str, json: Any = None, key: uuid.UUID | None = None) -> Response:
+        return self.send("POST", path, key=key, json=json)
 
     def talk(self) -> str:
         return self.post("/conversations").json()["id"]

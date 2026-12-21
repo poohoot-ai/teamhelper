@@ -1,11 +1,14 @@
 """가짜 AI. 네트워크와 키 없이 항상 같은 결과를 준다. 정확도를 보여주는 코드가 아니다."""
 
+import io
 import re
 import uuid
 from collections.abc import Mapping, Sequence
 from datetime import date, timedelta
 from decimal import Decimal
 from typing import Literal
+
+from PIL import Image
 
 from app.ai.interfaces import PHOTOS_PER_REVIEW, AiServices
 from app.ai.schemas import (
@@ -108,6 +111,15 @@ class FakeRecordExtractor:
         return result
 
 
+def _situation(photo: PhotoInput) -> str:
+    """가로 사진은 산책, 세로 사진은 집으로 본다. 섞어 올리면 그룹 확인 화면을 시험할 수 있다."""
+    try:
+        with Image.open(io.BytesIO(photo.image)) as image:
+            return "집에서 휴식" if image.height > image.width else "야외 산책"
+    except OSError:
+        return "야외 산책"
+
+
 class FakePhotoReviewer:
     """situations에 사진별 상황을 넣으면 상황이 섞인 업로드를 흉내 낼 수 있다."""
 
@@ -117,7 +129,7 @@ class FakePhotoReviewer:
     def review(self, photos: Sequence[PhotoInput]) -> list[PhotoSummary]:
         if not 1 <= len(photos) <= PHOTOS_PER_REVIEW:
             raise ValueError("review takes 1 or 2 photos")
-        names = [self._situations.get(photo.photo_id, "야외 산책") for photo in photos]
+        names = [self._situations.get(photo.photo_id) or _situation(photo) for photo in photos]
         return [
             PhotoSummary(
                 photo_id=photo.photo_id,

@@ -1,3 +1,6 @@
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 
 from app.auth.router import me_router
@@ -12,10 +15,25 @@ from app.feed.router import router as feed_router
 from app.health.router import router as health_records_router
 from app.pets.router import router as pets_router
 from app.stats.router import router as stats_router
+from app.worker import Worker
 
 configure_logging(get_settings().log_level)
 
-app = FastAPI(title="TeamHelper API")
+
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    settings = get_settings()
+    worker = (
+        Worker(settings.job_workers) if settings.database_url and settings.job_workers else None
+    )
+    if worker:
+        worker.start()
+    yield
+    if worker:
+        worker.stop()
+
+
+app = FastAPI(title="TeamHelper API", lifespan=lifespan)
 app.add_middleware(RequestLogMiddleware)
 register_error_handlers(app)
 use_crumbie_openapi(app)
