@@ -1,4 +1,4 @@
--- Crumbie schema, generated from DB design v1.4 (draft, plan v3.0.6). PostgreSQL 16 + pgvector.
+-- Crumbie schema, generated from DB design v1.4.1 (draft, plan v3.0.6). PostgreSQL 16 + pgvector.
 
 CREATE EXTENSION IF NOT EXISTS vector;
 
@@ -403,12 +403,11 @@ CREATE TABLE albums (
   pages jsonb DEFAULT '[]' NOT NULL,
   storage_key varchar(255),
   completed_at timestamptz,
-  expires_at timestamptz NOT NULL,
   error_code varchar(50),
   created_at timestamptz DEFAULT now() NOT NULL,
   updated_at timestamptz DEFAULT now() NOT NULL,
   CONSTRAINT pk_albums PRIMARY KEY (id),
-  CONSTRAINT ck_albums_status CHECK (status IN ('preparing', 'review', 'rendering', 'completed', 'failed', 'expired')),
+  CONSTRAINT ck_albums_status CHECK (status IN ('preparing', 'review', 'rendering', 'completed', 'failed')),
   CONSTRAINT ck_albums_completed CHECK ((status = 'completed') = (storage_key IS NOT NULL) AND (status <> 'completed' OR completed_at IS NOT NULL)),
   CONSTRAINT ck_albums_period CHECK (period_start <= period_end),
   CONSTRAINT ck_albums_pages CHECK (jsonb_typeof(pages) = 'array')
@@ -459,7 +458,6 @@ CREATE TABLE notifications (
   pet_id uuid,
   notification_type varchar(20) NOT NULL,
   occurrence_id uuid,
-  album_id uuid,
   email_id uuid,
   dedupe_key varchar(100) NOT NULL,
   remind_at timestamptz NOT NULL,
@@ -471,7 +469,7 @@ CREATE TABLE notifications (
   CONSTRAINT pk_notifications PRIMARY KEY (id),
   CONSTRAINT uq_notifications_dedupe UNIQUE (user_id, dedupe_key),
   CONSTRAINT ck_notifications_schedule CHECK (notification_type <> 'schedule' OR target_date IS NOT NULL),
-  CONSTRAINT ck_notifications_type CHECK (notification_type IN ('schedule', 'anniversary', 'album_ready', 'inactive', 'memory_recall', 'stats_report'))
+  CONSTRAINT ck_notifications_type CHECK (notification_type IN ('schedule', 'anniversary', 'inactive', 'memory_recall', 'stats_report'))
 );
 
 CREATE TABLE outbound_emails (
@@ -754,8 +752,6 @@ ALTER TABLE albums ADD CONSTRAINT fk_albums_pet_id FOREIGN KEY (pet_id, user_id)
 
 CREATE INDEX ix_albums_pet_id ON albums (pet_id, created_at DESC);
 
-CREATE INDEX ix_albums_expires_at ON albums (expires_at) WHERE status <> 'expired';
-
 CREATE TRIGGER trg_albums_updated_at BEFORE UPDATE ON albums FOR EACH ROW EXECUTE FUNCTION set_updated_at();
 
 ALTER TABLE schedules ADD CONSTRAINT fk_schedules_pet_id FOREIGN KEY (pet_id, user_id) REFERENCES pets (id, user_id) ON DELETE CASCADE;
@@ -792,8 +788,6 @@ ALTER TABLE notifications ADD CONSTRAINT fk_notifications_pet_id FOREIGN KEY (pe
 
 ALTER TABLE notifications ADD CONSTRAINT fk_notifications_email_id FOREIGN KEY (email_id) REFERENCES outbound_emails (id) ON DELETE SET NULL;
 
-ALTER TABLE notifications ADD CONSTRAINT fk_notifications_album_id FOREIGN KEY (album_id) REFERENCES albums (id) ON DELETE SET NULL;
-
 CREATE INDEX ix_notifications_user_created ON notifications (user_id, created_at DESC);
 
 CREATE INDEX ix_notifications_user_unread ON notifications (user_id) WHERE read_at IS NULL;
@@ -805,8 +799,6 @@ CREATE INDEX ix_notifications_pet_id ON notifications (pet_id);
 CREATE INDEX ix_notifications_email_id ON notifications (email_id);
 
 CREATE INDEX ix_notifications_created_at ON notifications (created_at);
-
-CREATE INDEX ix_notifications_album_id ON notifications (album_id);
 
 ALTER TABLE outbound_emails ADD CONSTRAINT fk_outbound_emails_user_id FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE;
 
