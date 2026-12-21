@@ -200,7 +200,9 @@ def send_message(
     ).record(ai)
 
     user_message.intents = recorded.intents
-    assistant_message = add_reply(session, conversation, recorded.cards, after=now)
+    assistant_message = add_reply(
+        session, conversation, recorded.cards, after=now, sources=recorded.sources
+    )
 
     user_out, assistant_out = _to_schemas(session, [user_message, assistant_message])
     return schemas.ChatReply(

@@ -6,8 +6,9 @@ from datetime import date
 import pytest
 
 from app.ai.fakes import FakePhotoReviewer, FakePrivacyChecker
+from app.ai.interfaces import EMBEDDING_DIMENSIONS
 from app.ai.provider import get_ai_services
-from app.ai.schemas import KnowledgeQuery, PhotoInput, RawDocumentImage, RecordContext
+from app.ai.schemas import PhotoInput, RawDocumentImage, RecordContext
 
 ai = get_ai_services()
 CONTEXT = RecordContext(today=date(2026, 12, 20), pet_name="초코", species="dog")
@@ -57,9 +58,18 @@ def test_document_is_masked_checked_then_extracted():
     assert not FakePrivacyChecker(["주소로 보이는 글자"]).check(result.masked).is_safe
 
 
-def test_search_without_evidence_is_empty():
-    query = KnowledgeQuery(category="disease", species="dog", subject="감기")
-    assert ai.knowledge_searcher.search(query) == []
+def test_embeddings_have_the_db_size_and_similar_words_are_close():
+    grape, raisin, walk = ai.embedder.embed(["청포도", "포도", "산책"])
+    assert len(grape) == EMBEDDING_DIMENSIONS
+    near = sum(a * b for a, b in zip(grape, raisin, strict=True))
+    far = sum(a * b for a, b in zip(grape, walk, strict=True))
+    assert near > far
+
+
+def test_pet_name_is_not_a_food():
+    context = CONTEXT.model_copy(update={"pet_name": "포도"})
+    assert ai.record_extractor.extract("포도랑 산책했어", context).question is None
+    assert ai.record_extractor.extract("포도가 초콜릿 먹었어", context).question.subject == "초콜릿"
 
 
 def test_number_without_unit_is_not_guessed():

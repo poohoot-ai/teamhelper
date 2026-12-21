@@ -1,8 +1,10 @@
 """가짜 AI. 네트워크와 키 없이 항상 같은 결과를 준다. 정확도를 보여주는 코드가 아니다."""
 
 import io
+import math
 import re
 import uuid
+import zlib
 from collections.abc import Mapping, Sequence
 from datetime import date, timedelta
 from decimal import Decimal
@@ -10,15 +12,13 @@ from typing import Literal
 
 from PIL import Image
 
-from app.ai.interfaces import PHOTOS_PER_REVIEW, AiServices
+from app.ai.interfaces import EMBEDDING_DIMENSIONS, PHOTOS_PER_REVIEW, AiServices
 from app.ai.schemas import (
     ActivityType,
     ExtractedActivity,
     ExtractedHealthNote,
     ExtractedMedicalItem,
     ExtractedWeight,
-    KnowledgeHit,
-    KnowledgeQuery,
     KnowledgeQuestion,
     MaskedDocumentImage,
     MaskingResult,
@@ -75,7 +75,9 @@ class FakeRecordExtractor:
         elif "내일" in text:
             day = context.today + timedelta(days=1)
 
-        food = next((word for word in _FOODS if word in text), None)
+        # 반려동물 이름이 음식 이름과 같아도 이름은 음식으로 보지 않는다("포도랑 산책했어").
+        without_name = text.replace(context.pet_name, "") if context.pet_name else text
+        food = next((word for word in _FOODS if word in without_name), None)
         ate = food is not None and "먹었" in text
         question = None
         if food and (ate or "?" in text):
@@ -191,23 +193,20 @@ class FakeMedicalDocumentExtractor:
         )
 
 
-class FakeKnowledgeSearcher:
-    """실제 의학 정보로 보이지 않도록 시험용 문구만 준다."""
+class FakeEmbedder:
+    """글자 두 개씩 묶어 벡터를 만든다. 같은 낱말이 많을수록 가깝다. 뜻은 이해하지 못한다."""
 
-    def search(self, query: KnowledgeQuery, limit: int = 3) -> list[KnowledgeHit]:
-        if query.category != "food" or query.subject not in _FOODS:
-            return []
-        return [
-            KnowledgeHit(
-                document_id=uuid.UUID("0193a1b2-0900-7000-8000-000000000900"),
-                title=f"[시험용 자료] {query.subject}",
-                content="시험용 문구입니다. 실제 안내에 쓰지 않습니다.",
-                source_org="시험용 출처",
-                source_url="https://example.com/test-source",
-                source_updated_on=date(2026, 1, 1),
-                score=1.0,
-            )
-        ][:limit]
+    def embed(self, texts: Sequence[str]) -> list[list[float]]:
+        return [_bigram_vector(text) for text in texts]
+
+
+def _bigram_vector(text: str) -> list[float]:
+    vector = [0.0] * EMBEDDING_DIMENSIONS
+    compact = "".join(text.split())
+    for index in range(max(len(compact) - 1, 1)):
+        vector[zlib.crc32(compact[index : index + 2].encode()) % EMBEDDING_DIMENSIONS] += 1.0
+    norm = math.sqrt(sum(value * value for value in vector)) or 1.0
+    return [value / norm for value in vector]
 
 
 def fake_ai_services() -> AiServices:
@@ -218,5 +217,5 @@ def fake_ai_services() -> AiServices:
         document_masker=FakeDocumentMasker(),
         privacy_checker=FakePrivacyChecker(),
         medical_extractor=FakeMedicalDocumentExtractor(),
-        knowledge_searcher=FakeKnowledgeSearcher(),
+        embedder=FakeEmbedder(),
     )
