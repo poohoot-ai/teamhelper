@@ -6,6 +6,8 @@ import { api, ApiError, goToLogin, type Me } from "./api";
 
 type Session = {
   me: Me;
+  /** 등록된 반려동물을 계정 정보에 반영한다. 새로고침 없이 기록 화면이 열린다 (FR-004) */
+  setPetId: (id: string) => void;
   /** 로그아웃 (API-004). 실패하면 로그인된 채로 두고 logoutFailed를 켠다 */
   logout: () => Promise<void>;
   logoutFailed: boolean;
@@ -27,6 +29,8 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(load, [load]);
 
+  const setPetId = useCallback((id: string) => setMe((prev) => prev && { ...prev, pet_id: id }), []);
+
   // 로그아웃한 뒤 뒤로 가기로 이전 화면이 그대로 되살아나지 않게 한다
   useEffect(() => {
     const onShow = (e: PageTransitionEvent) => e.persisted && window.location.reload();
@@ -44,7 +48,7 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  if (me) return <Ctx.Provider value={{ me, logout, logoutFailed }}>{children}</Ctx.Provider>;
+  if (me) return <Ctx.Provider value={{ me, setPetId, logout, logoutFailed }}>{children}</Ctx.Provider>;
 
   return (
     <main style={{ display: "grid", placeItems: "center", minHeight: "100dvh", padding: "var(--space-4)" }}>

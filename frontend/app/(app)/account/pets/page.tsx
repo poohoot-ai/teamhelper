@@ -5,6 +5,7 @@ import { useCallback, useEffect, useState } from "react";
 import { Icon } from "../../../_components/Icon";
 import { EmptyState, Modal, PageHeader } from "../../../_components/ui";
 import { ApiError } from "../../../_lib/api";
+import { useSession } from "../../../_lib/session";
 import { fmtDate, speciesLabel } from "../../../_mock/data";
 import { PetForm } from "./_components/PetForm";
 import { createPet, fetchPet, previewAge, updatePet, type Pet, type PetInput } from "./_lib/pets";
@@ -21,10 +22,20 @@ export default function AccountPetsPage() {
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
 
+  const { setPetId } = useSession();
+
+  const showPet = useCallback(
+    (next: Pet | null) => {
+      setPet(next);
+      if (next) setPetId(next.id);
+    },
+    [setPetId],
+  );
+
   const load = useCallback(() => {
     setLoadFailed(false);
-    fetchPet().then(setPet, () => setLoadFailed(true));
-  }, []);
+    fetchPet().then(showPet, () => setLoadFailed(true));
+  }, [showPet]);
 
   useEffect(load, [load]);
 
@@ -39,7 +50,7 @@ export default function AccountPetsPage() {
     setSaving(true);
     setError("");
     try {
-      setPet(await request());
+      showPet(await request());
       setPending(null);
       setEditing(false);
     } catch (e) {
@@ -48,7 +59,7 @@ export default function AccountPetsPage() {
       if (e instanceof ApiError && e.code === "pet_already_registered") {
         const registered = await fetchPet().catch(() => null);
         if (registered) {
-          setPet(registered);
+          showPet(registered);
           setPending(null);
         }
       }

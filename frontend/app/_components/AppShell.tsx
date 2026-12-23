@@ -43,8 +43,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
 function Shell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
-  const { logout, logoutFailed } = useSession();
-  const { pet, notifications } = useMockState();
+  const { me, logout, logoutFailed } = useSession();
+  const { notifications } = useMockState();
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
   const [peek, setPeek] = useState(false);
@@ -155,7 +155,7 @@ function Shell({ children }: { children: React.ReactNode }) {
               <span>로그아웃하지 못했어요. 아직 로그인된 상태예요. 잠시 뒤 다시 시도해 주세요.</span>
             </div>
           )}
-          {!needsPet || pet ? (
+          {!needsPet || me.pet_id ? (
             children
           ) : (
             <EmptyState
