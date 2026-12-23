@@ -1,21 +1,38 @@
 "use client";
 
 import { useState } from "react";
-import { TODAY, monthsSince, speciesEmoji, speciesLabel, type AgeUnit, type Pet } from "../../../../_mock/data";
+import { Icon } from "../../../../_components/Icon";
+import { speciesEmoji, speciesLabel } from "../../../../_mock/data";
+import { ageFromBirth, currentAge, todayKst, type AgeUnit, type Pet, type PetInput } from "../_lib/pets";
 
 /** 반려동물 등록·정보 수정 폼 (FR-010). 이름·종류·나이는 필수, 생년월일·입양일은 선택 */
-export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pet) => void; onCancel?: () => void }) {
+export function PetForm({
+  pet,
+  saving,
+  error,
+  onSave,
+  onCancel,
+}: {
+  pet?: Pet;
+  saving?: boolean;
+  error?: string;
+  /** 등록할 때는 모든 값을, 수정할 때는 바뀐 값만 넘긴다 */
+  onSave: (input: PetInput, changes: Partial<PetInput>) => void;
+  onCancel?: () => void;
+}) {
+  const today = todayKst();
+  const initialAge = pet ? String(currentAge(pet)) : "";
   const [name, setName] = useState(pet?.name ?? "");
   const [species, setSpecies] = useState<Pet["species"] | null>(pet?.species ?? null);
-  const [age, setAge] = useState(pet ? String(pet.age) : "");
-  const [unit, setUnit] = useState<AgeUnit>(pet?.ageUnit ?? "year");
-  const [birth, setBirth] = useState(pet?.birth ?? "");
-  const [adoption, setAdoption] = useState(pet?.adoption ?? "");
+  const [age, setAge] = useState(initialAge);
+  const [unit, setUnit] = useState<AgeUnit>(pet?.age_unit ?? "year");
+  const [birth, setBirth] = useState(pet?.birth_date ?? "");
+  const [adoption, setAdoption] = useState(pet?.adopted_on ?? "");
 
-  const months = birth ? monthsSince(birth) : null;
-  const fromBirth = months === null ? null : unit === "year" ? Math.floor(months / 12) : months;
-  const mismatch = fromBirth !== null && age !== "" && fromBirth !== Number(age);
-  const ready = name.trim() !== "" && species !== null && age !== "" && !mismatch;
+  const fromBirth = birth ? ageFromBirth(birth, unit) : null;
+  // 서버와 같이 1 차이까지는 받는다 (API-017 처리 규칙 3)
+  const mismatch = fromBirth !== null && age !== "" && Math.abs(fromBirth - Number(age)) > 1;
+  const ready = name.trim() !== "" && species !== null && age !== "" && !mismatch && !saving;
 
   return (
     <form
@@ -23,21 +40,30 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
       onSubmit={(e) => {
         e.preventDefault();
         if (!ready || !species) return;
-        const ageChanged = !pet || pet.age !== Number(age) || pet.ageUnit !== unit;
-        onSave({
+        const input: PetInput = {
           name: name.trim(),
           species,
-          age: Number(age),
-          ageUnit: unit,
-          ageBaseDate: ageChanged ? TODAY : pet.ageBaseDate,
-          birth: birth || null,
-          adoption: adoption || null,
-        });
+          age_value: Number(age),
+          age_unit: unit,
+          birth_date: birth || null,
+          adopted_on: adoption || null,
+        };
+        const changes: Partial<PetInput> = {};
+        if (input.name !== pet?.name) changes.name = input.name;
+        if (input.species !== pet?.species) changes.species = input.species;
+        if (input.adopted_on !== pet?.adopted_on) changes.adopted_on = input.adopted_on;
+        // 나이를 보내면 기준일이 오늘로 바뀌므로 나이나 생년월일을 고쳤을 때만 함께 보낸다 (API-018 처리 규칙 2)
+        if (age !== initialAge || unit !== pet?.age_unit || input.birth_date !== pet?.birth_date) {
+          changes.age_value = input.age_value;
+          changes.age_unit = input.age_unit;
+          changes.birth_date = input.birth_date;
+        }
+        onSave(input, changes);
       }}
     >
       <div className="field">
         <label htmlFor="pet-name">이름 (필수)</label>
-        <input id="pet-name" className="input" required value={name} onChange={(e) => setName(e.target.value)} />
+        <input id="pet-name" className="input" required maxLength={20} value={name} onChange={(e) => setName(e.target.value)} />
       </div>
       <div className="field">
         <span className="small" style={{ fontWeight: 700 }} id="species-label">
@@ -60,6 +86,7 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
             className="input"
             type="number"
             min={0}
+            max={480}
             step={1}
             required
             value={age}
@@ -82,14 +109,14 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
       </div>
       <div className="field">
         <label htmlFor="pet-birth">생년월일 (선택)</label>
-        <input id="pet-birth" className="input" type="date" max={TODAY} value={birth} onChange={(e) => setBirth(e.target.value)} aria-describedby="birth-help" />
+        <input id="pet-birth" className="input" type="date" max={today} value={birth} onChange={(e) => setBirth(e.target.value)} aria-describedby="birth-help" />
         <span id="birth-help" className="help">
           생일 알림에도 써요 (P1). 나이만 입력하면 생일 알림은 보내지 않아요.
         </span>
         {mismatch && (
           <span className="help is-error" role="alert">
             생년월일로 계산하면 {fromBirth}
-            {unit === "year" ? "세" : "개월"}예요. 나이나 생년월일을 확인해 주세요.
+            {unit === "year" ? "살이에요" : "개월이에요"}. 나이나 생년월일을 확인해 주세요.
           </span>
         )}
       </div>
@@ -100,7 +127,7 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
           className="input"
           type="date"
           min={birth || undefined}
-          max={TODAY}
+          max={today}
           value={adoption}
           onChange={(e) => setAdoption(e.target.value)}
           aria-describedby="adoption-help"
@@ -109,14 +136,20 @@ export function PetForm({ pet, onSave, onCancel }: { pet?: Pet; onSave: (pet: Pe
           가족이 된 날이에요. 기념일 알림에 써요 (P1). 나이 계산에는 쓰지 않아요.
         </span>
       </div>
+      {error && (
+        <div className="notice is-danger" role="alert">
+          <Icon name="alert" />
+          <span>{error}</span>
+        </div>
+      )}
       <div className="row" style={{ justifyContent: "flex-end" }}>
         {onCancel && (
-          <button className="btn btn-ghost" type="button" onClick={onCancel}>
+          <button className="btn btn-ghost" type="button" disabled={saving} onClick={onCancel}>
             취소
           </button>
         )}
         <button className="btn btn-primary" type="submit" disabled={!ready}>
-          {pet ? "저장하기" : "등록하기"}
+          {saving ? "저장하는 중" : pet ? "저장하기" : "등록하기"}
         </button>
       </div>
     </form>
