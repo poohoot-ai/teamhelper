@@ -29,6 +29,7 @@ export function PhotoReview({
   const [offline, setOffline] = useState(false);
   const [cancelling, setCancelling] = useState(false);
   const [cancelError, setCancelError] = useState<string | null>(null);
+  const [tooLate, setTooLate] = useState(false); // 취소하기 전에 저장이 끝났다
   const cardRef = useRef<HTMLDivElement>(null);
   const seen = useRef<PhotoUpload["status"] | null>(null);
 
@@ -81,7 +82,8 @@ export function PhotoReview({
     } catch (error) {
       // 그사이 저장이 끝났을 수 있어 최신 상태를 먼저 확인한다
       const latest = await refresh();
-      if (!latest || ["reviewing", "awaiting_confirmation"].includes(latest.status)) setCancelError(errorText(error));
+      if (latest?.status === "completed") setTooLate(true);
+      else if (!latest || ["reviewing", "awaiting_confirmation"].includes(latest.status)) setCancelError(errorText(error));
     } finally {
       setCancelling(false);
     }
@@ -89,6 +91,8 @@ export function PhotoReview({
 
   if (gone) return <ResultCard text="확인하지 않은 채 보관 기간이 지나 올린 사진을 지웠어요." badge="저장 안 함" />;
   if (status === "cancelled") return <ResultCard text="저장하지 않았어요. 올린 사진도 남기지 않아요." badge="저장 안 함" />;
+  if (status === "completed" && tooLate)
+    return <ResultCard alert text="이미 저장이 끝나 취소하지 못했어요. 필요 없는 기록은 피드에서 삭제할 수 있어요." badge="취소 못 함" />;
   if (status === "completed") return <ResultCard text="사진 확인을 마쳤어요." badge="확인 완료" />;
 
   return (
@@ -114,7 +118,7 @@ export function PhotoReview({
               <p className="help">모두 확인하면 저장하거나, 상황이 섞여 있으면 나눠서 보여드려요. 다른 화면에 다녀와도 계속 확인해요.</p>
               <div>
                 <button className="btn btn-ghost btn-sm" type="button" disabled={cancelling} onClick={cancel}>
-                  저장 안 함
+                  올리기 취소
                 </button>
               </div>
             </>
@@ -136,9 +140,9 @@ export function PhotoReview({
   );
 }
 
-function ResultCard({ text, badge }: { text: string; badge: string }) {
+function ResultCard({ text, badge, alert }: { text: string; badge: string; alert?: boolean }) {
   return (
-    <div className="proposal" style={solid}>
+    <div className="proposal" style={solid} role={alert ? "alert" : undefined}>
       <div className="row between">
         <span className="small">{text}</span>
         <span className="badge">{badge}</span>
