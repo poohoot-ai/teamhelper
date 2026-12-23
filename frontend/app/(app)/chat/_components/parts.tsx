@@ -7,20 +7,37 @@ import { Icon } from "../../../_components/Icon";
 import { Mascot } from "../../../_components/ui";
 import { useSession } from "../../../_lib/session";
 import { fmtDate, postHref } from "../../../_mock/data";
+import { FeedPhoto } from "../../feed/_components/FeedPhoto";
 import { findPostId, type Card, type Message, type Ref } from "../_lib/chat";
+import { photoThumbnail } from "../_lib/photos";
+import { PhotoReview } from "./PhotoReview";
+import styles from "./photos.module.css";
 
 const fmtTime = (iso: string) =>
   new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", hour: "numeric", minute: "2-digit" }).format(new Date(iso));
 
 const badgeLabel: Record<string, string> = { posting_default: "게시일 기본값" };
 
-export function UserMessage({ time, children }: { time?: string; children: React.ReactNode }) {
+export function UserMessage({ time, photos, children }: { time?: string; photos?: React.ReactNode; children?: React.ReactNode }) {
   return (
     <div className="msg msg-user">
       {time && <span className="msg-time">{fmtTime(time)}</span>}
       <div>
-        <div className="bubble">{children}</div>
+        {photos}
+        {children && <div className="bubble">{children}</div>}
       </div>
+    </div>
+  );
+}
+
+function SentPhotos({ petId, ids }: { petId: string; ids: string[] }) {
+  return (
+    <div className={`${styles.strip} ${styles.sent}`} role="group" aria-label={`보낸 사진 ${ids.length}장`}>
+      {ids.map((id, i) => (
+        <span key={id}>
+          <FeedPhoto src={photoThumbnail(petId, id)} alt={`보낸 사진 ${i + 1}`} />
+        </span>
+      ))}
     </div>
   );
 }
@@ -34,14 +51,33 @@ export function AiMessage({ children }: { children: React.ReactNode }) {
   );
 }
 
-export function MessageView({ message }: { message: Message }) {
-  if (message.role === "user") return <UserMessage time={message.created_at}>{message.content}</UserMessage>;
+export function MessageView({
+  message,
+  petId,
+  isLast,
+  onSettled,
+}: {
+  message: Message;
+  petId: string;
+  isLast: boolean;
+  onSettled: () => void;
+}) {
+  if (message.role === "user") {
+    const hasPhotos = message.photo_ids.length > 0;
+    return (
+      <UserMessage time={message.created_at} photos={hasPhotos && <SentPhotos petId={petId} ids={message.photo_ids} />}>
+        {message.content || (!hasPhotos && <span className="muted">지운 사진이에요</span>)}
+      </UserMessage>
+    );
+  }
   return (
     <>
       <AiMessage>{message.content}</AiMessage>
       {message.cards.map((card, i) =>
         card.kind === "saved" ? (
           <SavedCard key={i} card={card} />
+        ) : card.kind === "photo_review" && card.photo_upload_id ? (
+          <PhotoReview key={i} petId={petId} uploadId={card.photo_upload_id} isLast={isLast} onSettled={onSettled} />
         ) : (
           // 제목은 말풍선에 이미 있으므로 덧붙일 내용이 있을 때만 카드를 보여준다
           (card.body || card.details.length > 0) && <InfoCard key={i} card={card} />
@@ -174,7 +210,7 @@ export function FailedCard({ reason, onRetry, onEdit }: { reason: string; onRetr
         </button>
         {onEdit && (
           <button className="btn btn-ghost btn-sm" type="button" onClick={onEdit}>
-            글 고치기
+            고쳐서 보내기
           </button>
         )}
       </div>

@@ -61,12 +61,18 @@ export const createConversation = () => api<{ id: string }>("/conversations", { 
 export const fetchMessages = (conversationId: string) =>
   api<{ items: Message[] }>(`/conversations/${conversationId}/messages?limit=100`).then(({ items }) => items.reverse());
 
-/** 글 보내기 (API-025). 다시 시도할 때는 같은 key를 보내 두 번 저장되지 않게 한다 (NFR-013) */
-export const sendText = (conversationId: string, content: string, key: string) =>
+/** 다시 불러온 메시지는 새 값으로 바꾸고, 같은 메시지가 두 번 나오지 않게 시간순으로 합친다 */
+export const mergeMessages = (messages: Message[], incoming: Message[]) =>
+  [...new Map([...messages, ...incoming].map((m) => [m.id, m])).values()].sort(
+    (a, b) => Date.parse(a.created_at) - Date.parse(b.created_at),
+  );
+
+/** 글과 사진 보내기 (API-025). 다시 시도할 때는 같은 key를 보내 두 번 저장되지 않게 한다 (NFR-013) */
+export const sendMessage = (conversationId: string, content: string, photoUploadId: string | null, key: string) =>
   api<ChatReply>(`/conversations/${conversationId}/messages`, {
     method: "POST",
     headers: { ...json, "Idempotency-Key": key },
-    body: JSON.stringify({ content, input_source: "text" }),
+    body: JSON.stringify({ content: content || null, input_source: "text", photo_upload_id: photoUploadId }),
   });
 
 /** 활동이 연결된 피드 게시물 ID (API-083). 카드에는 활동 ID만 있어 활동일의 게시물에서 찾는다 */

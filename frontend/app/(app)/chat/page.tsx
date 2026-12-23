@@ -7,22 +7,38 @@ import { ApiError } from "../../_lib/api";
 import { useSession } from "../../_lib/session";
 import { AiMessage, FailedCard, MessageView, UserMessage } from "./_components/parts";
 import { Welcome } from "./_components/Welcome";
-import { createConversation, fetchMessages, isRejected, MAX_LENGTH, sendText, type Message } from "./_lib/chat";
+import { LocalPhotos } from "./_components/LocalPhotos";
+import { createConversation, fetchMessages, isRejected, MAX_LENGTH, mergeMessages, sendMessage, type Message } from "./_lib/chat";
+import { addPhotos, cancelUpload, MAX_PHOTOS, PHOTO_TYPES, uploadPhotos } from "./_lib/photos";
 
-/** 보내는 중이거나 저장에 실패한 글. key는 다시 시도해도 그대로 쓴다 */
-type Pending = { content: string; key: string; failed?: { reason: string; editable: boolean } };
+/**
+ * 보내는 중이거나 저장에 실패한 글과 사진. key는 다시 시도해도 그대로 쓴다.
+ * uploadId가 있으면 사진은 이미 올렸으므로 다시 올리지 않는다.
+ */
+type Pending = {
+  content: string;
+  files: File[];
+  key: string;
+  uploadKey: string;
+  uploadId: string | null;
+  failed?: { reason: string; editable: boolean };
+};
 
 const isGone = (error: unknown) => error instanceof ApiError && error.code === "not_found";
 
-/** AI 챗봇: 글로 기록하고 저장 결과를 확인한다 (FR-018, FR-045) */
+/** AI 챗봇: 글과 사진으로 기록하고 저장 결과를 확인한다 (FR-018, FR-028, FR-035, FR-045) */
 export default function ChatPage() {
   const { me } = useSession();
+  const petId = me.pet_id ?? "";
   // 피드나 건강관리에 다녀와도 같은 탭에서는 대화가 이어지게 한다
   const storageKey = `crumbie-chat-${me.id}`;
   const [messages, setMessages] = useState<Message[] | null>(null); // null = 불러오는 중
   const [loadFailed, setLoadFailed] = useState(false);
   const [pending, setPending] = useState<Pending | null>(null);
   const [input, setInput] = useState("");
+  const [files, setFiles] = useState<File[]>([]);
+  const [fileError, setFileError] = useState<string | null>(null);
+  const fileRef = useRef<HTMLInputElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
 
@@ -39,35 +55,66 @@ export default function ChatPage() {
 
   useEffect(load, [load]);
 
+  /** 사진 저장이 끝나면 서버가 결과 메시지를 덧붙이므로 다시 불러와 합친다 */
+  const reload = useCallback(() => {
+    const id = sessionStorage.getItem(storageKey);
+    if (!id) return;
+    fetchMessages(id).then(
+      (latest) => setMessages((prev) => mergeMessages(prev ?? [], latest)),
+      () => setLoadFailed(true),
+    );
+  }, [storageKey]);
+
   useEffect(() => {
     if (messages?.length || pending) endRef.current?.scrollIntoView({ block: "end" });
   }, [messages, pending]);
 
-  const send = async (content: string, key: string) => {
-    setPending({ content, key });
+  const send = async (draft: Pending) => {
+    let current: Pending = { ...draft, failed: undefined };
+    setPending(current);
     try {
       let id = sessionStorage.getItem(storageKey);
       if (!id) {
         id = (await createConversation()).id;
         sessionStorage.setItem(storageKey, id);
       }
-      const reply = await sendText(id, content, key);
-      setMessages((prev) => [...(prev ?? []), reply.user_message, reply.assistant_message]);
+      if (current.files.length > 0 && !current.uploadId) {
+        current = { ...current, uploadId: (await uploadPhotos(petId, current.files, current.uploadKey)).id };
+      }
+      const reply = await sendMessage(id, current.content, current.uploadId, current.key);
+      setMessages((prev) => mergeMessages(prev ?? [], [reply.user_message, reply.assistant_message]));
       setPending(null);
     } catch (error) {
       if (isGone(error)) sessionStorage.removeItem(storageKey); // 다시 시도하면 새 대화에서 보낸다
       const reason = error instanceof ApiError ? error.message : "크럼비에 연결하지 못했어요.";
-      setPending({ content, key, failed: { reason, editable: isRejected(error) } });
+      setPending({ ...current, failed: { reason, editable: isRejected(error) } });
     }
   };
 
   const text = input.trim();
-  const canSend = text !== "" && messages !== null && !pending;
+  const canSend = (text !== "" || files.length > 0) && messages !== null && !pending;
 
   const submit = () => {
     if (!canSend) return;
     setInput("");
-    send(text, crypto.randomUUID());
+    setFiles([]);
+    setFileError(null);
+    send({ content: text, files, key: crypto.randomUUID(), uploadKey: crypto.randomUUID(), uploadId: null });
+  };
+
+  const pickFiles = (picked: File[]) => {
+    const next = addPhotos(files, picked);
+    setFiles(next.files);
+    setFileError(next.error);
+  };
+
+  /** 저장되지 않은 글과 사진을 입력창으로 되돌린다. 이미 올린 사진은 새로 올릴 것이므로 지운다 */
+  const editPending = (draft: Pending) => {
+    // 지우지 못해도 확인하지 않은 사진은 서버가 7일 뒤 지운다
+    if (draft.uploadId) cancelUpload(petId, draft.uploadId).catch(() => {});
+    setPending(null);
+    setFiles(draft.files);
+    fillInput([draft.content, input].filter(Boolean).join("\n"));
   };
 
   const fillInput = (value: string) => {
@@ -98,24 +145,17 @@ export default function ChatPage() {
             <Welcome onPick={fillInput} />
           ) : (
             <div className="chat-inner" role="log" aria-label="대화">
-              {messages.map((m) => (
-                <MessageView key={m.id} message={m} />
+              {messages.map((m, i) => (
+                <MessageView key={m.id} message={m} petId={petId} isLast={i === messages.length - 1} onSettled={reload} />
               ))}
               {pending && (
                 <>
-                  <UserMessage>{pending.content}</UserMessage>
+                  <UserMessage photos={pending.files.length > 0 && <LocalPhotos files={pending.files} />}>{pending.content}</UserMessage>
                   {pending.failed ? (
                     <FailedCard
                       reason={pending.failed.reason}
-                      onRetry={() => send(pending.content, pending.key)}
-                      onEdit={
-                        pending.failed.editable
-                          ? () => {
-                              setPending(null);
-                              fillInput(input ? `${pending.content}\n${input}` : pending.content);
-                            }
-                          : undefined
-                      }
+                      onRetry={() => send(pending)}
+                      onEdit={pending.failed.editable ? () => editPending(pending) : undefined}
                     />
                   ) : (
                     <AiMessage>
@@ -124,7 +164,11 @@ export default function ChatPage() {
                         <i />
                         <i />
                       </span>
-                      <span className="sr-only">기록하는 중이에요</span>
+                      {pending.files.length > 0 ? (
+                        <span className="small muted">사진을 올리는 중이에요</span>
+                      ) : (
+                        <span className="sr-only">기록하는 중이에요</span>
+                      )}
                     </AiMessage>
                   )}
                 </>
@@ -142,7 +186,36 @@ export default function ChatPage() {
               submit();
             }}
           >
+            {files.length > 0 && <LocalPhotos files={files} onRemove={(index) => setFiles(files.filter((_, i) => i !== index))} />}
+            {fileError && (
+              <div className="notice is-warm" role="alert">
+                <Icon name="info" />
+                <span>{fileError}</span>
+              </div>
+            )}
             <div className="composer-box">
+              <input
+                ref={fileRef}
+                type="file"
+                accept={PHOTO_TYPES.join(",")}
+                multiple
+                hidden
+                aria-label="올릴 사진"
+                onChange={(e) => {
+                  pickFiles([...(e.target.files ?? [])]);
+                  e.target.value = ""; // 같은 사진을 다시 골라도 알 수 있게 비운다
+                }}
+              />
+              <button
+                className="icon-btn"
+                type="button"
+                aria-label="사진 첨부"
+                title={`사진 첨부 (한 번에 ${MAX_PHOTOS}장까지)`}
+                disabled={messages === null || pending !== null}
+                onClick={() => fileRef.current?.click()}
+              >
+                <Icon name="camera" />
+              </button>
               <label className="sr-only" htmlFor="chat-input">
                 메시지 입력
               </label>
@@ -153,7 +226,6 @@ export default function ChatPage() {
                 maxLength={MAX_LENGTH}
                 placeholder="메시지 입력"
                 aria-describedby="chat-help"
-                style={{ paddingLeft: "var(--space-3)" }}
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 onKeyDown={(e) => {
@@ -168,7 +240,7 @@ export default function ChatPage() {
               </button>
             </div>
             <p className="help" id="chat-help">
-              Enter로 보내고 Shift+Enter로 줄을 바꿔요. 사진·진료 문서·음성 입력은 준비 중이에요.
+              Enter로 보내고 Shift+Enter로 줄을 바꿔요. 사진은 한 번에 {MAX_PHOTOS}장까지 보낼 수 있어요. 진료 문서·음성 입력은 준비 중이에요.
             </p>
           </form>
         </div>
