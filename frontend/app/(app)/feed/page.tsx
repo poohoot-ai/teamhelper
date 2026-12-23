@@ -1,44 +1,107 @@
 "use client";
 
 import Link from "next/link";
-import { use, useState } from "react";
+import { use, useCallback, useEffect, useRef, useState } from "react";
 import { Icon } from "../../_components/Icon";
-import { useMockState } from "../../_components/MockState";
-import { EmptyState, P1Badge, PageHeader } from "../../_components/ui";
+import { EmptyState, PageHeader } from "../../_components/ui";
+import { useSession } from "../../_lib/session";
 import { firstParam, type SearchParams } from "../../_mock/data";
-import { matchPost, parseQuery, type Condition } from "../../_mock/feedSearch";
+import { fetchPet } from "../account/pets/_lib/pets";
 import { PostTile, tileId } from "./_components/PostTile";
 import { PostViewer } from "./_components/PostViewer";
 import styles from "./feed.module.css";
+import { errorText, fetchFeed, fetchPost, isNotFound, kstDate, mergePosts, type FeedPost } from "./_lib/feed";
 
-const PAGE_SIZE = 12; // 4열·3열 그리드에서 모두 줄이 맞는 수
-const monthLabel = (ym: string) => `${ym.slice(0, 4)}년 ${Number(ym.slice(5, 7))}월`;
-
-/** 통합 피드: 사진과 기록을 최신순 그리드로 보고, 누르면 상세 창이 열린다 (FR-028~FR-038, FR-041) */
+/** 통합 피드: 사진과 기록을 최신순 그리드로 보고, 누르면 상세 창이 열린다 (FR-028~FR-038) */
 export default function FeedPage({ searchParams }: { searchParams: SearchParams }) {
-  const initialId = firstParam(use(searchParams).post);
-  const { posts, activities } = useMockState();
-  const [openId, setOpenId] = useState<string | null>(initialId ?? null);
-  const [q, setQ] = useState("");
-  const [conditions, setConditions] = useState<Condition[]>([]);
+  const linkedId = firstParam(use(searchParams).post);
+  const petId = useSession().me.pet_id!; // 미등록 계정은 AppShell이 먼저 걸러 준다
+  const [petName, setPetName] = useState<string | null>(null);
   const [month, setMonth] = useState(""); // 빈 값 = 전체 기간
-  const [shown, setShown] = useState(PAGE_SIZE);
+  const [posts, setPosts] = useState<FeedPost[] | null>(null); // null = 불러오는 중
+  const [cursor, setCursor] = useState<string | null>(null);
+  const [loadingMore, setLoadingMore] = useState(false);
+  const [error, setError] = useState("");
+  const [open, setOpen] = useState<FeedPost | null>(null);
+  const [linkError, setLinkError] = useState("");
+  const request = useRef(0); // 기간을 바꾼 뒤 늦게 온 이전 응답을 버린다
 
-  const open = posts.find((p) => p.id === openId);
-  const months = Array.from(new Set(posts.map((p) => p.date.slice(0, 7)))).sort((a, b) => b.localeCompare(a));
-  const list = posts
-    .filter((p) => p.date.startsWith(month) && matchPost(p, activities, conditions))
-    .sort((a, b) => b.date.localeCompare(a.date) || b.postedAt.localeCompare(a.postedAt));
-  const visible = list.slice(0, shown);
+  const load = useCallback(() => {
+    const id = ++request.current;
+    setPosts(null);
+    setCursor(null);
+    setLoadingMore(false);
+    setError("");
+    fetchFeed(petId, month, null).then(
+      (page) => {
+        if (id !== request.current) return;
+        setPosts(page.items);
+        setCursor(page.next_cursor);
+      },
+      (e) => id === request.current && setError(errorText(e)),
+    );
+  }, [petId, month]);
 
-  const search = (next: Condition[]) => {
-    setConditions(next);
-    setShown(PAGE_SIZE);
-  };
+  useEffect(load, [load]);
+
+  useEffect(() => {
+    fetchPet().then(
+      (pet) => setPetName(pet?.name ?? null),
+      () => {}, // 이름이 없어도 피드는 볼 수 있다
+    );
+  }, []);
+
+  // 챗봇 저장 카드 등에서 ?post=로 들어오면 목록에 없는 게시물도 바로 연다 (FR-045)
+  useEffect(() => {
+    setLinkError("");
+    if (!linkedId) return;
+    let stale = false;
+    fetchPost(petId, linkedId).then(
+      (post) => !stale && setOpen(post),
+      (e) => !stale && setLinkError(isNotFound(e) ? "이미 삭제했거나 찾을 수 없는 게시물이에요." : errorText(e)),
+    );
+    return () => {
+      stale = true;
+    };
+  }, [petId, linkedId]);
+
+  const loadMore = useCallback(() => {
+    const id = request.current;
+    setLoadingMore(true);
+    setError("");
+    fetchFeed(petId, month, cursor)
+      .then(
+        (page) => {
+          if (id !== request.current) return;
+          setPosts((prev) => mergePosts(prev ?? [], page.items));
+          setCursor(page.next_cursor);
+        },
+        (e) => id === request.current && setError(errorText(e)),
+      )
+      .finally(() => id === request.current && setLoadingMore(false));
+  }, [petId, month, cursor]);
+
+  // 상세 창에서 불러온 마지막 게시물에 닿으면 다음 묶음을 미리 불러와 계속 넘길 수 있게 한다
+  const lastId = posts?.at(-1)?.id;
+  const atEnd = open !== null && open.id === lastId;
+  useEffect(() => {
+    if (atEnd && cursor) loadMore();
+  }, [atEnd, cursor, loadMore]);
 
   const close = () => {
-    if (openId) document.getElementById(tileId(openId))?.focus();
-    setOpenId(null);
+    if (open) document.getElementById(tileId(open.id))?.focus();
+    setOpen(null);
+  };
+
+  const changed = (post: FeedPost) => {
+    setOpen((prev) => (prev?.id === post.id ? post : prev));
+    // 활동일이 고른 달을 벗어나면 목록에서 뺀다
+    setPosts((prev) => prev && mergePosts(prev, [post]).filter((p) => p.activity_date.startsWith(month)));
+  };
+
+  const deleted = (id: string) => {
+    setOpen((prev) => (prev?.id === id ? null : prev));
+    setPosts((prev) => prev && prev.filter((p) => p.id !== id));
   };
 
   return (
@@ -47,121 +110,86 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
         title="통합 피드"
         desc="챗봇에 남긴 사진과 기록이 한곳에 모여요."
         actions={
-          <>
-            <Link href="/feed/album" className="btn btn-outline">
-              <Icon name="book" /> 앨범 만들기 <P1Badge />
-            </Link>
-            <Link href="/chat" className="btn btn-primary">
-              <Icon name="camera" /> 챗봇으로 기록하기
-            </Link>
-          </>
+          <Link href="/chat" className="btn btn-primary">
+            <Icon name="camera" /> 챗봇으로 기록하기
+          </Link>
         }
       />
 
-      {/* 자연어 복합 검색 (P1, FR-041) */}
-      <div className="stack" style={{ marginBottom: "var(--space-4)", gap: "var(--space-2)" }}>
-        <form
-          className="composer-box"
-          style={{ alignItems: "center", paddingLeft: "var(--space-3)" }}
-          role="search"
-          onSubmit={(e) => {
-            e.preventDefault();
-            search(parseQuery(q));
-          }}
-        >
-          <Icon name="search" className="muted" />
-          <label htmlFor="feed-q" className="sr-only">
-            피드 검색
-          </label>
-          <input
-            id="feed-q"
-            className="input"
-            style={{ border: 0, background: "transparent", minHeight: 42, padding: "0 var(--space-2)" }}
-            placeholder="작년 여름 바다 사진"
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-          />
-          <button type="submit" className="btn btn-secondary btn-sm">
-            찾기
-          </button>
-          <P1Badge />
-        </form>
-        {conditions.length > 0 && (
-          <div className="row">
-            {conditions.map((c) => (
-              <button key={c.kind + c.value} type="button" className="chip is-on" aria-label={`${c.label} 조건 빼기`} onClick={() => search(conditions.filter((x) => x !== c))}>
-                {c.label} <Icon name="x" size={14} />
-              </button>
-            ))}
-            <button
-              type="button"
-              className="btn btn-ghost btn-sm"
-              onClick={() => {
-                search([]);
-                setQ("");
-              }}
-            >
-              조건 지우기
-            </button>
-          </div>
-        )}
-        <p className="help">
-          날짜, 기록, 태그, 연결한 활동으로 찾아요. 기록에 없는 사진 속 장면은 추측하지 않아요. 조건을 바꿔가며 찾으려면{" "}
-          <Link href="/chat?session=c2" className="link">
-            챗봇에서 이어서 검색
-          </Link>
-          해 보세요.
-        </p>
-      </div>
+      {linkError && (
+        <div className="notice" role="alert" style={{ marginBottom: "var(--space-3)" }}>
+          <Icon name="info" />
+          <span>{linkError}</span>
+        </div>
+      )}
 
       <div className="row between" style={{ marginBottom: "var(--space-3)" }}>
         <span className="muted small num" role="status">
-          최신순 · 게시물 {list.length}개
+          {posts ? `최신순 · 게시물 ${posts.length}개${cursor ? "까지 보는 중" : ""}` : error ? "" : "불러오는 중이에요"}
         </span>
         <div className="row">
           <label htmlFor="feed-month" className="small">
             기간
           </label>
-          <select
+          <input
             id="feed-month"
             className="input"
             style={{ width: "auto" }}
+            type="month"
+            max={kstDate().slice(0, 7)}
             value={month}
-            onChange={(e) => {
-              setMonth(e.target.value);
-              setShown(PAGE_SIZE);
-            }}
-          >
-            <option value="">전체 기간</option>
-            {months.map((m) => (
-              <option key={m} value={m}>
-                {monthLabel(m)}
-              </option>
-            ))}
-          </select>
+            onChange={(e) => setMonth(e.target.value)}
+          />
+          {month && (
+            <button className="btn btn-ghost btn-sm" type="button" onClick={() => setMonth("")}>
+              전체 기간
+            </button>
+          )}
         </div>
       </div>
 
-      {posts.length === 0 ? (
-        <EmptyState title="아직 기록이 없어요" desc="챗봇에 사진이나 오늘 있었던 일을 알려주세요." />
-      ) : list.length === 0 ? (
-        <EmptyState title="조건에 맞는 기록이 없어요" desc="기간이나 조건을 줄여보세요. 사진에 설명이나 태그를 적어두면 다음에 더 쉽게 찾을 수 있어요." />
+      {posts === null ? (
+        error && (
+          <EmptyState
+            title="기록을 불러오지 못했어요"
+            desc={error}
+            action={
+              <button className="btn btn-primary" type="button" onClick={load}>
+                다시 시도
+              </button>
+            }
+          />
+        )
+      ) : posts.length === 0 && !cursor ? (
+        month ? (
+          <EmptyState title="이 달에는 기록이 없어요" desc="다른 달을 고르거나 전체 기간으로 보세요." />
+        ) : (
+          <EmptyState title="아직 기록이 없어요" desc="챗봇에 사진이나 오늘 있었던 일을 알려주세요." />
+        )
       ) : (
         <div className="stack">
           <div className={styles.grid}>
-            {visible.map((p) => (
-              <PostTile key={p.id} post={p} onOpen={() => setOpenId(p.id)} />
+            {posts.map((p) => (
+              <PostTile key={p.id} post={p} onOpen={() => setOpen(p)} />
             ))}
           </div>
-          {list.length > shown && (
-            <button className="btn btn-outline" type="button" style={{ justifySelf: "center" }} onClick={() => setShown((n) => n + PAGE_SIZE)}>
-              이전 기록 더 보기 ({visible.length} / {list.length})
+          {error && (
+            <div className="notice is-danger" role="alert">
+              <Icon name="alert" />
+              <span>{error}</span>
+            </div>
+          )}
+          {cursor && (
+            <button className="btn btn-outline" type="button" style={{ justifySelf: "center" }} disabled={loadingMore} onClick={loadMore}>
+              {loadingMore ? "불러오는 중" : "이전 기록 더 보기"}
             </button>
           )}
         </div>
       )}
 
-      {open && <PostViewer post={open} list={list} onMove={setOpenId} onClose={close} />}
+      {open && (
+        <PostViewer post={open} petName={petName} list={posts ?? []} onMove={setOpen} onChanged={changed} onDeleted={deleted} onClose={close} />
+      )}
     </>
   );
 }
