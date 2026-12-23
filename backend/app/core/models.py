@@ -1,4 +1,4 @@
-"""공통(중복 방지 키, 작업 대기열, AI 사용 기록) 테이블 (crumbie_schema_v1.4.sql과 같다)."""
+"""공통(중복 방지 키, 작업 대기열, AI 사용 기록) 테이블 (crumbie_schema_v1.5.sql과 같다)."""
 
 import uuid
 from datetime import datetime

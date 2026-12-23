@@ -1,4 +1,4 @@
-"""반려동물 테이블 (crumbie_schema_v1.4.sql과 같다)."""
+"""반려동물 테이블 (crumbie_schema_v1.5.sql과 같다)."""
 
 import uuid
 from datetime import date, datetime

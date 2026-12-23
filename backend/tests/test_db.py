@@ -39,7 +39,7 @@ CATALOG = {
         SELECT schemaname, tablename, indexname, indexdef FROM pg_indexes
         WHERE schemaname IN ('public', 'knowledge') AND tablename <> 'alembic_version'""",
 }
-DESIGN_SQL = Path(__file__).parents[2] / "docs/design/crumbie_schema_v1.4.sql"
+DESIGN_SQL = Path(__file__).parents[2] / "docs/design/crumbie_schema_v1.5.sql"
 TRIGGERS = "SELECT count(*) FROM pg_trigger WHERE NOT tgisinternal"
 
 

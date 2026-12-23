@@ -1,7 +1,7 @@
 """첫 스키마: DB 설계서 v1.4의 33개 테이블.
 
-docs/design/crumbie_schema_v1.4.sql을 그대로 옮긴 0001_initial_schema.sql을 실행한다.
-이미 적용한 마이그레이션이므로 설계가 바뀌어도 두 파일을 고치지 않고 새 마이그레이션을 만든다.
+설계 v1.4를 고정한 0001_initial_schema.sql을 실행한다.
+이미 적용한 마이그레이션이므로 설계가 바뀌어도 기존 파일을 고치지 않고 새 마이그레이션을 만든다.
 """
 
 from pathlib import Path

@@ -1,5 +1,4 @@
--- Crumbie | DB design v1.5 (draft) | Planning v3.0.6 | PostgreSQL 16 + pgvector
--- The v1.4 filename is retained for existing links and backend/tests/test_db.py.
+-- Crumbie | DB design v1.5 | Planning v3.0.6 | PostgreSQL 16 + pgvector
 -- Reference snapshot for an empty database: Alembic 0001 + 0002.
 -- Use Alembic for upgrades. This snapshot is not an incremental migration.
 -- v1.5: immediate album download; real-time transcription without audio attachments.
