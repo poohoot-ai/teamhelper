@@ -2,9 +2,9 @@
 
 import { useEffect } from "react";
 import { Icon } from "../../../_components/Icon";
-import { PhotoThumb } from "../../../_components/ui";
-import type { Photo } from "../../../_mock/data";
 import styles from "../feed.module.css";
+import type { Photo } from "../_lib/feed";
+import { FeedPhoto } from "./FeedPhoto";
 
 /**
  * 상세 창 왼쪽의 사진 영역. 한 게시물의 사진을 버튼과 좌우 방향키로 넘겨 본다 (FR-037).
@@ -30,7 +30,7 @@ export function PhotoCarousel({ photos, index, onIndex, locked }: { photos: Phot
 
   return (
     <div className={styles.stage} role="group" aria-roledescription="사진 넘겨 보기" aria-label={`사진 ${photos.length}장`}>
-      <PhotoThumb photo={photos[index]} ratio="auto" />
+      <FeedPhoto key={photos[index].id} src={photos[index].image_url} alt={photos[index].comment ?? `${index + 1}번째 사진`} />
       {last > 0 && (
         <span className={`${styles.count} small num`} aria-live="polite">
           {index + 1} / {photos.length}
