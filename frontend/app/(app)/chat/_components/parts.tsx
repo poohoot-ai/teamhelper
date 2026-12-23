@@ -1,31 +1,25 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
-import { Mascot, Polaroid } from "../../../_components/ui";
-import type { Photo } from "../../../_mock/data";
+import { Mascot } from "../../../_components/ui";
+import { useSession } from "../../../_lib/session";
+import { fmtDate, postHref } from "../../../_mock/data";
+import { findPostId, type Card, type Message, type Ref } from "../_lib/chat";
 
-export function UserMessage({ time, voice, photos, children }: { time: string; voice?: boolean; photos?: Photo[]; children?: React.ReactNode }) {
+const fmtTime = (iso: string) =>
+  new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", hour: "numeric", minute: "2-digit" }).format(new Date(iso));
+
+const badgeLabel: Record<string, string> = { posting_default: "게시일 기본값" };
+
+export function UserMessage({ time, children }: { time?: string; children: React.ReactNode }) {
   return (
     <div className="msg msg-user">
-      <span className="msg-time">{time}</span>
-      <div className="stack" style={{ gap: 6, justifyItems: "end" }}>
-        {voice && (
-          <span className="badge">
-            <Icon name="mic" size={12} /> 음성 전사문 확인 후 보냄
-          </span>
-        )}
-        {photos && (
-          <div className="msg-photos">
-            {photos.map((p, i) => (
-              <div key={p.id} style={{ transform: `rotate(${i % 2 ? 2 : -3}deg)` }}>
-                <Polaroid photo={p} caption={null} />
-              </div>
-            ))}
-          </div>
-        )}
-        {children && <div className="bubble">{children}</div>}
+      {time && <span className="msg-time">{fmtTime(time)}</span>}
+      <div>
+        <div className="bubble">{children}</div>
       </div>
     </div>
   );
@@ -40,101 +34,150 @@ export function AiMessage({ children }: { children: React.ReactNode }) {
   );
 }
 
-export function CardStatus({ state }: { state: "saved" | "draft" | "failed" | "deleted" | "cancelled" }) {
-  if (state === "saved")
-    return (
-      <span className="badge badge-saved">
-        <Icon name="check" size={12} /> 저장됨
-      </span>
-    );
-  if (state === "draft")
-    return (
-      <span className="badge badge-proposal">
-        <Icon name="pencil" size={12} /> 초안
-      </span>
-    );
-  return <span className="badge">{{ failed: "저장 실패", deleted: "삭제됨", cancelled: "저장 안 함" }[state]}</span>;
+export function MessageView({ message }: { message: Message }) {
+  if (message.role === "user") return <UserMessage time={message.created_at}>{message.content}</UserMessage>;
+  return (
+    <>
+      <AiMessage>{message.content}</AiMessage>
+      {message.cards.map((card, i) =>
+        card.kind === "saved" ? (
+          <SavedCard key={i} card={card} />
+        ) : (
+          // 제목은 말풍선에 이미 있으므로 덧붙일 내용이 있을 때만 카드를 보여준다
+          (card.body || card.details.length > 0) && <InfoCard key={i} card={card} />
+        ),
+      )}
+    </>
+  );
 }
 
-export type Row = [label: string, value: React.ReactNode];
-
-export function Rows({ rows }: { rows: Row[] }) {
+function Details({ card }: { card: Card }) {
+  if (card.details.length === 0) return null;
   return (
     <dl>
-      {rows.map(([k, v]) => (
-        <div key={k} style={{ display: "contents" }}>
-          <dt>{k}</dt>
-          <dd style={{ gridColumn: "2 / -1" }}>{v}</dd>
+      {card.details.map((d) => (
+        <div key={d.label} style={{ display: "contents" }}>
+          <dt>{d.label}</dt>
+          <dd style={{ gridColumn: "2 / -1" }}>
+            {/^\d{4}-\d{2}-\d{2}$/.test(d.value) ? fmtDate(d.value, true) : d.value}
+            {d.badge && <span className="badge">{badgeLabel[d.badge] ?? d.badge}</span>}
+          </dd>
         </div>
       ))}
     </dl>
   );
 }
 
-/**
- * 자동 저장 결과 카드 (FR-020, FR-045). 일반 기록은 승인 버튼 없이 저장하고,
- * 저장한 뒤 상세·수정·삭제로 갈 수 있게 한다. 저장에 실패하면 다시 시도할 수 있다.
- */
-export function SavedCard({
-  title,
-  rows,
-  href,
-  hrefLabel,
-  note,
-  deletedNote,
-  startFailed,
-  onDelete,
-}: {
-  title: string;
-  rows: Row[];
-  href: string;
-  hrefLabel: string;
-  note?: React.ReactNode;
-  deletedNote: string;
-  startFailed?: boolean;
-  onDelete?: () => void;
-}) {
-  const [state, setState] = useState<"saved" | "failed" | "deleted">(startFailed ? "failed" : "saved");
+const plainCard = { borderStyle: "solid", borderColor: "var(--color-border)" };
+
+function InfoCard({ card }: { card: Card }) {
   return (
-    <div className={`proposal${state === "saved" ? " is-saved" : ""}`} style={state === "saved" ? undefined : { borderStyle: "solid", borderColor: "var(--color-border)" }}>
+    <div className="proposal" style={plainCard} role={card.kind === "warning" ? "alert" : undefined}>
+      <strong className="row">
+        {card.kind === "warning" && <Icon name="alert" />}
+        {card.title}
+      </strong>
+      {card.body && <p className="small">{card.body}</p>}
+      <Details card={card} />
+    </div>
+  );
+}
+
+/** 자동 저장 결과. 저장한 기록을 보고 수정·삭제할 화면으로 연결한다 (FR-045) */
+function SavedCard({ card }: { card: Card }) {
+  return (
+    <div className={`proposal${card.target_deleted ? "" : " is-saved"}`} style={card.target_deleted ? plainCard : undefined}>
       <div className="row between">
-        <strong>{title}</strong>
-        <CardStatus state={state} />
+        <strong>{card.title}</strong>
+        {card.target_deleted ? (
+          <span className="badge">삭제됨</span>
+        ) : (
+          <span className="badge badge-saved">
+            <Icon name="check" size={12} /> 저장됨
+          </span>
+        )}
       </div>
-      {state !== "deleted" && <Rows rows={rows} />}
+      {card.target_deleted ? (
+        <p className="help">저장한 뒤 삭제한 기록이에요.</p>
+      ) : (
+        <>
+          {card.body && <p className="small">{card.body}</p>}
+          <Details card={card} />
+          {card.target && <RecordLink target={card.target} />}
+        </>
+      )}
+    </div>
+  );
+}
+
+function RecordLink({ target }: { target: Ref }) {
+  if (target.type === "activity") return <ActivityLink activity={target} />;
+  const link =
+    target.type === "feed_post"
+      ? { href: postHref(target.id), label: "피드에서 보기·수정·삭제" }
+      : ["weight", "health_note", "medical_visit"].includes(target.type)
+        ? { href: "/health", label: "건강관리에서 보기·수정·삭제" }
+        : null;
+  if (!link) return null;
+  return (
+    <div>
+      <Link href={link.href} className="btn btn-outline btn-sm">
+        {link.label}
+      </Link>
+    </div>
+  );
+}
+
+/** 활동은 연결된 게시물을 찾아 피드 상세로 보낸다. 게시물만 지웠다면 피드 목록을 연다 */
+function ActivityLink({ activity }: { activity: Ref }) {
+  const { me } = useSession();
+  const router = useRouter();
+  const [state, setState] = useState<"idle" | "opening" | "failed">("idle");
+
+  const open = async () => {
+    if (!me.pet_id) return;
+    setState("opening");
+    try {
+      const postId = await findPostId(me.pet_id, activity);
+      router.push(postId ? postHref(postId) : "/feed");
+    } catch {
+      setState("failed");
+    }
+  };
+
+  return (
+    <div className="stack" style={{ gap: "var(--space-1)", justifyItems: "start" }}>
+      <button className="btn btn-outline btn-sm" type="button" disabled={state === "opening"} onClick={open}>
+        피드에서 보기·수정·삭제
+      </button>
       {state === "failed" && (
-        <>
-          <p className="help" role="alert">
-            연결이 끊겨 저장하지 못했어요. 다시 시도해도 같은 기록이 두 번 저장되지 않아요.
-          </p>
-          <div>
-            <button className="btn btn-primary btn-sm" type="button" onClick={() => setState("saved")}>
-              다시 시도하기
-            </button>
-          </div>
-        </>
+        <p className="help is-error" role="alert">
+          기록을 열지 못했어요. 잠시 뒤 다시 눌러 주세요.
+        </p>
       )}
-      {state === "saved" && (
-        <>
-          {note && <p className="help">{note}</p>}
-          <div className="row">
-            <Link href={href} className="btn btn-outline btn-sm">
-              {hrefLabel}
-            </Link>
-            <button
-              className="btn btn-ghost btn-sm"
-              type="button"
-              onClick={() => {
-                onDelete?.();
-                setState("deleted");
-              }}
-            >
-              삭제
-            </button>
-          </div>
-        </>
-      )}
-      {state === "deleted" && <p className="help">{deletedNote}</p>}
+    </div>
+  );
+}
+
+/** 저장 실패 (FR-045). onEdit은 저장되지 않은 것이 확실할 때만 준다 */
+export function FailedCard({ reason, onRetry, onEdit }: { reason: string; onRetry: () => void; onEdit?: () => void }) {
+  return (
+    <div className="proposal" style={plainCard} role="alert">
+      <div className="row between">
+        <strong>기록을 저장하지 못했어요</strong>
+        <span className="badge">저장 실패</span>
+      </div>
+      <p className="help">{reason} 다시 시도해도 같은 기록이 두 번 저장되지 않아요.</p>
+      <div className="row">
+        <button className="btn btn-primary btn-sm" type="button" onClick={onRetry}>
+          다시 시도하기
+        </button>
+        {onEdit && (
+          <button className="btn btn-ghost btn-sm" type="button" onClick={onEdit}>
+            글 고치기
+          </button>
+        )}
+      </div>
     </div>
   );
 }
