@@ -1,4 +1,4 @@
-"""앨범(P1) 테이블 (crumbie_schema_v1.4.sql(v1.5 반영)과 같다)."""
+"""앨범(P1) 테이블 (crumbie_schema_v1.5.sql과 같다)."""
 
 import uuid
 from datetime import date, datetime
