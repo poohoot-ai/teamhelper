@@ -54,6 +54,50 @@ def protected_input(text: str, context: RecordContext) -> dict[str, Any]:
     }
 
 
+_PRIVATE_ADVICE = re.compile(
+    r"진단해|확정진단|처방|투약량|용량|약추천|치료법|투여량|얼마나먹이|약을줘"
+)
+_QUESTION = re.compile(r"[?？]|궁금|알려|어떤|먹어도|먹여도|위험|괜찮|무엇|뭐|증상|정보")
+_GENERAL = re.compile(r"일반적|일반정보|보통|대표적인|흔한|강아지|반려견|고양이|반려묘")
+
+
+def knowledge_span(text: str) -> str | None:
+    """의료 요청이 섞이면 명시적으로 분리된 일반 질문 한 문장만 반환한다."""
+    message = re.sub(r"\s+", "", text)
+    if not _PRIVATE_ADVICE.search(message):
+        return text
+    candidates = [
+        part for part in re.split(r"(?<=[?？!.。;\n])", text)
+        if not _PRIVATE_ADVICE.search(re.sub(r"\s+", "", part))
+        and _QUESTION.search(part) and _GENERAL.search(part)
+        and not re.search(r"우리|[내저]희?|제\s*(?:개|강아지|고양이)|[0-9]|반려동물|투약|치료", part)
+    ]
+    return candidates[0] if len(candidates) == 1 else None
+
+
+def _resolve_nonwriting_conflict(tool: str, intents: list[str], text: str) -> list[str]:
+    """저장 도구로 승격하지 않는다. 배타적인 두 비저장 의도의 대상만 좁힌다."""
+    if (tool != "route_request" or not isinstance(intents, list)
+            or len(intents) != 2 or not all(isinstance(item, str) for item in intents)):
+        return intents
+    pair = set(intents)
+    if len(pair) != 2 or not pair <= _ROUTES or "follow_up" in pair:
+        return intents
+    if "no_record" in pair:
+        other = next(iter(pair - {"no_record"}))
+        if other in ("food", "disease"):
+            if not knowledge_span(text):
+                return ["out_of_scope"]
+            return [other] if _QUESTION.search(text) else ["no_record"]
+        if other == "schedule":
+            return [other] if re.search(
+                r"예정|예약(?!\s*(?:하?지?는?|하?진)\s*않)|일정|계획|내일|모레|다음\s*주", text
+            ) else ["no_record"]
+    if "out_of_scope" in pair and pair & {"food", "disease"} and not knowledge_span(text):
+        return ["out_of_scope"]
+    return intents
+
+
 def _tools() -> list[dict[str, Any]]:
     # 동작마다 서로 다른 도구 인자를 노출한다. 예컨대 철회된 사실은 추출 명령이 될 수 없다.
     choices = {
@@ -143,6 +187,7 @@ class Planner:
         args = object_from(call.get("arguments", ""))
         if set(args) != {"intents"}:
             raise AiUnavailableError("invalid_arguments")
-        plan = Plan(tool=call.get("name", ""), intents=args["intents"])
+        tool = call.get("name", "")
+        plan = Plan(tool=tool, intents=_resolve_nonwriting_conflict(tool, args["intents"], data["text"]))
         plan.check(context)
         return plan

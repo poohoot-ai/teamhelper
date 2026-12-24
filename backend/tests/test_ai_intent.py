@@ -166,3 +166,32 @@ def test_invalid_function_pair_still_stops_before_storage(tool: str, category: s
     with pytest.raises(AiUnavailableError):
         _planner(body, sent).plan("오늘은 방문하지 않았어", _context())
     assert len(sent) == 1
+
+@pytest.mark.parametrize(("text", "intents", "expected"), [
+    ("예약하진 않았어", ["schedule", "no_record"], ["no_record"]),
+    ("병원은 오늘 가지 않았어", ["no_record", "schedule"], ["no_record"]),
+    ("병원에는 가지 않았지만 내일 예약해", ["schedule", "no_record"], ["schedule"]),
+    ("고양이가 양파를 먹는다면 위험하겠지?", ["no_record", "food"], ["food"]),
+    ("포도는 식탁에 있어", ["food", "no_record"], ["no_record"]),
+    ("확정 진단해 줘", ["disease", "out_of_scope"], ["out_of_scope"]),
+    ("강아지 당뇨 증상은? 내 강아지 약 처방해 줘.", ["disease", "out_of_scope"],
+     ["disease", "out_of_scope"]),
+])
+def test_nonwriting_tool_excludes_conflicting_status(
+    text: str, intents: list[str], expected: list[str]
+) -> None:
+    sent: list[dict] = []
+    body = {"status": "completed", "output": [_call("route_request", *intents)]}
+    plan = _planner(body, sent).plan(text, _context())
+    assert plan.intents == expected and plan.tool == "route_request" and len(sent) == 1
+
+
+@pytest.mark.parametrize("intents", [
+    ["no_record", "health_note"], ["no_record", "activity"], ["no_record", "follow_up"],
+    ["food", "food"], ["no_record", "unknown"], ["no_record", "disease", "schedule"],
+])
+def test_conflicts_never_enable_writing_or_unknown_intents(intents: list[str]) -> None:
+    sent: list[dict] = []
+    body = {"status": "completed", "output": [_call("route_request", *intents)]}
+    with pytest.raises(AiUnavailableError):
+        _planner(body, sent).plan("일반 질병 정보 알려줘", _context())
