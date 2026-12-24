@@ -41,6 +41,9 @@ class Settings(BaseSettings):
     google_client_secret: SecretStr | None = None
     # RAG 임베딩. 키가 없으면 가짜 임베딩을 쓴다(시험·개발용).
     openai_api_key: SecretStr | None = None
+    # 기존 OPENAI_API_KEY 하나로만 호출한다. 역할별 허용 모델만 선택할 수 있다.
+    intent_model: Literal["gpt-6-luna", "gpt-5.4-mini"] = "gpt-6-luna"
+    record_model: Literal["gpt-6-luna", "gpt-5.4-mini"] = "gpt-5.4-mini"
     embedding_model: str = "text-embedding-3-small"
     # 질문과 자료 조각의 거리(코사인)가 이보다 멀면 근거로 쓰지 않는다(잠정값).
     knowledge_max_distance: float = Field(default=0.6, gt=0, le=2)

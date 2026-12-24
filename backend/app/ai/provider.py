@@ -6,6 +6,7 @@ from typing import Annotated
 
 from fastapi import Depends
 
+from app.ai.extraction import GPTRecordExtractor
 from app.ai.fakes import fake_ai_services
 from app.ai.interfaces import AiServices
 from app.ai.openai_embedder import OpenAiEmbedder
@@ -17,10 +18,14 @@ def get_ai_services() -> AiServices:
     services = fake_ai_services()
     settings = get_settings()
     if settings.openai_api_key:
+        key = settings.openai_api_key.get_secret_value()
         services = replace(
             services,
+            record_extractor=GPTRecordExtractor(
+                key, intent_model=settings.intent_model, record_model=settings.record_model
+            ),
             embedder=OpenAiEmbedder(
-                settings.openai_api_key.get_secret_value(), settings.embedding_model
+                key, settings.embedding_model
             ),
         )
     return services
