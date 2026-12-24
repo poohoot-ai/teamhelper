@@ -470,3 +470,80 @@ def test_legacy_record_only_provider_does_not_invent_an_event(source: str, expec
 
     result = _VerifiedRecords(FakeRecordExtractor()).extract(source, _context())
     assert [row.activity_type for row in result.activities] == expected
+
+@pytest.mark.parametrize("text", [
+    "우리 강아지는 동물병원에 가지 않았습니다.", "오늘 산책을 하지 않았어요",
+    "어제 구토가 없었어.", "강아지는 기침이 없었음",
+    "미용을 받지도 않았어요", "어제는 우리 고양이가 설사가 전혀 없었어요",
+])
+def test_single_negative_report_stops_before_both_models(text: str, wire: _Wire) -> None:
+    result = get_ai_services().record_extractor.analyze(text, _context())
+    assert result.intents == ["no_record"] and not result.warning
+    assert not result.record.model_dump(exclude_defaults=True) and not wire.calls
+
+
+@pytest.mark.parametrize("text", [
+    "기침이 없었어?", "오늘 기침이 없었는데 지금은 토했어", "기침이 없었다는 말이 아니야",
+    "포도를 안 먹은 건 아니야", "오늘 병원에 가지 않았어요. 내일은 갈 거야",
+    "옆집 강아지는 구토가 없었어. 우리 강아지는 열이 있어.",
+    "병원 가지 않았다고 하니?", "기침도 없었다고 적어줄 수 있을까?",
+])
+def test_denial_never_drops_another_clause(text: str) -> None:
+    from app.ai.extraction import local_answer
+
+    reply = local_answer(text, _context())
+    assert reply is None or reply.warning
+
+
+@pytest.mark.parametrize("text", [
+    "병원에 안 갔는데 방금 갔다", "동물병원엔 못 갔지만 결국 다녀왔어",
+])
+def test_earlier_denial_and_now_completed_needs_a_quote_for_both_parts(text: str, wire: _Wire) -> None:
+    wire.pending += [_plan("activity"), _evidence(activities=[
+        {"activity_type": "vet", "title": "병원", "evidence": text},
+    ])]
+    out = get_ai_services().record_extractor.extract(text, _context())
+    assert [a.activity_type for a in out.activities] == ["vet"] and len(wire.calls) == 2
+
+
+def test_only_the_current_pets_positive_symptom_is_retained(wire: _Wire) -> None:
+    text = "옆집 강아지는 기침이 없었어. 우리 강아지는 구토했어."
+    wire.pending += [_plan("health_note"), _evidence(health_notes=[
+        {"note_type": "symptom", "evidence": "구토했어"},
+    ])]
+    out = get_ai_services().record_extractor.extract(text, _context())
+    assert len(out.health_notes) == 1 and "구토" in out.health_notes[0].content
+    assert "기침" not in out.health_notes[0].content
+
+
+@pytest.mark.parametrize(("text", "subjects", "actual"), [
+    ("우리 강아지가 포도를 먹지 않은 줄 알았으나 확인해 보니 먹었어.", ["포도"], ["포도"]),
+    ("양파를 안 먹은 줄 알았는데 먹었을 수도 있어", ["양파"], []),
+    ("마늘을 삼키지 않은 줄 알았지만 삼켰나 봐요", ["마늘"], []),
+    ("포도를 먹지 않은 줄 알았는데 먹지 않았어", [], []),
+    ("포도를 안 먹은 줄 알았는데 사료를 먹었어", [], []),
+    ("포도를 안 먹은 줄 알았는데 옆집 강아지가 먹었어", [], []),
+    ("포도를 먹지 않은 줄 알았는데 실제로는 양파를 먹었어요", ["양파"], ["양파"]),
+])
+def test_new_food_evidence_after_uncertain_prior_negation(
+    text: str, subjects: list[str], actual: list[str]
+) -> None:
+    from app.ai.extraction.safety import examine
+
+    exam = examine(text, "나비")
+    assert [hit.subject for hit in exam.findings] == subjects
+    assert [hit.subject for hit in exam.findings if hit.level == "actual"] == actual
+
+
+@pytest.mark.parametrize(("text", "expected"), [
+    ("일반적인 강아지 당뇨 증상은 뭐야? 우리 아이는 진단해 줘.", "당뇨"),
+    ("내 고양이 약을 처방해 줘. 일반적인 양파 위험을 알려줘.", "양파"),
+    ("강아지 당뇨라면 약을 처방해 줘.", None),
+    ("우리 강아지 당뇨 증상일까? 진단해 줘.", None),
+    ("개인 약을 처방해줘. 강아지 당뇨 증상은? 고양이 당뇨 증상은?", None),
+])
+def test_only_a_separate_general_question_may_be_retrieved(text: str, expected: str | None) -> None:
+    from app.ai.extraction import question
+
+    asked = question(text, ["food", "disease", "out_of_scope"])
+    assert (asked.subject if asked else None) == expected

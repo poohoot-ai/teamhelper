@@ -130,11 +130,17 @@ def examine(text: str, name: str) -> Exam:
     companion: list[str] = []
     last: list[str] = []
     correcting = False
-    for part in fragments(text):
+    # 과거의 부정적 추측이 명시적으로 뒤집히는 문장만 바로 다음 절에
+    # 잠시 연결한다. 독립 문장, 주체·음식 전환에는 대상이 이어지지 않는다.
+    pieces = [part for section in re.split(r"(?<=알았으나)", text) for part in fragments(section)]
+    uncertain_subjects: list[str] = []
+    for part in pieces:
         phrase = part.strip()
         if not phrase:
             continue
+        prior = who
         who = actor_of(phrase, name, who)
+        previous, uncertain_subjects = uncertain_subjects, []
         foods = []
         compact = re.sub(r"\s+", "", phrase)
         correcting = correcting or bool(re.match(r"^(?:정정|아니[야요]?|아냐|잘못|착각|사실은)", compact))
@@ -153,11 +159,24 @@ def examine(text: str, name: str) -> Exam:
                 correcting = False
             continue
         if _NEGATED.search(compact):
+            if (who == "pet" and foods and re.search(
+                r"(?:안먹은|못먹은|먹지않은|삼키지않은|섭취하지않은)줄(?:로)?알았(?:는데|으나|지만)$",
+                compact
+            )):
+                uncertain_subjects = foods
             if correcting or re.search(r"정정|아니|아냐|잘못|착각|사실", phrase):
                 for subject in foods or last:
                     findings.pop(subject, None)
                 correcting = False
             continue
+        if (not foods and previous and prior == who == "pet"
+                and re.fullmatch(
+                    r"(?:알고보니|확인해보니|실은|사실은|이미|몰래|결국|방금|정말|진짜|조금|다)*"
+                    r"(?:먹었|삼켰|섭취했|먹은|삼킨|섭취한)"
+                    r"(?:어|어요|습니다|다|네|네요|더라|나봐|나봐요|을지도몰라|을지도모르겠어|것같아|것같아요|을수도있어|을수도있어요)[?？]?",
+                    compact
+                )):
+            foods = previous
         if not foods:
             companion.append(phrase)
             continue

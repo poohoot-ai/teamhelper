@@ -177,7 +177,7 @@ _DENIED = re.compile(
     r"(?P<day>오늘|어제|그제|그저께)?"
     r"(?:(?:우리|저희)(?:집)?(?:고양이|강아지|반려동물)(?:가|이|는|은)?)?"
     r"(?P<label>(?:동물)?병원|산책|산보|미용)(?:을|를|도|은|는|에|엔)?"
-    r"(?:안|못)(?:다녀왔|갔|했|받았)(?:어|어요|다|습니다|음)"
+    r"(?:안|못)(?:다녀왔|갔|했|받았)(?:어|어요|다|습니다|음|는데|지만)"
 )
 _ASSERTED = {
     "walk": r"다녀왔|갔|했", "vet": r"다녀왔|갔|방문했", "grooming": r"했|받았",
@@ -207,22 +207,6 @@ def withdrawn_only(text: str, name: str, today: date) -> bool:
     return False
 
 
-def single_restatement(text: str, today: date) -> Fact | None:
-    """기존 판정의 완전한 두 절이 유일할 때만 인용 후보로 제공한다."""
-    if len(text) > 100 or not re.search("아니|아냐", text):
-        return None
-    facts = activities(text, "반려동물", today)
-    if len(facts) != 1 or not facts[0].restated:
-        return None
-    fact = facts[0]
-    if fact.phrase != text.strip(" \t\n.!。"):
-        return None
-    first = _DENIED.fullmatch(compact(fragments(fact.phrase)[0]))
-    if first is None or not re.search(rf"(?:안|못)(?:{_ASSERTED[fact.kind]}){_ENDING}$", first[0]):
-        return None
-    return fact
-
-
 def _restatement(text: str, phrases: list[str], pos: int, value: str, today: date) -> Fact | None:
     """바로 앞 한 항목의 부정과 생략형 정정이 연속된 원문에 같이 있어야 한다."""
     start = pos - 1
@@ -237,7 +221,10 @@ def _restatement(text: str, phrases: list[str], pos: int, value: str, today: dat
     if not label or not label.lastgroup:
         return None
     kind = label.lastgroup
-    if not re.fullmatch(rf"(?:{_ASSERTED[kind]})(?:어|어요|다|습니다|음)", value):
+    changed = first.group().endswith(("는데", "지만"))
+    if changed and (first["day"] not in (None, "오늘") or not value.startswith(("방금", "지금", "결국"))):
+        return None
+    if not re.fullmatch(rf"(?:방금|지금|결국)?(?:{_ASSERTED[kind]}){_ENDING}", value):
         return None
     # 연결어·인용·다른 주체·날짜가 끼면 자동 연결하지 않는다.
     pattern = r"[\s,.，;!。]+".join(re.escape(p) for p in phrases[start:pos + 1])
@@ -278,9 +265,11 @@ def activities(text: str, name: str, today: date) -> list[Fact]:
         events = list(_ACTIVITY.finditer(value))
         if not events:
             who = subject(value, name, who)
-            if correcting and who == "pet" and (restated := _restatement(text, phrases, pos, value, today)):
-                result.append(restated)
-                continue
+            if not quoted and who == "pet" and (correcting or value.startswith(("방금", "지금", "결국"))):
+                restated = _restatement(text, phrases, pos, value, today)
+                if restated:
+                    result.append(restated)
+                    continue
             if not quoted and who == "pet" and result and (
                 _CORRECTION.search(value) or _RETRACT_PREVIOUS.search(value)
                 or (correcting and _DENY_COMPLETION.match(value))

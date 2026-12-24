@@ -8,7 +8,7 @@ import re
 
 import httpx
 
-from app.ai.intent import Planner, protected_input
+from app.ai.intent import Planner, knowledge_span, protected_input
 from app.ai.intent.responses import Responses
 from app.ai.schemas import ExtractedHealthNote, KnowledgeQuestion, RecordContext, RecordExtraction
 
@@ -24,14 +24,14 @@ _TOPICS = {
     ),
     "disease": re.compile(r"관절염|당뇨|슬개골탈구|만성신장질환"),
 }
-_PERSONAL = re.compile(r"진단해|확정진단|처방|투약량|용량|약추천|치료법|투여량|얼마나먹이|약을줘")
+
 _ASKING = re.compile(r"[?？]|궁금|알려|뭐|어떤|먹어도|먹여도|괜찮|위험|정보|나요|될까|해도돼|증상은")
 
 
 def question(text: str, intents: list[str]) -> KnowledgeQuestion | None:
     """임베딩에는 이름, 원문, 동적 생성어를 사용하지 않는다."""
-    phrase = compact(text)
-    if _PERSONAL.search(phrase) or not _ASKING.search(phrase):
+    phrase = compact(knowledge_span(text) or "")
+    if not _ASKING.search(phrase):
         return None
     matches = {
         (category, word.replace("초콜렛", "초콜릿"))
@@ -59,6 +59,18 @@ def emergency(exam: Exam, text: str, context: RecordContext) -> Analysis:
     return result
 
 
+# 주어·시점·행동·부정 종결어미 하나만 허용한다. 접속절, 질문, 인용, 반전,
+# 미확정, 투약·수치, 음식 이름은 이 단축 경로에서 판단하지 않는다.
+_NEGATIVE_REPORT = re.compile(
+    r"(?:오늘|어제|그제|그저께)?(?:은|는)?"
+    r"(?:(?:우리|저희)?(?:강아지|고양이|반려견|반려묘|반려동물)(?:이|가|은|는)?)?"
+    r"(?:(?:(?:동물)?병원|산책|미용|진료)(?:에|엔|을|를|은|는|에는|도|에도)?"
+    r"(?:가|하|방문하|다녀오|받)지(?:는|도)?않았"
+    r"|(?:기침|구토|재채기|설사|콧물|통증|발열)(?:이|가|은|는|도)?(?:전혀)?없었)"
+    r"(?:어|어요|다|습니다|음)[.!。]?"
+)
+
+
 def local_answer(text: str, context: RecordContext) -> Analysis | None:
     """보호자가 실제로 제출한 메시지 안에서만 실행한다."""
     exam = examine(text, context.pet_name)
@@ -66,6 +78,10 @@ def local_answer(text: str, context: RecordContext) -> Analysis | None:
         return emergency(exam, text, context)
     if context.open_question and duration_reply(compact(text).rstrip(".!")):
         return Analysis(["follow_up"], record=RecordExtraction(answers_open_question=True))
+    if not context.open_question and _NEGATIVE_REPORT.fullmatch(compact(text)):
+        report = Analysis(["no_record"])
+        report.collect()
+        return report
     if withdrawn_only(text, context.pet_name, context.today):
         return Analysis(["no_record"], questions=["정정된 내용은 저장하지 않았어요. 이전 기록은 그대로예요."])
     return None
