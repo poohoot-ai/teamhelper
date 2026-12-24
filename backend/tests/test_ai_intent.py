@@ -140,3 +140,29 @@ def test_identifier_fields_do_not_reach_the_classifier(text: str) -> None:
     with pytest.raises(AiUnavailableError):
         _planner(500, sent).plan(text, _context())
     assert not sent
+
+def test_retraction_is_only_available_to_the_no_write_tool() -> None:
+    sent: list[dict] = []
+    body = {"status": "completed", "output": [_call("route_request", "no_record")]}
+    _planner(body, sent).plan("그건 취소할래", _context())
+    allowed = {
+        t["name"]: set(t["parameters"]["properties"]["intents"]["items"]["enum"])
+        for t in sent[0]["tools"]
+    }
+    assert allowed["ask_clarification"] == {"unknown"}
+    assert "no_record" in allowed["route_request"]
+    assert not allowed["route_request"] & {"health_note", "weight", "activity", "unknown"}
+    assert {"health_note", "weight", "activity", "schedule", "food"} <= allowed["extract_record"]
+    assert not allowed["extract_record"] & {"no_record", "follow_up", "unknown"}
+
+
+@pytest.mark.parametrize(("tool","category"), [
+    ("extract_record","no_record"), ("ask_clarification","activity"),
+    ("route_request","health_note"), ("route_request","unknown"),
+])
+def test_invalid_function_pair_still_stops_before_storage(tool: str, category: str) -> None:
+    sent: list[dict] = []
+    body = {"status": "completed", "output": [_call(tool, category)]}
+    with pytest.raises(AiUnavailableError):
+        _planner(body, sent).plan("오늘은 방문하지 않았어", _context())
+    assert len(sent) == 1
