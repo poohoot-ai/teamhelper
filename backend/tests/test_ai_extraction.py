@@ -418,3 +418,41 @@ def test_immediate_correction_skips_both_calls_and_rejects_a_stale_candidate(
     stale = RecordExtraction(activities=[ExtractedActivity(title="병원", activity_type="vet")])
     assert ground(stale, text, _context().pet_name, _context().today, actual_foods=set())
     assert not stale.activities
+
+@pytest.mark.parametrize(("text", "expected"), [
+    ("병원에 갔어. 아냐, 다시 말할게. 병원엔 안 갔어.", []),
+    ("병원에 갔어. 정정합니다. 병원에 가지는 않았어요", []),
+    ("병원에 갔어. 아니요. 정확하게 얘기하자면, 병원은 안 갔어요.", []),
+    ("병원에 갔어. 아냐, 다시 말할게. 다른 강아지는 병원에 안 갔어.", ["vet"]),
+    ("병원에 갔어. 아냐, 다시 말할게. 어제는 병원에 안 갔어.", ["vet"]),
+    ("병원에 갔어. 정정할게. 병이 아니었다고 했어.", ["vet"]),
+    ("병원에 갔어. 산책했어. 정정할게. 병원엔 안 갔어", ["walk"]),
+    ("병원에 갔어. 산책했어. 정정할게. 산책은 안 했어", ["vet"]),
+])
+def test_correction_targets_the_named_event(
+    text: str, expected: list[str], wire: _Wire
+) -> None:
+    candidates = [{"activity_type": "vet", "title": "병원", "evidence": "병원에 갔어"}]
+    if "산책" in text:
+        candidates += _walk()
+    wire.pending += [_plan("activity"), _evidence(activities=candidates)]
+    result = GPTRecordExtractor("offline-only").extract(text, _context())
+    assert [a.activity_type for a in result.activities] == expected
+
+
+@pytest.mark.parametrize("external", [True, False])
+def test_retracted_visit_cannot_reach_a_feed_post(
+    external: bool, member: Member, db: Session, wire: _Wire, settings_env: pytest.MonkeyPatch
+) -> None:
+    if external:
+        wire.pending += [_plan("activity"), _evidence(activities=[
+            {"activity_type": "vet", "title": "병원", "evidence": "병원에 갔어"},
+        ])]
+    else:
+        settings_env.delenv("OPENAI_API_KEY")
+        get_settings.cache_clear()
+        get_ai_services.cache_clear()
+    reply = member.say(member.talk(), "병원에 갔어. 아냐, 다시 말할게. 병원엔 안 갔어.")
+    assert "saved" not in _kinds(reply)
+    assert not _rows(db, Activity, member) and not _rows(db, FeedPost, member)
+    assert len(wire.calls) == (2 if external else 0)

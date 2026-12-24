@@ -62,7 +62,7 @@ _NOTE = {
     "medication": re.compile(r"투약|복약|복용|약(?:을|도)?(?:먹|줬|줌|주|발랐|투여)"),
     "other": re.compile(r"컨디션|수면|수분|식욕|활력|식사량|음수량|배변|배뇨|기분|건강메모"),
 }
-_PRE = r"(?:[은는을를이가에로도만랑와과서]|까지|에서|으로|같이|함께|직접|방금|벌써|이미|무사히|잘|오늘|어제|오전|오후|저녁|아침|점심|조금|한번|두번|[0-9]+(?:분|시간|시|번|km)){0,8}"
+_PRE = r"(?:[은는을를이가에엔로도만랑와과서]|까지|에서|으로|같이|함께|직접|방금|벌써|이미|무사히|잘|오늘|어제|오전|오후|저녁|아침|점심|조금|한번|두번|[0-9]+(?:분|시간|시|번|km)){0,8}"
 _PAST = r"(?:다녀왔|갔(?:다왔)?|방문했|데려갔|다녀옴|갔다옴|방문함|도착했|들렀|들렸)"
 _COMPLETE = {
     "walk": re.compile(_PRE + r"(?:나갔|갔다왔|다녀왔|갔|하고왔|했|완료|끝냈|다녀옴|갔다옴|함|마쳤|시켰|나왔|끝남|끝$)"),
@@ -137,6 +137,10 @@ def _truth(value: str) -> bool:
 # 단독 "아니,"를 발견한 순간에는 지울 대상을 알 수 없다. 다음 절에서
 # 행동 자체의 정정인지, 진단·검사·다른 동물에 관한 이야기인지 구분한다.
 _REPAIR = re.compile(r"^(?:아니야|아니요|아냐|아니)(?!라|고|면|었|겠|[?？])")
+_REPHRASE = re.compile(
+    r"^(?:(?:다시|정확히|정확하게)(?:말|얘기|설명)|정정|고쳐말)"
+    r"(?:할게(?:요)?|하면|하자면|할께(?:요)?|하겠습니다|합니다)$"
+)
 _DENY_COMPLETION = re.compile(
     _PRE + r"(?:(?:방문|내원|진료|산책|미용)(?:을|은|도|만)?)?"
     r"(?:(?:안|못)(?:갔|했|다녀왔|받았|나갔|데려갔|방문했|시켰)|"
@@ -172,7 +176,7 @@ def _withdraw(
 _DENIED = re.compile(
     r"(?P<day>오늘|어제|그제|그저께)?"
     r"(?:(?:우리|저희)(?:집)?(?:고양이|강아지|반려동물)(?:가|이|는|은)?)?"
-    r"(?P<label>(?:동물)?병원|산책|산보|미용)(?:을|를|도|은|는|에)?"
+    r"(?P<label>(?:동물)?병원|산책|산보|미용)(?:을|를|도|은|는|에|엔)?"
     r"(?:안|못)(?:다녀왔|갔|했|받았)(?:어|어요|다|습니다|음)"
 )
 _ASSERTED = {
@@ -191,7 +195,7 @@ def withdrawn_only(text: str, name: str, today: date) -> bool:
         return False
     value = normalize("NFKC", text).strip()
     for kind, label in _LABEL.items():
-        noun = rf"(?:{label})(?:을|를|도|은|는|에)?\s*"
+        noun = rf"(?:{label})(?:을|를|도|은|는|에|엔)?\s*"
         action = rf"(?:{_ASSERTED[kind]}){_ENDING}"
         match = re.fullmatch(
             rf"({noun}{action}){_REPAIR_GAP}(?:{noun})?(?:안|못)\s*{action}[.!。]?", value,
@@ -266,6 +270,11 @@ def activities(text: str, name: str, today: date) -> list[Fact]:
                 elif who == "pet":
                     _withdraw(result, "", today)
                 continue
+        # 단독 정정 서두 자체로 바로 앞 사실을 지우지 않는다. 뒤에서 지목한
+        # 같은 주체·날짜의 행동 한 건에만 완료 부정을 적용한다.
+        if not quoted and _REPHRASE.fullmatch(value) and pos + 1 < len(phrases):
+            pending = True
+            continue
         events = list(_ACTIVITY.finditer(value))
         if not events:
             who = subject(value, name, who)
