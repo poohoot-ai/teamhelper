@@ -547,3 +547,57 @@ def test_only_a_separate_general_question_may_be_retrieved(text: str, expected: 
 
     asked = question(text, ["food", "disease", "out_of_scope"])
     assert (asked.subject if asked else None) == expected
+
+
+@pytest.mark.parametrize(("text", "expected"), [
+    ("우리 강아지가 포도를 먹었는지 안 먹었는지 모르겠어", {"포도": "suspected"}),
+    ("키우는 고양이가 마늘을 삼켰는지 안 삼켰는지 몰라", {"마늘": "suspected"}),
+    ("양파를 안 먹었는지 먹었는지 확실하지 않아", {"양파": "suspected"}),
+    ("건포도를 섭취했는지 섭취하지 않았는지 궁금해", {"건포도": "suspected"}),
+    ("포도를 먹은 건지 안 먹은 건지 헷갈려", {"포도": "suspected"}),
+    ("초콜릿을 먹었는지 먹지 않았는지 몰라", {"초콜릿": "suspected"}),
+    ("양파를 핥았는지 핥지 않았는지 모르겠어", {"양파": "suspected"}),
+    ("우리 강아지가 포도를 먹은 줄 알았는데 다시 보니 안 먹었어", {}),
+    ("마늘을 삼킨 줄 알았지만 직접 확인하니 삼키지 않았어요", {}),
+    ("양파를 먹은 줄 알았는데 확인하니 이미 먹었어요", {"양파": "actual"}),
+    ("포도를 안 먹은 줄 알았는데 다시 보니 먹은 것 같아", {"포도": "suspected"}),
+    ("포도를 먹은 줄 알았는데 사료를 안 먹었어", {"포도": "suspected"}),
+    ("양파를 먹은 줄 알았는데 옆집 강아지가 양파를 안 먹었어", {"양파": "suspected"}),
+    ("마늘을 삼킨 줄 알았는데 내가 먹지 않았어", {"마늘": "suspected"}),
+    ("어제 포도 먹은 줄 알았는데 오늘은 포도를 안 먹었어", {"포도": "suspected"}),
+    ("포도와 양파를 먹은 줄 알았는데 포도는 먹지 않았어", {"양파": "suspected"}),
+    ("아침에 포도를 먹었고 저녁에 포도를 먹은 줄 알았는데 사실은 안 먹었어", {"포도": "actual"}),
+    ("마늘을 먹었고 포도는 먹은 줄 알았는데 다시 보니 포도를 안 먹었어", {"마늘": "actual"}),
+    ("포도를 먹은 줄 알았는데 먹지 않았어. 이후 포도를 먹었어", {"포도": "actual"}),
+    ("마늘을 먹었는지 양파를 안 먹었는지 모르겠어", {"마늘": "suspected"}),
+    ("다른 강아지가 양파를 먹었는지 안 먹었는지 몰라", {}),
+    ("'포도를 먹었는지 안 먹었는지 몰라'라고 적었어", {}),
+])
+def test_tentative_intake_is_bound_to_one_subject_and_event(text: str, expected: dict[str, str]) -> None:
+    from app.ai.extraction.safety import examine
+
+    assert {hit.subject: hit.level for hit in examine(text, "초코").findings} == expected
+
+
+@pytest.mark.parametrize(("text", "warnings"), [
+    ("우리 강아지가 포도를 먹었는지 안 먹었는지 모르겠어", 1),
+    ("우리 강아지가 포도를 먹은 줄 알았는데 다시 보니 안 먹었어", 0),
+])
+def test_tentative_intake_never_invents_a_record(
+    text: str, warnings: int, member: Member, db: Session, wire: _Wire
+) -> None:
+    talk, key = member.talk(), uuid7()
+    response = member.say(talk, text, key)
+    assert member.say(talk, text, key) == response
+    assert _kinds(response).count("warning") == warnings
+    assert not wire.calls and len(wire.embeddings) == warnings  # 순수판의 기존 검색만 허용
+    assert not _rows(db, HealthNote, member) and not _rows(db, Activity, member)
+
+
+def test_intake_correction_does_not_drop_a_separate_activity(wire: _Wire) -> None:
+    text = "우리 강아지는 포도를 먹은 줄 알았는데 안 먹었어. 방금 산책했어."
+    wire.pending += [_plan("activity"), _evidence(activities=[
+        {"activity_type": "walk", "title": "산책", "evidence": "방금 산책했어"},
+    ])]
+    out = get_ai_services().record_extractor.extract(text, _context())
+    assert not out.health_notes and [row.activity_type for row in out.activities] == ["walk"]

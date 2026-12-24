@@ -78,7 +78,7 @@ def local_answer(text: str, context: RecordContext) -> Analysis | None:
         return emergency(exam, text, context)
     if context.open_question and duration_reply(compact(text).rstrip(".!")):
         return Analysis(["follow_up"], record=RecordExtraction(answers_open_question=True))
-    if not context.open_question and _NEGATIVE_REPORT.fullmatch(compact(text)):
+    if not context.open_question and (exam.retracted_only or _NEGATIVE_REPORT.fullmatch(compact(text))):
         report = Analysis(["no_record"])
         report.collect()
         return report

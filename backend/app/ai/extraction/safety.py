@@ -118,6 +118,98 @@ class Exam:
     findings: tuple[Finding, ...]
     mentions_food: bool
     companion: str
+    retracted_only: bool = False
+
+
+# 같은 사건의 두 가능성을 나란히 제시한 말은 확정 부정과 다르다.
+_OPTION = re.compile(
+    r"(?:안|못)?(?:먹었|삼켰|핥았|섭취했)(?:는지|나)|"
+    r"(?:안|못)?(?:먹은|삼킨|핥은|섭취한)(?:건지|것인지|건가)|"
+    r"(?:먹|삼키|핥|섭취하)지(?:는|도)?(?:않았|못했)(?:는지|나)|"
+    r"(?:먹|삼키|핥|섭취하)지(?:는|도)?(?:않은|못한)(?:건지|것인지|건가)|아닌지"
+)
+_BELIEF = re.compile(
+    r"(?:줄(?:로)?알았|(?:다고|라고)(?:생각했|착각했)|(?:것|거)같았)"
+    r"(?:는데|으나|지만|어|어요|네|습니다|다)$"
+)
+_EXAMPLE = re.compile(r"예문|예시|인용|실습|기사|가상의|상상|문장|예로들|라고(?:말|적|쓰)|다고가정")
+_CONFIRM = re.compile(
+    r"^(?:알고보니(?:까)?|(?:다시|더|직접|나중에|자세히|막상|지금)?"
+    r"(?:확인(?:해)?(?:보니(?:까)?|봤더니|하니|했더니|결과)|보니(?:까)?|봤더니|살펴보니|알아보니)|"
+    r"실제로는|실은|사실(?:은)?|정정(?:할게)?|아니|이미|몰래|결국|방금|정말|진짜|조금|전혀|다)"
+)
+_PREDICATE = re.compile(
+    r"(?:안|못)?(?:먹었|삼켰|섭취했|핥았|먹은|삼킨|섭취한|핥은)|"
+    r"(?:먹|삼키|섭취하|핥)지(?:는|도)?(?:않았|못했|않은|못한)"
+)
+_ENDING = re.compile(
+    r"(?:어|어요|습니다|다|네|네요|더라|더라고요?|(?:게|것이|건)(?:아니야|아니었어|아니에요)|"
+    r"나봐요?|는지모르겠어|을지도(?:몰라|모르겠어)|(?:것|거)같아요?|을수도있어요?)[?？]?"
+)
+
+
+_OWN = re.compile(r"(?:우리|저희)(?:집)?(?:강아지|고양이|반려견|반려묘|반려동물|아이|애)(?:가|이|는|은)")
+
+
+def _only_belief(part: str, name: str) -> bool:
+    """독립된 정정 문장 하나일 때만 모델을 생략한다. 동반 내용은 원래 분류로 보낸다."""
+    if name:
+        part = re.sub("^" + re.escape(name) + r"[이가은는]", "", part)
+    part = _OWN.sub("", part, count=1)
+    start = _FOOD.match(part)
+    if not start:
+        return False
+    action = re.sub(r"^(?:은|는|을|를|도)", "", part[start.end():])
+    verb = _PREDICATE.match(action)
+    return bool(verb and _BELIEF.fullmatch(action[verb.end():]))
+
+
+def _alternatives(part: str) -> bool:
+    options = _OPTION.findall(part)
+    if len(options) != 2:
+        return False
+    negative = [token == "아닌지" or bool(_NEGATED.search(token)) for token in options]
+    return negative[0] != negative[1]
+
+
+def _food_names(part: str, name: str) -> list[str]:
+    result = []
+    for token in _FOOD.finditer(part):
+        tail = part[token.end():]
+        if token[0] == name and not tail.startswith(("을", "를")):
+            continue
+        if not _EXCLUDE.match(tail):
+            result.append("초콜릿" if token[0] == "초콜렛" else token[0])
+    return list(dict.fromkeys(result))
+
+
+def _resolve(next_part: str, foods: list[str], name: str) -> tuple[list[str], Level | None] | None:
+    """인접한 절에서만 앞의 추측을 해소한다. 다른 사람·먹거리·새 시점은 이어 붙이지 않는다."""
+    if actor_of(next_part, name, "pet") != "pet":
+        return None
+    text = re.sub(r"\s+", "", next_part)
+    named = _food_names(text, name)
+    if named and not set(named).issubset(foods):
+        return None
+    # 명시하지 않은 대상은 앞에서 언급한 음식이 하나인 경우에만 이어 받는다.
+    if not named and len(foods) != 1:
+        return None
+    while text:
+        match = _CONFIRM.match(text) or _OWN.match(text)
+        if match:
+            text = text[match.end():]
+        elif name and text.startswith(name) and text[len(name):].startswith(("가", "이", "는", "은")):
+            text = text[len(name) + 1:]
+        elif match := _FOOD.match(text):
+            text = re.sub(r"^(?:은|는|을|를|도|이|가|와|과)", "", text[match.end():])
+        else:
+            break
+    verb = _PREDICATE.match(text)
+    if not verb or not _ENDING.fullmatch(text[verb.end():]):
+        return None
+    if _UNCERTAIN.search(text):
+        return named or foods, "suspected"
+    return named or foods, None if _NEGATED.search(text) else "actual"
 
 
 def examine(text: str, name: str) -> Exam:
@@ -130,65 +222,80 @@ def examine(text: str, name: str) -> Exam:
     companion: list[str] = []
     last: list[str] = []
     correcting = False
-    # 과거의 부정적 추측이 명시적으로 뒤집히는 문장만 바로 다음 절에
-    # 잠시 연결한다. 독립 문장, 주체·음식 전환에는 대상이 이어지지 않는다.
-    pieces = [part for section in re.split(r"(?<=알았으나)", text) for part in fragments(section)]
-    uncertain_subjects: list[str] = []
-    for part in pieces:
-        phrase = part.strip()
-        if not phrase:
+    pieces: list[str] = []
+    for section in re.split(r"(?<=알았으나)|(?<=생각했으나)|(?<=같았으나)", text):
+        for part in fragments(section):
+            # ‘마늘을 먹었는지 양파를 안 먹었는지’는 한 사건의 찬반이 아니다.
+            trimmed = re.sub(r"\s+", "", part)
+            options = list(_OPTION.finditer(trimmed))
+            if (len(options) == 2 and _FOOD.search(trimmed[options[0].end():])
+                    and len(_food_names(trimmed, name)) > 1):
+                pieces.extend((trimmed[:options[0].end()], trimmed[options[0].end():]))
+            else:
+                pieces.append(part)
+    consumed = -1
+    retracted_only = False
+    for index, phrase in enumerate(pieces):
+        if index == consumed:
             continue
-        prior = who
         who = actor_of(phrase, name, who)
-        previous, uncertain_subjects = uncertain_subjects, []
-        foods = []
         compact = re.sub(r"\s+", "", phrase)
         correcting = correcting or bool(re.match(r"^(?:정정|아니[야요]?|아냐|잘못|착각|사실은)", compact))
-        for food in _FOOD.finditer(compact):
-            word = food[0]
-            suffix = compact[food.end():]
-            if word == name and not suffix.startswith(("을", "를")):
-                continue
+        foods = _food_names(compact, name)
+        if foods or any(token[0] != name for token in _FOOD.finditer(compact)):
             mentioned = True
-            if not _EXCLUDE.match(suffix):
-                foods.append("초콜릿" if word == "초콜렛" else word)
         if who in {"person", "other"}:
             if correcting and _ATE.search(compact):
                 for item in foods or last:
                     findings.pop(item, None)
                 correcting = False
             continue
-        if _NEGATED.search(compact):
-            if (who == "pet" and foods and re.search(
-                r"(?:안먹은|못먹은|먹지않은|삼키지않은|섭취하지않은)줄(?:로)?알았(?:는데|으나|지만)$",
-                compact
-            )):
-                uncertain_subjects = foods
+        if not foods:
+            if _NEGATED.search(compact):
+                if correcting or re.search(r"정정|아니|아냐|잘못|착각|사실", phrase):
+                    for item in last:
+                        findings.pop(item, None)
+                    correcting = False
+            else:
+                companion.append(phrase)
+            continue
+        if _EXAMPLE.search(compact):
+            continue
+
+        choice = _alternatives(compact) and len(foods) == 1
+        denial = bool(_NEGATED.search(compact)) and not choice
+        tentative = bool(_BELIEF.search(compact)) or choice or bool(_UNCERTAIN.search(compact))
+        resolved = None
+        if (who == "pet" and index + 1 < len(pieces)
+                and (_BELIEF.search(compact) or choice or (not denial and _ATE.search(compact) and tentative))):
+            resolved = _resolve(pieces[index + 1], foods, name)
+        if denial and not resolved:
             if correcting or re.search(r"정정|아니|아냐|잘못|착각|사실", phrase):
-                for subject in foods or last:
-                    findings.pop(subject, None)
+                for item in foods:
+                    findings.pop(item, None)
                 correcting = False
             continue
-        if (not foods and previous and prior == who == "pet"
-                and re.fullmatch(
-                    r"(?:알고보니|확인해보니|실은|사실은|이미|몰래|결국|방금|정말|진짜|조금|다)*"
-                    r"(?:먹었|삼켰|섭취했|먹은|삼킨|섭취한)"
-                    r"(?:어|어요|습니다|다|네|네요|더라|나봐|나봐요|을지도몰라|을지도모르겠어|것같아|것같아요|을수도있어|을수도있어요)[?？]?",
-                    compact
-                )):
-            foods = previous
-        if not foods:
-            companion.append(phrase)
+        if not (_ATE.search(compact) or choice or resolved):
             continue
-        if re.search(r"예문|예시|인용|실습|기사|가상의|상상|문장|예로들|라고(?:말|적|쓰)|다고가정", compact):
-            continue
-        if not _ATE.search(compact):
-            continue
-        level: Level = "suspected" if who == "unclear" or _UNCERTAIN.search(compact) else "actual"
-        for subject in foods:
+
+        # 모든 음식에 같은 부정을 씌우지 않는다. 미확정 대상은 메모로 바꾸지 않는다.
+        decisions: dict[str, Level] = {}
+        if not denial:
+            level: Level = "suspected" if who == "unclear" or tentative else "actual"
+            decisions.update(dict.fromkeys(foods, level))
+        if resolved:
+            consumed = index + 1
+            selected, decision = resolved
+            for item in selected:
+                if decision:
+                    decisions[item] = decision
+                else:
+                    decisions.pop(item, None)
+            retracted_only = len(pieces) == 2 and not decisions and _only_belief(compact, name)
+        for subject, level in decisions.items():
             previous = findings.get(subject)
             if not previous or previous.level == "suspected" or re.search(r"정정|아니|잘못", phrase):
                 findings[subject] = Finding(subject, level, phrase)
-        last = foods
+        last = list(decisions)
         correcting = False
-    return Exam(tuple(findings.values()), mentioned, ". ".join(companion))
+    return Exam(tuple(findings.values()), mentioned, ". ".join(companion), retracted_only)
