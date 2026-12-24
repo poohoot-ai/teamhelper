@@ -456,3 +456,17 @@ def test_retracted_visit_cannot_reach_a_feed_post(
     assert "saved" not in _kinds(reply)
     assert not _rows(db, Activity, member) and not _rows(db, FeedPost, member)
     assert len(wire.calls) == (2 if external else 0)
+
+@pytest.mark.parametrize(("source", "expected"), [
+    ("병원에 다녀왔어. 아니, 병원에는 안 갔어", []),
+    ("다른 고양이가 병원에 갔어", []),
+    ("내일 미용 예약", []),
+    ("병원에 다녀왔어. 진단 결과는 없었어", ["vet"]),
+    ("병원에 다녀왔어. 산책했어. 아니 산책은 안 했어", ["vet"]),
+])
+def test_legacy_record_only_provider_does_not_invent_an_event(source: str, expected: list[str]) -> None:
+    from app.ai.fakes import FakeRecordExtractor
+    from app.ai.provider import _VerifiedRecords
+
+    result = _VerifiedRecords(FakeRecordExtractor()).extract(source, _context())
+    assert [row.activity_type for row in result.activities] == expected
