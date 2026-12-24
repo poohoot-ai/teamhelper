@@ -31,6 +31,8 @@ services:
       KAKAO_CLIENT_SECRET: ${KAKAO_CLIENT_SECRET:-}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
       GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      # 없으면 가짜 AI를 쓴다.
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       # 카카오·구글 없이 로그인하는 개발용 API. 쓸 때만 true로 켠다.
       DEV_LOGIN_ENABLED: ${DEV_LOGIN_ENABLED:-false}
     ports:
