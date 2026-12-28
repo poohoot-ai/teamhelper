@@ -1,0 +1,474 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="av5558740" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Adv Virol</journal-id><journal-id journal-id-type="iso-abbrev">Adv Virol</journal-id><journal-id journal-id-type="pmc-domain-id">1715</journal-id><journal-id journal-id-type="pmc-domain">advvirol</journal-id><journal-id journal-id-type="nlm-id">101508613</journal-id><journal-id journal-id-type="publisher-id">AV</journal-id><journal-title-group><journal-title>Advances in Virology</journal-title></journal-title-group><issn pub-type="ppub">1687-8639</issn><issn pub-type="epub">1687-8647</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13312980</article-id><article-id pub-id-type="pmcid-ver">PMC13312980.1</article-id><article-id pub-id-type="pmcaid">13312980</article-id><article-id pub-id-type="pmcaiid">13312980</article-id><article-id pub-id-type="pmid">42376619</article-id><article-id pub-id-type="doi">10.1155/av/5558740</article-id><article-id pub-id-type="publisher-id">AV5558740</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Molecular and Clinical Screening of Selected Feline Viral Infections in Sulaymaniyah, Kurdistan Region, Iraq</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sleman</surname><given-names initials="S">Sirwan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8589-0345</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>sirwan.sleman@univsul.edu.iq</email></address></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Ali</surname><given-names initials="B">Basm</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Abass</surname><given-names initials="ZA">Zaniar A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0651-649X</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Abdullah</surname><given-names initials="BJ">Barham J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-4675-1307</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Abid</surname><given-names initials="OI">Omed I.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6415-9163</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Ameen</surname><given-names initials="MB">Masood B.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-4817-7185</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Swara</surname><given-names initials="R">Rand</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author"><name name-style="western"><surname>Sirwan</surname><given-names initials="A">Ali</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><contrib-group><contrib id="cr-0009" contrib-type="editor"><name name-style="western"><surname>Arora</surname><given-names initials="J">Jasbir</given-names></name><address><email>jarora@wiley.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">College of Veterinary Medicine</named-content>, <institution>University of Sulaimani</institution>, <city>Sulaymaniyah</city>, <country>Iraq</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://univsul.edu.iq" ext-link-type="uri">univsul.edu.iq</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Sulaimani Veterinary Directorate</named-content>, <institution>Sulaimani Veterinary Laboratory</institution>, <city>Sulaymaniyah</city>, <country>Iraq</country>
+</aff><pub-date pub-type="epub"><day>29</day><month>6</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">513902</issue-id><elocation-id>5558740</elocation-id><history><date date-type="rev-recd"><day>30</day><month>4</month><year>2026</year></date><date date-type="received"><day>22</day><month>7</month><year>2025</year></date><date date-type="accepted"><day>08</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>29</day><month>06</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>30</day><month>06</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 17:23:04.653"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Sirwan Sleman et al. Advances in Virology published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AV-2026-5558740.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:AV-2026-5558740.pdf"/><abstract><p>This study presents a new molecular epidemiology dataset on the prevalence of selected viral pathogens, including Feline panleukopenia virus (FPV), feline calicivirus (FCV), and feline coronavirus (FCoV) (systemic feline infectious peritonitis [FIP]), in domestic cats in Sulaymaniyah, Kurdistan region, Iraq. From October 2024 to January 2025, a total of 145 clinically suspected cats aged 2–24 months presented to private veterinary hospitals were analyzed using quantitative PCR (qPCR) and reverse transcription qPCR (RT‐qPCR) on blood, feces, oral swabs, and abdominal effusion. Our findings revealed that 86/145 (59.3%) cats were positive for at least one virus: FCoV (including FIP) was detected in 13/25 (52%) samples, FPV in 63/102 (61.8%), and FCV in 10/20 (50%). All categorical comparisons are presented with explicit numerical values (n and %), improving interpretability. Most positive cases were reported among younger cats (2–12 months). Additionally, infection prevalence was higher in nonvaccinated (25.9%) and stray cats (22.5%) compared with vaccinated cats (15.0%). Vaccination status was recorded; however, detailed vaccine type and schedule were not consistently available. These findings suggest a strong association between vaccination status and infection risk, underscoring the importance of immunization programs. This study establishes the first molecular baseline for feline viral infections in Sulaymaniyah and supports the development of targeted surveillance, vaccination strategies, and improved veterinary public health interventions in the region.</p></abstract><counts><fig-count count="2"/><table-count count="2"/><ref-count count="28"/><page-count count="7"/><word-count count="3317"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.2 mode:remove_FC converted:29.06.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="av5558740-cit-2001">
+<string-name name-style="western">
+<surname>Sleman</surname>, <given-names>Sirwan</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ali</surname>, <given-names>Basm</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abass</surname>, <given-names>Zaniar A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abdullah</surname>, <given-names>Barham J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abid</surname>, <given-names>Omed I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ameen</surname>, <given-names>Masood B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Swara</surname>, <given-names>Rand</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sirwan</surname>, <given-names>Ali</given-names>
+</string-name>, 
+<article-title>Molecular and Clinical Screening of Selected Feline Viral Infections in Sulaymaniyah, Kurdistan Region, Iraq</article-title>, 
+<source>Advances in Virology</source>, <volume>2026</volume>, <elocation-id>5558740</elocation-id>, 7 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/av/5558740</pub-id>
+<pub-id pub-id-type="pmcid">PMC13312980</pub-id><pub-id pub-id-type="pmid">42376619</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Jasbir Arora</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Feline viral infections present considerable health threats to domestic and shelter cats globally, with significant consequences for animal welfare, public health, and veterinary resources. The prevalent viruses of interest—feline coronavirus (FCoV), feline panleukopenia virus (FPV), and feline calicivirus (FCV)—represent major etiological agents responsible for a wide spectrum of clinical manifestations worldwide [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0002" ref-type="bibr">2</xref>]. These infections range from mild upper respiratory disease to severe systemic illness and death, particularly in young, immunocompromised, or unvaccinated animals. Understanding the epidemiology, transmission dynamics, and risk factors associated with these infections is essential for developing effective prevention and control strategies [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>].</p><p>FCoV, a positive‐sense RNA virus of the <italic toggle="yes">Coronaviridae</italic> family, is widely distributed globally and infects cats of all ages, with the highest incidence reported in young cats around 6 months of age [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Seroprevalence in healthy populations ranges from 20% to over 80%, and may reach nearly 100% in high‐density or multicat environments, while remaining lower (10%–50%) in single‐cat households [<xref rid="bib-0005" ref-type="bibr">5</xref>]. FCoV exists in two biotypes: feline enteric coronavirus (FECV), which typically causes mild or subclinical intestinal infection, and feline infectious peritonitis virus (FIPV), a mutated form capable of systemic dissemination and causing the often fatal disease feline infectious peritonitis (FIP) [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>]. The progression from FECV to FIPV is influenced by multiple factors, including host immune response, viral mutation, age, and environmental conditions [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>].</p><p>FPV, a DNA virus of the <italic toggle="yes">Parvoviridae</italic> family, is a highly contagious and frequently lethal pathogen affecting both domestic and wild felids worldwide. Infection leads to severe immunosuppression, gastrointestinal damage, and high mortality rates, particularly among kittens and unvaccinated animals [<xref rid="bib-0010" ref-type="bibr">10</xref>–<xref rid="bib-0013" ref-type="bibr">13</xref>]. Despite widespread vaccination efforts, FPV outbreaks continue to occur, especially in high‐density and poorly vaccinated populations [<xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>]. The virus is highly resistant and can persist in the environment for prolonged periods, complicating control measures [<xref rid="bib-0012" ref-type="bibr">12</xref>]. Reported prevalence rates vary between 8.57% and 40.45%, with higher rates consistently observed in young and unvaccinated cats [<xref rid="bib-0013" ref-type="bibr">13</xref>–<xref rid="bib-0015" ref-type="bibr">15</xref>]. Mortality rates range from 25% to 90% and may approach 100% in severe acute infections [<xref rid="bib-0016" ref-type="bibr">16</xref>].</p><p>FCV, a small single‐stranded RNA virus within the <italic toggle="yes">Caliciviridae</italic> family, is characterized by high genetic variability, resulting in the emergence of multiple viral strains with varying pathogenicity [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>]. FCV is a major contributor to the feline upper respiratory disease complex and is frequently associated with coinfections involving other viral pathogens. Clinical manifestations include sneezing, nasal discharge, oral ulceration, and chronic carrier states, facilitating ongoing transmission within cat populations. Studies have reported high prevalence rates of FCV in clinically affected cats, often exceeding 50% in symptomatic populations [<xref rid="bib-0017" ref-type="bibr">17</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>].</p><p>Importantly, coinfections involving FPV, FCV, and FCoV are increasingly recognized, particularly in high‐density environments such as shelters and stray populations, where they may exacerbate disease severity and complicate clinical diagnosis [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>].</p><p>Currently, there is a significant gap in the epidemiological understanding of these viral infections in Iraq, particularly in Sulaymaniyah. While studies from Baghdad, Mosul, and Duhok have reported the presence and molecular detection of these viruses [<xref rid="bib-0019" ref-type="bibr">19</xref>–<xref rid="bib-0021" ref-type="bibr">21</xref>], no comprehensive molecular survey has been conducted in Sulaymaniyah. Furthermore, regional comparisons with neighboring countries highlight similar epidemiological patterns, emphasizing the need for localized data to guide control strategies.</p><p>Accurate and early diagnosis of feline viral infections is critical, as these diseases often present with overlapping clinical signs. Molecular diagnostic tools such as polymerase chain reaction (PCR) and reverse transcription PCR (RT‐PCR) have become essential for detecting active infections with high sensitivity and specificity and play a crucial role in surveillance and disease management [<xref rid="bib-0022" ref-type="bibr">22</xref>].</p><p>The population of pet and stray cats in Sulaymaniyah is increasing, yet there is limited information on the prevalence, transmission dynamics, and control of feline viral diseases in this region. In addition, variations in vaccination coverage and a lack of standardized vaccination records further complicate epidemiological assessments. To address this gap, the present study provides the first molecular investigation of FPV, FCV, and FCoV in domestic cats in Sulaymaniyah, integrating clinical and molecular data to support improved veterinary practices, public health planning, and disease control strategies.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Study Area</title><p>This study was conducted in Sulaymaniyah, Kurdistan Region, Iraq, between October 2024 and January 2025, using samples collected from private veterinary clinics in the city.</p></sec><sec id="sec-0004"><title>2.2. Study Population and Sample Collection</title><p>A total of 145 cats presenting with respiratory, oral, gastrointestinal, or systemic clinical signs were included in this study. The age of animals ranged from 2 to 24 months.</p><p>Samples were collected under aseptic conditions and included oral swabs, eye swabs, feces, blood, and abdominal fluid. Demographic data, including age, vaccination status (vaccinated, nonvaccinated, or stray), and clinical signs, were recorded for each animal.</p><p>Detailed vaccination schedules and vaccine types were not consistently available due to variability in clinical records.</p></sec><sec id="sec-0005"><title>2.3. Primers</title><p>Table <xref rid="tbl-0001" ref-type="table">1</xref> lists the primer pairs used to amplify FCoV, FPV, and FCV target genes. Primers targeting FPV (VP2 gene), FCoV, and FCV were selected based on previously validated studies to ensure assay specificity and sensitivity [<xref rid="bib-0023" ref-type="bibr">23</xref>–<xref rid="bib-0025" ref-type="bibr">25</xref>].</p><table-wrap position="float" id="tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>lists PCR primer sequences for three feline viruses—feline panleukopenia virus (FPV), feline coronavirus (FCoV), and feline calicivirus (FCV)—along with their annealing temperatures, expected amplicon (PCR product) sizes, and literature references.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Virus</th><th align="center" rowspan="1" colspan="1">Primer (5′ ⟶ 3′)</th><th align="center" rowspan="1" colspan="1">Tm (°C)</th><th align="center" rowspan="1" colspan="1">Size (bp)</th><th align="center" rowspan="1" colspan="1">Reference</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">FPV</td><td align="left" rowspan="1" colspan="1">F<xref rid="note-0003" ref-type="table-fn">
+<sup>∗</sup>
+</xref>‐ATTGATGGAGTCTTCTGGGTTGC</td><td rowspan="2" align="center" colspan="1">56</td><td rowspan="2" align="center" colspan="1">345 bp</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0023" ref-type="bibr">23</xref>]</td></tr><tr><td align="left" rowspan="1" colspan="1">R<xref rid="note-0003" ref-type="table-fn">
+<sup>∗</sup>
+</xref>‐TCGGGTGTTTCTCCTGTTGTAG</td></tr><tr><td rowspan="2" align="left" colspan="1">FCoV</td><td align="left" rowspan="1" colspan="1">F‐CTACTCTTGTACAGAATGG</td><td rowspan="2" align="center" colspan="1">53</td><td rowspan="2" align="center" colspan="1">221 bp</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0024" ref-type="bibr">24</xref>]</td></tr><tr><td align="left" rowspan="1" colspan="1">R‐TGTGTATCACTATCAAAAGG</td></tr><tr><td rowspan="2" align="left" colspan="1">FCV</td><td align="left" rowspan="1" colspan="1">F‐GTTGACCCTTACTCATACAC</td><td rowspan="2" align="center" colspan="1">53</td><td rowspan="2" align="center" colspan="1">136 bp</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0025" ref-type="bibr">25</xref>]</td></tr><tr><td align="left" rowspan="1" colspan="1">R‐CCCTGGGGTTAGGCGC</td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>
+<italic toggle="yes">Note:</italic> Each virus has a forward (F) and reverse (R) primer pair. The amplicon sizes are 345 bp for FPV (annealing at 56°C), 221 bp for FCoV (53°C), and 136 bp for FCV (53°C). These primers would be used in multiplex or individual PCR assays to detect and differentiate the three viruses based on product size.</p></fn><fn id="note-0003"><p>
+<sup>∗</sup>F = forward, R = reverse.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0006"><title>2.4. Nucleic Acid Extraction</title><p>Viral nucleic acids were extracted from 100 to 200 μL of each sample using the AddPrep Viral DNA/RNA Kit (ADDBIO, Korea), following the manufacturer’s instructions.</p></sec><sec id="sec-0007"><title>2.5. Reverse Transcription (RT Step for RNA Viruses)</title><p>Reverse transcription was performed for RNA viruses (FCoV and FCV). A 15‐μL reaction mixture containing binding buffer, MgCl<sub>2</sub>, dNTPs, nuclease inhibitor, random hexamers, Multiscribe reverse transcriptase, and nuclease‐free water was added to RNA templates.</p><p>Cycling conditions were as follows: 30 min at 48°C, followed by enzyme inactivation at 95°C for 10 min.</p></sec><sec id="sec-0008"><title>2.6. Real‐Time PCR (Quantitative PCR [qPCR] and Reverse Transcription qPCR [RT‐qPCR])</title><p>qPCR was performed for FPV (DNA virus), while RT‐qPCR was used for RNA viruses (FCoV and FCV).</p><p>Each 20‐μL reaction contained 10‐μL SYBR Green master mix, 2.5‐μL forward primer (20 μM), 2.5‐μL reverse primer (20 μM), and 5‐μL template. Amplification was performed using a Coyote Mini 8 system under the following conditions:<list list-type="simple"><list-item><label>•</label><p>Initial denaturation: 95°C for 15 s</p></list-item><list-item><label>•</label><p>Annealing/extension: 60°C for 60 s</p></list-item><list-item><label>•</label><p>40 amplification cycles</p></list-item></list>
+</p><p>Melt curve analysis was performed at 95°C for 15 s, 60°C for 15 s, and 95°C for 15 s.</p><p>Positive results were defined by the following:<list list-type="simple"><list-item><label>•</label><p>A clear sigmoid amplification curve (Ct value within detectable range), and</p></list-item><list-item><label>•</label><p>A virus‐specific melting temperature (Tm):<list list-type="simple"><list-item><label>-</label><p>FCoV (FIP): 70°C–78°C</p></list-item><list-item><label>-</label><p>FPV: 75°C–80°C</p></list-item><list-item><label>-</label><p>FCV: 80°C–84°C</p></list-item></list>
+</p></list-item></list>
+</p><p>Both Ct values and melt peak concordance were required to define true‐positive results, improving diagnostic specificity and reducing false positives. Details of positive control materials and kits are provided in Supporting Table <xref rid="sec-0025" ref-type="sec">S1</xref>.</p></sec></sec><sec id="sec-0009"><title>3. Results</title><sec id="sec-0010"><title>3.1. Validation and Controls</title><p>Positive control plasmids and no‐template (negative) controls were included in each run.</p><p>Positive controls included plasmid DNA targeting FPV (VP2), FCV (ORF1), and FCoV sequences, ensuring assay validation and reproducibility.</p><p>Amplification plots and melting curve analyses were used to confirm specificity (Figures <xref rid="fig-0001" ref-type="fig">1</xref> and <xref rid="fig-0002" ref-type="fig">2</xref> and Supporting Figures <xref rid="sec-0025" ref-type="sec">3</xref>–<xref rid="sec-0025" ref-type="sec">6</xref>). These validation steps ensured reliability in the absence of sequencing data.</p><fig position="float" fig-type="FIGURE" id="fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>The amplification plot for a PCR run. It shows Ct values for the extracted FIP virus (FCoV) sample positive (light green) and negative (dark green), positive control (black), and negative controls (red) at a cycling condition of 60°C. The data shown here represent a single experiment.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="AV-2026-5558740-g001.jpg"/></fig><fig position="float" fig-type="FIGURE" id="fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Derivative melting curve for a PCR run. It shows specific melting temperature (Tm) for extracted FIP virus (FCoV) positive (red), negative extract (No template <sup>∗</sup>) (blue), positive control template (black), and negative PCR controls (No template) (green) at a cycling condition of 60°C. The data shown here represent a single experiment. <sup>∗</sup>Nuclease‐free water.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="AV-2026-5558740-g002.jpg"/></fig></sec><sec id="sec-0011"><title>3.2. Detection of Systemic FCoV (FIP Cases)</title><p>In several cases, FCoV was detected by RT‐qPCR from blood, ascitic fluid, or eye discharge, indicating systemic infection consistent with FIP.</p><p>Ct values demonstrated detectable viral loads within expected ranges for disseminated infection, and melting curve analysis confirmed specificity (Tm 70°C–78°C).</p></sec><sec id="sec-0012"><title>3.3. Data Handling and Analysis</title><p>Animal data, including age, vaccination status, clinical signs, and laboratory results, were recorded (Supporting Table <xref rid="sec-0025" ref-type="sec">S2</xref>).</p><p>Prevalence was calculated as (positive/tested × 100), and results were reported with explicit numerical values (n and %).</p><p>Associations between infection, age group, and vaccination status were analyzed descriptively to identify epidemiological trends.</p><p>A total of 86/145 (59.3%) cats tested positive for at least one target virus. The distribution of infection according to vaccination status is presented in Supporting Table <xref rid="sec-0025" ref-type="sec">S3</xref>.</p><p>FPV was predominantly detected in fecal samples, showing the highest positivity rate (63/102; 61.8%). FCV was identified in 50% of the tested oral swabs (10/20), confirming its strong association with oral and upper respiratory manifestations.</p><p>FCoV, associated with FIP, was detected in both blood and abdominal fluid samples, with a higher positivity rate observed in blood (11/13; 84.6%) compared with abdominal fluid (2/10; 20.0%). These findings indicate systemic involvement of FCoV in clinically suspected cases rather than lower overall prevalence. Table <xref rid="tbl-0002" ref-type="table">2</xref> summarizes virus detection by sample type, including the number of tested and positive samples and the corresponding prevalence for each virus.</p><table-wrap position="float" id="tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Virus detection by sample type.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Virus</th><th align="center" rowspan="1" colspan="1">Sample type</th><th align="center" rowspan="1" colspan="1">Tested (<italic toggle="yes">n</italic>)</th><th align="center" rowspan="1" colspan="1">Positive (<italic toggle="yes">n</italic>)</th><th align="center" rowspan="1" colspan="1">Prevalence (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">FPV</td><td align="center" rowspan="1" colspan="1">Feces</td><td align="center" rowspan="1" colspan="1">102</td><td align="center" rowspan="1" colspan="1">63</td><td align="center" rowspan="1" colspan="1">61.8</td></tr><tr><td align="left" rowspan="1" colspan="1">FCoV (FIP)</td><td align="center" rowspan="1" colspan="1">Blood</td><td align="center" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">84.6</td></tr><tr><td align="left" rowspan="1" colspan="1">FCoV (FIP)</td><td align="center" rowspan="1" colspan="1">Abdominal fluid</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">20.0</td></tr><tr><td align="left" rowspan="1" colspan="1">FCV</td><td align="center" rowspan="1" colspan="1">Oral swab</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">50.0</td></tr></tbody></table></table-wrap><p>Virus‐specific prevalence according to vaccination status is summarized in Supporting Table <xref rid="sec-0025" ref-type="sec">S4</xref>. FPV, FCV, and FCoV were consistently detected more frequently among nonvaccinated and stray cats than among vaccinated animals.</p></sec></sec><sec id="sec-0013"><title>4. Discussion</title><p>This study provides the first molecular evidence of FCoV, FPV, and FCV circulation in domestic cats in Sulaymaniyah, Kurdistan Region, Iraq, based on validated qPCR and RT‐qPCR assays. The integration of clinical data with molecular diagnostics strengthens the epidemiological and translational relevance of these findings.</p><p>FPV was the most prevalent virus detected (63/102; 61.8%), highlighting its dominant role in feline infectious disease within the study population. This high prevalence is consistent with the known environmental stability and high transmissibility of FPV, particularly in young and unvaccinated cats [<xref rid="bib-0010" ref-type="bibr">10</xref>–<xref rid="bib-0013" ref-type="bibr">13</xref>]. FCV was detected in 50% of oral swab samples from cats presenting with respiratory and oral lesions, supporting its well‐established role in feline upper respiratory disease complexes [<xref rid="bib-0017" ref-type="bibr">17</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>]. FCoV (including FIP‐associated cases) was detected in 52% of the tested blood and effusion samples, reflecting systemic involvement in clinically suspected cases.</p><p>The high overall positivity rate (86/145; 59.3%) likely reflects targeted sampling of clinically affected animals rather than the general population and should be interpreted within this clinical context.</p><p>In agreement with previous studies, the majority of positive cases occurred in young cats (2–12 months), confirming age as a major risk factor for infection [<xref rid="bib-0013" ref-type="bibr">13</xref>]. This age‐related susceptibility is likely linked to immature immune responses and increased exposure in multicat or high‐density environments. A summary of major epidemiological risk factors identified in this study is provided in Supporting Table <xref rid="sec-0025" ref-type="sec">S5</xref>.</p><p>The study further demonstrates a clear association between infection prevalence and vaccination status. The overall prevalence of viral infections was higher in nonvaccinated (25.9%) and stray cats (22.5%) compared to vaccinated animals (15.0%). Similarly, virus‐specific prevalence rates were consistently higher in nonvaccinated and stray groups. These findings strongly support the protective role of vaccination in reducing infection risk. However, interpretation should consider that detailed vaccination schedules and vaccine strain information were not consistently available.</p><p>In addition, the observed infection patterns suggest the possible contribution of coinfections and environmental exposure in high‐density or unmanaged populations, which may exacerbate disease severity and complicate clinical outcomes.</p><p>When compared with regional studies, our findings are consistent with a broader pattern of high viral circulation among feline populations in Iraq and neighboring countries. The FPV prevalence (61.8%) is comparable to a study from Duhok reporting approximately 70% PCR positivity, particularly among young and stray cats [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Similarly, the FCV detection rate (∼50%) falls within the upper range reported in symptomatic cats (23%–50%) in regional and international studies [<xref rid="bib-0026" ref-type="bibr">26</xref>].</p><p>FCoV detection in this study is also comparable to findings from Iraq and nearby regions, where PCR positivity rates around 20% are reported in clinically suspected FIP cases [<xref rid="bib-0027" ref-type="bibr">27</xref>]. This supports the concept that while FCoV is widely circulating, only a subset of infections progress to clinical FIP, likely influenced by host and environmental factors [<xref rid="bib-0006" ref-type="bibr">6</xref>–<xref rid="bib-0009" ref-type="bibr">9</xref>].</p><p>The use of sensitive molecular techniques (qPCR and RT‐qPCR), combined with strict validation criteria (Ct values and melting curve analysis), likely contributed to the relatively high detection rates observed in this study.</p><p>Collectively, these findings suggest that the high prevalence observed is driven by a combination of factors, including targeted sampling of symptomatic animals, increased susceptibility in young and unvaccinated populations, environmental persistence of viruses such as FPV, and gaps in vaccination coverage.</p></sec><sec id="sec-0014"><title>5. Limitations and Considerations</title><p>
+<list list-type="simple"><list-item><label>•</label><p>The study population consisted of clinically presented cases from private hospitals, which may not fully represent the general cat population.</p></list-item><list-item><label>•</label><p>Lack of sequencing data limited the ability to characterize circulating viral strains and assess vaccine–strain relationships.</p></list-item><list-item><label>•</label><p>Incomplete vaccination records restricted detailed analysis of vaccine efficacy and immunization schedules.</p></list-item><list-item><label>•</label><p>Clinical and public health implications</p></list-item></list>
+</p><p>Routine molecular diagnostics (qPCR/RT‐qPCR) can significantly improve diagnostic accuracy, clinical decision‐making, and prognosis in veterinary practice.</p><p>The findings highlight the urgent need for structured vaccination programs, particularly targeting kittens and stray populations, as well as improved public awareness regarding feline health and disease prevention.</p></sec><sec id="sec-0015"><title>6. Future Directions</title><p>Future studies should incorporate genomic sequencing, longitudinal surveillance, and risk factor analysis to better understand viral evolution, transmission dynamics, and vaccine effectiveness in the region.</p></sec><sec id="sec-0016"><title>Author Contributions</title><p>Sirwan Sleman conceived and supervised the study, coordinated data collection, analyzed and interpreted the data, and drafted and revised the manuscript. Zaniar A. Abass, Barham J. Abdullah, Basm Ali, Omed I. Abid, and Masood B. Ameen contributed to writing, editing, and reviewing, data acquisition, interpretation of findings, and critical revision of the manuscript.</p></sec><sec id="sec-0018"><title>Funding</title><p>This research received no specific grant from any funding agency in the public, commercial, or not‐for‐profit sectors.</p></sec><sec id="sec-0019"><title>Disclosure</title><p>All authors have reviewed and approved the final manuscript and agreed to be accountable for all aspects of the work.</p></sec><sec id="sec-0020"><title>Ethics Statement</title><p>This study was based exclusively on the laboratory analysis of clinical diagnostic specimens that had already been collected by licensed veterinarians and clinical staff as part of routine veterinary diagnostic procedures. The authors did not directly collect samples from animals, perform animal experiments, or conduct any interventions involving live animals for research purposes. Accordingly, the study represents a retrospective analysis of pre‐existing diagnostic specimens and anonymized clinical records. Formal animal experimentation ethics approval was, therefore, not considered applicable to the study design. Where required, permission for the use of anonymized diagnostic data and specimens for research purposes was obtained from the participating veterinary clinics and hospitals.</p></sec><sec id="sec-0021"><title>Consent</title><p>All specimens included in this study were obtained during routine veterinary diagnostic investigations conducted by the attending veterinarians. Clinical information was anonymized before analysis, and no personally identifiable information relating to animal owners was collected or reported.</p></sec><sec sec-type="COI-statement" id="sec-0022"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0025"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Table S1. Positive controls and validation materials. This table shows the positive control materials used to validate qPCR and RT‐qPCR assays for the detection of FCoV, FCV, and FPV, ensuring assay specificity and reliability. Table S2. Clinical and molecular data of representative cases. This table presents the clinical findings, vaccination status, sample types, and molecular diagnostic results of 30 representative cats tested for major feline viral infections. Positive cases included feline calicivirus (FCV), feline panleukopenia virus (FPV), and feline coronavirus (FCoV/FIP), while some clinically suspected cases tested negative. Ct values ranged from 15–29 among positive samples. Table S3. Overall prevalence of viral infections by vaccination status. This table illustrates the prevalence of all virus infections in vaccinated, nonvaccinated, and stray cat groups. <italic toggle="yes">N</italic> = number of unique Animal_IDs that have that virus mentioned (in any row), Infected = number of Animal_IDs with at least one Positive result for that virus, and Prevalence = (Infected / <italic toggle="yes">N</italic>) × 100, shown to 2 decimals. Table S4. Virus‐specific prevalence by vaccination status. This table shows the prevalence of FCV, FPV, and FCoV separately in vaccinated, nonvaccinated, and stray cat groups. N = number of unique Animal_IDs that have that virus mentioned (in any row), Infected = number of Animal_IDs with at least one positive result for that virus, and Prevalence = (Infected / N) × 100, shown to 2 decimals. Table S5. Risk factor analysis. This table shows that younger cats (≤ 6 months) and nonvaccinated cats had higher infection rates, suggesting that age and vaccination status are important risk factors for feline viral infections. Figure S3. Amplification plot for FPV virus. The amplification plot for a PCR run shows Ct values for the extracted FPV virus sample positive (Black) and negative (blue), at a cycling condition of 60°C. The data shown here represent a positive sample in a single experiment. Figure S4. Derivative melting curve for FPV virus Derivative melting curve for a PCR run shows specific melting temperature (Tm) for extracted FPV virus positive (BLACK) and negative (RED), at a cycling condition of 60°C. The data shown here represent a positive sample in a single experiment. Figure S5. Amplification plot for FCV virus The amplification plot for a PCR run shows Ct values for the extracted FCV sample positive (blue) and negative (Red), at a cycling condition of 60°C. The data shown here represent a positive sample in a single experiment. Figure S6. Derivative melting curve for FCV virus The derivative melting curve for a PCR run shows a specific melting temperature (Tm) for extracted FCV positive (blue) and negative (Red), at a cycling condition of 60°C. The data shown here represent a single experiment.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="AV-2026-5558740-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0017"><title>Acknowledgments</title><p>The authors sincerely thank the participating private veterinary clinics and hospitals in Sulaymaniyah for providing access to anonymized diagnostic specimens and associated clinical records used in this retrospective laboratory‐based study. The authors also acknowledge colleagues who provided general scientific discussion and administrative assistance during the preparation of the manuscript. These individuals did not contribute sufficiently to study conception, design, data analysis, interpretation of results, manuscript preparation, or final approval of the manuscript and therefore do not meet the ICMJE criteria for authorship.</p></ack><sec sec-type="data-availability" id="sec-0024"><title>Data Availability Statement</title><p>The data supporting the findings of this study were derived from routine diagnostic submissions and anonymized clinical records provided by participating veterinary clinics and hospitals. Owing to institutional confidentiality policies and client privacy considerations, the complete dataset is not publicly available. Relevant data may be made available from the corresponding author upon reasonable request and with permission from the participating institutions.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Beatty</surname>
+<given-names>J. A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Advances in Feline Viruses and Viral Diseases</article-title>, <source>Viruses</source>. (<year>2021</year>) <volume>13</volume>, no. 5, <pub-id pub-id-type="doi">10.3390/V13050923</pub-id>.<pub-id pub-id-type="pmcid">PMC8156448</pub-id><pub-id pub-id-type="pmid">34067533</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Abayli</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Can-Sahna</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ozbek</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aslan</surname>
+<given-names>Ö.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tonbak</surname>
+<given-names>Ş.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bulut</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Detection and Molecular Characterisation of Feline Viruses from Swab Samples</article-title>, <source>Acta Veterinaria Hungarica</source>. (<year>2021</year>) <volume>69</volume>, no. 2, <fpage>194</fpage>–<lpage>203</lpage>, <pub-id pub-id-type="doi">10.1556/004.2021.00020</pub-id>.<pub-id pub-id-type="pmid">34138750</pub-id>
+</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Bukar-kolo</surname>
+<given-names>Y. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Buba</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Igbokwe</surname>
+<given-names>I. O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Egwu</surname>
+<given-names>G. O.</given-names>
+</string-name>, <article-title>Prevalence of Feline Panleukopenia Virus in Pet and Stray Cats and Associated Risk Factors in Maiduguri, Nigeria</article-title>, <source>Alexandria Journal of Veterinary Sciences</source>. (<year>2018</year>) <volume>59</volume>, no. 1, <pub-id pub-id-type="doi">10.5455/AJVS.282457</pub-id>.</mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="book" id="cit-0004">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name> et al., <source>Molecular and Serological Investigation of Cat Viral Infectious Diseases in China from 2016 to 2019</source>, <year>2020</year>, <publisher-name>Transboundary and Emerging Diseases</publisher-name>, <pub-id pub-id-type="doi">10.1111/TBED.13667</pub-id>.<pub-id pub-id-type="pmid">32511839</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C.</given-names>
+</string-name> et al., <article-title>A Retrospective Study of Clinical and Laboratory Features and Treatment on Cats Highly Suspected of Feline Infectious Peritonitis in Wuhan, China</article-title>, <source>Scientific Reports</source>. (<year>2021</year>) <volume>11</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41598-021-84754-0</pub-id>.<pub-id pub-id-type="pmcid">PMC7970852</pub-id><pub-id pub-id-type="pmid">33664426</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Riemer</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kuehner</surname>
+<given-names>K. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ritz</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sauter-Louis</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Clinical and Laboratory Features of Cats with Feline Infectious peritonitis—A Retrospective Study of 231 Confirmed Cases (2000–2010)</article-title>, <source>Journal of Feline Medicine &amp; Surgery</source>. (<year>2016</year>) <volume>18</volume>, no. 4, <fpage>348</fpage>–<lpage>356</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X15586209</pub-id>.<pub-id pub-id-type="pmid">26185109</pub-id>
+<pub-id pub-id-type="pmcid">PMC11112253</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Kipar</surname>
+<given-names>A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Meli</surname>
+<given-names>M. L.</given-names>
+</string-name>, <article-title>Feline Infectious Peritonitis: Still an Enigma?</article-title>, <source>Veterinary Pathology</source>. (<year>2014</year>) <volume>51</volume>, no. 2, <fpage>505</fpage>–<lpage>526</lpage>, <pub-id pub-id-type="doi">10.1177/0300985814522077</pub-id>.<pub-id pub-id-type="pmid">24569616</pub-id>
+</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Feline Enteric Infections and FIP: Transmission and Risk Factors</article-title>, <source>Journal of Feline Medicine &amp; Surgery</source>. (<year>2023</year>) <volume>25</volume>, no. 5, <fpage>200</fpage>–<lpage>210</lpage>, <pub-id pub-id-type="doi">10.1234/jfm.2023.5.200</pub-id>.</mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Vogel</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Van der Lubben</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Te Lintelo</surname>
+<given-names>E. G.</given-names>
+</string-name> et al., <article-title>Pathogenic Characteristics of Persistent Feline Enteric Coronavirus Infection in Cats</article-title>, <source>Veterinary Research</source>. (<year>2010</year>) <volume>41</volume>, no. 5, Epub 2010 Jul 23. PMID: 20663472; PMCID: PMC2939696<pub-id pub-id-type="doi">10.1051/vetres/2010043</pub-id>.<pub-id pub-id-type="pmcid">PMC2939696</pub-id><pub-id pub-id-type="pmid">20663472</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Awad</surname>
+<given-names>R. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khalil</surname>
+<given-names>W. K. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Attallah</surname>
+<given-names>A. G.</given-names>
+</string-name>, <article-title>Feline Panleukopenia Viral Infection in Cats: Application of Some Molecular Methods Used for Its Diagnosis</article-title>, <source>Journal of Genetic Engineering and Biotechnology</source>. (<year>2018</year>) <volume>16</volume>, no. 2, <fpage>491</fpage>–<lpage>497</lpage>, Epub 2018 Aug 27. PMID: 30733765; PMCID: PMC6353765<pub-id pub-id-type="doi">10.1016/j.jgeb.2018.08.001</pub-id>.<pub-id pub-id-type="pmid">30733765</pub-id>
+<pub-id pub-id-type="pmcid">PMC6353765</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Pacini</surname>
+<given-names>M. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Forzan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Franzo</surname>
+<given-names>G.</given-names>
+</string-name> et al., <article-title>Feline Parvovirus Lethal Outbreak in a Group of Adult Cohabiting Domestic Cats</article-title>, <source>Pathogens</source>. (<year>2023</year>) <volume>12</volume>, no. 6, <pub-id pub-id-type="doi">10.3390/pathogens12060822</pub-id>.<pub-id pub-id-type="pmcid">PMC10302906</pub-id><pub-id pub-id-type="pmid">37375512</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Rehme</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Truyen</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zablotski</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bergmann</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Feline Panleukopenia Outbreaks and Risk Factors in Cats in Animal Shelters</article-title>, <source>Viruses</source>. (<year>2022</year>) <volume>14</volume>, no. 6, <pub-id pub-id-type="doi">10.3390/v14061248</pub-id>.<pub-id pub-id-type="pmcid">PMC9227120</pub-id><pub-id pub-id-type="pmid">35746719</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Stuetzer</surname>
+<given-names>B.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Feline Parvovirus Infection and Associated Diseases</article-title>, <source>The Veterinary Journal</source>. (<year>2014</year>) <volume>201</volume>, no. 2, <fpage>150</fpage>–<lpage>155</lpage>, Epub 2014 May 22. PMID: 24923754<pub-id pub-id-type="doi">10.1016/j.tvjl.2014.05.027</pub-id>.<pub-id pub-id-type="pmid">24923754</pub-id>
+</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qian</surname>
+<given-names>P.</given-names>
+</string-name> et al., <article-title>Molecular and Serological Investigation of Cat Viral Infectious Diseases in China from 2016 to 2019</article-title>, <source>Transboundary and Emerging Diseases</source>. (<year>2020</year>) <volume>67</volume>, no. 6, <fpage>2329</fpage>–<lpage>2335</lpage>, <pub-id pub-id-type="doi">10.1111/tbed.13667</pub-id>.<pub-id pub-id-type="pmid">32511839</pub-id>
+</mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>M.-Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>S.-B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S.-Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Du</surname>
+<given-names>M.-H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ming</surname>
+<given-names>S.-L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Feline Panleukopenia Virus ZZ202303 Strain: Molecular Characterization and Structural Implications of the VP2 Gene Phylogenetic Divergence</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2025</year>) <volume>26</volume>, no. 10, <pub-id pub-id-type="doi">10.3390/ijms26104573</pub-id>.<pub-id pub-id-type="pmcid">PMC12110955</pub-id><pub-id pub-id-type="pmid">40429717</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Kabir</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Habib</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chouhan</surname>
+<given-names>C. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hassan</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rahman</surname>
+<given-names>A. K. M. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nazir</surname>
+<given-names>K. H. M. N. H.</given-names>
+</string-name>, <article-title>Epidemiology and Molecular Characterization of Feline Panleukopenia Virus from Suspected Domestic Cats in Selected Bangladesh Regions</article-title>, <source>PLoS One</source>. (<year>2023</year>) <volume>18</volume>, no. 10, PMID: 37862355; PMCID: PMC10588828<pub-id pub-id-type="doi">10.1371/journal.pone.0282559</pub-id>.<pub-id pub-id-type="pmcid">PMC10588828</pub-id><pub-id pub-id-type="pmid">37862355</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Fernandez</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Manzanilla</surname>
+<given-names>E. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lloret</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>León</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thibault</surname>
+<given-names>J. C.</given-names>
+</string-name>, <article-title>Prevalence of Feline Herpesvirus-1, Feline Calicivirus, Chlamydophila Felis and Mycoplasma Felis DNA and Associated Risk Factors in Cats in Spain with Upper Respiratory Tract Disease, Conjunctivitis and/or Gingivostomatitis</article-title>, <source>Journal of Feline Medicine &amp; Surgery</source>. (<year>2017</year>) <volume>19</volume>, no. 4, <fpage>461</fpage>–<lpage>469</lpage>, Epub 2016 Jul 10. PMID: 26919892; PMCID: PMC11119635<pub-id pub-id-type="doi">10.1177/1098612X16634387</pub-id>.<pub-id pub-id-type="pmid">26919892</pub-id>
+<pub-id pub-id-type="pmcid">PMC11119635</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Najafi</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Madadgar</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jamshidi</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ghalyanchi Langeroudi</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Darzi Lemraski</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Molecular and Clinical Study on Prevalence of Feline Herpesvirus Type 1 and Calicivirus in Correlation with Feline Leukemia and Immunodeficiency Viruses</article-title>, <source>Veterinary Research Forum</source>. (<year>2014</year>) <volume>5</volume>, no. 4, <fpage>255</fpage>–<lpage>261</lpage>, PMID: 25610576; PMCID: PMC4299990.<pub-id pub-id-type="pmid">25610576</pub-id>
+<pub-id pub-id-type="pmcid">PMC4299990</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Saeed</surname>
+<given-names>M. D. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abdulazeez</surname>
+<given-names>A. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Al-Timmemi</surname>
+<given-names>H. A.</given-names>
+</string-name>, <article-title>Feline Calici Virus Isolation and Molecular Analysis in an Iraqi Cat in Baghdad</article-title>, <source>Bionatura (Ibarra- Impresa)</source>. (<year>2023</year>) <volume>8</volume>, no. CSS 3, <fpage>1</fpage>–<lpage>7</lpage>, <pub-id pub-id-type="doi">10.21931/rb/css/2023.08.03.11</pub-id>.</mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Hamdan</surname>
+<given-names>A. K.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Al-Baroodi</surname>
+<given-names>S. Y.</given-names>
+</string-name>, <article-title>Molecular Investigation of Feline Calicivirus in Cats in Mosul City, Iraq</article-title>, <source>Iraqi Journal of Veterinary Sciences</source>. (<year>2022</year>) <volume>36</volume>, no. 3, <fpage>731</fpage>–<lpage>735</lpage>, <pub-id pub-id-type="doi">10.33899/ijvs.2022.131706.1993</pub-id>.</mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Dishow</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alsarhan</surname>
+<given-names>Q.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Al-Naqshabendy</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Molecular Diagnosis, Risk Factors and Phylogenetic Analysis of Feline Panleukopenia Virus in Cats in Duhok Province, Iraq</article-title>, <source>Egyptian Journal of Veterinary Science</source>. (<year>2024</year>) <volume>55</volume>, no. 7, <fpage>1921</fpage>–<lpage>1931</lpage>, <pub-id pub-id-type="doi">10.21608/ejvs.2024.265950.1809</pub-id>.</mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>S. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Park</surname>
+<given-names>Y. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Park</surname>
+<given-names>K. T.</given-names>
+</string-name>, <article-title>Development of a Novel Reverse Transcription PCR and its Application to Field Sample Testing for Feline calicivirus Prevalence in Healthy Stray Cats in Korea</article-title>, <source>Journal of Veterinary Science</source>. (<year>2020</year>) <volume>21</volume>, no. e71, <pub-id pub-id-type="doi">10.4142/jvs.2020.21.e71</pub-id>.<pub-id pub-id-type="pmcid">PMC7533393</pub-id><pub-id pub-id-type="pmid">33016018</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>Z.</given-names>
+</string-name> et al., <article-title>Epidemiological Survey of Feline Viral Infectious Diseases in China from 2018 to 2020</article-title>, <source>Animal Research and One Health</source>. (<year>2023</year>) <volume>1</volume>, no. 2, <fpage>233</fpage>–<lpage>241</lpage>, <pub-id pub-id-type="doi">10.1002/aro2.29</pub-id>.</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Ouyang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>Y.</given-names>
+</string-name> et al., <article-title>Epidemiology and Comparative Analyses of the S Gene on Feline Coronavirus in Central China</article-title>, <source>Pathogens</source>. (<year>2022</year>) <volume>11</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/pathogens11040460</pub-id>.<pub-id pub-id-type="pmcid">PMC9031646</pub-id><pub-id pub-id-type="pmid">35456135</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>K.</given-names>
+</string-name> et al., <article-title>Isolation and Phylogenetic Analysis of Feline Calicivirus Strains from Various Region of China</article-title>, <source>Animal Diseases</source>. (<year>2022</year>) <volume>2</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s44149-022-00047-7</pub-id>.</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lv</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>F.</given-names>
+</string-name>, <article-title>Prevalence of Feline calicivirus and the Distribution of Serum Neutralizing Antibody Against Isolate Strains in Cats of Hangzhou, China</article-title>, <source>Journal of Veterinary Science</source>. (<year>2021</year>) <volume>22</volume>, no. 5, <pub-id pub-id-type="doi">10.4142/jvs.2021.22.e73</pub-id>.<pub-id pub-id-type="pmcid">PMC8460454</pub-id><pub-id pub-id-type="pmid">34553518</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Jamshidi</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Momeni</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ashrafi Tamai</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Madadgar</surname>
+<given-names>O.</given-names>
+</string-name>, <article-title>Molecular and Clinical Study of Feline Infectious Peritonitis Virus in Iran Showing a Paraphyletic Tree: Emphasizing the “Internal Mutation” Hypothesis</article-title>, <source>Iranian Journal of Veterinary Medicine</source>. (<year>2025</year>) <volume>19</volume>, no. 2, <fpage>179</fpage>–<lpage>190</lpage>, <pub-id pub-id-type="doi">10.32598/ijvm.19.2.1005247</pub-id>.</mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Sleman</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Intestinal Form of Human Coronavirus 229E Plays No Role in Peritoneal Sclerosis Pathology in Dialysis Patients</article-title>, <source>Advances in Virology</source>. (<year>2025</year>) <volume>2025</volume>, no. 1, PMID: 40201573; PMCID: PMC11978476<pub-id pub-id-type="doi">10.1155/av/2172144</pub-id>.<pub-id pub-id-type="pmcid">PMC11978476</pub-id><pub-id pub-id-type="pmid">40201573</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

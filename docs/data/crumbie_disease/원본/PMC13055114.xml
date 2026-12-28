@@ -1,0 +1,331 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vop70176" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Ophthalmol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Ophthalmol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">100887377</journal-id><journal-id journal-id-type="publisher-id">VOP</journal-id><journal-title-group><journal-title>Veterinary Ophthalmology</journal-title></journal-title-group><issn pub-type="ppub">1463-5216</issn><issn pub-type="epub">1463-5224</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13055114</article-id><article-id pub-id-type="pmcid-ver">PMC13055114.1</article-id><article-id pub-id-type="pmcaid">13055114</article-id><article-id pub-id-type="pmcaiid">13055114</article-id><article-id pub-id-type="pmid">41944517</article-id><article-id pub-id-type="doi">10.1111/vop.70176</article-id><article-id pub-id-type="publisher-id">VOP70176</article-id><article-id pub-id-type="other">2560646</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Report</subject></subj-group></article-categories><title-group><article-title>A Comparative Analysis of Deep Convolutional Networks for Automated Diagnosis of Retinal Detachment in Dogs</article-title></title-group><contrib-group><contrib id="vop70176-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Okur</surname><given-names initials="S">Sıtkıcan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2620-897X</contrib-id><xref rid="vop70176-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>sitkican.okur@atauni.edu.tr</email></address></contrib><contrib id="vop70176-cr-0002" contrib-type="author"><name name-style="western"><surname>Baykal</surname><given-names initials="B">Büşra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-2787-1249</contrib-id><xref rid="vop70176-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70176-cr-0003" contrib-type="author"><name name-style="western"><surname>Akçora</surname><given-names initials="Y">Yasemin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-6104-8393</contrib-id><xref rid="vop70176-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70176-cr-0004" contrib-type="author"><name name-style="western"><surname>Modoğlu</surname><given-names initials="E">Esra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-0506-8999</contrib-id><xref rid="vop70176-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop70176-cr-0005" contrib-type="author"><name name-style="western"><surname>Kibar</surname><given-names initials="B">Büşra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1490-8832</contrib-id><xref rid="vop70176-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vop70176-cr-0006" contrib-type="author"><name name-style="western"><surname>İlgün</surname><given-names initials="M">Murat</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0062-2825</contrib-id><xref rid="vop70176-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vop70176-cr-0007" contrib-type="author"><name name-style="western"><surname>Eren</surname><given-names initials="E">Emre</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3118-7384</contrib-id><xref rid="vop70176-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="vop70176-cr-0008" contrib-type="author"><name name-style="western"><surname>Yanmaz</surname><given-names initials="LE">Latif Emrah</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5890-8271</contrib-id><xref rid="vop70176-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib></contrib-group><aff id="vop70176-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine, Department of Surgery</named-content>
+<institution>Atatürk University</institution>
+<city>Erzurum</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="vop70176-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine, Department of Surgery</named-content>
+<institution>Aydın Adnan Menderes University</institution>
+<city>Aydın</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="vop70176-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>DVM Graduate, Veterinary Clinic</institution>
+<city>İstanbul</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="vop70176-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine, Department of Internal Medicine</named-content>
+<institution>Atatürk University</institution>
+<city>Erzurum</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="vop70176-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine, Department of Veterinary Surgery</named-content>
+<institution>Burdur Mehmet Akif Ersoy University</institution>
+<city>Burdur</city>
+<country country="TR">Türkiye</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Sıtkıcan Okur (<email>sitkican.okur@atauni.edu.tr</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>07</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2026</year></pub-date><volume>29</volume><issue seq="70">3</issue><issue-id pub-id-type="pmc-issue-id">511088</issue-id><issue-id pub-id-type="doi">10.1111/vop.v29.3</issue-id><elocation-id>e70176</elocation-id><history><date date-type="rev-recd"><day>04</day><month>3</month><year>2026</year></date><date date-type="received"><day>14</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>23</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-08 10:25:14.207"><day>08</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Ophthalmology</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Ophthalmologists.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VOP-29-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VOP-29-0.pdf"/><abstract><title>ABSTRACT</title><sec id="vop70176-sec-0001"><title>Objective</title><p>To compare ImageNet‐pretrained deep convolutional neural networks for automated detection of retinal detachment (RD) in canine fundus photographs.</p></sec><sec id="vop70176-sec-0002"><title>Animals Studied</title><p>Archived fundus images from 275 dogs.</p></sec><sec id="vop70176-sec-0003"><title>Procedures</title><p>In this multicenter retrospective study, 2000 color fundus photographs (793 RD; 1207 normal) acquired between 2020 and 2025 were included after quality filtering. Data were split at the patient level into training (80%) and an independent validation set (20%). Transfer learning was applied to three pretrained architectures (ResNet50V2, VGG16, EfficientNetB0) using standardized preprocessing and real‐time augmentation. Performance on the validation set was assessed using accuracy, precision, recall, F1‐score, and area under the receiver operating characteristic curve (AUC). Ninety‐five percent confidence intervals were estimated by bootstrapping.</p></sec><sec id="vop70176-sec-0004"><title>Results</title><p>ResNet50V2 achieved the best overall discrimination (accuracy 0.8909; AUC 0.9194), followed by EfficientNetB0 (accuracy 0.8182; AUC 0.8831). VGG16 showed limited reliability (accuracy 0.6182; AUC 0.6868) due to a high false‐positive rate. Gradient‐weighted class activation mapping indicated that the best‐performing model consistently attended to regions consistent with retinal detachment.</p></sec><sec id="vop70176-sec-0005"><title>Conclusions</title><p>ResNet50V2‐based analysis of canine fundus photographs shows strong potential as a scalable screening support tool for RD. Prospective external validation across additional devices and practice settings is warranted before routine clinical implementation.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vop70176-kwd-0001">canine</kwd><kwd id="vop70176-kwd-0002">computer vision</kwd><kwd id="vop70176-kwd-0003">convolutional neural network</kwd><kwd id="vop70176-kwd-0004">fundus photography</kwd><kwd id="vop70176-kwd-0005">screening</kwd><kwd id="vop70176-kwd-0006">veterinary ophthalmology</kwd></kwd-group><counts><fig-count count="3"/><table-count count="1"/><page-count count="7"/><word-count count="4200"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:07.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vop70176-body-0001"><sec id="vop70176-sec-0006"><label>1</label><title>Introduction</title><p>Retinal detachment (RD) represents a vision‐threatening condition in dogs, and accurate recognition is essential for preventing irreversible visual loss [<xref rid="vop70176-bib-0001" ref-type="bibr">1</xref>, <xref rid="vop70176-bib-0002" ref-type="bibr">2</xref>]. Although its prevalence varies across studies and breeds, the condition remains clinically significant due to the subtle and variable funduscopic appearance that may be present during early stages [<xref rid="vop70176-bib-0003" ref-type="bibr">3</xref>]. Detection frequently relies on detailed fundus imaging and expert ophthalmologic evaluation; however, media opacities, coexisting ocular pathology, vitreous changes, or postoperative alterations can obscure the retinal contour and complicate interpretation [<xref rid="vop70176-bib-0002" ref-type="bibr">2</xref>]. Furthermore, distinguishing true detachment from artifacts such as vitreous echoes, tapetal reflections, or postoperative structural changes often requires considerable clinical experience and high‐quality imaging, making early‐stage identification particularly challenging [<xref rid="vop70176-bib-0004" ref-type="bibr">4</xref>]. These diagnostic limitations highlight the need for improved, objective, and scalable evaluation methods that can support clinicians in reliably detecting RD, especially within large imaging datasets.</p><p>Artificial intelligence (AI) has rapidly emerged as a transformative tool in veterinary diagnostics, particularly through machine learning and deep learning (DL) frameworks capable of processing large medical imaging datasets with high precision [<xref rid="vop70176-bib-0005" ref-type="bibr">5</xref>, <xref rid="vop70176-bib-0006" ref-type="bibr">6</xref>]. In recent years, DL‐driven diagnostic applications have expanded significantly, demonstrating successful implementation across radiography, cytology, ultrasound, and ophthalmic imaging workflows, highlighting the increasing trend in AI‐assisted veterinary medicine from 2013 to 2024 [<xref rid="vop70176-bib-0007" ref-type="bibr">7</xref>]. These systems have shown potential not only to accelerate diagnostic interpretation but also to reduce observer‐dependent bias and improve standardization in clinical decision‐making, offering distinct advantages over traditional manual feature‐based approaches [<xref rid="vop70176-bib-0005" ref-type="bibr">5</xref>, <xref rid="vop70176-bib-0008" ref-type="bibr">8</xref>]. Recent ophthalmic‐focused work has further demonstrated that AI systems, including large language models, can approach specialist‐level accuracy in feline ocular disease recognition, reinforcing the growing feasibility of AI‐assisted ophthalmology and supporting continued expansion into retinal‐focused diagnostic automation [<xref rid="vop70176-bib-0009" ref-type="bibr">9</xref>].</p><p>In human ophthalmology, DL systems have demonstrated remarkable performance in detecting RD and related macular pathology across multiple imaging modalities, suggesting strong translational potential for veterinary applications. For instance, large‐scale Optical Coherence Tomography (OCT)‐based screening systems have successfully identified macular holes, retinoschisis, and RD with Area Under the Receiver Operating Characteristic Curve (AUC) values ranging from 0.961 to 0.999, achieving sensitivity comparable to retina specialists [<xref rid="vop70176-bib-0010" ref-type="bibr">10</xref>]. Similarly, OCT‐driven rhegmatogenous RD classification models have achieved AUC scores up to 0.98 for macula‐off recognition and 0.96 for macula‐on classification, demonstrating high reliability in differentiating detachment stages [<xref rid="vop70176-bib-0011" ref-type="bibr">11</xref>]. Ultra‐widefield fundus imaging has also been effectively implemented, with deep Convolutional Neural Networks (CNN)‐based detectors reaching 96.1% sensitivity and 99.6% specificity for detachment screening [<xref rid="vop70176-bib-0012" ref-type="bibr">12</xref>]. Beyond individual disease models, cross‐retinal AI reviews emphasize increasing diagnostic precision through CNN and Vision Transformer architectures, reporting substantial success in disease classification yet noting remaining challenges in lesion variability and dataset heterogeneity [<xref rid="vop70176-bib-0013" ref-type="bibr">13</xref>]. However, despite these advancements in human medicine, direct application to veterinary patients is limited by species‐specific anatomical differences, such as the tapetum lucidum and wide variations in fundic pigmentation. Consequently, equivalent work in dogs remains almost nonexistent, highlighting a clear opportunity for veterinary‐specific development.</p><p>Therefore, the present study aims to develop and evaluate the comparative performance of three distinct DL‐based classification architectures (ResNet50V2, VGG16, and EfficientNetB0) in distinguishing between RD and healthy retinas in dogs using standardized fundus images. By building a balanced dataset of normal and detached retinas and training automated detection architectures, our objective is to determine whether AI can achieve reliable classification performance comparable to clinical assessment. We hypothesize that a DL model trained specifically on canine retinal images will accurately identify RD with high sensitivity and specificity, thereby demonstrating its potential as an assistive diagnostic tool to aid clinicians in rapid and scalable retinal evaluation in routine practice.</p></sec><sec sec-type="materials-and-methods" id="vop70176-sec-0007"><label>2</label><title>Materials and Methods</title><sec id="vop70176-sec-0008"><label>2.1</label><title>Study Cohort and Image Acquisition</title><p>This multicenter retrospective study utilized archived fundus images collected from 275 dogs presented to three independent veterinary clinics between 2020 and 2025. Inclusion criteria encompassed dogs with clinically confirmed RD based on funduscopic examination by veterinary ophthalmology specialists or dogs with normal fundus examinations, regardless of breed, age, or sex. To reflect real‐world clinical variability and ensure model robustness across different acquisition settings, fundus images were obtained using different digital fundus photography systems available at the participating centers. Fundus images were acquired using two nonmydriatic retinal cameras (Optibrand ClearView 2 and Optomed Smartscope M5). To support reproducibility, camera make and model were recorded for each image, and acquisition/export settings (including field‐of‐view, native resolution, and file format) were documented. Image acquisition followed a standardized protocol across participating institutions, and all images were exported and stored without patient‐identifying information.</p><p>A total of 2250 fundus photographs were initially screened. Images showing major artifacts, including severe media opacities, motion blur, or insufficient illumination obscuring more than 20% of the retinal field, were excluded. The final curated dataset comprised 2000 high‐quality images, including 793 images with RD and 1207 images of healthy retinas, ensuring a representative distribution of pathological and normal fundus appearances. Representative examples of acceptable and unacceptable image quality (e.g., &gt; 20% shadowing/obscuration) and illustrative false‐positive/false‐negative cases are provided in Figure <xref rid="vop70176-supitem-0001" ref-type="supplementary-material">S1</xref>.</p><p>Labeling was performed independently by two veterinary ophthalmologists, each with more than 15 years of clinical experience, and any disagreements were resolved by consensus. As the study relied exclusively on retrospective analysis of anonymized clinical images, formal ethical approval and owner consent were waived in accordance with institutional guidelines.</p></sec><sec id="vop70176-sec-0009"><label>2.2</label><title>Data Partitioning and Preprocessing</title><p>To prevent data leakage and ensure robust assessment of model generalization, dataset partitioning was performed at the patient level rather than the image level. This approach ensured that images from a given dog did not appear in both the training and validation datasets, thereby evaluating model performance on previously unseen subjects rather than memorizing individual fundic features.</p><p>The dataset was split into a training set (80%) and an independent validation/test set (20%) using stratified sampling to preserve the original RD‐to‐healthy class distribution. This resulted in 634 RD images and 966 healthy images in the training set, and 159 RD images and 241 healthy images in the validation set. Because images were collected from multiple institutions, we additionally report model performance by institution where applicable, and we recognize institution‐held‐out external validation as an important next step for future work.</p><p>Before model input, all images were resized to a standardized resolution of 224 × 224 pixels, and pixel intensity values were normalized to the [0, 1] range. To improve model robustness and reduce sensitivity to variations in image orientation and illumination, real‐time data augmentation was applied during training. Augmentation strategies included random horizontal and vertical flips, rotations up to ±15°, zooming up to 10%, and contrast adjustments.</p></sec><sec id="vop70176-sec-0010"><label>2.3</label><title>Convolutional Neural Network Architectures</title><p>A transfer learning approach was employed, leveraging the feature extraction capabilities of three ImageNet‐pretrained convolutional neural network (CNN) architectures:
+<list list-type="bullet" id="vop70176-list-0001"><list-item id="vop70176-li-0001"><p>ResNet50V2, a 50‐layer residual network incorporating skip connections to preserve gradient flow and enable deep hierarchical feature learning.</p></list-item><list-item id="vop70176-li-0002"><p>VGG16, a classical deep CNN characterized by uniform 3 × 3 convolutional filters, is designed to capture texture and shape‐based features.</p></list-item><list-item id="vop70176-li-0003"><p>EfficientNetB0, a modern architecture using compound scaling to optimize network depth, width, and input resolution for improved efficiency and accuracy.</p></list-item></list>
+</p><p>For each architecture, the original classification head was removed, and the convolutional backbone was frozen to retain pretrained feature representations. A custom classification head was appended, consisting of a Global Average Pooling 2D layer followed by a dense output layer with a sigmoid activation function for binary classification (RD vs. healthy).</p></sec><sec id="vop70176-sec-0011"><label>2.4</label><title>Explainability (Grad‐<styled-content style="fixed-case" toggle="no">CAM</styled-content>)</title><p>To enhance the clinical interpretability of the deep learning models, Gradient‐weighted Class Activation Mapping (Grad‐CAM) was applied. Heatmaps were generated for correctly classified images to visualize regions of the fundus that contributed most strongly to model predictions. This qualitative analysis was used to confirm that the networks focused on clinically relevant retinal regions rather than confounding artifacts (Figure <xref rid="vop70176-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="FIGURE" id="vop70176-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Preprocessing and transfer‐learning framework for automated canine retinal detachment (RD) detection. Canine fundus photographs were resized to 224 × 224 pixels, normalized, and augmented (random flip/rotation/zoom/contrast), then processed using ImageNet‐pretrained CNN backbones (ResNet50V2, VGG16, and EfficientNetB0) as frozen feature extractors. Extracted features were passed to a custom classification head (global average pooling, dense layer, and sigmoid activation) to generate the RD probability. Grad‐CAM heatmaps were used for visual interpretation of model attention. All model inputs in this study were canine fundus photographs; ImageNet pretraining refers only to backbone initialization and does not imply the use of human fundus images as inputs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VOP-29-0-g001.jpg"/></fig></sec><sec id="vop70176-sec-0012"><label>2.5</label><title>Training Protocol and Implementation</title><p>Models were implemented using Python (v3.10) with the TensorFlow and Keras deep learning libraries on the Google Colab platform, utilizing an NVIDIA Tesla T4 GPU for computational acceleration. Training was performed using the Adam optimizer with a learning rate of 1 × 10<sup>−4</sup> and binary cross‐entropy as the loss function. Models were trained for 15 epochs with a batch size of 32. Model performance was monitored on the validation set after each epoch, and no evidence of significant overfitting was observed.</p></sec><sec id="vop70176-sec-0013"><label>2.6</label><title>Statistical Analysis</title><p>The comparative performance of ResNet50V2, VGG16, and EfficientNetB0 was evaluated using the independent validation dataset. Performance metrics included accuracy, precision (positive predictive value), recall (sensitivity), and F1‐score to provide a balanced assessment of classification performance. Discriminative ability was further assessed using the area under the receiver operating characteristic curve (AUC). AUROC was calculated from predicted probabilities for RD (positive class).</p><p>To ensure statistical reliability, 95% confidence intervals (CIs) were calculated for all metrics using bootstrapping with 1000 iterations. Pairwise comparisons of AUC values between models were performed using the DeLong test, with a <italic toggle="yes">p</italic>‐value &lt; 0.05 considered statistically significant. All analyses were conducted using standard Python data science libraries (Scikit‐learn and SciPy).</p></sec></sec><sec sec-type="results" id="vop70176-sec-0014"><label>3</label><title>Results</title><sec id="vop70176-sec-0015"><label>3.1</label><title>Comparative Performance of Deep Learning Architectures</title><p>The diagnostic performance of the three transfer learning architectures (ResNet50V2, VGG16, and EfficientNetB0) was evaluated on the independent validation dataset. Quantitative performance metrics are summarized in Table <xref rid="vop70176-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="vop70176-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Comparative performance metrics of transfer learning models on the validation set.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Model</th><th align="center" valign="bottom" rowspan="1" colspan="1">Validation accuracy</th><th align="center" valign="bottom" rowspan="1" colspan="1">Validation precision</th><th align="center" valign="bottom" rowspan="1" colspan="1">Validation recall (Sensitivity)</th><th align="center" valign="bottom" rowspan="1" colspan="1">F1‐score</th><th align="center" valign="bottom" rowspan="1" colspan="1">AUC score</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">ResNet50V2</td><td align="center" valign="top" rowspan="1" colspan="1">0.8909</td><td align="center" valign="top" rowspan="1" colspan="1">0.9032</td><td align="center" valign="top" rowspan="1" colspan="1">0.9032</td><td align="center" valign="top" rowspan="1" colspan="1">0.8696</td><td align="center" valign="top" rowspan="1" colspan="1">0.9194 (95% CI: −0.8814 to 0.9301)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">VGG16</td><td align="center" valign="top" rowspan="1" colspan="1">0.6182</td><td align="center" valign="top" rowspan="1" colspan="1">0.6000</td><td align="center" valign="top" rowspan="1" colspan="1">0.9677</td><td align="center" valign="top" rowspan="1" colspan="1">0.5769</td><td align="center" valign="top" rowspan="1" colspan="1">0.6868 (95% CI: −0.5321 to 0.7266)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">EfficientNetB0</td><td align="center" valign="top" rowspan="1" colspan="1">0.8182</td><td align="center" valign="top" rowspan="1" colspan="1">0.7692</td><td align="center" valign="top" rowspan="1" colspan="1">0.9677</td><td align="center" valign="top" rowspan="1" colspan="1">0.8108</td><td align="center" valign="top" rowspan="1" colspan="1">0.8831 (95% CI: −0.8477 to 0.9092)</td></tr></tbody></table></table-wrap><p>Among the evaluated models, ResNet50V2 achieved the highest overall discriminatory performance, with an AUC of 0.9194 (95% CI: 0.89–0.94), an accuracy of 0.8909, precision of 0.9032, recall of 0.9032, and an F1‐score of 0.8696. DeLong test comparisons demonstrated that the AUC of ResNet50V2 was significantly higher than that of VGG16 (<italic toggle="yes">p</italic> &lt; 0.001) and not significantly different from EfficientNetB0 (<italic toggle="yes">p</italic> &gt; 0.05).</p><p>EfficientNetB0 demonstrated high sensitivity, with a recall of 0.9677, but lower overall accuracy (0.8182) and precision (0.7692), resulting in an AUC of 0.8831.</p><p>VGG16 also showed high sensitivity (recall: 0.9677) but substantially lower precision (0.6000) and overall accuracy (0.6182). This performance profile was reflected in a lower AUC value of 0.6868. Figure <xref rid="vop70176-supitem-0001" ref-type="supplementary-material">S1</xref> contextualizes the AUROC differences by showing representative subtle RD cases correctly identified by ResNet and typical misclassifications observed with VGG16.</p></sec><sec id="vop70176-sec-0016"><label>3.2</label><title>Receiver Operating Characteristic Analysis</title><p>Receiver operating characteristic (ROC) curves for the three architectures are presented in Figure <xref rid="vop70176-fig-0002" ref-type="fig">2</xref>. ROC curves were computed using predicted probabilities for the positive class (RD) with labels coded as RD = 1 and healthy = 0. The ResNet50V2 model demonstrated the most favorable balance between sensitivity and specificity across classification thresholds, with its ROC curve positioned closest to the upper left corner of the plot. EfficientNetB0 showed intermediate discrimination performance, while VGG16 exhibited reduced separation between RD and non‐RD cases.</p><fig position="float" fig-type="FIGURE" id="vop70176-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Receiver operating characteristic (ROC) curves for the three transfer‐learning models on the validation set. ROC curves were generated using the predicted probability for the positive class (retinal detachment; RD) with ground‐truth labels coded as RD = 1 and healthy = 0. The area under the ROC curve (AUROC) is reported for each model (ResNet50V2, EfficientNetB0, and VGG16), and the dashed diagonal indicates random performance (AUROC = 0.50).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VOP-29-0-g002.jpg"/></fig></sec><sec id="vop70176-sec-0017"><label>3.3</label><title>Model Learning Dynamics</title><p>Training and validation performance curves for the best‐performing ResNet50V2 model are shown in Figure <xref rid="vop70176-fig-0003" ref-type="fig">3</xref>. Classification accuracy increased progressively over 15 training epochs, with validation accuracy closely tracking training accuracy. Training and validation loss decreased concurrently without marked divergence throughout the training process.</p><fig position="float" fig-type="FIGURE" id="vop70176-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>The curves illustrate the convergence of the best‐performing ResNet50V2 model over 15 training epochs. (a) Accuracy Curve: The close alignment and simultaneous increase in both the training accuracy and the validation accuracy throughout the training process demonstrate that the model achieved strong generalization capacity without exhibiting signs of significant overfitting. (b) Loss Curve: The smooth, parallel decrease in both the training loss and the validation loss confirms the stability of the training protocol and the effectiveness of the data augmentation strategy in maintaining a low and convergent error rate.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VOP-29-0-g003.jpg"/></fig></sec></sec><sec sec-type="discussion" id="vop70176-sec-0018"><label>4</label><title>Discussion</title><p>In this study, we evaluated the diagnostic performance of three deep learning architectures for automated identification of retinal detachment using canine fundus images and observed clinically relevant differences among the models. Among the evaluated architectures, ResNet50V2 achieved the highest overall discriminative performance, demonstrating a more balanced relationship between sensitivity and precision compared with EfficientNetB0 and VGG16. While EfficientNetB0 and VGG16 exhibited high sensitivity for detecting retinal detachment, their lower precision indicates a higher rate of false‐positive classifications, which may require additional clinical verification in practice. Overall, these findings indicate that deep learning‐based classification systems may support the recognition of retinal detachment when used as adjunctive tools alongside clinical assessment.</p><p>Comparison of the three architectures revealed that ResNet50V2 consistently outperformed EfficientNetB0 and VGG16, a pattern that aligns with observations reported in the ophthalmic artificial intelligence literature. Residual network architectures are known to provide improved gradient flow and deeper feature representation, which has been associated with more stable and accurate performance in retinal image analysis [<xref rid="vop70176-bib-0014" ref-type="bibr">14</xref>]. Similar trends have been reported in glaucoma classification studies using ophthalmic imaging, where ResNet‐based models demonstrated greater reliability across datasets [<xref rid="vop70176-bib-0014" ref-type="bibr">14</xref>]. Comparable performance hierarchies have also been described in cataract screening using fundus photographs, with ResNet‐50 outperforming EfficientNet‐B1 and VGG‐16 [<xref rid="vop70176-bib-0015" ref-type="bibr">15</xref>], as well as in diabetic retinopathy classification, where EfficientNet improved sensitivity but did not exceed residual networks in overall diagnostic accuracy [<xref rid="vop70176-bib-0016" ref-type="bibr">16</xref>]. Furthermore, the lower performance of VGG16 observed in this study is consistent with reports indicating that, despite high sensitivity, VGG architectures may exhibit reduced precision and increased false‐positive rates compared with more recent residual designs [<xref rid="vop70176-bib-0017" ref-type="bibr">17</xref>]. Collectively, these findings support the reproducibility of the performance pattern observed in our results across multiple ophthalmic AI applications.</p><p>From a clinical perspective, the relevance of deep learning–based fundus image analysis lies in its potential to assist with early identification of retinal detachment, a condition in which delayed diagnosis can result in irreversible vision loss. Previous studies have demonstrated that automated systems can detect retinal detachment with performance comparable to expert interpretation and provide clinically useful information related to macular involvement, which directly influences treatment urgency [<xref rid="vop70176-bib-0012" ref-type="bibr">12</xref>]. Early identification supported by AI‐assisted analysis may facilitate timelier referral and intervention, consistent with evidence showing improved outcomes following prompt management of retinal detachment [<xref rid="vop70176-bib-0018" ref-type="bibr">18</xref>]. Additional investigations have shown that deep learning–based screening systems can maintain reliable performance across heterogeneous image sources and be integrated into routine diagnostic workflows to support clinical efficiency [<xref rid="vop70176-bib-0011" ref-type="bibr">11</xref>]. Veterinary‐focused studies further suggest that AI‐based image analysis can achieve practical reliability for classification of canine ocular conditions, reinforcing the translational potential of such approaches in Veterinary Ophthalmology [<xref rid="vop70176-bib-0019" ref-type="bibr">19</xref>]. In this context, the present findings add to the growing body of evidence supporting the adjunctive use of deep learning tools in ophthalmic practice.</p><p>A major strength of this study is the use of a relatively large and heterogeneous multicenter dataset comprising more than 2000 fundus images from 275 dogs. Inclusion of images obtained under varied clinical conditions and acquisition environments more closely reflects real‐world practice compared with highly curated single‐source datasets. Similar multi‐institutional approaches in human ophthalmology have demonstrated improved robustness and generalizability of deep learning models for detecting treatment‐requiring retinal vascular diseases [<xref rid="vop70176-bib-0020" ref-type="bibr">20</xref>]. In addition, prior work has shown that rigorous preprocessing, data augmentation, and optimization strategies can reduce overfitting and enhance model performance when analyzing heterogeneous fundus datasets, supporting the methodological framework applied in this study [<xref rid="vop70176-bib-0021" ref-type="bibr">21</xref>]. Conversely, pilot studies based on limited retinal image collections have highlighted that small sample sizes restrict classification accuracy and clinical applicability, underscoring the importance of larger and more diverse datasets for reliable model development [<xref rid="vop70176-bib-0022" ref-type="bibr">22</xref>]. The multicenter canine retinal detachment dataset used here helps address these limitations by encompassing a broad range of image appearances and acquisition conditions.</p><p>Several limitations should be considered when interpreting these findings. Ground truth labeling was based on expert funduscopic evaluation rather than histopathology or multimodal imaging confirmation, which may introduce subjectivity in borderline cases. Although the dataset was multicenter and relatively large, external validation using independent institutions and additional imaging devices is required to fully establish generalizability prior to clinical implementation. Furthermore, analysis was limited to color fundus photographs; retinal abnormalities primarily identifiable through optical coherence tomography, ultrasonography, or multimodal imaging were beyond the scope of this work. Finally, real‐world diagnostic performance may be influenced by factors such as image quality, pupil dilation, media opacity, and camera characteristics, highlighting the need for prospective evaluation under routine clinical conditions.</p></sec><sec sec-type="conclusions" id="vop70176-sec-0019"><label>5</label><title>Conclusion</title><p>In conclusion, this study demonstrates that deep learning–based analysis of canine fundus images can support the identification of retinal detachment in a clinical imaging context. Among the evaluated architectures, ResNet50V2 showed the most consistent and balanced classification performance, while EfficientNetB0 and VGG16 demonstrated high sensitivity for retinal detachment detection with differing precision profiles. Although external validation and prospective clinical studies are required to confirm generalizability, these findings suggest that AI‐assisted fundus image analysis may serve as a complementary tool to support clinical assessment and triage in veterinary ophthalmology.</p></sec><sec id="vop70176-sec-0020"><title>Author Contributions</title><p>
+<bold>Sıtkıcan Okur:</bold> conceptualization; methodology; software; formal analysis; data curation; validation; visualization; investigation; writing – original draft; writing – review and editing; supervision; project administration. <bold>Büşra Baykal:</bold> data curation; investigation; validation; visualization; writing – review and editing. <bold>Yasemin Akçora:</bold> investigation; data curation. <bold>Esra Modoğlu:</bold> investigation; curation. <bold>Büşra Kibar:</bold> investigation; validation; resources. <bold>Murat İlgün:</bold> investigation; validation; resources. <bold>Emre Eren:</bold> formal analysis; validation; writing – review and editing. <bold>Latif Emrah Yanmaz:</bold> supervision; resources; Wwriting – review and editing.</p></sec><sec id="vop70176-sec-0022"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="vop70176-sec-0023"><title>Disclosure</title><p>Artificial intelligence‐based methods were used exclusively for image analysis and model development in this study. No generative AI tools were used to produce scientific content or results. The authors are fully responsible for the integrity and accuracy of the manuscript.</p></sec><sec id="vop70176-sec-0024"><title>Ethics Statement</title><p>This retrospective study was conducted using archived clinical images. No additional animal handling or experimental procedures were performed. According to institutional and national guidelines, formal ethical committee approval was not required for retrospective analysis of anonymized clinical data.</p></sec><sec sec-type="COI-statement" id="vop70176-sec-0025"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vop70176-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1:</bold> Representative image‐quality examples used for inclusion/exclusion.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VOP-29-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vop70176-sec-0021"><title>Acknowledgments</title><p>The authors thank the contributing clinicians for providing archived retinal images used in this study.</p></ack><sec sec-type="data-availability" id="vop70176-sec-0027"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="vop70176-bibl-0001"><title>References</title><ref id="vop70176-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vop70176-cit-0001">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Lieberman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Keys</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Moore</surname>
+</string-name>, “<article-title>Frequency of Retinal Detachments in Dogs After Prophylactic Transpupillary Retinopexy</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>28</volume> (<year>2024</year>): <fpage>910</fpage>–<lpage>916</lpage>, <pub-id pub-id-type="doi">10.1111/vop.13267</pub-id>.<pub-id pub-id-type="pmid">39175185</pub-id>
+</mixed-citation></ref><ref id="vop70176-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vop70176-cit-0002">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>West</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. H.</given-names>
+<surname>Sila</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Aquino</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Rose</surname>
+</string-name>, “<article-title>Evaluation of Vitreous Degeneration as a Potential Risk Factor for Retinal Detachment After Phacoemulsification in Dogs</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>23</volume> (<year>2020</year>): <fpage>721</fpage>–<lpage>729</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12785</pub-id>.<pub-id pub-id-type="pmid">32472635</pub-id>
+</mixed-citation></ref><ref id="vop70176-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vop70176-cit-0003">
+<string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Foote</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Pederson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Welihozkiy</surname>
+</string-name>, et al., “<article-title>Retinal Detachment and Glaucoma in the Boston Terrier and Shih Tzu Following Phacoemulsification (135 Patients): 2000–2014</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>21</volume> (<year>2017</year>): <fpage>240</fpage>–<lpage>248</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12500</pub-id>.<pub-id pub-id-type="pmid">28776921</pub-id>
+</mixed-citation></ref><ref id="vop70176-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vop70176-cit-0004">
+<string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Pryor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bentley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>McLellan</surname>
+</string-name>, et al., “<article-title>Retinal Detachment Post‐Phacoemulsification in Bichon Frises: A Retrospective Study of 54 Dogs</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>19</volume> (<year>2016</year>): <fpage>373</fpage>–<lpage>378</lpage>, <pub-id pub-id-type="doi">10.1111/vop.12310</pub-id>.<pub-id pub-id-type="pmid">26429670</pub-id>
+<pub-id pub-id-type="pmcid">PMC4818727</pub-id></mixed-citation></ref><ref id="vop70176-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vop70176-cit-0005">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Hennessey</surname>
+</string-name>, “<article-title>Artificial Intelligence in Veterinary Diagnostic Imaging: A Literature Review</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>63</volume> (<year>2022</year>): <fpage>851</fpage>–<lpage>870</lpage>, <pub-id pub-id-type="doi">10.1111/vru.13163</pub-id>.<pub-id pub-id-type="pmid">36468206</pub-id>
+</mixed-citation></ref><ref id="vop70176-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vop70176-cit-0006">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Eren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>İlgün</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Kurt</surname>
+</string-name>, et al., “<article-title>Reading Systemic Disease From the Feline Fundus: A Multicenter Comparison of Multimodal Large Language Models and Veterinary Clinicians</article-title>,” <source>Veterinary Journal</source>
+<volume>106476</volume> (<year>2025</year>): <fpage>106476</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2025.106476</pub-id><pub-id pub-id-type="pmid">41183651</pub-id></mixed-citation></ref><ref id="vop70176-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vop70176-cit-0007">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. K.</given-names>
+<surname>Dhand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Review of Deep Learning Applications in Veterinary Diagnostics and Animal Health</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>12</volume> (<year>2025</year>): <elocation-id>1511522</elocation-id>, <pub-id pub-id-type="doi">10.3389/fvets.2025.1511522</pub-id>.<pub-id pub-id-type="pmid">40144529</pub-id>
+<pub-id pub-id-type="pmcid">PMC11938132</pub-id></mixed-citation></ref><ref id="vop70176-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vop70176-cit-0008">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Akbarein</surname>
+</string-name>, “<article-title>Applications and Considerations of Artificial Intelligence in Veterinary Diagnostics and Clinical Decision Making</article-title>,” <source>Veterinary Medicine and Science</source>
+<volume>11</volume> (<year>2025</year>): <elocation-id>e70315</elocation-id>, <pub-id pub-id-type="doi">10.1002/vms3.70315</pub-id>.<pub-id pub-id-type="pmid">40173266</pub-id>
+<pub-id pub-id-type="pmcid">PMC11964155</pub-id></mixed-citation></ref><ref id="vop70176-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vop70176-cit-0009">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Okur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Modoğlu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Baykal</surname>
+</string-name>, et al., “<article-title>Comparison of Diagnostic Performance Between Large Language Models and Veterinary Evaluators in Feline Ocular Diseases</article-title>,” <source>Veterinary Ophthalmology</source>
+<volume>29</volume> (<year>2025</year>): <elocation-id>e70052</elocation-id>, <pub-id pub-id-type="doi">10.1111/vop.70052</pub-id>.<pub-id pub-id-type="pmid">40714846</pub-id>
+</mixed-citation></ref><ref id="vop70176-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vop70176-cit-0010">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhao</surname>
+</string-name>, et al., “<article-title>Development and Validation of a Deep Learning System to Screen Vision‐Threatening Conditions in High Myopia Using OCT</article-title>,” <source>British Journal of Ophthalmology</source>
+<volume>106</volume> (<year>2022</year>): <fpage>633</fpage>–<lpage>639</lpage>, <pub-id pub-id-type="doi">10.1136/bjophthalmol-2020-317825</pub-id>.<pub-id pub-id-type="pmid">33355150</pub-id>
+<pub-id pub-id-type="pmcid">PMC9046742</pub-id></mixed-citation></ref><ref id="vop70176-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vop70176-cit-0011">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Beuse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. V.</given-names>
+<surname>Lopes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Spitzer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Druchkiv</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Grohmann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Skevas</surname>
+</string-name>, “<article-title>Deep Learning Detection of Retinal Detachment: OCT Staging and Macular Detachment Duration Estimation</article-title>,” <source>PLoS One</source>
+<volume>20</volume> (<year>2025</year>): <elocation-id>e0329951</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0329951</pub-id>.<pub-id pub-id-type="pmid">40892865</pub-id>
+<pub-id pub-id-type="pmcid">PMC12404480</pub-id></mixed-citation></ref><ref id="vop70176-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vop70176-cit-0012">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Nie</surname>
+</string-name>, et al., “<article-title>Deep Learning for Detecting Retinal Detachment and Discerning Macular Status Using Ultra‐Widefield Fundus Images</article-title>,” <source>Communications Biology</source>
+<volume>3</volume> (<year>2020</year>): <fpage>15</fpage>, <pub-id pub-id-type="doi">10.1038/s42003-019-0730-x</pub-id>.<pub-id pub-id-type="pmid">31925315</pub-id>
+<pub-id pub-id-type="pmcid">PMC6949241</pub-id></mixed-citation></ref><ref id="vop70176-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vop70176-cit-0013">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Muchuchuti</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Viriri</surname>
+</string-name>, “<article-title>Retinal Disease Detection Using Deep Learning: A Comprehensive Review</article-title>,” <source>J. Imaging</source>
+<volume>9</volume> (<year>2023</year>): <elocation-id>e84</elocation-id>, <pub-id pub-id-type="doi">10.3390/jimaging9040084</pub-id>.<pub-id pub-id-type="pmcid">PMC10145952</pub-id><pub-id pub-id-type="pmid">37103235</pub-id></mixed-citation></ref><ref id="vop70176-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vop70176-cit-0014">
+<string-name name-style="western">
+<given-names>L. K.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Pooja</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Garg</surname>
+</string-name>, “<article-title>Khanna, Performance Evaluation of Various Deep Learning‐Based Models for Effective Glaucoma Evaluation Using Optical Coherence Tomography Images</article-title>,” <source>Multimedia Tools and Applications</source>
+<volume>81</volume> (<year>2022</year>): <fpage>27737</fpage>–<lpage>27781</lpage>.<pub-id pub-id-type="pmid">35368855</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11042-022-12826-y</pub-id><pub-id pub-id-type="pmcid">PMC8962290</pub-id></mixed-citation></ref><ref id="vop70176-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vop70176-cit-0015">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Santoso</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Manurung</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. R.</given-names>
+<surname>Subhiyakto</surname>
+</string-name>, “<article-title>Comparison of ResNet‐50, EfficientNet‐B1, and VGG‐16 Algorithms for Cataract Eye Image Classification</article-title>,” <source>J. Appl. Inf. Comput</source>
+<volume>9</volume> (<year>2025</year>): <fpage>284</fpage>–<lpage>294</lpage>.</mixed-citation></ref><ref id="vop70176-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vop70176-cit-0016">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ziyaden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Tukeshev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jaxylykova</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Abdullina</surname>
+</string-name>, “<article-title>Comparative Analysis of Deep Learning Methods of Detection of Diabetic Retinopathy</article-title>,” <source>Cogent Engineering</source>
+<volume>7</volume> (<year>2020</year>): <elocation-id>1805144</elocation-id>.</mixed-citation></ref><ref id="vop70176-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vop70176-cit-0017">
+<string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Le</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Le Truong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Pongsachareonnont</surname>
+</string-name>, et al., “<article-title>Deep Learning Approach for Age‐Related Macular Degeneration Detection Using Retinal Images: Efficacy Evaluation of Different Deep Learning Models</article-title>,” <source>Egyptian Informatics Journal</source>
+<volume>24</volume> (<year>2023</year>): <elocation-id>100402</elocation-id>.</mixed-citation></ref><ref id="vop70176-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vop70176-cit-0018">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yadav</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Das</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Murugan</surname>
+</string-name>, et al., “<article-title>Performance Analysis of Deep Neural Networks Through Transfer Learning in Retinal Detachment Diagnosis Using Fundus Images</article-title>,” <source>Sādhanā</source>
+<volume>47</volume> (<year>2022</year>): <fpage>49</fpage>.</mixed-citation></ref><ref id="vop70176-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vop70176-cit-0019">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Buric</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Grozdanic</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ivasic‐Kos</surname>
+</string-name>, “<article-title>Diagnosis of Ophthalmologic Diseases in Canines Based on Images Using Neural Networks for Image Segmentation</article-title>,” <source>Heliyon</source>
+<volume>10</volume> (<year>2024</year>): <fpage>19</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.heliyon.2024.e38287</pub-id><pub-id pub-id-type="pmcid">PMC11467576</pub-id><pub-id pub-id-type="pmid">39397908</pub-id></mixed-citation></ref><ref id="vop70176-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vop70176-cit-0020">
+<string-name name-style="western">
+<given-names>E. Y. C.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yeung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>A Multimodal Imaging‐Based Deep Learning Model for Detecting Treatment‐Requiring Retinal Vascular Diseases: Model Development and Validation Study</article-title>,” <source>JMIR Medical Informatics</source>
+<volume>9</volume> (<year>2021</year>): <elocation-id>e28868</elocation-id>.<pub-id pub-id-type="pmid">34057419</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2196/28868</pub-id><pub-id pub-id-type="pmcid">PMC8204240</pub-id></mixed-citation></ref><ref id="vop70176-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vop70176-cit-0021">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Glaret Subin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Muthukannan</surname>
+</string-name>, “<article-title>Optimized Convolution Neural Network‐Based Multiple Eye Disease Detection</article-title>,” <source>Computers in Biology and Medicine</source>
+<volume>146</volume> (<year>2022</year>): <elocation-id>105648</elocation-id>.<pub-id pub-id-type="pmid">35751184</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.compbiomed.2022.105648</pub-id></mixed-citation></ref><ref id="vop70176-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vop70176-cit-0022">
+<string-name name-style="western">
+<given-names>J. Y.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. K.</given-names>
+<surname>Yoo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Seo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kwak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. T.</given-names>
+<surname>Um</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Rim</surname>
+</string-name>, “<article-title>Multi‐Categorical Deep Learning Neural Network to Classify Retinal Images: A Pilot Study Employing Small Database</article-title>,” <source>PLoS One</source>
+<volume>12</volume> (<year>2017</year>): <elocation-id>e0187336</elocation-id>.<pub-id pub-id-type="pmid">29095872</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0187336</pub-id><pub-id pub-id-type="pmcid">PMC5667846</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

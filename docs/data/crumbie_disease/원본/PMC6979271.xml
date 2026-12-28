@@ -1,0 +1,576 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J. Vet. Intern. Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6979271</article-id><article-id pub-id-type="pmcid-ver">PMC6979271.1</article-id><article-id pub-id-type="pmcaid">6979271</article-id><article-id pub-id-type="pmcaiid">6979271</article-id><article-id pub-id-type="pmid">31725202</article-id><article-id pub-id-type="doi">10.1111/jvim.15657</article-id><article-id pub-id-type="publisher-id">JVIM15657</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SMALL ANIMAL</subject><subj-group subj-group-type="heading"><subject>Standard Articles</subject><subj-group subj-group-type="heading"><subject>Endocrinology</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>Accuracy of a flash glucose monitoring system in dogs with diabetic ketoacidosis</article-title><alt-title alt-title-type="left-running-head">Malerba et al.</alt-title></title-group><contrib-group><contrib id="jvim15657-cr-0001" contrib-type="author"><name name-style="western"><surname>Malerba</surname><given-names initials="E">Eleonora</given-names></name><xref ref-type="aff" rid="jvim15657-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15657-cr-0002" contrib-type="author"><name name-style="western"><surname>Cattani</surname><given-names initials="C">Chiara</given-names></name><xref ref-type="aff" rid="jvim15657-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15657-cr-0003" contrib-type="author"><name name-style="western"><surname>Del Baldo</surname><given-names initials="F">Francesca</given-names></name><xref ref-type="aff" rid="jvim15657-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15657-cr-0004" contrib-type="author"><name name-style="western"><surname>Carotenuto</surname><given-names initials="G">Gaia</given-names></name><xref ref-type="aff" rid="jvim15657-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15657-cr-0005" contrib-type="author"><name name-style="western"><surname>Corradini</surname><given-names initials="S">Sara</given-names></name><xref ref-type="aff" rid="jvim15657-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15657-cr-0006" contrib-type="author"><name name-style="western"><surname>Golinelli</surname><given-names initials="S">Stefania</given-names></name><xref ref-type="aff" rid="jvim15657-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15657-cr-0007" contrib-type="author"><name name-style="western"><surname>Drudi</surname><given-names initials="I">Ignazio</given-names></name><xref ref-type="aff" rid="jvim15657-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="jvim15657-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Fracassi</surname><given-names initials="F">Federico</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3121-2199</contrib-id><xref ref-type="aff" rid="jvim15657-aff-0001">
+<sup>1</sup>
+</xref><address><email>federico.fracassi@unibo.it</email></address></contrib></contrib-group><aff id="jvim15657-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Department of Veterinary Medical Sciences</named-content>
+<institution>University of Bologna, Ozzano dell'Emilia</institution>
+<city>Bologna</city>
+<country country="IT">Italy</country>
+</aff><aff id="jvim15657-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Department of Statistical Sciences</named-content>
+<institution>University of Bologna</institution>
+<city>Bologna</city>
+<country country="IT">Italy</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Federico Fracassi, Department of Veterinary Medical Sciences, Faculty of Veterinary Medicine, University of Bologna, via Tolara di Sopra 50, 40064 Ozzano dell'Emilia, Bologna, Italy.<break/>
+Email: <email>federico.fracassi@unibo.it</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>14</day><month>11</month><year>2019</year></pub-date><pub-date pub-type="ppub"><season>Jan-Feb</season><year>2020</year></pub-date><volume>34</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">350784</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v34.1</issue-id><fpage>83</fpage><lpage>91</lpage><history><date date-type="received"><day>24</day><month>10</month><year>2018</year></date><date date-type="accepted"><day>23</day><month>10</month><year>2019</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>01</month><year>2020</year></date></event><event event-type="pmc-live"><date><day>28</day><month>01</month><year>2020</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-12 23:25:13.047"><day>12</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2019 The Authors. <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals, Inc. on behalf of the American College of Veterinary Internal Medicine.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-34-83.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-34-83.pdf"/><abstract><title>Abstract</title><sec id="jvim15657-sec-0001"><title>Background</title><p>A factory‐calibrated flash glucose monitoring system (FGMS; FreeStyle Libre) recently was evaluated in dogs with uncomplicated diabetes mellitus. It is not known if this system is reliable during diabetic ketoacidosis (DKA).</p></sec><sec id="jvim15657-sec-0002"><title>Objectives</title><p>To assess the performance of the FGMS in dogs with DKA and to determine the effect of severity of ketosis and acidosis, lactate concentration, body condition score (BCS), and time wearing the sensor on the accuracy of the device.</p></sec><sec id="jvim15657-sec-0003"><title>Animals</title><p>Fourteen client‐owned dogs with DKA.</p></sec><sec id="jvim15657-sec-0004"><title>Methods</title><p>The interstitial glucose (IG) measurements were compared with blood glucose (BG) measurements obtained using a validated portable glucometer. The influence of changes in metabolic variables (β‐hydroxybutyrate, pH, bicarbonate, and lactate) and the effect of BCS and time wearing on sensor performance were evaluated. Accuracy was determined by fulfillment of ISO15197:2013 criteria.</p></sec><sec id="jvim15657-sec-0005"><title>Results</title><p>Metabolic variables, BCS, and time wearing were not associated with the accuracy of the sensor. Good agreement between IG measurements and BG was obtained both before and after DKA resolution (<italic toggle="yes">r</italic> = .88 and <italic toggle="yes">r</italic> = .93, respectively). Analytical accuracy was not achieved, whereas clinical accuracy was demonstrated with 100% and 99.6% of results in zones A + B of the Parkes consensus error grid analysis before and after DKA resolution, respectively.</p></sec><sec id="jvim15657-sec-0006"><title>Conclusions and Clinical Importance</title><p>Changes in metabolic variables, BCS, and time wearing do not seem to affect agreement between IG and BG. Despite not fulfilling the ISO requirements, the FGMS provides clinically accurate estimates of BG in dogs with DKA.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim15657-kwd-0001">canine</kwd><kwd id="jvim15657-kwd-0002">freestyle libre</kwd><kwd id="jvim15657-kwd-0003">interstitial glucose</kwd><kwd id="jvim15657-kwd-0004">noninvasive glucose measurement</kwd></kwd-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="9"/><word-count count="7046"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January/February 2020</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.7.5 mode:remove_FC converted:24.01.2020</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim15657-cit-9001">
+<string-name name-style="western">
+<surname>Malerba</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cattani</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Baldo</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Accuracy of a flash glucose monitoring system in dogs with diabetic ketoacidosis</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2020</year>;<volume>34</volume>:<fpage>83</fpage>–<lpage>91</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.15657</pub-id>
+<pub-id pub-id-type="pmcid">PMC6979271</pub-id><pub-id pub-id-type="pmid">31725202</pub-id></mixed-citation>
+</p></notes></front><body id="jvim15657-body-0001"><def-list list-content="abbreviations" id="jvim15657-lp-0001"><title>Abbreviations</title><def-item><term id="jvim15657-li-0001">BCS</term><def id="jvim15657-li-0002"><p>body condition score</p></def></def-item><def-item><term id="jvim15657-li-0003">BG</term><def id="jvim15657-li-0004"><p>blood glucose</p></def></def-item><def-item><term id="jvim15657-li-0005">BHB</term><def id="jvim15657-li-0006"><p>beta‐hydroxybutyrate</p></def></def-item><def-item><term id="jvim15657-li-0007">CGMS</term><def id="jvim15657-li-0008"><p>continuous glucose monitoring system</p></def></def-item><def-item><term id="jvim15657-li-0009">DKA</term><def id="jvim15657-li-0010"><p>diabetic ketoacidosis</p></def></def-item><def-item><term id="jvim15657-li-0011">EGA</term><def id="jvim15657-li-0012"><p>error grid analysis</p></def></def-item><def-item><term id="jvim15657-li-0013">FGMS</term><def id="jvim15657-li-0014"><p>flash glucose monitoring system</p></def></def-item><def-item><term id="jvim15657-li-0015">IG</term><def id="jvim15657-li-0016"><p>interstitial glucose</p></def></def-item><def-item><term id="jvim15657-li-0017">MAD</term><def id="jvim15657-li-0018"><p>mean absolute difference</p></def></def-item><def-item><term id="jvim15657-li-0019">MARD</term><def id="jvim15657-li-0020"><p>mean absolute relative difference</p></def></def-item><def-item><term id="jvim15657-li-0021">mARD</term><def id="jvim15657-li-0022"><p>median absolute relative difference</p></def></def-item><def-item><term id="jvim15657-li-0023">MRD</term><def id="jvim15657-li-0024"><p>mean relative difference</p></def></def-item><def-item><term id="jvim15657-li-0025">PBGM</term><def id="jvim15657-li-0026"><p>portable blood glucose meter</p></def></def-item></def-list><sec id="jvim15657-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Diabetic ketoacidosis (DKA) is the most common life‐threatening complication of diabetes mellitus, involving extreme alterations of metabolic variables. The syndrome is characterized by a biochemical triad of hyperglycemia, ketosis, and acidosis.<xref rid="jvim15657-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15657-bib-0002" ref-type="ref">2</xref>, <xref rid="jvim15657-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15657-bib-0004" ref-type="ref">4</xref>, <xref rid="jvim15657-bib-0005" ref-type="ref">5</xref> Treatment of DKA involves IV fluid resuscitation, correction of acid–base and electrolyte derangements, insulin administration, as well as identification and treatment of any concurrent illness.<xref rid="jvim15657-bib-0005" ref-type="ref">5</xref> Insulin treatment aims to support cellular glucose uptake, decrease hepatic glucose production, interrupt the process of ketogenesis, and promote ketone metabolism and clearance.<xref rid="jvim15657-bib-0006" ref-type="ref">6</xref>, <xref rid="jvim15657-bib-0007" ref-type="ref">7</xref> Frequent glucose monitoring is necessary during treatment as a result of insulin administration, glucose supplementation, and compromised homeostatic mechanisms that are characteristic of ketoacidotic patients. Currently, hospitalized ketoacidotic patients usually are monitored by measuring blood glucose (BG) concentration using a portable blood glucose meter (PBGM). The main limitation of this device is the need for frequent phlebotomies that can lead to iatrogenic anemia (an important cause for increased transfusion requirement and longer duration of hospitalization, especially in small breed dogs and cats),<xref rid="jvim15657-bib-0008" ref-type="ref">8</xref>, <xref rid="jvim15657-bib-0009" ref-type="ref">9</xref> or alternatively placement of a second or central catheter for blood sampling, increasing the risk of catheter‐related complications, including infection and phlebitis.<xref rid="jvim15657-bib-0010" ref-type="ref">10</xref>, <xref rid="jvim15657-bib-0011" ref-type="ref">11</xref>, <xref rid="jvim15657-bib-0012" ref-type="ref">12</xref> Moreover, such BG monitoring methods allow only intermittent assessment of BG concentration (usually every 1‐2 hours), limiting the amount of information available on which to base treatment decisions. Finally, these methods can increase patient stress, owner expense, and workload of nursing staff and clinicians. For these reasons, research is being directed toward less invasive methods to monitor BG concentrations continuously in patients with DKA.</p><p>In the past 2 decades, there has been growing interest in devices measuring interstitial glucose (IG) concentration, which has been shown to reflect circulating BG concentrations. Several studies have evaluated their accuracy in humans has well as horses, cows, dogs, cats, rats, and rabbits.<xref rid="jvim15657-bib-0013" ref-type="ref">13</xref>, <xref rid="jvim15657-bib-0014" ref-type="ref">14</xref>, <xref rid="jvim15657-bib-0015" ref-type="ref">15</xref>, <xref rid="jvim15657-bib-0016" ref-type="ref">16</xref>, <xref rid="jvim15657-bib-0017" ref-type="ref">17</xref>, <xref rid="jvim15657-bib-0018" ref-type="ref">18</xref>, <xref rid="jvim15657-bib-0019" ref-type="ref">19</xref>, <xref rid="jvim15657-bib-0020" ref-type="ref">20</xref>, <xref rid="jvim15657-bib-0021" ref-type="ref">21</xref>
+</p><p>The first‐generation systems offered only retrospective analysis of glucose concentrations after disconnecting the sensor and uploading the data (continuous glucose monitoring system, CGMS), whereas second‐generation instruments measured and displayed the data immediately, allowing direct intervention (real‐time CGMS).<xref rid="jvim15657-bib-0022" ref-type="ref">22</xref> However, the need for blood collection was not eliminated completely, because these monitoring systems must be calibrated 2 to 3 times per day, requiring BG measurement using capillary or venous blood sampling.<xref rid="jvim15657-bib-0022" ref-type="ref">22</xref>, <xref rid="jvim15657-bib-0023" ref-type="ref">23</xref> A novel factory‐calibrated flash glucose monitoring system (FGMS, FreeStyle Libre, Abbott, UK) has been licensed for use in people (CE mark, August 2014). The system consists of a small, round, disposable, water‐resistant sensor, which continuously measures glucose in the interstitial fluid through a small (5 mm long × 0.4 mm wide) filament inserted SC. The FGMS generates information every minute, and the readings are automatically stored in 15‐minute intervals for up to 14 days. Interstitial glucose concentrations are displayed when the sensor is wirelessly scanned (or “flashed”) with a reader device on demand. The reader device then will display the past 8 hours of glucose information, including current glucose, a trend graph, and a trend arrow that indicates the direction of the patient's current glucose concentration with respect to the previous results. The FGMS recently has been evaluated in diabetic dogs without DKA,<xref rid="jvim15657-bib-0021" ref-type="ref">21</xref> but not in dogs with DKA, which typically have substantial metabolic alterations that could affect the accuracy of the device.</p><p>Our aims were to assess the performance of the FGMS in dogs during DKA and after its resolution, comparing IG measurements with BG concentrations obtained with a PBGM, and to determine the effect of BCS, lactate concentration, severity of ketosis, and acidosis on the accuracy of the device.</p></sec><sec id="jvim15657-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><sec id="jvim15657-sec-0009"><label>2.1</label><title>Dogs</title><p>Client‐owned dogs admitted to the University Veterinary Teaching Hospital of Bologna between April 2015 and July 2017 with naturally occurring DKA were enrolled in the study. The diagnosis of DKA was based on the presence of at least 2 clinical signs consistent with DKA (eg, polyuria, polydipsia, anorexia, severe lethargy, vomiting, dehydration), BG concentration &gt;250 mg/dL, blood β‐hydroxybutyrate (BHB) concentration &gt;3.8 mmol/L,<xref rid="jvim15657-bib-0024" ref-type="ref">24</xref> and venous pH &lt;7.3 or bicarbonate &lt;15 mEq/L. The dogs were treated according to a modified previously published protocol,<xref rid="jvim15657-bib-0006" ref-type="ref">6</xref> using IV continuous rate infusion of regular insulin (Humulin R, Ely Lilly and Co, Indianapolis, Indiana). Diabetic ketoacidosis was considered resolved when BHB was ≤1.0 mmol/L and when venous pH was ≥7.3, bicarbonate was ≥15 mEq/L or both.</p><p>The Scientific Ethics Committee of the University of Bologna approved this study, and owners signed a written informed consent form before enrollment.</p></sec><sec id="jvim15657-sec-0010"><label>2.2</label><title>Data collection</title><p>In dogs admitted during working hours, the FGMS was applied as soon as the diagnosis of DKA was confirmed; in dogs admitted out‐of‐hours, application was postponed until the next morning. The sensor was placed on a clipped and clean area of the dorsal part of the neck, and adherence to the skin was further ensured by additional tape (Pic Solution Soffix Stretch, Pikdare Srl, Como, Italy) and bandage (Vetrap, 3M Italia Srl, Milano, Italy) applied around the neck (Figure <xref rid="jvim15657-fig-0001" ref-type="fig">1</xref>).<xref rid="jvim15657-bib-0021" ref-type="ref">21</xref> The sensor has a 1‐hour period of initialization. The detection limits of the sensor are between 20 and 500 mg/dL; when the IG concentration is ≤20 mg/dL and ≥500 mg/dL, the reader shows “LO” and “HI,” respectively. The IG measurements were compared with BG concentrations obtained within 10 seconds by a PBGM (Optium Xceed, Abbott, UK), validated for use in dogs.<xref rid="jvim15657-bib-0025" ref-type="ref">25</xref> Venous or capillary BG concentrations were measured every 1‐2 hours from admission to the resolution of DKA, and then less frequently, at the clinician's discretion according to the patient's condition, until discharge.</p><fig fig-type="Figure" xml:lang="en" id="jvim15657-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>FreeStyle Libre is composed of the reader (A) and the sensor (B), which is placed on the dorsal part of the neck of the dog (C), secured by an additional tape (D) and a bandage applied around the neck (E). The sensor has to be scanned by the reader, which instantaneously shows the interstitial glucose value (F). The reader shows “HI” and “LO” when the interstitial glucose concentration is ≥500 mg/dL and ≤20 mg/dL, respectively</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-1" position="float" orientation="portrait" xlink:href="JVIM-34-83-g001.jpg"/></fig><p>Body condition score (BCS) was recorded at admission using a previously described 9‐point scoring system (World Small Animal Veterinary Association Global Nutrition Committee, BCS chart). The patient's metabolic status (pH and bicarbonate) and lactate concentration (marker of tissue perfusion) were assessed by blood gas analysis, performed using a blood gas analyzer (ABL 800 Flex, Radiometer Medical ApS, Brønshøj, Denmark), every 8‐12 hours until DKA was resolved and then 24 hours later to confirm that the patient's metabolic balance had been maintained. The degree of ketosis was quantified every 4 hours by measuring blood BHB using the same PBGM (using ketone test strips), previously validated for dogs.<xref rid="jvim15657-bib-0024" ref-type="ref">24</xref>
+</p><p>At the end of wearing period, which coincided with discharge, the sites of sensor application on all dogs were judged subjectively for the presence of erythema or other adverse events by the same clinician (C.C.).</p></sec><sec id="jvim15657-sec-0011"><label>2.3</label><title>Statistical analysis</title><p>The influence of changes in metabolic variables (β‐hydroxybutyrate, pH, bicarbonate, and lactate) and the effect of BCS and time wearing on sensor performance were evaluated to investigate whether specific patient variables influenced the accuracy of the device during the resolution of DKA. For this purpose, a mixed model was used to investigate the significance of covariates on IG measurements. The mixed model was conducted imposing random effects on subjects and fixed effects on BG and covariates. This was performed for all observations (DKA all samples), for observations obtained before DKA resolution as well as observations after DKA resolution. Because the number of BG and IG measurements varied among covariates, separate mixed models were performed for each variable. The basic model was defined as:<disp-formula id="jvim15657-disp-0001"><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-1"><mml:mi>IG</mml:mi><mml:mo>=</mml:mo><mml:mtext>intercept</mml:mtext><mml:mo>+</mml:mo><mml:mi>BG</mml:mi><mml:mo>+</mml:mo><mml:mi mathvariant="italic">XX</mml:mi><mml:mo>+</mml:mo><mml:mtext>random effect</mml:mtext><mml:mspace width="0.25em"/><mml:mi>on</mml:mi><mml:mspace width="0.25em"/><mml:mtext>subject</mml:mtext><mml:mo>+</mml:mo><mml:mtext>error term</mml:mtext><mml:mo>,</mml:mo></mml:math></disp-formula>where <italic toggle="yes">XX</italic> represents one of the covariates in the study (β‐hydroxybutyrate, pH, bicarbonate, lactate, BCS, or time wearing).</p><p>The correlations between IG measured by the FGMS and BG measured by the PBGM for all samples and for samples obtained both before and after DKA resolution were evaluated using repeated measures correlation (<italic toggle="yes">rmcorr</italic>).</p><p>Statistical analysis was performed using commercially available software (R Core Team, 2019. R: A language and environment for statistical computing. R foundation for Statistical Computing, Vienna, Austria).</p></sec><sec id="jvim15657-sec-0012"><label>2.4</label><title>Accuracy of the FGMS</title><p>Analytical and clinical accuracy during DKA and after its resolution was evaluated by comparing the results of the PBGM measurements and those obtained using the FGMS, using the ISO 15197:2013 criteria (BSI Standards Publication, in vitro diagnostic test system—Requirements for BG monitoring system for self‐testing in managing diabetes mellitus; EN ISO 15197:2013).</p><p>Analytical accuracy was determined by calculating the mean absolute relative difference (MARD), median absolute relative difference (mARD), mean relative difference (MRD), and mean absolute difference (MAD). All these are measures of the average difference between sensor and reference results. Mean absolute relative difference and mARD measure the size but not the direction (higher or lower) of the differences compared with the reference (absolute) as a percentage of the reference value (relative). Mean absolute difference is similar, but just reports the size of the difference (it is not reported as a percentage), and is commonly used to assess accuracy at low BG concentrations (&lt; 100 mg/dL). Mean relative difference measures the size and direction of the difference compared with the reference as a percentage of the reference value.<xref rid="jvim15657-bib-0026" ref-type="ref">26</xref> Mean absolute relative difference traditionally has been used to assess the accuracy of CGMSs, representing it as a single numeric value.<xref rid="jvim15657-bib-0027" ref-type="ref">27</xref> Mean absolute relative difference or mARD should be &lt;14%; a value &gt;18% is considered to represent poor accuracy.<xref rid="jvim15657-bib-0028" ref-type="ref">28</xref>
+</p><p>Second, analytical accuracy was estimated based on ISO 15197:2013 criteria, which state that at least 95% of results must be within ±15 mg/dL of the BG concentration for BG concentration &lt;100 mg/dL and within ±15% of the BG concentration for BG concentration ≥100 mg/dL.</p><p>Clinical accuracy was evaluated using Parkes consensus error grid analysis (EGA) for type 1 DM, which categorizes errors in BG measurement in terms of clinical risk.<xref rid="jvim15657-bib-0029" ref-type="ref">29</xref> In this analysis, a scatter plot is generated of the estimated BG concentrations (in our case, IG measurements obtained by the FGMS, y‐axis) versus measured BG concentrations (glycemia obtained by the PBGM, x‐axis). This plot is divided into 5 zones (A‐E), based on the assumption that the clinical goal is to maintain BG concentration between 70 and 180 mg/dL. The 5 zones are defined as follows: (A) no effect on clinical action; (B) altered clinical action unlikely to affect outcome; (C) altered clinical action likely to affect clinical outcome; (D) altered clinical action could have substantial medical risk; and (E) altered clinical action could have dangerous consequences. Based on the ISO 15197:2013 criteria, 99% of the measured glucose results should fall within zones A and B of Parkes EGA.</p></sec></sec><sec id="jvim15657-sec-0013"><label>3</label><title>RESULTS</title><p>Fourteen dogs were included in the study; of those, 2 had BCS 3, 5 had BCS 4, 3 had BCS 5, 2 had BCS 7, 1 had BCS 8, and 1 had BCS 9. The application of the FGMS was carried out (median [min‐max]) 3 (1‐13) hours after admission. The application appeared to be painless, easy to perform, and was well tolerated by all dogs. In all subjects, the sensor started reading the IG concentrations after 60 minutes of application, as reported by the manufacturer. Data were collected from each patient for a minimum of 3 days and up to 14 days (median, 5.5 days). No relevant adverse events were recorded during the use of the FGMS; only in 1 dog was mild erythema noted at the site of application of the sensor at the end of the wearing period, which spontaneously resolved within the next 24 hours.</p><p>A total of 485 paired glucose measurements were available for analysis, of which 229 were obtained during DKA and 256 after its resolution. Before DKA resolution, the median BG concentration measured by the PBGM and the median IG concentration obtained by the FGMS were 240 mg/dL (range, 76‐499 mg/dL) and 236 mg/dL (range, 54‐500 mg/dL), respectively; after DKA resolution, the median BG concentration measured by the PBGM and the median IG concentration obtained by the FGMS were 274.5 mg/dL (range, 57‐498 mg/dL) and 261.5 mg/dL (range, 47‐492 mg/dL), respectively.</p><p>From admission until 24 hours after DKA resolution, 53 pH and bicarbonate concentrations and 52 lactate concentrations were collected. Beta‐hydroxybutyrate was measured up to discharge, resulting in 135 results. The median pH and bicarbonate concentrations were 7.27 (range, 7.03‐7.40) and 14.9 mmol/L (range, 7.8‐23.3 mmol/L), respectively; the median lactate concentration was 1.2 mmol/L (range, 0.5‐2.8 mmol/L). The median BHB concentration throughout hospitalization was 1.7 mmol/L (range, 0.1‐7.5 mmol/L). The results of mixed models for each covariate showed that none of the covariates influenced the relationship between IG and BG (Table <xref rid="jvim15657-tbl-0001" ref-type="table">1</xref>). At this point, we adopted a mixed model approach but imposing random effect on patients. Good correlations between IG and BG measurements were obtained using <italic toggle="yes">rmcorr</italic> for all samples (<italic toggle="yes">r</italic> = .91) as well as before (<italic toggle="yes">r</italic> = .88) and after DKA resolution (<italic toggle="yes">r</italic> = .93; Table <xref rid="jvim15657-tbl-0002" ref-type="table">2</xref>).</p><table-wrap id="jvim15657-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>Number of observations (n) and significance of <italic toggle="yes">t</italic>‐test estimated by mixed models for each covariate in the whole set of observations (<italic toggle="yes">DKA all samples</italic>) and in observations obtained <italic toggle="yes">before DKA resolution</italic> and <italic toggle="yes">after DKA resolution</italic>
+</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1"/><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">DKA all samples</th><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Before DKA resolution</th><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">After DKA resolution</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Covariate</th><th align="left" valign="bottom" rowspan="1" colspan="1">n</th><th align="left" valign="bottom" rowspan="1" colspan="1">Significance</th><th align="left" valign="bottom" rowspan="1" colspan="1">n</th><th align="left" valign="bottom" rowspan="1" colspan="1">Significance</th><th align="left" valign="bottom" rowspan="1" colspan="1">n</th><th align="left" valign="bottom" rowspan="1" colspan="1">Significance</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">β‐hydroxybutyrate</td><td align="left" valign="top" rowspan="1" colspan="1">135</td><td align="left" valign="top" rowspan="1" colspan="1">.804</td><td align="left" valign="top" rowspan="1" colspan="1">66</td><td align="left" valign="top" rowspan="1" colspan="1">.400</td><td align="left" valign="top" rowspan="1" colspan="1">69</td><td align="left" valign="top" rowspan="1" colspan="1">.661</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">pH</td><td align="left" valign="top" rowspan="1" colspan="1">53</td><td align="left" valign="top" rowspan="1" colspan="1">.407</td><td align="left" valign="top" rowspan="1" colspan="1">35</td><td align="left" valign="top" rowspan="1" colspan="1">.637</td><td align="left" valign="top" rowspan="1" colspan="1">18</td><td align="left" valign="top" rowspan="1" colspan="1">.569</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bicarbonate</td><td align="left" valign="top" rowspan="1" colspan="1">53</td><td align="left" valign="top" rowspan="1" colspan="1">.156</td><td align="left" valign="top" rowspan="1" colspan="1">35</td><td align="left" valign="top" rowspan="1" colspan="1">.904</td><td align="left" valign="top" rowspan="1" colspan="1">18</td><td align="left" valign="top" rowspan="1" colspan="1">.603</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lactate</td><td align="left" valign="top" rowspan="1" colspan="1">52</td><td align="left" valign="top" rowspan="1" colspan="1">.172</td><td align="left" valign="top" rowspan="1" colspan="1">34</td><td align="left" valign="top" rowspan="1" colspan="1">.930</td><td align="left" valign="top" rowspan="1" colspan="1">18</td><td align="left" valign="top" rowspan="1" colspan="1">.064</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BCS 3</td><td align="left" valign="top" rowspan="1" colspan="1">58</td><td align="left" valign="top" rowspan="1" colspan="1">.561</td><td align="left" valign="top" rowspan="1" colspan="1">26</td><td align="left" valign="top" rowspan="1" colspan="1">.611</td><td align="left" valign="top" rowspan="1" colspan="1">32</td><td align="left" valign="top" rowspan="1" colspan="1">.411</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BCS 4</td><td align="left" valign="top" rowspan="1" colspan="1">184</td><td align="left" valign="top" rowspan="1" colspan="1">.648</td><td align="left" valign="top" rowspan="1" colspan="1">76</td><td align="left" valign="top" rowspan="1" colspan="1">.738</td><td align="left" valign="top" rowspan="1" colspan="1">108</td><td align="left" valign="top" rowspan="1" colspan="1">.708</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BCS 5</td><td align="left" valign="top" rowspan="1" colspan="1">59</td><td align="left" valign="top" rowspan="1" colspan="1">.806</td><td align="left" valign="top" rowspan="1" colspan="1">44</td><td align="left" valign="top" rowspan="1" colspan="1">.956</td><td align="left" valign="top" rowspan="1" colspan="1">15</td><td align="left" valign="top" rowspan="1" colspan="1">.866</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BCS 7</td><td align="left" valign="top" rowspan="1" colspan="1">85</td><td align="left" valign="top" rowspan="1" colspan="1">.436</td><td align="left" valign="top" rowspan="1" colspan="1">41</td><td align="left" valign="top" rowspan="1" colspan="1">.486</td><td align="left" valign="top" rowspan="1" colspan="1">44</td><td align="left" valign="top" rowspan="1" colspan="1">.576</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BCS 8</td><td align="left" valign="top" rowspan="1" colspan="1">71</td><td align="left" valign="top" rowspan="1" colspan="1">.199</td><td align="left" valign="top" rowspan="1" colspan="1">26</td><td align="left" valign="top" rowspan="1" colspan="1">.329</td><td align="left" valign="top" rowspan="1" colspan="1">45</td><td align="left" valign="top" rowspan="1" colspan="1">.319</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BCS 9</td><td align="left" valign="top" rowspan="1" colspan="1">28</td><td align="left" valign="top" rowspan="1" colspan="1">.756</td><td align="left" valign="top" rowspan="1" colspan="1">16</td><td align="left" valign="top" rowspan="1" colspan="1">.886</td><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="left" valign="top" rowspan="1" colspan="1">.876</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Time</td><td align="left" valign="top" rowspan="1" colspan="1">485</td><td align="left" valign="top" rowspan="1" colspan="1">.349</td><td align="left" valign="top" rowspan="1" colspan="1">229</td><td align="left" valign="top" rowspan="1" colspan="1">.160</td><td align="left" valign="top" rowspan="1" colspan="1">256</td><td align="left" valign="top" rowspan="1" colspan="1">.905</td></tr></tbody></table><table-wrap-foot id="jvim15657-ntgp-0001"><fn id="jvim15657-note-0001"><p>Abbreviations: BCS, body condition score; DKA, diabetic ketoacidosis.</p></fn></table-wrap-foot></table-wrap><table-wrap id="jvim15657-tbl-0002" xml:lang="en" orientation="portrait" position="float"><label>Table 2</label><caption><p>Measurement model: IG = intercept + BG + random effect on subject + error term</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">n</th><th align="left" valign="bottom" rowspan="1" colspan="1">Estimate</th><th align="left" valign="bottom" rowspan="1" colspan="1">Standard Error</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="left" valign="bottom" rowspan="1" colspan="1">Significance</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">r</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">DKA all samples</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Intercept</td><td align="left" valign="top" rowspan="1" colspan="1">485</td><td align="left" valign="top" rowspan="1" colspan="1">25.493</td><td align="left" valign="top" rowspan="1" colspan="1">13.955</td><td align="left" valign="top" rowspan="1" colspan="1">1.830</td><td align="left" valign="top" rowspan="1" colspan="1">.068</td><td align="left" valign="top" rowspan="1" colspan="1">.92</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">BG</td><td align="left" valign="top" rowspan="1" colspan="1">485</td><td align="left" valign="top" rowspan="1" colspan="1">0.931</td><td align="left" valign="top" rowspan="1" colspan="1">0.019</td><td align="left" valign="top" rowspan="1" colspan="1">48.290</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Before DKA resolution</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Intercept</td><td align="left" valign="top" rowspan="1" colspan="1">229</td><td align="left" valign="top" rowspan="1" colspan="1">45.696</td><td align="left" valign="top" rowspan="1" colspan="1">14.331</td><td align="left" valign="top" rowspan="1" colspan="1">3.189</td><td align="left" valign="top" rowspan="1" colspan="1">.002</td><td align="left" valign="top" rowspan="1" colspan="1">.88</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">BG</td><td align="left" valign="top" rowspan="1" colspan="1">229</td><td align="left" valign="top" rowspan="1" colspan="1">0.849</td><td align="left" valign="top" rowspan="1" colspan="1">0.032</td><td align="left" valign="top" rowspan="1" colspan="1">26.898</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">After DKA resolution</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Intercept</td><td align="left" valign="top" rowspan="1" colspan="1">256</td><td align="left" valign="top" rowspan="1" colspan="1">13.965</td><td align="left" valign="top" rowspan="1" colspan="1">14.032</td><td align="left" valign="top" rowspan="1" colspan="1">1.000</td><td align="left" valign="top" rowspan="1" colspan="1">.318</td><td align="left" valign="top" rowspan="1" colspan="1">.93</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">BG</td><td align="left" valign="top" rowspan="1" colspan="1">256</td><td align="left" valign="top" rowspan="1" colspan="1">0.976</td><td align="left" valign="top" rowspan="1" colspan="1">0.025</td><td align="left" valign="top" rowspan="1" colspan="1">38.360</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot id="jvim15657-ntgp-0002"><fn id="jvim15657-note-0002"><p>
+<italic toggle="yes">Note</italic>: The <italic toggle="yes">r</italic> values, estimated using <italic toggle="yes">rmcorr</italic>, indicate the correlations between IG and BG measurements in the whole set of observations (<italic toggle="yes">DKA all samples</italic>) and in observations obtained <italic toggle="yes">before DKA resolution</italic> and <italic toggle="yes">after DKA resolution</italic>.</p></fn><fn id="jvim15657-note-0003"><p>Abbreviations: BG, blood glucose; DKA, diabetic ketoacidosis; IG, interstitial glucose.</p></fn></table-wrap-foot></table-wrap><p>Before DKA resolution, in the low glucose range (BG &lt; 100 mg/dL, <italic toggle="yes">n</italic> = 5) MAD was 34.0 mg/dL; in the higher glucose range (BG ≥100 mg/dL, <italic toggle="yes">n</italic> = 224) MARD was 19.7%, mARD was 18.2%, and MRD was −3.5%. After DKA resolution, in the low glucose range (<italic toggle="yes">n</italic> = 21) MAD was 22.7 mg/dL; in the higher glucose range (<italic toggle="yes">n</italic> = 235) MARD was 17.2%, mARD was 13.7%, and MRD was −6.0%. Before DKA resolution, the percentages of values within ±15 mg/dL of the BG concentration for BG concentrations &lt;100 mg/dL and within ±15% of the BG concentration for BG concentrations ≥100 mg/dL were 0% (0/5) and 43.8% (98/224), respectively. After DKA resolution, the percentages of results within ±15 mg/dL of the BG concentration for BG concentrations &lt;100 mg/dL and within ±15% of the BG concentration for BG concentrations ≥100 mg/dL were 42.9% (9/21) and 53.6% (126/235), respectively (Table <xref rid="jvim15657-tbl-0003" ref-type="table">3</xref>). Evaluation of data using the Parkes consensus EGA showed that 100% of the FGMS results fell in zones A and B, deemed clinically acceptable, before DKA resolution; only 1 of the FGMS measurements obtained after DKA resolution fell in zone C (0.4%), and all of the remaining results fell in zones A and B (99.6%; Figure <xref rid="jvim15657-fig-0002" ref-type="fig">2</xref>).</p><table-wrap id="jvim15657-tbl-0003" xml:lang="en" orientation="portrait" position="float"><label>Table 3</label><caption><p>Results of Freestyle's analytical accuracy in the low (BG &lt; 100 mg/dL) and high glucose range (BG ≥ 100 mg/dL) before and after DKA resolution</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">Before DKA resolution</th><th align="left" valign="bottom" rowspan="1" colspan="1">After DKA resolution</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Low glucose range (BG &lt;100 mg/dL)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">n</td><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">21</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">MAD (mg/dL)</td><td align="left" valign="top" rowspan="1" colspan="1">34.0</td><td align="left" valign="top" rowspan="1" colspan="1">22.7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Percent of values within ±15 mg/dL of the BG value</td><td align="left" valign="top" rowspan="1" colspan="1">0% (0/5)</td><td align="left" valign="top" rowspan="1" colspan="1">42.9% (9/21)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">High glucose range (BG ≥100 mg/dL)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">n</td><td align="left" valign="top" rowspan="1" colspan="1">224</td><td align="left" valign="top" rowspan="1" colspan="1">235</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">MARD (%)</td><td align="left" valign="top" rowspan="1" colspan="1">19.7</td><td align="left" valign="top" rowspan="1" colspan="1">17.2</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">mARD (%)</td><td align="left" valign="top" rowspan="1" colspan="1">18.2</td><td align="left" valign="top" rowspan="1" colspan="1">13.7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">MRD (%)</td><td align="left" valign="top" rowspan="1" colspan="1">−3.5</td><td align="left" valign="top" rowspan="1" colspan="1">−6.0</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Percent of values within ±15% of the BG value</td><td align="left" valign="top" rowspan="1" colspan="1">43.8% (98/224)</td><td align="left" valign="top" rowspan="1" colspan="1">53.6% (126/235)</td></tr></tbody></table><table-wrap-foot id="jvim15657-ntgp-0003"><fn id="jvim15657-note-0004"><p>Abbreviations: BG, blood glucose; DKA, diabetic ketoacidosis; MAD, mean absolute difference; MARD, mean absolute relative difference; mARD, median absolute relative difference; MRD, mean relative difference.</p></fn></table-wrap-foot></table-wrap><fig fig-type="Figure" xml:lang="en" id="jvim15657-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Parkes consensus error grid analysis (EGA) representation with the percentage of values within different zones before diabetic ketoacidosis (DKA) resolution (A) and after DKA resolution (B). The reference glucose values (blood glucose obtained by a portable glucometer), on the x‐axis, are plotted against the interstitial glucose measurements obtained by the flash glucose monitoring system, on the y‐axis. The different zones designate the magnitude of risk: no effect on clinical action (zone A), altered clinical action—little or no effect on the clinical outcome (zone B), altered clinical action—likely to affect the clinical outcome (zone C), altered clinical action—could have a significant medical risk (zone D), and altered clinical action—could have dangerous consequences (zone E). ISO 15197:2013 requires that 99% of the values fall within zones A + B for a device to be considered accurate</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="JVIM-34-83-g002.jpg"/></fig><p>Figure <xref rid="jvim15657-fig-0003" ref-type="fig">3</xref> shows the distributions of the differences between IG measurements obtained with the FGMS and BG concentrations obtained with the PBGM for each patient. A significant inter‐patient variability in the accuracy of the device was observed (Kruskal‐Wallis test, <italic toggle="yes">P</italic> &lt; .0001), suggesting that in some patients the device was more accurate than in others.</p><fig fig-type="Figure" xml:lang="en" id="jvim15657-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Inter‐patient variability (D = dog). Each patient is represented on the x‐axis with a box and whisker plot. The y‐axis represents the relative difference defined as IG − BG. BG, blood glucose; IG, interstitial glucose</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="JVIM-34-83-g003.jpg"/></fig></sec><sec id="jvim15657-sec-0014"><label>4</label><title>DISCUSSION</title><p>Our study is the first to evaluate the clinical accuracy and performance of the FGMS in dogs with DKA. Although it does not fulfill the analytical ISO 2013 accuracy requirements, the FGMS demonstrated acceptable clinical accuracy to be used as an IG monitoring tool in these patients.</p><p>Diabetic ketoacidosis is an endocrine emergency that represents a very difficult metabolic therapeutic challenge in veterinary medicine. Patients with DKA require intense supervision and monitoring because of the potential for complications arising from treatment. Examples of complications include hypoglycemia, hypokalemia, hypophosphatemia, and cerebral edema.<xref rid="jvim15657-bib-0002" ref-type="ref">2</xref>, <xref rid="jvim15657-bib-0004" ref-type="ref">4</xref>, <xref rid="jvim15657-bib-0005" ref-type="ref">5</xref>, <xref rid="jvim15657-bib-0030" ref-type="ref">30</xref>, <xref rid="jvim15657-bib-0031" ref-type="ref">31</xref>, <xref rid="jvim15657-bib-0032" ref-type="ref">32</xref> These complications usually result from overly aggressive treatment, inadequate animal monitoring, and failure to reevaluate biochemical variables in a timely manner.<xref rid="jvim15657-bib-0005" ref-type="ref">5</xref> During the past decades, the mortality rate has decreased from 26% to 30%<xref rid="jvim15657-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15657-bib-0002" ref-type="ref">2</xref>, <xref rid="jvim15657-bib-0006" ref-type="ref">6</xref> to approximately 5% to 7%,<xref rid="jvim15657-bib-0004" ref-type="ref">4</xref>, <xref rid="jvim15657-bib-0005" ref-type="ref">5</xref> and death usually has been attributed to underlying medical disorders (eg, pancreatitis) that precipitated the DKA, client financial constraints, or both rather than to the metabolic complications of ketoacidosis. These improvements in outcome could be a result of increased knowledge about the pathophysiology of DKA, but also to the application of new treatment and monitoring techniques. Glycemic monitoring is a cornerstone for the management of DKA, and currently it typically is performed using PBGMs. The main limitations of these devices include the cost of test strips and the requirement for repeated capillary or venous blood sampling, which can be a source of stress and pain in some patients. Moreover, PBGMs only provide single snapshots of glycemia so it is possible that rapid changes in BG concentrations can be missed and not factored into treatment decisions. In ketoacidotic patients, accurate and frequent glucose monitoring is the best way to avoid a rapid decrease in the BG concentration, which could result in cerebral edema and hypoglycemia, and to allow correct management of insulin treatment. The FreeStyle Libre is unique among existing IG monitoring technologies in that the wired enzyme factory‐calibrated sensor has a wearing time of up to 14 days without additional calibration, which represents a potential advantage. Moreover, the FGMS provides IG results across a wide range of BG concentrations, between 20 and 500 mg/dL, and numerous readings during a 24‐hour period that can be used to evaluate glycemic patterns and trends because the hand‐held reader displays the previous 8‐hour history. This ability to foresee and avoid impending hyperglycemic and hypoglycemic events in critically ill ketoacidotic patients potentially could improve both morbidity and mortality in patients. The maximum upper range of 500 mg/dL is appropriate for dogs with DKA, in which glycemic control (BG concentration around 250 mg/dL) usually is a major goal of treatment.</p><p>In human medicine, glucose management in intensive care unit patients, with and without diabetes, has been a matter of debate for almost 2 decades. A recent consensus stated that, compared to intermittent monitoring systems, continuous glucose monitoring can offer benefit in the prevention of severe hyperglycemia and hypoglycemia because trends in BG concentrations can be more readily identified.<xref rid="jvim15657-bib-0033" ref-type="ref">33</xref> Many studies have investigated whether the accuracy of the continuous glucose monitoring devices was compromised in patients suffering from given pathological conditions (eg, septic shock, acute renal failure) or receiving specific drugs (eg, vasoactive drugs).<xref rid="jvim15657-bib-0034" ref-type="ref">34</xref>, <xref rid="jvim15657-bib-0035" ref-type="ref">35</xref> To our knowledge, no studies in the human medical literature have specifically investigated the influence of changes in metabolic variables during DKA on the accuracy of devices measuring IG. However, results from studies investigating CGMS performance in intensive care patients (suffering from pathological conditions other than DKA) have indicated that low pH, high lactate concentrations, and the use of vasoactive drugs do not compromise agreement between BG and IG measurements.<xref rid="jvim15657-bib-0036" ref-type="ref">36</xref>, <xref rid="jvim15657-bib-0037" ref-type="ref">37</xref>, <xref rid="jvim15657-bib-0038" ref-type="ref">38</xref>
+</p><p>To investigate if specific patient factors or metabolic variables could account for the difference in accuracy of the FGMS, we evaluated the effects of BCS, time wearing, lactate concentration, and severity of ketosis and acidosis in each subject. No variable was found to influence the agreement between IG and BG results. A prospective study in veterinary medicine that evaluated the effects of hydration, BCS, measures of perfusion (Doppler blood pressure, lactate and rectal‐axillary temperature difference), and severity of ketosis on the performance of a CGMS (CGMS Gold, Medtronic Minimed, California) in dogs and cats with DKA found only a weak association between hydration and the accuracy of the measurements, with the device being more accurate in more hydrated patients.<xref rid="jvim15657-bib-0039" ref-type="ref">39</xref> Results of this study suggest that this device is a clinically useful tool for monitoring IG concentration in critically ill patients, but it has a number of disadvantages, including the initial cost of the device, the cost of the sensor, and the need to obtain blood samples for calibrations every 8‐12 hours.<xref rid="jvim15657-bib-0039" ref-type="ref">39</xref> The most important limitation is that glucose measurements are only available retrospectively, after downloading the data onto a personal computer, thereby limiting their clinical usefulness in the management of hospitalized patients.<xref rid="jvim15657-bib-0039" ref-type="ref">39</xref> A more recent generation of CGMS (Guardian REAL‐Time continuous glucose monitoring system, Medtronic, Münchenbuchsee, Switzerland) provides IG concentrations in real time, enables onscreen data recording over a 24‐hour period, and can be left in place for up to 72 hours. Its accuracy has been investigated in dogs and cats,<xref rid="jvim15657-bib-0020" ref-type="ref">20</xref>, <xref rid="jvim15657-bib-0040" ref-type="ref">40</xref>, <xref rid="jvim15657-bib-0041" ref-type="ref">41</xref>, <xref rid="jvim15657-bib-0042" ref-type="ref">42</xref> but a direct comparison between the performances of this CGMS device and the Freestyle Libre investigated in our study is not possible because of the different accuracy criteria used. Despite its advantages, this device still has the limitation of requiring calibration at least twice daily. The FGMS overcomes these limitations by providing IG concentrations in real time and is factory‐calibrated without requiring additional BG measurements for calibration.</p><p>In our study, the correlations between IG concentrations measured by the FGMS and BG concentrations obtained by the PBGM before and after DKA resolution were <italic toggle="yes">r</italic> = .88 and <italic toggle="yes">r</italic> = .93, respectively. Our results, especially those obtained after DKA resolution, compare favorably with an earlier veterinary study of the accuracy of the FGMS in stable diabetic dogs, which found a similar correlation with peripheral BG concentrations measured by the hexokinase method (<italic toggle="yes">r</italic> = .94).<xref rid="jvim15657-bib-0021" ref-type="ref">21</xref>
+</p><p>Before DKA resolution, the percentages of results within ±15 mg/dL of the BG concentration for BG concentrations &lt;100 mg/dL and within ±15% of the BG concentration for BG concentrations ≥100 mg/dL were 0% and 43.8%, respectively, and therefore analytical accuracy, based on ISO 15197:2013 requirements, was not obtained. After DKA resolution, the percentages improved to 42.9% and 53.6% for BG concentrations &lt;100 mg/dL and ≥100 mg/dL, respectively. Therefore, even after metabolic abnormalities were resolved, the ISO analytical standards were not fulfilled. Although their results also did not meet ISO 15197:2013 requirements, a previous study found better results in stable diabetic dogs, with 56% of FGMS measurements within ±15 mg/dL of the BG concentration for BG concentrations &lt;100 mg/dL and 73% within ±15% of the BG concentration for BG concentrations ≥100 mg/dL.<xref rid="jvim15657-bib-0021" ref-type="ref">21</xref> These differences may depend on the fact that the previous study<xref rid="jvim15657-bib-0021" ref-type="ref">21</xref> evaluated the performance of the FGMS by comparing it with the hexokinase method and not with a PBGM. Parkes EGA showed acceptable clinical accuracy both before and after DKA resolution, with 100% and 99.6%, respectively, of the FGMS readings in zones A and B, similar to reported rates of 99.5% in a study of humans using the FGMS to monitor critically ill patients with diabetes,<xref rid="jvim15657-bib-0035" ref-type="ref">35</xref> and better than the reported rates of 98.7% in the previous veterinary study evaluating the use of the FGMS in non‐DKA diabetic dogs.<xref rid="jvim15657-bib-0021" ref-type="ref">21</xref>
+</p><p>The ISO 15197:2013 standards require comparison of BG meter measurements with the results of a standard reference method. However, these standards are designed for comparisons between results from a single compartment, typically the blood, and comparisons between 2 different compartments (blood and interstitial fluid) may be inappropriate, because of physiological difference between these compartments. In the absence of established standard criteria for evaluation of the accuracy of continuous glucose measurements in the interstitial fluid, the ISO criteria for the evaluation of PBGMs provide a relevant substitute to identify devices that are as close as possible to meeting accuracy criteria and that are not dangerous for the animal's health. Currently, studies in human and veterinary literature adopt this approach. With this caveat, the FGMS can be considered acceptable for clinical use, despite the analytical accuracy requirements not being met.</p><p>Figure 3 shows that there was significant inter‐patient variability in the accuracy of the FGMS, as observed in studies evaluating CGMS in stable diabetic dogs, and in dogs and cats with DKA.<xref rid="jvim15657-bib-0016" ref-type="ref">16</xref>, <xref rid="jvim15657-bib-0039" ref-type="ref">39</xref> Given the marked inter‐patient variability, we strongly recommend checking BG concentration in patients whenever unexpected or low FGMS results are obtained.</p><p>In our study, 1 dog developed mild erythema at the site of the sensor, which could be related to the patch used to ensure adhesion of the device to the cutaneous surface. However, an allergic contact sensitization caused by the device cannot be ruled out.<xref rid="jvim15657-bib-0043" ref-type="ref">43</xref> In a study of humans, mild dermatological signs such as pruritus, erythema, edema, rash, induration, bruising, and bleeding were observed in &lt;9% of cases.<xref rid="jvim15657-bib-0044" ref-type="ref">44</xref>
+</p><p>Our study had some limitations. Capillary and venous BG concentrations, obtained using a human PBGM validated for use in dogs<xref rid="jvim15657-bib-0025" ref-type="ref">25</xref> and not using the classical reference method (hexokinase), were used as a reference to evaluate the accuracy of the FGMS. FreeStyle Libre is an IG monitoring system intended to be a replacement for PBGMs, and therefore capillary and venous BG concentrations obtained using a PBGM may be considered an appropriate comparator in evaluating the performance and accuracy of this factory‐calibrated system. However, it is known that BG concentrations determined by most PBGM devices designed for use in human diabetic patients typically are lower than actual BG concentrations determined by reference methods, and this difference increases as hyperglycemia worsens.<xref rid="jvim15657-bib-0045" ref-type="ref">45</xref> Therefore, it is plausible that the measures of the average difference between IG and BG concentrations could be better or worse depending on the reference glucose measurement chosen. A further limitation was the limited number of data points in the hypoglycemic range; only 26 BG concentrations obtained with the PBGM were &lt;100 mg/dL (5 obtained before DKA resolution and 21 after DKA resolution), and this number is not sufficient to argue that accuracy in the hypoglycemic range was adequately evaluated.</p><p>Another limitation is that the skin and SC adipose tissue thickness at the site of application of the sensor were not evaluated, making it impossible to assess their influence on the accuracy of the FGMS. In human medicine, tissue glucose concentration nadirs in muscle have been reported to be delayed in time and lower in magnitude relative to glucose concentrations in adipose tissue and blood, especially during insulin‐induced hypoglycemia.<xref rid="jvim15657-bib-0046" ref-type="ref">46</xref>, <xref rid="jvim15657-bib-0047" ref-type="ref">47</xref> Decreased thickness of the SC adipose tissue layer may result in closer sensor proximity to the underlying muscle tissue and, consequently, in inaccurate glucose concentration results.</p><p>Other limitations of our study include the use of a single sensor for each dog, such that the precision of the FGMS was not investigated. In veterinary medicine, 2 studies investigated the effect of sensor location on performance of the Guardian REAL‐Time CGMS.<xref rid="jvim15657-bib-0041" ref-type="ref">41</xref>, <xref rid="jvim15657-bib-0042" ref-type="ref">42</xref> In cats, preliminary results suggest that dorsal neck placement may be superior to lateral chest wall and lateral knee fold placement.<xref rid="jvim15657-bib-0041" ref-type="ref">41</xref> In dogs, IG concentrations obtained by the CGMS at the lateral thorax site had the best correlation with BG concentrations compared to lateral neck, lumbar, and abdomen sites.<xref rid="jvim15657-bib-0042" ref-type="ref">42</xref> In our study, the sensor was placed at a single body site (the dorsal part of the neck, an area not particularly subject to traction and trauma, especially in animals in lateral recumbency), not allowing evaluation of the application site as a variable that might influence the accuracy of the device.</p><p>In conclusion, although the ISO 15197:2013 requirements were not fulfilled, the novel FGMS provides clinically accurate estimates of BG concentration compared with PBGM and represents a useful device to monitor BG concentration in critically ill hospitalized dogs with DKA. Acid‐base status, BHB and lactate concentrations, BCS, and time wearing did not influence the accuracy of the sensor, making it suitable not only for stable diabetic dogs but also for dogs with DKA.</p></sec><sec sec-type="COI-statement" id="jvim15657-sec-0015"><title>CONFLICT OF INTEREST DECLARATION</title><p>Authors declare no conflict of interest.</p></sec><sec id="jvim15657-sec-0016"><title>OFF‐LABEL ANTIMICROBIAL DECLARATION</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim15657-sec-0017"><title>INSTITUTIONAL ANIMAL CARE AND USE COMMITTEE (IACUC) OR OTHER APPROVAL DECLARATION</title><p>The Scientific Ethics Committee of the University of Bologna (Italy) approved this study.</p></sec><sec id="jvim15657-sec-0018"><title>HUMAN ETHICS APPROVAL DECLARATION</title><p>Authors declare human ethics approval was not needed for this study.</p></sec></body><back><ref-list id="jvim15657-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="jvim15657-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim15657-cit-0001">
+<string-name name-style="western">
+<surname>Bruskiewicz</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson</surname>
+<given-names>RW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feldman</surname>
+<given-names>EC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffey</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Diabetic ketosis and ketoacidosis in cats: 42 cases (1980‐1995)</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>1997</year>;<volume>211</volume>:<fpage>188</fpage>‐<lpage>192</lpage>.<pub-id pub-id-type="pmid">9227749</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim15657-cit-0002">
+<string-name name-style="western">
+<surname>Hume</surname>
+<given-names>DZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hess</surname>
+<given-names>RS</given-names>
+</string-name>. <article-title>Outcome of dogs with diabetic ketoacidosis: 127 dogs (1993–2003)</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2006</year>;<volume>20</volume>:<fpage>547</fpage>‐<lpage>555</lpage>.<pub-id pub-id-type="pmid">16734088</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2006)20[547:oodwdk]2.0.co;2</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim15657-cit-0003">
+<string-name name-style="western">
+<surname>O'Brien</surname>
+<given-names>MA</given-names>
+</string-name>. <article-title>Diabetic emergencies in small animals</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2010</year>;<volume>40</volume>:<fpage>317</fpage>‐<lpage>333</lpage>.<pub-id pub-id-type="pmid">20219492</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2009.10.003</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim15657-cit-0004">
+<string-name name-style="western">
+<surname>Claus</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silverstein</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shofer</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mellema</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Comparison of regular insulin infusion doses in critically ill diabetic cats: 29 cases (1999‐2007)</article-title>. <source xml:lang="en">J Vet Emerg Crit Care</source>. <year>2010</year>;<volume>20</volume>:<fpage>509</fpage>‐<lpage>517</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-4431.2010.00567.x</pub-id><pub-id pub-id-type="pmid">20955302</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0005"><label>5</label><mixed-citation publication-type="book" id="jvim15657-cit-0005">
+<string-name name-style="western">
+<surname>Nelson</surname>
+<given-names>RW</given-names>
+</string-name>. <chapter-title>Diabetic ketoacidosis</chapter-title> In: <person-group person-group-type="editor"><name name-style="western"><surname>Feldman</surname><given-names>EC</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Nelson</surname><given-names>RW</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Reusch</surname><given-names>CE</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Scott‐Moncrieff</surname><given-names>JC</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Behren</surname><given-names>EN</given-names></name></person-group>, eds. <source xml:lang="en">Canine and Feline Endocrinology</source>. <edition designator="4">4th ed.</edition>
+<publisher-loc>St Louis, MO</publisher-loc>: <publisher-name>Elsevier Saunders</publisher-name>; <year>2015</year>:<fpage>315</fpage>‐<lpage>347</lpage>.</mixed-citation></ref><ref id="jvim15657-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim15657-cit-0006">
+<string-name name-style="western">
+<surname>Macintire</surname>
+<given-names>DK</given-names>
+</string-name>. <article-title>Treatment of diabetic ketoacidosis in dogs by continuous low‐dose intravenous infusion of insulin</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>1993</year>;<volume>202</volume>:<fpage>1266</fpage>‐<lpage>1272</lpage>.<pub-id pub-id-type="pmid">8496083</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim15657-cit-0007">
+<string-name name-style="western">
+<surname>Chastain</surname>
+<given-names>CB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nichols</surname>
+<given-names>CE</given-names>
+</string-name>. <article-title>Low‐dose intramuscular insulin therapy for diabetic ketoacidosis in dogs</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>1981</year>;<volume>178</volume>:<fpage>561</fpage>‐<lpage>564</lpage>.<pub-id pub-id-type="pmid">6790505</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim15657-cit-0008">
+<string-name name-style="western">
+<surname>Balakrishnan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reineke</surname>
+<given-names>EL</given-names>
+</string-name>. <article-title>Development of anemia, phlebotomy practices, and blood transfusion requirements in 45 critically ill cats (2009‐2011)</article-title>. <source xml:lang="en">J Vet Emerg Crit Care</source>. <year>2016</year>;<volume>26</volume>:<fpage>406</fpage>‐<lpage>411</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.12363</pub-id><pub-id pub-id-type="pmid">26264778</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim15657-cit-0009">
+<string-name name-style="western">
+<surname>Lynch</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Respess</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boll</surname>
+<given-names>AE</given-names>
+</string-name>, et al. <article-title>Hospital‐acquired anemia in critically ill dogs and cats: a multi‐institutional study</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2016</year>;<volume>30</volume>:<fpage>141</fpage>‐<lpage>146</lpage>.<pub-id pub-id-type="pmid">26578290</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.13650</pub-id><pub-id pub-id-type="pmcid">PMC4913629</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim15657-cit-0010">
+<string-name name-style="western">
+<surname>Blaiset</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Couto</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smeak</surname>
+<given-names>DD</given-names>
+</string-name>. <article-title>Complications of indwelling, silastic central venous access catheters in dogs and cats</article-title>. <source xml:lang="en">J Am Anim Hosp Assoc</source>. <year>1995</year>;<volume>31</volume>:<fpage>379</fpage>‐<lpage>384</lpage>.<pub-id pub-id-type="pmid">8542353</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/15473317-31-5-379</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim15657-cit-0011">
+<string-name name-style="western">
+<surname>Mathews</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brooks</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valliant</surname>
+<given-names>AE</given-names>
+</string-name>. <article-title>A prospective study of intravenous catheter contamination</article-title>. <source xml:lang="en">J Vet Emerg Crit Care</source>. <year>1996</year>;<volume>6</volume>:<fpage>33</fpage>‐<lpage>43</lpage>.</mixed-citation></ref><ref id="jvim15657-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim15657-cit-0012">
+<string-name name-style="western">
+<surname>Lobetti</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joubert</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Picard</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carstens</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pretorius</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Bacterial colonization of intravenous catheters in young dogs suspected to have parvoviral enteritis</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2002</year>;<volume>220</volume>:<fpage>1321</fpage>‐<lpage>1324</lpage>.<pub-id pub-id-type="pmid">11991409</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2002.220.1321</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim15657-cit-0013">
+<string-name name-style="western">
+<surname>Rebrin</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steil</surname>
+<given-names>GM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Antwerp</surname>
+<given-names>WP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mastrototaro</surname>
+<given-names>JJ</given-names>
+</string-name>. <article-title>Subcutaneous glucose predicts plasma glucose independent of insulin: implications for continuous monitoring</article-title>. <source xml:lang="en">Am J Physiol</source>. <year>1999</year>;<volume>277</volume>(<issue>3 part 1</issue>):<fpage>E561</fpage>‐<lpage>E571</lpage>.<pub-id pub-id-type="pmid">10484370</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpendo.1999.277.3.E561</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim15657-cit-0014">
+<string-name name-style="western">
+<surname>Jamali</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ludvigsson</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mohseni</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Continuous monitoring of the subcutaneous glucose level in freely moving normal and diabetic rats and in humans with type 1 diabetes</article-title>. <source xml:lang="en">Diabetes Technol Ther</source>. <year>2002</year>;<volume>4</volume>:<fpage>305</fpage>‐<lpage>312</lpage>.<pub-id pub-id-type="pmid">12165169</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/152091502760098447</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim15657-cit-0015">
+<string-name name-style="western">
+<surname>Wiedmeyer</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohn</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meadows</surname>
+<given-names>RL</given-names>
+</string-name>. <article-title>Evaluation of a continuous glucose monitoring system for use in dogs, cats, and horses</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2003</year>;<volume>223</volume>:<fpage>987</fpage>‐<lpage>992</lpage>.<pub-id pub-id-type="pmid">14552487</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2003.223.987</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim15657-cit-0016">
+<string-name name-style="western">
+<surname>Davison</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slater</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herrtage</surname>
+<given-names>ME</given-names>
+</string-name>, et al. <article-title>Evaluation of a continuous glucose monitoring system in diabetic dogs</article-title>. <source xml:lang="en">J Small Anim Pract</source>. <year>2003</year>;<volume>44</volume>:<fpage>435</fpage>‐<lpage>442</lpage>.<pub-id pub-id-type="pmid">14582657</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2003.tb00102.x</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jvim15657-cit-0017">
+<string-name name-style="western">
+<surname>Ristic</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herrtage</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walti‐Lauger</surname>
+<given-names>SM</given-names>
+</string-name>, et al. <article-title>Evaluation of a continuous glucose monitoring system in cats with diabetes mellitus</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2005</year>;<volume>7</volume>:<fpage>153</fpage>‐<lpage>162</lpage>.<pub-id pub-id-type="pmid">15922222</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2004.07.006</pub-id><pub-id pub-id-type="pmcid">PMC10832725</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim15657-cit-0018">
+<string-name name-style="western">
+<surname>Wiedmeyer</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohn</surname>
+<given-names>LA</given-names>
+</string-name>, et al. <article-title>Evaluation of a continuous glucose monitoring system for use in veterinary medicine</article-title>. <source xml:lang="en">Diabetes Technol Ther</source>. <year>2005</year>;<volume>7</volume>:<fpage>885</fpage>‐<lpage>895</lpage>.<pub-id pub-id-type="pmid">16386094</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/dia.2005.7.885</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim15657-cit-0019">
+<string-name name-style="western">
+<surname>Affenzeller</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benesch</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thalhammer</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Willmann</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>A pilot study to evaluate a novel subcutaneous continuous glucose monitoring system in healthy beagle dogs</article-title>. <source xml:lang="en">Vet J</source>. <year>2010</year>;<volume>184</volume>:<fpage>105</fpage>‐<lpage>110</lpage>.<pub-id pub-id-type="pmid">19231258</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2009.01.012</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim15657-cit-0020">
+<string-name name-style="western">
+<surname>Moretti</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tschuor</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osto</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Evaluation of a novel real‐time continuous glucose‐monitoring system for use in cats</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2010</year>;<volume>24</volume>:<fpage>120</fpage>‐<lpage>126</lpage>.<pub-id pub-id-type="pmid">20002556</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2009.0425.x</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim15657-cit-0021">
+<string-name name-style="western">
+<surname>Corradini</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pilosio</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dondi</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Accuracy of a flash glucose monitoring system in diabetic dogs</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2016</year>;<volume>30</volume>:<fpage>983</fpage>‐<lpage>988</lpage>.<pub-id pub-id-type="pmid">27318663</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.14355</pub-id><pub-id pub-id-type="pmcid">PMC5094557</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0022"><label>22</label><mixed-citation publication-type="book" id="jvim15657-cit-0022">
+<string-name name-style="western">
+<surname>Reusch</surname>
+<given-names>CE</given-names>
+</string-name>. <chapter-title>Diabetic monitoring</chapter-title> In: <person-group person-group-type="editor"><name name-style="western"><surname>Bonagura</surname><given-names>JD</given-names></name></person-group>, ed. <source xml:lang="en">Kirk's Current Veterinary Therapy XV</source>. <publisher-loc>St. Louis, MO</publisher-loc>: <publisher-name>Elsevier Saunders</publisher-name>; <year>2014</year>:<fpage>1428</fpage>‐<lpage>1454</lpage>.</mixed-citation></ref><ref id="jvim15657-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim15657-cit-0023">
+<string-name name-style="western">
+<surname>Surman</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fleeman</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Continuous glucose monitoring in small animals</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2013</year>;<volume>43</volume>:<fpage>381</fpage>‐<lpage>406</lpage>.<pub-id pub-id-type="pmid">23522178</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2013.01.002</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim15657-cit-0024">
+<string-name name-style="western">
+<surname>Bresciani</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pietra</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corradini</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giunti</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fracassi</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Accuracy of capillary blood 3‐β‐hydroxybutyrate determination for the detection and treatment of canine diabetic ketoacidosis</article-title>. <source xml:lang="en">J Vet Sci</source>. <year>2014</year>;<volume>15</volume>:<fpage>309</fpage>‐<lpage>316</lpage>.<pub-id pub-id-type="pmid">24675829</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.4142/jvs.2014.15.2.309</pub-id><pub-id pub-id-type="pmcid">PMC4087234</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jvim15657-cit-0025">
+<string-name name-style="western">
+<surname>Fracassi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hadar</surname>
+<given-names>GS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pietra</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Assessment of two portable blood glucose meters for use in cats and dogs. <italic toggle="yes">J Vet</italic>
+</article-title>. <source xml:lang="en">Clin Sci</source>. <year>2009</year>;<volume>2</volume>:<fpage>108</fpage>‐<lpage>121</lpage>.</mixed-citation></ref><ref id="jvim15657-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jvim15657-cit-0026">
+<string-name name-style="western">
+<surname>Edge</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Acerini</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campbell</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>An alternative sensor‐based method for glucose monitoring in children and young people with diabetes</article-title>. <source xml:lang="en">Arch Dis Child</source>. <year>2017</year>;<volume>102</volume>:<fpage>543</fpage>‐<lpage>549</lpage>.<pub-id pub-id-type="pmid">28137708</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/archdischild-2016-311530</pub-id><pub-id pub-id-type="pmcid">PMC5466923</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jvim15657-cit-0027">
+<string-name name-style="western">
+<surname>Kovatchev</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heinemann</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clarke</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Comparison of the numerical and clinical accuracy of four continuous glucose monitors</article-title>. <source xml:lang="en">Diabetes Care</source>. <year>2008</year>;<volume>31</volume>:<fpage>1160</fpage>‐<lpage>1164</lpage>.<pub-id pub-id-type="pmid">18339974</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/dc07-2401</pub-id><pub-id pub-id-type="pmcid">PMC4607511</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jvim15657-cit-0028">
+<string-name name-style="western">
+<surname>Finfer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wernerman</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Preiser</surname>
+<given-names>JC</given-names>
+</string-name>, et al. <article-title>Clinical review: consensus recommendations on measurement of blood glucose and reporting glycemic control in critically ill adults</article-title>. <source xml:lang="en">Crit Care</source>. <year>2013</year>;<volume>17</volume>:<fpage>229</fpage>.<pub-id pub-id-type="pmid">23767816</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/cc12537</pub-id><pub-id pub-id-type="pmcid">PMC3706766</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jvim15657-cit-0029">
+<string-name name-style="western">
+<surname>Parkes</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slatin</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pardo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ginsberg</surname>
+<given-names>BH</given-names>
+</string-name>. <article-title>A new consensus error grid to evaluate the clinical significance of inaccuracies in the measurement of blood glucose</article-title>. <source xml:lang="en">Diabetes Care</source>. <year>2000</year>;<volume>23</volume>:<fpage>1143</fpage>‐<lpage>1148</lpage>.<pub-id pub-id-type="pmid">10937512</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/diacare.23.8.1143</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jvim15657-cit-0030">
+<string-name name-style="western">
+<surname>Nichols</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crenshaw</surname>
+<given-names>KL</given-names>
+</string-name>. <article-title>Complications and concurrent disease associated with diabetic ketoacidosis and other severe forms of diabetes mellitus</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>1995</year>;<volume>25</volume>:<fpage>617</fpage>‐<lpage>624</lpage>.<pub-id pub-id-type="pmid">7660536</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(95)50057-9</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jvim15657-cit-0031">
+<string-name name-style="western">
+<surname>Koenig</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beale</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>
+<given-names>LG</given-names>
+</string-name>. <article-title>Hyperglycemic, hyperosmolar syndrome in feline diabetics:17 cases (1995‐2001)</article-title>. <source xml:lang="en">J Vet Emerg Crit Care</source>. <year>2004</year>;<volume>14</volume>:<fpage>30</fpage>‐<lpage>40</lpage>.</mixed-citation></ref><ref id="jvim15657-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jvim15657-cit-0032">
+<string-name name-style="western">
+<surname>Boysen</surname>
+<given-names>SR</given-names>
+</string-name>. <article-title>Fluid and electrolyte therapy in endocrine disorders: diabetes mellitus and hypoadrenocorticism</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2008</year>;<volume>38</volume>:<fpage>699</fpage>‐<lpage>717</lpage>.<pub-id pub-id-type="pmid">18402891</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2008.01.001</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jvim15657-cit-0033">
+<string-name name-style="western">
+<surname>Krinsley</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chase</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunst</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring in the ICU: clinical considerations and consensus</article-title>. <source xml:lang="en">Crit Care</source>. <year>2017</year>;<volume>21</volume>:<fpage>197</fpage>.<pub-id pub-id-type="pmid">28756769</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13054-017-1784-0</pub-id><pub-id pub-id-type="pmcid">PMC5535285</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jvim15657-cit-0034">
+<string-name name-style="western">
+<surname>De Block</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manuel‐Y‐Keenoy</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Gaal</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rogiers</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Intensive insulin therapy in the intensive care unit: assessment by continuous glucose monitoring</article-title>. <source xml:lang="en">Diabetes Care</source>. <year>2006</year>;<volume>29</volume>:<fpage>1750</fpage>‐<lpage>1756</lpage>.<pub-id pub-id-type="pmid">16873775</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/dc05-2353</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jvim15657-cit-0035">
+<string-name name-style="western">
+<surname>Ancona</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastwood</surname>
+<given-names>GM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucchetta</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ekinci</surname>
+<given-names>EI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bellomo</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mårtensson</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>The performance of flash glucose monitoring in critically ill patients with diabetes</article-title>. <source xml:lang="en">Crit Care Resusc</source>. <year>2017</year>;<volume>19</volume>:<fpage>167</fpage>‐<lpage>174</lpage>.<pub-id pub-id-type="pmid">28651513</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jvim15657-cit-0036">
+<string-name name-style="western">
+<surname>Marics</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koncz</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eitler</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Effects of pH, lactate, hematocrit and potassium level on the accuracy of continuous glucose monitoring (CGM) in pediatric intensive care unit</article-title>. <source xml:lang="en">Ital J Pediatr</source>. <year>2015</year>;<volume>41</volume>:<fpage>17</fpage>.<pub-id pub-id-type="pmid">25888142</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13052-015-0122-x</pub-id><pub-id pub-id-type="pmcid">PMC4372234</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jvim15657-cit-0037">
+<string-name name-style="western">
+<surname>van Hooijdonk</surname>
+<given-names>RT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leopold</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winters</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Point accuracy and reliability of an interstitial continuous glucose‐monitoring device in critically ill patients: a prospective study</article-title>. <source xml:lang="en">Crit Care</source>. <year>2015</year>;<volume>19</volume>:<fpage>34</fpage>.<pub-id pub-id-type="pmid">25652770</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13054-015-0757-4</pub-id><pub-id pub-id-type="pmcid">PMC4382831</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jvim15657-cit-0038">
+<string-name name-style="western">
+<surname>Holzinger</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warszawska</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitzberger</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herkner</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Metnitz</surname>
+<given-names>PGH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madl</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Impact of shock requiring norepinephrine on the accuracy and reliability of subcutaneous continuous glucose monitoring</article-title>. <source xml:lang="en">Intensive Care Med</source>. <year>2009</year>;<volume>35</volume>:<fpage>1383</fpage>‐<lpage>1389</lpage>.<pub-id pub-id-type="pmid">19350213</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-009-1471-y</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jvim15657-cit-0039">
+<string-name name-style="western">
+<surname>Reineke</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fletcher</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>
+<given-names>LG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>. <article-title>Accuracy of a continuous glucose monitoring system in dogs and cats with diabetic ketoacidosis</article-title>. <source xml:lang="en">J Vet Emerg Crit Care</source>. <year>2010</year>;<volume>20</volume>:<fpage>303</fpage>‐<lpage>312</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-4431.2010.00538.x</pub-id><pub-id pub-id-type="pmid">20636983</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jvim15657-cit-0040">
+<string-name name-style="western">
+<surname>Bilicki</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schermerhorn</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klocke</surname>
+<given-names>EE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMurphy</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roush</surname>
+<given-names>JK</given-names>
+</string-name>. <article-title>Evaluation of a real‐time, continuous monitor of glucose concentration in healthy dogs during anesthesia</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2010</year>;<volume>71</volume>:<fpage>11</fpage>‐<lpage>16</lpage>.<pub-id pub-id-type="pmid">20043775</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.71.1.11</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jvim15657-cit-0041">
+<string-name name-style="western">
+<surname>Hafner</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lutz</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reusch</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zini</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Evaluation of sensor sites for continuous glucose monitoring in cats with diabetes mellitus</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2013</year>;<volume>15</volume>:<fpage>117</fpage>‐<lpage>123</lpage>.<pub-id pub-id-type="pmid">23064996</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X12463925</pub-id><pub-id pub-id-type="pmcid">PMC10816666</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jvim15657-cit-0042">
+<string-name name-style="western">
+<surname>Koenig</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoenig</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jimenez</surname>
+<given-names>DA</given-names>
+</string-name>. <article-title>Effect of sensor location in dogs on performance of an interstitial glucose monitor</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2016</year>;<volume>77</volume>:<fpage>805</fpage>‐<lpage>817</lpage>.<pub-id pub-id-type="pmid">27463543</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.77.8.805</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jvim15657-cit-0043">
+<string-name name-style="western">
+<surname>Corazza</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scuderi</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Musmeci</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foti</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romita</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borghi</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Allergic contact dermatitis caused by isobornyl acrylate in a young diabetic patient using a continuous glucose monitoring system (freestyle libre)</article-title>. <source xml:lang="en">Contact Dermatitis</source>. <year>2018</year>;<volume>79</volume>:<fpage>320</fpage>‐<lpage>321</lpage>.<pub-id pub-id-type="pmid">30039529</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cod.13075</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="jvim15657-cit-0044">
+<string-name name-style="western">
+<surname>Bailey</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bode</surname>
+<given-names>BW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christiansen</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klaff</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alva</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>The performance and usability of a factory‐calibrated flash glucose monitoring system</article-title>. <source xml:lang="en">Diabetes Technol Ther</source>. <year>2015</year>;<volume>17</volume>:<fpage>787</fpage>‐<lpage>794</lpage>.<pub-id pub-id-type="pmid">26171659</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/dia.2014.0378</pub-id><pub-id pub-id-type="pmcid">PMC4649725</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="jvim15657-cit-0045">
+<string-name name-style="western">
+<surname>Wess</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reusch</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Evaluation of five portable blood glucose meters for use in dogs</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2000</year>;<volume>216</volume>:<fpage>203</fpage>‐<lpage>209</lpage>.<pub-id pub-id-type="pmid">10649754</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2000.216.203</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="jvim15657-cit-0046">
+<string-name name-style="western">
+<surname>Moberg</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hagström‐Toft</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arner</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolinder</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Protracted glucose fall in subcutaneous adipose tissue and skeletal muscle compared with blood during insulin‐induced hypoglycaemia</article-title>. <source xml:lang="en">Diabetologia</source>. <year>1997</year>;<volume>40</volume>:<fpage>1320</fpage>‐<lpage>1326</lpage>.<pub-id pub-id-type="pmid">9389425</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s001250050827</pub-id></mixed-citation></ref><ref id="jvim15657-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="jvim15657-cit-0047">
+<string-name name-style="western">
+<surname>Horejsi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Möller</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pieber</surname>
+<given-names>TR</given-names>
+</string-name>, et al. <article-title>Differences of subcutaneous adipose tissue topography between type‐2 diabetic men and healthy controls</article-title>. <source xml:lang="en">Exp Biol Med (Maywood)</source>. <year>2002</year>;<volume>227</volume>:<fpage>794</fpage>‐<lpage>798</lpage>.<pub-id pub-id-type="pmid">12324659</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/153537020222700911</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

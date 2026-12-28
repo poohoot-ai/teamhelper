@@ -1,0 +1,803 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="tbed8765199" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13240382</article-id><article-id pub-id-type="pmcid-ver">PMC13240382.1</article-id><article-id pub-id-type="pmcaid">13240382</article-id><article-id pub-id-type="pmcaiid">13240382</article-id><article-id pub-id-type="pmid">42253332</article-id><article-id pub-id-type="doi">10.1155/tbed/8765199</article-id><article-id pub-id-type="publisher-id">TBED8765199</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Epidemiology, Phylogenetic Divergence, and Differential Pathogenicity of Feline Respiratory <italic toggle="yes">Mycoplasma</italic> in China</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Ye</surname><given-names initials="Z">Zijun</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="C">Congrong</given-names></name><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Yan</surname><given-names initials="Q">Quanhui</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="W">Weihui</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Ye</surname><given-names initials="M">Mingjun</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Y">Yan</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="L">Luying</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Q">Qiuyan</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0009" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cao</surname><given-names initials="S">Shengbo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9787-7882</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>sbcao@mail.hzau.edu.cn</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0010" contrib-type="editor"><name name-style="western"><surname>Cao</surname><given-names initials="YG">Yong-guo</given-names></name><address><email>ygcao82@jlu.edu.cn</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">National Key Laboratory of Agricultural Microbiology</named-content>, <institution>College of Veterinary Medicine</institution>, <institution>Huazhong Agricultural University</institution>, <city>Wuhan</city>, <named-content content-type="country-part">Hubei</named-content>, <postal-code>430070</postal-code>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hzau.edu.cn" ext-link-type="uri">hzau.edu.cn</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Hubei Hongshan Laboratory</named-content>, <city>Wuhan</city>, <named-content content-type="country-part">Hubei</named-content>, <postal-code>430070</postal-code>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hzau.edu.cn" ext-link-type="uri">hzau.edu.cn</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Frontiers Science Center for Animal Breeding and Sustainable Production</named-content>, <institution>Huazhong Agricultural University</institution>, <city>Wuhan</city>, <named-content content-type="country-part">Hubei</named-content>, <postal-code>430070</postal-code>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hzau.edu.cn" ext-link-type="uri">hzau.edu.cn</ext-link>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Wuhan Keqian Biology Co., Ltd.</named-content>, <city>Wuhan</city>, <named-content content-type="country-part">Hubei</named-content>, <postal-code>430000</postal-code>, <country>China</country>
+</aff><pub-date pub-type="epub"><day>02</day><month>6</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503610</issue-id><elocation-id>8765199</elocation-id><history><date date-type="rev-recd"><day>22</day><month>2</month><year>2026</year></date><date date-type="received"><day>18</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>15</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>02</day><month>06</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>06</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-21 09:04:57.700"><day>21</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Zijun Ye et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2026-8765199.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2026-8765199.pdf"/><abstract><p>
+<italic toggle="yes">Mycoplasma felis</italic> (<italic toggle="yes">M. felis</italic>) is a wall‐less pathogen known to induce respiratory diseases in felines. Current research on respiratory <italic toggle="yes">M. felis</italic> infections is scant, lacking established typing system and nationwide epidemiological survey. This study investigated the prevalence of <italic toggle="yes">M. felis</italic> in feline respiratory swabs (<italic toggle="yes">n</italic> = 4329) across China from 2022 to 2024. Coinfection profiles involving <italic toggle="yes">M. felis</italic>, feline herpesvirus (FHV), feline calicivirus (FCV), <italic toggle="yes">Chlamydia felis</italic> (<italic toggle="yes">C. felis</italic>), and <italic toggle="yes">Bordetella bronchiseptica</italic> (<italic toggle="yes">Bb</italic>) were assessed in 382 swab samples from cats with respiratory disease. Fifteen representative strains were isolated and characterized to provide insights for disease prevention and vaccine development. Phylogenetic analysis of these isolates revealed two novel clades: the Myco clade (exhibiting classical “fried‐egg” colonies) and the Morella clade (forming “mulberry‐like” microcolonies requiring supplemented media), alongside <italic toggle="yes">M. gateae</italic>–affiliated strains. Noteworthy strain‐specific metabolic adaptations were observed. Antimicrobial susceptibility testing revealed varying macrolide susceptibility (Morella &gt; <italic toggle="yes">gateae</italic> &gt; Myco), consistent fluoroquinolone sensitivity, and emerging doxycycline resistance. In vitro virulence was strongly associated with hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>)production, with Morella‐type <italic toggle="yes">M. felis</italic>‐8 and Myco‐type <italic toggle="yes">M. felis</italic>‐28 showing the highest yields. In vivo challenges in cats validated differential pathogenicity: <italic toggle="yes">M. felis</italic>‐28 induced severe respiratory symptoms and lung histopathology (inflammatory infiltration and tissue disruption), while <italic toggle="yes">M. felis</italic>‐8 predominantly induced conjunctival injury. Cross‐protection analysis indicated limited antigenic conservation, with high autoreactivity (titer = 1:16) in strains such as <italic toggle="yes">M. felis</italic>‐47, but minimal cross‐reactivity (titer ≤ 1:2) among genetically distinct strains. These findings establish a novel diagnostic framework for distinguishing pathogenic clades, facilitating targeted therapeutic interventions and guiding rational vaccine development strategies for <italic toggle="yes">M. felis</italic>.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">antimicrobial resistance</kwd><kwd id="kwd-0002">cross-protection analysis</kwd><kwd id="kwd-0003">epidemiology</kwd><kwd id="kwd-0004"><italic toggle="yes">Mycoplasma felis</italic></kwd><kwd id="kwd-0005">virulence</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Key Research and Development Program of China</institution><institution-id institution-id-type="doi">10.13039/501100012166</institution-id></institution-wrap>
+</funding-source><award-id>2023YFD1800302</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Hubei Provincial Laboratory Animal Research Project</institution></institution-wrap>
+</funding-source><award-id>2023CFA005</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Hubei Special Project for Science Development</institution></institution-wrap>
+</funding-source><award-id>2024CSA0600</award-id></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>Wuhan Organization Department Engineering Doctoral Industry-Academia Collaborative Program</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="19"/><table-count count="2"/><ref-count count="46"/><page-count count="16"/><word-count count="8645"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.3 mode:remove_FC converted:09.07.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed8765199-cit-2001">
+<string-name name-style="western">
+<surname>Ye</surname>, <given-names>Zijun</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Congrong</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>, <given-names>Quanhui</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Weihui</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>, <given-names>Mingjun</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Yan</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Luying</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Qiuyan</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cao</surname>, <given-names>Shengbo</given-names>
+</string-name>, 
+<article-title>Epidemiology, Phylogenetic Divergence, and Differential Pathogenicity of Feline Respiratory <italic toggle="yes">Mycoplasma</italic> in China</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2026</volume>, <elocation-id>8765199</elocation-id>, 16 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/8765199</pub-id>
+<pub-id pub-id-type="pmid">42253332</pub-id>
+<pub-id pub-id-type="pmcid">PMC13240382</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Yong‐guo Cao</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>
+<italic toggle="yes">Mycoplasmas</italic> represent significant pathogenic and commensal microorganisms isolated from diverse animal species [<xref rid="bib-0001" ref-type="bibr">1</xref>]. As members of the class <italic toggle="yes">Mollicutes</italic> (which contains ~200 known species), <italic toggle="yes">Mycoplasmas</italic> are the smallest known prokaryotes. Unlike most bacteria, they lack a cell wall and are recognized as the smallest independently replicating life forms [<xref rid="bib-0002" ref-type="bibr">2</xref>].</p><p>Feline <italic toggle="yes">Mycoplasmas</italic> are classified into two major types based on the site of infection: hemotropic <italic toggle="yes">Mycoplasmas</italic> and respiratory <italic toggle="yes">Mycoplasmas</italic> [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0003" ref-type="bibr">3</xref>]. Hemotropic <italic toggle="yes">Mycoplasmas</italic>, formerly known as <italic toggle="yes">Haemobartonella felis</italic>, are obligate erythrocyte parasites that can cause <italic toggle="yes">hemolytic</italic> anemia. Clinical manifestations include pale mucous membranes, jaundice, and lethargy [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0005" ref-type="bibr">5</xref>]. Respiratory <italic toggle="yes">Mycoplasmas</italic> are significant pathogens in feline upper respiratory tract disease (URTD), conjunctival, and pulmonary infections. Conjunctival colonization typically causes acute or chronic conjunctivitis, presenting with eyelid erythema and purulent ocular discharge [<xref rid="bib-0006" ref-type="bibr">6</xref>]. Respiratory infections are characterized by chronic sinusitis (accounting for 15%–30% of cases) and pneumonia, with persistent sneezing, mucopurulent nasal discharge, and dyspnea [<xref rid="bib-0007" ref-type="bibr">7</xref>]. These symptoms are often similar to those seen in viral respiratory infections, such as feline herpesvirus (FHV) and feline calicivirus (FCV), leading to challenges in clinical differentiation [<xref rid="bib-0008" ref-type="bibr">8</xref>].</p><p>This research focuses on the two principal feline respiratory <italic toggle="yes">Mycoplasma</italic> species, <italic toggle="yes">M. felis</italic> and <italic toggle="yes">M. gateae</italic>, first isolated from cats in 1967 [<xref rid="bib-0009" ref-type="bibr">9</xref>]. <italic toggle="yes">Mycoplasma felis</italic> can directly or indirectly cause respiratory infections in cats, and it has been reported in Japan that <italic toggle="yes">M. felis</italic> can also be isolated from other species, such as horses, indicating its potential for cross‐species transmission [<xref rid="bib-0010" ref-type="bibr">10</xref>]. <italic toggle="yes">Mycoplasma gateae</italic> is an opportunistic pathogen with clinical symptoms similar to those of <italic toggle="yes">M. felis</italic>. Its pathogenicity is relatively weak when it acts alone [<xref rid="bib-0011" ref-type="bibr">11</xref>], it typically contributes to disease in conjunction with other pathogens (e.g., viruses and bacteria) or as a secondary infection, often co‐occurring with <italic toggle="yes">M. felis</italic> or other pathogens [<xref rid="bib-0012" ref-type="bibr">12</xref>]. The fastidious nature of <italic toggle="yes">M. felis</italic> complicates in vitro cultivation, limiting research into its pathogenicity and antimicrobial resistance profiles [<xref rid="bib-0013" ref-type="bibr">13</xref>]. Hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>), a key virulence factor in <italic toggle="yes">Mycoplasma</italic>s, is generated as a by‐product of glycerol metabolism and can induce host cell membrane damage, leading to tissue inflammation [<xref rid="bib-0014" ref-type="bibr">14</xref>]. Although its pathogenic role has been established in various <italic toggle="yes">Mycoplasma</italic> species, including <italic toggle="yes">M. hyopneumoniae</italic> [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0015" ref-type="bibr">15</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>], the capacity of <italic toggle="yes">M. felis</italic> to produce H<sub>2</sub>O<sub>2</sub> and its association with virulence remain poorly understood [<xref rid="bib-0013" ref-type="bibr">13</xref>].</p><p>In recent decades, several countries have conducted epidemiological investigations into feline <italic toggle="yes">Mycoplasma</italic> infections to varying extents. According to data from the Australian Companion Animal Disease Surveillance System (2013–2015), among 3126 sampled cats, 569 were diagnosed with URTD, of which 46% (262 cases) tested positive for <italic toggle="yes">M</italic>. <italic toggle="yes">felis</italic> [<xref rid="bib-0017" ref-type="bibr">17</xref>]. In France, 19 out of 55 cats with respiratory diseases admitted to the Centre Hospitalier Vétérinaire Fregis were positive for feline <italic toggle="yes">Mycoplasmas</italic> [<xref rid="bib-0018" ref-type="bibr">18</xref>]. A 2020 report from the United States revealed that among 24 kittens exhibiting clinical signs of acute upper respiratory disease, eight (33%) tested positive for <italic toggle="yes">M. felis</italic> in ocular, oral, and pharyngeal swabs, with a positivity rate second only to FCV (54%) [<xref rid="bib-0006" ref-type="bibr">6</xref>].</p><p>In China, although nationwide epidemiological data on feline <italic toggle="yes">Mycoplasmas</italic> remain lacking, multiple regional investigations have been conducted in recent years. A study in Wuhan involving 1158 cats with upper respiratory tract infection reported an <italic toggle="yes">M. felis</italic> positivity rate of 26.9% (311/1158), ranking second among the detected pathogens [<xref rid="bib-0019" ref-type="bibr">19</xref>]. Surveillance of 374 urban stray cats in Shanghai revealed an <italic toggle="yes">M. felis</italic> positivity rate of 18.72% (70/374), the highest among all respiratory pathogens tested [<xref rid="bib-0020" ref-type="bibr">20</xref>]. Another study in Kunshan, based on 458 samples from cats with respiratory infections, detected <italic toggle="yes">M. felis</italic> in 15.5% of cases [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Furthermore, a screening conducted by Chen et al. [<xref rid="bib-0022" ref-type="bibr">22</xref>] in Guangxi Province, encompassing 396 cats, identified <italic toggle="yes">M. felis</italic> as the most prevalent pathogen associated with feline URTD in that region, with a positivity rate of 24.75%. These regional findings indicate that <italic toggle="yes">M. felis</italic> has reached considerable prevalence in certain areas of China; however, its infection status at the national level remains systematically uncharacterized.</p><p>The 2025 China Pet Industry White Paper indicates that the number of cats in China has rapidly increased in recent years, especially in the postpandemic era, with the number of stray cats increasing by 19% [<xref rid="bib-0023" ref-type="bibr">23</xref>], accelerating pathogen transmission. Furthermore, the absence of a cell wall in <italic toggle="yes">Mycoplasmas</italic> confers intrinsic resistance to β‐lactam antibiotics, thereby impeding effective management strategies for <italic toggle="yes">feline Mycoplasma</italic> infections [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Reports from Southern China show an annual increase in cases of respiratory diseases caused by <italic toggle="yes">M. felis</italic> and <italic toggle="yes">M. gateae</italic>. However, systematic investigations into the prevalence, strain‐specific characteristics, and epidemiological distribution of <italic toggle="yes">feline Mycoplasmas</italic> across China remain scarce [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>].</p><p>While <italic toggle="yes">M</italic>.<italic toggle="yes">felis</italic> is a globally distributed pathogen, key aspects such as its pathogenic mechanisms, correlation with clinical signs, and epidemiological features remain incompletely understood and require further study [<xref rid="bib-0020" ref-type="bibr">20</xref>]. This research has established the molecular epidemiological dataset for respiratory <italic toggle="yes">Mycoplasmas</italic> in China, isolated and identified new pathogenic strains, and elucidated key biological characteristics, thus, providing scientific evidence to optimize prevention strategies and support vaccine development.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Mycoplasma Liquid and Solid Media</title><p>For liquid broth, dissolve 21.0 g PPLO broth powder, 5.0 g glucose, and 1.0 mL 1% phenol red in 850 mL ddH<sub>2</sub>O with stirring. Adjust pH to 7.6–7.8 with 1 mol/L NaOH, bring volume to 900 mL, and sterilize at 116°C for 20 min. After cooling to approximately 60°C, add 1.0 mL penicillin (100,000 IU/mL), 1.0 mL 1% <italic toggle="yes">w</italic>/<italic toggle="yes">v</italic> NAD, and 100 mL porcine serum (10% final volume). Store at 2–8°C.</p><p>For solid agar, supplement the above formulation with 15.0 g agar prior to sterilization. After adding heat‐sensitive components, pour 15 mL per sterile plate and store at 2–8°C.</p></sec><sec id="sec-0004"><title>2.2. Epidemiological Sampling and Pathogen Isolation/Identification</title><p>Researchers employed a nationwide sampling strategy to obtain a representative epidemiological dataset. Sterile polyester swabs were used to collect oropharyngeal, nasal, and conjunctival samples from cats in three distinct settings (veterinary hospitals, catteries, and stray cat colonies) across 23 provinces in China. To ensure the randomness and representativeness of the data, sampling was conducted without preselection based on health status, encompassing both clinically symptomatic and asymptomatic individuals. The presence of clinical signs (e.g., sneezing, ocular discharge, and dyspnea) was systematically recorded by local collaborators or our research team at the time of collection, with samples being either collected on‐site or transported via cold chain to our laboratory.</p><p>Immediately after collection, swabs were placed in phosphate‐buffered saline (PBS) for preservation and transportation. Upon arrival at the laboratory, all samples were initially screened using PCR to detect five common feline respiratory pathogens: <italic toggle="yes">M. felis</italic>, FHV, FCV, <italic toggle="yes">Chlamydia felis</italic> (<italic toggle="yes">C. felis</italic>), and <italic toggle="yes">Bordetella bronchiseptica</italic> (<italic toggle="yes">Bb</italic>; Table <xref rid="tbl-0001" ref-type="table">1</xref>) [<xref rid="bib-0025" ref-type="bibr">25</xref>, <xref rid="bib-0026" ref-type="bibr">26</xref>]. The purpose of this initial multipathogen screening was to establish a comprehensive infection profile and to assess the coinfection status among these pathogens. Meanwhile, this study divided China into seven geographical regions to compare the number of positive respiratory swabs and positivity rates between healthy cats and cats with respiratory disease in different areas. The regional divisions are as follows: North China (Beijing, Hebei, and Shanxi); Northeast China (Jilin, Liaoning, and Heilongjiang); East China (Shanghai, Jiangsu, Zhejiang, Anhui, Fujian, Shandong, and Jiangxi); Central China (Hunan, Hubei, and Henan); South China (Guangdong and Guangxi Zhuang Autonomous Region); Southwest China (Chongqing, Sichuan, Yunnan, and Guizhou); Northwest China (Shaanxi and Xinjiang Uygur Autonomous Region).</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>The primers designed for amplifying the genomes of feline respiratory pathogens.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Primer numbering</th><th align="center" rowspan="1" colspan="1">Primer sequences (5′ → 3′)</th><th align="center" rowspan="1" colspan="1">Fragment sizes (bp)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">M. felis</italic>‐16‐23S‐F</td><td align="center" rowspan="1" colspan="1">ACACCATGGGAGCTGGTAAT</td><td rowspan="2" align="center" colspan="1">478</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">M. felis</italic>‐16‐23S‐R</td><td align="center" rowspan="1" colspan="1">GTTCATCGACTTTCAGACCCAAGGCAT</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">M. felis</italic>‐16S‐F</td><td align="center" rowspan="1" colspan="1">AGAGTTTGATCCTGGCTCAG</td><td rowspan="2" align="center" colspan="1">1478</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">M. felis</italic>‐16S‐R</td><td align="center" rowspan="1" colspan="1">TACGGCTACCTTGTTACGACTT</td></tr><tr><td align="left" rowspan="1" colspan="1">FHV‐F</td><td align="center" rowspan="1" colspan="1">GACGTGGTGAATTATCAGC</td><td rowspan="2" align="center" colspan="1">288</td></tr><tr><td align="left" rowspan="1" colspan="1">FHV‐R</td><td align="center" rowspan="1" colspan="1">CAACTAGATTTCCACCAGGA</td></tr><tr><td align="left" rowspan="1" colspan="1">FCV‐F</td><td align="center" rowspan="1" colspan="1">GTTGACCCTTACTCATACAC</td><td rowspan="2" align="center" colspan="1">136</td></tr><tr><td align="left" rowspan="1" colspan="1">FCV‐R</td><td align="center" rowspan="1" colspan="1">CCCTGGGGTTAGGCGC</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">C.felis</italic>‐F</td><td align="center" rowspan="1" colspan="1">TGGGACGATTGAGCGTAATG</td><td rowspan="2" align="center" colspan="1">600</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">C.felis</italic>‐R</td><td align="center" rowspan="1" colspan="1">AATCAATGCCGGTAGTTCTG</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Bb</italic>‐F</td><td align="center" rowspan="1" colspan="1">TGGCGCCTGCCCTATC</td><td rowspan="2" align="center" colspan="1">237</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Bb</italic>‐R</td><td align="center" rowspan="1" colspan="1">AGGCTCCCAAGAGAGAAA</td></tr></tbody></table></table-wrap><p>For PCR detection, swab samples were vortexed in 1 mL of PBS. An aliquot of 200 μL supernatant was collected for genomic DNA extraction using a commercial spin column kit (Kexin Biotechnology, Wuhan, China). Each PCR run included a positive control (a known <italic toggle="yes">M. felis</italic>‐positive sample provided by the Microbiology Laboratory, Huazhong Agricultural University) and a negative control. Results were considered valid only when both controls yielded expected outcomes. Samples that tested positive (targeting the conserved <italic toggle="yes">16S-23S rRNA</italic> gene region, expected amplicon size: 478 bp) for <italic toggle="yes">M. felis</italic> were centrifuged at 3000 rpm for 10 min. The supernatant was then inoculated onto <italic toggle="yes">Mycoplasma</italic>‐specific solid agar plates and incubated at 37°C for 3–7 days. Following incubation, characteristic “fried‐egg” colonies were aseptically picked and transferred into <italic toggle="yes">Mycoplasma</italic> liquid broth until a color change of the pH indicator was observed. To ensure clonal purity, three consecutive purification cycles were performed, alternating between subculturing single colonies on solid agar plates and streaking liquid cultures onto fresh solid agar plates. The identity and genetic homogeneity of the final purified isolates were confirmed by Sanger sequencing of the <italic toggle="yes">16S rRNA</italic> gene.</p></sec><sec id="sec-0005"><title>2.3. Bioinformatic and Phylogenetic Statistical Analyses</title><p>Fifteen <italic toggle="yes">M. felis</italic> strains isolated in this study and 64 <italic toggle="yes">Mycoplasma 16S rRNA</italic> gene sequences from diverse species retrieved from NCBI were aligned for phylogenetic analysis. Sequence comparisons were performed using the MegAlign program within the Lasergene 7.0 software suite. Phylogenetic trees were constructed in MEGA 7.0 employing the neighbor‐joining method based on the Kimura 2‐parameter model, with bootstrap values calculated from 1000 replicates [<xref rid="bib-0027" ref-type="bibr">27</xref>]. Statistical analyses were conducted using Chiplot software [<xref rid="bib-0028" ref-type="bibr">28</xref>].</p></sec><sec id="sec-0006"><title>2.4. Microscopic Examination Techniques for <italic toggle="yes">Mycoplasma felis</italic>
+</title><p>
+<italic toggle="yes">Mycoplasma felis</italic> was inoculated onto PPLO agar plates containing 10% serum and 0.002% phenol red, and typical “fried egg‐like” colonies were observed using a stereomicroscope at 10x magnification. Colony morphology was documented with a Moticonnect digital microscope camera. Thin smears of <italic toggle="yes">M. felis</italic> culture were prepared, air‐dried, and heat‐fixed for Dienes staining [<xref rid="bib-0029" ref-type="bibr">29</xref>]. <italic toggle="yes">Mycoplasma felis</italic> culture suspension was uniformly spread onto glass slides, air‐dried at ambient temperature, then overlaid with dienes staining solution and incubated for 1–2 min. After discarding the stain, slides were washed twice with PBS (1 min per wash), thoroughly dried by absorbent paper, and examined under microscopy. All isolated <italic toggle="yes">M. felis</italic> strains underwent purification via sucrose gradient centrifugation before preparing EM samples on copper grids. Sucrose density gradient centrifugation was performed as follows: a continuous density gradient was established by sequentially overlaying 2.5 mL each of 20%, 35%, 50%, and 65% sucrose solutions into a centrifuge tube. The concentrated bacterial suspension was carefully layered onto the top of the gradient and centrifuged at 15,000 rpm for 1 h at 4°C. Following centrifugation, distinct bands were visualized under illumination and carefully collected from the gradient interfaces. The fraction exhibiting the highest bacterial concentration was collected, diluted to 10 mL with PBS, and centrifuged at 12,000 rpm for 30 min at 4°C. This washing step was repeated three times. The final pellet was resuspended and transferred to a 1.5 mL centrifuge tube, then stored at −80°C until further use [<xref rid="bib-0030" ref-type="bibr">30</xref>]. <italic toggle="yes">Mycoplasma felis</italic> images were captured using a Talos L120C TEM transmission electron microscope leased from the Wuhan Institute of Virology, Chinese Academy of Sciences.</p></sec><sec id="sec-0007"><title>2.5. Colorimetric Assay for <italic toggle="yes">Mycoplasma</italic> Metabolic Activity</title><p>To standardize the inoculum, a batch of <italic toggle="yes">M. felis</italic> culture at logarithmic growth phase was homogenized, aliquoted, and lyophilized for preservation. For each experiment, one vial of lyophilized powder was reconstituted, and its concentration was determined using the color‐changing unit (CCU) method (e.g., the stock solution was measured at 10<sup>8.0</sup> CCU/mL). The reconstituted suspension was then diluted with PBS to 10<sup>3.0</sup> CCU/mL as the working inoculum for subsequent liquid culture inoculation.</p><p>The experimental procedure comprised two stages: (1) Growth curve monitoring period: The <italic toggle="yes">M. felis</italic> isolate was cultured in liquid medium for 3 days, with sampling every 12 h for CCU determination and pH measurement. (2) CCU endpoint determination period: Each sample collected was serially diluted and incubated on solid medium for 7 days to allow colony formation, enabling retrospective calculation of CCU values corresponding to each time point. For pH assessment, measurements were performed using a calibrated portable pH electrode pen.</p><p>CCU quantification was based on the metabolic activity of <italic toggle="yes">M. felis</italic>, determined by serial dilution to identify the highest dilution capable of inducing a color change (1 CCU corresponds to the <italic toggle="yes">Mycoplasma</italic> quantity at this dilution). In 96‐well plates, 180 μL of <italic toggle="yes">Mycoplasma</italic> medium was dispensed into each well. The first well received 20 μL of bacterial suspension (10<sup>−1</sup> dilution), which was mixed thoroughly before transferring 20 μL to the next well (10<sup>−2</sup> dilution). This serial dilution was repeated through 10<sup>−10</sup>, with three replicate wells per dilution. Controls included uninoculated medium as negative control. All plates were incubated at 37°C under microaerophilic conditions (5% CO<sub>2</sub>) for 7 days. The CCU endpoint was defined as the highest dilution showing consistent color change for three consecutive days (e.g., if the 10<sup>−8</sup> well changed color, while 10<sup>−9</sup> remained unchanged, the CCU was recorded as 10<sup>8</sup>/mL).</p></sec><sec id="sec-0008"><title>2.6. MIC Testing of <italic toggle="yes">Mycoplasma felis</italic> Isolates</title><p>Antimicrobial susceptibility testing was performed according to the principles of the CLSI M43‐A guideline, with modifications optimized for <italic toggle="yes">M. felis</italic> characteristics [<xref rid="bib-0024" ref-type="bibr">24</xref>, <xref rid="bib-0031" ref-type="bibr">31</xref>]. <italic toggle="yes">Mycoplasma felis</italic> isolates were cultured in liquid medium to a concentration of 10<sup>4</sup> CCU/mL [<xref rid="bib-0032" ref-type="bibr">32</xref>], and antibiotic standards were serially diluted twofold in <italic toggle="yes">Mycoplasma</italic> medium using 96‐well microplates, with each well then inoculated with 100 μL of the prepared <italic toggle="yes">M. felis</italic> culture. Although the CLSI guidelines recommend an incubation period of 18–24 h, considering the variability in growth rates among different <italic toggle="yes">M. felis</italic> isolates, the incubation endpoint in this study was not determined by a fixed time, but rather by the color change of the phenol red indicator in the medium (from red to yellow, indicating acid production due to <italic toggle="yes">Mycoplasma</italic> growth), with the actual incubation time varying depending on the growth rate of each isolate. A comprehensive control system was established, including growth control (wells inoculated with <italic toggle="yes">M. felis</italic> without antibiotics), medium control (uninoculated wells containing medium only), and antibiotic potency control (the reference strain <italic toggle="yes">Escherichia coli</italic> ATCC 25922 with known susceptibility). Results were considered valid only when all control conditions were met: no color change in the highest antibiotic concentration control wells (without <italic toggle="yes">M. felis</italic> inoculation), and distinct color change observed in growth control wells [<xref rid="bib-0032" ref-type="bibr">32</xref>]. The minimal inhibit concentration (MIC) was defined as the lowest antibiotic concentration that completely inhibited color change. Due to the current absence of official clinical breakpoints for <italic toggle="yes">M. felis</italic>, the MIC values obtained in this study were primarily used to characterize differences in antimicrobial resistance profiles among isolates.</p></sec><sec id="sec-0009"><title>2.7. Evaluation of H<sub>2</sub>O<sub>2</sub> Production Capacity and In Vitro Virulence Assessment of <italic toggle="yes">Mycoplasma felis</italic>
+</title><p>The <italic toggle="yes">M. felis</italic> isolate cultures were incubated at 37°C under 5% CO<sub>2</sub> until reaching logarithmic growth phase. Three biological replicates were prepared for each strain, along with medium‐only controls. The <italic toggle="yes">M. felis</italic> cultures were centrifuged at 12,000 rpm for 15 min, and the pellets were washed once with PBS before resuspension. Glycerol was added to a final concentration of 1 mM, followed by 6‐h incubation at 37°C/5% CO<sub>2</sub> with concurrent CCU determination. Postincubation, 100 μL aliquots were collected for H<sub>2</sub>O<sub>2</sub> quantification using the Beyotime Hydrogen Peroxide Assay Kit. All data were analyzed using GraphPad Prism 7 software. Strain selection for subsequent in vivo pathogenicity studies was based on H<sub>2</sub>O<sub>2</sub> production, and all in vitro assays comprised at least three independent experiments. The results of three independent experiments and were evaluated using ANOVA and <italic toggle="yes">t</italic>‐tests, with <italic toggle="yes">p</italic> &lt; 0.05 considered statistically significant.</p></sec><sec id="sec-0010"><title>2.8. In Vivo Pathogenicity Evaluation of <italic toggle="yes">Mycoplasma felis</italic> Isolates Using Feline Models</title><p>Fifteen healthy female domestic cats, aged 8–12 weeks and weighing 1.0–1.5 kg, were selected for the animal experiment. All cats were obtained from a specific‐pathogen‐free (SPF) cattery in Yingcheng, Hubei Province, and were confirmed negative for <italic toggle="yes">M. felis</italic>, FHV, FCV, <italic toggle="yes">C. felis</italic>, and <italic toggle="yes">Bb</italic> by PCR using pooled respiratory swabs (conjunctival, nasal, and oropharyngeal). Their metabolic inhibition test (MIT) titers against <italic toggle="yes">M. felis</italic> were less than 1:2, and none had been vaccinated against <italic toggle="yes">M. felis</italic>. The cats were housed under uniform environmental conditions and fed 50 g of commercial feline diet daily. All experimental procedures involving cats, including animal care, euthanasia, and disposal of deceased animals, were conducted in accordance with the Ethics of Animal Care guidelines of Huazhong Agricultural University, with approval granted under Permit Number HZAUCA‐2025‐0022.</p><p>Adhering to the 3R principles (replacement, reduction, and refinement), two <italic toggle="yes">M. felis</italic> isolates exhibiting the highest in vitro virulence were selected for in vivo infection studies. Each isolate was administered intranasally at a dose of 10<sup>8</sup> CCU to five British Shorthair cats per strain, with an additional group of five cats serving as unchallenged negative controls. From the day of challenge (Day 0) through Day 14 postchallenge, the following parameters were monitored daily: clinical signs, rectal temperature, respiratory disease scores (based on a standardized feline respiratory clinical assessment scale; Table <xref rid="tbl-0002" ref-type="table">2</xref>) [<xref rid="bib-0033" ref-type="bibr">33</xref>]. On Day 15 postchallenge, all animals were humanely euthanized and subjected to complete necropsy. Histopathological examination following hematoxylin and eosin (H&amp;E) staining to assess lesion severity. Tissue samples from multiple organs (including lungs, trachea, mediastinal lymph nodes, spleen, and nasal turbinates) were collected for <italic toggle="yes">M. felis</italic>‐specific quantitative real‐time PCR (qPCR) detection to evaluate bacterial dissemination. The qPCR reaction was performed in a total volume of 20 μL, containing 2 μL of template DNA. The amplification mixture was prepared in qPCR tubes as follows: qPCR mix, for example, 10 μL 2 × qPCR Master Mix, 0.4 μL each of forward and reverse primers (10 μM), 0.2 μL probe (10 μM), 2 μL template DNA, and nuclease‐free water to adjust the final volume to 20 μL. A positive control (standard plasmid) and a negative control (2 μL ddH<sub>2</sub>O as template) were included in each run.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Feline clinical symptom scores.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Parameter</th><th align="center" rowspan="1" colspan="1">Normal (0)</th><th align="center" rowspan="1" colspan="1">Mild (1)</th><th align="center" rowspan="1" colspan="1">Moderate (2)</th><th align="center" rowspan="1" colspan="1">Severe (3)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Rectal temp</td><td align="center" rowspan="1" colspan="1">37–39.5°C</td><td align="center" rowspan="1" colspan="1">&gt;39.5°C</td><td align="center" rowspan="1" colspan="1">&lt;37.0°C</td><td align="center" rowspan="1" colspan="1">≤36.0°C</td></tr><tr><td align="left" rowspan="1" colspan="1">Nasal/ccular discharge</td><td align="center" rowspan="1" colspan="1">Absent</td><td align="center" rowspan="1" colspan="1">Serous, mild epiphora</td><td align="center" rowspan="1" colspan="1">Mucopurulent, purulent conjunctivitis</td><td align="center" rowspan="1" colspan="1">Nasal obstruction, corneal ulceration</td></tr><tr><td align="left" rowspan="1" colspan="1">Cough frequency</td><td align="center" rowspan="1" colspan="1">None</td><td align="center" rowspan="1" colspan="1">&lt;3 episodes/day</td><td align="center" rowspan="1" colspan="1">3–10 episodes/day</td><td align="center" rowspan="1" colspan="1">&gt;10 episodes/day or dyspnea</td></tr><tr><td align="left" rowspan="1" colspan="1">Appetite</td><td align="center" rowspan="1" colspan="1">Normal</td><td align="center" rowspan="1" colspan="1">30%–50% reduction</td><td align="center" rowspan="1" colspan="1">&gt;50% reduction</td><td align="center" rowspan="1" colspan="1">Anorexia &gt;48 h</td></tr></tbody></table></table-wrap><p>The qPCR assay was performed under the following thermal cycling conditions: Stage 1: 37°C for 2 min; Stage 2: 95°C for 5 min; Stage 3: 40 cycles of 95°C for 10 s and 59°C for 30 s. Fluorescence signals were acquired during the annealing/extension step. The primers and probe used were as follows: forward primer 5<sup>′</sup>‐TAAATTAGCTCTTGATGGTGTTCCT‐3<sup>′</sup>, reverse primer 5<sup>′</sup>‐TTCAAAGTCTTTTTCTGGAGTTTCA‐3<sup>′</sup>, and probe 5<sup>′</sup>‐[6‐FAM]TGAGAAGAAAAAGTTATGGAATTAATGGATGCA[BHQ1a]‐3<sup>′</sup>.</p></sec><sec id="sec-0011"><title>2.9. MIT for Mycoplasma Antibody (Ab)Titration</title><p>Fifteen healthy domestic cats aged 8–12 weeks, confirmed negative for <italic toggle="yes">M. felis</italic>, FHV, FCV, <italic toggle="yes">C. felis</italic>, and <italic toggle="yes">Bb</italic> by PCR and with MIT titers below 1:2, were selected for a preliminary study evaluating vaccine immunogenicity. Fifteen <italic toggle="yes">M. felis</italic> isolates were inactivated with β‐propiolactone, emulsified with Seppic Gel 02 adjuvant, and used to immunize one cat per isolate. The vaccine candidates were laboratory‐prepared inactivated whole‐cell formulations. The immunization protocol (including dose and route) was established based on preliminary experiments and optimized for this animal model. Serum samples were collected via venous puncture, and those exhibiting ELISA titers exceeding 1:2048 were selected for further analysis. The indirect ELISA method for detecting <italic toggle="yes">M. felis</italic> Abs was developed in‐house, with the following optimized parameters: optimal antigen (Ag) coating concentration of 1 mg/L, blocking with 2% BSA for 45 min, optimal serum dilution of 1:128 incubated for 45 min, optimal secondary Ab dilution of 1:5000 incubated for 45 min, and a cut‐off value of <italic toggle="yes">D</italic>
+<sub>450</sub> = 0.352. The ELISA Ab titer was defined as the reciprocal of the highest serum dilution at which the absorbance value exceeded 2.1 times the mean value of the negative control. Detailed optimization and validation parameters of the in‐house indirect ELISA are provided in Appendix <xref rid="sec-0028" ref-type="sec">1</xref>.</p><p>Based on the principle that specific Abs inhibit <italic toggle="yes">Mycoplasma</italic> growth and metabolism, the MIT procedures followed CLSI guideline M43‐A [<xref rid="bib-0031" ref-type="bibr">31</xref>] and Chinese Pharmacopoeia (2020 Edition, Volume IV, General Chapter 3301) to determine serum Ab titers [<xref rid="bib-0034" ref-type="bibr">34</xref>, <xref rid="bib-0035" ref-type="bibr">35</xref>]. Test serum samples underwent twofold serial dilution in <italic toggle="yes">Mycoplasma</italic> culture medium, followed by inoculation with standardized <italic toggle="yes">Mycoplasma</italic> suspension. After incubation: positive result: no color change in medium (indicating Ab‐mediated metabolic inhibition); negative result: color change occurred; validation control: pure <italic toggle="yes">Mycoplasma</italic> culture control tubes consistently showed metabolic color change [<xref rid="bib-0035" ref-type="bibr">35</xref>]. Positive control serum: derived from cats immunized with β‐propiolactone‐inactivated <italic toggle="yes">M</italic>. <italic toggle="yes">felis</italic> isolate, exhibiting Ab titers &gt;1:2048 as validated by <italic toggle="yes">M. felis</italic>‐specific ELISA. Negative control serum: prepared from residual serum supernatant of feline blood samples confirmed negative for respiratory pathogens via veterinary multiplex qPCR panel (GLinx Feline Respiratory Disease Profile), with absence of <italic toggle="yes">M. felis</italic> Abs confirmed by identical ELISA testing. The reaction setup, cycling conditions, and analytical sensitivity evaluation of the commercial panel are summarized in Appendix <xref rid="sec-0029" ref-type="sec">2</xref>.</p></sec></sec><sec id="sec-0012"><title>3. Results</title><sec id="sec-0013"><title>3.1. Geographic Distribution and Epidemiological Profiling</title><p>Through testing 4329 collected feline respiratory swab samples across China, 579 <italic toggle="yes">M. felis</italic> positive samples were identified (13.37% positivity rate; Figure <xref rid="fig-0001" ref-type="fig">1</xref>A), with coverage spanning 21 provinces where Hubei, Shanxi, Shandong, Shaanxi, Sichuan, Yunnan, Hunan, and Jiangxi each yielded over 200 samples. Notably, the high positivity rate and frequency of <italic toggle="yes">M. felis</italic> detection, coupled with the lack of systematic national epidemiological data for this pathogen in China, prompted us to focus our subsequent in‐depth analysis on <italic toggle="yes">M. felis</italic>. Guangxi (47.86%), Hebei (34.38%), Liaoning (29.08%), and Yunnan (26.91%) exhibited the highest positivity rates, while Shanxi (0.96%), Henan (4.49%), and Shanghai (4.96%) showed the lowest. These 579 positive cases were distributed across veterinary hospitals, catteries, and stray cat populations nationwide. Positive samples primarily originated from catteries in Hubei, Liaoning, Hunan, Beijing, Chongqing, Heilongjiang, and Jilin, whereas veterinary hospitals constituted the main source in other provinces, with <italic toggle="yes">M. felis</italic>‐positive specimens exclusively detected in stray cat populations in Zhejiang, Anhui, Henan, and Shanxi (Figure <xref rid="fig-0001" ref-type="fig">1</xref>A).</p><fig-group position="float" id="fig-0001" content-type="Figure" orientation="portrait"><label>Figure 1</label><caption><p>Geographic distribution and epidemiological profiling of <italic toggle="yes">Mycoplasma felis</italic> Infections in China, 2022–2024: (A) Geographic distribution of <italic toggle="yes">M. felis</italic> in China (2022–2024). Data points on the map represent positive sample counts per region, with circle color intensity (light‐to‐dark gradient) and size proportionally indicating the <italic toggle="yes">M. felis</italic> positivity rate. The legend identifies sampling locations: veterinary hospitals, catteries, and stray cat habitats. (B) Comparison of the number of positive respiratory swabs and positivity rates between healthy cats and cats with respiratory disease in different regions of China. Bar chart (left <italic toggle="yes">y</italic>‐axis) indicates the number of positive respiratory swabs, and line chart (right <italic toggle="yes">y</italic>‐axis) indicates the positivity rate of respiratory swabs. Pink bars and orange triangle lines represent healthy cats, while cyan bars and blue inverted triangle lines represent cats with respiratory disease. ns: not statistically significant;  <sup>∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.05,  <sup>∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.01,  <sup>∗∗∗</sup>
+<italic toggle="yes">p</italic> &lt; 0.001. The horizontal axis sequentially represents North China, Northeast China, East China, Central China, South China, Southwest China, and Northwest China. (C) Pathogen distribution among <italic toggle="yes">M. felis</italic>‐positive samples (2022–2024). Bar heights indicate detection frequencies of respiratory pathogens: FHV, FCV, <italic toggle="yes">M. felis</italic>, <italic toggle="yes">C.felis</italic>, and <italic toggle="yes">Bb</italic>. Overlaid scatter points denote individual sample distributions, with error bars (horizontal lines) showing data range.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0001" orientation="portrait"><caption><p>(A)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2026-8765199-g019.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0002" orientation="portrait"><caption><p>(B)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2026-8765199-g018.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0003" orientation="portrait"><caption><p>(C)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2026-8765199-g017.jpg"/></fig></fig-group><p>
+<italic toggle="yes">Mycoplasma</italic> detection across seven regions of China revealed higher overall positivity rates and case numbers in groups with respiratory symptoms than in healthy controls, with marked interregional variability. Central China showed the highest absolute number of positive cases and a significantly elevated positivity rate in the symptomatic group (<italic toggle="yes">p</italic> &lt; 0.01); Eastern China exhibited an even stronger association (<italic toggle="yes">p</italic> &lt; 0.001). Significant differences were also observed in Northeastern (<italic toggle="yes">p</italic> &lt; 0.01) and Southern China (<italic toggle="yes">p</italic> &lt; 0.05). In contrast, no significant differences were found in Northern, Southwestern, or Northwestern China (<italic toggle="yes">p</italic> &gt; 0.05). Positivity rates among symptomatic groups peaked in Northeastern and Southern China. Although Central China had the highest case count, its positivity rate advantage was slightly lower than that of Southern China, likely reflecting differences in sample size. These findings demonstrate distinct geographical heterogeneity in <italic toggle="yes">Mycoplasma</italic> infection across China, with particularly strong correlations with respiratory symptoms in Eastern and Central China (Figure <xref rid="fig-0001" ref-type="fig">1</xref>B).</p><p>Among 382 <italic toggle="yes">M. felis</italic>‐positive samples from cats exhibiting respiratory symptoms (Figure <xref rid="fig-0001" ref-type="fig">1</xref>C), PCR–based detection of FHV, FCV, <italic toggle="yes">M. felis</italic>, <italic toggle="yes">C.felis</italic>, and <italic toggle="yes">Bb</italic> revealed mono‐infection predominance (67.8%, 259/382), with <italic toggle="yes">M. felis</italic> + FCV being the most frequent combination (18.3%, 70/382), followed by <italic toggle="yes">M. felis</italic> + FHV (6.0%, 23/382). Triple‐pathogen infections represented 3.4% (13/382), primarily comprising <italic toggle="yes">M. felis</italic> + FCV + FHV combinations.</p></sec><sec id="sec-0014"><title>3.2. Phylogenetic Analysis of <italic toggle="yes">16S rRNA</italic> Gene and Morphological Characterization of Mycoplasma Isolates From Cats</title><p>Through isolation and cultivation of 259 <italic toggle="yes">M. felis</italic> infection samples confirmed by etiological diagnosis, we successfully obtained 15 representative strains (Figure <xref rid="fig-0002" ref-type="fig">2</xref>A). Phylogenetic analysis based on <italic toggle="yes">16S rRNA</italic> gene sequencing revealed two distinct evolutionary branches among respiratory infection strains, exhibiting significant differences in in vitro growth requirements: Branch I strains (e.g., <italic toggle="yes">M. felis</italic>‐9) formed characteristic fried‐egg colonies (30–160 μm in diameter) on standard PPLO agar and displayed pleomorphic morphology under electron microscopy; whereas Branch II strains (<italic toggle="yes">M. felis</italic>‐6, ‐8, ‐25) identified as a novel branch phylogenetically distant from known <italic toggle="yes">M. felis</italic>‐required amino acid–supplemented medium for growth, forming unique Morella‐like microcolonies with predominantly spherical ultrastructure (Figure <xref rid="fig-0002" ref-type="fig">2</xref>B,C). Transmission electron microscopy (TEM) confirmed that <italic toggle="yes">M. felis</italic>‐8 exhibited morphological features highly similar to <italic toggle="yes">Morus</italic> spp. fruits, particularly spherical surface protrusions (120–150 nm in diameter) and granular textures (Figure <xref rid="fig-0002" ref-type="fig">2</xref>D,E). Both branch types were identified as <italic toggle="yes">M. felis</italic> by Dienes staining (Figure <xref rid="fig-0002" ref-type="fig">2</xref>F,G). Therefore, in this study, we retained the original strain nomenclature while provisionally designating the fried‐egg colony morphology (Branch I strains) as the Myco type and the Morella‐like morphology (Branch II strains) as the Morella type based on phenotypic characteristics. Additionally, phylogenetic analysis revealed that <italic toggle="yes">M. felis</italic>‐29 clustered neither with these two types, but instead formed a distinct clade with <italic toggle="yes">M. gateae</italic>, indicating high genetic affinity.</p><fig-group position="float" id="fig-0002" content-type="Figure" orientation="portrait"><label>Figure 2</label><caption><p>Phylogenetic analysis of <italic toggle="yes">16S rRNA</italic> gene and morphological characterization of <italic toggle="yes">Mycoplasma</italic> Isolates from cats: (A) Phylogenetic tree of <italic toggle="yes">16S rRNA</italic> gene sequences from Chinese <italic toggle="yes">Mycoplasma</italic> isolates, illustrating genetic relationships among strains from diverse hosts (cats, cattle, goats, etc.) and sources. Branch colors denote origin (NCBI reference sequences vs. clinical isolates), while node shapes indicate culture conditions. (B) Natural <italic toggle="yes">M. felis</italic>‐28 colony morphology under low magnification (40x). (C) Natural <italic toggle="yes">M. felis</italic>‐8 colony morphology under low magnification (40x). (D) Transmission electron micrographs demonstrating <italic toggle="yes">M. felis</italic>‐28 structure (scale bars: 100 nm). (E) Transmission electron micrographs demonstrating <italic toggle="yes">M. felis</italic>‐8 structure (scale bars: 100 nm). (F) Dienes‐stained <italic toggle="yes">M. felis</italic>‐28 organisms at high magnification (100x oil immersion). (G) Dienes‐stained <italic toggle="yes">M. felis</italic>‐8 organisms at high magnification (100x oil immersion).</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0004" orientation="portrait"><caption><p>(A)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2026-8765199-g016.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0005" orientation="portrait"><caption><p>(B)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2026-8765199-g015.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0006" orientation="portrait"><caption><p>(C)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2026-8765199-g014.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0007" orientation="portrait"><caption><p>(D)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="TBED-2026-8765199-g013.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0008" orientation="portrait"><caption><p>(E)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="TBED-2026-8765199-g012.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0009" orientation="portrait"><caption><p>(F)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="TBED-2026-8765199-g001.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0010" orientation="portrait"><caption><p>(G)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="TBED-2026-8765199-g011.jpg"/></fig></fig-group></sec><sec id="sec-0015"><title>3.3. Cluster Analysis of Proliferation Dynamics and pH Adaptability in <italic toggle="yes">Mycoplasma felis</italic> Strains</title><p>Fifteen feline <italic toggle="yes">Mycoplasma</italic> strains were cultured to reveal strain‐specific proliferation patterns: the majority of isolates reached peak growth at 24–36 h, while <italic toggle="yes">M. felis</italic>‐28/29/33 exhibited differential growth kinetics characterized by a prolonged logarithmic phase extending beyond 36 h. Cluster analysis delineated three major groups (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A), with <italic toggle="yes">M. felis</italic>‐28/29/33 forming a distinct cluster demonstrating delayed entry into logarithmic phase and attenuated growth; <italic toggle="yes">M. felis</italic>‐6/9/18/34/215 constituting a rapidly proliferating yet accelerated‐decline group; and the remaining strains showing moderate growth with gradual decline. Concurrent monitoring of pH dynamics during proliferation (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B) revealed metabolic divergence among isolates: most strains induced significant acidification, achieving peak growth at pH 5.5–6.6, though <italic toggle="yes">M. felis</italic>‐33 displayed markedly reduced acidification. Notably, <italic toggle="yes">M. felis</italic>‐29 diverged through alkalinization (pH elevation &gt;1.5 units) via arginine‐dependent deamination, exhibiting high similarity to <italic toggle="yes">M. gateae</italic>. The Morella‐type strains <italic toggle="yes">M. felis</italic>‐6/8/25 coclustered within a subbranch, suggesting convergent metabolic adaptation.</p><fig-group position="float" id="fig-0003" content-type="Figure" orientation="portrait"><label>Figure 3</label><caption><p>Cluster analysis of proliferation dynamics and pH adaptability in <italic toggle="yes">Mycoplasma felis</italic> strains: (A) Radial plot illustrating proliferation kinetics of <italic toggle="yes">Mycoplasma</italic> strains using color‐coded phylogenetic clusters (Morella: red; Myco: blue; <italic toggle="yes">gateae</italic>: gray) and concentric rings denoting CCU/mL values at sequential timepoints. (B) Radial visualization of pH‐dependent growth profiles. Colors represent taxonomic groups (as in Subpart (A)), with rings indicating real‐time pH changes during incubation.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0011" orientation="portrait"><caption><p>(A)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="TBED-2026-8765199-g010.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0012" orientation="portrait"><caption><p>(B)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-23" orientation="portrait" xlink:href="TBED-2026-8765199-g009.jpg"/></fig></fig-group></sec><sec id="sec-0016"><title>3.4. Antimicrobial Susceptibility Profiling and Diversity of <italic toggle="yes">Mycoplasma felis</italic> Clinical Isolates</title><p>Antimicrobial susceptibility testing of 15 <italic toggle="yes">M. felis</italic> isolates revealed considerable variability in MIC values across different antimicrobial classes. For fluoroquinolones, levofloxacin MICs ranged from 0.125 to 2 μg/mL, moxifloxacin from 0.125 to 1 μg/mL, and ciprofloxacin from 0.125 to 8 μg/mL. Tetracyclines exhibited broad MIC ranges: tetracycline 0.125–16 μg/mL, doxycycline 0.125–32 μg/mL, and oxytetracycline 0.125–32 μg/mL, with a distinct bimodal distribution (most isolates either highly susceptible at 0.125 μg/mL or resistant at 32 μg/mL). Notably, one isolate (<italic toggle="yes">M. felis</italic>‐168) showed a doxycycline MIC of 32 μg/mL, suggesting potential resistance. Tigecycline was uniformly active, with MICs ≤1 μg/mL for all strains. Among aminoglycosides, streptomycin sulfate demonstrated the highest potency, with MICs ≤0.5 μg/mL (mostly 0.125 μg/mL), while gentamicin MICs ranged from 0.125 to 2 μg/mL. Macrolides displayed a clear dichotomy: azithromycin and clarithromycin MICs were ≤0.125 μg/mL in susceptible isolates but ≥32 μg/mL in eight of 15 (53.3%) strains, indicating widespread macrolide resistance. Clindamycin MICs varied from 0.125 to 16 μg/mL, with several strains exhibiting elevated values (16 μg/mL; Figure <xref rid="fig-0004" ref-type="fig">4</xref>). Hierarchical clustering of the susceptibility profiles divided the 15 strains into two major groups; although no significant divergence was observed between Morella‐type and Myco‐type <italic toggle="yes">M. felis</italic>, the three Morella‐type strains (isolates <italic toggle="yes">M. felis</italic>‐6, <italic toggle="yes">M. felis</italic>‐8, and <italic toggle="yes">M. felis</italic>‐25) clustered together, sharing similar drug susceptibility patterns.</p><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Heatmap analysis of minimum inhibitory concentrations (MICs) for antimicrobial susceptibility in <italic toggle="yes">Mycoplasma felis</italic> Isolates. The top dendrogram illustrates the genetic relationships among 15 feline <italic toggle="yes">Mycoplasma</italic> isolates, while the left dendrogram clusters antibiotics based on similar inhibitory profiles against these strains. In the heatmap, color intensity correlates with MIC values (μg/mL), where deeper hues indicate higher MICs (i.e., reduced efficacy). The top color bar categorizes strains into morphotypes (Myco, Gateae, Morella), and the left color bar denotes antibiotic classes (e.g., quinolones, tetracyclines, aminoglycosides).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-25" orientation="portrait" xlink:href="TBED-2026-8765199-g008.jpg"/></fig></sec><sec id="sec-0017"><title>3.5. Virulence Traits of Feline Mycoplasma In Vitro and Vivo</title><p>The capacity for H<sub>2</sub>O<sub>2</sub> production among 15 strains of feline <italic toggle="yes">Mycoplasma</italic>s demonstrated that strain <italic toggle="yes">M. felis</italic>‐29, belonging to the <italic toggle="yes">M. gateae</italic> cluster, exhibited the lowest levels. In contrast, strains <italic toggle="yes">M. felis</italic>‐8 and <italic toggle="yes">M. felis</italic>‐28 were identified as the most potent producers within the Morella and Myco groups, respectively. Significant variability in H<sub>2</sub>O<sub>2</sub> production was observed among individual strains within both the Morella and Myco groups, without any discernible correlation (Figure <xref rid="fig-0005" ref-type="fig">5</xref>A).</p><fig-group position="float" id="fig-0005" content-type="Figure" orientation="portrait"><label>Figure 5</label><caption><p>In vitro/vivo virulence assessment of <italic toggle="yes">M. felis</italic>: hydrogen peroxide production and histopathological alterations. (A) Hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) production capacity of <italic toggle="yes">M. felis</italic> strains in vitro. Data are expressed as micromoles (μM) per 10<sup>8</sup> CCU. Bar heights indicate strain‐specific H<sub>2</sub>O<sub>2</sub> yields, a key reactive oxygen species (ROS) biomarker reflecting virulence potential. (B) Daily clinical scores in <italic toggle="yes">Mycoplasma</italic>‐challenged cats throughout the 14‐day trial. (C) Rectal temperature monitoring in <italic toggle="yes">Mycoplasma</italic>‐challenged cats throughout the 14‐day trial. (D) Relative DNA detected by qPCR loads of <italic toggle="yes">M. felis</italic>‐8 and <italic toggle="yes">M. felis</italic>‐28 in different organs. Bar chart showing the relative DNA levels (log‐transformed copies/μL) of <italic toggle="yes">M. felis</italic>‐8 (blue) and <italic toggle="yes">M. felis</italic>‐28 (pink) in eyelid, trachea, lung, kidney, lymph nodes, and spleen. (E) Representative histopathological changes in pulmonary, tracheal, and palpebral conjunctival tissues from infected cats.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0013" orientation="portrait"><caption><p>(A)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-27" orientation="portrait" xlink:href="TBED-2026-8765199-g007.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0014" orientation="portrait"><caption><p>(B)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-29" orientation="portrait" xlink:href="TBED-2026-8765199-g006.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0015" orientation="portrait"><caption><p>(C)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-31" orientation="portrait" xlink:href="TBED-2026-8765199-g005.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0016" orientation="portrait"><caption><p>(D)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-33" orientation="portrait" xlink:href="TBED-2026-8765199-g004.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0017" orientation="portrait"><caption><p>(E)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-35" orientation="portrait" xlink:href="TBED-2026-8765199-g003.jpg"/></fig></fig-group><p>This study selected strains <italic toggle="yes">M. felis</italic>‐8 and <italic toggle="yes">M. felis</italic>‐28 from the Morella and Myco groups, respectively, based on their capacity for in vitro metabolic production of H<sub>2</sub>O<sub>2</sub>. As the two isolates exhibiting the highest H<sub>2</sub>O<sub>2</sub> yields among all tested strains, they were chosen as representative strains for subsequent feline infection experiments. Due to constraints imposed by the 3R principles (replacement, reduction, and refinement), large‐scale in vivo challenge tests in cats were not feasible. Accordingly, the aforementioned in vitro virulence‐based screening strategy was adopted to minimize animal usage while ensuring representativeness for comparative virulence studies. No statistically significant difference in rectal temperature was observed between the Strain‐8 and Strain‐28 infection groups. However, both infection groups induced significant alterations in rectal temperature compared with the blank control group (PBS group). Clinical manifestations were assessed through scoring systems, which revealed that strain <italic toggle="yes">M. felis</italic>‐28 of the Myco group presented with more pronounced clinical signs of disease (Figure <xref rid="fig-0005" ref-type="fig">5</xref>B,C).</p><p>Histopathological analysis of the lung tissues from the infected groups revealed more distinct areas of inflammation characterized by a dense infiltrate of inflammatory cells, potentially including lymphocytes, macrophages, and plasma cells. The tissue architecture was further compromised, with an increase in interstitial space. Notably, the strain <italic toggle="yes">M. felis</italic>‐28 exhibited a particularly marked infiltration of inflammatory cells in the lungs, with the tissue structure being nearly completely disrupted. The tracheal mucosa in the infected groups displayed cellular and tissue sloughing. Histological sections of the eyelids from the infected groups demonstrated the presence of a small amount of red blood cells and inflammatory exudates within the interstitial spaces, with strain <italic toggle="yes">M. felis</italic>‐8 causing significant tissue damage, cellular injury, and detachment in the eyelid tissues (Figure <xref rid="fig-0005" ref-type="fig">5</xref>E).</p><p>The qPCR results revealed distinct tissue tropism between the two strains, as reflected by their relative DNA loads in various organs (Figure <xref rid="fig-0005" ref-type="fig">5</xref>D). In the eyelid, <italic toggle="yes">M. felis</italic>‐8 exhibited a significantly higher relative DNA level than <italic toggle="yes">M. felis</italic>‐28 (~3–4 log copies/μL vs. 1 log copies/μL; <italic toggle="yes">p</italic> &lt; 0.05). In the trachea, although <italic toggle="yes">M. felis</italic>‐8 showed a slightly higher DNA level than <italic toggle="yes">M. felis</italic>‐28, the difference was not statistically significant (<italic toggle="yes">p</italic> &gt; 0.05). In contrast, in the lung, <italic toggle="yes">M. felis</italic>‐28 displayed a markedly higher DNA load compared to <italic toggle="yes">M. felis</italic>‐8 (~4–5 log copies/μL vs. 1–2 log copies/μL; <italic toggle="yes">p</italic> &lt; 0.001). In the kidney, lymph nodes, and spleen, both strains exhibited minimal DNA loads, with no significant differences observed (<italic toggle="yes">p</italic> &gt; 0.05). Collectively, these findings indicate that <italic toggle="yes">M. felis</italic>‐8 predominantly colonizes the upper respiratory tract, particularly the eyelid, whereas <italic toggle="yes">M. felis</italic>‐28 exhibits a pronounced tropism for the lower respiratory tract, specifically the lung. This distribution pattern is highly consistent with the histopathological lesion patterns observed in the corresponding tissues.</p></sec><sec id="sec-0018"><title>3.6. Analysis of the Metabolic Inhibition Effect and Cross‐Reactivity of Abs and Ags of <italic toggle="yes">Mycoplasma felis</italic>
+</title><p>Cross‐protection analysis revealed significant Ag–Ab cross‐reactivity among feline <italic toggle="yes">M. felis</italic> strains: <italic toggle="yes">M. felis</italic>‐47 and <italic toggle="yes">M. felis</italic>‐61 exhibited high homologous reactivity (Ag–Ab autologous pairs) with titers of 1:8; <italic toggle="yes">M. felis</italic>‐47 Ag demonstrated pronounced reactivity with heterologous Abs (except against <italic toggle="yes">M. felis</italic>‐29 Ab), showing peak titers of 1:16 with <italic toggle="yes">M. felis</italic>‐9 Ab and <italic toggle="yes">M. felis</italic>‐168 Ab; significant cross‐reactivity was likewise observed between <italic toggle="yes">M. felis</italic>‐34 Ag and <italic toggle="yes">M. felis</italic>‐9 Ab (titer 1:16). Conversely, <italic toggle="yes">M. felis</italic>‐6 Ag showed minimal reactivity with most Abs (titers ≤1:2). <italic toggle="yes">M. felis</italic>‐9 Ab exhibited broad cross‐reactivity against multiple Ags (majority titers ≥1:4), while <italic toggle="yes">M. felis</italic>‐29 Ab demonstrated negligible reactivity toward most Ags (Figure <xref rid="fig-0006" ref-type="fig">6</xref>).</p><fig position="float" fig-type="Figure" id="fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Cross‐validation heatmap of antibody–antigen metabolic inhibition for 15 <italic toggle="yes">M. felis</italic> strains. This heatmap visually presents the cross‐validation results of metabolic inhibition tests (MIT) between antibodies and antigens from 15 <italic toggle="yes">M. felis</italic> strains. Rows: Represent different <italic toggle="yes">M. felis</italic> antigen preparations (e.g., <italic toggle="yes">M. felis</italic>‐6 (Ag) and <italic toggle="yes">M. felis</italic>‐8 (Ag)); columns: represent positive sera from different <italic toggle="yes">M. felis</italic> strains (e.g., <italic toggle="yes">M. felis</italic>‐6 (Ab) and <italic toggle="yes">M. felis</italic>‐8 (Ab)); color gradient: a light‑to‑dark blue gradient indicates increasing metabolic inhibition intensity, darker colors signify stronger inhibitory effects; circle size: proportional to inhibition potency (largest diameter = titer ≥1:16); color scale: right‐side legend displays log<sub>2</sub>‐transformed inhibition titers (<italic toggle="yes">n</italic>), corresponding to antibody dilution series (1:2<sup>
+<italic toggle="yes">n</italic>
+</sup>), <italic toggle="yes">n</italic> = 0: baseline inhibition (1:1), higher <italic toggle="yes">n</italic> values indicate greater inhibition efficacy.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-37" orientation="portrait" xlink:href="TBED-2026-8765199-g002.jpg"/></fig></sec></sec><sec id="sec-0019"><title>4. Discussion</title><p>This study delineates the inaugural comprehensive epidemiological landscape of feline <italic toggle="yes">Mycoplasma</italic> infections across China, demonstrating an aggregate prevalence of 13.37% (579/4329 cases) with significant regional heterogeneity. Elevated detection rates in southwestern China (e.g., Guangxi and Yunnan) reflect humidity‐mediated pathogen persistence, whereas cattery‐associated outbreaks in northern provinces (Heilongjiang, Jilin, and Liaoning) are attributable to population density—the predominant determinant of high positivity rates in intensive husbandry systems. The heightened infection burden within cattery populations necessitates accelerated development of prophylactic and therapeutic countermeasures. Notably, molecular detection of <italic toggle="yes">M. felis</italic> in Central China (Zhejiang, Anhui, Henan, and Shanxi) demonstrated exclusive restriction to stray cat populations. This epidemiologic reservoir warrants imperative vigilance considering China’s 19% expansion in stray feline demographics (CAWS, 2024), establishing novel anthropozoonotic transmission vectors congruent with documented zoonotic capacities of <italic toggle="yes">M. felis</italic> [<xref rid="bib-0017" ref-type="bibr">17</xref>]. Furthermore, a recent surveillance study in Shanghai reported an <italic toggle="yes">M. felis</italic> positivity rate of 18.72% (70/374) in urban stray cats, with the pathogen detected year‐round and across multiple seasons [<xref rid="bib-0020" ref-type="bibr">20</xref>], indicating that clinically healthy stray cats can serve as asymptomatic carriers and play a significant role in the maintenance and transmission of <italic toggle="yes">M. felis</italic> within feline populations [<xref rid="bib-0020" ref-type="bibr">20</xref>].Unexpectedly, 67.8% of <italic toggle="yes">M. felis</italic>‐positive cases represented mono‐infections, challenging the conventional view of <italic toggle="yes">Mycoplasmas</italic> as opportunistic secondary pathogens [<xref rid="bib-0036" ref-type="bibr">36</xref>]. The frequent coinfection with FCV (18.3%) suggests synergistic pathogenesis, consistent with Australian reports detecting FCV and <italic toggle="yes">M. felis</italic> as copathogens in 13% (<italic toggle="yes">n</italic> = 205/1533) of feline URTI cases [<xref rid="bib-0017" ref-type="bibr">17</xref>]. <italic toggle="yes">Mycoplasma felis</italic> infections exhibited significant heterogeneity across different regions. The association between infection and respiratory symptoms was most pronounced in East China and Central China, underscoring the clinical significance of this pathogen in these areas. Although statistically significant differences were also observed in Northeast and South China, the degree of association varied. In contrast, no significant differences were found in North, Northwest, or Southwest China, which may be attributed to variations in sample size or husbandry practices [<xref rid="bib-0019" ref-type="bibr">19</xref>].</p><p>Clinical studies on feline <italic toggle="yes">Mycoplasma</italic> isolates remain limited, and current multiplex qPCR assays for feline respiratory pathogens cannot effectively subtype <italic toggle="yes">M. felis</italic> [<xref rid="bib-0027" ref-type="bibr">27</xref>]. Molecular characterization of corneal scrapings derived from seven feline subjects presenting ulcerative keratitis and keratomalacia yielded definitive etiological attribution to six <italic toggle="yes">M. felis</italic> strains and one <italic toggle="yes">M. gateae</italic> isolate through <italic toggle="yes">16S rRNA</italic> gene amplification, as documented by Gray et al. [<xref rid="bib-0012" ref-type="bibr">12</xref>]. <italic toggle="yes">Mycoplasma gateae</italic>, a species infrequently documented in feline respiratory pathologies but principally linked to arthritis and tenosynovitis, was isolated as a singular occurrence in this investigation. In contrast, the 14 <italic toggle="yes">M. felis</italic> strains underwent selection predicated on geographical distinctiveness and intraspecies nucleotide divergence exceeding 0.5% within <italic toggle="yes">16S rRNA</italic> gene loci, consistent with established taxonomic criteria [<xref rid="bib-0011" ref-type="bibr">11</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>]. Notably, one representative isolate (Brach II) identified in this study exhibited unique nutritional dependency during in vitro culture, along with Morella colony morphology. Critical culture experiments revealed that this strain could only achieve stable passage and clonal purification in medium supplemented with specific amino acids; in basal medium lacking these amino acid supplements, the strain could not be continuously cultured in vitro. This phenomenon suggests that this isolate may possess specific amino acid auxotrophic characteristics, with its growth and metabolism dependent on certain exogenous amino acids. Although previous studies have demonstrated significant differences in amino acid metabolic pathways among different <italic toggle="yes">Mycoplasma</italic> species, reports on amino acid nutritional dependency at the strain level of <italic toggle="yes">M. felis</italic> remain limited. This study reports, for the first time, the discovery of such <italic toggle="yes">M. felis</italic> strains with unique [<xref rid="bib-0037" ref-type="bibr">37</xref>] nutritional dependencies during epidemiological investigation and provides preliminary observations on their basic culture characteristics. However, the precise amino acid requirements, underlying metabolic mechanisms, and potential biological significance of this strain warrant further in‐depth investigation. Integrative analysis of epidemiologically relevant isolates through high‐throughput sequencing, complemented by phylogenetic reconstruction, in vitro culture and colony morphotyping, delineated two novel clades within <italic toggle="yes">M. felis</italic>: the Myco‐type, characterized by classical fried‐egg‐like colonial architecture, and the Morella‐type, exhibiting distinctive mulberry‐structured microcolonies. The dual characteristics of auxotrophy for amino acid–enriched media and ultrastructural congruence with <italic toggle="yes">M. gateae</italic> observed in the Morella clade collectively indicate adaptive genomic minimization. This evolutionary strategy enables persistence within nutrient‐constrained mucosal ecosystems through speciation‐driven metabolic divergence, consistent with established <italic toggle="yes">Mycoplasma</italic> evolutionary paradigms [<xref rid="bib-0038" ref-type="bibr">38</xref>]. Metabolic profiling revealed clade‐specific strategies: both Myco and Morella strains acidified media via glucose fermentation, whereas <italic toggle="yes">M. gateae</italic>‐like isolates (e.g., <italic toggle="yes">M. felis</italic>‐29) exhibited suspected weak alkalinization through arginine deamination.</p><p>Notwithstanding the paucity of clinical evidence regarding antimicrobial resistance in feline <italic toggle="yes">Mycoplasmas</italic> [<xref rid="bib-0039" ref-type="bibr">39</xref>], MIC findings in this research elucidate emergent resistance trends. <italic toggle="yes">Mycoplasma</italic> species are generally considered susceptible to macrolides, tetracyclines, fluoroquinolones, lincosamides, and aminoglycosides, but intrinsically resistant to β‐lactams due to their cell wall‐deficient nature [<xref rid="bib-0024" ref-type="bibr">24</xref>, <xref rid="bib-0032" ref-type="bibr">32</xref>, <xref rid="bib-0038" ref-type="bibr">38</xref>]. Our antimicrobial susceptibility profile reveals that macrolide susceptibility exhibits a clade‐dependent divergence (Morella &gt; <italic toggle="yes">gateae</italic> &gt; Myco), characterized by a pronounced bimodal MIC distribution. The emergence of doxycycline‐resistant strains (<italic toggle="yes">M. felis</italic>‐168 MIC = 32 μg/mL) signals diminished efficacy of first‐line therapeutics, likely driven by agricultural tetracycline misuse [<xref rid="bib-0006" ref-type="bibr">6</xref>]. Universal fluoroquinolone sensitivity (MIC &lt;0.25 μg/mL) supports empirical use, though escalating veterinary fluoroquinolone consumption warrants vigilance. Consequently, evidence‐based stewardship frameworks necessitate integration of antimicrobial susceptibility surveillance with empirical prescribing paradigms. Specifically, implementing colonial morphotyping on primary isolates is advocated‐whereby detection of mulberry‐structured microcolonies indicates deployment of spectrum‐tailored anti‐<italic toggle="yes">Mycoplasmal</italic> agents targeting Morella‐type phenotypes, per CLSI VET08 guidelines. Morella‐type conjunctivitis requires doxycycline as primary therapy with levofloxacin as alternative [<xref rid="bib-0006" ref-type="bibr">6</xref>]; Myco‐type pneumonia necessitates levofloxacin as first‐line with tigecycline as backup agent. Azithromycin should be contraindicated as first‐line therapy due to established resistance determinants [<xref rid="bib-0040" ref-type="bibr">40</xref>] and this study. In scenarios where <italic toggle="yes">Mycoplasma</italic> culture isolation and subsequent morphotyping remain inaccessible, streptomycin sulfate constitutes a validated broad‐spectrum alternative with demonstrated in vitro efficacy against diverse <italic toggle="yes">Mycoplasma</italic> phenotypes.</p><p>H<sub>2</sub>O<sub>2</sub> production was identified as a key in vitro virulence factor (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.87, <italic toggle="yes">p</italic>  &lt; 0.001) [<xref rid="bib-0041" ref-type="bibr">41</xref>]. Highly virulent strains <italic toggle="yes">M. felis</italic>‐8 (Morella type) and <italic toggle="yes">M. felis</italic>‐28 (Myco type) produced H<sub>2</sub>O<sub>2</sub> at concentrations of 52–57 μM/10<sup>8</sup> CCU, a level sufficient to elicit significant oxidative DNA damage and ciliary paralysis in ex vivo feline tracheal explants [<xref rid="bib-0042" ref-type="bibr">42</xref>]. This peroxide‐mediated cytotoxicity explains the histopathological findings: pulmonary tropism triggers alveolar hemorrhage and neutrophil infiltration through ROS‐mediated endothelial damage [<xref rid="bib-0002" ref-type="bibr">2</xref>].</p><p>
+<italic toggle="yes">Mycoplasma</italic> species have been implicated as etiological agents of feline conjunctivitis, lower respiratory tract infections, and polyarthritis [<xref rid="bib-0018" ref-type="bibr">18</xref>, <xref rid="bib-0043" ref-type="bibr">43</xref>]. However, substantial evidence indicate that <italic toggle="yes">M. felis</italic> can cause feline upper respiratory tract infections [<xref rid="bib-0012" ref-type="bibr">12</xref>, <xref rid="bib-0044" ref-type="bibr">44</xref>]. While seemingly contradictory, this study discovered differences in tissue tropism between <italic toggle="yes">M. felis</italic>‐8 (Morella‐type) and <italic toggle="yes">M. felis</italic>‐28 (Myco‐type), with <italic toggle="yes">M. felis</italic>‐8 and <italic toggle="yes">M. felis</italic>‐28 primarily infecting the upper and lower respiratory tracts, respectively. Raspberry‐like adhesins enhance binding to conjunctival epithelium, exacerbating damage, reflecting clade‐specific tissue adaptation; the spherical surface projections of the Morella‐type <italic toggle="yes">M. felis</italic> promote binding to corneal mucins [<xref rid="bib-0041" ref-type="bibr">41</xref>].</p><p>Weak Ab cross‐reactivity exists between the Myco and Morella clades, suggesting the potential for developing an <italic toggle="yes">M. felis</italic> vaccine [<xref rid="bib-0001" ref-type="bibr">1</xref>]. The high autoreactivity of autoantigen Abs and [<xref rid="bib-0017" ref-type="bibr">17</xref>] conserved antigenic epitope regions. These could serve as potential universal immune targets, enabling the development of vaccines based on these [<xref rid="bib-0045" ref-type="bibr">45</xref>] strains to induce more stable and broadly protective immunity. Weakly reactive combinations (e.g., <italic toggle="yes">M. felis</italic>‐6 (Ag) with most Abs and <italic toggle="yes">M. felis</italic>‐29 (Ab) with most Ags) reflect the antigenic uniqueness of some strains. These low‐cross‐reactivity “strain‐specific” isolates represent promising candidates for developing diagnostics with enhanced analytical specificity, thereby eliminating false positives resulting from cross‐reactivity [<xref rid="bib-0046" ref-type="bibr">46</xref>]. This substantiate interpretations of explaining the underdiagnosis of some infections in clinical practice.</p><p>Several limitations of this study should be acknowledged. First, regarding the conclusion on strain virulence, cautious interpretation is warranted. Although clinical symptom scores indicated that cats infected with <italic toggle="yes">M. felis</italic>‐28 exhibited more pronounced clinical manifestations during the observation period, no statistically significant difference in rectal temperature was observed between the two infected groups, suggesting that virulence assessment should integrate multiple parameters. Second, attempts to localize <italic toggle="yes">M. felis</italic> in tissues using dienes staining were hampered by technical instability in tissue sections compared to culture preparations, precluding definitive histological confirmation of bacterial distribution; nevertheless, lesion severity was generally comparable among infected individuals due to stringent preselection of experimental animals (consistent age, breed, housing conditions, and absence of common exogenous viral infections). Third, owing to the current lack of a universally accepted reference strain for <italic toggle="yes">M. felis</italic> in such infection models, this study employed a PBS control as baseline reference and focused on comparative analyses among field isolates, without inclusion of a prototype strain as external calibrator—a common practice in research on emerging pathogens. These limitations underscore the need for future investigations encompassing optimization of tissue staining techniques, establishment of standardized reference systems, and multicenter validation studies.</p></sec><sec id="sec-0020"><title>5. Conclusion</title><p>This study demonstrated that <italic toggle="yes">M. felis</italic> infects 13.37% of Chinese cats, with two novel clades identified: Myco‐type (fried‐egg colonies; lung tropism) and Morella‐type (mulberry‐like colonies; conjunctival tropism). Colonial morphology directly informs targeted therapy: levofloxacin for Myco‐type pneumonia and doxycycline for Morella‐type conjunctivitis. The emergence of macrolide resistance underscores the imperative for reinforced clinical deployment and stewardship of fluoroquinolones. This investigation bridges a critical knowledge gap in the nationwide epidemiology of <italic toggle="yes">M. felis</italic>, while characterization of two novel clades reveals substantial potential for polyvalent vaccine development.</p></sec><sec id="sec-0021"><title>Author Contributions</title><p>Conceptualization: Shengbo Cao, Zijun Ye, and Congrong Wang. Methodology, investigation: Zijun Ye, Congrong Wang, Quanhui Yan, Weihui Li, Mingjun Ye, Luying Li and Yan Zhang. Validation, data curation: Zijun Ye, Quanhui Yan, and Congrong Wang. Writing – original draft preparation: Zijun Ye and Congrong Wang. Writing – review and editing: Shengbo Cao, Zijun Ye, and Congrong Wang. Supervision, project administration: Shengbo Cao. Funding acquisition: Shengbo Cao and Qiuyan Li.</p></sec><sec id="sec-0023"><title>Funding</title><p>This study was supported by the National Key Research and Development Program of China (Grant 2023YFD1800302), the Hubei Provincial Laboratory Animal Research Project (Grant 2023CFA005), the Hubei Special Project for Science Development (Grant 2024CSA0600), and the Wuhan Organization Department Engineering Doctoral Industry‐Academia Collaborative Program.</p></sec><sec id="sec-0024"><title>Disclosure</title><p>All authors have read and agreed to the published version of the manuscript. The funders had no role in the study design, data collection and analysis, interpretation of results, decision to publish, or preparation of the manuscript.</p></sec><sec sec-type="COI-statement" id="sec-0025"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="sec-0022"><title>Acknowledgments</title><p>The authors appreciate all members in their labs for the assistance on animal tests. The authors also thank staff at the electron microscopy (TEM) platform of Institute of Virology, Chinese Academy of Sciences for technical support.</p></ack><sec sec-type="data-availability" id="sec-0027"><title>Data Availability Statement</title><p>All the data are contained within the article.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>R. J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lim</surname>
+<given-names>E. W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ishak</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Ecology of Mycoplasmas in Clinically Healthy Cats</article-title>, <source>Australian Veterinary Journal</source>. (<year>1977</year>) <volume>53</volume>, no. 11, <fpage>515</fpage>–<lpage>518</lpage>, <pub-id pub-id-type="doi">10.1111/j.1751-0813.1977.tb07934.x</pub-id>.<pub-id pub-id-type="pmid">612330</pub-id>
+</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Georgakopoulou</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lempesis</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sklapani</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Trakas</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Spandidos</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Exploring the Pathogenetic Mechanisms of Mycoplasmapneumoniae (Review)</article-title>, <source>Experimental and Therapeutic Medicine</source>. (<year>2024</year>) <volume>28</volume>, no. 1, <pub-id pub-id-type="doi">10.3892/etm.2024.12559</pub-id>, <elocation-id>271</elocation-id>.<pub-id pub-id-type="pmid">38765654</pub-id>
+<pub-id pub-id-type="pmcid">PMC11097136</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Dallmann</surname>
+<given-names>P. R. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lima</surname>
+<given-names>D. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ferraz</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Mycoplasma haemofelis</italic> and ‘Candidatus Mycoplasma Haemominutum’ in Domestic Cats From Pelotas, RS: Molecular Detection and Risk Factors</article-title>, <source>Brazilian Journal of Microbiology</source>. (<year>2025</year>) <volume>56</volume>, no. 3, <fpage>2163</fpage>–<lpage>2168</lpage>, <pub-id pub-id-type="doi">10.1007/s42770-025-01712-y</pub-id>.<pub-id pub-id-type="pmid">40549335</pub-id>
+<pub-id pub-id-type="pmcid">PMC12350854</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Willi</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boretti</surname>
+<given-names>F. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tasker</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>From Haemobartonella to Hemoplasma: Molecular Methods Provide New Insights</article-title>, <source>Veterinary Microbiology</source>. (<year>2007</year>) <volume>125</volume>, no. 3-4, <fpage>197</fpage>–<lpage>209</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2007.06.027</pub-id>.<pub-id pub-id-type="pmid">17706380</pub-id>
+</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Sykes</surname>
+<given-names>J. E.</given-names>
+</string-name>, <article-title>Feline Hemotropic Mycoplasmas</article-title>, <source>Journal of Veterinary Emergency and Critical Care</source>. (<year>2010</year>) <volume>20</volume>, no. 1, <fpage>62</fpage>–<lpage>69</lpage>, <pub-id pub-id-type="doi">10.1111/j.1476-4431.2009.00491.x</pub-id>.<pub-id pub-id-type="pmid">20230435</pub-id>
+</mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Kopecny</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maggs</surname>
+<given-names>D. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Leutenegger</surname>
+<given-names>C. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>L. R.</given-names>
+</string-name>, <article-title>Effects of Famciclovir in Cats With Spontaneous Acute Upper Respiratory Tract Disease</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2020</year>) <volume>22</volume>, no. 6, <fpage>492</fpage>–<lpage>499</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X19857587</pub-id>.<pub-id pub-id-type="pmid">31246133</pub-id>
+<pub-id pub-id-type="pmcid">PMC10814330</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Schulz</surname>
+<given-names>B. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Richter</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Weber</surname>
+<given-names>K.</given-names>
+</string-name>, et al.<article-title>Detection of Feline Mycoplasma Species in Cats With Feline Asthma and Chronic Bronchitis</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2014</year>) <volume>16</volume>, no. 12, <fpage>943</fpage>–<lpage>949</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X14524969</pub-id>.<pub-id pub-id-type="pmid">24574148</pub-id>
+<pub-id pub-id-type="pmcid">PMC11104086</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Fernandez</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Manzanilla</surname>
+<given-names>E. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lloret</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>León</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thibault</surname>
+<given-names>J. C.</given-names>
+</string-name>, <article-title>Prevalence of Feline Herpesvirus-1, Feline Calicivirus, <italic toggle="yes">Chlamydophila felis</italic> and <italic toggle="yes">Mycoplasma felis</italic> DNA and Associated Risk Factors in Cats in Spain With Upper Respiratory Tract Disease, Conjunctivitis and/or Gingivostomatitis</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2017</year>) <volume>19</volume>, no. 4, <fpage>461</fpage>–<lpage>469</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X16634387</pub-id>.<pub-id pub-id-type="pmid">26919892</pub-id>
+<pub-id pub-id-type="pmcid">PMC11119635</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Cole</surname>
+<given-names>B. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Golightly</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ward</surname>
+<given-names>J. R.</given-names>
+</string-name>, <article-title>Characterization of Mycoplasma Strains From Cats</article-title>, <source>Journal of Bacteriology</source>. (<year>1967</year>) <volume>94</volume>, no. 5, <fpage>1451</fpage>–<lpage>1458</lpage>, <pub-id pub-id-type="doi">10.1128/jb.94.5.1451-1458.1967</pub-id>.<pub-id pub-id-type="pmid">4168314</pub-id>
+<pub-id pub-id-type="pmcid">PMC276846</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Kinoshita</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Niwa</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uchida-Fujii</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nukada</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Complete Genome Sequence of <italic toggle="yes">Mycoplasma felis</italic> Strain Myco-2, Isolated From an Equine Tracheal Wash Sample in Japan</article-title>, <source>Microbiology Resource Announcements</source>. (<year>2020</year>) <volume>9</volume>, no. 9, <pub-id pub-id-type="doi">10.1128/MRA.00057-20</pub-id>, <elocation-id>e00057-20</elocation-id>.<pub-id pub-id-type="pmid">32107293</pub-id>
+<pub-id pub-id-type="pmcid">PMC7046814</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Moise</surname>
+<given-names>N. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Crissman</surname>
+<given-names>J. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fairbrother</surname>
+<given-names>J. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Baldwin</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Mycoplasma gateae</italic> Arthritis and Tenosynovitis in Cats: Case Report and Experimental Reproduction of the Disease</article-title>, <source>American Journal of Veterinary Research</source>. (<year>1983</year>) <volume>44</volume>, no. 1, <fpage>16</fpage>–<lpage>21</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.1983.44.01.16</pub-id>.<pub-id pub-id-type="pmid">6824220</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Gray</surname>
+<given-names>L. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ketring</surname>
+<given-names>K. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y. W.</given-names>
+</string-name>, <article-title>Clinical use of 16S rRNA Gene Sequencing to Identify <italic toggle="yes">Mycoplasma felis</italic> and <italic toggle="yes">M. gateae</italic> Associated With Feline Ulcerative Keratitis</article-title>, <source>Journal of Clinical Microbiology</source>. (<year>2005</year>) <volume>43</volume>, no. 7, <fpage>3431</fpage>–<lpage>3434</lpage>, <pub-id pub-id-type="doi">10.1128/JCM.43.7.3431-3434.2005</pub-id>.<pub-id pub-id-type="pmid">16000470</pub-id>
+<pub-id pub-id-type="pmcid">PMC1169116</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Galvao Ferrarini</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mucha</surname>
+<given-names>S. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Parrot</surname>
+<given-names>D.</given-names>
+</string-name>, et al.<article-title>Hydrogen Peroxide Production and Myo-Inositol Metabolism as Important Traits for Virulence of <italic toggle="yes">Mycoplasma hyopneumoniae</italic>
+</article-title>, <source>Molecular Microbiology</source>. (<year>2018</year>) <volume>108</volume>, no. 6, <fpage>683</fpage>–<lpage>696</lpage>, <pub-id pub-id-type="doi">10.1111/mmi.13957</pub-id>.<pub-id pub-id-type="pmid">29624763</pub-id>
+</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Schmidl</surname>
+<given-names>S. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Otto</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lluch-Senar</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>A Trigger Enzyme in <italic toggle="yes">Mycoplasma pneumoniae</italic>: Impact of the Glycerophosphodiesterase GlpQ on Virulence and Gene Expression</article-title>, <source>PLoS Pathogens</source>. (<year>2011</year>) <volume>7</volume>, no. 9, <pub-id pub-id-type="doi">10.1371/journal.ppat.1002263</pub-id>, <elocation-id>e1002263</elocation-id>.<pub-id pub-id-type="pmid">21966272</pub-id>
+<pub-id pub-id-type="pmcid">PMC3178575</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Szczepanek</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boccaccio</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pflaum</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liao</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Geary</surname>
+<given-names>S. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Morrison</surname>
+<given-names>R. P.</given-names>
+</string-name>, <article-title>Hydrogen Peroxide Production From Glycerol Metabolism Is Dispensable for Virulence of <italic toggle="yes">Mycoplasma gallisepticum</italic> in the Tracheas of Chickens</article-title>, <source>Infection and Immunity</source>. (<year>2014</year>) <volume>82</volume>, no. 12, <fpage>4915</fpage>–<lpage>4920</lpage>, <pub-id pub-id-type="doi">10.1128/IAI.02208-14</pub-id>.<pub-id pub-id-type="pmid">25156740</pub-id>
+<pub-id pub-id-type="pmcid">PMC4249280</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Lawrence</surname>
+<given-names>P. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kittichotirat</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McDermott</surname>
+<given-names>J. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bumgarner</surname>
+<given-names>R. E.</given-names>
+</string-name>, <article-title>A Three-Way Comparative Genomic Analysis of <italic toggle="yes">Mannheimia haemolytica</italic> Isolates</article-title>, <source>BMC Genomics</source>. (<year>2010</year>) <volume>11</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/1471-2164-11-535</pub-id>, <elocation-id>535</elocation-id>.<pub-id pub-id-type="pmid">20920355</pub-id>
+<pub-id pub-id-type="pmcid">PMC3091684</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Barrs</surname>
+<given-names>V. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kelman</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ward</surname>
+<given-names>M. P.</given-names>
+</string-name>, <article-title>Feline Upper Respiratory Tract Infection and Disease in Australia</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2019</year>) <volume>21</volume>, no. 10, <fpage>973</fpage>–<lpage>978</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X18813248</pub-id>.<pub-id pub-id-type="pmid">30465616</pub-id>
+<pub-id pub-id-type="pmcid">PMC11132241</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Robin</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bigay</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Touzet</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Le Boedec</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Clinical and Prognostic Relevance of <italic toggle="yes">Mycoplasma felis</italic> PCR Detection in Feline Lower Respiratory Tract Disease</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2024</year>) <volume>26</volume>, no. 12, <pub-id pub-id-type="doi">10.1177/1098612X241297870</pub-id>, <elocation-id>1098612x241297870</elocation-id>.<pub-id pub-id-type="pmcid">PMC11682572</pub-id><pub-id pub-id-type="pmid">39718117</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>Q.</given-names>
+</string-name>, et al.<article-title>Epidemiological Investigation of Feline Upper Respiratory Tract Infection Encourages a Geographically Specific FCV Vaccine</article-title>, <source>Veterinary Sciences</source>. (<year>2023</year>) <volume>10</volume>, no. 1, <pub-id pub-id-type="doi">10.3390/vetsci10010046</pub-id>, <elocation-id>46</elocation-id>.<pub-id pub-id-type="pmid">36669047</pub-id>
+<pub-id pub-id-type="pmcid">PMC9864582</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ju</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, et al.<article-title>Epidemiological Surveillance of Respiratory Diseases in Urban Stray Cats in Shanghai</article-title>, <source>Animals</source>. (<year>2024</year>) <volume>14</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/ani14111562</pub-id>, <elocation-id>1562</elocation-id>.<pub-id pub-id-type="pmid">38891609</pub-id>
+<pub-id pub-id-type="pmcid">PMC11171251</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Umar</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Muhammad</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mouzahim</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Burden of Common Respiratory Pathogens Among Cats in China</article-title>, <source>Veterinary Medicine and Science</source>. (<year>2025</year>) <volume>11</volume>, no. 1, <pub-id pub-id-type="doi">10.1002/vms3.70082</pub-id>, <elocation-id>e70082</elocation-id>.<pub-id pub-id-type="pmid">39575527</pub-id>
+<pub-id pub-id-type="pmcid">PMC11582471</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Long</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>H.</given-names>
+</string-name>, et al.<article-title>Isolation and Characterization of Chlamydia Felis and Its Pathogenesis in Cats</article-title>, <source>Veterinary Microbiology</source>. (<year>2024</year>) <volume>295</volume>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2024.110128</pub-id>, <elocation-id>110128</elocation-id>.<pub-id pub-id-type="pmid">38851154</pub-id>
+</mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="book" id="cit-0023">
+<string-name name-style="western">
+<surname>Pet Data Association for the Pet Industry (P.D.A.P.I.)</surname>
+</string-name>, <article-title>2025 Chinese Pet Industry White Paper</article-title>, <year>2025</year>, <publisher-name>Industry (Pet Data Association for the Pet Industry)</publisher-name>, Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.petdata.cn/reportshop_7412281302908928.html" ext-link-type="uri">https://www.petdata.cn/reportshop_7412281302908928.html</ext-link>.</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Gautier-Bouchardon</surname>
+<given-names>A. V.</given-names>
+</string-name>, <article-title>Antimicrobial Resistance in <italic toggle="yes">Mycoplasma</italic> spp</article-title>, <source>Microbiology Spectrum</source>. (<year>2018</year>) <volume>6</volume>, no. 4, <pub-id pub-id-type="doi">10.1128/microbiolspec.ARBA-0030-2018</pub-id>, <elocation-id>ARBA-0030-2018</elocation-id>.<pub-id pub-id-type="pmcid">PMC11633602</pub-id><pub-id pub-id-type="pmid">30003864</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Coutts</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dawson</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Binns</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hart</surname>
+<given-names>C. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gaskell</surname>
+<given-names>C. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gaskell</surname>
+<given-names>R. M.</given-names>
+</string-name>, <article-title>Studies on Natural Transmission of <italic toggle="yes">Bordetella bronchiseptica</italic> in Cats</article-title>, <source>Veterinary Microbiology</source>. (<year>1996</year>) <volume>48</volume>, no. 1-2, <fpage>19</fpage>–<lpage>27</lpage>, <pub-id pub-id-type="doi">10.1016/0378-1135(95)00128-X</pub-id>.<pub-id pub-id-type="pmid">8701574</pub-id>
+</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Brown</surname>
+<given-names>D. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McLaughlin</surname>
+<given-names>G. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Brown</surname>
+<given-names>M. B.</given-names>
+</string-name>, <article-title>Taxonomy of the Feline Mycoplasmas <italic toggle="yes">Mycoplasma felifaucium</italic>, <italic toggle="yes">Mycoplasma feliminutum</italic>, <italic toggle="yes">Mycoplasma felis</italic>, <italic toggle="yes">Mycoplasma gateae</italic>, Mycoplasma Leocaptivus, <italic toggle="yes">Mycoplasma leopharyngis</italic>, and <italic toggle="yes">Mycoplasma simbae</italic> by 16S rRNA Gene Sequence Comparisons</article-title>, <source>International Journal of Systematic Bacteriology</source>. (<year>1995</year>) <volume>45</volume>, no. 3, <fpage>560</fpage>–<lpage>564</lpage>, <pub-id pub-id-type="doi">10.1099/00207713-45-3-560</pub-id>.<pub-id pub-id-type="pmid">8590684</pub-id>
+</mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Framst</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>D`Andrea</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baquero</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Maboni</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Development of a Long-Read Next Generation Sequencing Workflow for Improved Characterization of Fastidious Respiratory Mycoplasmas</article-title>, <source>Microbiology</source>. (<year>2022</year>) <volume>168</volume>, no. 11, <pub-id pub-id-type="doi">10.1099/mic.0.001249</pub-id>, <elocation-id>001249</elocation-id>.<pub-id pub-id-type="pmid">36374163</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Tree Visualization By One Table (tvBOT): A Web Application for Visualizing, Modifying and Annotating Phylogenetic Trees</article-title>, <source>Nucleic Acids Research</source>. (<year>2023</year>) <volume>51</volume>, no. W1, <fpage>W587</fpage>–<lpage>W592</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkad359</pub-id>.<pub-id pub-id-type="pmid">37144476</pub-id>
+<pub-id pub-id-type="pmcid">PMC10320113</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Musetti</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Dienes’ Staining and Light Microscopy for Phytoplasma Visualization</article-title>, <source>Methods in Molecular Biology</source>. (<year>2013</year>) <volume>938</volume>, <fpage>109</fpage>–<lpage>113</lpage>, <pub-id pub-id-type="doi">10.1007/978-1-62703-089-2</pub-id>.<pub-id pub-id-type="pmid">22987409</pub-id>
+</mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Centrifugation-Based Purification Protocol Optimization Enhances Structural Preservation of Nucleopolyhedrovirus Budded Virion Envelopes</article-title>, <source>Insects</source>. (<year>2025</year>) <volume>16</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/insects16040424</pub-id>, <elocation-id>424</elocation-id>.<pub-id pub-id-type="pmid">40332984</pub-id>
+<pub-id pub-id-type="pmcid">PMC12027964</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="book" id="cit-0031">
+<string-name name-style="western">
+<surname>Waites</surname>
+<given-names>K. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bade</surname>
+<given-names>D. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bébéar</surname>
+<given-names>C.</given-names>
+</string-name>, et al.<part-title>CLSI Standards: Guidelines for Health Care Excellence</part-title>, <source>Methods for Antimicrobial Susceptibility Testing for Human Mycoplasmas; Approved Guideline</source>, <year>2011</year>, <publisher-name>Clinical and Laboratory Standards Institute</publisher-name>.<pub-id pub-id-type="pmid">31339681</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="miscellaneous" id="cit-0032">
+<article-title>Copyright ©2011 Clinical and Laboratory Standards Institute.; Except as stated below, any reproduction of content from a CLSI copyrighted standard, guideline, companion product, or other material requires express written consent from CLSI. All rights reserved. Interested parties may send permission requests to permissions@clsi.org.; CLSI hereby grants permission to each individual member or purchaser to make a single reproduction of this publication for use in its laboratory procedure manual at a single site. To request permission to use this publication in any other manner, e-mail permissions@clsi.org.</article-title>.</mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>H. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McDowall</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Parker</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kaufman</surname>
+<given-names>E. I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Caswell</surname>
+<given-names>J. L.</given-names>
+</string-name>, <article-title>Changes in Antimicrobial Susceptibility Profiles of <italic toggle="yes">Mycoplasma bovis</italic> over Time</article-title>, <source>Canadian Journal of Veterinary Research-Revue Canadienne De Recherche Veterinaire</source>. (<year>2019</year>) <volume>83</volume>, no. 1, <fpage>34</fpage>–<lpage>41</lpage>, <pub-id pub-id-type="doi">10.1128/AAC.01983-16</pub-id>.<pub-id pub-id-type="pmid">30670900</pub-id>
+<pub-id pub-id-type="pmcid">PMC6318825</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Biological Characteristics of Feline Calicivirus Epidemic Strains in China and Screening of Broad-Spectrum Protective Vaccine Strains</article-title>, <source>Vaccines</source>. (<year>2023</year>) <volume>11</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/vaccines11121858</pub-id>, <elocation-id>1858</elocation-id>.<pub-id pub-id-type="pmid">38140261</pub-id>
+<pub-id pub-id-type="pmcid">PMC10747013</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shang</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Development of the General Chapters of the Chinese Pharmacopoeia 2020 Edition: A Review</article-title>, <source>Journal of Pharmaceutical Analysis</source>. (<year>2021</year>) <volume>11</volume>, no. 4, <fpage>398</fpage>–<lpage>404</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpha.2021.05.001</pub-id>.<pub-id pub-id-type="pmid">34513116</pub-id>
+<pub-id pub-id-type="pmcid">PMC8424356</pub-id></mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>T. F.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Herrmann</surname>
+<given-names>E. C.</given-names>Jr</string-name>, <article-title>Possible Influence of Antibiotic Therapy on Usefulness of Metabolic Inhibition Test for Diagnosis of <italic toggle="yes">Mycoplasma pneumoniae</italic> Infections</article-title>, <source>Applied Microbiology</source>. (<year>1971</year>) <volume>21</volume>, no. 1, <fpage>160</fpage>–<lpage>161</lpage>, <pub-id pub-id-type="doi">10.1128/am.21.1.160-161.1971</pub-id>.<pub-id pub-id-type="pmid">5099762</pub-id>
+<pub-id pub-id-type="pmcid">PMC377140</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Chalker</surname>
+<given-names>V. J.</given-names>
+</string-name>, <article-title>Canine Mycoplasmas</article-title>, <source>Research in Veterinary Science</source>. (<year>2005</year>) <volume>79</volume>, no. 1, <fpage>1</fpage>–<lpage>8</lpage>, <pub-id pub-id-type="doi">10.1016/j.rvsc.2004.10.002</pub-id>.<pub-id pub-id-type="pmid">15894017</pub-id>
+</mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Leach</surname>
+<given-names>R. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Erno</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Macowan</surname>
+<given-names>K. J.</given-names>
+</string-name>, <article-title>Proposal for Designation of F38-Type Caprine Mycoplasmas as <italic toggle="yes">Mycoplasma capricolum</italic> subsp. capripneumoniae subsp. nov. and Consequent Obligatory Relegation of Strains Currently Classified as <italic toggle="yes">M. capricolum</italic> (Tully, Barile, Edward, Theodore, and Erno 1974) to an Additional New Subspecies, <italic toggle="yes">M. capricolum</italic> subsp. <italic toggle="yes">capricolum</italic> subsp. nov.</article-title>, <source>International Journal of Systematic Bacteriology</source>. (<year>1993</year>) <volume>43</volume>, no. 3, <fpage>603</fpage>–<lpage>605</lpage>, <pub-id pub-id-type="doi">10.1099/00207713-43-3-603</pub-id>.<pub-id pub-id-type="pmid">8347517</pub-id>
+</mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Reed</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Simpson</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ayling</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nicholas</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gunn-Moore</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Mycoplasma Species in Cats With Lower Airway Disease: Improved Detection and Species Identification Using a Polymerase Chain Reaction Assay</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2012</year>) <volume>14</volume>, no. 12, <fpage>833</fpage>–<lpage>840</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X12451796</pub-id>.<pub-id pub-id-type="pmid">22718951</pub-id>
+<pub-id pub-id-type="pmcid">PMC11108003</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yun</surname>
+<given-names>K. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>E. H.</given-names>
+</string-name>, <article-title>Antimicrobial Therapy of Macrolide-Resistant Mycoplasma Pneumoniae Pneumonia in Children</article-title>, <source>Expert Review of Anti-infective Therapy</source>. (<year>2018</year>) <volume>16</volume>, no. 1, <fpage>23</fpage>–<lpage>34</lpage>, <pub-id pub-id-type="doi">10.1080/14787210.2018.1414599</pub-id>.<pub-id pub-id-type="pmid">29212389</pub-id>
+</mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Kompare</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Litster</surname>
+<given-names>A. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Leutenegger</surname>
+<given-names>C. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Weng</surname>
+<given-names>H. Y.</given-names>
+</string-name>, <article-title>Randomized Masked Controlled Clinical Trial to Compare 7-Day and 14-Day Course Length of Doxycycline in the Treatment of <italic toggle="yes">Mycoplasma felis</italic> Infection in Shelter Cats</article-title>, <source>Comparative Immunology, Microbiology and Infectious Diseases</source>. (<year>2013</year>) <volume>36</volume>, no. 2, <fpage>129</fpage>–<lpage>135</lpage>, <pub-id pub-id-type="doi">10.1016/j.cimid.2012.11.001</pub-id>.<pub-id pub-id-type="pmid">23246249</pub-id>
+</mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Blötz</surname>
+<given-names>C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Stülke</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Glycerol Metabolism and Its Implication in Virulence in Mycoplasma</article-title>, <source>FEMS Microbiology Reviews</source>. (<year>2017</year>) <volume>41</volume>, no. 5, <fpage>640</fpage>–<lpage>652</lpage>, <pub-id pub-id-type="doi">10.1093/femsre/fux033</pub-id>.<pub-id pub-id-type="pmid">28961963</pub-id>
+</mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Beauchamp</surname>
+<given-names>D. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>da Costa</surname>
+<given-names>R. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Premanandan</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Burns</surname>
+<given-names>C. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cui</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Daniels</surname>
+<given-names>J. B.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Mycoplasma felis</italic>-Associated Meningoencephalomyelitis in a Cat</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2011</year>) <volume>13</volume>, no. 2, <fpage>139</fpage>–<lpage>143</lpage>, <pub-id pub-id-type="doi">10.1016/j.jfms.2010.10.004</pub-id>.<pub-id pub-id-type="pmid">21177132</pub-id>
+<pub-id pub-id-type="pmcid">PMC7129726</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Foster</surname>
+<given-names>S. F.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Lower Respiratory Tract Infections in Cats</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2011</year>) <volume>13</volume>, no. 5, <fpage>313</fpage>–<lpage>332</lpage>, <pub-id pub-id-type="doi">10.1016/j.jfms.2011.03.009</pub-id>.<pub-id pub-id-type="pmid">21515220</pub-id>
+<pub-id pub-id-type="pmcid">PMC7129729</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>Foster</surname>
+<given-names>S. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Braddock</surname>
+<given-names>J. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Malik</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>A Retrospective Analysis of Feline Bronchoalveolar Lavage Cytology and Microbiology (1995-2000</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2004</year>) <volume>6</volume>, no. 3, <fpage>189</fpage>–<lpage>198</lpage>, <pub-id pub-id-type="doi">10.1016/j.jfms.2003.12.001</pub-id>.<pub-id pub-id-type="pmid">15135356</pub-id>
+<pub-id pub-id-type="pmcid">PMC10822342</pub-id></mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Morris</surname>
+<given-names>J. S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Dawson</surname>
+<given-names>P. A.</given-names>
+</string-name>, <article-title>Pathogens that Infect Mammalian Cells via Sulfonated Glycosaminoglycans</article-title>, <source>Frontiers in Cellular and Infection Microbiology</source>. (<year>2025</year>) <volume>15</volume>, <pub-id pub-id-type="doi">10.3389/fcimb.2025.1613923</pub-id>, <elocation-id>1613923</elocation-id>.<pub-id pub-id-type="pmid">40557318</pub-id>
+<pub-id pub-id-type="pmcid">PMC12185431</pub-id></mixed-citation></ref></ref-list><app-group><app id="app-0001" content-type="appendix"><sec id="sec-0028"><title>Appendix 1</title><p>Validation of indirect ELISA for <italic toggle="yes">Mycoplasma felis</italic> antibody detection.</p><p>The indirect ELISA method for detecting <italic toggle="yes">M. felis</italic> antibodies was established in‐house, with optimized parameters and validation indicators as follows:<list list-type="simple"><list-item><label>–</label><p>Antigen coating concentration: Optimal coating concentration was 1 mg/L.</p></list-item><list-item><label>–</label><p>Blocking conditions: Blocking with 2% BSA at 37°C for 45 min.</p></list-item><list-item><label>–</label><p>Serum dilution and incubation time: Optimal serum dilution was 1:128, incubated at 37°C for 45 min.</p></list-item><list-item><label>–</label><p>Secondary antibody dilution and incubation time: Optimal HRP–conjugated secondary antibody dilution was 1:5,000, incubated at 37°C for 45 min.</p></list-item><list-item><label>–</label><p>Cut‐off value determination: The cut‐off value was calculated as <italic toggle="yes">D</italic>
+<sub>450</sub> = 0.352, based on the mean <italic toggle="yes">D</italic>
+<sub>450</sub> value of 61 known negative sera plus twice the standard deviation.</p></list-item><list-item><label>–</label><p>Titer determination criteria: The ELISA antibody titer was defined as the reciprocal of the highest serum dilution at which the absorbance value exceeded 2.1 times the mean value of the negative control.</p></list-item></list>
+</p></sec><sec id="sec-0029"><title>Appendix 2</title><p>Reaction system and conditions for commercial quintuple qPCR assay.</p><p>The GLinx feline respiratory disease profile commercial qPCR kit was used for detection of feline respiratory pathogens. The optimized reaction system and cycling parameters were as follows:<list list-type="simple"><list-item><label>–</label><p>Reaction system (total volume 50 μL):<list list-type="simple"><list-item><label>–</label><p>Primer mix (four pairs of forward and reverse primers): 1 μL each</p></list-item><list-item><label>–</label><p>FCV cDNA template: 1 μL</p></list-item><list-item><label>–</label><p>FHV‐1, <italic toggle="yes">Mycoplasma felis</italic>, <italic toggle="yes">Chlamydia felis</italic>, and Bordetella bronchiseptica (<italic toggle="yes">Bb</italic>) DNA templates: 1 μL each</p></list-item><list-item><label>–</label><p>GoldStar mix (green): supplemented to 50 μL</p></list-item></list>
+</p></list-item><list-item><label>–</label><p>Amplification conditions:<list list-type="simple"><list-item><label>–</label><p>Annealing temperature optimization range: 51.7–60°C, with optimal annealing temperature determined as 60°C (providing the clearest target bands)</p></list-item><list-item><label>–</label><p>Cycling parameters: 95°C for 5 min (initial denaturation); 40 cycles of 95°C for 15 s and 60°C for 30 s (fluorescence acquisition)</p></list-item></list>
+</p></list-item><list-item><label>–</label><p>Sensitivity validation:<list list-type="simple"><list-item><label>–</label><p>Minimum detectable concentration for FCV target gene: 1 × 10<sup>−5</sup> ng/μL</p></list-item><list-item><label>–</label><p>Minimum detectable concentration for FHV‐1 target gene: 1 × 10<sup>−4</sup> ng/μL</p></list-item><list-item><label>–</label><p>Minimum detectable concentration for <italic toggle="yes">M. felis</italic> target gene: 1 × 10<sup>−3</sup> ng/μL</p></list-item><list-item><label>–</label><p>Minimum detectable concentration for <italic toggle="yes">C. felis</italic> target gene: 1 × 10<sup>−4</sup> ng/μL</p></list-item><list-item><label>–</label><p>Minimum detectable concentration for <italic toggle="yes">Bb</italic> target gene: 1 × 10<sup>−4</sup> ng/μL</p></list-item></list>
+</p></list-item></list>
+</p></sec></app></app-group></back></article></pmc-articleset>

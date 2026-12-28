@@ -1,0 +1,712 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vmi4827011" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Int</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Int</journal-id><journal-id journal-id-type="pmc-domain-id">1219</journal-id><journal-id journal-id-type="pmc-domain">vmi</journal-id><journal-id journal-id-type="nlm-id">101524203</journal-id><journal-id journal-id-type="publisher-id">VMI</journal-id><journal-title-group><journal-title>Veterinary Medicine International</journal-title></journal-title-group><issn pub-type="ppub">2090-8113</issn><issn pub-type="epub">2042-0048</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13243206</article-id><article-id pub-id-type="pmcid-ver">PMC13243206.1</article-id><article-id pub-id-type="pmcaid">13243206</article-id><article-id pub-id-type="pmcaiid">13243206</article-id><article-id pub-id-type="pmid">42267211</article-id><article-id pub-id-type="doi">10.1155/vmi/4827011</article-id><article-id pub-id-type="publisher-id">VMI4827011</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>A Pilot Study Investigating the Clinically Significant Association Between Overweight, Hyperlipidemia, and Insulin Resistance in Dogs With Chronic Liver Disease</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Cogozzo</surname><given-names initials="A">Aurora</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-9357-7275</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Habermaass</surname><given-names initials="V">Verena</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0340-0192</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Dini</surname><given-names initials="R">Rebecca</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-7088-4525</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>dinirebecca35@gmail.com</email></address></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Lippi</surname><given-names initials="I">Ilaria</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3595-6067</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Pasquini</surname><given-names initials="A">Anna</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Pierini</surname><given-names initials="A">Alessio</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9336-5150</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Marchetti</surname><given-names initials="V">Veronica</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6099-6223</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><contrib-group><contrib id="cr-0008" contrib-type="editor"><name name-style="western"><surname>Viegas</surname><given-names initials="C">Carlos</given-names></name><address><email>cviegas@utad.pt</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Sciences</named-content>, <institution>University of Pisa</institution>, <city>Pisa</city>, <country>Italy</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://unipi.it" ext-link-type="uri">unipi.it</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Centro Veterinario Pisani-Carli-Chiodo</institution>, <city>Luni Mare</city>, <country>Italy</country>
+</aff><pub-date pub-type="epub"><day>07</day><month>6</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">504030</issue-id><elocation-id>4827011</elocation-id><history><date date-type="rev-recd"><day>25</day><month>2</month><year>2026</year></date><date date-type="received"><day>11</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>12</day><month>5</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>06</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>09</day><month>06</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 17:42:20.280"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Aurora Cogozzo et al. Veterinary Medicine International published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMI-2026-4827011.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMI-2026-4827011.pdf"/><abstract><p>The liver plays a central role in glucose and lipid metabolism. In human medicine, glucose metabolism alterations and insulin resistance are commonly associated with chronic liver disease (CLD), particularly in metabolic dysfunction–associated steatotic liver disease (MASLD). In veterinary medicine, however, the role of glucose metabolism in CLD remains poorly understood. We enrolled 67 client‐owned dogs, including healthy controls, hepatopathic dogs with (metabolic hepatopathy [MH]) or without (non‐metabolic hepatopathy [non‐MH]) metabolic factors such as overweight and hyperlipidemia, chronic kidney disease (CKD) dogs, and hyperlipidemic CKD (CKD HL) dogs. We measured serum liver enzymes, triglycerides, cholesterol, glucose, fructosamine, and insulin. Insulin resistance was assessed using the homeostasis model assessment for insulin resistance index (HOMA‐IR). Our findings revealed significantly elevated HOMA‐IR values in MH dogs compared to all other groups (median: MH—6.89; non‐MH—3.71; CKD—2.19; CKD HL—1.36; healthy—3.20). This increase occurred despite no significant differences in serum glucose and fructosamine concentrations. Results suggest the presence of insulin resistance in dogs with MH. HOMA‐IR was not correlated with liver biochemical parameters (ALT, ALP, and bilirubin) but showed a positive correlation with hypertriglyceridemia. As this is a pilot study, further research is needed to clarify the role of insulin resistance in canine hepatopathies.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">canine liver disease</kwd><kwd id="kwd-0002">cholesterol</kwd><kwd id="kwd-0003">chronic hepatopathy</kwd><kwd id="kwd-0004">HOMA-IR</kwd><kwd id="kwd-0005">insulin resistance</kwd><kwd id="kwd-0006">metabolic</kwd><kwd id="kwd-0007">obesity</kwd><kwd id="kwd-0008">steatosis</kwd><kwd id="kwd-0009">triglycerides</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Universita degli Studi di Pisa</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>CRUI - CARE</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="3"/><ref-count count="46"/><page-count count="9"/><word-count count="4830"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.0 mode:remove_FC converted:07.06.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vmi4827011-cit-2001">
+<string-name name-style="western">
+<surname>Cogozzo</surname>, <given-names>Aurora</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Habermaass</surname>, <given-names>Verena</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dini</surname>, <given-names>Rebecca</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lippi</surname>, <given-names>Ilaria</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pasquini</surname>, <given-names>Anna</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pierini</surname>, <given-names>Alessio</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Marchetti</surname>, <given-names>Veronica</given-names>
+</string-name>, 
+<article-title>A Pilot Study Investigating the Clinically Significant Association Between Overweight, Hyperlipidemia, and Insulin Resistance in Dogs With Chronic Liver Disease</article-title>, 
+<source>Veterinary Medicine International</source>, <volume>2026</volume>, <elocation-id>4827011</elocation-id>, 9 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/vmi/4827011</pub-id>
+<pub-id pub-id-type="pmcid">PMC13243206</pub-id><pub-id pub-id-type="pmid">42267211</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Carlos Viegas</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>The liver plays a pivotal role in glucose and lipid metabolism through several pathways interacting with adipose tissue, gut, skeletal muscles, and kidneys [<xref rid="bib-0001" ref-type="bibr">1</xref>]. Any disruption in this complex system can lead to the development of insulin resistance (IR), which is defined as “the presence of varying degrees of interference of insulin action on target cells” [<xref rid="bib-0002" ref-type="bibr">2</xref>].</p><p>In human medicine, disorders of glucose metabolism and IR are commonly associated with chronic liver disease (CLD). CLD refers to a spectrum of chronic conditions characterized by hepatocellular injury, inflammation, and alterations in hepatic circulation and biliary function. These disorders are progressive in nature and may ultimately lead to fibrosis, cirrhosis, and liver failure [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>]. The underlying mechanisms of glucose dysmetabolism and IR vary among the different forms of CLD [<xref rid="bib-0005" ref-type="bibr">5</xref>–<xref rid="bib-0007" ref-type="bibr">7</xref>]. For example, in chronic viral hepatitis, the hepatitis C virus (HCV) can promote steatosis by its protein disturbing insulin signaling pathway. While there is some evidence linking hepatitis B virus (HBV) to IR, the underlying mechanisms remain unclear [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>]. Moreover, scientific evidence supports the presence of IR in chronic autoimmune liver diseases, such as autoimmune hepatitis (AIH), potentially driven by chronic inflammatory stimuli [<xref rid="bib-0010" ref-type="bibr">10</xref>]. There is strong evidence supporting the association between IR and metabolic dysfunction–associated steatotic liver disease (MASLD), which is a pathological condition that affects 30% of the adult population worldwide [<xref rid="bib-0011" ref-type="bibr">11</xref>]. MASLD is primarily defined by the accumulation of triglycerides within hepatocytes, with disturbances in glucose and lipid metabolism being the main drivers of steatotic liver disease [<xref rid="bib-0012" ref-type="bibr">12</xref>]. Both altered glucid and lipidic metabolisms exacerbate each other and contribute to the progression of CLD [<xref rid="bib-0012" ref-type="bibr">12</xref>]. IR reduces the inhibition of lipolysis, leading to increased serum free fatty acid concentrations. This contributes to the worsening of hepatic steatosis and the development of processes such as oxidative stress and lipotoxicity that can further promote IR [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0014" ref-type="bibr">14</xref>]. To date, MASLD is characterized by hepatocellular steatosis and metabolic syndrome, which is defined by the presence of at least one of the following criteria: elevated body mass index, high triglycerides, hyperglycemia, hypertension, and low HDL cholesterol [<xref rid="bib-0015" ref-type="bibr">15</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>]. Both metabolic dysfunction and liver steatosis might contribute to the progression of MASLD toward metabolic dysfunction–associated steatohepatitis (MASH) and liver fibrosis, ultimately leading to cirrhosis [<xref rid="bib-0011" ref-type="bibr">11</xref>, <xref rid="bib-0015" ref-type="bibr">15</xref>].</p><p>In veterinary medicine, the role of lipid metabolism in CLD remains poorly understood [<xref rid="bib-0017" ref-type="bibr">17</xref>]. Hyperlipidemia is frequently observed in dogs with hepatopathies, often associated with cholestasis, endocrine disorders, dietary factors, or genetic predisposition [<xref rid="bib-0018" ref-type="bibr">18</xref>–<xref rid="bib-0020" ref-type="bibr">20</xref>]. A recent study showed a link between hepatocellular lipid accumulation and hepatic inflammation, associating hepatic inflammatory changes with conditions such as hyperlipidemia, obesity, biliary tract disease, and endocrinopathies [<xref rid="bib-0021" ref-type="bibr">21</xref>].</p><p>Although IR in dogs has been documented in pathologic conditions such as Cushing’s syndrome, hypothyroidism, obesity, elevated progesterone levels, and other morbidities (i.e., inflammatory and traumatic status and pheochromocytoma) [<xref rid="bib-0022" ref-type="bibr">22</xref>–<xref rid="bib-0025" ref-type="bibr">25</xref>], to the best of the authors’ knowledge, no previous studies have evaluated IR in dogs with CLD.</p><p>The aim of this study was to assess the prevalence and magnitude of IR in dogs with CLD with and without metabolic factors such as hyperlipidemia and overweight. To achieve this aim, we compared dogs with CLD to healthy dogs and to dogs with chronic kidney disease (CKD), with and without hyperlipidemia.</p><p>We hypothesized that dogs with CLD and concurrent hyperlipidemia and/or overweight would exhibit IR, similarly to findings in human medicine. We also considered that, while hyperlipidemia may contribute to IR, CLD itself could play a significant role in the development of this condition.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><p>This retrospective study was carried out in accordance with the Declaration of Helsinki and received approval from the Ethics Committee of the University of Pisa (protocol code no. 04/2025, approval date: 21/01/2025).</p><p>We enrolled client‐owned dogs referred to the Internal Medicine Service of the Veterinary Teaching Hospital of the University of Pisa between January 2024 and June 2025 with a diagnosis of CLD.</p><p>The diagnosis of CLD was based on a persistent (&gt; 2 months) increase of two or more liver enzymes between alkaline phosphatase (ALP) &gt; 250 U/L (reference range [RR]: 45–250 U/L), gamma‐glutamyl transferase (GGT) &gt; 11 U/L (RR: 2–11 U/L), alanine aminotransferase (ALT) &gt; 70 U/I (RR: 20–70 U/L), aspartate aminotransferase (AST) &gt; 40 U/L (RR: 15–40 U/L), and concurrent hepatobiliary ultrasound alteration. Identified ultrasound abnormalities consisted of diffuse hyperechoic parenchyma, alterations in liver size and/or margins, presence of hepatic nodules suggestive of benign hyperplastic changes, abnormalities of the gallbladder wall, characterized by thickening and increased echogenicity, as well as alterations in its contents (such as mucoceles, biliary sludge not influenced by gravity, and cholelithiasis), chronic dilatation of intrahepatic bile ducts or the common bile duct, and mineral deposits within the intrahepatic biliary system [<xref rid="bib-0026" ref-type="bibr">26</xref>].</p><p>Among dogs diagnosed with CLD, we identified two groups: those presenting with metabolic factors—specifically hyperlipidemia and/or overweight—were classified as having metabolic hepatopathy (MH), while those without such evidence were classified as non‐metabolic hepatopathy (non‐MH). Hyperlipidemia was defined as a 12‐h fasting serum cholesterol concentration &gt; 280 mg/dL (RR: 120–280 mg/dL) and/or triglyceride concentration &gt; 90 mg/dL (RR: 25–90 mg/dL). Overweight was defined as a body condition score (BCS) greater than 5 on a 9‐point scale.</p><p>Exclusion criteria included diabetes, hypothyroidism, hyperadrenocorticism, hepatic neoplasia, and vascular disorders of the liver (e.g., portosystemic shunt and portal hypoplasia) based on medical records, laboratory results, and imaging diagnostics. According to these criteria, dogs with significant comorbidities (e.g., cardiac, oncologic, hematologic, or infectious diseases) were also excluded.</p><p>Three control groups were included: healthy blood donors, hyperlipidemic nephropathic dogs (CKD HL), and nephropathic dogs without hyperlipidemia (CKD). Healthy dogs must show normal body weight, no evidence of hyperlipidemia, and unremarkable physical examination and hematobiochemical analysis. Dogs were classified as nephropathic (CKD) if they had a serum creatinine concentration greater than 1.5 mg/dL (RR: 0.6–1.5 mg/dL) and a confirmed diagnosis of CKD based on historical, clinical, ultrasonographic, and biochemical criteria. To meet inclusion criteria, CKD HL dogs must not be overweight, despite their hyperlipidemia status. Dogs with CKD and concurrent liver disease (defined as an increase in two or more liver enzymes accompanied by hepatobiliary abnormalities on ultrasound) were excluded. Dogs with nephrotic syndrome were also excluded; this was defined by the presence of proteinuria (persistent UPC ratio &gt; 0.3), hypoalbuminemia (albumin &lt; 2.6 g/dL), hypercholesterolemia (cholesterol &gt; 280 mg/dL), and peripheral edema or ascites.</p><p>Serum liver enzymes, total bilirubin, triglycerides, cholesterol, glucose, fructosamine, total protein, albumin, creatinine, and urea were evaluated. Exceeding frozen serum from the included patients was stored at −80°C for no longer than 6 months and was analyzed with SAT‐450 biochemical analyzer (Assel S.r.l., Rome, Italy). Data on insulin stability in canine serum stored at −80°C are lacking; however, studies in cats (stable up to 15 months) [<xref rid="bib-0027" ref-type="bibr">27</xref>] and humans (stable for over 5 years) [<xref rid="bib-0028" ref-type="bibr">28</xref>] suggest good long‐term stability at this temperature.</p><p>Serum concentrations of insulin were measured using commercially available canine specific assays (Insulin ELISA kit, Mercodia, Uppsala, Sweden; code: 10‐1203‐01) [<xref rid="bib-0029" ref-type="bibr">29</xref>]. IR was assessed by calculating the homeostasis model assessment for insulin resistance index (HOMA‐IR). HOMA‐IR was calculated with the linear approximation formulas ([glucose] × [insulin]/22.5) with glucose and insulin concentrations expressed in mmol/L and μU/mL, respectively [<xref rid="bib-0030" ref-type="bibr">30</xref>, <xref rid="bib-0031" ref-type="bibr">31</xref>].</p><p>Statistical analysis was conducted using the software GraphPad Prism (Version 9, GraphPad Software, San Diego, CA, USA). Normal distributions of data were investigated through the Kolmogorov–Smirnov test. Continuous variables (age, HOMA‐IR, and biochemical parameters) were compared between groups with unpaired nonparametric tests (Kruskal–Wallis if &gt; 2 groups and Mann–Whitney if 2 groups). Spearman correlation test was used to investigate correlations between continuous variables. Statistical significance was set at <italic toggle="yes">p</italic> &lt; 0.05.</p></sec><sec id="sec-0003"><title>3. Results</title><sec id="sec-0004"><title>3.1. Animals</title><p>Sixty‐seven dogs were enrolled in this retrospective case–control study. These were the patients who met the aforementioned inclusion criteria and had leftover serum samples available for analysis.</p><p>The study population comprised five groups of dogs, whose signalment and characteristics are presented in Table <xref rid="tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Number of cases (N), sex distribution (female [F], male [M], neutered [N], and intact [I]), age (median year, range), breed, and group‐specific characteristics for each study group.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Group</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="center" rowspan="1" colspan="1">Sex</th><th align="center" rowspan="1" colspan="1">Age, median (range)</th><th align="center" rowspan="1" colspan="1">Breed distribution</th><th align="center" rowspan="1" colspan="1">Group‐specific characteristics</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">MH</td><td align="center" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>9 F (69%, 7 N, 2 I),</p></list-item><list-item><p>4 M (31%, 3 N, 1 I)</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">9 years (7–12)</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>7 (54%) mixed breed</p></list-item><list-item><p>2 (14%) Bernese Mountain Dogs</p></list-item><list-item><p>1 (8%) of each: Labrador Retriever, Pinscher, Miniature Pinscher, Australian Shepherd</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>9 (70%) hyperlipidemic</p></list-item><list-item><p>2 (15%) overweight</p></list-item><list-item><p>2 (15%) overweight and hyperlipidemic</p></list-item></list>
+</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td align="left" rowspan="1" colspan="1">Non‐MH</td><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>8 F (57%, 3 N, 5 I),</p></list-item><list-item><p>6 M (43%, 2 N, 4 I).</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">9 years (3–14)</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>4 (30%) mixed breed</p></list-item><list-item><p>2 (14%) Maltese</p></list-item><list-item><p>1 (7%) of each: French Bulldog, Jack Russell Terrier, Toy Poodle, Cocker Spaniel, Labrador Retriever, Bernese Mountain Dog, Setter, Chihuahua.</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td align="left" rowspan="1" colspan="1">CKD</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>3 F (30%, 3 N)</p></list-item><list-item><p>7 M (70%, 7 I).</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">9.5 years (4–15)</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>2 (20%) mixed breed</p></list-item><list-item><p>2 (20%) Cavalier King Charles Spaniels</p></list-item><list-item><p>2 (20%) Golden Retrievers</p></list-item><list-item><p>1 (10%) of each: Bichon Frisé, Chihuahua, German Shepherd, Hound</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>3 IRIS stage 2</p></list-item><list-item><p>1 IRIS stage 3</p></list-item><list-item><p>6 IRIS stage 4</p></list-item></list>
+</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td align="left" rowspan="1" colspan="1">CKD‐HL</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>7 F (70%, 2 N, 5 I),</p></list-item><list-item><p>3 M (30%, 1 N, 2 I).</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">5.5 years (2–14)</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>2 (20%) Golden Retrievers</p></list-item><list-item><p>1 (10%) dog of each: mixed breed, Whippet, German Shepherd, Labrador Retriever, Dalmatian, American Staffordshire Terrier, Lagotto Romagnolo, Husky</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>3 IRIS stage 2</p></list-item><list-item><p>1 IRIS stage 3</p></list-item><list-item><p>6 IRIS stage 4</p></list-item></list>
+</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td align="left" rowspan="1" colspan="1">Healthy</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>9 F (45%, 4 N, 5 I),</p></list-item><list-item><p>11 M (55%, 5 N, 6 I).</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">6 years (3–8)</td><td align="center" rowspan="1" colspan="1">
+<list list-type="simple"><list-item><p>7 (35%) mixed breed</p></list-item><list-item><p>5 (25%) Labrador Retriever</p></list-item><list-item><p>2 (10%) Weimaraner</p></list-item><list-item><p>1 (5%) of each: Maremma Sheepdog, Cane Corso, Boxer, Bernese Mountain Dog, Greyhound, Golden Retriever.</p></list-item></list>
+</td><td align="center" rowspan="1" colspan="1">—</td></tr></tbody></table></table-wrap><p>Sex was evenly distributed across groups (<italic toggle="yes">p</italic> = 0.26). Age, however, differed significantly (<italic toggle="yes">p</italic> = 0.0005), with healthy controls and CKD HL patients being younger than the other groups.</p><p>Descriptive statistics using median values and their respective ranges of serum biochemical parameters for each group are presented in Table <xref rid="tbl-0002" ref-type="table">2</xref>. Cholesterol, triglycerides, and glucose metabolism indicators—including glucose, fructosamine, and the calculated HOMA‐IR—are summarized using median values and their respective ranges in Table <xref rid="tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Serum concentrations of hepatic enzymes, total bilirubin (Tot Bil), total protein (TP), albumin (Alb), creatinine (Crea), and urea (BUN) in each of the five groups.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Biochemical parameter</th><th align="center" rowspan="1" colspan="1">Healthy (<italic toggle="yes">n</italic> = 20)</th><th align="center" rowspan="1" colspan="1">CKD (<italic toggle="yes">n</italic> = 10)</th><th align="center" rowspan="1" colspan="1">CKD HL (<italic toggle="yes">n</italic> = 10)</th><th align="center" rowspan="1" colspan="1">Non‐MH (<italic toggle="yes">n</italic> = 14)</th><th align="center" rowspan="1" colspan="1">MH (<italic toggle="yes">n</italic> = 13)</th><th align="center" rowspan="1" colspan="1">Reference range</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">ALP (U/L)</td><td align="center" rowspan="1" colspan="1">77.5 (27–143)</td><td align="center" rowspan="1" colspan="1">108 (29–286)</td><td align="center" rowspan="1" colspan="1">158 (49–305)</td><td align="center" rowspan="1" colspan="1">393.5 (64–4871)</td><td align="center" rowspan="1" colspan="1">396 (96–2440)</td><td align="center" rowspan="1" colspan="1">45–250</td></tr><tr><td align="left" rowspan="1" colspan="1">GGT (U/L)</td><td align="center" rowspan="1" colspan="1">2.8 (0.9–7.1)</td><td align="center" rowspan="1" colspan="1">2.6 (0.4–6.8)</td><td align="center" rowspan="1" colspan="1">2.2 (0.6–4.4)</td><td align="center" rowspan="1" colspan="1">5.15 (0.4–208)</td><td align="center" rowspan="1" colspan="1">5.6 (1.6–62.8)</td><td align="center" rowspan="1" colspan="1">2–11</td></tr><tr><td align="left" rowspan="1" colspan="1">AST (U/L)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">29 (18–45)</td><td align="center" rowspan="1" colspan="1">29.5 (16–50)</td><td align="center" rowspan="1" colspan="1">64 (15–493)</td><td align="center" rowspan="1" colspan="1">49 (19–113)</td><td align="center" rowspan="1" colspan="1">15–40</td></tr><tr><td align="left" rowspan="1" colspan="1">ALT (U/L)</td><td align="center" rowspan="1" colspan="1">47 (19–103)</td><td align="center" rowspan="1" colspan="1">57 (26–137)</td><td align="center" rowspan="1" colspan="1">44 (4.9–96)</td><td align="center" rowspan="1" colspan="1">152.5 (34–854)</td><td align="center" rowspan="1" colspan="1">246 (47–201)</td><td align="center" rowspan="1" colspan="1">20–70</td></tr><tr><td align="left" rowspan="1" colspan="1">Tot Bil (mg/dL)</td><td align="center" rowspan="1" colspan="1">0.22 (0.09–0.3)</td><td align="center" rowspan="1" colspan="1">0.165 (0.08–0.29)</td><td align="center" rowspan="1" colspan="1">0.155 (0.06–0.3)</td><td align="center" rowspan="1" colspan="1">0.19 (0.11–2.29)</td><td align="center" rowspan="1" colspan="1">0.21 (0.11–0.51)</td><td align="center" rowspan="1" colspan="1">0.07–0.3</td></tr><tr><td align="left" rowspan="1" colspan="1">TP (g/dL)</td><td align="center" rowspan="1" colspan="1">6.4 (5–7.6)</td><td align="center" rowspan="1" colspan="1">59 (4.9–7.7)</td><td align="center" rowspan="1" colspan="1">6.4 (4–8.3)</td><td align="center" rowspan="1" colspan="1">6.6 (4.8–8)</td><td align="center" rowspan="1" colspan="1">6.8 (3.6–7.9)</td><td align="center" rowspan="1" colspan="1">5.8–7.8</td></tr><tr><td align="left" rowspan="1" colspan="1">Alb (g/dL)</td><td align="center" rowspan="1" colspan="1">3.65 (2.1–4.3)</td><td align="center" rowspan="1" colspan="1">3.35 (2.2–3.9)</td><td align="center" rowspan="1" colspan="1">3.2 (2.3–4)</td><td align="center" rowspan="1" colspan="1">3.3 (2.4–4.4)</td><td align="center" rowspan="1" colspan="1">3.6 (2.5–4.8)</td><td align="center" rowspan="1" colspan="1">2.6–4.1</td></tr><tr><td align="left" rowspan="1" colspan="1">Crea (mg/dL)</td><td align="center" rowspan="1" colspan="1">1.2 (0.5–1.4)</td><td align="center" rowspan="1" colspan="1">5.9 (1.7–11.9)</td><td align="center" rowspan="1" colspan="1">7.25 (1.6–10.9)</td><td align="center" rowspan="1" colspan="1">1 (0.6–1.5)</td><td align="center" rowspan="1" colspan="1">0.8 (0.4–1.3)</td><td align="center" rowspan="1" colspan="1">0.6–1.5</td></tr><tr><td align="left" rowspan="1" colspan="1">BUN (mg/dL)</td><td align="center" rowspan="1" colspan="1">28 (14–54)</td><td align="center" rowspan="1" colspan="1">177.5 (68–394)</td><td align="center" rowspan="1" colspan="1">229 (41–341)</td><td align="center" rowspan="1" colspan="1">31 (15–69)</td><td align="center" rowspan="1" colspan="1">34 (19–40)</td><td align="center" rowspan="1" colspan="1">15–55</td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>
+<italic toggle="yes">Note:</italic> Serum AST concentrations of healthy dogs are not reported because they are not included in the routinary blood donor profile.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Serum concentrations of cholesterol (Chol), triglycerides (Trig), glucose (Glu), fructosamine (Fru), insulin, and HOMA‐IR in each of the five groups.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Biochemical parameter</th><th align="center" rowspan="1" colspan="1">Healthy (<italic toggle="yes">n</italic> = 20)</th><th align="center" rowspan="1" colspan="1">CKD (<italic toggle="yes">n</italic> = 10)</th><th align="center" rowspan="1" colspan="1">CKD HL (<italic toggle="yes">n</italic> = 10)</th><th align="center" rowspan="1" colspan="1">Non‐MH (<italic toggle="yes">n</italic> = 14)</th><th align="center" rowspan="1" colspan="1">MH (<italic toggle="yes">n</italic> = 13)</th><th align="center" rowspan="1" colspan="1">Reference range</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Chol (mg/dL)</td><td align="center" rowspan="1" colspan="1">256 (83–277)</td><td align="center" rowspan="1" colspan="1">223.5 (53–263)</td><td align="center" rowspan="1" colspan="1">337.5 (308–442)</td><td align="center" rowspan="1" colspan="1">223.5 (101–279)</td><td align="center" rowspan="1" colspan="1">302 (146–428)</td><td align="center" rowspan="1" colspan="1">120–280</td></tr><tr><td align="left" rowspan="1" colspan="1">Trig (mg/dL)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">51.5 (26–234)</td><td align="center" rowspan="1" colspan="1">57 (34–137)</td><td align="center" rowspan="1" colspan="1">54 (25–63)</td><td align="center" rowspan="1" colspan="1">72 (31–235)</td><td align="center" rowspan="1" colspan="1">25–90</td></tr><tr><td align="left" rowspan="1" colspan="1">Glu (mmol/L)</td><td align="center" rowspan="1" colspan="1">5.91 (4.1–6.72)</td><td align="center" rowspan="1" colspan="1">5.88 (4.05–6.77)</td><td align="center" rowspan="1" colspan="1">5.94 (4.22–7.99)</td><td align="center" rowspan="1" colspan="1">5.47 (4.22–6.66)</td><td align="center" rowspan="1" colspan="1">5.72 (4.55–8.16)</td><td align="center" rowspan="1" colspan="1">4.44–6.94</td></tr><tr><td align="left" rowspan="1" colspan="1">Fru (mmol/L)</td><td align="center" rowspan="1" colspan="1">302.5 (227–383)</td><td align="center" rowspan="1" colspan="1">256 (204–347)</td><td align="center" rowspan="1" colspan="1">271.5 (166–342)</td><td align="center" rowspan="1" colspan="1">275.5 (151–390)</td><td align="center" rowspan="1" colspan="1">261 (170–407)</td><td align="center" rowspan="1" colspan="1">170–430</td></tr><tr><td align="left" rowspan="1" colspan="1">Insulin (μU/mL)</td><td align="center" rowspan="1" colspan="1">11.4 (0.9–26.5)</td><td align="center" rowspan="1" colspan="1">9.2 (2.6–21.8)</td><td align="center" rowspan="1" colspan="1">5.7 (3.3–20.1)</td><td align="center" rowspan="1" colspan="1">16 (1.7–28.3)</td><td align="center" rowspan="1" colspan="1">24.3 (6.8–34.3)</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">HOMA‐IR</td><td align="center" rowspan="1" colspan="1">3.20 (0–6.67)</td><td align="center" rowspan="1" colspan="1">2.19 (0.8–6.56)</td><td align="center" rowspan="1" colspan="1">1.36 (0.79–5.35)</td><td align="center" rowspan="1" colspan="1">3.71 (0.5–8.11)</td><td align="center" rowspan="1" colspan="1">6.89 (1.44–9.3)</td><td align="center" rowspan="1" colspan="1">—</td></tr></tbody></table><table-wrap-foot><fn id="note-0003"><p>
+<italic toggle="yes">Note:</italic> Serum triglyceride concentrations of healthy dogs are not reported because they are not included in the routinary blood donor profile. No reference ranges currently exist for canine HOMA‐IR and insulin.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0005"><title>3.2. Glucose Metabolism</title><p>Age was not significantly correlated with glucose (<italic toggle="yes">p</italic> = 0.06), fructosamine (<italic toggle="yes">p</italic> = 0.11), HOMA‐IR (<italic toggle="yes">p</italic> = 0.29), or insulin levels (<italic toggle="yes">p</italic> = 0.16).</p><p>No statistically significant differences in glucose and fructosamine levels were observed among the groups (<italic toggle="yes">p</italic> = 0.81 and <italic toggle="yes">p</italic> = 0.41, respectively). A significant difference in insulin concentrations was found among the five groups (<italic toggle="yes">p</italic> = 0.004), as seen in Figure <xref rid="fig-0001" ref-type="fig">1</xref>. In particular, among dogs with liver disease, whether associated with metabolic factors or not, median insulin levels appeared elevated. However, statistically significant differences in serum insulin concentrations were observed only between MH dogs and the healthy, CKD, and CKD HL groups.</p><fig position="float" fig-type="FIGURE" id="fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Serum insulin concentrations between the five study groups. Only statistically significant <italic toggle="yes">p</italic> values (<italic toggle="yes">p</italic> &lt; 0.05) are shown. CKD = chronic kidney disease, CKD HL = chronic liver disease and hyperlipidemia, MH = metabolic hepatopathy, and non‐MH = non‐metabolic hepatopathy.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMI-2026-4827011-g003.jpg"/></fig><p>Regarding HOMA‐IR, a statistically significant difference was observed among all study groups (MH, non‐MH, CKD, CKD HL, and healthy) (<italic toggle="yes">p</italic> = 0.004). Pairwise comparisons revealed that MH dogs exhibited significantly higher IR compared to all other groups, while no statistically significant differences were found among the remaining groups, as shown in Figure <xref rid="fig-0002" ref-type="fig">2</xref>.</p><fig position="float" fig-type="FIGURE" id="fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>HOMA‐IR between the five groups of dogs. Only statistically significant <italic toggle="yes">p</italic> values (<italic toggle="yes">p</italic> &lt; 0.05) are shown. CKD = chronic kidney disease, CKD HL = chronic liver disease and hyperlipidemia, MH = metabolic hepatopathy, and non‐MH = non‐metabolic hepatopathy.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMI-2026-4827011-g002.jpg"/></fig><p>The investigation of a possible correlation between HOMA‐IR in hepatopathic patients (non‐MH and MH) and levels of cholesterol and triglycerides was performed. A moderate positive significant correlation was found only between HOMA‐IR and triglyceride levels (<italic toggle="yes">p</italic> = 0.013, <italic toggle="yes">r</italic> = 0.47, see Figure <xref rid="fig-0003" ref-type="fig">3</xref>). No significant correlation was observed between HOMA‐IR and serum cholesterol concentration (<italic toggle="yes">p</italic> = 0.21). Similarly, no significant correlations were identified between HOMA‐IR and liver parameters, including ALP (<italic toggle="yes">p</italic> = 0.50), ALT (<italic toggle="yes">p</italic> = 0.08), and bilirubin (<italic toggle="yes">p</italic> = 0.24). Moreover, no statistically significant correlations were found between ALP, ALT, bilirubin, and serum lipid concentrations (cholesterol and triglycerides) (<italic toggle="yes">p</italic> &gt; 0.05).</p><fig position="float" fig-type="FIGURE" id="fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Correlation between triglycerides and HOMA‐IR in non‐MH and MH groups. MH = metabolic hepatopathy; non‐MH = non‐metabolic hepatopathy.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMI-2026-4827011-g001.jpg"/></fig></sec></sec><sec id="sec-0006"><title>4. Discussion</title><p>This is a preliminary data study, the first to evaluate the presence of IR in canine patients with CLD.</p><p>In human medicine, IR is closely associated with CLD, in particular with MASLD phenotype. Therefore, it is linked to predisposing factors such as elevated body mass index and hypertriglyceridemia. In these patients, the HOMA‐IR index is used to clarify metabolic dysfunction in adults [<xref rid="bib-0011" ref-type="bibr">11</xref>], and it has been demonstrated that there is a strict relationship between IR, lipid dysmetabolism, and steatosis [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0014" ref-type="bibr">14</xref>].</p><p>In dogs, IR has been observed in association with several conditions, including obesity and hormonally driven alterations (i.e., involving glucocorticoids or progesterone) [<xref rid="bib-0022" ref-type="bibr">22</xref>]. However, an association between IR and CLDs has not been reported.</p><p>From the outset, it is important to clarify that a direct parallel with MASLD is not possible, as specific studies and diagnostic criteria are well established in human medicine but not yet available in veterinary medicine. Additionally, metabolic differences such as bile acid metabolism between humans and dogs could result in different clinical presentations.</p><p>While an overall elevation in median serum insulin levels was observed in all CLD dogs (MH + non‐MH groups), only the insulin levels in the MH group were significantly higher than those measured in the healthy, CKD, and CKD HL groups. This may reflect the central role of the liver in glucose and lipid metabolism, suggesting that it could contribute to IR even in the absence of metabolic factors. However, hyperlipidemia and overweight may further exacerbate IR, as evidenced by the significant differences observed between MH dogs and the other groups.</p><p>The findings for insulin levels are consistent with the HOMA‐IR results. In fact, the MH group showed an increased IR compared to the other groups (non‐MH, healthy, CKD, and CKD HL). Interestingly, no significant differences in HOMA‐IR were observed among these latter groups.</p><p>Despite the increase in the HOMA‐IR index, our study did not reveal significant differences in serum glucose and fructosamine concentrations—parameters commonly used in clinical practice to assess glucose metabolism—between the MH and non‐MH groups. This suggests caution in excluding alterations in glucose metabolism based solely on normal glucose and fructosamine values.</p><p>In our cohort of canine patients with MH, only two were classified as obese, two presented both obesity and hyperlipidemia, and nine showed hyperlipidemia alone. Based on these findings, we hypothesize that hyperlipidemia may represent a concurrent factor in the pathogenesis of IR—similarly to what has been described in human medicine.</p><p>However, no statistical difference was found between HOMA‐IR in CKD HL group and the other groups, suggesting that hyperlipidemia alone may not be the only driving factor for IR occurrence. Based on this, it can be hypothesized that hyperlipidemia could act as a concurrent factor for IR primarily when associated with liver disease. This assumption may be supported by central role of the liver in carbohydrate and lipid metabolism, a function that is not equivalently performed by the kidney. In fact, the liver is deeply involved in these metabolic processes as it is responsible for glycogenolysis, glycogenesis, and gluconeogenesis, as well as the synthesis and oxidation of fatty acids. Although the kidney also participates to a lesser extent in some of these metabolic pathways, such as gluconeogenesis, it does not have the same capacity as the liver to coordinate carbohydrate and lipid metabolism [<xref rid="bib-0032" ref-type="bibr">32</xref>].</p><p>Although the difference in HOMA‐IR between the CKD group and the other groups did not show statistical significance, it is interesting that the median HOMA‐IR value tended to be lower in CKD and CKD HL patients compared to other groups. This finding is potentially consistent with a recent study conducted on nondiabetic feline patients with IRIS stage 3‐4 CKD [<xref rid="bib-0033" ref-type="bibr">33</xref>], which reported a reduction of the HOMA‐IR index compared to healthy controls, suggesting a possible dysfunction of pancreatic beta cells due to increased production of reactive oxygen species (ROS) [<xref rid="bib-0034" ref-type="bibr">34</xref>, <xref rid="bib-0035" ref-type="bibr">35</xref>]. Despite interspecies differences, similar trends were observed in both canine and feline patients. This contrasts with the human medical literature that frequently reports a high HOMA‐IR associated with CKD patients [<xref rid="bib-0036" ref-type="bibr">36</xref>].</p><p>Regarding the correlation between the HOMA‐IR index and cholesterol and triglyceride concentrations, only the latter showed a moderate positive significant correlation. This finding may be explained by the strict relation between triglycerides and hepatocellular steatosis. In fact, hepatocellular steatosis consists in an intracellular accumulation of lipids, primarily triglycerides [<xref rid="bib-0037" ref-type="bibr">37</xref>]. As reported in human medicine, serum hypertriglyceridemia is associated with hepatic steatosis secondary to IR [<xref rid="bib-0038" ref-type="bibr">38</xref>]. Similarly, a comparable mechanism may be hypothesized in canine patients, whereby elevated serum triglycerides contribute to worsening IR and potentially promote steatotic changes.</p><p>Moreover, in human metabolic syndrome associated with MASLD, hypertriglyceridemia is one of the diagnostic criteria. As for cholesterol, a distinction is made between different lipoprotein fractions, with metabolic syndrome being associated specifically with decreased HDL cholesterol levels. In our study, we measured total cholesterol without differentiating between HDL and LDL fractions. This may represent a possible explanation for the lack of correlation observed between total cholesterol and the HOMA‐IR index, whereas a statistically significant positive correlation was found with triglyceride levels. In this context, a comprehensive lipid characterization, including a lipidogram and measurement of HDL/LDL fractions, would strengthen the interpretation of our findings.</p><p>No significant correlation was observed between liver enzymes (ALP, ALT, and bilirubin) and the HOMA‐IR index. This lack of association may be due to the fact that serum liver enzymes, mostly indicating cytolytic injury, in dogs with concurrent hepatopathy may not consistently reflect the severity and extent of the CLD itself [<xref rid="bib-0039" ref-type="bibr">39</xref>]. In particular, there is evidence of canine chronic hepatitis confirmed by histology in the absence of increased serum liver enzyme activity [<xref rid="bib-0040" ref-type="bibr">40</xref>–<xref rid="bib-0043" ref-type="bibr">43</xref>]. Another important consideration is that in late‐stage cirrhosis, transaminase activity may actually decrease due to parenchymal loss [<xref rid="bib-0044" ref-type="bibr">44</xref>–<xref rid="bib-0046" ref-type="bibr">46</xref>]. Even in human medicine, a nonlinear association between liver enzyme levels and the presence and progression of MASLD has been reported, which limits the early diagnosis of the disease [<xref rid="bib-0011" ref-type="bibr">11</xref>]. Furthermore, it should be considered that IR may follow a different pathogenetic pathway and thus occur independently of liver cytolytic injury itself. Another hypothesis to consider is that IR could even precede any detectable increase in serum markers of liver damage. Similarly, serum total bilirubin mostly represents a marker of reduced function or cholestasis [<xref rid="bib-0045" ref-type="bibr">45</xref>]; therefore, it is potentially not directly related to metabolic alterations such as IR.</p><p>The absence of a significant correlation between hyperlipidemia and serum markers of liver injury (ALT, ALP, and bilirubin) may reflect the complexity of the disease. In human MASLD, steatosis may often occur in the absence of biochemical alterations. Hepatocellular injury markers may be rarely elevated, often remaining within normal ranges despite the presence of hyperlipidemia, which represents a current challenge for the assessment of the severity of steatosis [<xref rid="bib-0011" ref-type="bibr">11</xref>]. Regarding our study, it is important to first acknowledge that the limited sample size may have influenced the results. Additionally, it is worth considering that, among dogs with hyperlipidemia, steatosis might develop only in a subset of cases, and elevated liver enzyme levels could occur in only a fraction of those, if at all.</p><p>The main limitation of this study is the absence of histopathological evaluation in dogs with CLD, which would have allowed a more precise grading of hepatic inflammation and fibrosis. Furthermore, the small sample size represents a major limitation of the study, particularly considering the division of the population into five groups. The lack of age homogeneity among groups is another limitation, as the healthy and CKD HL groups were significantly younger than the others. Lastly, the lack of data on adiposity distribution and the absence of additional parameters for a more comprehensive assessment of glucose metabolism (such as glycated hemoglobin, HbA1c) should also be acknowledged.</p><p>An interesting future perspective would be to investigate histological, histochemical, and immunohistochemical alterations, considered more precise and reliable indicators of disease status in chronic hepatopathic patients, in correlation with disturbances in glucose and lipid metabolism and the HOMA‐IR index. This would allow for a better characterization of the clinical picture and a deeper understanding of the pathogenetic mechanisms underlying IR in CLD, thereby more accurately evaluating the contribution of potential metabolic factors. Another interesting direction for future research could be a longitudinal study monitoring IR in chronic hepatopathic canine patients over time. This could include the evaluation of HOMA‐IR, glucose tolerance tests, and the correlation of these parameters with disease progression. Such a study would help us not only better understand the underlying mechanisms linking IR and chronic hepatopathy but also explore whether IR may serve as a prognostic marker.</p></sec><sec id="sec-0007"><title>5. Conclusions</title><p>Our study suggests the possibility of IR in patients with CLD and concurrent metabolic factors (hyperlipidemia and/or overweight), as evidenced by the HOMA‐IR index, despite normal serum glucose and fructosamine. This metabolic alteration may play an important role in the progression of CLD, as reported in human medicine. At this stage, the clinical significance of this finding is not conclusive. Given the pilot nature of the study, larger and more in‐depth investigations are warranted to better characterize these patients, evaluate their clinical progression, and clarify the underlying pathogenic mechanisms, including the role of IR in hepatopathic dogs.</p></sec><sec><def-list list-content="abbreviations" list-type="simple"><title>Nomenclature</title><def-item><term>AIH</term><def><p>Autoimmune hepatitis</p></def></def-item><def-item><term>Alb</term><def><p>Albumin</p></def></def-item><def-item><term>ALP</term><def><p>Alkaline phosphatase</p></def></def-item><def-item><term>ALT</term><def><p>Alanine aminotransferase</p></def></def-item><def-item><term>AST</term><def><p>Aspartate aminotransferase</p></def></def-item><def-item><term>BCS</term><def><p>Body condition score</p></def></def-item><def-item><term>BUN</term><def><p>Urea</p></def></def-item><def-item><term>Chol</term><def><p>Cholesterol</p></def></def-item><def-item><term>CKD</term><def><p>Chronic kidney disease</p></def></def-item><def-item><term>CKD HL</term><def><p>Chronic kidney disease with hyperlipidemia</p></def></def-item><def-item><term>CLD</term><def><p>Chronic liver disease</p></def></def-item><def-item><term>Crea</term><def><p>Creatinine</p></def></def-item><def-item><term>Fru</term><def><p>Fructosamine</p></def></def-item><def-item><term>GGT</term><def><p>Gamma‐glutamyl transferase</p></def></def-item><def-item><term>Glu</term><def><p>Glucose</p></def></def-item><def-item><term>HbA1c</term><def><p>Glycated hemoglobin</p></def></def-item><def-item><term>HBV</term><def><p>Hepatitis B virus</p></def></def-item><def-item><term>HCV</term><def><p>Hepatitis C virus</p></def></def-item><def-item><term>HOMA‐IR</term><def><p>Homeostasis model assessment for insulin resistance index</p></def></def-item><def-item><term>IR</term><def><p>Insulin resistance</p></def></def-item><def-item><term>MASLD</term><def><p>Metabolic dysfunction–associated steatotic liver disease</p></def></def-item><def-item><term>MASH</term><def><p>Metabolic dysfunction–associated steatohepatitis</p></def></def-item><def-item><term>MH</term><def><p>Metabolic hepatopathy</p></def></def-item><def-item><term>Non‐MH</term><def><p>Non‐metabolic hepatopathy</p></def></def-item><def-item><term>RR</term><def><p>Reference range</p></def></def-item><def-item><term>Tot Bil</term><def><p>Total bilirubin</p></def></def-item><def-item><term>TP</term><def><p>Total protein</p></def></def-item><def-item><term>Trig</term><def><p>Triglycerides</p></def></def-item><def-item><term>UPC ratio</term><def><p>Urine protein creatinine ratio</p></def></def-item></def-list></sec><sec id="sec-0008"><title>Funding</title><p>The present study received no external funding.</p><p>Open access publishing facilitated by Universita degli Studi di Pisa, as part of the Wiley ‐ CRUI‐CARE agreement.</p></sec><sec sec-type="COI-statement" id="sec-0009"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="sec-0011"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Rui</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Energy Metabolism in the Liver</article-title>, <source>Comprehensive Physiology</source>. (January <year>2014</year>) <volume>4</volume>, no. 1, <fpage>177</fpage>–<lpage>197</lpage>, <pub-id pub-id-type="doi">10.1002/cphy.c130024</pub-id>.<pub-id pub-id-type="pmid">24692138</pub-id>
+<pub-id pub-id-type="pmcid">PMC4050641</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="book" id="cit-0002">
+<string-name name-style="western">
+<surname>European Society of Veterinary Endocrinology</surname>
+</string-name>, <source>Project ALIVE</source>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.esve.org/alive/search.aspx" ext-link-type="uri">https://www.esve.org/alive/search.aspx</ext-link>.</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="book" id="cit-0003">
+<string-name name-style="western">
+<surname>Washabau</surname>
+<given-names>R. J.</given-names>
+</string-name>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Washabau</surname>
+<given-names>R. J.</given-names>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Day</surname>
+<given-names>M. J.</given-names>
+</string-name>
+</person-group>, <article-title>Chapter 61</article-title>, <source>Liver in Canine and Feline Gastroenterology</source>. (<year>2013</year>) <edition>1st edition</edition>, <publisher-name>Elsevier</publisher-name>, <publisher-loc>St. Louis, MO</publisher-loc>, <fpage>849</fpage>–<lpage>939</lpage>.</mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="book" id="cit-0004">
+<string-name name-style="western">
+<surname>Ettinger</surname>
+<given-names>S. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feldman</surname>
+<given-names>E. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Côté</surname>
+<given-names>E.</given-names>
+</string-name>, <part-title>Section 19—Hepatobiliary Disease</part-title>, <source>Textbook of Veterinary Internal Medicine: Diseases of the Dog and the Cat</source>, <year>2017</year>, <edition>8th edition</edition>, <publisher-name>Elsevier</publisher-name>, <publisher-loc>St. Louis, MO</publisher-loc>, <fpage>3933</fpage>–<lpage>4088</lpage>.</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Koenig</surname>
+<given-names>A. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abdelaal</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Monge</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Younossi</surname>
+<given-names>Z. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Goodman</surname>
+<given-names>Z. D.</given-names>
+</string-name>, <article-title>Review Article: Hepatic Steatosis and Its Associations With Acute and Chronic Liver Diseases</article-title>, <source>Alimentary Pharmacology and Therapeutics</source>. (July <year>2024</year>) <volume>60</volume>, no. 2, <fpage>167</fpage>–<lpage>200</lpage>, <pub-id pub-id-type="doi">10.1111/apt.18059</pub-id>.<pub-id pub-id-type="pmid">38845486</pub-id>
+</mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>S. C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Kao</surname>
+<given-names>J. H.</given-names>
+</string-name>, <article-title>The Interplay Between Chronic Hepatitis B and Diabetes Mellitus: A Narrative and Concise Review</article-title>, <source>The Kaohsiung Journal of Medical Sciences</source>. (January <year>2024</year>) <volume>40</volume>, no. 1, <fpage>6</fpage>–<lpage>10</lpage>, <pub-id pub-id-type="doi">10.1002/kjm2.12762</pub-id>.<pub-id pub-id-type="pmid">37732697</pub-id>
+<pub-id pub-id-type="pmcid">PMC11895655</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Bo</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yao</surname>
+<given-names>Z.</given-names>
+</string-name> et al., <article-title>Hepatic Selective Insulin Resistance at the Intersection of Insulin Signaling and Metabolic Dysfunction-Associated Steatotic Liver Disease</article-title>, <source>Cell Metabolism</source>. (May <year>2024</year>) <volume>36</volume>, no. 5, <fpage>947</fpage>–<lpage>968</lpage>, <pub-id pub-id-type="doi">10.1016/j.cmet.2024.04.006</pub-id>.<pub-id pub-id-type="pmid">38718757</pub-id>
+</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Basaranoglu</surname>
+<given-names>M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Basaranoglu</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Pathophysiology of Insulin Resistance and Steatosis in Patients With Chronic Viral Hepatitis</article-title>, <source>World Journal of Gastroenterology</source>. (September <year>2011</year>) <volume>17</volume>, no. 36, <fpage>4055</fpage>–<lpage>4062</lpage>, <pub-id pub-id-type="doi">10.3748/wjg.v17.i36.4055</pub-id>.<pub-id pub-id-type="pmid">22039318</pub-id>
+<pub-id pub-id-type="pmcid">PMC3203355</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Alzahrani</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Hepatitis C Virus, Insulin Resistance, and Diabetes: A Review</article-title>, <source>Microbiology and Immunology</source>. (October <year>2022</year>) <volume>66</volume>, no. 10, <fpage>453</fpage>–<lpage>459</lpage>, <pub-id pub-id-type="doi">10.1111/1348-0421.13023</pub-id>.<pub-id pub-id-type="pmid">35941761</pub-id>
+</mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Jensen</surname>
+<given-names>A. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ytting</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Werge</surname>
+<given-names>M. P.</given-names>
+</string-name> et al., <article-title>Patients With Autoimmune Liver Disease Have Glucose Disturbances That Mechanistically Differ From Steatotic Liver Disease</article-title>, <source>American Journal of Physiology—Gastrointestinal and Liver Physiology</source>. (June <year>2024</year>) <volume>326</volume>, no. 6, <fpage>G736</fpage>–<lpage>G746</lpage>, <pub-id pub-id-type="doi">10.1152/ajpgi.00047.2024</pub-id>.<pub-id pub-id-type="pmid">38625142</pub-id>
+</mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>European Association for the Study of Diabetes (Easd)</surname>
+</string-name>, <article-title>European Association for the Study of Obesity (EASO); European Association for the Study of the Liver (EASL). EASL-EASD-EASO Clinical Practice Guidelines on the Management of Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)</article-title>, <source>Journal of Hepatology</source>. (September <year>2024</year>) <volume>81</volume>, no. 3, <fpage>492</fpage>–<lpage>542</lpage>, <pub-id pub-id-type="doi">10.1016/j.jhep.2024.04.031</pub-id>.<pub-id pub-id-type="pmid">38851997</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Updated Mechanisms of MASLD Pathogenesis</article-title>, <source>Lipids in Health and Disease</source>. (April <year>2024</year>) <volume>23</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12944-024-02108-x</pub-id>.<pub-id pub-id-type="pmcid">PMC11034170</pub-id><pub-id pub-id-type="pmid">38649999</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Bansal</surname>
+<given-names>S. K.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Bansal</surname>
+<given-names>M. B.</given-names>
+</string-name>, <article-title>Pathogenesis of MASLD and MASH—Role of Insulin Resistance and Lipotoxicity</article-title>, <source>Alimentary Pharmacology and Therapeutics</source>. (<year>2024</year>) <volume>59</volume>, no. S1, <fpage>S10</fpage>–<lpage>S22</lpage>, <pub-id pub-id-type="doi">10.1111/apt.17930</pub-id>.<pub-id pub-id-type="pmid">38451123</pub-id>
+</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="book" id="cit-0014">
+<string-name name-style="western">
+<surname>Vesković</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Šutulović</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hrnčić</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stanojlović</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Macut</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mladenović</surname>
+<given-names>D.</given-names>
+</string-name>, <part-title>The Interconnection Between Hepatic Insulin Resistance and Metabolic Dysfunction-Associated Steatotic Liver Disease—The Transition From an Adipocentric to Liver-Centric Approach</part-title>, <source>Current Issues in Molecular Biology</source>, <year>2023</year>, <volume>45</volume>, no. 11, <publisher-name>Multidisciplinary Digital Publishing Institute (MDPI)</publisher-name>, <publisher-loc>Basel, Switzerland</publisher-loc>, <fpage>9084</fpage>–<lpage>9102</lpage>, <pub-id pub-id-type="doi">10.3390/cimb45110570</pub-id>.<pub-id pub-id-type="pmid">37998747</pub-id>
+<pub-id pub-id-type="pmcid">PMC10670061</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Hydes</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alam</surname>
+<given-names>U.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cuthbertson</surname>
+<given-names>D. J.</given-names>
+</string-name>, <article-title>The Impact of Macronutrient Intake on Non-Alcoholic Fatty Liver Disease (NAFLD): Too Much Fat, Too Much Carbohydrate, or Just Too Many Calories?</article-title>, <source>Frontiers in Nutrition</source>. (<year>2021</year>) <volume>8</volume>, <pub-id pub-id-type="doi">10.3389/fnut.2021.640557</pub-id>.<pub-id pub-id-type="pmcid">PMC7921724</pub-id><pub-id pub-id-type="pmid">33665203</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Rinella</surname>
+<given-names>M. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lazarus</surname>
+<given-names>J. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ratziu</surname>
+<given-names>V.</given-names>
+</string-name> et al., <article-title>A Multisociety Delphi Consensus Statement on New Fatty Liver Disease Nomenclature</article-title>, <source>Annals of Hepatology</source>. (January-February <year>2024</year>) <volume>29</volume>, no. 1, <pub-id pub-id-type="doi">10.1016/j.aohep.2023.101133</pub-id>.<pub-id pub-id-type="pmid">37364816</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="book" id="cit-0017">
+<string-name name-style="western">
+<surname>Cullen</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>van den Ingh</surname>
+<given-names>T. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Winkle</surname>
+<given-names>T. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Charles</surname>
+<given-names>J. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Desmet</surname>
+<given-names>V. J.</given-names>
+</string-name>, <part-title>Morphological Classification of Parenchymal Disorders of the Canine and Feline Liver: 1. Normal Histology, Reversible Hepatocytic Injury, and Hepatic Amyloidosis</part-title>, <source>WSAVA Standards for Clinical and Histological Diagnosis of Canine and Feline Liver Diseases</source>, <year>2006</year>, <edition>1st edition</edition>, <publisher-name>Elsevier</publisher-name>, <publisher-loc>New York, NY</publisher-loc>, <fpage>77</fpage>–<lpage>83</lpage>.</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Xenoulis</surname>
+<given-names>P. G.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Canine Hyperlipidaemia</article-title>, <source>Journal of Small Animal Practice</source>. (October <year>2015</year>) <volume>56</volume>, no. 10, <fpage>595</fpage>–<lpage>605</lpage>, <pub-id pub-id-type="doi">10.1111/jsap.12396</pub-id>.<pub-id pub-id-type="pmid">26456868</pub-id>
+</mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Xenoulis</surname>
+<given-names>P. G.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Lipid Metabolism and Hyperlipidemia in Dogs</article-title>, <source>The Veterinary Journal</source>. (January <year>2010</year>) <volume>183</volume>, no. 1, <fpage>12</fpage>–<lpage>21</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2008.10.011</pub-id>.<pub-id pub-id-type="pmid">19167915</pub-id>
+</mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Carloni</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paninarova</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cavina</surname>
+<given-names>D.</given-names>
+</string-name> et al., <article-title>Negative Hepatic Computed Tomographic Attenuation Pattern in a Dog With Vacuolar Hepatopathy and Hepatic Fat Accumulation Secondary to Cushing’s Syndrome</article-title>, <source>Veterinary Radiology and Ultrasound</source>. (<year>2019</year>) <volume>60</volume>, no. 5, <fpage>E54</fpage>–<lpage>E57</lpage>, <pub-id pub-id-type="doi">10.1111/vru.12568</pub-id>.<pub-id pub-id-type="pmid">28994151</pub-id>
+</mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Habermaass</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Takami</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Izawa</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abramo</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Biolatti</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Marchetti</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Lipid Dysmetabolism in Canine Chronic Liver Disease: Relationship Between Clinical, Histological and Immunohistochemical Features</article-title>, <source>Veterinary Sciences</source>. (March <year>2025</year>) <volume>12</volume>, no. 3, <pub-id pub-id-type="doi">10.3390/vetsci12030220</pub-id>.<pub-id pub-id-type="pmcid">PMC11946210</pub-id><pub-id pub-id-type="pmid">40266905</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Fleeman</surname>
+<given-names>L.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Cushing’s Syndrome and Other Causes of Insulin Resistance in Dogs</article-title>, <source>Veterinary Clinics of North America: Small Animal Practice</source>. (May <year>2023</year>) <volume>53</volume>, no. 3, <fpage>711</fpage>–<lpage>730</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2023.01.009</pub-id>.<pub-id pub-id-type="pmid">36898861</pub-id>
+</mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Miceli</surname>
+<given-names>D. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gallelli</surname>
+<given-names>M. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cabrera Blatter</surname>
+<given-names>M. F.</given-names>
+</string-name> et al., <article-title>Low Dose of Insulin Detemir Controls Glycaemia, Insulinemia and Prevents Diabetes Mellitus Progression in the Dog With Pituitary-Dependent Hyperadrenocorticism</article-title>, <source>Research in Veterinary Science</source>. (<year>2012</year>) <volume>93</volume>, no. 1, <fpage>114</fpage>–<lpage>120</lpage>, <pub-id pub-id-type="doi">10.1016/j.rvsc.2011.07.003</pub-id>.<pub-id pub-id-type="pmid">21807392</pub-id>
+</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Miceli</surname>
+<given-names>D. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cabrera Blatter</surname>
+<given-names>M. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gallelli</surname>
+<given-names>M. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pignataro</surname>
+<given-names>O. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Castillo</surname>
+<given-names>V. A.</given-names>
+</string-name>, <article-title>Involvement of Glucagon-Like Peptide 1 in the Glucose Homeostasis Regulation in Obese and Pituitary-Dependent Hyperadrenocorticism Affected Dogs</article-title>, <source>Research in Veterinary Science</source>. (<year>2014</year>) <volume>97</volume>, no. 2, <fpage>211</fpage>–<lpage>217</lpage>, <pub-id pub-id-type="doi">10.1016/j.rvsc.2014.07.014</pub-id>.<pub-id pub-id-type="pmid">25128418</pub-id>
+</mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Miceli</surname>
+<given-names>D. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vidal</surname>
+<given-names>P. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Batter</surname>
+<given-names>M. F. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pignataro</surname>
+<given-names>O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Castillo</surname>
+<given-names>V. A.</given-names>
+</string-name>, <article-title>Metformin Reduces Insulin Resistance and the Tendency Toward Hyperglycaemia and Dyslipidaemia in Dogs With Hyperadrenocorticism</article-title>, <source>Open Veterinary Journal</source>. (<year>2018</year>) <volume>8</volume>, no. 2, <fpage>193</fpage>–<lpage>199</lpage>, <pub-id pub-id-type="doi">10.4314/ovj.v8i2.13</pub-id>.<pub-id pub-id-type="pmid">29911024</pub-id>
+<pub-id pub-id-type="pmcid">PMC5987352</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Habermaass</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bartoli</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gori</surname>
+<given-names>E.</given-names>
+</string-name> et al., <article-title>Fecal Bile Acids in Canine Chronic Liver Disease: Results From 46 Dogs</article-title>, <source>Animals</source>. (October <year>2024</year>) <volume>14</volume>, no. 21, <pub-id pub-id-type="doi">10.3390/ani14213051</pub-id>.<pub-id pub-id-type="pmcid">PMC11545594</pub-id><pub-id pub-id-type="pmid">39518774</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Strage</surname>
+<given-names>E. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Holst</surname>
+<given-names>B. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nilsson</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lilliehöök</surname>
+<given-names>I.</given-names>
+</string-name>, <article-title>Validation of an Enzyme-Linked Immunosorbent Assay for Measurement of Feline Serum Insulin</article-title>, <source>Veterinary Clinical Pathology</source>. (December <year>2012</year>) <volume>41</volume>, no. 4, <fpage>518</fpage>–<lpage>528</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-165x.2012.00476.x</pub-id>.<pub-id pub-id-type="pmid">23121305</pub-id>
+</mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Retnakaran</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ye</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kramer</surname>
+<given-names>C. K.</given-names>
+</string-name>, <article-title>Stability of Insulin and C-Peptide Measurement With Long-Term Frozen Storage of Serum: Implications for Diabetes Research Studies</article-title>, <source>Diabetes, Obesity and Metabolism</source>. (April <year>2019</year>) <volume>21</volume>, no. 4, <fpage>1058</fpage>–<lpage>1060</lpage>, <pub-id pub-id-type="doi">10.1111/dom.13617</pub-id>.<pub-id pub-id-type="pmid">30565366</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Oberg</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fall</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lilliehöök</surname>
+<given-names>I.</given-names>
+</string-name>, <article-title>Validation of a Species‐Optimized Enzyme‐Linked Immunosorbent Assay for Determination of Serum Concentrations of Insulin in Dogs</article-title>, <source>Veterinary Clinical Pathology</source>. (<year>2011</year>) <volume>40</volume>, no. 1, <fpage>66</fpage>–<lpage>73</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-165x.2011.00283.x</pub-id>.<pub-id pub-id-type="pmid">21299583</pub-id>
+</mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Matthews</surname>
+<given-names>D. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hosker</surname>
+<given-names>J. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rudenski</surname>
+<given-names>A. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Naylor</surname>
+<given-names>B. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Treacher</surname>
+<given-names>D. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Turner</surname>
+<given-names>R. C.</given-names>
+</string-name>, <article-title>Homeostasis Model Assessment: Insulin Resistance and Beta-Cell Function From Fasting Plasma Glucose and Insulin Concentrations in Man</article-title>, <source>Diabetologia</source>. (<year>1985</year>) <volume>28</volume>, no. 7, <fpage>412</fpage>–<lpage>419</lpage>, <pub-id pub-id-type="doi">10.1007/bf00280883</pub-id>.<pub-id pub-id-type="pmid">3899825</pub-id>
+</mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Verkest</surname>
+<given-names>K. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fleeman</surname>
+<given-names>L. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rand</surname>
+<given-names>J. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Morton</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Basal Measures of Insulin Sensitivity and Insulin Secretion and Simplified Glucose Tolerance Tests in Dogs</article-title>, <source>Domestic Animal Endocrinology</source>. (October <year>2010</year>) <volume>39</volume>, no. 3, <fpage>194</fpage>–<lpage>204</lpage>, <pub-id pub-id-type="doi">10.1016/j.domaniend.2010.06.001</pub-id>.<pub-id pub-id-type="pmid">20688459</pub-id>
+</mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Ramatchandirin</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pearah</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Regulation of Liver Glucose and Lipid Metabolism by Transcriptional Factors and Coactivators</article-title>, <source>Life</source>. (February <year>2023</year>) <volume>13</volume>, no. 2, <pub-id pub-id-type="doi">10.3390/life13020515</pub-id>.<pub-id pub-id-type="pmcid">PMC9962321</pub-id><pub-id pub-id-type="pmid">36836874</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Bastan</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cayiroglu</surname>
+<given-names>C. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kaya Kartal</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sel</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Measurement of Insulin Resistance in Cats With Chronic Kidney Disease</article-title>, <source>Veterinary Medicine and Science</source>. (May <year>2025</year>) <volume>11</volume>, no. 3, <pub-id pub-id-type="doi">10.1002/vms3.70383</pub-id>.<pub-id pub-id-type="pmcid">PMC12032531</pub-id><pub-id pub-id-type="pmid">40285536</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Leenders</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Groen</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Graaf</surname>
+<given-names>N.</given-names>
+</string-name> et al., <article-title>Oxidative Stress Leads to β-Cell Dysfunction Through Loss of β-Cell Identity</article-title>, <source>Frontiers in Immunology</source>. (November <year>2021</year>) <volume>12</volume>, <pub-id pub-id-type="doi">10.3389/fimmu.2021.690379</pub-id>.<pub-id pub-id-type="pmcid">PMC8601632</pub-id><pub-id pub-id-type="pmid">34804002</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Lenzen</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Drinkgern</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tiedge</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Low Antioxidant Enzyme Gene Expression in Pancreatic Islets Compared With Various Other Mouse Tissues</article-title>, <source>Free Radical Biology and Medicine</source>. (<year>1996</year>) <volume>20</volume>, no. 3, <fpage>463</fpage>–<lpage>466</lpage>, <pub-id pub-id-type="doi">10.1016/0891-5849(96)02051-5</pub-id>.<pub-id pub-id-type="pmid">8720919</pub-id>
+</mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Parvathareddy</surname>
+<given-names>V. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>S. S.</given-names>
+</string-name>, <article-title>Insulin Resistance and Insulin Handling in Chronic Kidney Disease</article-title>, <source>Comprehensive Physiology</source>. (September <year>2023</year>) <volume>13</volume>, no. 4, <fpage>5069</fpage>–<lpage>5076</lpage>, <pub-id pub-id-type="doi">10.1002/cphy.c220019</pub-id>.<pub-id pub-id-type="pmid">37770191</pub-id>
+<pub-id pub-id-type="pmcid">PMC11079812</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="book" id="cit-0037">
+<string-name name-style="western">
+<surname>Wsava Liver Standardization Group</surname>
+</string-name>, <source>Standards for Clinical and Histological Diagnosis of Canine and Feline Liver Diseases</source>, <year>2006</year>.</mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="book" id="cit-0038">
+<string-name name-style="western">
+<surname>Karanchi</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Muppidi</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wyne</surname>
+<given-names>K.</given-names>
+</string-name>, <part-title>Hypertriglyceridemia. 2023 Aug 14</part-title>, <source>StatPearls [Internet]. Treasure Island (FL)</source>, <year>2025</year>, <publisher-name>StatPearls Publishing</publisher-name>.<pub-id pub-id-type="pmid">29083756</pub-id></mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Webster</surname>
+<given-names>C. R. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Center</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cullen</surname>
+<given-names>J. M.</given-names>
+</string-name> et al., <article-title>ACVIM Consensus Statement on the Diagnosis and Treatment of Chronic Hepatitis in Dogs</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (May <year>2019</year>) <volume>33</volume>, no. 3, <fpage>1173</fpage>–<lpage>1200</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15467</pub-id>.<pub-id pub-id-type="pmid">30844094</pub-id>
+<pub-id pub-id-type="pmcid">PMC6524396</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Dirksen</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Verzijl</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Grinwis</surname>
+<given-names>G. C.</given-names>
+</string-name> et al., <article-title>Use of Serum MicroRNAs as Biomarker for Hepatobiliary Diseases in Dogs</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2016</year>) <volume>30</volume>, no. 6, <fpage>1816</fpage>–<lpage>1823</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.14602</pub-id>.<pub-id pub-id-type="pmid">27859748</pub-id>
+<pub-id pub-id-type="pmcid">PMC5115189</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Dirksen</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Verzijl</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>van den Ingh</surname>
+<given-names>T. S.</given-names>
+</string-name> et al., <article-title>Hepatocyte-Derived MicroRNAs as Sensitive Serum Biomarkers of Hepatocellular Injury in Labrador Retrievers</article-title>, <source>The Veterinary Journal</source>. (<year>2016</year>) <volume>211</volume>, <fpage>75</fpage>–<lpage>81</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2016.01.010</pub-id>.<pub-id pub-id-type="pmid">27021912</pub-id>
+</mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Koenig</surname>
+<given-names>E. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fisher</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bernard</surname>
+<given-names>H.</given-names>
+</string-name> et al., <article-title>The Beagle Dog MicroRNA Tissue Atlas: Identifying Translatable Biomarkers of Organ Toxicity</article-title>, <source>BMC Genomics</source>. (<year>2016</year>) <volume>17</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12864-016-2958-x</pub-id>.<pub-id pub-id-type="pmcid">PMC4989286</pub-id><pub-id pub-id-type="pmid">27535741</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Oosthuyzen</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ten Berg</surname>
+<given-names>P. W. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Francis</surname>
+<given-names>B.</given-names>
+</string-name> et al., <article-title>Sensitivity and Specificity of MicroRNA-122 for Liver Disease in Dogs</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2018</year>) <volume>32</volume>, no. 5, <fpage>1637</fpage>–<lpage>1644</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15250</pub-id>.<pub-id pub-id-type="pmid">30070004</pub-id>
+<pub-id pub-id-type="pmcid">PMC6189383</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Elhiblu</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dua</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mohindroo</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mahajan</surname>
+<given-names>S. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sood</surname>
+<given-names>N. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dhaliwal</surname>
+<given-names>P. S.</given-names>
+</string-name>, <article-title>Clinico-Hemato-Biochemical Profile of Dogs With Liver Cirrhosis</article-title>, <source>Veterinary World</source>. (<year>2015</year>) <volume>8</volume>, no. 4, <fpage>487</fpage>–<lpage>491</lpage>, <pub-id pub-id-type="doi">10.14202/vetworld.2015.487-491</pub-id>.<pub-id pub-id-type="pmid">27047120</pub-id>
+<pub-id pub-id-type="pmcid">PMC4774797</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>James</surname>
+<given-names>F. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Knowles</surname>
+<given-names>G. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mansfield</surname>
+<given-names>C. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Robertson</surname>
+<given-names>I. D.</given-names>
+</string-name>, <article-title>Ascites due to Pre-sinusoidal Portal Hypertension in Dogs: A Retrospective Analysis of 17 Cases</article-title>, <source>Australian Veterinary Journal</source>. (<year>2008</year>) <volume>86</volume>, no. 5, <fpage>180</fpage>–<lpage>186</lpage>, <pub-id pub-id-type="doi">10.1111/j.1751-0813.2008.00284.x</pub-id>.<pub-id pub-id-type="pmid">18454835</pub-id>
+</mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Center</surname>
+<given-names>S. A.</given-names>
+</string-name>, <article-title>Serum Bile Acids in Companion Animal Medicine</article-title>, <source>Veterinary Clinics of North America: Small Animal Practice</source>. (<year>1993</year>) <volume>23</volume>, no. 3, <fpage>625</fpage>–<lpage>657</lpage>, <pub-id pub-id-type="doi">10.1016/s0195-5616(93)50310-8</pub-id>.<pub-id pub-id-type="pmid">8503164</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

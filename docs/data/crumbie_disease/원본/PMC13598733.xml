@@ -1,0 +1,364 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vru70240" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Radiol Ultrasound</journal-id><journal-id journal-id-type="iso-abbrev">Vet Radiol Ultrasound</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9209635</journal-id><journal-id journal-id-type="publisher-id">VRU</journal-id><journal-title-group><journal-title>Veterinary Radiology &amp; Ultrasound</journal-title></journal-title-group><issn pub-type="ppub">1058-8183</issn><issn pub-type="epub">1740-8261</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13598733</article-id><article-id pub-id-type="pmcid-ver">PMC13598733.1</article-id><article-id pub-id-type="pmcaid">13598733</article-id><article-id pub-id-type="pmcaiid">13598733</article-id><article-id pub-id-type="pmid">42775490</article-id><article-id pub-id-type="doi">10.1111/vru.70240</article-id><article-id pub-id-type="publisher-id">VRU70240</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>Contrast‐Enhanced Voiding Urosonography for Diagnosis of Ectopic Ureters in Five Female Dogs</article-title></title-group><contrib-group><contrib id="vru70240-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Trikoupi</surname><given-names initials="G">Georgia</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5749-5345</contrib-id><xref rid="vru70240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>trikoupi@windowslive.com</email></address></contrib><contrib id="vru70240-cr-0002" contrib-type="author"><name name-style="western"><surname>Papazoglou</surname><given-names initials="L">Lysimachos</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5471-4584</contrib-id><xref rid="vru70240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vru70240-cr-0003" contrib-type="author"><name name-style="western"><surname>Papadopoulou</surname><given-names initials="P">Paraskevi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9708-3217</contrib-id><xref rid="vru70240-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vru70240-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Companion Animal Clinic</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>
+<institution>Aristotle University of Thessaloniki</institution>
+<city>Thessaloniki</city>
+<country country="GR">Greece</country>
+</aff><pub-date pub-type="epub"><day>23</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>9</month><year>2026</year></pub-date><volume>67</volume><issue seq="280">5</issue><issue-id pub-id-type="pmc-issue-id">522021</issue-id><issue-id pub-id-type="doi">10.1111/vru.v67.5</issue-id><elocation-id>e70240</elocation-id><history><date date-type="rev-recd"><day>08</day><month>7</month><year>2026</year></date><date date-type="received"><day>29</day><month>11</month><year>2025</year></date><date date-type="accepted"><day>11</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>23</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>24</day><month>09</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-21 15:09:32.653"><day>21</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Radiology &amp; Ultrasound</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Radiology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VRU-67-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VRU-67-0.pdf"/><abstract><title>ABSTRACT</title><p>The aim of the study was to describe the implementation of contrast‐enhanced voiding urosonography (CE‐VUS), a new, alternative, radiation‐free imaging technique, for diagnosing ectopic ureters (EUs) in dogs. Five dogs were presented for evaluation of recurrent urinary tract infections and urinary incontinence. All dogs were bright and alert on presentation, and physical examination findings, complete blood count, and serum biochemistry results were within reference intervals. Plain radiographs and conventional ultrasonography did not reveal any appreciable changes. Following aseptic urethral catheterization, CE‐VUS was performed by infusing a second‐generation microbubble‐based ultrasound contrast agent into the urinary bladder. The contrast agent was observed in both ureters and pelvicalyceal systems in cases one and five and in the left ureter and pelvicalyceal system in cases two, three, and four. Displacement of the ureteral orifices was documented caudal to the bladder trigone in all dogs with EUs. Additionally, a ureterocele associated with the left EU was identified in case three. These findings were consistent with vesicoureteral reflux secondary to EUs. The diagnosis was confirmed by radiographic cystography and/or computed tomography excretory urography (CTEU). CE‐VUS appears to be a useful, radiation‐free imaging technique for evaluating urinary tract morphology and function in dogs. To the authors’ knowledge, no previous studies have reported the clinical use of CE‐VUS for the diagnosis of EUs in dogs.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vru70240-kwd-0001">canine</kwd><kwd id="vru70240-kwd-0002">contrast‐enhanced voiding urosonography (CE‐VUS)</kwd><kwd id="vru70240-kwd-0003">ectopic ureter</kwd><kwd id="vru70240-kwd-0004">ultrasonography</kwd><kwd id="vru70240-kwd-0005">urinary incontinence</kwd><kwd id="vru70240-kwd-0006">urosonography</kwd></kwd-group><counts><fig-count count="3"/><table-count count="1"/><page-count count="8"/><word-count count="4159"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.7 mode:remove_FC converted:23.09.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vru70240-sec-0010"><label>1</label><title>Introduction</title><p>Ureteral ectopia is the most common cause of continuous or intermittent urinary incontinence in young dogs and cats [<xref rid="vru70240-bib-0001" ref-type="bibr">1</xref>]. It is a congenital abnormality in which one or both ureteral orifices are located aberrantly distal to the bladder trigone, terminating in a position other than the normal one [<xref rid="vru70240-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70240-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>]. Embryologically, ectopic ureters (EUs) are believed to develop from abnormal development of the ureteral bud because of its abnormal positioning along the mesonephric duct during embryogenesis [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0006" ref-type="bibr">6</xref>]. Abnormal growth and development of mesonephric and metanephric duct systems lead to abnormal ureteral tube termination [<xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>]. Common sites of ectopically displaced ureteral orifices include the bladder neck, urethra, vagina, vestibule, or uterus [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0007" ref-type="bibr">7</xref>, <xref rid="vru70240-bib-0008" ref-type="bibr">8</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>].</p><p>A variety of anatomical configurations of EUs have been reported [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0007" ref-type="bibr">7</xref>]. EUs can be unilateral or bilateral and are classified as intramural or extramural [<xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0008" ref-type="bibr">8</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>]. In dogs, more than 95% of cases are intramural [<xref rid="vru70240-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>]. Extramural EUs completely bypass the urinary bladder without anatomic attachment [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>], whereas intramural EUs course through the mucosal and submucosal layers of the bladder wall before exiting at an abnormal site [<xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0008" ref-type="bibr">8</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>, <xref rid="vru70240-bib-0010" ref-type="bibr">10</xref>].</p><p>Female dogs are more frequently affected and often present with more severe urinary incontinence, likely due to their shorter urethral length [<xref rid="vru70240-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>]. EUs are uncommonly reported in male dogs and may remain undiagnosed if urinary incontinence is absent, possibly because of the longer male urethra or presence of the prostate [<xref rid="vru70240-bib-0010" ref-type="bibr">10</xref>]. EUs are extremely rare in cats [<xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0010" ref-type="bibr">10</xref>, <xref rid="vru70240-bib-0011" ref-type="bibr">11</xref>]. The condition occurs in both purebred and mixed breed dogs, with Labrador Retriever, Golden Retriever, Newfoundland, and Siberian Husky among the predisposed breeds [<xref rid="vru70240-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0007" ref-type="bibr">7</xref>].</p><p>EUs are frequently associated with concurrent urinary tract anomalies, including renal agenesis or dysplasia, hydronephrosis, hydroureter, tortuosity, pelvic bladder, urachal remnants, and abnormal ureterovesical junction morphology [<xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>]. Because of this, the entire urinary system must be evaluated [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>].</p><p>Differential diagnoses should incorporate functional or structural anomalies of the lower urinary tract, and other neurogenic causes of incontinence [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>]. Urinary tract infections (UTIs) are commonly associated with ectopia and have been reported in 64% of patients with EUs [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0012" ref-type="bibr">12</xref>].</p><p>Diagnosis of EUs has traditionally been performed using contrast radiographic procedures, including intravenous excretory urography. However, these studies can correctly identify only approximately 78% of EUs [<xref rid="vru70240-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>], whereas more advanced diagnostic modalities such as computed tomographic excretory urography (CTEU) and cystoscopy improve accuracy but require general anesthesia [<xref rid="vru70240-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>]. A combination of these diagnostic procedures can be used to evaluate the path of the distal ureter, identify the ureteral orifice, and recognize associated abnormalities of the entire urinary tract [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>, <xref rid="vru70240-bib-0012" ref-type="bibr">12</xref>]. Contrast‐enhanced voiding urosonography (CE‐VUS) offers a dynamic and minimally invasive imaging alternative [<xref rid="vru70240-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70240-bib-0014" ref-type="bibr">14</xref>].</p><p>The aim of the current study is to describe the application and preliminary diagnostic performance of CE‐VUS for the diagnosis of suspected ureteral ectopia in dogs, using contrast radiographic procedures or CTEU findings as the gold standard for comparison [<xref rid="vru70240-bib-0015" ref-type="bibr">15</xref>]. There are no published studies evaluating the diagnostic efficacy of CE‐VUS for the diagnosis of ureteral ectopia in dogs.</p></sec><sec id="vru70240-sec-0020"><label>2</label><title>Materials and Methods</title><p>Medical records of five client‐owned dogs presented for investigation of urinary incontinence at the Companion Animal Clinic, Faculty of Veterinary Medicine, Aristotle University of Thessaloniki (AUTH), Thessaloniki, Greece, between 2018 and 2023, were reviewed retrospectively. The study was conducted in accordance with Hellenic laws on animal care and was approved by the institutional ethics committee. Written informed consent was obtained from all owners after providing detailed information about the purpose and the procedure of the study.</p><p>For inclusion in this study, dogs with suspected EU, based on clinical signs (urinary incontinence), underwent evaluation with CE‐VUS. The diagnosis was subsequently confirmed preoperatively by CTEU or excretory urography and intraoperatively confirmed as intramural or extramural EU during ventral cystotomy. Data collected included signalment, clinical signs, physical examination findings, hematologic findings, urinalysis, and procedural report. CE‐VUS examination was performed and assessed at the time of initial evaluation by two certified radiologists (CE‐VUS examination was performed and assessed at the time of initial evaluation by two veterinarians, PP and TG, having respectively 27 and 9 years of imaging experience) who also determined whether dogs met inclusion criteria. CTEU or excretory urography reports were generated by the radiology section of AUTH.</p><p>CE‐VUS examinations were performed in conscious or lightly sedated dogs, following previously described protocols [<xref rid="vru70240-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70240-bib-0014" ref-type="bibr">14</xref>]. An ultrasound unit (MyLab X8 VET; ESAOTE SpA, Genova, Italy) equipped with a microconvex transducer mc 3–11 (3–11 MHz) and contrast‐tuned imaging (CnTI) software was used. CE‐VUS was performed immediately following B‐mode ultrasonography, with the same transducer switched to contrast mode. During CE‐VUS examination, the mechanical index (MI) was set from 0.08 to 0.10, and a single focal zone was used. Split‐screen display allowed simultaneous visualization of gray‐scale and contrast‐enhanced images. Two‐minute digital video clips were taken immediately after contrast infusion and stored in the hard disk of the ultrasound unit.</p><p>Scanning was performed under manual restraint with the dog in right lateral recumbency, according to the preference of the operator, after the insertion of a 20‐ or 22‐ga IV catheter (B/Braun Medical Inc, Hessen, Germany) in the cephalic vein to ensure safety. Mild sedation was provided in uncooperative or aggressive dogs using dexmedetomidine hydrochloride (Dexdomitor; Orion Corporation Espoo, Finland) at a dose of 200 µg/m<sup>2</sup> intramuscularly. The urinary bladder was catheterized aseptically using a 6‐ to 10‐F Foley catheter (Jorgen Kruuse A/S, Langeskov, Denmark) and then completely emptied prior to contrast administration [<xref rid="vru70240-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70240-bib-0014" ref-type="bibr">14</xref>].</p><p>All CE‐VUS examinations were performed by the same two operators (PP and TG). The ultrasound contrast agent (UCA) used was sulfur‐hexafluoride (SonoVue). After aseptic catheterization and bladder emptying, 1 mL of reconstituted UCA was injected into a bottle of 250 mL sterile normal saline (sodium chloride 0.9%; Demo SA, Athens, Greece) shortly before each examination, and the content was infused by gravity until the drop rate stopped or voiding started.</p><p>Transabdominal examination of both kidneys and midline prepubic approach for urinary bladder neck and proximal part of the urethra assessment was performed before and immediately after the onset of spontaneous micturition while withdrawing the catheter. All dogs urinated spontaneously when the catheter was removed, without the need to apply external pressure to the bladder. Removal of the catheter during voiding was essential for accurate assessment of urethral morphology and identification of orthotopic or ectopic ureterovesicular junctions. The bladder neck was carefully examined to identify ureterovesicular junctions and orifices. Additionally, identification of ureteral jets in the bladder trigone region was used to characterize the ureter as orthotopic. Both kidneys were assessed for microbubble reflux into the renal pelvis, indicating vesicoureteral reflux (VUR) may be associated with EU. Both the presence of VUR and the course of the ureter bypassing the normal ureteral opening into the bladder neck indicated an EU.</p><p>After CE‐VUS examination, each dog underwent excretory urography or CTEU to confirm the imaging findings. Subsequently, all dogs underwent surgery, and a midline cystotomy was performed to visually confirm the location and type of ureteral insertion (intramural or extramural).</p></sec><sec id="vru70240-sec-0030"><label>3</label><title>Results</title><p>Five intact female dogs diagnosed with EUs were included in the study (Table <xref rid="vru70240-tbl-0001" ref-type="table">1</xref>). CE‐VUS examinations with SonoVue were successfully performed in all dogs presented for evaluation of intermittent (1/5) or persistent (4/5) urinary incontinence at a young age. All dogs (5/5) were confirmed to have EUs on the basis of the intraoperative findings. Of the 10 ureters evaluated, two dogs had bilateral EUs, and three dogs had unilateral EUs, yielding a total of seven ectopic and three normal ureters. The ureteral course of all EUs (5/5) was determined to be intramural. In all EUs, VUR and abnormal course were detected.</p><table-wrap position="float" id="vru70240-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Clinical findings and diagnostic imaging results in five dogs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Case</th><th align="center" rowspan="1" colspan="1">1</th><th align="center" rowspan="1" colspan="1">2</th><th align="center" rowspan="1" colspan="1">3</th><th align="center" rowspan="1" colspan="1">4</th><th align="center" rowspan="1" colspan="1">5</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Sex (male–female)</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">Female</td></tr><tr><td align="left" rowspan="1" colspan="1">Age (months)</td><td align="center" rowspan="1" colspan="1">12</td><td align="center" rowspan="1" colspan="1">4.5</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">8</td></tr><tr><td align="left" rowspan="1" colspan="1">Weight (kg)</td><td align="center" rowspan="1" colspan="1">4.6</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">6.6</td><td align="center" rowspan="1" colspan="1">9.7</td><td align="center" rowspan="1" colspan="1">12</td></tr><tr><td align="left" rowspan="1" colspan="1">Breed</td><td align="center" rowspan="1" colspan="1">Jack Russel Terrier</td><td align="center" rowspan="1" colspan="1">French Bulldog</td><td align="center" rowspan="1" colspan="1">Lhasa Apso</td><td align="center" rowspan="1" colspan="1">Mixed breed</td><td align="center" rowspan="1" colspan="1">Mixed breed</td></tr><tr><td align="left" rowspan="1" colspan="1">Castration status (intact—neutered)</td><td align="center" rowspan="1" colspan="1">Intact</td><td align="center" rowspan="1" colspan="1">Intact</td><td align="center" rowspan="1" colspan="1">Intact</td><td align="center" rowspan="1" colspan="1">Intact</td><td align="center" rowspan="1" colspan="1">Intact</td></tr><tr><td align="left" rowspan="1" colspan="1">Incontinence</td><td align="center" rowspan="1" colspan="1">Persistent</td><td align="center" rowspan="1" colspan="1">Intermittent</td><td align="center" rowspan="1" colspan="1">Persistent</td><td align="center" rowspan="1" colspan="1">Persistent</td><td align="center" rowspan="1" colspan="1">Persistent</td></tr><tr><td align="left" rowspan="1" colspan="1">Urinary tract infection (UTI)</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Yes (<italic toggle="yes">Escherichia coli</italic> + <italic toggle="yes">Klebsiella pneumoniae</italic>)</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">No</td></tr><tr><td align="left" rowspan="1" colspan="1">Renal pelvis or/and ureteral dilation</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">No</td></tr><tr><td align="left" rowspan="1" colspan="1">Ectopia (unilateral or bilateral/intramural or extramural)</td><td align="center" rowspan="1" colspan="1">Bilateral/Intramural</td><td align="center" rowspan="1" colspan="1">Unilateral left ureter/intramural</td><td align="center" rowspan="1" colspan="1">Unilateral left ureter/intramural</td><td align="center" rowspan="1" colspan="1">Unilateral left ureter/intramural</td><td align="center" rowspan="1" colspan="1">Bilateral/Intramural</td></tr><tr><td align="left" rowspan="1" colspan="1">Concurrent abnormalities</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">Ureterocele</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">No</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Median age at the time of diagnosis was 8.5 months (range, 4.5–12 months). The affected dogs represented various breeds, including two mixed breeds (2/5, 40%), and one each of Jack Russell Terrier, French Bulldog, and Lhasa Apso (1/5, 20%). UTI was detected by aerobic and anaerobic bacterial culture in one dog (20%) with EU. The remaining four dogs (80%) had negative urine cultures.</p><p>The assessment of the urethra during spontaneous micturition was successfully performed in all dogs (100%) in whom voiding was elicited during the examination. Free and continuous flow of the contrast through the urethra was observed in all animals. During CE‐VUS, an EU was identified as a tubular structure filled with contrast medium passing the urinary bladder wall caudally and entering the urethra lumen distal to the bladder trigone (Figure <xref rid="vru70240-fig-0001" ref-type="fig">1A–F</xref>). The presence of contrast medium in the EU was consistent with VUR resulting from an incompetent vesicourethral sphincter. In these cases, contrast medium was also detected in the renal pelvis. All ectopic ureteral openings were located within the proximal portion of the urethra. In one dog with EU, concurrent ureterocele was identified.</p><fig-group position="float" id="vru70240-fig-0001" content-type="FIGURE" orientation="portrait"><label>FIGURE 1</label><caption><p>(A–F) CE‐VUS images of the left ectopic ureter (white arrows) in a dog. Consecutive transverse planes from the mild level of the urinary bladder (A) to the proximal level of the urethra (F). Note the presence of contrast medium in the left ectopic ureter (arrow). This is consistent with vesicoureteral reflux. The left ureter bypasses the bladder and opens into the proximal portion of the urethra (arrowheads).</p></caption><fig position="anchor" fig-type="FIGURE" id="d104e592" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VRU-67-0-g003.webp"/></fig><fig position="anchor" fig-type="FIGURE" id="d104e594" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VRU-67-0-g002.webp"/></fig></fig-group><p>CE‐VUS findings were in accordance with those obtained by excretory urography or CTEU (Figure <xref rid="vru70240-fig-0002" ref-type="fig">2A–C</xref>). All results were confirmed intraoperatively during midline cystotomy, which allowed direct visualization of ureteral openings. The total procedure time for CE‐VUS ranged from 22 to 30 min (median, 26.2 min). No procedure‐related complications were reported.</p><fig position="float" fig-type="FIGURE" id="vru70240-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Radiographic contrast urography in the same dog (Figure <xref rid="vru70240-fig-0001" ref-type="fig">1</xref>). Abnormal ureteral tube termination into the urethra was observed in lateral (A), ventrodorsal (B), and oblique plane (C). Note the presence of vesicoureteral reflux in the orthotopic right ureter and in the ectopic left ureter (white arrows).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VRU-67-0-g001.webp"/></fig></sec><sec id="vru70240-sec-0040"><label>4</label><title>Discussion</title><p>This study describes the first use of CE‐VUS for the diagnosis of EUs in dogs. In all five cases, CE‐VUS successfully identified intramural EUs, and the findings were corroborated by the other diagnostic imaging modalities and surgical exploration. These results highlight the feasibility and diagnostic potential of CE‐VUS as an alternative to traditional imaging techniques, a non‐ionizing, dynamic imaging modality for canine congenital urinary tract abnormalities.</p><p>In pediatric human medicine, CE‐VUS has become a validated, widely adopted alternative to voiding cystourethrography (VCUG) for evaluation of VUR and other abnormalities of the lower urinary tract, especially in children [<xref rid="vru70240-bib-0016" ref-type="bibr">16</xref>, <xref rid="vru70240-bib-0017" ref-type="bibr">17</xref>, <xref rid="vru70240-bib-0018" ref-type="bibr">18</xref>, <xref rid="vru70240-bib-0019" ref-type="bibr">19</xref>, <xref rid="vru70240-bib-0020" ref-type="bibr">20</xref>]. It has been widely accepted as a diagnostic method of VUR across Europe and the United States because of its high sensitivity and specificity, real‐time dynamic assessment of ureteral jets, and the absence of ionizing radiation [<xref rid="vru70240-bib-0016" ref-type="bibr">16</xref>, <xref rid="vru70240-bib-0017" ref-type="bibr">17</xref>, <xref rid="vru70240-bib-0018" ref-type="bibr">18</xref>]. In veterinary medicine, reports of CE‐VUS are limited but promising. There are three studies investigating the urinary bladder and urethra in dogs and VUR in young dogs with the use of CE‐VUS examination [<xref rid="vru70240-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70240-bib-0014" ref-type="bibr">14</xref>, <xref rid="vru70240-bib-0021" ref-type="bibr">21</xref>].</p><p>The diagnosis of EUs in dogs remains challenging. Conventional diagnostic techniques such as plain and contrast radiographic techniques, including radiographic excretory urography, positive‐contrast cystography, double‐contrast cystography, retrograde urethrography, vaginocystography, and fluoroscopy, have long been used, but their sensitivity is limited [<xref rid="vru70240-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70240-bib-0006" ref-type="bibr">6</xref>]. Excretory urography has long been the method of choice in diagnosing EUs. Contrast radiography allows correct localization of ureteral termination in only 62%–77% of cases [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0006" ref-type="bibr">6</xref>]. Radiographic techniques are further impeded by superimposition artifacts and poor ability to differentiate intramural from extramural courses [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0010" ref-type="bibr">10</xref>]. Additionally, to perform classic urethrography procedures (such as radiographic and CT procedures), sedation or general anesthesia is required, and this is the main limitation of these examinations, especially in critically ill patients. On the contrary, CE‐VUS examination may be performed without the need for sedation or general anesthesia [<xref rid="vru70240-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70240-bib-0016" ref-type="bibr">16</xref>, <xref rid="vru70240-bib-0019" ref-type="bibr">19</xref>].</p><p>Retrograde urethrography has limited value because of the presence of the catheter within the urethral lumen, which may obscure or obstruct a displaced ureteral orifice [<xref rid="vru70240-bib-0006" ref-type="bibr">6</xref>]. However, retrograde vaginocystography is performed without a catheter in the urethral lumen and has been shown to be very useful in locating and evaluating the terminal orifice of the EU, the entire length of the urethra, and the vaginal contour [<xref rid="vru70240-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70240-bib-0006" ref-type="bibr">6</xref>]. In our study, the catheter withdraws into the distal urethra during dog micturition, allowing further proximal urethra morphology and anatomy assessment. This maneuver is very important to visualize the ureteral openings into the proximal portion of the urethra and the EU course.</p><p>Ultrasonography, traditionally considered of limited value, has been shown to achieve high sensitivity and specificity when performed by experienced operators or when combined with UCAs [<xref rid="vru70240-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70240-bib-0019" ref-type="bibr">19</xref>, <xref rid="vru70240-bib-0021" ref-type="bibr">21</xref>, <xref rid="vru70240-bib-0022" ref-type="bibr">22</xref>]. Although there are certain technical difficulties, ultrasonography has comparable accuracy to contrast radiography, but it takes less time and avoids the need for multiple radiographs or image intensification to identify the termination of the ureters. Ureterovesicular junctions in many dogs are very small structures that are difficult to visualize during ultrasound. However, the expected origin of a ureteral jet may contribute to identifying the ureteral opening site. Use of color‐flow Doppler ultrasound facilitates the recognition of ureterovesicular junctions [<xref rid="vru70240-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70240-bib-0022" ref-type="bibr">22</xref>].</p><p>CTEU is now widely considered the imaging modality of choice, with reported sensitivity up to 91% for detection of EUs in dogs [<xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>]. CTEU offers high‐resolution multiplanar reconstructions, avoids superimposition, and allows assessment of concurrent abnormalities such as ureteral dilation, tortuosity, and ureteroceles [<xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>, <xref rid="vru70240-bib-0012" ref-type="bibr">12</xref>]. However, it requires general anesthesia, specialized equipment, and exposes patients to ionizing radiation [<xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0009" ref-type="bibr">9</xref>].</p><p>Cystoscopy remains the reference standard for diagnosis, allowing direct visualization of ureteral orifices and simultaneous therapeutic intervention [<xref rid="vru70240-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70240-bib-0023" ref-type="bibr">23</xref>, <xref rid="vru70240-bib-0024" ref-type="bibr">24</xref>]. Cystoscopy enables precise differentiation between intramural and extramural ectopia and is the only modality that reliably detects subtle intramural courses [<xref rid="vru70240-bib-0006" ref-type="bibr">6</xref>, <xref rid="vru70240-bib-0024" ref-type="bibr">24</xref>]. Nevertheless, cystoscopy requires specialized training, expensive instrumentation, and general anesthesia, limiting its availability in general practice [<xref rid="vru70240-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70240-bib-0024" ref-type="bibr">24</xref>].</p><p>Detection of concurrent abnormalities is clinically important. Ureteroceles, hydroureter, and hydronephrosis are detected in up to 70%–94% of dogs with EUs [<xref rid="vru70240-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70240-bib-0006" ref-type="bibr">6</xref>]. In our study, CE‐VUS identified a ureterocele, reinforcing its capacity to diagnose not only primary ectopia but also associated abnormalities. Ureteroceles can cause obstruction, recurrent UTIs, and renal impairment, necessitating accurate preoperative identification [<xref rid="vru70240-bib-0012" ref-type="bibr">12</xref>, <xref rid="vru70240-bib-0025" ref-type="bibr">25</xref>]. Complex anomalies, such as ureteroceles, duplications, and agenesis, may have a great impact on prognosis and surgical planning [<xref rid="vru70240-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70240-bib-0011" ref-type="bibr">11</xref>, <xref rid="vru70240-bib-0026" ref-type="bibr">26</xref>]. CE‐VUS, by enabling dynamic functional assessment, is particularly suited to detect these abnormalities [<xref rid="vru70240-bib-0016" ref-type="bibr">16</xref>, <xref rid="vru70240-bib-0019" ref-type="bibr">19</xref>].</p><p>In this study, CE‐VUS examination was performed first and then either CTEU or radiographic contrast urography. This was done because we did not want to be biased by knowing the results from the other imaging techniques. Additionally, this was according to the latest data published from studies performed in the same manner as in our study [<xref rid="vru70240-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70240-bib-0017" ref-type="bibr">17</xref>, <xref rid="vru70240-bib-0020" ref-type="bibr">20</xref>, <xref rid="vru70240-bib-0027" ref-type="bibr">27</xref>, <xref rid="vru70240-bib-0028" ref-type="bibr">28</xref>].</p><p>This pilot study demonstrates proof‐of‐concept that CE‐VUS is a feasible and diagnostically valuable imaging modality in dogs with EUs. Strengths include correlation with reference‐standard imaging and surgical findings, and dynamic functional assessment not possible with static techniques. The ability to perform CE‐VUS without exposing both the patient and the examiner to ionizing radiation, the dynamic character of the examination, and the high safety of the procedure appear to be the essential advantages of this modality.</p><p>The present study is limited by the small number of dogs included, reflecting the rarity of diagnosed EUs assessed at a single referral center. Furthermore, patient cooperation may be a limitation in veterinary practice, although sedation is not always required. The lack of male dogs is a limitation in our pilot study. Larger prospective studies are required to validate diagnostic accuracy, reproducibility, and cost‐effectiveness of this method compared to other imaging modalities.</p><p>In conclusion, CE‐VUS appears to be a promising, noninvasive diagnostic modality for detecting EUs in dogs. It combines the advantages of non‐ionizing radiation, dynamic functional assessment, and feasibility in conscious or lightly sedated patients. Our findings suggest that CE‐VUS could complement or even replace more invasive modalities, such as CTEU, in the diagnostic work‐up of urinary incontinence in dogs. With further validation, CE‐VUS has the potential to expand access to accurate, safe, and cost‐effective diagnosis of congenital lower urinary tract anomalies in veterinary medicine on a routine basis.</p></sec><sec id="vru70240-sec-0050"><title>Author Contributions</title><p>
+<bold>Georgia Trikoupi</bold>: investigation, writing – original draft, methodology, writing – review and editing, conceptualization, validation. <bold>Lysimachos Papazoglou</bold>: supervision, writing – review and editing. <bold>Paraskevi Papadopoulou</bold>: conceptualization, investigation, writing – review and editing, supervision, validation, methodology.</p></sec><sec id="vru70240-sec-0070"><title>Disclosure</title><p>This manuscript has not been published previously and has not been presented, in whole or in part, at any scientific meeting or conference.</p></sec><sec id="vru70240-sec-0080"><title>Ethics Statement</title><p>All procedures were conducted in accordance with national legislation on animal care and approved by the institutional ethics committee.</p></sec><sec id="vru70240-sec-0090"><title>Consent</title><p>Written informed consent was obtained from all dog owners prior to participation.</p></sec><sec sec-type="COI-statement" id="vru70240-sec-0100"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vru70240-sec-0060"><title>Acknowledgments</title><p>The publication of this article in OA mode was financially supported by HEAL‐Link.</p></ack><sec sec-type="data-availability" id="vru70240-sec-0120"><title>Data Availability Statement</title><p>The data supporting the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vru70240-bibl-0001"><title>References</title><ref id="vru70240-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vru70240-cite-0001">
+<string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Cannizzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>McLoughlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Mattoon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. F.</given-names>
+<surname>Samii</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Chew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>DiBartola</surname>
+</string-name>, “<article-title>Evaluation of Transurethral Cystoscopy and Excretory Urography for Diagnosis of Ectopic Ureters in Female Dogs: 25 Cases (1992–2000)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>223</volume> (<year>2003</year>): <fpage>475</fpage>–<lpage>481</lpage>, <pub-id pub-id-type="doi">10.2460/javma.2003.223.475</pub-id>.<pub-id pub-id-type="pmid">12930085</pub-id></mixed-citation></ref><ref id="vru70240-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vru70240-cite-0002">
+<string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Taylor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Knight</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Genain</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Owen</surname>
+</string-name>, “<article-title>Ultrasonography as a Sensitive and Specific Diagnostic Modality for the Detection of Ectopic Ureters in Urinary Incontinent Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>63</volume> (<year>2022</year>): <fpage>328</fpage>–<lpage>336</lpage>, <pub-id pub-id-type="doi">10.1111/vru.13055</pub-id>.<pub-id pub-id-type="pmcid">PMC9306744</pub-id><pub-id pub-id-type="pmid">35064712</pub-id></mixed-citation></ref><ref id="vru70240-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vru70240-cite-0003">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>McLoughlin</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Chew</surname>
+</string-name>, “<article-title>Diagnosis and Surgical Management of Ectopic Ureters</article-title>,” <source>Clinical Techniques in Small Animal Practice</source>
+<volume>15</volume> (<year>2000</year>): <fpage>17</fpage>–<lpage>24</lpage>, <pub-id pub-id-type="doi">10.1053/svms.2000.7302</pub-id>.<pub-id pub-id-type="pmid">10911681</pub-id></mixed-citation></ref><ref id="vru70240-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vru70240-cite-0004">
+<string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Davidson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Westropp</surname>
+</string-name>, “<article-title>Diagnosis and Management of Urinary Ectopia</article-title>,” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>44</volume> (<year>2014</year>): <fpage>343</fpage>–<lpage>353</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2013.11.007</pub-id>.<pub-id pub-id-type="pmid">24580995</pub-id></mixed-citation></ref><ref id="vru70240-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vru70240-cite-0005">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Acierno</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Labato</surname>
+</string-name>, “<article-title>Canine Incontinence</article-title>,” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>49</volume> (<year>2019</year>): <fpage>125</fpage>–<lpage>140</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2018.11.003</pub-id>.<pub-id pub-id-type="pmid">30736891</pub-id></mixed-citation></ref><ref id="vru70240-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vru70240-cite-0006">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sutherland‐Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Jerram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Walker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Warman</surname>
+</string-name>, “<article-title>Ectopic Ureters and Ureteroceles in Dogs: Presentation, Cause, and Diagnosis</article-title>,” <source>Compendium: Continuing Education for Veterinarians</source>
+<volume>26</volume> (<year>2004</year>): <fpage>303</fpage>–<lpage>310</lpage>.</mixed-citation></ref><ref id="vru70240-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vru70240-cite-0007">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Volstad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Beck</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Burgess</surname>
+</string-name>, “<article-title>Correction of Intramural Ureteral Ectopia by Ureteral Transection and Neoureterostomy With the Distal Ureter Left In Situ</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>92</volume> (<year>2014</year>): <fpage>81</fpage>–<lpage>84</lpage>, <pub-id pub-id-type="doi">10.1111/avj.12147</pub-id>.<pub-id pub-id-type="pmid">24571343</pub-id></mixed-citation></ref><ref id="vru70240-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vru70240-cite-0008">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Visser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Fieten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. W.</given-names>
+<surname>Van Velzen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Zaal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kummeling</surname>
+</string-name>, “<article-title>Prognostic Factors for Continence After Surgical Correction of Ectopic Ureters of 51 Dogs With Long‐Term Follow‐Up</article-title>,” <source>Acta Veterinaria Scandinavica</source>
+<volume>64</volume> (<year>2022</year>): <fpage>29</fpage>, <pub-id pub-id-type="doi">10.1186/s13028-022-00648-9</pub-id>.<pub-id pub-id-type="pmcid">PMC9670608</pub-id><pub-id pub-id-type="pmid">36397093</pub-id></mixed-citation></ref><ref id="vru70240-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vru70240-cite-0009">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Fox</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sharma</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Secrest</surname>
+</string-name>, “<article-title>Computed Tomographic Excretory Urography Features of Intramural Ectopic Ureters in 10 Dogs</article-title>,” <source>Journal of Small Animal Practice</source>
+<volume>57</volume> (<year>2016</year>): <fpage>210</fpage>–<lpage>213</lpage>, <pub-id pub-id-type="doi">10.1111/jsap.12460</pub-id>.<pub-id pub-id-type="pmid">27000650</pub-id></mixed-citation></ref><ref id="vru70240-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vru70240-cite-0010">
+<string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Taney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Carro</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Spencer</surname>
+</string-name>, “<article-title>Bilateral Ectopic Ureters in a Male Dog With Unilateral Renal Agenesis</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>223</volume> (<year>2003</year>): <fpage>817</fpage>–<lpage>820</lpage>, <pub-id pub-id-type="doi">10.2460/javma.2003.223.817</pub-id>.<pub-id pub-id-type="pmid">14507098</pub-id></mixed-citation></ref><ref id="vru70240-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vru70240-cite-0011">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Steffey</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Brockman</surname>
+</string-name>, “<article-title>Congenital Ectopic Ureters in a Continent Male Dog and Cat</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>224</volume> (<year>2004</year>): <fpage>1607</fpage>–<lpage>1610</lpage>, <pub-id pub-id-type="doi">10.2460/javma.2004.224.1607</pub-id>.<pub-id pub-id-type="pmid">15154729</pub-id></mixed-citation></ref><ref id="vru70240-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vru70240-cite-0012">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Uva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gernone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Cavalera</surname>
+</string-name>, et al., “<article-title>Acquired Partial Lower Urinary Tract Obstruction Caused by Intravesical Ureterocele in an Adult Dog</article-title>,” <source>Journal of Small Animal Practice</source>
+<volume>63</volume> (<year>2022</year>): <fpage>707</fpage>–<lpage>712</lpage>, <pub-id pub-id-type="doi">10.1111/jsap.13489</pub-id>.<pub-id pub-id-type="pmcid">PMC9543016</pub-id><pub-id pub-id-type="pmid">35211999</pub-id></mixed-citation></ref><ref id="vru70240-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vru70240-cite-0013">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Trikoupi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Papadopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. K.</given-names>
+<surname>Adamama‐Moraitou</surname>
+</string-name>, et al., “<article-title>A Comparison of Contrast‐Enhanced Voiding Urosonography (CE‐VUS) and Contrast Retrograde Cystourethrography (RCUG) for the Detection of Vesicoureteral Reflux in Young Dogs</article-title>,” <source>Animals</source>
+<volume>15</volume> (<year>2025</year>): <elocation-id>1918</elocation-id>, <pub-id pub-id-type="doi">10.3390/ani15131918</pub-id>.<pub-id pub-id-type="pmcid">PMC12249294</pub-id><pub-id pub-id-type="pmid">40646817</pub-id></mixed-citation></ref><ref id="vru70240-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vru70240-cite-0014">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Trikoupi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Papadopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Papadopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Theodoridis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Papazoglou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Patsikas</surname>
+</string-name>, “<article-title>Contrast‐Enhanced Voiding Urosonography: A New, Radiation‐Free, Alternative Method for Imaging of Urinary Bladder and Urethra in Healthy Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>61</volume> (<year>2020</year>): <fpage>453</fpage>–<lpage>460</lpage>, <pub-id pub-id-type="doi">10.1111/vru.12867</pub-id>.<pub-id pub-id-type="pmid">32462691</pub-id></mixed-citation></ref><ref id="vru70240-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vru70240-cite-0015">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Schwarz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bommer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Parys</surname>
+</string-name>, et al., “<article-title>Four‐Dimensional CT Excretory Urography Is an Accurate Technique for Diagnosis of Canine Ureteral Ectopia</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>62</volume> (<year>2021</year>): <fpage>190</fpage>–<lpage>198</lpage>, <pub-id pub-id-type="doi">10.1111/vru.12934</pub-id>.<pub-id pub-id-type="pmid">33350535</pub-id></mixed-citation></ref><ref id="vru70240-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vru70240-cite-0016">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Papadopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ntoulia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Siomou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Darge</surname>
+</string-name>, “<article-title>Contrast‐Enhanced Voiding Urosonography With Intravesical Administration of a Second‐Generation Ultrasound Contrast Agent for Diagnosis of Vesicoureteral Reflux: Prospective Evaluation of Contrast Safety in 1,010 Children</article-title>,” <source>Pediatric Radiology</source>
+<volume>44</volume> (<year>2014</year>): <fpage>719</fpage>–<lpage>728</lpage>, <pub-id pub-id-type="doi">10.1007/s00247-013-2832-9</pub-id>.<pub-id pub-id-type="pmid">24442338</pub-id></mixed-citation></ref><ref id="vru70240-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vru70240-cite-0017">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Darge</surname>
+</string-name>, “<article-title>Voiding Urosonography With Ultrasound Contrast Agents for the Diagnosis of Vesicoureteric Reflux in Children</article-title>,” <source>Pediatric Radiology</source>
+<volume>38</volume> (<year>2008</year>): <fpage>40</fpage>–<lpage>53</lpage>, <pub-id pub-id-type="doi">10.1007/s00247-007-0529-7</pub-id>.<pub-id pub-id-type="pmcid">PMC2292498</pub-id><pub-id pub-id-type="pmid">17618429</pub-id></mixed-citation></ref><ref id="vru70240-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vru70240-cite-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ntoulia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Aguirre Pascual</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Back</surname>
+</string-name>, et al., “<article-title>Contrast‐Enhanced Voiding Urosonography, Part 1: Vesicoureteral Reflux Evaluation</article-title>,” <source>Pediatric Radiology</source>
+<volume>51</volume> (<year>2021</year>): <fpage>2351</fpage>–<lpage>2367</lpage>, <pub-id pub-id-type="doi">10.1007/s00247-020-04906-8</pub-id>.<pub-id pub-id-type="pmid">33787945</pub-id></mixed-citation></ref><ref id="vru70240-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vru70240-cite-0019">
+<string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Barnewolt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. T.</given-names>
+<surname>Acharya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Aguirre Pascual</surname>
+</string-name>, et al., “<article-title>Contrast‐Enhanced Voiding Urosonography Part 2: Urethral Imaging</article-title>,” <source>Pediatric Radiology</source>
+<volume>51</volume> (<year>2021</year>): <fpage>2368</fpage>–<lpage>2386</lpage>, <pub-id pub-id-type="doi">10.1007/s00247-021-05116-6</pub-id>.<pub-id pub-id-type="pmid">34386854</pub-id></mixed-citation></ref><ref id="vru70240-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vru70240-cite-0020">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Mane</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Patil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Gadekar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Andankar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Pathak</surname>
+</string-name>, “<article-title>Comparison of Contrast‐Enhanced Voiding Urosonography With Voiding Cystourethrography in Pediatric Vesicoureteral Reflux</article-title>,” <source>Urology Research and Practice</source>
+<volume>44</volume>, no. <issue>3</issue> (<year>2018</year>): <fpage>261</fpage>–<lpage>267</lpage>, <pub-id pub-id-type="doi">10.5152/tud.2018.76702</pub-id>.<pub-id pub-id-type="pmcid">PMC5937646</pub-id><pub-id pub-id-type="pmid">29733800</pub-id></mixed-citation></ref><ref id="vru70240-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vru70240-cite-0021">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Trikoupi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Papadopoulou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Adamama‐Moraitou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Papazoglou</surname>
+</string-name>, “<article-title>Diagnosis of Traumatic Urethral Stricture in a Canine Patient With Contrast‐Enhanced Voiding Urosonography: A Case Report</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>65</volume> (<year>2024</year>): <fpage>10</fpage>–<lpage>13</lpage>, <pub-id pub-id-type="doi">10.1111/vru.13315</pub-id>.<pub-id pub-id-type="pmid">38047483</pub-id></mixed-citation></ref><ref id="vru70240-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vru70240-cite-0022">
+<string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Lamb</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Gregory</surname>
+</string-name>, “<article-title>Ultrasonographic Findings in 14 Dogs With Ectopic Ureter</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>39</volume> (<year>1998</year>): <fpage>218</fpage>–<lpage>223</lpage>, <pub-id pub-id-type="doi">10.1111/j.1740-8261.1998.tb00343.x</pub-id>.<pub-id pub-id-type="pmid">9634190</pub-id></mixed-citation></ref><ref id="vru70240-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vru70240-cite-0023">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Morgan</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Forman</surname>
+</string-name>, “<article-title>Cystoscopy in Dogs and Cats</article-title>,” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>45</volume> (<year>2015</year>): <fpage>665</fpage>–<lpage>701</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2015.02.010</pub-id>.<pub-id pub-id-type="pmid">26002795</pub-id></mixed-citation></ref><ref id="vru70240-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vru70240-cite-0024">
+<string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Radlinsky</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Rawlings</surname>
+</string-name>, “<article-title>Cystoscopic Diagnosis and Treatment of Ectopic Ureters in Female Dogs: 16 Cases (2005–2008)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>237</volume> (<year>2010</year>): <fpage>191</fpage>–<lpage>195</lpage>, <pub-id pub-id-type="doi">10.2460/javma.237.2.191</pub-id>.<pub-id pub-id-type="pmid">20632793</pub-id></mixed-citation></ref><ref id="vru70240-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vru70240-cite-0025">
+<string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Rogatko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Berent</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Adams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Weisse</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bagley</surname>
+</string-name>, “<article-title>Endoscopic Laser‐Ablation for the Treatment of Orthotopic and Ectopic Ureteroceles in Dogs: 13 Cases (2008–2017)</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>33</volume> (<year>2019</year>): <fpage>670</fpage>–<lpage>679</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15424</pub-id>.<pub-id pub-id-type="pmcid">PMC6430922</pub-id><pub-id pub-id-type="pmid">30740771</pub-id></mixed-citation></ref><ref id="vru70240-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vru70240-cite-0026">
+<string-name name-style="western">
+<given-names>Z. P.</given-names>
+<surname>Greenfield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Berent</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. W.</given-names>
+<surname>Weisse</surname>
+</string-name>, “<article-title>Urinary Incontinence in a Dog With a Duplex Renal System and Extramural Ectopic Ureter</article-title>,” <source>Journal of Small Animal Practice</source>
+<volume>63</volume> (<year>2022</year>): <fpage>234</fpage>–<lpage>238</lpage>, <pub-id pub-id-type="doi">10.1111/jsap.13399</pub-id>.<pub-id pub-id-type="pmid">34263926</pub-id></mixed-citation></ref><ref id="vru70240-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vru70240-cite-0027">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ključevšek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Battelino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tomažič</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kersnik Levart</surname>
+</string-name>, “<article-title>A Comparison of Echo‐Enhanced Voiding Urosonography With X‐Ray Voiding Cystourethrography in the First Year of Life</article-title>,” <source>Acta Paediatrica</source>
+<volume>101</volume> (<year>2012</year>): <fpage>e235</fpage>–<lpage>e239</lpage>, <pub-id pub-id-type="doi">10.1111/j.1651-2227.2011.02588.x</pub-id>.<pub-id pub-id-type="pmid">22211993</pub-id></mixed-citation></ref><ref id="vru70240-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vru70240-cite-0028">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Jottrand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Metens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cassart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Avni</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>D'Hondt</surname>
+</string-name>, “<article-title>Contrast Media Viscosity and Its Potential Effect on the Diagnosis of Vesicoureteral Reflux in Children</article-title>,” <source>European Radiology</source>
+<volume>35</volume> (<year>2024</year>): <fpage>1615</fpage>–<lpage>1622</lpage>, <pub-id pub-id-type="doi">10.1007/s00330-024-11079-7</pub-id>.<pub-id pub-id-type="pmid">39285028</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,392 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vsu13874" xml:lang="en" article-type="case-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Surg</journal-id><journal-id journal-id-type="iso-abbrev">Vet Surg</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8113214</journal-id><journal-id journal-id-type="publisher-id">VSU</journal-id><journal-title-group><journal-title>Veterinary Surgery</journal-title></journal-title-group><issn pub-type="ppub">0161-3499</issn><issn pub-type="epub">1532-950X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9826292</article-id><article-id pub-id-type="pmcid-ver">PMC9826292.1</article-id><article-id pub-id-type="pmcaid">9826292</article-id><article-id pub-id-type="pmcaiid">9826292</article-id><article-id pub-id-type="pmid">36056530</article-id><article-id pub-id-type="doi">10.1111/vsu.13874</article-id><article-id pub-id-type="publisher-id">VSU13874</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Case Reports</subject></subj-group></article-categories><title-group><article-title>The use of lateral arthroscopy portals for the management of bilateral osteochondritis dissecans of the radial head in an English bulldog</article-title><alt-title alt-title-type="left-running-head">Shetler et al.</alt-title></title-group><contrib-group><contrib id="vsu13874-cr-0001" contrib-type="author"><name name-style="western"><surname>Shetler</surname><given-names initials="SE">Samantha E.</given-names></name><degrees>DVM</degrees><xref rid="vsu13874-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu13874-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Verpaalen</surname><given-names initials="VD">Valentine D.</given-names></name><degrees>DVM, MS, DACVS</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9917-9829</contrib-id><xref rid="vsu13874-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>valentine.verpaalen@uga.edu</email></address></contrib><contrib id="vsu13874-cr-0003" contrib-type="author"><name name-style="western"><surname>Hinson</surname><given-names initials="WD">Whitney D.</given-names></name><degrees>DVM, MS, DACVS</degrees><xref rid="vsu13874-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu13874-cr-0004" contrib-type="author"><name name-style="western"><surname>De Lombaert</surname><given-names initials="M">Mélissa</given-names></name><degrees>DVM</degrees><xref rid="vsu13874-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu13874-cr-0005" contrib-type="author"><name name-style="western"><surname>Belhorn</surname><given-names initials="SA">Stephanie A.</given-names></name><degrees>DVM</degrees><xref rid="vsu13874-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vsu13874-cr-0006" contrib-type="author"><name name-style="western"><surname>Giglio</surname><given-names initials="RF">Robson F.</given-names></name><degrees>DVM, MS, PhD, DACVR</degrees><xref rid="vsu13874-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vsu13874-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Small Animal Medicine and Surgery, College of Veterinary Medicine</named-content>
+<institution>University of Georgia</institution>
+<named-content content-type="country-part">Athens</named-content>
+<country country="GE">Georgia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Valentine D. Verpaalen, Department of Small Animal Medicine and Surgery, College of Veterinary Medicine, University of Georgia, 2200 College Station Road, Athens, GA 30602, Georgia.<break/>
+Email: <email>valentine.verpaalen@uga.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>02</day><month>9</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2022</year></pub-date><volume>51</volume><issue seq="140">8</issue><issue-id pub-id-type="pmc-issue-id">425707</issue-id><issue-id pub-id-type="doi">10.1111/vsu.v51.8</issue-id><fpage>1287</fpage><lpage>1294</lpage><history><date date-type="rev-recd"><day>08</day><month>7</month><year>2022</year></date><date date-type="received"><day>28</day><month>2</month><year>2022</year></date><date date-type="accepted"><day>14</day><month>7</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>08</day><month>01</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>09</day><month>01</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-01-16 07:10:28.080"><day>16</day><month>01</month><year>2023</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Veterinary Surgery</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Surgeons.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VSU-51-1287.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VSU-51-1287.pdf"/><abstract><title>Abstract</title><sec id="vsu13874-sec-0001"><title>Objective</title><p>To report a case of bilateral radial head osteochondritis dissecans (OCD) in a dog treated via lateral elbow arthroscopy portals.</p></sec><sec id="vsu13874-sec-0002"><title>Study design</title><p>Case report.</p></sec><sec id="vsu13874-sec-0003"><title>Animals</title><p>Six month old female spayed English bulldog.</p></sec><sec id="vsu13874-sec-0004"><title>Methods</title><p>The dog was presented for a left thoracic limb lameness localized to the elbow. Computed tomography revealed bilaterally symmetrical mineralized fragments in the lateral compartment of the elbow joint and blunting of the medial coronoid processes. The fragments were associated with a thin donation bed along the caudolateral articular surface of the radial head with moderate surrounding subchondral bone sclerosis. Bilateral elbow arthroscopy was pursued. Arthroscopy was initiated via a standard medial approach, which allowed for abrasion arthroplasty of the radial incisure and medial coronoid process but provided insufficient access to the radial head lesions. A lateral arthroscopic approach was subsequently performed and provided excellent access to the radial head for fragment retrieval and abrasion arthroplasty.</p></sec><sec id="vsu13874-sec-0005"><title>Results</title><p>Histopathology of the radial head fragments revealed mild cartilage degeneration and retention of cartilaginous cores within subchondral bone, consistent with OCD. Complete resolution of lameness and elbow pain were observed on clinical examination 5 months postoperatively.</p></sec><sec id="vsu13874-sec-0006"><title>Conclusion</title><p>Radial head OCD can occur as a rare component of elbow dysplasia in growing dogs, and fragment retrieval with abrasion arthroplasty via lateral arthroscopic portals may be an effective treatment option.</p></sec></abstract><counts><fig-count count="6"/><table-count count="0"/><page-count count="8"/><word-count count="4522"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.3 mode:remove_FC converted:08.01.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vsu13874-cit-9001">
+<string-name name-style="western">
+<surname>Shetler</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Verpaalen</surname>
+<given-names>VD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hinson</surname>
+<given-names>WD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Lombaert</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belhorn</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giglio</surname>
+<given-names>RF</given-names>
+</string-name>. <article-title>The use of lateral arthroscopy portals for the management of bilateral osteochondritis dissecans of the radial head in an English bulldog</article-title>. <source>Veterinary Surgery</source>. <year>2022</year>;<volume>51</volume>(<issue>8</issue>):<fpage>1287</fpage>‐<lpage>1294</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.13874</pub-id>
+<pub-id pub-id-type="pmid">36056530</pub-id><pub-id pub-id-type="pmcid">PMC9826292</pub-id></mixed-citation>
+</p></notes></front><body id="vsu13874-body-0001"><sec id="vsu13874-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Osteochondrosis is a developmental disorder resulting from a focal disruption of the normal endochondral ossification process, leading to thickening and retention of cartilage within subchondral bone.<xref rid="vsu13874-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Progressive chondromalacia can subsequently result in fissures that extend from the subchondral bone to the articular cartilage surface, creating a cartilaginous flap. Osteochondrosis in combination with the presence of a cartilaginous flap is further defined as osteochondritis dissecans (OCD) and is an important differential for lameness in juvenile dogs.</p><p>Within the canine elbow joint, osteochondrosis of the humeral condyle has been widely reported.<xref rid="vsu13874-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vsu13874-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Although fragmentation of the medial coronoid process, ununited anconeal process, and ununited medial humeral epicondyle have all been proposed to be manifestations of osteochondrosis, the definitive etiopathogeneses of these conditions remain subject to heated debate.<xref rid="vsu13874-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vsu13874-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vsu13874-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vsu13874-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vsu13874-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vsu13874-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> As far as the authors are aware, osteochondrosis of the radial head has not yet been described in animals. Radial head OCD has been described in humans, although it is considered extremely rare.<xref rid="vsu13874-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu13874-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu13874-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p><p>Humeral trochlear OCD is typically treated with flap removal and abrasion arthroplasty via a medial arthroscopic approach, although the use of cartilage resurfacing techniques is becoming more common.<xref rid="vsu13874-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> The standard medial arthroscopic approach allows for excellent visualization and exploration of the medial compartment, but provides limited access to the cranial compartment, caudal olecranon, and caudolateral compartment.<xref rid="vsu13874-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Although caudal and lateral arthroscopy portals have previously been described in an anatomic canine cadaveric study, as far as the authors are aware, they have not yet been reported in a clinical setting.<xref rid="vsu13874-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>As such, this case report describes the clinical presentation, diagnostic findings, and clinical outcome of radial head OCD in a dog treated by flap excision and abrasion arthroplasty using lateral arthroscopy portals.</p></sec><sec sec-type="materials-and-methods" id="vsu13874-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><p>A 6 month old female spayed English bulldog weighing 17.2 kg was presented to the University of Georgia Veterinary Teaching Hospital for evaluation of a persistent left thoracic limb lameness of 2 months’ duration. The onset of lameness was acute, with no traumatic event witnessed. Radiographs of the left elbow were performed by the primary veterinarian at onset of lameness and were unremarkable (Figure <xref rid="vsu13874-fig-0001" ref-type="fig">1</xref>). A brief trial with a nonsteroidal anti‐inflammatory drug was performed and did not result in any improvement.</p><fig position="float" fig-type="FIGURE" id="vsu13874-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Lateral (A) and craniocaudal (B) radiographs of the left elbow. No abnormalities of the osseous and soft tissue structures are identified</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VSU-51-1287-g006.jpg"/></fig><p>Orthopedic examination revealed a body condition score of 5 of 9, mild muscle atrophy of the left thoracic limb, and a grade 2 out of 5 left thoracic limb lameness.<xref rid="vsu13874-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> At a stance, the left elbow was held in abduction with external rotation of the antebrachium. The left elbow had mild effusion and was painful on extension. The remainder of the orthopedic examination was unremarkable.</p><p>Computed tomography (CT) of both thoracic limbs was performed and revealed a mineral attenuating fragment in the lateral aspect of the proximal radioulnar joint bilaterally, adjacent to the lateral aspect of the radial head (Figure <xref rid="vsu13874-fig-0002" ref-type="fig">2</xref>). The right mineralized fragment measured 3.1 mm × 0.8 mm × 1.0 mm, and the left fragment measured 4.5 mm × 0.9 mm × 1.7 mm. There was a corresponding thin donation bed along the caudolateral articular surface of the radial head with moderate associated sclerosis of the surrounding subchondral bone. Mild osteophytosis was also present along the lateral coronoid process in the right elbow. Bilaterally, moderate blunting and mild sclerosis of the medial coronoid processes was observed. There was no appreciable humeroulnar or radioulnar incongruity.</p><fig position="float" fig-type="FIGURE" id="vsu13874-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Computed tomography (CT) images of the left (1A‐1C) and right elbows (2A‐2C) in an English bulldog with bilateral radial head osteochondritis dissecans (OCD). Axial (1A, 2A), coronal (1B, 2B), and sagittal (1C, 2C) images in a bone window demonstrate the thin linear OCD fragment (white arrow) and associated subchondral defect with adjacent sclerosis along the caudolateral surface of the radial head. Laterality markers: M (medial), L (lateral), Cr (cranial), and Cd (caudal). Bone labels: R (radius), U (ulna), and H (humerus)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VSU-51-1287-g004.jpg"/></fig><p>In addition to the findings described above, CT revealed fragmentation of the second carpal bones bilaterally (Figure <xref rid="vsu13874-fig-0003" ref-type="fig">3</xref>). In the right second carpal bone, there were 2 larger fragments with additional mild fragmentation of the medial aspect of the dorsal fragment. The left second carpal bone was more severely affected with extensive fragmentation. All fragments were smoothly marginated and, in the absence of soft tissue swelling, consistent with multipartite second carpal bones. Orthopedic examination of the carpal joints was unremarkable, with no pain elicited on direct palpation of the second carpal bones. Although unique, these findings were therefore concluded to be incidental in nature.</p><fig position="float" fig-type="FIGURE" id="vsu13874-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Computed tomography (CT) images of the left (1A‐1C) and right carpus (2A‐2C) in an English bulldog with bilateral multipartite second carpal bones. Axial (1A, 2A), coronal (1B, 2B), and sagittal (1C, 2C) images in a bone window demonstrate fragmentation of the second carpal bone (black asterisk and white arrow). Laterality markers: M (medial), L (lateral), D (dorsal), and P (palmar). Bone labels: R (radius) and MC2 (second metacarpal bone)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VSU-51-1287-g002.jpg"/></fig><p>The owners elected to pursue bilateral elbow arthroscopy. The patient was premedicated with hydromorphone (0.1 mg/kg IM), dexmedetomidine (3 mcg/kg IM), and maropitant (1 mg/kg IV). General anesthesia was induced with ketamine (1 mg/kg IV) and propofol (4 mg/kg IV to effect), and maintained with isoflurane inhalation (1%‐2%). Both thoracic limbs were clipped and prepared via the standard technique.</p><p>The dog was positioned on the operating table in dorsal recumbency. Both thoracic limbs were aseptically prepared and draped routinely (Figure <xref rid="vsu13874-fig-0004" ref-type="fig">4</xref>). Sterile towels were placed on either side of the thoracic limbs as fulcrums for joint distraction. Arthroscopy of the left elbow was initiated using a 30°, 1.9 mm arthroscope (Arthrex Inc., Naples, Florida) and standard medial portals.<xref rid="vsu13874-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Although the entire procedure was recorded, unfortunately, the arthroscopic images were not stored due to malfunctioning software. A reconstruction of the arthroscopic findings has therefore been provided using medical illustrations.</p><fig position="float" fig-type="FIGURE" id="vsu13874-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Patient preparation and positioning for the lateral arthroscopic approach. The patient was positioned in dorsal recumbency; both thoracic limbs were aseptically prepared in a hanging limb position and draped routinely (A and B). For the lateral arthroscopic approach, the thoracic limb was positioned in adduction and external rotation while the contralateral limb was pulled caudally in extension (C). Sterile towels were placed underneath the elbow as needed to provide a fulcrum. Note that, as a result of limb manipulation, the head and thorax were repositioned in slight lateral recumbency. Illustration by Madison Christian, Educational Resources, © University of Georgia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VSU-51-1287-g003.jpg"/></fig><p>Mild synovitis was noted upon entry of the medial compartment of the left elbow. A radial incisure fissure and blunting of the medial coronoid process were observed. There was a negative radioulnar step of approximately 1 mm, isolated to the tip of the medial coronoid process. Upon gentle probing with the meniscal probe, notable cartilage softening was appreciated on the entire medial coronoid process as well as the adjacent border of the radial head with a Modified Outerbridge Score (MOS) of 1. The remainder of the ulna and the entire humeral condyle were normal. Upon further inspection of the radial head, a cartilage flap was partially visible on the caudolateral articular surface (Figure <xref rid="vsu13874-fig-0005" ref-type="fig">5</xref>). Probing of the fragment was not feasible through the medial portals. Abrasion arthroplasty of the radial incisure, medial coronoid process, and adjacent diseased portion of the radial head was completed using a small curette. The underlying subchondral bone was soft and discolored. Abnormal subchondral bone was curetted until bleeding, healthy bone was exposed. The arthroscope and instruments were removed and the portals were closed routinely.</p><fig position="float" fig-type="FIGURE" id="vsu13874-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Illustrations depicting the arthroscopic appearance of the radial head lesions. Both osteochondral lesions were located on the caudolateral aspect of the radial head and characterized by discoid elevation of cartilage with an obvious surrounding cleft. The standard medial arthroscopic approach (top images) allowed for partial visualization of the osteochondral lesions but did not provide sufficient access for probing or debridement. A lateral arthroscopic approach (bottom images) was subsequently performed and allowed for complete evaluation and treatment of the osteochondral lesions. The lesion associated with the left radius was slightly less marginalized and extended further along the proximal weight‐bearing surface, which could explain the unilateral left thoracic limb lameness observed in this dog. Fibrous attachments were observed at the distal margin of the lesion associated with the right radius. Treatment consisted of fragment removal and abrasion arthroplasty. Illustration by Madison Christian, Educational Resources, © University of Georgia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VSU-51-1287-g001.jpg"/></fig><p>The left thoracic limb was then repositioned in adduction and external rotation to allow for lateral joint exploration (Figure <xref rid="vsu13874-fig-0004" ref-type="fig">4</xref>). A straight lateral arthroscope portal was established in the center of a triangle formed by the lateral epicondyle, radial head, and olecranon tuberosity (Figure <xref rid="vsu13874-fig-0006" ref-type="fig">6</xref>).<xref rid="vsu13874-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Egress was established by inserting a 1½ inch, 18 gauge needle adjacent to the anconeus in a craniodistal and medial direction into the joint. The craniolateral instrument portal was established between the lateral epicondyle and the radial head approximately 1 cm cranial to the arthroscope portal and caudal to the lateral collateral ligament.</p><fig position="float" fig-type="FIGURE" id="vsu13874-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Portal locations and pertinent anatomy for canine elbow arthroscopy via a lateral approach. The arthroscope portal was established in the center of a triangle formed by the lateral epicondyle, radial head, and olecranon tuberosity. Egress was established adjacent to the anconeus in a craniodistal and medial direction into the joint. The craniolateral instrument portal was established between the lateral epicondyle and the radial head approximately 1 cm cranial to the arthroscope portal and caudal to the lateral collateral ligament. Illustration by Madison Christian, Educational Resources, © University of Georgia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="VSU-51-1287-g005.jpg"/></fig><p>Upon entry of the lateral compartment of the left elbow joint, the articular cartilage flap associated with the radius was readily apparent (Figure <xref rid="vsu13874-fig-0005" ref-type="fig">5</xref>). The cartilage flap was located at the caudolateral margin of the radial head and was characterized by discoid elevation of cartilage with an obvious surrounding cleft. Superficial cartilage fibrillation was apparent on the surface of the lateral coronoid process (MOS 2). The cartilage flap was easily elevated off of the radial head by gentle probing at the cleavage plane using a meniscal probe. A 5/0 curette was used to detach the cartilage flap. The fragment was subsequently removed in a single piece using arthroscopic grasper forceps and was submitted for histopathologic analysis. The underlying subchondral bone was soft and discolored. The curette was used to debride the diseased subchondral bone until bleeding occurred and healthy bone was exposed. The portals were closed routinely.</p><p>Arthroscopic exploration of the right elbow was performed in a similar fashion, starting with a medial approach. Medial coronoid pathology was nearly identical in appearance to the left elbow (radial incisure fissure, blunted medial coronoid process tip, and a 1 mm negative radioulnar step isolated to the medial coronoid apex). Upon gentle probing with the meniscal probe, notable cartilage softening was appreciated on the entire medial coronoid process (MOS 1). Upon inspection of the radial head, a cartilage flap was partially visualized at the caudolateral aspect (Figure <xref rid="vsu13874-fig-0005" ref-type="fig">5</xref>). Abrasion arthroplasty of the radial incisure and medial coronoid tip was performed as previously described.</p><p>The right thoracic limb was then repositioned and lateral portals were established as previously described for the left elbow. Superficial cartilage fibrillation was apparent on the surface of the lateral coronoid process (MOS 2). The cartilage flap associated with the most caudal aspect of the lateral surface of the radial head was readily apparent (Figure <xref rid="vsu13874-fig-0005" ref-type="fig">5</xref>). The fragment was slightly more marginalized in comparison with the left side and obtained fibrous attachments to its distolateral margin. The cartilage flap was loosened using a 5/0 curette, removed using arthroscopic grasping forceps and submitted for histopathology. The underlying subchondral bone was soft and discolored and was curetted until bleeding occurred. Once healthy bone was exposed, instruments were removed and portals were closed routinely.</p><p>In the initial postoperative period, methadone (0.1 mg/kg IV every 4‐6 hours) and carprofen (2.2 mg/kg IV once) were administered for pain control. The day following surgery, the dog was bearing weight well on both thoracic limbs with no apparent lameness or elbow discomfort. The dog was transitioned to carprofen (2.2 mg/kg PO every 12 hours for 7 days) and trazodone (3 mg/kg PO every 8‐12 hours as needed for activity restriction) and was discharged from the hospital. The owners were instructed to keep her confined to a crate when unsupervised and to restrict activity to short leash walks until her progress evaluation at 4‐6 weeks postoperatively.</p></sec><sec sec-type="results" id="vsu13874-sec-0009"><label>3</label><title>RESULTS</title><p>Histopathology of the arthroscopic samples revealed evidence of cartilage degeneration characterized by chondrocyte cloning and decreased basophilia associated with loss of matrices. Islands of retained, degenerate cartilage surrounded by subchondral bone were observed in a focally extensive area of the fragment sampled from the right elbow. These findings were strongly supportive of a diagnosis of OCD.</p><p>Due to unforeseen owner circumstances, the dog was not able to be returned for clinical evaluation until 5 months postoperatively. The owners reported that the dog had returned to normal activity levels and demonstrated excellent limb use shortly after surgery. Upon clinical evaluation, the dog exhibited no appreciable lameness or elbow effusion and had full range of motion of both elbows.</p></sec><sec sec-type="discussion" id="vsu13874-sec-0010"><label>4</label><title>DISCUSSION</title><p>This case report documents the use of a lateral arthroscopic approach for the successful treatment of radial head OCD in a dog. Several factors were taken into consideration to justify the diagnosis of radial head OCD, including patient signalment, history, diagnostic imaging, and histopathology. Similar to the dog described in this case report, osteochondrosis most commonly occurs in medium‐to large breed dogs that are in a rapid phase of musculoskeletal growth, around 4 to 8 months of age.<xref rid="vsu13874-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vsu13874-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Typical CT features of OCD include focal subchondral bone defects with surrounding subchondral sclerosis and the presence of mineral attenuating intra‐articular fragments, all of which were present in the dog described in this case report.<xref rid="vsu13874-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Histopathology of the fragments revealed retained, degenerative cartilage within subchondral bone, which further supports a diagnosis of OCD.<xref rid="vsu13874-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> It is important to note that these histologic findings are characteristic of, but not pathognomonic for, osteochondrosis. A definitive diagnosis of OCD is often not possible on the basis of histopathology alone due to the chronicity of the disease at the time of diagnosis. Although traumatic fragmentation could be an important differential for this case, the lack of a history of trauma, the bilateral symmetry, and the unusual location of the lesions are all inconsistent with a single traumatic event.</p><p>Arthroscopic examination allowed for further classification of the OCD lesions. In the dog described in this case report, both cartilage flaps occurred at the caudolateral margin of the radial head, and the lesion associated with the right radius obtained obvious fibrous attachments to its distolateral margin. These findings appear most consistent with type 2 osteochondrosis, as previously defined by Olsson.<xref rid="vsu13874-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>As far as the authors are aware, this is the first report describing OCD of the radial head in a dog. Radial head OCD has rarely been described in human adolescents, however, and is often associated with radial head subluxation.<xref rid="vsu13874-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu13874-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu13874-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Although the exact etiology remains unclear, the prevailing theory is that these lesions occur secondary to joint incongruity in combination with repetitive throwing activities, which lead to impingement of the posteriomedial aspect of the radial head on the center of the capitellum.<xref rid="vsu13874-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Nonpainful or early stable lesions were managed conservatively, while arthroscopic fragment removal, abrasion arthroplasty, and/or subchondral bone drilling was recommended for unstable lesions with flap detachment or if clinical signs persisted.<xref rid="vsu13874-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu13874-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vsu13874-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> In the case of concomitant radial head subluxation, an oblique ulnar osteotomy with subsequent ulnar distraction and angulation was recommended to reduce the radial head.<xref rid="vsu13874-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Return to full athletic function was achieved in all cases.<xref rid="vsu13874-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vsu13874-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Given the pathogenesis of radial head OCD in humans, it may be advisable to screen for radial head OCD lesions in dogs diagnosed with radial head luxation or subluxation. It is also important to consider that English bulldogs have a high prevalence for conformation‐related disorders in general, including elbow dysplasia.<xref rid="vsu13874-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vsu13874-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Although it is possible that English bulldogs may be predisposed to radial head OCD lesions, additional cases are required to substantiate this claim.</p><p>In the dog described in this case report, only mild radioulnar incongruity confined to the apex of the medial coronoid process was identified during arthroscopy. This type of incongruity is commonly identified as a component of medial coronoid disease and should not increase stress to the caudolateral aspect of the radial head.<xref rid="vsu13874-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Joint distraction during arthroscopy may complicate the assessment of elbow incongruity, however, care was taken to maintain the elbow in a neutral standing angle, which has been demonstrated to allow for sensitive detection of radioulnar incongruity in a previous study.<xref rid="vsu13874-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Although CT imaging similarly did not reveal any evidence of joint incongruity, it remains plausible that a transient or dynamic incongruity could have occurred, causing repetitive stress to the caudolateral aspect of the radial head. The lesion associated with the left radius was slightly less marginalized and extended further along the proximal weight‐bearing surface of the radius, which could explain the unilateral lameness observed in this dog. Given the concurrent medial coronoid pathology, it is possible that the radial head lesions represented an incidental, subclinical finding. Nevertheless, arthroscopic fragment removal via lateral portals, followed by abrasion arthroplasty, led to a successful outcome in this case.</p><p>This case highlights the importance of advanced diagnostic imaging in the diagnosis and treatment of canine elbow disease. As a result of the CT findings, we were able to communicate the unique aspects of this case effectively with the owner preoperatively, and plan appropriately for an alternative approach. The lateral arthroscopic approach was simple to perform and provided excellent access to the lateral humero‐radio‐ulnar compartment with minimal risk of iatrogenic articular cartilage injury. There are multiple potential indications for a lateral arthroscopic approach besides the one described in this case report. Careful evaluation of the lateral compartment is often performed when considering certain surgical treatment options for medial compartment disease, such as the proximal abducting ulnar osteotomy, sliding humeral osteotomy, and canine unicompartmental elbow arthroplasty procedures.<xref rid="vsu13874-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="vsu13874-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Joint evaluation may be better suited through a lateral arthroscopic approach in these cases. An additional benefit of the lateral approach includes the potential for decreased risk of iatrogenic damage to vital anatomic structures due to the absence of major neurovascular bundles, such as the ulnar nerve. As such, a lateral arthroscopic approach may be indicated for the assessment and treatment of generalized elbow joint disease, such as the treatment of septic arthritis, the performance of synovial biopsies, and the assessment of intra‐articular fracture reduction as a component of minimally invasive fracture repair.<xref rid="vsu13874-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>Incidentally, CT imaging of this specific case revealed bilateral fragmentation of the second carpal bones. Given the bilateral nature and smooth margination of the fragments, and the lack of associated soft tissue swelling or discomfort on palpation, these lesions most likely represent a congenital or developmental abnormality. As far as the authors are aware, congenital multipartition of the second carpal bone has not been reported previously in dogs.</p><p>This case report documents the diagnostic evaluation and successful treatment of radial head OCD in a dog using lateral arthroscopy portals. The lateral arthroscopic approach described in this report was performed easily and uneventfully, and provided excellent access to the lateral compartment of the elbow. Obvious limitations of this report are inherent to the study of a single case. Additional cases are required to obtain further understanding in regards to the etiology, diagnostic features, clinical significance, and optimal management strategies for radial head OCD in dogs.</p></sec><sec sec-type="COI-statement" id="vsu13874-sec-0012"><title>CONFLICT OF INTEREST</title><p>The authors declare no conflicts of interest related to this report.</p></sec></body><back><ack id="vsu13874-sec-0011"><title>ACKNOWLEDGMENTS</title><p>
+<bold>Author Contributions:</bold> Shetler SE, DVM: Drafted manuscript. Verpaalen VD, DVM, MS, DACVS: Actively involved in case management, drafted manuscript. Hinson WD, DVM, MS, DACVS: Actively involved in case management and contributed to manuscript preparation. De Lombaert M, DVM: Actively involved in case management and contributed to manuscript preparation. Belhorn SA, DVM: Evaluated radiographic and computed tomography imaging, contributed to manuscript preparation. Giglio RF, DVM, MS, PhD, DACVR: Evaluated radiographic and computed tomography imaging, contributed to manuscript preparation.</p><p>The authors acknowledge Madison Christian for providing medical illustrations.</p></ack><ref-list id="vsu13874-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="vsu13874-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vsu13874-cit-0001">
+<string-name name-style="western">
+<surname>Ekman</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carlson</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>The pathophysiology of osteochondrosis</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>1998</year>;<volume>28</volume>(<issue>1</issue>):<fpage>17</fpage>‐<lpage>32</lpage>.<pub-id pub-id-type="pmid">9463856</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(98)50002-2</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vsu13874-cit-0002">
+<string-name name-style="western">
+<surname>Slater</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scarlett</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaderly</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonnett</surname>
+<given-names>BN</given-names>
+</string-name>. <article-title>Breed, gender, and age as risk factors for canine osteochondritis dissecans</article-title>. <source>Vet Comp Orthop Traumatol</source>. <year>1991</year>;<volume>4</volume>(<issue>3</issue>):<fpage>100</fpage>‐<lpage>106</lpage>.</mixed-citation></ref><ref id="vsu13874-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vsu13874-cit-0003">
+<string-name name-style="western">
+<surname>LaFond</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breur</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Austin</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Breed susceptibility for developmental orthopedic diseases in dogs</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>2002</year>;<volume>38</volume>(<issue>5</issue>):<fpage>467</fpage>‐<lpage>477</lpage>.<pub-id pub-id-type="pmid">12220032</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/0380467</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vsu13874-cit-0004">
+<string-name name-style="western">
+<surname>Olsson</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reiland</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>The nature of osteochondrosis in animals. Summary and conclusions with comparative aspects on osteochondritis dissecans in man</article-title>. <source>Acta Radiol Suppl</source>. <year>1978</year>;<volume>358</volume>:<fpage>299</fpage>‐<lpage>306</lpage>.<pub-id pub-id-type="pmid">233601</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0005"><label>5</label><mixed-citation publication-type="book" id="vsu13874-cit-0005">
+<string-name name-style="western">
+<surname>Olsson</surname>
+<given-names>SE</given-names>
+</string-name>. <source>Osteochondrosis—A Growing Problem to Dog Breeders</source>. <publisher-name>Gaines Dog Research Center</publisher-name>; <year>1976</year>:<fpage>1</fpage>‐<lpage>11</lpage>.</mixed-citation></ref><ref id="vsu13874-bib-0006"><label>6</label><mixed-citation publication-type="book" id="vsu13874-cit-0006">
+<string-name name-style="western">
+<surname>Olsson</surname>
+<given-names>SE</given-names>
+</string-name>. <part-title>Pathophysiology, morphology, and clinical signs of osteochondrosis in the dog</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Bojrab</surname>
+<given-names>MJ</given-names>
+</string-name>
+</person-group>, ed. <source>Disease Mechanisms in Small Animal Surgery</source>. <publisher-name>Lippincott Williams &amp; Wilkins</publisher-name>; <year>1993</year>:<fpage>777</fpage>.</mixed-citation></ref><ref id="vsu13874-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vsu13874-cit-0007">
+<string-name name-style="western">
+<surname>Guthrie</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plummer</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vaughan</surname>
+<given-names>LC</given-names>
+</string-name>. <article-title>Aetiopathogenesis of canine elbow osteochondrosis; a study of lose fragments removed at arthrotomy</article-title>. <source>Res Vet Sci</source>. <year>1992</year>;<volume>52</volume>:<fpage>284</fpage>‐<lpage>291</lpage>.<pub-id pub-id-type="pmid">1620960</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0034-5288(92)90026-x</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vsu13874-cit-0008">
+<string-name name-style="western">
+<surname>Lau</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazewinkel</surname>
+<given-names>HAW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grinwis</surname>
+<given-names>GCM</given-names>
+</string-name>, et al. <article-title>Delayed endochondral ossification in early medial coronoid disease (MCD): a morphological and immunohistochemical evaluation in growing Labrador retrievers</article-title>. <source>Vet J</source>. <year>2013</year>;<volume>197</volume>(<issue>3</issue>):<fpage>731</fpage>‐<lpage>738</lpage>.<pub-id pub-id-type="pmid">23746870</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2013.04.021</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vsu13874-cit-0009">
+<string-name name-style="western">
+<surname>Danielson</surname>
+<given-names>KC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fitzpatrick</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muir</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manley</surname>
+<given-names>PA</given-names>
+</string-name>. <article-title>Histomorphometry of fragmented medial coronoid process in dogs: a comparison of affected and normal coronoid processes</article-title>. <source>Vet Surg</source>. <year>2006</year>;<volume>35</volume>(<issue>6</issue>):<fpage>501</fpage>‐<lpage>509</lpage>.<pub-id pub-id-type="pmid">16911150</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950X.2006.00183.x</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vsu13874-cit-0010">
+<string-name name-style="western">
+<surname>Patel</surname>
+<given-names>DN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>El</surname>
+<given-names>ANA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Banffy</surname>
+<given-names>MB</given-names>
+</string-name>. <article-title>Osteochondritis dissecans lesion of the radial head</article-title>. <source>Am J Orthop</source>. <year>2018</year>;<volume>47</volume>(<issue>8</issue>):<fpage>47</fpage>‐<lpage>48</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.12788/ajo.2018.0062</pub-id><pub-id pub-id-type="pmid">30180223</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vsu13874-cit-0011">
+<string-name name-style="western">
+<surname>Tatebe</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirata</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shinohara</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamamoto</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morita</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horii</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Pathomechanical significance of radial head subluxation in the onset of osteochondritis dissecans of the radial head</article-title>. <source>J Orthop Trauma</source>. <year>2012</year>;<volume>26</volume>(<issue>1</issue>):<fpage>4</fpage>‐<lpage>6</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/BOT.0b013e318214d678</pub-id><pub-id pub-id-type="pmid">21673600</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vsu13874-cit-0012">
+<string-name name-style="western">
+<surname>Dotzis</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galissier</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peyrou</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Osteochondritis dissecans of the radial head: a case report</article-title>. <source>J Shoulder Elbow Surg</source>. <year>2009</year>;<volume>18</volume>(<issue>1</issue>):<fpage>18</fpage>‐<lpage>21</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jse.2008.04.009</pub-id><pub-id pub-id-type="pmid">18707903</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vsu13874-cit-0013">
+<string-name name-style="western">
+<surname>Michelsen</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Canine elbow dysplasia: aetiopathogenesis and current treatment recommendations</article-title>. <source>Vet J</source>. <year>2013</year>;<volume>196</volume>(<issue>1</issue>):<fpage>12</fpage>‐<lpage>19</lpage>.<pub-id pub-id-type="pmid">23266351</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2012.11.009</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vsu13874-cit-0014">
+<string-name name-style="western">
+<surname>van Ryssen</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Bree</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simoens</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Elbow arthroscopy in clinically normal dogs</article-title>. <source>Am J Vet Res</source>. <year>1993</year>;<volume>54</volume>:<fpage>191</fpage>‐<lpage>198</lpage>.<pub-id pub-id-type="pmid">8427467</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vsu13874-cit-0015">
+<string-name name-style="western">
+<surname>Bardet</surname>
+<given-names>JF</given-names>
+</string-name>. <article-title>Arthroscopy of the elbow in clinically normal dog using the caudal ports</article-title>. <source>Vet Comp Orthop Traumatol</source>. <year>2000</year>;<volume>13</volume>(<issue>2</issue>):<fpage>87</fpage>‐<lpage>91</lpage>.</mixed-citation></ref><ref id="vsu13874-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vsu13874-cit-0016">
+<string-name name-style="western">
+<surname>Impellizeri</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tetrick</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muir</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Effect of weight reduction on clinical signs of lameness in dogs with hip osteoarthritis</article-title>. <source>J Am Vet Med Assoc</source>. <year>2000</year>;<volume>216</volume>(<issue>7</issue>):<fpage>1089</fpage>‐<lpage>1091</lpage>.<pub-id pub-id-type="pmid">10754668</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2000.216.1089</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0017"><label>17</label><mixed-citation publication-type="book" id="vsu13874-cit-0017">
+<string-name name-style="western">
+<surname>Beale</surname>
+<given-names>BS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hulse</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulz</surname>
+<given-names>KS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whitney</surname>
+<given-names>WO</given-names>
+</string-name>. <part-title>Arthroscopically assisted surgery of the elbow joint</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Beale</surname>
+<given-names>BS</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Hulse</surname>
+<given-names>DA</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Schulz</surname>
+<given-names>KS</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Whitney</surname>
+<given-names>WO</given-names>
+</string-name>
+</person-group>, eds. <source>Small Animal Arthroscopy</source>. <publisher-name>Elsevier Science</publisher-name>; <year>2003</year>:<fpage>51</fpage>‐<lpage>79</lpage>.</mixed-citation></ref><ref id="vsu13874-bib-0018"><label>18</label><mixed-citation publication-type="book" id="vsu13874-cit-0018">
+<string-name name-style="western">
+<surname>Wisner</surname>
+<given-names>ER</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zwingenberger</surname>
+<given-names>AL</given-names>
+</string-name>. <part-title>Developmental and metabolic disorders</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Wisner</surname>
+<given-names>ER</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Zwingenberger</surname>
+<given-names>AL</given-names>
+</string-name>
+</person-group>, eds. <source>Atlas of Small Animal CT and MRI</source>. <publisher-name>Wiley‐Blackwell</publisher-name>; <year>2015</year>:<fpage>615</fpage>‐<lpage>635</lpage>.</mixed-citation></ref><ref id="vsu13874-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vsu13874-cit-0019">
+<string-name name-style="western">
+<surname>Asher</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diesel</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Summers</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGreevy</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>LM</given-names>
+</string-name>. <article-title>Inherited defects in pedigree dogs. Part 1: disorders related to breed standards</article-title>. <source>Vet J</source>. <year>2009</year>;<volume>182</volume>(<issue>3</issue>):<fpage>402</fpage>‐<lpage>411</lpage>.<pub-id pub-id-type="pmid">19836981</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2009.08.033</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0020"><label>20</label><mixed-citation publication-type="miscellaneous" id="vsu13874-cit-0020">
+<article-title>Breed statistics—orthopedic foundation for animals</article-title>. Accessed May 25, 2022. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ofa.org/diseases/breed-statistics#detail" ext-link-type="uri">https://www.ofa.org/diseases/breed-statistics#detail</ext-link>.</mixed-citation></ref><ref id="vsu13874-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vsu13874-cit-0021">
+<string-name name-style="western">
+<surname>Gemmill</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mellor</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clements</surname>
+<given-names>DN</given-names>
+</string-name>, et al. <article-title>Evaluation of elbow incongruency using reconstructed CT in dogs suffering fragmented coronoid process</article-title>. <source>J Small Anim Pract</source>. <year>2005</year>;<volume>46</volume>(<issue>7</issue>):<fpage>327</fpage>‐<lpage>333</lpage>.<pub-id pub-id-type="pmid">16035449</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2005.tb00328.x</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vsu13874-cit-0022">
+<string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffon</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>MW</given-names>
+</string-name>, et al. <article-title>Radiographic, computed tomographic, and arthroscopic evaluation of experimental radio‐ulnar incongruence in the dog</article-title>. <source>Vet Surg</source>. <year>2007</year>;<volume>36</volume>(<issue>7</issue>):<fpage>691</fpage>‐<lpage>698</lpage>.<pub-id pub-id-type="pmid">17894596</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950X.2007.00322.x</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vsu13874-cit-0023">
+<string-name name-style="western">
+<surname>Fitzpatrick</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bertran</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solano</surname>
+<given-names>MA</given-names>
+</string-name>. <article-title>Sliding humeral osteotomy: medium‐term objective outcome measures and reduction of complications with a modified technique</article-title>. <source>Vet Surg</source>. <year>2015</year>;<volume>44</volume>(<issue>2</issue>):<fpage>137</fpage>‐<lpage>149</lpage>.<pub-id pub-id-type="pmid">25270166</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950X.2014.12213.x</pub-id></mixed-citation></ref><ref id="vsu13874-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vsu13874-cit-0024">
+<string-name name-style="western">
+<surname>Bruecker</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benjamino</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vezzoni</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Canine elbow dysplasia: medial compartment disease and osteoarthritis</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2021</year>;<volume>51</volume>(<issue>2</issue>):<fpage>475</fpage>‐<lpage>515</lpage>.<pub-id pub-id-type="pmid">33558016</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2020.12.008</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

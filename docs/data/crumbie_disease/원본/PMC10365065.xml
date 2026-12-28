@@ -1,0 +1,1032 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jvim16744" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10365065</article-id><article-id pub-id-type="pmcid-ver">PMC10365065.1</article-id><article-id pub-id-type="pmcaid">10365065</article-id><article-id pub-id-type="pmcaiid">10365065</article-id><article-id pub-id-type="pmid">37232512</article-id><article-id pub-id-type="doi">10.1111/jvim.16744</article-id><article-id pub-id-type="publisher-id">JVIM16744</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SMALL ANIMAL</subject><subj-group subj-group-type="heading"><subject>Standard Articles</subject><subj-group subj-group-type="heading"><subject>Neurology</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>Investigation of the presence of specific neural antibodies in dogs with epilepsy or dyskinesia using murine and human assays</article-title><alt-title alt-title-type="left-running-head">Hemmeter et al.</alt-title></title-group><contrib-group><contrib id="jvim16744-cr-0001" contrib-type="author"><name name-style="western"><surname>Hemmeter</surname><given-names initials="L">Lea</given-names></name><xref rid="jvim16744-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim16744-cr-0002" contrib-type="author"><name name-style="western"><surname>Bien</surname><given-names initials="CG">Christian G.</given-names></name><xref rid="jvim16744-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jvim16744-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim16744-cr-0003" contrib-type="author"><name name-style="western"><surname>Bien</surname><given-names initials="CI">Corinna I.</given-names></name><xref rid="jvim16744-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim16744-cr-0004" contrib-type="author"><name name-style="western"><surname>Tipold</surname><given-names initials="A">Andrea</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9421-942X</contrib-id><xref rid="jvim16744-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jvim16744-cr-0005" contrib-type="author"><name name-style="western"><surname>Neßler</surname><given-names initials="J">Jasmin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1427-2555</contrib-id><xref rid="jvim16744-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jvim16744-cr-0006" contrib-type="author"><name name-style="western"><surname>Bathen‐Nöthen</surname><given-names initials="A">Andrea</given-names></name><xref rid="jvim16744-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="jvim16744-cr-0007" contrib-type="author"><name name-style="western"><surname>Matiasek</surname><given-names initials="K">Kaspar</given-names></name><xref rid="jvim16744-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="jvim16744-cr-0008" contrib-type="author"><name name-style="western"><surname>Dahlhoff</surname><given-names initials="M">Maik</given-names></name><xref rid="jvim16744-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="jvim16744-cr-0009" contrib-type="author"><name name-style="western"><surname>Rusbridge</surname><given-names initials="C">Clare</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3366-2110</contrib-id><xref rid="jvim16744-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><xref rid="jvim16744-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="jvim16744-cr-0010" contrib-type="author"><name name-style="western"><surname>Rotter Black</surname><given-names initials="C">Carina</given-names></name><xref rid="jvim16744-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="jvim16744-cr-0011" contrib-type="author"><name name-style="western"><surname>Rentmeister</surname><given-names initials="K">Kai</given-names></name><xref rid="jvim16744-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="jvim16744-cr-0012" contrib-type="author"><name name-style="western"><surname>Volk</surname><given-names initials="HA">Holger A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7312-638X</contrib-id><xref rid="jvim16744-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jvim16744-cr-0013" contrib-type="author" corresp="yes"><name name-style="western"><surname>Fischer</surname><given-names initials="A">Andrea</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7094-1947</contrib-id><xref rid="jvim16744-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>andreafischer@lmu.de</email></address></contrib></contrib-group><aff id="jvim16744-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Section of Neurology, Centre for Clinical Veterinary Medicine</named-content>
+<institution>LMU Munich</institution>
+<city>Munich</city>
+<country country="DE">Germany</country>
+</aff><aff id="jvim16744-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Epileptology (Krankenhaus Mara)</named-content>
+<institution>Bielefeld University, Medical School</institution>
+<city>Bielefeld</city>
+<country country="DE">Germany</country>
+</aff><aff id="jvim16744-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Laboratory Krone</institution>
+<city>Bad Salzuflen</city>
+<country country="DE">Germany</country>
+</aff><aff id="jvim16744-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Small Animal Medicine and Surgery</named-content>
+<institution>University of Veterinary Medicine Hannover Foundation</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="jvim16744-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Tierarztpraxis, Dr A. Bathen‐Nöthen</institution>
+<city>Cologne</city>
+<country country="DE">Germany</country>
+</aff><aff id="jvim16744-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Section of Clinical &amp; Comparative Neuropathology, Centre for Clinical Veterinary Medicine</named-content>
+<institution>LMU Munich</institution>
+<city>Munich</city>
+<country country="DE">Germany</country>
+</aff><aff id="jvim16744-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<institution>Institute of In Vivo and In Vitro Models, University of Veterinary Medicine Vienna</institution>
+<city>Vienna</city>
+<country country="AT">Austria</country>
+</aff><aff id="jvim16744-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<institution>Fitzpatrick Referrals, Halfway Lane</institution>
+<city>Surrey</city>
+<country country="GB">UK</country>
+</aff><aff id="jvim16744-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">School of Veterinary Medicine, Faculty of Health &amp; Medical Sciences</named-content>
+<institution>University of Surrey</institution>
+<city>Surrey</city>
+<country country="GB">UK</country>
+</aff><aff id="jvim16744-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<institution>Tierärztliche Praxis für Neurologie</institution>
+<city>Dettelbach</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Andrea Fischer, Centre for Clinical Veterinary Medicine, LMU Munich, Veterinärstr. 13, 80539 Munich, Germany.<break/>
+Email: <email>andreafischer@lmu.de</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>26</day><month>5</month><year>2023</year></pub-date><pub-date pub-type="collection"><season>Jul-Aug</season><year>2023</year></pub-date><volume>37</volume><issue seq="150">4</issue><issue-id pub-id-type="pmc-issue-id">441366</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v37.4</issue-id><fpage>1409</fpage><lpage>1417</lpage><history><date date-type="received"><day>15</day><month>9</month><year>2022</year></date><date date-type="accepted"><day>07</day><month>5</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>26</day><month>05</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>25</day><month>07</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-07-25 12:25:09.817"><day>25</day><month>07</month><year>2023</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals LLC. on behalf of the American College of Veterinary Internal Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-37-1409.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-37-1409.pdf"/><abstract><title>Abstract</title><sec id="jvim16744-sec-0001"><title>Background</title><p>Autoimmune mechanisms represent a novel category for causes of seizures and epilepsies in humans, and LGI1‐antibody associated limbic encephalitis occurs in cats.</p></sec><sec id="jvim16744-sec-0002"><title>Hypothesis/Objectives</title><p>To investigate the presence of neural antibodies in dogs with epilepsy or dyskinesia of unknown cause using human and murine assays modified for use in dogs.</p></sec><sec id="jvim16744-sec-0003"><title>Animals</title><p>Fifty‐eight dogs with epilepsy of unknown cause or suspected dyskinesia and 57 control dogs.</p></sec><sec id="jvim16744-sec-0004"><title>Methods</title><p>Serum and CSF samples were collected prospectively as part of the diagnostic work‐up. Clinical data including onset and seizure/episode type were retrieved from the medical records. Screening for neural antibodies was done with cell‐based assays transfected with human genes for typical autoimmune encephalitis antigens and tissue‐based immunofluorescence assays on mouse hippocampus slices in serum and CSF samples from affected dogs and controls. The commercial human und murine assays were modified with canine‐specific secondary antibody. Positive controls were from human samples.</p></sec><sec id="jvim16744-sec-0005"><title>Results</title><p>The commercial assays used in this study did not provide unequivocal evidence for presence of neural antibodies in dogs including one dog with histopathologically proven limbic encephalitis. Low titer IgLON5 antibodies were present in serum from one dog from the epilepsy/dyskinesia group and in one dog from the control group.</p></sec><sec id="jvim16744-sec-0006"><title>Conclusion and Clinical Importance</title><p>Specific neural antibodies were not detected using mouse and human target antigens in dogs with epilepsy and dyskinesia of unknown origin. These findings emphasize the need for canine‐specific assays and the importance of control groups.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim16744-kwd-0001">animal model</kwd><kwd id="jvim16744-kwd-0002">autoimmune epilepsy</kwd><kwd id="jvim16744-kwd-0003">dyskinesia</kwd><kwd id="jvim16744-kwd-0004">epileptic seizure</kwd><kwd id="jvim16744-kwd-0005">idiopathic epilepsy</kwd><kwd id="jvim16744-kwd-0006">movement disorder</kwd><kwd id="jvim16744-kwd-0007">neural antibodies</kwd><kwd id="jvim16744-kwd-0008">neuroinflammation</kwd><kwd id="jvim16744-kwd-0009">sleep disorder</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>GKF ‐ Gesellschaft zur Förderung Kynologischer Forschung e.V.</funding-source></award-group></funding-group><counts><fig-count count="1"/><table-count count="2"/><page-count count="9"/><word-count count="7101"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July/August 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.2 mode:remove_FC converted:24.07.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim16744-cit-9001">
+<string-name name-style="western">
+<surname>Hemmeter</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bien</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bien</surname>
+<given-names>CI</given-names>
+</string-name>, et al. <article-title>Investigation of the presence of specific neural antibodies in dogs with epilepsy or dyskinesia using murine and human assays</article-title>. <source>J Vet Intern Med</source>. <year>2023</year>;<volume>37</volume>(<issue>4</issue>):<fpage>1409</fpage>‐<lpage>1417</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.16744</pub-id>
+<pub-id pub-id-type="pmid">37232512</pub-id><pub-id pub-id-type="pmcid">PMC10365065</pub-id></mixed-citation>
+</p></notes></front><body id="jvim16744-body-0001"><def-list list-content="abbreviations" id="jvim16744-lp-0001"><title>Abbreviations</title><def-item><term id="jvim16744-li-0001">AB</term><def id="jvim16744-li-0002"><p>antibody</p></def></def-item><def-item><term id="jvim16744-li-0003">ADHD</term><def id="jvim16744-li-0004"><p>attention‐deficit/hyperactivity disorder</p></def></def-item><def-item><term id="jvim16744-li-0005">AMPAR</term><def id="jvim16744-li-0006"><p>α‐amino‐3‐hydroxy‐5‐methyl‐4‐isoxazolepropionic acid receptor</p></def></def-item><def-item><term id="jvim16744-li-0007">APE</term><def id="jvim16744-li-0008"><p>antibody prevalence in epilepsy</p></def></def-item><def-item><term id="jvim16744-li-0009">AQP4</term><def id="jvim16744-li-0010"><p>aquaporin‐4</p></def></def-item><def-item><term id="jvim16744-li-0011">BBB</term><def id="jvim16744-li-0012"><p>blood‐brain barrier</p></def></def-item><def-item><term id="jvim16744-li-0013">CASPR2</term><def id="jvim16744-li-0014"><p>contactin‐associated protein‐like 2</p></def></def-item><def-item><term id="jvim16744-li-0015">CBA</term><def id="jvim16744-li-0016"><p>cell‐based assay</p></def></def-item><def-item><term id="jvim16744-li-0017">CNS</term><def id="jvim16744-li-0018"><p>central nervous system</p></def></def-item><def-item><term id="jvim16744-li-0019">CSF</term><def id="jvim16744-li-0020"><p>cerebrospinal fluid</p></def></def-item><def-item><term id="jvim16744-li-0021">DCC</term><def id="jvim16744-li-0022"><p>deleted in colorectal carcinoma</p></def></def-item><def-item><term id="jvim16744-li-0023">DPPX</term><def id="jvim16744-li-0024"><p>dipeptidyl‐peptidase‐like protein 6</p></def></def-item><def-item><term id="jvim16744-li-0025">EEG</term><def id="jvim16744-li-0026"><p>electroencephalography</p></def></def-item><def-item><term id="jvim16744-li-0027">FEPSO</term><def id="jvim16744-li-0028"><p>feline complex partial seizures with orofacial involvement</p></def></def-item><def-item><term id="jvim16744-li-0029">FLAIR</term><def id="jvim16744-li-0030"><p>fluid attenuation inversion recovery</p></def></def-item><def-item><term id="jvim16744-li-0031">GABAAR</term><def id="jvim16744-li-0032"><p>γ‐aminobutyric acid receptor A</p></def></def-item><def-item><term id="jvim16744-li-0033">GABABR</term><def id="jvim16744-li-0034"><p>γ‐aminobutyric acid receptor B</p></def></def-item><def-item><term id="jvim16744-li-0035">GAD65</term><def id="jvim16744-li-0036"><p>anti‐glutamic acid decarboxylase 65‐kDa isoform</p></def></def-item><def-item><term id="jvim16744-li-0037">GlyR</term><def id="jvim16744-li-0038"><p>glycine receptor</p></def></def-item><def-item><term id="jvim16744-li-0039">IF</term><def id="jvim16744-li-0040"><p>immunofluorescence</p></def></def-item><def-item><term id="jvim16744-li-0041">Ig</term><def id="jvim16744-li-0042"><p>immunoglobulin</p></def></def-item><def-item><term id="jvim16744-li-0043">IgG</term><def id="jvim16744-li-0044"><p>immunoglobulin‐G</p></def></def-item><def-item><term id="jvim16744-li-0045">IgLON5</term><def id="jvim16744-li-0046"><p>immunoglobulin LON5</p></def></def-item><def-item><term id="jvim16744-li-0047">IL‐17</term><def id="jvim16744-li-0048"><p>interleukin 17</p></def></def-item><def-item><term id="jvim16744-li-0049">IVETF</term><def id="jvim16744-li-0050"><p>International Veterinary Epilepsy Task Force</p></def></def-item><def-item><term id="jvim16744-li-0051">LE</term><def id="jvim16744-li-0052"><p>limbic encephalitis</p></def></def-item><def-item><term id="jvim16744-li-0053">LGI1</term><def id="jvim16744-li-0054"><p>leucine‐rich glioma‐inactivated protein 1</p></def></def-item><def-item><term id="jvim16744-li-0055">mGlu5</term><def id="jvim16744-li-0056"><p>metabotropic glutamate‐5 receptor</p></def></def-item><def-item><term id="jvim16744-li-0057">MRI</term><def id="jvim16744-li-0058"><p>magnetic resonance imaging</p></def></def-item><def-item><term id="jvim16744-li-0059">MUE</term><def id="jvim16744-li-0060"><p>meningoencephalomyelitis of unknown etiology</p></def></def-item><def-item><term id="jvim16744-li-0061">NMDAR</term><def id="jvim16744-li-0062"><p>
+<italic toggle="yes">N</italic>‐methyl‐<sc>d</sc>‐aspartate receptor</p></def></def-item><def-item><term id="jvim16744-li-0063">TBA</term><def id="jvim16744-li-0064"><p>tissue‐based assay</p></def></def-item><def-item><term id="jvim16744-li-0065">VGKC</term><def id="jvim16744-li-0066"><p>voltage‐gated potassium channel</p></def></def-item></def-list><sec id="jvim16744-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Epilepsy is the most common chronic central nervous system (CNS) disease in dogs affecting 0.43% to 0.82% of dogs admitted to veterinary practices.<xref rid="jvim16744-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim16744-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jvim16744-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jvim16744-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> A genetic cause is frequently suspected in dogs with idiopathic epilepsy, but causal epilepsy genes are only identified for rare genetic idiopathic epilepsies with an onset in young dogs corresponding to human childhood and juvenile epilepsies.<xref rid="jvim16744-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> The etiology of idiopathic epilepsy with onset in adult dogs remains largely unknown. There might be a complex and multifactorial etiology with an interaction of multiple genetic risk variants and environmental factors.<xref rid="jvim16744-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>Autoimmune mechanisms have increasing relevance in humans as a distinct etiologic category offering new therapeutic approaches.<xref rid="jvim16744-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim16744-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="jvim16744-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jvim16744-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Characteristic clinical features are sudden onset of psychiatric symptoms with rapid progression to epileptic seizures or movement disorders which could be associated with signal changes on magnetic resonance imaging (MRI), cerebrospinal fluid (CSF) pleocytosis, and the presence of neural antibodies in serum or CSF.<xref rid="jvim16744-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Further proof for the involvement of autoimmune mechanisms comes from positive outcomes of therapeutic trials with immunosuppressives.<xref rid="jvim16744-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jvim16744-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Therefore, the ILAE epilepsy classification includes immune epilepsy as a distinct entity,<xref rid="jvim16744-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> and the ILAE autoimmunity and inflammation task force recommend distinguishing between autoimmune‐associated epilepsy and acute symptomatic seizures secondary to autoimmune encephalitis.<xref rid="jvim16744-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>In animals, there is unequivocal evidence for autoimmune mechanisms in cats with limbic encephalitis (LE), orofacial seizures, and suggestive MRI and pathology findings associated with antibodies directed against leucine‐rich glioma inactivated protein 1 (LGI1). The disorder in cats thus parallels anti‐LGI1 LE in humans.<xref rid="jvim16744-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="jvim16744-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jvim16744-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim16744-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> A further report refers to a cat with LE in association with deleted colorectal carcinoma (DCC, also known as netrin‐1 receptor) autoantibodies.<xref rid="jvim16744-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Reports on dogs are scarce.<xref rid="jvim16744-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="jvim16744-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="jvim16744-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="jvim16744-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<italic toggle="yes">N</italic>‐methyl‐<sc>d</sc>‐aspartate receptor (NMDAR) antibodies are suggested in the CSF of two dogs with meningoencephalitis of unknown etiology (MUE) and one dog with multifocal signs of neurologic disease and an abscessed maxillary tooth, and in the CSF of a polar bear (<italic toggle="yes">Ursus maritimus</italic>) that drowned because of epileptic seizures and NMDAR‐antibody (AB) mediated encephalitis.<xref rid="jvim16744-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="jvim16744-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Furthermore, positive effects of prostaglandin G/H synthase 2 (PTGS2; also known as cyclooxygenase‐2, COX‐2) inhibitors in single dogs with IE and increased T helper 17 cells (Th17) support neuroinflammatory mechanisms in idiopathic epilepsy in dogs.<xref rid="jvim16744-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="jvim16744-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p><p>This study aims to screen for neural antibodies in dogs with epilepsy or suspected dyskinesia of unknown origin with commercial diagnostic murine and human assays, modified for use in dogs. We hypothesized that we would detect cross‐reacting antibodies.</p></sec><sec sec-type="materials-and-methods" id="jvim16744-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><p>This study was performed with institutional ethical approval (#125‐16‐05‐2018). The study was designed as a prospective case‐control study. Serum and CSF samples from 120 dogs, 63 dogs with epilepsy or suspected dyskinesia and 57 controls, were collected prospectively and screened for neural antibodies with commercially available murine and human assays.</p><table-wrap position="float" id="jvim16744-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Clinical characteristics, diagnostic work‐up, and samples for neural antibodies in pet dogs with epilepsy or dyskinesia and controls.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1"/><th rowspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">No. dogs</th><th colspan="3" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Additional features</th><th colspan="4" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Diagnostic tests</th><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Samples</th><th colspan="3" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Neural antibody testing</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Acute onset<xref rid="jvim16744-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">Behavior changes</th><th align="left" valign="bottom" rowspan="1" colspan="1">Immune‐mediated comorbidity<xref rid="jvim16744-note-0002" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">MRI</th><th align="left" valign="bottom" rowspan="1" colspan="1">CT</th><th align="left" valign="bottom" rowspan="1" colspan="1">CSF</th><th align="left" valign="bottom" rowspan="1" colspan="1">EEG</th><th align="left" valign="bottom" rowspan="1" colspan="1">Serum</th><th align="left" valign="bottom" rowspan="1" colspan="1">CSF</th><th align="left" valign="bottom" rowspan="1" colspan="1">Serum only</th><th align="left" valign="bottom" rowspan="1" colspan="1">CSF only</th><th align="left" valign="bottom" rowspan="1" colspan="1">CSF/serum pairs</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>Epilepsy/dyskinesia group (n = 58)</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>30</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>17</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>18</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>52</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>1</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>48</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>12</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>57</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>38</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>20</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>1</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>37</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Epileptic seizures</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">38</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">18</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">14</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">11</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">38</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">1</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">35</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">4</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">37</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">27</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">11</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">1</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">26</italic>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Tonic‐clonic epileptic seizures</td><td align="char" valign="top" rowspan="1" colspan="1">32</td><td align="char" valign="top" rowspan="1" colspan="1">15</td><td align="char" valign="top" rowspan="1" colspan="1">11</td><td align="char" valign="top" rowspan="1" colspan="1">10</td><td align="char" valign="top" rowspan="1" colspan="1">32</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">29</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">31</td><td align="char" valign="top" rowspan="1" colspan="1">22</td><td align="char" valign="top" rowspan="1" colspan="1">10</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">21</td></tr><tr><td style="padding-left:15%" align="left" valign="top" rowspan="1" colspan="1">Generalized</td><td align="char" valign="top" rowspan="1" colspan="1">14</td><td align="char" valign="top" rowspan="1" colspan="1">7</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">14</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">12</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">13</td><td align="char" valign="top" rowspan="1" colspan="1">10</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">9</td></tr><tr><td style="padding-left:15%" align="left" valign="top" rowspan="1" colspan="1">Focal to bilateral tonic‐clonic</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td style="padding-left:15%" align="left" valign="top" rowspan="1" colspan="1">Additional focal seizures</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">7</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Focal epileptic seizures</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Suspected dyskinesia/unclassified</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">20</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">12</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">3</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">7</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">14</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">13</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">8</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">20</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">11</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">9</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">11</italic>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Dystonia</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Unclassified tremor/myoclonus/episodes</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Idiopathic head tremor</td><td align="char" valign="top" rowspan="1" colspan="1">12</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">12</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>Control group (n = 57)</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>17</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>5</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>17</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>46</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>17</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>40</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>11</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>6</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Neurologic disease</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">22</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">17</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">5</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">17</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">11</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">17</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">5</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">11</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">6</italic>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Compressive myelopathy<xref rid="jvim16744-note-0003" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="char" valign="top" rowspan="1" colspan="1">14</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">10</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">11</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">11</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Lumbosacral disease</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Fibrocartilagenous embolism</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Meningitis/meningoencephalitis</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Idiopathic vestibular disease</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Unexplained lameness</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Non‐neurologic disease</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">25</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">25</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">25</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Cardiologic</td><td align="char" valign="top" rowspan="1" colspan="1">7</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">7</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">7</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Metabolic/endocrine/gastroenterologic</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Trauma</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Dental</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Orthopedic</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Dermatologic</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Healthy</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">10</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">10</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">10</italic>
+</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Preventative health care</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Blood donor</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">—</td><td align="char" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>All dogs (n = 115)</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>30</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>17</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>18</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>69</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>6</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>65</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>12</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>103</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>55</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>60</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>12</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>43</bold>
+</td></tr></tbody></table><table-wrap-foot id="jvim16744-ntgp-0001"><fn id="jvim16744-note-0001"><label>
+<sup>a</sup>
+</label><p>Onset was described in detail in 54 dogs. An acute onset was defined by ≥2 days with epileptic seizures or other episodes in the first 4 weeks, or cluster seizures or episodes or status epilepticus at onset.</p></fn><fn id="jvim16744-note-0002"><label>
+<sup>b</sup>
+</label><p>One dog had a history of surgical removal of an abdominal teratoma and encephalomyelitis 2 years before the onset of epilepsy (not counted here). An immune‐mediated comorbidity was an exclusion criteria for control dogs.</p></fn><fn id="jvim16744-note-0003"><label>
+<sup>c</sup>
+</label><p>Intervertebral disc herniation (n = 9), subarachnoid diverticula (n = 3), disc‐associated cervical spondylomyelopathy (<italic toggle="yes">n = 2</italic>).</p></fn></table-wrap-foot></table-wrap><p>Inclusion criteria were epilepsy or dyskinesia of unknown cause required a tier II diagnostic work‐up in line with International Veterinary Epilepsy Task Force (IVETF) tier II recommendations.<xref rid="jvim16744-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Dogs were included in the epilepsy group if ≥2 generalized or focal epileptic seizures occurred ≥24 hours apart.<xref rid="jvim16744-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Paroxysmal dyskinesia was considered based on characteristic clinical features of episodes and review of video footage.<xref rid="jvim16744-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> Episodes which were difficult to classify were also considered in this group (Table <xref rid="jvim16744-tbl-0001" ref-type="table">1</xref>). We encouraged recruitment of dogs with unusual features of epilepsy/suspected dyskinesia, for example, subtle MRI signal intensity changes of undefined significance, mild unexplained CSF pleocytosis, other non‐neurologic comorbidities suggestive of inflammation/autoimmunity or behavioral changes (not postictal or adverse effects of medications).<xref rid="jvim16744-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> Also, few drug‐resistant dogs from breeds predisposed to epilepsy and seven dogs with idiopathic epilepsy and increased interleukin 17 (IL‐17) levels (published previously<xref rid="jvim16744-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>) were included. Exclusion criteria were a diagnosis or suspicion of genetic epilepsy/dyskinesia because of affected family members or obvious structural brain disease, for example, neoplasia and meningoencephalitis. Information on clinical data (age, breed, sex, onset, phenotype of seizures or episodes, comorbidities) and diagnostic findings (MRI, CSF) were extracted from the medical records. Additional telephone interviews were conducted if deemed necessary to validate information. Histopathological examination was carried out on one dog.</p><p>Control dogs had other neurological diseases but no seizures or dyskinesia (22 dogs; Table <xref rid="jvim16744-tbl-0001" ref-type="table">1</xref>), non‐neurological disease (25 dogs) or were healthy dogs presenting for preventative health care or as blood donors (10 dogs). Care was taken to exclude dogs with a history of epileptic seizures, neoplasia, or recent treatment with glucocorticoids as controls.</p><p>Serum and CSF were collected as part of the routine diagnostic work‐up. MRI was performed in all dogs with epilepsy or dyskinesia except six dogs with clinical signs and videos suggestive of idiopathic head tremor syndrome described previously (Table <xref rid="jvim16744-tbl-0001" ref-type="table">1</xref>).<xref rid="jvim16744-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> Cerebrospinal fluid was collected under general anesthesia by atlanto‐occipital puncture. Routine CSF analysis (total nucleated cell counts, cytospin differential cell count, protein content, infectious disease tests as indicated) was performed. In most cases, CSF and serum (100 μL) was shipped to the immunodiagnostic laboratory, specialized for neural AB testing in human medicine, for immediate AB testing after arrival. Additional archived samples, which had been stored at −20°C or −80°C until testing, were transported frozen on dry ice.</p><p>Screening for neural antibodies was done on a tissue‐based assay (TBA) on unfixed sagittal mouse brain slices (hippocampus, brain stem, and cerebellum; Euroimmun, Lübeck, Germany), and, secondly, by a commercial cell‐based assay (CBA) biochip containing human embryonic kidney (HEK) cells transfected with human genes for different antigens of interest (Euroimmun, Lübeck, Germany): glutamic acid decarboxylase (GAD65; intraneural) and the neural surface antigens <italic toggle="yes">N</italic>‐methyl‐<sc>d</sc>‐aspartate receptor (NMDAR), γ‐aminobutyric acid receptor B (GABABR), α‐amino‐3‐hydroxy‐5‐methyl‐4‐isoxazolepropionic acid receptor‐2 (AMPAR1/2), dipeptidyl‐peptidase‐like protein 6 (DPPX), leucine‐rich glioma inactivated protein 1 (LGI1), contactin‐associated protein‐like 2 (CASPR2), glycine receptor (GlyR: now known as GLR), metabotropic glutamate‐5 receptor (mGlu5; now known as GRM5) in all dogs and IgLON5 (42 dogs with epilepsy or dyskinesia, 55 controls). GABAAR‐transfected HEK cells were not available at the time of the study. Secondary AB was a polyclonal rabbit anti‐dog immunoglobulin‐G (IgG) AB directed against canine IgG heavy and light chains (catalog no. 304‐065‐003; Jackson ImmunoResearch/Dianova) conjugated with red Alexa Fluor 594 used at a dilution of 1:100 and incubated for 30 minutes at room temperature; nuclei were counterstained with Hoechst 33342, 1:10 000. Slides were embedded with 1,4‐Diazabicyclo[2.2.2]octan. IgG positivity was confirmed with a specific anti‐canine IgG directed against the Fc fragment (Jackson ImmunoResearch, 304‐545‐008, 1:100), conjugated with the green Alexa 488 dye. Human samples with different AB reactivities served as positive control.<xref rid="jvim16744-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><sec id="jvim16744-sec-0009"><label>2.1</label><title>Validation</title><p>For validation of negative TBA test results, four samples with immunofluorescence (IF) staining results suspicious of neuropil binding on the initial testing by TBA and 1 sample with a positive CBA but negative TBA were re‐tested together with 16 chosen negative samples from the epilepsy/dyskinesia group. TBA was performed by two examiners (masked for review) which were blinded to the initial test results and applied stringent criteria. Samples were rated in three categories: (1) negative; (2) questionable neuropil/diffuse staining; and (3) neuropil. A positive test result required a staining, specific for neuropil and comparable with positive samples from the literature<xref rid="jvim16744-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> and own human results with confirmed CBA positivity. Observer agreement was evaluated by Cohen kappa. For further validation of negative test results for NMDAR ABs on CBA, western blots of canine and murine brain lysates were incubated with a commercial anti‐NMDAR‐antibody (rabbit polyclonal anti‐NMDAR1; 1:1000; #AB‐0889; ABnostics, Dossenheim, Germany) with proposed specificity against canine NMDAR to identify canine NMDAR protein. For methodological details see <xref rid="jvim16744-supitem-0001" ref-type="supplementary-material">File S1</xref>.</p></sec></sec><sec sec-type="results" id="jvim16744-sec-0010"><label>3</label><title>RESULTS</title><p>One hundred twenty dogs were recruited for the study. Five dogs, all with negative neural AB test results, were subsequently excluded because of genetic dyskinesia (1 dog, phosphoenolpyruvate carboxykinase deficiency<xref rid="jvim16744-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>), suspicion on genetic epilepsy (2 dogs), progressive neurologic disease (1 dog), and incomplete MRI study (1 dog with epilepsy). Thus, samples from 115 dogs (58 epilepsy and dyskinesia cases, 57 controls; 43 serum‐CSF pairs, 60 sera, 12 CSF) were included in the analysis (Table <xref rid="jvim16744-tbl-0001" ref-type="table">1</xref>).</p><sec id="jvim16744-sec-0011"><label>3.1</label><title>Clinical characteristics of the epilepsy/dyskinesia group</title><p>The epilepsy/dyskinesia group consisted of 58 dogs (33 males; 25 females; median age at study inclusion 3.75 years). Median age of onset was 2.5 years for epilepsy (range 0.4‐11.7 years) and 2.0 years for suspected dyskinesia (range 0.3‐10.5 years). Onset was described in detail in 54 dogs and was fairly acute in 55.6% (30/54) with ≥2 days with epileptic seizures or other episodes, cluster seizures or episodes or status epilepticus in the first 4 weeks (Table <xref rid="jvim16744-tbl-0001" ref-type="table">1</xref>); status epilepticus (2 dogs), cluster seizures (9 dogs) or cluster episodes (5 dogs) occurred already on the first day in 29.6% (16/54). Behavioral changes, which occurred independently from the seizures or episodes and unrelated to medication, were reported in 29.3% (17/58). One dog had a history of surgical removal of an abdominal teratoma and encephalomyelitis 2 years before the onset of epilepsy with tonic‐clonic seizures but the original report or specimens were unavailable for review. Other comorbidities with a presumed immune‐mediated etiology were reported in 18 dogs (31.0%; 18/58). Details on the clinical phenotype are presented in <xref rid="jvim16744-supitem-0002" ref-type="supplementary-material">File S2</xref>.</p></sec><sec id="jvim16744-sec-0012"><label>3.2</label><title>MRI and CSF findings</title><p>Subtle MRI changes were evident in 53.8% of the dogs (28/52). Brain MRI revealed regional T2‐ or T2‐FLAIR hyperintensity in 13 dogs (13/52; 25%). Hyperintense signal changes appeared in the hippocampus, temporal or piriform lobes of one or both hemispheres (11 dogs), cerebellum and brainstem (1 dog), and as leukoaraiosis in one 9‐year‐old dog. Contrast enhancement was noted in five of these dogs on corresponding regions. Other findings were variable degrees of ventriculomegaly or asymmetry (14 dogs) and soft tissue attenuating/fluid material in both tympanic bullae in one dog. Analysis of CSF (48 dogs) revealed mild CSF pleocytosis in four dogs with total nucleated cell counts from 7 to 37 cells/μL (reference range 0‐5 cells/μL). There was marked CSF pleocytosis (389/μL) and increased protein content (0.82 g/L; reference range &lt;0.3 g/L) in a fifth dog.<xref rid="jvim16744-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> Histopathologic examination indicated limbic encephalitis in this dog. CSF analysis was unremarkable in the others.</p></sec><sec id="jvim16744-sec-0013"><label>3.3</label><title>Screening for neural antibodies with <styled-content style="fixed-case" toggle="no">TBA</styled-content>
+</title><p>Tissue‐based assays utilizing unfixed sagittal mouse brain slices which were intended as a screening test for antibodies to new neuronal antigens showed negative results for all samples from affected dogs and controls.</p><p>Validation of test results: We were unable to confirm initial suspicion on positive IF labeling in five dogs from the epilepsy/dyskinesia group (3 CSF, 2 serum samples, including the dog with a history of teratoma) when the same samples were re‐examined by blinded investigators applying stringent evaluation criteria. Thereby, re‐evaluation of 21 samples from the epilepsy/dyskinesia group (11 CSF, 10 serum) including the five dogs with questionable positive results on initial examination and 16 dogs with initially negative test results by two experienced examiners (CIB, CGB) which had been blinded to the initial test results, showed substantial agreement (Cohen kappa = 0.67) between examiners (CGB, CIB) on interpretation of IF and classification of samples (Table <xref rid="jvim16744-tbl-0002" ref-type="table">2</xref>). Finally, none of the investigated materials produced a staining that could be rated as “neuropil AB.”<xref rid="jvim16744-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+</p><table-wrap position="float" id="jvim16744-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Interobserver agreement on evaluation of TBA: Validation showed substantial agreement (Cohen kappa = 0.67).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1"/><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1"/><th colspan="3" style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1">CGB</th><th style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Negative</th><th align="left" valign="bottom" rowspan="1" colspan="1">Questionable</th><th align="left" valign="bottom" rowspan="1" colspan="1">Neuropil</th><th align="left" valign="bottom" rowspan="1" colspan="1">Total</th></tr></thead><tbody valign="top"><tr><td rowspan="4" align="left" valign="top" colspan="1">CIB</td><td align="left" valign="top" rowspan="1" colspan="1">Negative</td><td align="left" valign="top" rowspan="1" colspan="1">11</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">12</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Questionable</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">7</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neuropil</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Total</td><td align="left" valign="top" rowspan="1" colspan="1">13</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">21</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Agreement</td><td align="left" valign="top" rowspan="1" colspan="1">13</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">18</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">By chance</td><td align="left" valign="top" rowspan="1" colspan="1">7.43 857 143</td><td align="left" valign="top" rowspan="1" colspan="1">4.57 142 857</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">12</td></tr></tbody></table></table-wrap></sec><sec id="jvim16744-sec-0014"><label>3.4</label><title>Screening for specific neural antibodies with <styled-content style="fixed-case" toggle="no">CBA</styled-content>
+</title><p>Cell‐based assays which express human antigens provided negative results for each tested neural AB in all dogs except low serum AB titers of IgLON5 antibodies (1:40) in one dog with unclassified episodes from the epilepsy/dyskinesia group (Figure <xref rid="jvim16744-fig-0001" ref-type="fig">1</xref>), but also in one dog from the control group. The case dog was a 3‐year‐old female Golden Retriever with unremarkable MRI and CSF analysis which presented for further investigation of episodes of abnormal spontaneous arousal from sleep with howling, urination, defecation followed by signs of hind limb paresis. The control dog was a 9‐year‐old German Wirehaired Pointer presenting for further evaluation of severe osteoarthritis of the elbow joint. The owner denied any signs of seizures, movement disorders, sleep‐related movements, or disturbed sleep on follow‐up phone calls. Follow‐up time was 2 years in this dog.</p><fig position="float" fig-type="FIGURE" id="jvim16744-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Canine anti‐IgLON5 antibodies. Immunofluorescence studies: Diluted serum (1:20) from a dog from the epilepsy/dyskinesia group (Golden Retriever, female, 3 years) is incubated with IgLON5‐transfected human embryonic kidney (HEK) cells. Binding of antibodies to cell surfaces is visualized by two different secondary anti‐canine antibodies coupled with immunofluorescence dyes and subsequently overlaid. The results demonstrate that there are canine anti‐IgLON5 IgG antibodies. Endpoint titration gave a titer of 1:40 (not shown). (A) anti‐canine IgG heavy and light chain (a sensitive secondary antibody), coupled with the red Alexa 594 dye. (B) overlay; yellow: double‐stainings. (C) anti‐canine IgG Fc fragment (the more specific secondary antibody), coupled with the green Alexa 488 dye. Bar: 25 μm.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JVIM-37-1409-g001.jpg"/></fig><p>Both, CSF and serum were tested in the dog with a histopathological diagnosis of limbic encephalitis and the dog with a history of teratoma, and CBA provided negative results. Our attempts to further validate negative CBA test results for NMDAR antibodies on canine brain failed because the commercial NMDAR antibody did not show any specific binding in dogs while it did so in mice (<xref rid="jvim16744-supitem-0003" ref-type="supplementary-material">File S3</xref>).</p></sec></sec><sec sec-type="discussion" id="jvim16744-sec-0015"><label>4</label><title>DISCUSSION</title><p>Autoimmune epilepsy is a new etiologic category of epilepsy in humans, and epilepsy of unknown cause is a frequent diagnosis in dogs.<xref rid="jvim16744-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jvim16744-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Further investigation in dogs is warranted considering the potential implications for treatment and the high proportion of dogs with epilepsy of unknown etiology and a sudden onset in adult dogs.<xref rid="jvim16744-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Therefore, in this study, we investigated neural AB profiles in serum and CSF of dogs with epilepsy and dyskinesia of unknown etiology with available commercial murine and human assays, which were adapted for the use in dogs. We aimed to include dogs with clinical features frequently associated with neural antibodies and response to immunotherapy in humans and in line with suggested diagnostic criteria in humans.<xref rid="jvim16744-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jvim16744-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+</p><p>The study did not detect neural antibodies with commercial murine and human diagnostic assays in all but two dogs which showed low titers of IgLON5 ABs in serum in CBA expressing human antigen. This antibody appeared of uncertain relevance, because cell‐based assays showed IgLON5 antibodies in one dog from the epilepsy/dyskinesia group and one dog from the control group. Signs of episodic pelvic limb paresis in the IgLON5 AB‐positive dog occurred only in temporal context with sleep, that is, on awakening or associated with paradoxical arousal which is to some degree reminiscent of the frequent reports of sleep disorders in humans with IgLON5 antibodies.<xref rid="jvim16744-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="jvim16744-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> We were unable to provide unequivocal classification of the episodes as dyskinesia or epileptic seizures by EEG or to perform polysomnography because of their infrequent occurrence but considering the association with involuntary urination and defecation an epileptic seizure could also have occurred. IgLON5 disease in humans is a tauopathy frequently characterized by sleep problems and signs of bulbar dysfunction as dysphagia, progressive supranuclear palsy, dysautonomia, cognitive decline, with additional signs of a movement disorder during daytime, such as distal myoclonus, chorea, limb or oromandibular dystonia, hand tremor, and facial spasm reported in up to 64%.<xref rid="jvim16744-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="jvim16744-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="jvim16744-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> We also found IgLON5 antibodies in one control dog without any signs of epileptic seizures, movement, or sleep disorder on questioning of the dog owner. This demonstrates the importance of case‐control studies to be able to judge the specificity and the pathogenic potential of neural antibodies.</p><p>The study was designed as a screening study using available human and murine assays. The study did not provide evidence for neural antibodies including NMDAR antibodies in dogs with epilepsy of unknown cause or dyskinesia with consideration of autoimmune epilepsy with human and murine assays. Thus, with the present diagnostic methods the question remains yet unresolved whether autoimmune epilepsy is a rare condition in dogs or whether the applied test methods developed for use in humans are not reliable for investigation of dogs. Considering the selection of the dogs, 1 concern is that the results could have been negative because of methodological issues, that is, that dog antibodies did not bind to human and mouse neural antigens. This hypothesis is in line with other authors' negative findings when investigating glial fibrillary acidic protein (GFAP) autoantibodies in dogs with similar methods.<xref rid="jvim16744-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Furthermore, use of human immune assays for detection of antibodies to new antigenic targets in dogs is significantly limited by the lack of canine positive controls, and, therefore, we were required to use positive human samples with different AB reactivities as controls to ensure reliable staining. Another explanation might be that more recently discovered antigens like GABAAR were not available at the time of testing. Recently, we described a 1‐year‐old male intact Cavalier King Charles Spaniel with GABAAR AB, serum titer 1:320, CSF titer 1:2 and a corresponding staining pattern on mouse brain. This dog recovered upon steroid treatment from its acutely emerging and progressive signs like tonic‐clonic epileptic seizures, episodic hyperexcitability alternating with episode of stupor, and intermittent circling behavior.<xref rid="jvim16744-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</p><p>Even though the respective genes have amino acid sequences that are to ≥94% identical between humans and dogs,<xref rid="jvim16744-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> our results highlight the need for cross‐species validation of antibodies and target antigen epitopes, considering that the specificity of the AB is a critical part of IF‐based methods, and the requirement to confirm positive results from IF and diagnostic assays with other or multiple detection methods. We attempted this with western blots but surprisingly the commercial NMDAR antibody failed to recognize canine NMDAR antigen despite being marketed for dogs (Figure <xref rid="jvim16744-supitem-0003" ref-type="supplementary-material">S3</xref>). It is a drawback that further confirmation, for example, with TBA failed in our IgLON5 AB positive dogs, and other detection methods, for example, gel electrophoresis was not pursued.<xref rid="jvim16744-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> In the present study, all samples were tested in a two‐step procedure, first by TBA, a screening test for unknown autoantibodies on unfixed sagittal mouse brain slices, and second by CBA, assuming that the TBA could serve as a screening test for yet unknown autoantibodies.<xref rid="jvim16744-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> However, the TBA has been recently questioned in humans, based on demonstration of a weak correlation between CBA and TBA with no neuropil staining in the TBA despite a clear positive CBA, which also reflects our results in the IgLON5‐positive dogs. A similar discrepancy between weakly positive CBA and negative TBA in dogs with MUE was recently described by others evaluating GFAP antibodies with TBA and CBA in dogs.<xref rid="jvim16744-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Furthermore, we were unable to provide evidence for reliable neuropil staining on blinded re‐evaluation of samples with TBA. Likewise, in humans, diagnosis of autoimmune CNS disease has only been achieved in a few cases with neuropil staining in the TBA.<xref rid="jvim16744-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> As a consequence, the presence of yet unknown autoantibodies in dogs with epilepsy or dyskinesia remains to be elucidated with different methodology, as the TBA on its own is not an appropriate test for finding new antibodies and confirming results of CBA.</p><p>Previously, others had explored a subset of neural antibodies (NMDAR1, AMPAR1, AMPAR2, GABABR1, GABABR2, CASPR2, LGI1, and DPPX) in 32 dogs with CNS disease, including four dogs with epilepsy, with a commercially available CBA expressing human antigen and indirect immunofluorescence assay, with postulated AB specificity because of high homology of the amino acid sequences between humans and dogs.<xref rid="jvim16744-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The authors reported on NMDAR1 antibodies in CSF of three dogs (9.4%). They used a less stringent approach classifying samples from two dogs with MUE with diffuse staining in CBA as positive while staining was convincing in one dog with tooth root abscesses and multifocal signs of neurologic disease which were responsive to immunotherapy but in the absence of MRI or CSF changes indicative of meningoencephalitis.<xref rid="jvim16744-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Pan et al reported on high prevalences of NMDAR AB in different mammalian species, including dogs and cats, ranging from 4% in dogs &lt;4 years of age to 30% in dogs &gt;11 years.<xref rid="jvim16744-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> These authors did not consequently differentiate between Ig classes; thus comparison to our data is difficult. Differences are in part because of the fact that Pan et al used a protein‐A‐antibody detection method that did not differentiate between IgA and IgG antibodies.<xref rid="jvim16744-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> In contrast we used anti‐canine IgG antibody as a secondary antibody, because only IgG NMDAR ABs are shown to be of clinical relevance in humans.<xref rid="jvim16744-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> Interestingly, Pan et al emphasized that the immunologically relevant portions of the NMDAR were identical across species.<xref rid="jvim16744-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> Furthermore results might also depend on the interpretation by the authors. Misinterpretation of non‐specific cell staining as indicating antibody‐positivity has been criticized previously.<xref rid="jvim16744-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> We rated immunofluorescence in a stringent way. Figure <xref rid="jvim16744-fig-0001" ref-type="fig">1C</xref> of the present article demonstrates the lack of background staining with a more specific anti‐IgG AB in the modified cell‐based assay.</p><p>Our affected group included dogs with epilepsy of unknown etiology or suspected dyskinesia, and we included dogs with unusual features, for example, new onset and rapid progression in adult dogs, behavioral and autoimmune comorbidities, reports on MRI signal changes in some of the dogs and inflammatory CSF changes in few dogs. Furthermore, nearly one‐third of the dog owners reported notable behavioral changes. In three dogs the onset of behavioral changes which were described by the owners as restlessness, hyperactivity, lack of concentration, and inattention was concurrent with the onset or progression of the epilepsy suggesting a shared pathophysiology between seizures and behavioral changes.<xref rid="jvim16744-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> In humans, sudden onset of alteration of behavior (delusions, psychosis, catatonia) and cognition combined with abnormal movements (eg, orofacial dyskinesia) are frequently seen in patients with AB against NMDAR1.<xref rid="jvim16744-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim16744-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="jvim16744-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> The AB prevalence in epilepsy score (APE score) includes aside from new‐onset epileptic seizures, neuropsychiatric changes, for example, agitation, aggressiveness, emotional lability, as common symptoms of patients with positive AB‐status (up to 78.3%), and additionally rapidly progressive mental status changes within 1 to 6 weeks.<xref rid="jvim16744-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+</p><p>At this stage, it is premature to exclude autoimmune mechanisms in dogs with epilepsy and dyskinesia of unknown origin based on negative test results for neural antibodies with assays expressing murine and human neural antigens, considering that we included one dog with epilepsy and a history of a teratoma, which is frequently associated with NMDAR1 antibodies in humans.<xref rid="jvim16744-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> We also included one dog with a histopathologic diagnosis of limbic encephalitis, which is frequently associated with LGI1 or CASPR2 antibodies in humans.<xref rid="jvim16744-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jvim16744-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> We were unable to identify neural AB, including LGI1 AB, in the 1 histopathologically confirmed case with LE. Low titer IgLON5 antibodies were present in 1 case and 1 control dog. Although we appreciated some parallels in clinical manifestations to IgLON5 disease in humans the finding of a low positive titer in a control dog argues against a significant association with neurologic disease in dogs. Lastly, AB status is not necessarily needed to assume immune‐mediated LE in humans and 7% of patients with clinical and MRI features of LE, CSF, and serum remain negative for neural antibodies.<xref rid="jvim16744-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> Furthermore, autoimmune encephalitis with epileptic seizures can also present with normal brain MRI or CSF results in humans and cats.<xref rid="jvim16744-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim16744-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim16744-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="jvim16744-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+</p></sec><sec sec-type="conclusions" id="jvim16744-sec-0016"><label>5</label><title>CONCLUSION</title><p>Our results highlight the need for the development of canine species‐specific assays for neural antibodies and also the need for inclusion of control groups to assess whether there is a significant association with disease.</p></sec><sec sec-type="COI-statement" id="jvim16744-sec-0018"><title>CONFLICT OF INTEREST DECLARATION</title><p>Andrea Fischer receives sponsoring support from Purina Deutschland GmBH (Euskirchen, Germany) for the Ludwig‐Maximilians‐Universitat epilepsy consulting unit and from Vetoquinol GmbH (Ismaning, Germany) for the Ludwig‐Maximilians‐Universitat veterinary mobility center. No other authors declare a conflict of interest.</p></sec><sec id="jvim16744-sec-0019"><title>OFF‐LABEL ANTIMICROBIAL DECLARATION</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim16744-sec-0020"><title>INSTITUTIONAL ANIMAL CARE AND USE COMMITTEE (IACUC) OR OTHER APPROVAL DECLARATION</title><p>Approved by the ethical commission of the veterinary faculty of Ludwig‐Maximilians‐Universitat Munich (No. 125‐16‐05‐2018).</p></sec><sec id="jvim16744-sec-0021"><title>HUMAN ETHICS APPROVAL DECLARATION</title><p>Authors declare human ethics approval was not needed for this study.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jvim16744-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>File S1.</bold> Methods western blot.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-37-1409-s002.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="jvim16744-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>File S2.</bold> Details on the clinical phenotype.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-37-1409-s001.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="jvim16744-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S3.</bold> Western blot of canine and murine brain lysate. Western blots demonstrating failure of the antibody to bind to NMDAR1 protein in canine brain samples while there is expression of NMDAR1 protein (100 kDa) in murine hippocampus (lane 5‐6), and murine amygdala (lane 7‐8) samples. ACTB (45 kDa) was used as reference protein.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-37-1409-s003.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="jvim16744-sec-0017"><title>ACKNOWLEDGMENT</title><p>Funding provided by GkF Gesellschaft zur Förderung Kynologischer Forschung e.V, 2018.</p></ack><ref-list id="jvim16744-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="jvim16744-bib-0001"><label>1</label><mixed-citation publication-type="miscellaneous" id="jvim16744-cit-0001">
+<string-name name-style="western">
+<surname>Tauber</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischer</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Epidemiologische Untersuchungen zum Vorkommen von Epilepsie bei Hund und Katze in der Kleintierpraxis (Dissertation). LMU München: Tierärztliche Fakultät 2017;130</article-title>.</mixed-citation></ref><ref id="jvim16744-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim16744-cit-0002">
+<string-name name-style="western">
+<surname>Erlen</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Potschka</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauter‐Louis</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Neill</surname>
+<given-names>DG</given-names>
+</string-name>. <article-title>Seizure occurrence in dogs under primary veterinary care in the UK: prevalence and risk factors</article-title>. <source>J Vet Intern Med</source>. <year>2018</year>;<volume>32</volume>(<issue>5</issue>):<fpage>1665</fpage>‐<lpage>1676</lpage>.<pub-id pub-id-type="pmid">30216557</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15290</pub-id><pub-id pub-id-type="pmcid">PMC6189390</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim16744-cit-0003">
+<string-name name-style="western">
+<surname>Heske</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nødtvedt</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jäderlund</surname>
+<given-names>KH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berendt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Egenvall</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>A cohort study of epilepsy among 665,000 insured dogs: incidence, mortality and survival after diagnosis</article-title>. <source>Vet J</source>. <year>2014</year>;<volume>202</volume>(<issue>3</issue>):<fpage>471</fpage>‐<lpage>476</lpage>.<pub-id pub-id-type="pmid">25457266</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2014.09.023</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim16744-cit-0004">
+<string-name name-style="western">
+<surname>Kearsley‐Fleet</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Neill</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Church</surname>
+<given-names>DB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brodbelt</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Prevalence and risk factors for canine epilepsy of unknown origin in the UK</article-title>. <source>Vet Rec</source>. <year>2013</year>;<volume>172</volume>(<issue>13</issue>):<fpage>338</fpage>.<pub-id pub-id-type="pmid">23300065</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.101133</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim16744-cit-0005">
+<string-name name-style="western">
+<surname>Wielaender</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarviaho</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>James</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Generalized myoclonic epilepsy with photosensitivity in juvenile dogs caused by a defective DIRAS family GTPase 1</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2017</year>;<volume>114</volume>(<issue>10</issue>):<fpage>2669</fpage>‐<lpage>2674</lpage>.<pub-id pub-id-type="pmid">28223533</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1614478114</pub-id><pub-id pub-id-type="pmcid">PMC5347561</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim16744-cit-0006">
+<string-name name-style="western">
+<surname>Belanger</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heinonen</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Famula</surname>
+<given-names>TR</given-names>
+</string-name>, et al. <article-title>Validation of a chromosome 14 risk haplotype for idiopathic epilepsy in the belgian shepherd dog found to be associated with an insertion in the RAPGEF5 gene</article-title>. <source>Genes (Basel)</source>. <year>2022</year>;<volume>13</volume>(<issue>7</issue>):<fpage>1124</fpage>.<pub-id pub-id-type="pmid">35885906</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/genes13071124</pub-id><pub-id pub-id-type="pmcid">PMC9323784</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim16744-cit-0007">
+<string-name name-style="western">
+<surname>Titulaer</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCracken</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabilondo</surname>
+<given-names>I</given-names>
+</string-name>, et al. <article-title>Treatment and prognostic factors for long‐term outcome in patients with anti‐NMDA receptor encephalitis: an observational cohort study</article-title>. <source>Lancet Neurol</source>. <year>2013</year>;<volume>12</volume>(<issue>2</issue>):<fpage>157</fpage>‐<lpage>165</lpage>.<pub-id pub-id-type="pmid">23290630</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1474-4422(12)70310-1</pub-id><pub-id pub-id-type="pmcid">PMC3563251</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim16744-cit-0008">
+<string-name name-style="western">
+<surname>Bien</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bien</surname>
+<given-names>CI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dogan Onugoren</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Routine diagnostics for neural antibodies, clinical correlates, treatment and functional outcome</article-title>. <source>J Neurol</source>. <year>2020</year>;<volume>267</volume>(<issue>7</issue>):<fpage>2101</fpage>‐<lpage>2114</lpage>.<pub-id pub-id-type="pmid">32246252</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00415-020-09814-3</pub-id><pub-id pub-id-type="pmcid">PMC8213550</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim16744-cit-0009">
+<string-name name-style="western">
+<surname>Steriade</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Britton</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dale</surname>
+<given-names>RC</given-names>
+</string-name>, et al. <article-title>Acute symptomatic seizures secondary to autoimmune encephalitis and autoimmune‐associated epilepsy: conceptual definitions</article-title>. <source>Epilepsia</source>. <year>2020</year>;<volume>61</volume>(<issue>7</issue>):<fpage>1341</fpage>‐<lpage>1351</lpage>.<pub-id pub-id-type="pmid">32544279</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/epi.16571</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim16744-cit-0010">
+<string-name name-style="western">
+<surname>Quek</surname>
+<given-names>AML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Britton</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKeon</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Autoimmune epilepsy: clinical characteristics and response to immunotherapy</article-title>. <source>Arch Neurol</source>. <year>2012</year>;<volume>69</volume>(<issue>5</issue>):<fpage>582</fpage>‐<lpage>593</lpage>.<pub-id pub-id-type="pmid">22451162</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archneurol.2011.2985</pub-id><pub-id pub-id-type="pmcid">PMC3601373</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim16744-cit-0011">
+<string-name name-style="western">
+<surname>Graus</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Titulaer</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balu</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>A clinical approach to diagnosis of autoimmune encephalitis</article-title>. <source>Lancet Neurol</source>. <year>2016</year>;<volume>15</volume>(<issue>4</issue>):<fpage>391</fpage>‐<lpage>404</lpage>.<pub-id pub-id-type="pmid">26906964</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1474-4422(15)00401-9</pub-id><pub-id pub-id-type="pmcid">PMC5066574</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim16744-cit-0012">
+<string-name name-style="western">
+<surname>Jang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>KI</given-names>
+</string-name>, et al. <article-title>Clinical approach to autoimmune epilepsy</article-title>. <source>J Clin Neurol</source>. <year>2020</year>;<volume>16</volume>(<issue>4</issue>):<fpage>519</fpage>‐<lpage>529</lpage>.<pub-id pub-id-type="pmid">33029957</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3988/jcn.2020.16.4.519</pub-id><pub-id pub-id-type="pmcid">PMC7541993</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim16744-cit-0013">
+<string-name name-style="western">
+<surname>Scheffer</surname>
+<given-names>IE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berkovic</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Capovilla</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>ILAE classification of the epilepsies: position paper of the ILAE Commission for Classification and Terminology</article-title>. <source>Epilepsia</source>. <year>2017</year>;<volume>58</volume>(<issue>4</issue>):<fpage>512</fpage>‐<lpage>521</lpage>.<pub-id pub-id-type="pmid">28276062</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/epi.13709</pub-id><pub-id pub-id-type="pmcid">PMC5386840</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim16744-cit-0014">
+<string-name name-style="western">
+<surname>Klang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kneissl</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>IgG and complement deposition and neuronal loss in cats and humans with epilepsy and voltage‐gated potassium channel complex antibodies</article-title>. <source>J Neuropathol Exp Neurol</source>. <year>2014</year>;<volume>73</volume>(<issue>5</issue>):<fpage>403</fpage>‐<lpage>413</lpage>.<pub-id pub-id-type="pmid">24709680</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/NEN.0000000000000063</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim16744-cit-0015">
+<string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gruber</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kneissl</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leschnik</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halasz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thalhammer</surname>
+<given-names>JG</given-names>
+</string-name>. <article-title>Complex partial cluster seizures in cats with orofacial involvement</article-title>. <source>J Feline Med Surg</source>. <year>2011</year>;<volume>13</volume>(<issue>10</issue>):<fpage>687</fpage>‐<lpage>693</lpage>.<pub-id pub-id-type="pmid">21795088</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2011.05.014</pub-id><pub-id pub-id-type="pmcid">PMC10832753</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim16744-cit-0016">
+<string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glantschnigg</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leschnik</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>EEG‐confirmed epileptic activity in a cat with VGKC‐complex/LGI1 antibody‐associated limbic encephalitis</article-title>. <source>Epileptic Disord</source>. <year>2014</year>;<volume>16</volume>(<issue>1</issue>):<fpage>116</fpage>‐<lpage>120</lpage>.<pub-id pub-id-type="pmid">24667692</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1684/epd.2014.0635</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jvim16744-cit-0017">
+<string-name name-style="western">
+<surname>Pakozdy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halasz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klang</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Suspected limbic encephalitis and seizure in cats associated with voltage‐gated potassium channel (VGKC) complex antibody</article-title>. <source>J Vet Intern Med</source>. <year>2013</year>;<volume>27</volume>(<issue>1</issue>):<fpage>212</fpage>‐<lpage>214</lpage>.<pub-id pub-id-type="pmid">23278981</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.12026</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim16744-cit-0018">
+<string-name name-style="western">
+<surname>Hasegawa</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohnishi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koyama</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Deleted in colorectal cancer (netrin‐1 receptor) antibodies and limbic encephalitis in a cat with hippocampal necrosis</article-title>. <source>J Vet Intern Med</source>. <year>2019</year>;<volume>33</volume>(<issue>3</issue>):<fpage>1440</fpage>‐<lpage>1445</lpage>.<pub-id pub-id-type="pmid">30942925</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15492</pub-id><pub-id pub-id-type="pmcid">PMC6524083</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim16744-cit-0019">
+<string-name name-style="western">
+<surname>Pancotto</surname>
+<given-names>TE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossmeisl</surname>
+<given-names>JHJ</given-names>
+</string-name>. <article-title>A case of stiff dog syndrome associated with anti‐glutamic acid decarboxylase antibodies</article-title>. <source>J Clin Mov Disord</source>. <year>2017</year>;<volume>4</volume>:<fpage>5</fpage>.<pub-id pub-id-type="pmid">28496986</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40734-017-0053-3</pub-id><pub-id pub-id-type="pmcid">PMC5424375</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim16744-cit-0020">
+<string-name name-style="western">
+<surname>Stafford</surname>
+<given-names>EG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kortum</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castel</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Presence of cerebrospinal fluid antibodies associated with autoimmune encephalitis of humans in dogs with neurologic disease</article-title>. <source>J Vet Intern Med</source>. <year>2019</year>;<volume>33</volume>(<issue>5</issue>):<fpage>2175</fpage>‐<lpage>2182</lpage>.<pub-id pub-id-type="pmid">31495976</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15616</pub-id><pub-id pub-id-type="pmcid">PMC6766506</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim16744-cit-0021">
+<string-name name-style="western">
+<surname>Rozental</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGrath</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mooney</surname>
+<given-names>AP</given-names>
+</string-name>, et al. <article-title>Evaluation of cell‐based and tissue‐based immunofluorescent assays for detection of glial fibrillary acidic protein autoantibodies in the cerebrospinal fluid of dogs with meningoencephalitis of unknown origin and other central nervous system disorders</article-title>. <source>Am J Vet Res</source>. <year>2021</year>;<volume>82</volume>(<issue>2</issue>):<fpage>132</fpage>‐<lpage>137</lpage>.<pub-id pub-id-type="pmid">33480282</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.82.2.132</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim16744-cit-0022">
+<string-name name-style="western">
+<surname>Huenerfauth</surname>
+<given-names>EI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bien</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bien</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyerhoff</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Case report: anti‐GABA (A) receptor encephalitis in a dog</article-title>. <source>Front Vet Sci</source>. <year>2022</year>;<volume>9</volume>:<elocation-id>886711</elocation-id>.<pub-id pub-id-type="pmid">35812851</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2022.886711</pub-id><pub-id pub-id-type="pmcid">PMC9262380</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim16744-cit-0023">
+<string-name name-style="western">
+<surname>Pruss</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leubner</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wenke</surname>
+<given-names>NK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Czirjak</surname>
+<given-names>GA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szentiks</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greenwood</surname>
+<given-names>AD</given-names>
+</string-name>. <article-title>Anti‐NMDA receptor encephalitis in the polar bear (<italic toggle="yes">Ursus maritimus</italic>) Knut</article-title>. <source>Sci Rep</source>. <year>2015</year>;<volume>5</volume>:<elocation-id>12805</elocation-id>.<pub-id pub-id-type="pmid">26313569</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep12805</pub-id><pub-id pub-id-type="pmcid">PMC4551079</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim16744-cit-0024">
+<string-name name-style="western">
+<surname>Freundt‐Revilla</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maiolini</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carlson</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Th17‐skewed immune response and cluster of differentiation 40 ligand expression in canine steroid‐responsive meningitis‐arteritis, a large animal model for neutrophilic meningitis</article-title>. <source>J Neuroinflammation</source>. <year>2017</year>;<volume>14</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>13</lpage>.<pub-id pub-id-type="pmid">28114998</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12974-016-0784-3</pub-id><pub-id pub-id-type="pmcid">PMC5260073</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jvim16744-cit-0025">
+<string-name name-style="western">
+<surname>Fischer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hülsmeyer</surname>
+<given-names>VI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munoz Schmieder</surname>
+<given-names>VP</given-names>
+</string-name>, et al. <article-title>Cyclooxygenase‐2 inhibition as an add‐on strategy in drug resistant epilepsy‐a canine translational study</article-title>. <source>Front Vet Sci</source>. <year>2022</year>;<volume>9</volume>:<elocation-id>864293</elocation-id>.<pub-id pub-id-type="pmid">35464372</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2022.864293</pub-id><pub-id pub-id-type="pmcid">PMC9021788</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jvim16744-cit-0026">
+<string-name name-style="western">
+<surname>De Risio</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhatti</surname>
+<given-names>SFM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munana</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>et al</given-names>
+</string-name>. <article-title>International veterinary epilepsy task force consensus proposal: diagnostic approach to epilepsy in dogs</article-title>. <source>BMC Vet Res</source>. <year>2015</year>;<volume>11</volume>:<fpage>148</fpage>.<pub-id pub-id-type="pmid">26316175</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-015-0462-1</pub-id><pub-id pub-id-type="pmcid">PMC4552251</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jvim16744-cit-0027">
+<string-name name-style="western">
+<surname>Cerda‐Gonzalez</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Packer</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garosi</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>International veterinary canine dyskinesia task force ECVN consensus statement: terminology and classification</article-title>. <source>J Vet Intern Med</source>. <year>2021</year>;<volume>35</volume>(<issue>3</issue>):<fpage>1218</fpage>‐<lpage>1230</lpage>.<pub-id pub-id-type="pmid">33769611</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16108</pub-id><pub-id pub-id-type="pmcid">PMC8162615</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jvim16744-cit-0028">
+<string-name name-style="western">
+<surname>Nagendran</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McConnell</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Risio</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Peri‐ictal magnetic resonance imaging characteristics in dogs with suspected idiopathic epilepsy</article-title>. <source>J Vet Intern Med</source>. <year>2021</year>;<volume>35</volume>(<issue>2</issue>):<fpage>1008</fpage>‐<lpage>1017</lpage>.<pub-id pub-id-type="pmid">33559928</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16058</pub-id><pub-id pub-id-type="pmcid">PMC7995424</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jvim16744-cit-0029">
+<string-name name-style="western">
+<surname>Shell</surname>
+<given-names>LG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berezowski</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rishniw</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nibblett</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Clinical and breed characteristics of idiopathic head tremor syndrome in 291 dogs: a retrospective study</article-title>. <source>Vet Med Int</source>. <year>2015</year>;<volume>2015</volume>:<fpage>6</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2015/165463</pub-id><pub-id pub-id-type="pmcid">PMC4430662</pub-id><pub-id pub-id-type="pmid">26064776</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jvim16744-cit-0030">
+<string-name name-style="western">
+<surname>Dalmau</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geis</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graus</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Autoantibodies to synaptic receptors and neuronal cell surface proteins in autoimmune diseases of the central nervous system</article-title>. <source>Physiol Rev</source>. <year>2017</year>;<volume>97</volume>(<issue>2</issue>):<fpage>839</fpage>‐<lpage>887</lpage>.<pub-id pub-id-type="pmid">28298428</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.00010.2016</pub-id><pub-id pub-id-type="pmcid">PMC5539405</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jvim16744-cit-0031">
+<string-name name-style="western">
+<surname>Nessler</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hug</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandigers</surname>
+<given-names>PJJ</given-names>
+</string-name>, et al. <article-title>Mitochondrial PCK2 missense variant in Shetland sheepdogs with paroxysmal exercise‐induced dyskinesia (PED)</article-title>. <source>Genes (Basel)</source>. <year>2020</year>;<volume>11</volume>(<issue>7</issue>):<fpage>774</fpage>.<pub-id pub-id-type="pmid">32660061</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/genes11070774</pub-id><pub-id pub-id-type="pmcid">PMC7397061</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jvim16744-cit-0032">
+<string-name name-style="western">
+<surname>Di Terlizzi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Platt</surname>
+<given-names>SR</given-names>
+</string-name>. <article-title>The function, composition and analysis of cerebrospinal fluid in companion animals: part II – analysis</article-title>. <source>Vet J</source>. <year>2009</year>;<volume>180</volume>(<issue>1</issue>):<fpage>15</fpage>‐<lpage>32</lpage>.<pub-id pub-id-type="pmid">18294880</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2007.11.024</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jvim16744-cit-0033">
+<string-name name-style="western">
+<surname>Ances</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vitaliani</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>RA</given-names>
+</string-name>, et al. <article-title>Treatment‐responsive limbic encephalitis identified by neuropil antibodies: MRI and PET correlates</article-title>. <source>Brain</source>. <year>2005</year>;<volume>128</volume>(<issue>8</issue>):<fpage>1764</fpage>‐<lpage>1777</lpage>.<pub-id pub-id-type="pmid">15888538</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/brain/awh526</pub-id><pub-id pub-id-type="pmcid">PMC1939694</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jvim16744-cit-0034">
+<string-name name-style="western">
+<surname>Berendt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farquhar</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandigers</surname>
+<given-names>PJJ</given-names>
+</string-name>, et al. <article-title>International veterinary epilepsy task force consensus report on epilepsy definition, classification and terminology in companion animals</article-title>. <source>BMC Vet Res</source>. <year>2015</year>;<volume>11</volume>(<issue>1</issue>):<fpage>182</fpage>.<pub-id pub-id-type="pmid">26316133</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-015-0461-2</pub-id><pub-id pub-id-type="pmcid">PMC4552272</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jvim16744-cit-0035">
+<string-name name-style="western">
+<surname>Dubey</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Britton</surname>
+<given-names>JW</given-names>
+</string-name>, et al. <article-title>Predictive models in the diagnosis and treatment of autoimmune epilepsy</article-title>. <source>Epilepsia</source>. <year>2017</year>;<volume>58</volume>(<issue>7</issue>):<fpage>1181</fpage>‐<lpage>1189</lpage>.<pub-id pub-id-type="pmid">28555833</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/epi.13797</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jvim16744-cit-0036">
+<string-name name-style="western">
+<surname>Gaig</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graus</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Compta</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Clinical manifestations of the anti‐IgLON5 disease</article-title>. <source>Neurology</source>. <year>2017</year>;<volume>88</volume>(<issue>18</issue>):<fpage>1736</fpage>‐<lpage>1743</lpage>.<pub-id pub-id-type="pmid">28381508</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/WNL.0000000000003887</pub-id><pub-id pub-id-type="pmcid">PMC5409845</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jvim16744-cit-0037">
+<string-name name-style="western">
+<surname>Gaig</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iranzo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cajochen</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Characterization of the sleep disorder of anti‐IgLON5 disease</article-title>. <source>Sleep</source>. <year>2019</year>;<volume>42</volume>(<issue>9</issue>):<fpage>133</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/sleep/zsz133</pub-id><pub-id pub-id-type="pmid">31198936</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jvim16744-cit-0038">
+<string-name name-style="western">
+<surname>Honorat</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Komorowski</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Josephs</surname>
+<given-names>KA</given-names>
+</string-name>, et al. <article-title>IgLON5 antibody: neurological accompaniments and outcomes in 20 patients</article-title>. <source>Neurol Neuroimmunol Neuroinflamm</source>. <year>2017</year>;<volume>4</volume>(<issue>5</issue>):<fpage>385</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/NXI.0000000000000385</pub-id><pub-id pub-id-type="pmcid">PMC5515599</pub-id><pub-id pub-id-type="pmid">28761904</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jvim16744-cit-0039">
+<string-name name-style="western">
+<surname>Hewitt</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baskin</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frevert</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stahl</surname>
+<given-names>WL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosa‐Molinar</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Controls for immunohistochemistry: the histochemical society's standards of practice for validation of immunohistochemical assays</article-title>. <source>J Histochem Cytochem</source>. <year>2014</year>;<volume>62</volume>(<issue>10</issue>):<fpage>693</fpage>‐<lpage>697</lpage>.<pub-id pub-id-type="pmid">25023613</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1369/0022155414545224</pub-id><pub-id pub-id-type="pmcid">PMC4212362</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jvim16744-cit-0040">
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oliveira</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saher</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Uncoupling the widespread occurrence of anti‐NMDAR1 autoantibodies from neuropsychiatric disease in a novel autoimmune model</article-title>. <source>Mol Psychiatry</source>. <year>2019</year>;<volume>24</volume>(<issue>10</issue>):<fpage>1489</fpage>‐<lpage>1501</lpage>.<pub-id pub-id-type="pmid">29426955</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41380-017-0011-3</pub-id><pub-id pub-id-type="pmcid">PMC6756099</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jvim16744-cit-0041">
+<string-name name-style="western">
+<surname>Hara</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martinez‐Hernandez</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ariño</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Clinical and pathogenic significance of IgG, IgA, and IgM antibodies against the NMDA receptor</article-title>. <source>Neurology</source>. <year>2018</year>;<volume>90</volume>(<issue>16</issue>):<fpage>1386</fpage>‐<lpage>1394</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/WNL.0000000000005329</pub-id><pub-id pub-id-type="pmcid">PMC5902781</pub-id><pub-id pub-id-type="pmid">29549218</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jvim16744-cit-0042">
+<string-name name-style="western">
+<surname>Komorowski</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoecker</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fraune</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Probst</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Letter to the editor re: “Pitfalls in the detection of N‐methyl‐d‐aspartate‐receptor (NMDA‐R) antibodies” accurate evaluation of anti‐NMDA‐R cell‐based assay avoids reporting of false positive results</article-title>. <source>Clin Biochem</source>. <year>2017</year>;<volume>50</volume>(<issue>7‐8</issue>):<fpage>458</fpage>‐<lpage>459</lpage>.<pub-id pub-id-type="pmid">28043859</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.clinbiochem.2016.12.012</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jvim16744-cit-0043">
+<string-name name-style="western">
+<surname>Packer</surname>
+<given-names>RMA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGreevy</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salvin</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valenzuela</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaplin</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>. <article-title>Cognitive dysfunction in naturally occurring canine idiopathic epilepsy</article-title>. <source>PLoS One</source>. <year>2018</year>;<volume>13</volume>(<issue>2</issue>):<elocation-id>e0192182</elocation-id>.<pub-id pub-id-type="pmid">29420639</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0192182</pub-id><pub-id pub-id-type="pmcid">PMC5805257</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="jvim16744-cit-0044">
+<string-name name-style="western">
+<surname>Kayser</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Titulaer</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gresa‐Arribas</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dalmau</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Frequency and characteristics of isolated psychiatric episodes in anti‐N‐methyl‐d‐aspartate receptor encephalitis</article-title>. <source>JAMA Neurol</source>. <year>2013</year>;<volume>70</volume>(<issue>9</issue>):<fpage>1133</fpage>‐<lpage>1139</lpage>.<pub-id pub-id-type="pmid">23877059</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamaneurol.2013.3216</pub-id><pub-id pub-id-type="pmcid">PMC3809325</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="jvim16744-cit-0045">
+<string-name name-style="western">
+<surname>Dubey</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kothapalli</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKeon</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Predictors of neural‐specific autoantibodies and immunotherapy response in patients with cognitive dysfunction</article-title>. <source>J Neuroimmunol</source>. <year>2018</year>;<volume>323</volume>:<fpage>62</fpage>‐<lpage>72</lpage>.<pub-id pub-id-type="pmid">30196836</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jneuroim.2018.07.009</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="jvim16744-cit-0046">
+<string-name name-style="western">
+<surname>Dubey</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alqallaf</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hays</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Neurological autoantibody prevalence in epilepsy of unknown etiology</article-title>. <source>JAMA Neurol</source>. <year>2017</year>;<volume>74</volume>(<issue>4</issue>):<fpage>397</fpage>‐<lpage>402</lpage>.<pub-id pub-id-type="pmid">28166327</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamaneurol.2016.5429</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="jvim16744-cit-0047">
+<string-name name-style="western">
+<surname>Chefdeville</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treilleux</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mayeur</surname>
+<given-names>ME</given-names>
+</string-name>, et al. <article-title>Immunopathological characterization of ovarian teratomas associated with anti‐N‐methyl‐D‐aspartate receptor encephalitis</article-title>. <source>Acta Neuropathol Commun</source>. <year>2019</year>;<volume>7</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>11</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40478-019-0693-7</pub-id><pub-id pub-id-type="pmcid">PMC6410529</pub-id><pub-id pub-id-type="pmid">30857565</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="jvim16744-cit-0048">
+<string-name name-style="western">
+<surname>Graus</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escudero</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oleaga</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Syndrome and outcome of antibody‐negative limbic encephalitis</article-title>. <source>Eur J Neurol</source>. <year>2018</year>;<volume>25</volume>(<issue>8</issue>):<fpage>1011</fpage>‐<lpage>1016</lpage>.<pub-id pub-id-type="pmid">29667271</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/ene.13661</pub-id><pub-id pub-id-type="pmcid">PMC6037545</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="jvim16744-cit-0049">
+<string-name name-style="western">
+<surname>Leypoldt</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Armangue</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dalmau</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Autoimmune encephalopathies</article-title>. <source>Ann N Y Acad Sci</source>. <year>2015</year>;<volume>1338</volume>:<fpage>94</fpage>‐<lpage>114</lpage>.<pub-id pub-id-type="pmid">25315420</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nyas.12553</pub-id><pub-id pub-id-type="pmcid">PMC4363225</pub-id></mixed-citation></ref><ref id="jvim16744-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="jvim16744-cit-0050">
+<string-name name-style="western">
+<surname>Baumgartner</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rauer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mader</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyer</surname>
+<given-names>PT</given-names>
+</string-name>. <article-title>Cerebral FDG‐PET and MRI findings in autoimmune limbic encephalitis: correlation with autoantibody types</article-title>. <source>J Neurol</source>. <year>2013</year>;<volume>260</volume>(<issue>11</issue>):<fpage>2744</fpage>‐<lpage>2753</lpage>.<pub-id pub-id-type="pmid">23900756</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00415-013-7048-2</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

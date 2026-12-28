@@ -1,0 +1,495 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jvim17102" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11256159</article-id><article-id pub-id-type="pmcid-ver">PMC11256159.1</article-id><article-id pub-id-type="pmcaid">11256159</article-id><article-id pub-id-type="pmcaiid">11256159</article-id><article-id pub-id-type="pmid">38750407</article-id><article-id pub-id-type="doi">10.1111/jvim.17102</article-id><article-id pub-id-type="publisher-id">JVIM17102</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SMALL ANIMAL</subject><subj-group subj-group-type="heading"><subject>Standard Article</subject><subj-group subj-group-type="heading"><subject>Nephrology/Urology</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>Placement of an artificial urethral sphincter in 8 male dogs with urethral diverticulum</article-title><alt-title alt-title-type="left-running-head">Neumann et al.</alt-title></title-group><contrib-group><contrib id="jvim17102-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Neumann</surname><given-names initials="G">Geoffrey</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9155-0910</contrib-id><xref rid="jvim17102-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>geoffrey.neumann@umontreal.ca</email></address></contrib><contrib id="jvim17102-cr-0002" contrib-type="author"><name name-style="western"><surname>Vachon</surname><given-names initials="C">Catherine</given-names></name><xref rid="jvim17102-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim17102-cr-0003" contrib-type="author"><name name-style="western"><surname>Culp</surname><given-names initials="WTN">William T.N.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6132-156X</contrib-id><xref rid="jvim17102-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jvim17102-cr-0004" contrib-type="author"><name name-style="western"><surname>Palm</surname><given-names initials="C">Carrie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1445-5113</contrib-id><xref rid="jvim17102-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jvim17102-cr-0005" contrib-type="author"><name name-style="western"><surname>Byron</surname><given-names initials="JK">Julie K.</given-names></name><xref rid="jvim17102-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim17102-cr-0006" contrib-type="author"><name name-style="western"><surname>Pogue</surname><given-names initials="J">Joanna</given-names></name><xref rid="jvim17102-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim17102-cr-0007" contrib-type="author"><name name-style="western"><surname>Dunn</surname><given-names initials="M">Marilyn</given-names></name><xref rid="jvim17102-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jvim17102-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Sciences, School of Veterinary Medicine</named-content>
+<institution>University of Montreal</institution>
+<city>Saint‐Hyacinthe</city>
+<named-content content-type="country-part">Quebec</named-content>
+<country country="CA">Canada</country>
+</aff><aff id="jvim17102-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Surgical and Radiological Sciences</named-content>
+<institution>UC Davis Veterinary Medicine</institution>
+<city>Davis</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="jvim17102-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Clinical Sciences</named-content>
+<institution>Ohio State University</institution>
+<city>Columbus</city>
+<named-content content-type="country-part">Ohio</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Geoffrey Neumann 1525 Rue des Vétérinaires, Saint‐Hyacinthe, QC J2S 8H5, Canada.<break/>
+Email: <email>geoffrey.neumann@umontreal.ca</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>5</month><year>2024</year></pub-date><pub-date pub-type="collection"><season>Jul-Aug</season><year>2024</year></pub-date><volume>38</volume><issue seq="190">4</issue><issue-id pub-id-type="pmc-issue-id">467005</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v38.4</issue-id><fpage>2171</fpage><lpage>2179</lpage><history><date date-type="received"><day>17</day><month>12</month><year>2023</year></date><date date-type="accepted"><day>26</day><month>4</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>15</day><month>05</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>19</day><month>07</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-07-19 10:25:15.097"><day>19</day><month>07</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Authors. <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Internal Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-38-2171.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-38-2171.pdf"/><abstract><title>Abstract</title><sec id="jvim17102-sec-0001"><title>Background</title><p>Urethral diverticulum (UD) is a poorly defined anomaly consisting of an outpouching of the urethra. Management without surgical resection is not previously reported in dogs.</p></sec><sec id="jvim17102-sec-0002"><title>Hypothesis/Objectives</title><p>Report the outcome of male dogs presented for urinary incontinence with UD treated with an artificial urethral sphincter (AUS).</p></sec><sec id="jvim17102-sec-0003"><title>Animals</title><p>Eight client‐owned dogs with UD treated with an AUS.</p></sec><sec id="jvim17102-sec-0004"><title>Methods</title><p>Multicenter retrospective study. Medical records from male dogs with urinary incontinence were reviewed. Inclusion criteria:  diagnosis of a UD by retrograde cystourethrography, cystoscopy, abdominal ultrasonography or contrast computed tomodensitometry (CT) or a combination of these modalities, AUS placement, and at least 1 follow‐up. Urinary continence score (UCS) was attributed retrospectively.</p></sec><sec id="jvim17102-sec-0005"><title>Results</title><p>Median UCS at presentation was 1/5. A contrast cystourethrogram was diagnostic in 8/8 dogs. All diverticula were saccular, and 7/8 were within the prostatic urethra and 1/8 extended up to the membranous urethra. A congenital origin was suspected in 7 dogs and acquired in 1. Concurrent anomalies included renal dysplasia or chronic pyelonephritis (n = 4), bilateral cryptorchidism (n = 3), and pelvic urinary bladder (n = 3). All dogs were poorly/moderately responsive to phenylpropanolamine. Artificial urethral sphincter placement resulted in improvement in continence in all dogs with a median UCS of 4/5 (5/5 in 2/8 dogs, 4/5 in 5/8 dogs, 3/5 in 1/8 dogs).</p></sec><sec id="jvim17102-sec-0006"><title>Conclusion</title><p>Urethral diverticulum should be considered in male dogs with persistent urinary incontinence not responding to medical management. Artificial urethral sphincter placement is an effective therapeutic option that improved continence scores in all dogs.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim17102-kwd-0001">canine</kwd><kwd id="jvim17102-kwd-0002">incontinence</kwd><kwd id="jvim17102-kwd-0003">occluder</kwd><kwd id="jvim17102-kwd-0004">urinary tract</kwd></kwd-group><counts><fig-count count="8"/><table-count count="1"/><page-count count="9"/><word-count count="5800"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July/August 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.4.5 mode:remove_FC converted:18.07.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim17102-cit-9001">
+<string-name name-style="western">
+<surname>Neumann</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vachon</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Culp</surname>
+<given-names>WTN</given-names>
+</string-name>, et al. <article-title>Placement of an artificial urethral sphincter in 8 male dogs with urethral diverticulum</article-title>. <source>J Vet Intern Med</source>. <year>2024</year>;<volume>38</volume>(<issue>4</issue>):<fpage>2171</fpage>‐<lpage>2179</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.17102</pub-id>
+<pub-id pub-id-type="pmcid">PMC11256159</pub-id><pub-id pub-id-type="pmid">38750407</pub-id></mixed-citation>
+</p></notes></front><body id="jvim17102-body-0001"><def-list list-content="abbreviations" id="jvim17102-dl-0001"><title>Abbreviations</title><def-item><term id="jvim17102-li-0001">AUS</term><def id="jvim17102-li-0002"><p>artificial urethral sphincter</p></def></def-item><def-item><term id="jvim17102-li-0003">CT</term><def id="jvim17102-li-0004"><p>computed tomodensitometry</p></def></def-item><def-item><term id="jvim17102-li-0005">PPA</term><def id="jvim17102-li-0006"><p>phenylpropanolamine</p></def></def-item><def-item><term id="jvim17102-li-0007">UCS</term><def id="jvim17102-li-0008"><p>urine continence score</p></def></def-item><def-item><term id="jvim17102-li-0009">UD</term><def id="jvim17102-li-0010"><p>urethral diverticulum</p></def></def-item></def-list><sec id="jvim17102-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Urethral diverticulum (UD) is poorly defined in veterinary medicine, with only 2 case reports describing this anomaly in male dogs.<xref rid="jvim17102-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim17102-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> In humans, confusion exists regarding the terminology used to describe the numerous variations of UD.<xref rid="jvim17102-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> The term UD is used to describe a set of urethral diseases with variable presentations (cysts, urethral dilatations, pouches).<xref rid="jvim17102-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jvim17102-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Urethral diverticulum might vary in size and location.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>In male dogs, urinary incontinence is uncommon and is reported in 1% of male dogs presented to a primary care veterinary practice. The 2 most common causes of incontinence were urethral sphincter mechanism incompetence and ectopic ureter.<xref rid="jvim17102-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>The artificial urethral sphincter (AUS) is a surgically placed implant used to treat urinary incontinence in dogs and cats with confirmed diagnosis of urinary sphincter mechanism incompetence that have failed to respond to medical or surgical management.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim17102-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="jvim17102-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jvim17102-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> An AUS is composed of a silicone cuff placed around the urethra and attached to a subcutaneous port that can be infused with sterile water or saline. Infusion of the cuff results in partial mechanical obstruction of the urethra. After AUS placement, improved urine continence scores (UCS) in 60% to 100% of dogs is reported, and the AUS can be infused to adjust for changes in continence in the short and long term.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim17102-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="jvim17102-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jvim17102-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p><p>Placement of an AUS is more commonly performed in female dogs with only 1 retrospective study in male dogs.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Artificial urethral sphincter placement is associated with both minor and major complications in male dogs. Minor complications included stranguria (13%), mild inflammation around the port (6%), and hematoma (6%) that resolved within a few days after surgery.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Urethral obstruction (13%), rotation of the port (6%), and fistula (13%) are considered major complications requiring surgical revision.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Unlike in humans, UD is not reported as a complication of AUS placement in dogs.</p><p>The aim of our study was to assess the short‐ and long‐term outcome of AUS placement in male dogs with UD.</p></sec><sec sec-type="materials-and-methods" id="jvim17102-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><p>Medical records of male dogs from the University of Montreal, Centre Hospitalier Universitaire Vétérinaire presenting between February 2009 and August 2023, having undergone AUS placement were reviewed. Recruitment was also performed via email list serves of the following colleges and societies: the American College of Veterinary Internal Medicine, the American College of Veterinary Surgeons, the European College of Veterinary Surgeons, the American Society of Veterinary Nephrology and Urology, and the Veterinary Interventional Radiology and Interventional Endoscopy Society. Inclusion criteria consisted of male dogs presented for urinary incontinence diagnosed with a UD and treated with placement of an AUS. Images, medical reports, or both had to be available for review and be consistent with the diagnosis of a UD. At least 1 postoperative follow‐up (examination or phone communication) was also required. Urethral diverticulum was defined as a congenital or acquired outpouching in continuity with the urethra.</p><p>Retrieved data included signalment, timing of AUS placement, preexisting medical conditions and anomalies/concurrent congenital disorders, previous medical or surgical treatments, size of the AUS placed, minor and major complications, number of inflations, and total volume instilled in the cuff. Minor complication is defined as a complication that was successfully treated medically, whereas a major complication is a complication requiring surgical revision. Variables related to the UD, including type of diverticulum (saccular, defined as an outpouching of the urethra forming a saccular defect lined with urethral epithelium in continuity with the urethra by means of a discrete orifice,<xref rid="jvim17102-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jvim17102-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> or diffuse) location (prostatic, membranous, and penile), and suspected etiology (congenital or acquired) were recorded.</p><p>To assess the severity of urinary incontinence, a UCS was assigned to each dog based on a 5‐point continence score scale (Table <xref rid="jvim17102-tbl-0001" ref-type="table">1</xref>) at presentation and at each recheck visit.<xref rid="jvim17102-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Based on follow‐up results, the highest UCS after the procedure was recorded for each dog. The lowest score (1/5) indicated continuous urine dribbling; the highest score (5/5) indicated full continence.</p><table-wrap position="float" id="jvim17102-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Urinary continence scoring system.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Score</th><th align="left" valign="bottom" rowspan="1" colspan="1">Description</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">The dog is constantly leaking urine when laying down and when exercising.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">The dog is poorly continent and intermittently leaking urine. Urine puddles form when laying down.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">Occasional urine leaking when exercising only (running, walking, playing).</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">The dog is mostly continent, with occasional urine leak (drops only) only when laying down.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">Dog is always continent with no urine leakage.</td></tr></tbody></table></table-wrap><p>AUS were placed surgically as described, and the size of the occluder was determined according to the size of the urethral circumference measured intraoperatively.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim17102-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p></sec><sec sec-type="results" id="jvim17102-sec-0009"><label>3</label><title>RESULTS</title><p>Eight male dogs (5 intact, 3 neutered) from 3 teaching hospitals (University of Montreal, n = 5; University of California, Davis, n = 2; Ohio State University, n = 1) were included in the study. Breeds included West Highland white terrier (n = 1), Bernese mountain dog (n = 1), Great Dane (n = 1), rottweiler (n = 1), terrier mix (n = 1), golden retriever (n = 1), border terrier (n = 1), and standard poodle (n = 1). The median age at diagnosis of the UD was 11 months [range, 4‐58], and the median age at AUS placement was 24 months [range, 8‐72]. The median weight at the time of diagnosis of the UD was 23.6 kg [range, 4.9‐48].</p><p>All dogs were initially evaluated for urinary incontinence. Two dogs also presented with a weak urine stream. In 7/8 dogs (87.5%), urinary incontinence was observed or suspected since birth. One dog became incontinent after neutering at 1 year of age. The median UCS at presentation was 1/5 (1/5 [n = 7], 2/5 [n = 1]).</p><p>A congenital origin was suspected in 7/8 dogs: 1 dog developed urethral sphincter incompetence after neutering, and a cystoscopy performed at 12 months of age revealed a suspected congenital UD. In another recently adopted dog, diagnosis of UD was made at 3 years of age. The urinary incontinence was present at adoption, but the onset was unknown. The dog was diagnosed with a UD and urethrocolic fistula at the same time and a congenital origin was suspected. In 1 dog, UD was noted after the correction of bilateral ectopic ureter associated with ureteroceles. Correction of the ectopic ureters did not improve the urinary incontinence and led to the formation of a pouch at the previous site of the ureteroceles in the prostatic urethra, and this was considered an acquired UD.</p><sec id="jvim17102-sec-0010"><label>3.1</label><title>Concurrent anomalies</title><p>A urine culture was performed in all dogs before referral. Urine culture was positive in 5/8 dogs (<italic toggle="yes">Escherichia coli</italic>, n = 4; <italic toggle="yes">Enterococcus spp</italic>., n = 1; <italic toggle="yes">Enterococcus faecalis</italic>, n = 1; <italic toggle="yes">Staphylococcus pseudintermedius</italic>, n = 1) and treated based on culture and sensitivity testing. The treatment of the urinary tract infection did not improve UCS in any dog. After AUS placement, 3 urine cultures were repeated (2 in 1 dog and 1 in another dog) and were negative.</p><p>Seven dogs were diagnosed with the following concurrent urogenital anomalies: ultrasonographic findings consistent with renal dysplasia or chronic pyelonephritis (n = 4), bilateral cryptorchid (n = 3), pelvic bladder (n = 3), persistent urachus (n = 1), ectopic location (ventrolateral surface at mid bladder level) of the ureterovesicular junctions (n = 1), and urethrocolic fistula (n = 1). The dog that became incontinent after neutering did not have concurrent urogenital anomalies; however, a copper hepatopathy was diagnosed.</p></sec><sec id="jvim17102-sec-0011"><label>3.2</label><title>Medical treatments</title><p>Phenylpropanolamine (PPA) was administered to all dogs before to AUS placement. Doses ranged from 1 to 2 mg/kg PO q8h to q12h for a median duration of treatment of 6 months. No improvement was observed in 3 dogs, and mild to moderate improvement was noted in 5/8 dogs. Two dogs received testosterone cypionate (1.3 mg/kg IM every 4 weeks) and testosterone undecanoate (dosage and route of administration unknown), respectively, in conjunction with PPA without further improvement. Two dogs underwent injection of a urethral bulking agent (Macroplastique Uroplasty, Inc., Minnetonka, Minnesota, USA and VetFoam, BioChange Ltd, Kibuts Nahsholim, Israel), 1 in the proximal urethra and 1 proximal to the os penis with mild and temporary improvement.</p></sec><sec id="jvim17102-sec-0012"><label>3.3</label><title>Diagnostic imaging</title><p>All dogs underwent abdominal ultrasonography and a contrast cystourethrogram. Abdominal ultrasonography did not show evidence of UD in 7/8 dogs. One dog had a tortuous and dilated proximal urethra on ultrasound and underwent contrast computed tomodensitometry (CT) to confirm the presence of a UD. The prostate was not visible on ultrasound in 1/8 dogs, difficult to visualize in 2 dogs, appeared normal in 2 dogs, and not mentioned in the ultrasound report and no images of the prostate were available for review in 3/8 dogs.</p><p>Cystoscopy and retrograde positive contrast cystourethrography under fluoroscopic or radioscopic guidance was performed in 7/8 dogs and confirmed the UD (Figures <xref rid="jvim17102-fig-0001" ref-type="fig">1</xref>, <xref rid="jvim17102-fig-0002" ref-type="fig">2</xref>, <xref rid="jvim17102-fig-0003" ref-type="fig">3</xref>, <xref rid="jvim17102-fig-0004" ref-type="fig">4</xref>, <xref rid="jvim17102-fig-0005" ref-type="fig">5</xref>). Contrast CT was diagnostic for the UD in 1/8 dog (Figure <xref rid="jvim17102-fig-0006" ref-type="fig">6</xref>).</p><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Contrast cystourethrogram performed under fluoroscopic guidance. The dog is placed in dorsal recumbency. A saccular urethral diverticulum is visible in the prostatic urethra (*). Urinary bladder (X), normal urethra (+).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JVIM-38-2171-g005.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Contrast cystourethrogram performed under fluoroscopic guidance. The dog is placed in lateral recumbency. A saccular urethral diverticulum is visible in the prostatic urethra (*). Urinary bladder (X) enlarged urethra (+).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JVIM-38-2171-g001.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>(A) Contrast cystourethrogram performed under fluoroscopic guidance. The dog is placed in lateral recumbency. A bilobed saccular urethral diverticulum is visible in the prostatic urethra (*1: 1st UD, *2: 2nd UD). (&lt;) Location of urethroscope in (B). (&lt;) Location of urethroscope in (C) (&lt;&lt;). Urinary bladder (X), normal urethra (+). (B) Retrograde cystoscopic view of the urethral diverticulum in the same dog as (A). (B) and (C) Retrograde cystoscopic view of the urethral diverticulum in the same dog as (A). Visualization of a large pouch‐like structure within the prostatic urethra (1: 1st UD; 2: 2nd UD), bladder lumen (X).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JVIM-38-2171-g002.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Contrast cystourethrogram performed under fluoroscopic and cystoscopic guidance. The dog is placed in dorsal recumbency. A saccular urethral diverticulum is visible in the prostatic urethra (*). Urinary bladder (X), normal urethra (+).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JVIM-38-2171-g006.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Contrast cystourethrogram performed under fluoroscopic guidance. The dog is placed in lateral recumbency. A saccular urethral diverticulum extending from the prostatic urethra to the membranous urethra is visible (*). Our study was performed before AUS removal because of persistent dysuria. A urethral stricture was diagnosed at the site of the AUS (°). Urinary bladder (X), normal urethra (+).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="JVIM-38-2171-g007.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>A computed tomodensitometry excretory urography revealing severe urethral dilatation extending from the prostatic urethra to the membranous urethra (*). Urinary bladder (X).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="JVIM-38-2171-g008.jpg"/></fig><p>As all diverticula presented a localized pouch‐like structure, they were all classified as saccular with 1 being bilobed. Diverticula were located in the prostatic urethra in 7/8 dogs and in the prostatic and membranous urethra in 1/8 dog.</p></sec><sec id="jvim17102-sec-0013"><label>3.4</label><title>Surgery</title><p>Artificial urethral sphincter were surgically placed by a board‐certified surgeon in all dogs. Dissection of the urethra caudal to the prostate was performed by placing traction sutures at the bladder apex and pulling the bladder cranially to access the distal 3rd of the prostatic urethra (Figures <xref rid="jvim17102-fig-0007" ref-type="fig">7</xref> and <xref rid="jvim17102-fig-0008" ref-type="fig">8A</xref>). During the surgery, the prostate was normal in appearance in 3 dogs, hypoplastic in 3 dogs, not visualized in 1 dog, and no mention of the prostate was found in the surgical report in 1 dog. In 1 dog with a hypoplastic prostate, multiple white nodules were also observed on the surface of the prostate. In 6/8 dogs, the AUS was placed distal to the UD in the distal 3rd of the prostatic urethra (Figure <xref rid="jvim17102-fig-0008" ref-type="fig">8B</xref>). In 1 dog with a bilobed diverticulum, the AUS was placed between the 2 lobes. In the dog with the UD located up to the membranous urethra, the AUS was placed between the bladder trigone and the prostate, thus cranial to the UD (Figure <xref rid="jvim17102-fig-0005" ref-type="fig">5</xref>). The following cuff sizes were placed: 10 × 14 mm (n = 3), 12 × 14 mm (n = 1), 14 × 14 mm (n = 2) and 16 × 14 mm (n = 2). No complications occurred during placement. Dogs were discharged a median of 2 days (range, 1‐6; mean, 2.25) postoperatively with empty cuffs.</p><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Intraoperative image of the bladder (X) and a dilated prostatic urethra (*) consistent with a proximal saccular urethral diverticulum.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="JVIM-38-2171-g003.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jvim17102-fig-0008" orientation="portrait"><label>FIGURE 8</label><caption><p>(A) and (B) Intraoperative image of the bladder (X). The prostatic urethra is dilated consistent with a saccular urethral diverticulum (*). An AUS (=) is placed around the prostatic urethra distal to the urethral diverticulum.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="JVIM-38-2171-g004.jpg"/></fig></sec><sec id="jvim17102-sec-0014"><label>3.5</label><title>Minor and major complications</title><p>Neither intraoperative nor perioperative complications were reported. Two minor complications were reported 1 year after AUS placement in 2/8 dogs, which presented for straining to urinate and urinary incontinence secondary to an overdistended bladder. Deflation of the cuff was sufficient to allow both dogs to urinate with a good stream. One major complication was observed 4.5 years after AUS placement in 1/8 dog. The dog was presented for stranguria and straining to urinate of 6 months duration. The cuff was partially deflated 2 months after the 1st onset of clinical signs. A contrast study after complete deflation of the cuff revealed obstruction at the level of the AUS with marked dilatation of the proximal urethra. A caudal celiotomy revealed that a fibrous capsule had formed around the AUS resulting in partial obstruction of the urethra. Suppurative exudate was observed within the capsule, and <italic toggle="yes">S pseudintermedius</italic> was cultured. The AUS and the fibrous capsule were removed, and the dog was able to urinate.</p></sec><sec id="jvim17102-sec-0015"><label>3.6</label><title>Follow‐up and outcome</title><p>Six of 8 dogs were alive at the time of writing. Persistent incontinence after AUS placement requiring inflation of the cuff occurred in 7/8 dogs. The last dog was almost fully continent after AUS placement, and the owner declined inflation. A 1st cuff inflation was performed a median of 40 days (range, 22‐107; mean, 53.4) after AUS placement. The median number of follow‐ups was 4 (range, 1‐8; mean, 4.13). The median total volume of saline injected in the cuff was 1.2 mL [range, 0.5‐2.4; mean, 1.31].</p><p>Overall, AUS placement and cuff inflation resulted in improvement in UCS in all dogs. The median continence score was 4/5. Incontinence was partially improved (UCS 3/5, n = 1; UCS 4/5, n = 5) in 6/8 dogs and resolved (UCS 5/5) in 2 dogs. One of the dogs with a UCS of 5/5 was regularly evaluated for inflations of the cuff and required adjustment of the volume within the cuff periodically to maintain a UCS of 5/5. Scores were attributed based on communications with the owner after cuff inflations.</p><p>Six of 8 dogs continued to have regular follow‐ups. The last follow‐up occurred a median of 518 days (range, 82‐781 days) after AUS placement with a median UCS of 4/5. The dog who had his AUS removed had a median UCS of 4/5 at 2359 days after AUS placement. After removal of the AUS, the UCS decreased to 3/5. One dog was lost to follow‐up 63 days after AUS placement and after 2 inflations of the cuff. On last follow‐up, the dog had a UCS of 3/5. A phone recheck 628 days after AUS placement (at time of writing) reported a UCS of 3/5.</p><p>Two dogs were euthanized for reasons not related to urinary incontinence. Initially almost fully continent after AUS placement (UCS 4/5 for 2 years), the 1st dog was euthanized 1484 days after surgery because of uncontrolled seizures and poorly controlled diabetes mellitus. Urinary continence score decreased to 1/5 after diagnosis of the diabetes mellitus. The 2nd dog had a UCS of 4/5; however, the score decreased to 1/5 after the administration of prednisone for treatment of suspected inflammatory bowel disease. Cuff inflation resulted in a UCS of 4/5. The dog was euthanized 900 days after AUS placement for severe recurrent epistaxis at the age of 9 years.</p></sec></sec><sec sec-type="discussion" id="jvim17102-sec-0016"><label>4</label><title>DISCUSSION</title><p>In veterinary medicine, literature is scarce regarding UD in male dogs with only 2 cases previously reported.<xref rid="jvim17102-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim17102-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> In both cases, a surgical diverticulectomy was performed and resulted in improved but persistent urinary continence in the long term. This multi‐institutional study describes a dog with UD treated with an AUS. Improvement in UCS continence scores was observed in all dogs.</p><p>The recent consensus on diagnosis and management of urinary incontinence in dogs consider vesicourethral diverticula as a disorder of storage and voiding.<xref rid="jvim17102-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Two of 8 dogs presented a weak urine stream consistent with a voiding disorder, but 6/8 dogs had a completely normal micturition pattern. A postvoiding residual volume measurement was not performed at the time of diagnosis nor during the follow‐up visits. This diagnostic tool described in the consensus would be indicated to classify the etiology of the urinary incontinence in dogs with UD.</p><p>Our study provides a better understanding of the anatomic and clinical presentation of UD in male dogs. Although all the UD were of the saccular type, a wide variety in respect to size and appearance was found. In our study, all UDs were located within the prostatic urethra, and 1 UD extended up to the membranous urethra. Two locations have been defined in humans: anterior (penile and bulbar urethra) and posterior (membranous and prostatic urethra). Anterior UD are more prevalent than posterior UD in humans<xref rid="jvim17102-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>; a recent study reported a prevalence of 83% and 17% for anterior and posterior UD, respectively, regardless of etiology.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>A congenital origin was more common (7/8 dogs) than an acquired UD (1/8). In humans, UD have various underlying causes: congenital, traumatic, iatrogenic, or neoplastic.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> In humans, a congenital etiology is reported in 8% to 33% of the cases and could result from incomplete development of the ventral aspect of the urethra.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="jvim17102-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> As opposed to the findings in our study, acquired UD in humans is more prevalent than congenital UD and mainly occurs as a complication of previous urologic interventions.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Other iatrogenic causes are prolonged catheterization, stricture formation secondary to radiation therapy, or inflammation caused by urethroscopy or other medical instrumentation.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17102-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Placement of an AUS is associated with secondary urethral diverticulum in humans.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17102-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="jvim17102-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>The reason of initial presentation for all dogs was severe and persistent urinary incontinence. A weak urine stream was reported in 2 dogs. Urinary incontinence (37%), recurrent urinary tract infections (23%), and obstruction of the lower urinary tract (19%) are the 3 clinical signs most reported in the largest study of UD in humans. These clinical signs are believed to occur secondary to urine stasis and obstruction.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Five of 8 dogs had a positive urine culture before the diagnosis of UD, although no dog demonstrated lower urinary tract signs other than incontinence.</p><p>In human medicine, 3 therapeutic approaches are described for treatment of UD: surgical diverticulectomy and urethral reconstruction, urinary diversion, and nonsurgical techniques.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> However, in humans, UD is commonly associated with other forms of urethral anomalies such as stricture and fistula, which also require surgical correction.<xref rid="jvim17102-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Diverticulectomy and surgical reconstruction of the urethra is the most common surgical procedure used in humans, being performed in 42% to 55% of the patients.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17102-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Urine diversion (8%‐13.5% of cases) consists of ileal conduit or suprapubic tube placement and is commonly used in patients with a neurogenic bladder.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Nonsurgical techniques (21%‐32% of cases) are usually performed in asymptomatic patients, in patients without urethral obstruction and recurrent urinary tract infection, or in poor surgical candidates.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>The complications (16.6%‐26%) associated with a diverticulectomy and urethral reconstruction are urethrocutaneous fistula, recurrence of the UD, epidymo‐orchitis, and febrile urinary tract infection.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17102-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Up to 18% of patients that underwent diverticulectomy without postoperative complications continued to present persistent urinary clinical signs.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Persistent urinary incontinence is described in several studies and is generally managed with a penile clamp.<xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17102-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>In the present study, improvement of the incontinence was observed in all cases. This was also the case for the 2 previous case reports of UD in dogs who underwent surgical management.<xref rid="jvim17102-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim17102-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> To compare the results of the 2 case reports and our study, we assigned to the 2 dogs described in the case reports a UCS of 1/5 at presentation. Two years after surgery, the urinary incontinence of 1 dog improved and was consistent with a UCS of 4/5. In the 2nd, a UCS of 5/5 was achieved 3 weeks after surgery; however, 5 weeks after surgery, the dog started dribbling urine and a UCS of 3/5 to 4/5 was assigned.<xref rid="jvim17102-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim17102-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> In our study, an improvement of the urinary incontinence was observed in all dogs, and the median continence score increased from 1/5 at presentation to 4/5 after AUS placement. Comorbidities such as diabetes mellitus or prednisone treatment affected urinary continence. A major advantage of the AUS is the ability to adjust the cuff as needed to maintain continence. Artificial urethral sphincter placement also has the advantage of being less invasive compared with diverticulectomy and urethral reconstruction. For AUS placement, the surgical approach and the dissection are centered around the proximal 3rd of the urethra and can be performed through a caudal celiotomy. Traction on the bladder helps expose the urethra and fracture of the pubis to reach the pelvic urethra is not required. Dogs in our study were discharged a median of 2 days (range 1‐6; mean: 2.25) after surgery. In the 2 dogs that underwent diverticulectomy, a standard ventral midline incision was made; significant dissection of the UD and a reconstruction of the urethra was required. Dogs were hospitalized with a urinary catheter and discharged 5 and 6 days after surgery.<xref rid="jvim17102-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim17102-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+</p><p>After surgery complications in the 2 dogs were persistence of multiresistant asymptomatic bacteriuria 2/2 and persistent urethral dilatation 1‐month after surgery in 1 dog.<xref rid="jvim17102-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim17102-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> In our study, 3/8 dogs were presented for straining to urinate 1 and 4.5 years after AUS placement, and 1 dog was presented for recurrent urinary incontinence 1 year after AUS placement. In 2 dogs, deflation of the cuff resulted in a normal urine stream, whereas in the other, removal of the AUS was required because of partial urethral obstruction caused by extraluminal compression by a fibrous capsule that encircled the urethra and AUS. This complication is previously reported in dogs after AUS placement.<xref rid="jvim17102-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>Our study did not evaluate the consequences of the AUS on the UD. In humans, it has been reported that UD is a potential complication after AUS placement.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17102-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="jvim17102-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Thus, the resistance to urine outflow could increase the pressure within the urethra and lead to the formation of a UD. The placement of an AUS in a dog with preexisting UD could exacerbate the urethral diverticulum over time, with outcomes that are currently unknown. Subsequent evaluations using contrast urethrography might have provided insights into the progression of this condition.</p><p>A recent study assessing the outcome of AUS placement in male dogs with urethral sphincter mechanism incompetence without a UD reported that 16/19 (84%) dogs had an improvement in their continence score and 13/19 dogs (68%) became fully continent within 12 months. Long‐term (&gt;12 months, median 1785 days after AUS placement) urinary incontinence improved in 9/15 (60%) dogs; however, only 8/15 (53%) dogs remained fully continent.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Among these 15 dogs, 1 was euthanized, and in 2 dogs, the AUS was removed because of complications. Our study used the same UCS system as the current study and median UCS preoperatively (n = 19 dogs), in the short‐term (n = 18 dogs) and long‐term periods (n = 12 dogs) were 1/5, 5/5, and 5/5, respectively.<xref rid="jvim17102-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> In the present study, 100% of the dogs with UD treated with an AUS had an improvement in their UCS with a median UCS score of 4/5. However, only 2 dogs became fully continent in the long term, and 1 of them necessitated regular inflation of the cuff to maintain a UCS of 5/5. All dogs had at least 1 inflation of their cuff except 1 dog that had a marked improvement (estimated at 95% according to the owner) of his urinary incontinence (UCS 1/5 at presentation and 4/5 after AUS placement), and the cuff was therefore not inflated. Male dogs with UD in our study achieved poorer UCS after AUS placement compared with male dogs with urethral sphincter mechanism incompetence without UD that underwent AUS placement. This is not surprising given the severity of the UD in the dogs in our study.</p><p>Concurrent urogenital anomalies were observed in 7/8 dogs presented with UD: ultrasound changes consistent with chronic pyelonephritis or renal dysplasia, cryptorchidism, and pelvic bladder were the 3 most common anomalies. The dog in the diverticulectomy case report was also cryptorchid.<xref rid="jvim17102-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> The relationship between UD and cryptorchidism merits further investigation. A urine culture was performed in all dogs and was positive in 5/8 before diagnosis of the UD. Urine cultures performed after AUS placement were negative. Urinary incontinence and pooling of urine within the UD could predispose dogs to bacteriuria. Artificial urethral sphincter placement might have limited urine pooling and decreased the likelihood of a positive urine culture. The prostate was hypoplastic (n = 3/8) or not visualized in 1/8 dogs during the surgical procedure. Interestingly, in a previous report, the prostate was also not visible.<xref rid="jvim17102-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Thus, a prostatic aplasia or an absence of the prostate could also be associated with congenital UD. A thorough urogenital examination, including urine culture and urogenital ultrasound, is recommended by the authors in dogs diagnosed with a UD.</p><p>In humans, UD are diagnosed by retrograde urethrography, voiding cystourethrogram, magnetic resonance imaging, cystoscopy, intraoperative evaluation, urodynamic studies, and physical examination. Multiple imaging studies are usually performed to diagnose and characterize the UD: cystoscopy and contrast imaging being the most commonly used.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> In our study, cystoscopy and cystourethrography were combined and diagnostic in 7/8 dogs. In 1 dog, abdominal ultrasonography was 1st performed and revealed a tortuous and dilated proximal urethra. The final diagnosis of UD was confirmed by a contrast CT. In all cases, a contrast study allowed visualization and localization of the UD. Cystoscopy to rule out ureteral ectopia before AUS placement is recommended by the authors. Unlike in humans, in whom swelling on the ventral aspect of the penile urethra or a penoscrotal mass can be palpated, physical examination and rectal palpation were not helpful in identifying UD in the dogs in our study.<xref rid="jvim17102-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17102-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17102-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</p><p>Our study has several limitations. The main limitation is the retrospective nature and lack of standardization particularly regarding diagnostic work‐up and timing of rechecks. Initial medical management, before AUS placement, was not consistent, and a standardized continence scale was not used to assess incontinence before and after surgery and long term. Urinary continence score was attributed retrospectively based on information in the medical files and after client communications. The main difficulty was attributing retrospective UCS differentiating a score of 3/5 and a score of 4/5 because of a lack of information in the medical file. Although an improvement in all dogs was reported after AUS placement, the median continence score could have been over or underestimated. A standardized set of questions for the owners at the time of presentation and upon rechecks could have more accurately assessed UCS in each dog.</p><p>Despite a broad recruitment across various groups of veterinary specialists most likely to encounter these dogs, only 8 dogs with UD treated with an AUS were recruited. The authors believe that, given the severity of UD in some dogs and absence of publications reporting response to AUS placement, this therapeutic option is not offered to owners.</p><p>In conclusion, UD is an anomaly that should be considered in male dogs presented with urinary incontinence. Placement of an AUS was an effective treatment for urinary incontinence secondary to UD in male dogs. Although the number of cases in our study is limited, placement of an AUS resulted in long‐term improvement in continence. Based on the outcome of this small study, an AUS should be considered for treatment of urinary incontinence in dogs diagnosed with UD.</p></sec><sec sec-type="COI-statement" id="jvim17102-sec-0018"><title>CONFLICT OF INTEREST DECLARATION</title><p>Authors declare no conflict of interest.</p></sec><sec id="jvim17102-sec-0019"><title>OFF‐LABEL ANTIMICROBIAL DECLARATION</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim17102-sec-0020"><title>INSTITUTIONAL ANIMAL CARE AND USE COMMITTEE (IACUC) OR OTHER APPROVAL DECLARATION</title><p>Authors declare no IACUC or other approval was needed.</p></sec><sec id="jvim17102-sec-0021"><title>HUMAN ETHICS APPROVAL DECLARATION</title><p>Authors declare human ethics approval was not needed for this study.</p></sec></body><back><ack id="jvim17102-sec-0017"><title>ACKNOWLEDGMENT</title><p>No funding was received for this study.</p></ack><ref-list id="jvim17102-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="jvim17102-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim17102-cit-0001">
+<string-name name-style="western">
+<surname>Atilla</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Suspected congenital urethral diverticulum in a dog</article-title>. <source>Can Vet J</source>. <year>2018</year>;<volume>59</volume>(<issue>3</issue>):<fpage>243</fpage>‐<lpage>248</lpage>.<pub-id pub-id-type="pmid">29599553</pub-id>
+<pub-id pub-id-type="pmcid">PMC5819053</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim17102-cit-0002">
+<string-name name-style="western">
+<surname>Bureau</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurtz</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fabrès</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manassero</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Étude d'un cas de diverticule en région de l'urètre prostatique chez un chien de 3 mois</article-title>. <source>Rev Vet Clin</source>. <year>2019</year>;<volume>54</volume>(<issue>3–4</issue>):<fpage>117</fpage>‐<lpage>123</lpage>.</mixed-citation></ref><ref id="jvim17102-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim17102-cit-0003">
+<string-name name-style="western">
+<surname>Jain</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prasad</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jain</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Are anterior urethral valve and anterior urethral diverticulum two separate entities: a radiological and endoscopic review</article-title>. <source>J Pediatr Urol</source>. <year>2021</year>;<volume>17</volume>(<issue>1</issue>):<fpage>101.e1</fpage>‐<lpage>101.e9</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpurol.2020.11.002</pub-id><pub-id pub-id-type="pmid">33229229</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim17102-cit-0004">
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freedman</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ehrlich</surname>
+<given-names>RM</given-names>
+</string-name>. <article-title>Megalourethra and urethral diverticula</article-title>. <source>Urol Clin North Am</source>. <year>2002</year>;<volume>29</volume>(<issue>2</issue>):<fpage>341</fpage>‐<lpage>348</lpage>.<pub-id pub-id-type="pmid">12371225</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0094-0143(02)00043-5</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim17102-cit-0005">
+<string-name name-style="western">
+<surname>Olson</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vaidya</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Characterization of urethral diverticula in males</article-title>. <source>Can J Urol</source>. <year>2022</year>;<volume>29</volume>(<issue>2</issue>):<fpage>11046</fpage>‐<lpage>11051</lpage>.<pub-id pub-id-type="pmid">35429421</pub-id>
+</mixed-citation></ref><ref id="jvim17102-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim17102-cit-0006">
+<string-name name-style="western">
+<surname>Holt</surname>
+<given-names>PE</given-names>
+</string-name>. <article-title>Urinary incontinence in dogs and cats</article-title>. <source>Vet Rec</source>. <year>1990</year>;<volume>127</volume>(<issue>14</issue>):<fpage>347</fpage>‐<lpage>350</lpage>.<pub-id pub-id-type="pmid">2082989</pub-id>
+</mixed-citation></ref><ref id="jvim17102-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim17102-cit-0007">
+<string-name name-style="western">
+<surname>Bohlen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nickel</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Artificial urethral sphincter in male dogs with urethral sphincter mechanism incompetence: 19 cases (2010–2017)</article-title>. <source>J Small Anim Pract</source>. <year>2022</year>;<volume>63</volume>(<issue>5</issue>):<fpage>397</fpage>‐<lpage>402</lpage>.<pub-id pub-id-type="pmid">35015298</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13473</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim17102-cit-0008">
+<string-name name-style="western">
+<surname>Reeves</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McLoughlin</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ham</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Outcome after placement of an artificial urethral sphincter in 27 dogs</article-title>. <source>Vet Surg</source>. <year>2013</year>;<volume>42</volume>(<issue>1</issue>):<fpage>12</fpage>‐<lpage>18</lpage>.<pub-id pub-id-type="pmid">23163231</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950X.2012.01043.x</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim17102-cit-0009">
+<string-name name-style="western">
+<surname>Kopecny</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palm</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Culp</surname>
+<given-names>WTN</given-names>
+</string-name>. <article-title>Diagnosis, management, and outcome of urethral obstruction secondary to the capsule associated with the artificial urethral sphincter device</article-title>. <source>J Vet Intern Med</source>. <year>2022</year>;<volume>36</volume>(<issue>3</issue>):<fpage>1016</fpage>‐<lpage>1023</lpage>.<pub-id pub-id-type="pmid">35393653</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16399</pub-id><pub-id pub-id-type="pmcid">PMC9151471</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim17102-cit-0010">
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berent</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weisse</surname>
+<given-names>CW</given-names>
+</string-name>. <article-title>Use of a percutaneously controlled hydraulic occluder for treatment of refractory urinary incontinence in three female cats</article-title>. <source>J Am Vet Med Assoc</source>. <year>2016</year>;<volume>248</volume>(<issue>5</issue>):<fpage>544</fpage>‐<lpage>551</lpage>.<pub-id pub-id-type="pmid">26885598</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.248.5.544</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim17102-cit-0011">
+<string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milner</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tikekar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>HL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coomer</surname>
+<given-names>AR</given-names>
+</string-name>. <article-title>Long term use of hydraulic artificial urethral sphincters in nine dogs from New Zealand with urethral sphincter mechanism incompetence</article-title>. <source>N Z Vet J</source>. <year>2018</year>;<volume>66</volume>(<issue>4</issue>):<fpage>205</fpage>‐<lpage>209</lpage>.<pub-id pub-id-type="pmid">29669479</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/00480169.2018.1464975</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim17102-cit-0012">
+<string-name name-style="western">
+<surname>Currao</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berent</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weisse</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Use of a percutaneously controlled urethral hydraulic occluder for treatment of refractory urinary incontinence in 18 female dogs: hydraulic occluders for urinary incontinence</article-title>. <source>Vet Surg</source>. <year>2013</year>;<volume>42</volume>(<issue>4</issue>):<fpage>440</fpage>‐<lpage>447</lpage>.<pub-id pub-id-type="pmid">23298302</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950X.2012.01040.x</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim17102-cit-0013">
+<string-name name-style="western">
+<surname>Byron</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>March</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DiBartola</surname>
+<given-names>SP</given-names>
+</string-name>. <article-title>Effect of phenylpropanolamine and pseudoephedrine on the urethral pressure profile and continence scores of incontinent female dogs</article-title>. <source>J Vet Intern Med</source>. <year>2007</year>;<volume>21</volume>(<issue>1</issue>):<fpage>47</fpage>‐<lpage>53</lpage>.<pub-id pub-id-type="pmid">17338149</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2007)21[47:eopapo]2.0.co;2</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim17102-cit-0014">
+<string-name name-style="western">
+<surname>Kendall</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Byron</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Westropp</surname>
+<given-names>JL</given-names>
+</string-name>, et al. <article-title>ACVIM consensus statement on diagnosis and management of urinary incontinence in dogs</article-title>. <source>J Vet Intern Med</source>. <year>2024</year>;<volume>38</volume>:<fpage>878</fpage>‐<lpage>903</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.16975</pub-id>
+<pub-id pub-id-type="pmid">38217372</pub-id>
+<pub-id pub-id-type="pmcid">PMC10937496</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim17102-cit-0015">
+<string-name name-style="western">
+<surname>Shuzhu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Min</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weijing</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yidong</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Congenital urethral diverticulum with infertility in an adult man and review of the literature</article-title>. <source>Springerplus</source>. <year>2016</year>;<volume>5</volume>(<issue>1</issue>):<fpage>1867</fpage>.<pub-id pub-id-type="pmid">27822441</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40064-016-3545-y</pub-id><pub-id pub-id-type="pmcid">PMC5078121</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim17102-cit-0016">
+<string-name name-style="western">
+<surname>Cinman</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McAninch</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glass</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaid</surname>
+<given-names>UB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breyer</surname>
+<given-names>BN</given-names>
+</string-name>. <article-title>Acquired male urethral diverticula: presentation, diagnosis and management</article-title>. <source>J Urol</source>. <year>2012</year>;<volume>188</volume>(<issue>4</issue>):<fpage>1204</fpage>‐<lpage>1208</lpage>.<pub-id pub-id-type="pmid">22902030</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.juro.2012.06.036</pub-id><pub-id pub-id-type="pmcid">PMC3565614</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jvim17102-cit-0017">
+<string-name name-style="western">
+<surname>Thakur</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sabale</surname>
+<given-names>VP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mane</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mullay</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Male urethral diverticulum uncommon entity: our experience</article-title>. <source>Urol Ann</source>. <year>2016</year>;<volume>8</volume>(<issue>4</issue>):<fpage>478</fpage>‐<lpage>482</lpage>.<pub-id pub-id-type="pmid">28057997</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/0974-7796.192094</pub-id><pub-id pub-id-type="pmcid">PMC5100158</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim17102-cit-0018">
+<string-name name-style="western">
+<surname>Ortlip</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gonzalez</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>RD</given-names>
+</string-name>. <article-title>Diverticula of the male urethra</article-title>. <source>J Urol</source>. <year>1980</year>;<volume>124</volume>(<issue>3</issue>):<fpage>350</fpage>‐<lpage>355</lpage>.<pub-id pub-id-type="pmid">7431500</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0022-5347(17)55443-9</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim17102-cit-0019">
+<string-name name-style="western">
+<surname>Laborde</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winters</surname>
+<given-names>JC</given-names>
+</string-name>. <article-title>Male urethral diverticulum after placement of an artificial urinary sphincter</article-title>. <source>Ochsner J</source>. <year>2012</year>;<volume>12</volume>(<issue>1</issue>):<fpage>82</fpage>‐<lpage>84</lpage>.<pub-id pub-id-type="pmid">22438787</pub-id>
+<pub-id pub-id-type="pmcid">PMC3307512</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim17102-cit-0020">
+<string-name name-style="western">
+<surname>Laungani</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Angermeier</surname>
+<given-names>KW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montague</surname>
+<given-names>DK</given-names>
+</string-name>. <article-title>Giant urethral diverticulum in an adult male: a complication of the artificial urinary sphincter</article-title>. <source>J Urol</source>. <year>2003</year>;<volume>170</volume>(<issue>4 Pt 1</issue>):<fpage>1307</fpage>‐<lpage>1308</lpage>.<pub-id pub-id-type="pmid">14501752</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.ju.0000084671.49298.9e</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim17102-cit-0021">
+<string-name name-style="western">
+<surname>Alphs</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meeks</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casey</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gonzalez</surname>
+<given-names>CM</given-names>
+</string-name>. <article-title>Surgical reconstruction of the male urethral diverticulum</article-title>. <source>Urology</source>. <year>2010</year>;<volume>76</volume>(<issue>2</issue>):<fpage>471</fpage>‐<lpage>475</lpage>.<pub-id pub-id-type="pmid">20303576</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.urology.2009.11.080</pub-id></mixed-citation></ref><ref id="jvim17102-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim17102-cit-0022">
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>SK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ansari</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Congenital anterior urethral diverticulum</article-title>. <source>Turk J Urol</source>. <year>2014</year>;<volume>40</volume>(<issue>3</issue>):<fpage>182</fpage>‐<lpage>184</lpage>.<pub-id pub-id-type="pmid">26328174</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5152/tud.2014.95777</pub-id><pub-id pub-id-type="pmcid">PMC4548386</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

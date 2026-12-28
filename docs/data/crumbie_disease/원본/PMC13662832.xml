@@ -1,0 +1,898 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jcmm71409" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Cell Mol Med</journal-id><journal-id journal-id-type="iso-abbrev">J Cell Mol Med</journal-id><journal-id journal-id-type="pmc-domain-id">2233</journal-id><journal-id journal-id-type="pmc-domain">jcmmopen</journal-id><journal-id journal-id-type="nlm-id">101083777</journal-id><journal-id journal-id-type="publisher-id">JCMM</journal-id><journal-title-group><journal-title>Journal of Cellular and Molecular Medicine</journal-title></journal-title-group><issn pub-type="ppub">1582-1838</issn><issn pub-type="epub">1582-4934</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13662832</article-id><article-id pub-id-type="pmcid-ver">PMC13662832.1</article-id><article-id pub-id-type="pmcaid">13662832</article-id><article-id pub-id-type="pmcaiid">13662832</article-id><article-id pub-id-type="pmid">42872539</article-id><article-id pub-id-type="doi">10.1111/jcmm.71409</article-id><article-id pub-id-type="publisher-id">JCMM71409</article-id><article-id pub-id-type="other">8064309</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Canine Distemper Virus‐Induced Transcriptional Modulation of Canine Histiocytic Sarcoma Cells in an In Vitro Model of Tumour Zones</article-title></title-group><contrib-group><contrib id="jcmm71409-cr-0001" contrib-type="author"><name name-style="western"><surname>Asawapattanakul</surname><given-names initials="T">Thanaporn</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7179-0340</contrib-id><xref rid="jcmm71409-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm71409-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jcmm71409-cr-0002" contrib-type="author"><name name-style="western"><surname>Schughart</surname><given-names initials="K">Klaus</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6824-7523</contrib-id><xref rid="jcmm71409-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="jcmm71409-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jcmm71409-cr-0003" contrib-type="author"><name name-style="western"><surname>Geffers</surname><given-names initials="R">Robert</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4409-016X</contrib-id><xref rid="jcmm71409-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="jcmm71409-cr-0004" contrib-type="author"><name name-style="western"><surname>von Köckritz‐Blickwede</surname><given-names initials="M">Maren</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7712-9767</contrib-id><xref rid="jcmm71409-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="jcmm71409-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="jcmm71409-cr-0005" contrib-type="author"><name name-style="western"><surname>Armando</surname><given-names initials="F">Federico</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2578-4409</contrib-id><xref rid="jcmm71409-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm71409-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="jcmm71409-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Baumgärtner</surname><given-names initials="W">Wolfgang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8151-5644</contrib-id><xref rid="jcmm71409-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jcmm71409-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>wolfgang.baumgaertner@tiho-hannover.de</email></address></contrib><contrib id="jcmm71409-cr-0007" contrib-type="author"><name name-style="western"><surname>Puff</surname><given-names initials="C">Christina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2592-6868</contrib-id><xref rid="jcmm71409-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jcmm71409-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathology</named-content>
+<institution>University of Veterinary Medicine Hannover</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="jcmm71409-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Center for Systems Neuroscience (ZSN)</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="jcmm71409-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Virology Münster</named-content>
+<institution>University of Münster</institution>
+<city>Münster</city>
+<country country="DE">Germany</country>
+</aff><aff id="jcmm71409-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Microbiology, Immunology and Biochemistry</named-content>
+<institution>University of Tennessee Health Science Center</institution>
+<city>Memphis</city>
+<named-content content-type="country-part">Tennessee</named-content>
+<country country="US">USA</country>
+</aff><aff id="jcmm71409-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Helmholtz Center for Infection Research</institution>
+<city>Braunschweig</city>
+<country country="DE">Germany</country>
+</aff><aff id="jcmm71409-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Biochemistry</named-content>
+<institution>University of Veterinary Medicine Hannover</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="jcmm71409-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<institution>Research Center for Emerging Infections and Zoonoses (RIZ)</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="jcmm71409-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Unit of Pathology, Department of Veterinary Science</named-content>
+<institution>University of Parma</institution>
+<city>Parma</city>
+<country country="IT">Italy</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Wolfgang Baumgärtner (<email>wolfgang.baumgaertner@tiho-hannover.de</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>14</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>10</month><year>2026</year></pub-date><volume>30</volume><issue seq="70">20</issue><issue-id pub-id-type="pmc-issue-id">523359</issue-id><issue-id pub-id-type="doi">10.1111/jcmm.v30.20</issue-id><elocation-id>e71409</elocation-id><history><date date-type="rev-recd"><day>14</day><month>9</month><year>2026</year></date><date date-type="received"><day>13</day><month>4</month><year>2026</year></date><date date-type="accepted"><day>06</day><month>10</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>14</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>15</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-24 21:18:10.010"><day>24</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Journal of Cellular and Molecular Medicine</italic> published by Foundation for Cellular and Molecular Medicine and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JCMM-30-e71409.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JCMM-30-e71409.pdf"/><abstract><title>ABSTRACT</title><p>Canine distemper virus (Onderstepoort strain; CDVOnd) exhibits potential oncolytic properties. However, the detailed molecular mechanisms remain undetermined so far. This study investigated the influence of a CDVOnd infection and various culture conditions on gene expression patterns in canine histiocytic sarcoma (DH82) cells at different time points simulating different zones within a solid tumour. Persistently CDVOnd‐infected DH82 cells and non‐infected controls were cultured under standard conditions, 1% hypoxia, and starvation. Cells were analysed on day 1 (short‐term) and day 3 (prolonged exposure) using proliferation assays and RNA sequencing. The number of infected cells significantly decreased under altered compared to control conditions and decreased after prolonged compared to short‐term exposure. Enrichment analysis revealed that persistent CDV infection, compared to non‐infected controls, upregulated genes associated with immune processes and downregulated tissue developmental pathways, including angiogenesis across all conditions and time points. Compared to infected cells maintained under control conditions, hypoxia and starvation induced distinct, condition‐dependent transcriptomic responses regardless of exposure duration. Hypoxia led to suppression of immune‐related processes and promoted angiogenesis while starvation resulted in an opposite pattern. This suggests that CDV infection induces transcriptomic changes across all zones suggesting anti‐tumour effects, while microenvironmental conditions might affect the efficacy of CDV‐based virotherapy.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jcmm71409-kwd-0001">canine distemper virus</kwd><kwd id="jcmm71409-kwd-0002">canine histiocytic sarcoma</kwd><kwd id="jcmm71409-kwd-0003">DH82</kwd><kwd id="jcmm71409-kwd-0004">differential gene expression</kwd><kwd id="jcmm71409-kwd-0005">enrichment analysis</kwd><kwd id="jcmm71409-kwd-0006">hypoxia</kwd><kwd id="jcmm71409-kwd-0007">oncolytic virotherapy</kwd><kwd id="jcmm71409-kwd-0008">starvation</kwd><kwd id="jcmm71409-kwd-0009">transcriptomics</kwd><kwd id="jcmm71409-kwd-0010">tumour zones</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)</institution><institution-id institution-id-type="doi">10.13039/501100001659</institution-id></institution-wrap>
+</funding-source><award-id>398066876/GRK 2485/2</award-id><award-id>Research</award-id><award-id>Training</award-id><award-id>Group</award-id><award-id>VIPER</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Helmholtz Association</institution><institution-id institution-id-type="doi">10.13039/501100009318</institution-id></institution-wrap>
+</funding-source></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Royal Thai Government</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="11"/><table-count count="5"/><page-count count="20"/><word-count count="10200"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>October 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:14.10.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="jcmm71409-body-0001"><sec id="jcmm71409-sec-0001"><label>1</label><title>Introduction</title><p>Canine histiocytic sarcoma (HS) is a solid malignant tumour in dogs characterized by the proliferation of macrophages or dendritic cells. HS can manifest as a localized or disseminated form [<xref rid="jcmm71409-bib-0001" ref-type="bibr">1</xref>] and is often linked to a poor prognosis, especially when it affects the central nervous system (CNS) [<xref rid="jcmm71409-bib-0002" ref-type="bibr">2</xref>]. Dogs with HS affecting the CNS often survive only a few days to several months after initial diagnosis [<xref rid="jcmm71409-bib-0003" ref-type="bibr">3</xref>]. Pembroke Welsh Corgis and Shetland Sheepdogs are known to be predisposed to primary CNS HS [<xref rid="jcmm71409-bib-0002" ref-type="bibr">2</xref>]. Current treatment options are limited and involve a combination of surgical excision and chemotherapy or radiation therapy, and supportive care [<xref rid="jcmm71409-bib-0003" ref-type="bibr">3</xref>, <xref rid="jcmm71409-bib-0004" ref-type="bibr">4</xref>]. However, this aggressive tumour, along with tumour hypoxia and starvation, which are common characteristics observed in solid tumours, particularly in the central zone, present crucial therapeutic obstacles [<xref rid="jcmm71409-bib-0005" ref-type="bibr">5</xref>, <xref rid="jcmm71409-bib-0006" ref-type="bibr">6</xref>].</p><p>Tumour hypoxia and starvation have an impact on the tumour microenvironment (TME) and can increase tumour aggressiveness by enhancing angiogenesis and altering tumour cell metabolism [<xref rid="jcmm71409-bib-0006" ref-type="bibr">6</xref>, <xref rid="jcmm71409-bib-0007" ref-type="bibr">7</xref>]. Thus, studies targeting these conditions have become one of the most attractive topics [<xref rid="jcmm71409-bib-0008" ref-type="bibr">8</xref>, <xref rid="jcmm71409-bib-0009" ref-type="bibr">9</xref>, <xref rid="jcmm71409-bib-0010" ref-type="bibr">10</xref>], which could lead to novel strategies for improving treatment efficacy.</p><p>Nowadays, there is a growing interest in exploring novel therapeutic approaches, focusing on understanding the molecular pathways involved in HS and developing targeted therapies that could improve treatment outcomes [<xref rid="jcmm71409-bib-0011" ref-type="bibr">11</xref>, <xref rid="jcmm71409-bib-0012" ref-type="bibr">12</xref>].</p><p>Oncolysis represents a promising opportunity for therapeutic strategies, utilizing oncolytic viruses to selectively infect and destroy tumour cells while sparing healthy tissue [<xref rid="jcmm71409-bib-0013" ref-type="bibr">13</xref>]. This approach eliminates tumour cells by directly lysing them, activating the immune system to detect and attack the neoplastic cells, or altering the tumour microenvironment, which induces inflammatory responses and energy metabolism reprogramming [<xref rid="jcmm71409-bib-0014" ref-type="bibr">14</xref>, <xref rid="jcmm71409-bib-0015" ref-type="bibr">15</xref>, <xref rid="jcmm71409-bib-0016" ref-type="bibr">16</xref>].</p><p>Canine distemper virus (CDV, <italic toggle="yes">Morbillivirus canis</italic>) is classified within the Morbillivirus genus of the <italic toggle="yes">Paramyxoviridae</italic> family, alongside other viruses such as measles virus [<xref rid="jcmm71409-bib-0017" ref-type="bibr">17</xref>]. Attenuated measles virus has shown potential for destroying tumour cells in various human tumour types such as ovarian cancer [<xref rid="jcmm71409-bib-0018" ref-type="bibr">18</xref>]. Interestingly, the use of CDV in oncolytic virotherapy presents a similar opportunity [<xref rid="jcmm71409-bib-0019" ref-type="bibr">19</xref>]. Especially, the vaccine strain Onderstepoort (CDVOnd) has shown an inhibition of tumour growth and increased intratumoral necrosis in murine xenotransplantation models [<xref rid="jcmm71409-bib-0014" ref-type="bibr">14</xref>, <xref rid="jcmm71409-bib-0020" ref-type="bibr">20</xref>]. Moreover, CDVOnd is able to enhance the immune response through an increased number of tumour‐associated macrophages (TAM), altering the expression of matrix metalloproteinases (MMPs) and their inhibitors [<xref rid="jcmm71409-bib-0014" ref-type="bibr">14</xref>], while reducing angiogenesis [<xref rid="jcmm71409-bib-0015" ref-type="bibr">15</xref>, <xref rid="jcmm71409-bib-0021" ref-type="bibr">21</xref>], and metastatic potential through decreased cell migration [<xref rid="jcmm71409-bib-0022" ref-type="bibr">22</xref>, <xref rid="jcmm71409-bib-0023" ref-type="bibr">23</xref>].</p><p>Unfortunately, little is known about transcriptomic alterations of neoplastic cells after treatment with oncolytic viruses in different surrounding conditions of the TME. This includes local hypoxia and starvation in central areas of the neoplasms. As it is known that tumour cells react differently to treatment approaches depending on the surrounding environment [<xref rid="jcmm71409-bib-0006" ref-type="bibr">6</xref>, <xref rid="jcmm71409-bib-0024" ref-type="bibr">24</xref>] a detailed understanding of the local, post therapeutic alterations is needed to evolve strategies to overcome typical causes for recurrent tumour growth like the survival of tumour stem cells [<xref rid="jcmm71409-bib-0020" ref-type="bibr">20</xref>, <xref rid="jcmm71409-bib-0025" ref-type="bibr">25</xref>].</p><p>To broaden the understanding of the effects of therapeutic viral applications, this research aims to investigate the influence of a viral infection of tumour cells in vitro cultured under various conditions mimicking different zones within a solid tumour. The hypothesis is that a therapeutic application of an oncolytic virus and differences in the tumour microenvironment may induce specific transcriptional alterations in solid neoplasms, depending on local conditions such as oxygen and nutrient supply, which may influence therapeutic efficacy.</p><p>To test this hypothesis, this study comparatively analysed transcriptomic alterations of persistently CDVOnd infected canine histiocytic sarcoma cells cultured in vitro under normoxic, hypoxic, and starving conditions using RNA sequencing, to simulate different zones within a solid canine HS post virotherapy. These gene expressions were compared to non‐infected controls cultured under the same conditions and cells maintained under standard culture conditions.</p></sec><sec sec-type="materials-and-methods" id="jcmm71409-sec-0002"><label>2</label><title>Materials and Methods</title><sec id="jcmm71409-sec-0003"><label>2.1</label><title>Cell and Culture Conditions</title><sec id="jcmm71409-sec-0004"><label>2.1.1</label><title>Cells</title><p>Canine histiocytic sarcoma cells (DH82 cells) were obtained from the European Collection of Authenticated Cell Cultures (ECACC No. 94062922).</p><p>Persistently CDV‐Onderstepoort strain (CDVOnd)‐infected DH82 cells (DH82Ondpi cells) were produced as described before [<xref rid="jcmm71409-bib-0026" ref-type="bibr">26</xref>]. Passage 12 of DH82 cells and passage 143 of DH82Ondpi cells were used in this study. DH82Ondpi cells consistently demonstrated an infection rate exceeding 90% and were used to achieve the strongest possible effects [<xref rid="jcmm71409-bib-0026" ref-type="bibr">26</xref>].</p></sec><sec id="jcmm71409-sec-0005"><label>2.1.2</label><title>Culture Conditions</title><p>Cells were seeded into 25 cm<sup>2</sup> flasks at a density of 0.33 × 10<sup>6</sup> cells/flask and cultured in minimal essential medium (MEM) with Earle's salts (PAA, Cölbe, Germany) supplemented with 10% fetal calf serum (PAA), 1% penicillin/streptomycin (PAA), and 1% non‐essential amino acids (Sigma‐Aldrich, Taufkirchen, Germany) for both infected and non‐infected cells. The cells were maintained for 3 days at 37°C in a humidified atmosphere containing 5% CO<sub>2</sub>, 21% O<sub>2</sub>, ensuring optimal growth conditions as previously described [<xref rid="jcmm71409-bib-0022" ref-type="bibr">22</xref>]. Following this period, the cells were divided into different experimental groups based on infection and culture conditions. They were exposed to standard, hypoxic, and starving conditions for 1 day (short‐term) and 3 days (prolonged exposure). Under hypoxic conditions, flasks were moved to a chamber with 1% O<sub>2</sub> (1% O<sub>2</sub>, &lt; 10 mmHg, 5% CO<sub>2</sub>) in a hypoxia glove box (Coy Laboratories, Grass Lake, MI, USA) to maintain a consistently low oxygen level during the culture period. For starvation, the culture medium was removed and replaced with new medium lacking fetal calf serum.</p></sec></sec><sec id="jcmm71409-sec-0006"><label>2.2</label><title>Experimental Design Based on Infection, Culture Conditions, and Exposure Time</title><p>The experiment comprised twelve subgroups designed to evaluate the effects of persistent CDV infection and culture conditions on DH82 cellular responses. Non‐infected and persistently CDV‐infected DH82 cells were cultured under standard (C), hypoxic (H), or starving (S) conditions for 1 and 3 days, respectively. Non‐infected DH82 cells cultured under standard conditions for 1 and 3 days served as controls. Each group included six biological replicates. The overall experimental design is summarized in Figure <xref rid="jcmm71409-supitem-0001" ref-type="supplementary-material">S1</xref>.</p></sec><sec id="jcmm71409-sec-0007"><label>2.3</label><title>Cell Proliferation Assay</title><p>For determination of cellular proliferation, the number of DH82 and DH82Ondpi cells was manually determined in a haemocytometer using trypan blue at day 1 and day 3 of culturing under the specific conditions as previously described [<xref rid="jcmm71409-bib-0022" ref-type="bibr">22</xref>]. Subsequently, the obtained numbers were compared to the initial cell numbers seeded at day 0 (0.33 × 10<sup>6</sup> cells). Six individual flasks (<italic toggle="yes">n</italic> = 6) per experimental condition were evaluated per time point, culture condition, and infection status. Data for non‐infected cells were used from a previous publication using the same data set for comparison [<xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>]. The proliferation data for the already published non‐infected DH82 cells [<xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>] and DH82Ondpi cells used for the present study were generated in parallel under the same conditions using the same media.</p></sec><sec id="jcmm71409-sec-0008"><label>2.4</label><title>
+<styled-content style="fixed-case" toggle="no">RNA</styled-content> Sequencing and Differentially Expressed Gene Analysis</title><p>The RNA sequencing workflow followed previously described protocols [<xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>], with minor modifications. Total RNA was extracted from DH82 and DH82Ondpi cells cultured under standard, hypoxic, and starving conditions at two time points, as described previously [<xref rid="jcmm71409-bib-0026" ref-type="bibr">26</xref>]. Briefly, cells were lysed in TRIzol (Invitrogen, Thermo Fisher Scientific, Langenselbold, Germany), followed by chloroform extraction, isopropanol precipitation, and further purification using the RNeasy Mini Kit (Qiagen, Hilden, Germany) with on‐column DNase digestion (RNase‐Free DNase Kit, Qiagen). RNA quality and integrity were assessed using the Agilent 2100 Bioanalyzer (Agilent Technologies, Waldbronn, Germany). Three biological replicates per infection status, culture condition, and time point were processed for RNA sequencing (RNAseq).</p><p>RNAseq libraries were prepared from 100 ng of total RNA using the NEBNext Single Cell/Low Input RNA Library Prep Kit for Illumina (New England Biolabs, Ipswich, MA, USA) and sequenced on an Illumina NovaSeq 6000 system (paired‐end, 2 × 150 bp), generating approximately 7.4 × 10<sup>7</sup> reads per sample. The reads were quality checked (FastQC, v0.11.9), trimmed (Trimagalore, v0.6.7), and mapped (STAR aligner, v2.5.2b) to the sequences of the canine (ENSEMBL <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Canis lupus familiaris</italic>
+</styled-content>, release 112) and the CDV (GenBank Accession Number <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="AF378705.1">AF378705.1</ext-link>) genome. Subsequently, the mapped reads were quantified as gene expression counts (RsubRead, v1.32.4).</p><p>Data were normalized, log<sub>2</sub>‐transformed, and differential expression analysis was conducted using DESeq2. Genes with an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05 (adj. <italic toggle="yes">p</italic> &lt; 0.05) and an absolute log<sub>2</sub> fold change &gt; 1 were considered differentially expressed genes (DEGs). Visualization, hierarchical clustering, functional enrichment, and overlap analyses were performed using integrated Differential Expression and Pathway (iDEP) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://bioinformatics.sdstate.edu/idep/" ext-link-type="uri">http://bioinformatics.sdstate.edu/idep/</ext-link>) [<xref rid="jcmm71409-bib-0028" ref-type="bibr">28</xref>], ggplot2 (R, v4.5.0), and InteractiVenn (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.interactivenn.net/" ext-link-type="uri">https://www.interactivenn.net/</ext-link>).</p></sec><sec id="jcmm71409-sec-0009"><label>2.5</label><title>Functional Enrichment Analysis</title><p>Filtered DEGs were further processed to investigate Gene ontology (GO) biological process terms using GO FAT database and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathways using the Database for Annotation, Visualization, and Integrated Discovery (DAVID) (version Dec. 2021; Knowledgebase 195 v2023q4) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://david.ncifcrf.gov/" ext-link-type="uri">https://david.ncifcrf.gov/</ext-link>). GO terms and KEGG pathways showing a False Discovery Rate (FDR) below 0.05 were considered statistically significant. Visualization of gene expression patterns and pathway data was performed using iDEP [<xref rid="jcmm71409-bib-0028" ref-type="bibr">28</xref>], Pathview, and ggplot2 package in R (v4.5.0).</p></sec><sec id="jcmm71409-sec-0010"><label>2.6</label><title>Statistical Analysis</title><p>For the assessment of cell proliferation, data were presented as median with ranges and analysed using non‐parametric statistical tests. Friedman test was used to evaluate differences across experimental groups and the Mann–Whitney <italic toggle="yes">U</italic> test was performed to identify specific group differences. Multiple testing correction was applied using the Bonferroni method to ensure the reliability of the findings. A <italic toggle="yes">p</italic>‐value less than 0.05 (<italic toggle="yes">p</italic> &lt; 0.05) was considered statistically significant. All comparisons were performed as two‐tailed, using SPSS v29 (SPSS Inc., Chicago, IL, USA), and graphs were generated using GraphPad Prism (GraphPad Software, La Jolla, CA, USA, v8.0.1).</p></sec><sec id="jcmm71409-sec-0011"><label>2.7</label><title>Comparison Design</title><p>To study the effect of different culture conditions on the transcriptomic level, pairwise comparisons were carried out as shown in Table <xref rid="jcmm71409-tbl-0001" ref-type="table">1</xref>. Transcriptomic profiles of CDVOnd‐infected DH82 cells under each condition were compared with those under control culture conditions to mimic the post therapeutic alterations of infected‐tumour cells in each tumour zone (Table <xref rid="jcmm71409-tbl-0001" ref-type="table">1</xref>). Furthermore, transcriptomic profiles of CDVOnd‐infected DH82 cells under each condition were compared to each other. These comparisons were designed to simulate the changes in different tumour zones following an oncolytic virotherapy.</p><table-wrap position="float" id="jcmm71409-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Pairwise comparisons designed for transcriptomic analysis of persistently CDVOnd infected DH82 cells in this study.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Comparison</th><th align="center" valign="bottom" rowspan="1" colspan="1">Condition</th><th align="center" valign="bottom" rowspan="1" colspan="1">Timepoint</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_C_d1 vs. DH82_C_d1</td><td align="center" valign="top" rowspan="1" colspan="1">Control condition, infected vs. non infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_C_d3 vs. DH82_C_d3</td><td align="center" valign="top" rowspan="1" colspan="1">Control condition, infected vs. non infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_H_d1 vs. DH82_H_d1</td><td align="center" valign="top" rowspan="1" colspan="1">Hypoxia, infected vs. non infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_H_d3 vs. DH82_H_d3</td><td align="center" valign="top" rowspan="1" colspan="1">Hypoxia, infected vs. non infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_S_d1 vs. DH82_S_d1</td><td align="center" valign="top" rowspan="1" colspan="1">Starvation, infected vs. non infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_S_d3 vs. DH82_S_d3</td><td align="center" valign="top" rowspan="1" colspan="1">Starvation, infected vs. non infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_H_d1 vs. DH82Ondpi_C_d1</td><td align="center" valign="top" rowspan="1" colspan="1">DH82Ondpi, hypoxia vs. control</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_H_d3 vs. DH82Ondpi_C_d3</td><td align="center" valign="top" rowspan="1" colspan="1">DH82Ondpi, hypoxia vs. control</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_S_d1 vs. DH82Ondpi_C_d1</td><td align="center" valign="top" rowspan="1" colspan="1">DH82Ondpi, starvation vs. control</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_S_d3 vs. DH82Ondpi_C_d3</td><td align="center" valign="top" rowspan="1" colspan="1">DH82Ondpi, starvation vs. control</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_C_d3 vs. DH82Ondpi_C_d1</td><td align="center" valign="top" rowspan="1" colspan="1">DH82Ondpi, control</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3 vs. 1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_H_d3 vs. DH82Ondpi_H_d1</td><td align="center" valign="top" rowspan="1" colspan="1">DH82Ondpi, hypoxia</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3 vs. 1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi_S_d3 vs. DH82Ondpi_S_d1</td><td align="center" valign="top" rowspan="1" colspan="1">DH82Ondpi, starvation</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3 vs. 1</td></tr></tbody></table><table-wrap-foot id="jcmm71409-ntgp-0001"><fn id="jcmm71409-note-0001"><p>Abbreviations: C, control; d, day; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently CDVOnd infected DH82 cells; H, hypoxia; S, starvation.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="results" id="jcmm71409-sec-0012"><label>3</label><title>Results</title><sec id="jcmm71409-sec-0013"><label>3.1</label><title>Infection and Culture Conditions Influence Cell Proliferation</title><p>Data for non‐infected cells were obtained from a previously published study using the same data set [<xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>]. Under standard conditions, the number of DH82Ondpi cells was significantly higher than those of non‐infected cells independent of the time point (<italic toggle="yes">p</italic> &lt; 0.05; Table <xref rid="jcmm71409-tbl-0002" ref-type="table">2</xref> and Figure <xref rid="jcmm71409-fig-0001" ref-type="fig">1</xref>). Under hypoxia, no significant difference was observed between the number of infected and non‐infected cells at day 1, whereas the number of DH82Ondpi was significantly lower than the number of non‐infected controls at day 3 (<italic toggle="yes">p</italic> &lt; 0.05). Under starvation, the number of DH82Ondpi cells was significantly higher than those of non‐infected cells at day 1 (<italic toggle="yes">p</italic> &lt; 0.05). However, at day 3, the number of DH82Ondpi cells was lower than at day 1 and lacked a significant difference to non‐infected controls (<italic toggle="yes">p</italic> &gt; 0.05).</p><table-wrap position="float" id="jcmm71409-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Cell proliferation assay results.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="3" valign="bottom" colspan="1">Condition</th><th align="center" colspan="4" valign="bottom" rowspan="1">Total cell number (×10<sup>6</sup> cells/T25)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" colspan="2" valign="bottom" rowspan="1">Day 1</th><th align="center" colspan="2" valign="bottom" rowspan="1">Day 3</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Median</th><th align="center" valign="bottom" rowspan="1" colspan="1">Range</th><th align="center" valign="bottom" rowspan="1" colspan="1">Median</th><th align="center" valign="bottom" rowspan="1" colspan="1">Range</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82 cells, control conditions</td><td align="center" valign="top" rowspan="1" colspan="1">6.58</td><td align="center" valign="top" rowspan="1" colspan="1">5.50–6.99</td><td align="center" valign="top" rowspan="1" colspan="1">6.55</td><td align="center" valign="top" rowspan="1" colspan="1">5.75–7.85</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82 cells, hypoxia</td><td align="center" valign="top" rowspan="1" colspan="1">4.28</td><td align="center" valign="top" rowspan="1" colspan="1">3.40–5.25</td><td align="center" valign="top" rowspan="1" colspan="1">0.88</td><td align="center" valign="top" rowspan="1" colspan="1">0.65–1.25</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82 cells, starvation</td><td align="center" valign="top" rowspan="1" colspan="1">5.85</td><td align="center" valign="top" rowspan="1" colspan="1">4.65–8.05</td><td align="center" valign="top" rowspan="1" colspan="1">6.65</td><td align="center" valign="top" rowspan="1" colspan="1">6.00–7.75</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi cells, control conditions</td><td align="center" valign="top" rowspan="1" colspan="1">9.65</td><td align="center" valign="top" rowspan="1" colspan="1">8.45–10.70</td><td align="center" valign="top" rowspan="1" colspan="1">8.28</td><td align="center" valign="top" rowspan="1" colspan="1">6.45–9.70</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi cells, hypoxia</td><td align="center" valign="top" rowspan="1" colspan="1">5.00</td><td align="center" valign="top" rowspan="1" colspan="1">3.70–6.35</td><td align="center" valign="top" rowspan="1" colspan="1">0.60</td><td align="center" valign="top" rowspan="1" colspan="1">0.35–0.85</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DH82Ondpi cells, starvation</td><td align="center" valign="top" rowspan="1" colspan="1">7.83</td><td align="center" valign="top" rowspan="1" colspan="1">6.90–9.50</td><td align="center" valign="top" rowspan="1" colspan="1">5.75</td><td align="center" valign="top" rowspan="1" colspan="1">4.30–7.30</td></tr></tbody></table></table-wrap><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Proliferation assay results for DH82 (non‐infected) and DH82Ondpi (infected) cells cultured under standard, hypoxic, and starving conditions at day 0, day 1, and day 3. Bar graphs represent the median cell number; error bars indicate the range (min–max) of each condition. Same uppercase letter (A–D) indicate significant differences (<italic toggle="yes">p</italic> &lt; 0.05) between infected and non‐infected cells, lowercase letter (a–e) indicate significant differences (<italic toggle="yes">p</italic> &lt; 0.05) between time points, and symbols (+, *, <sup>○</sup>) indicate significant differences between conditions. Data corresponding to non‐infected cells were referenced from a previously published dataset based on the same experimental condition [<xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>]. CDVOnd, canine distemper virus strain Onderstepoort; DH82, Canine histiocytic sarcoma cells; DH82Ondpi: Persistently CDVOnd‐infected DH82 cells.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JCMM-30-e71409-g007.webp"/></fig><p>To investigate the effect of culture conditions on the growth of DH82Ondpi cells, the number of cells grown under hypoxia and starvation, respectively, was compared to those cultivated under standard conditions. Under hypoxia, the number of DH82Ondpi cells was significantly lower at both time points (day 1 and day 3; <italic toggle="yes">p</italic> &lt; 0.05) compared to DH82Ondpi cells cultured under standard conditions. Under starving conditions, the number of DH82Ondpi cells was significantly lower after prolonged exposure (day 3) compared to DH82Ondpi cells cultured under standard conditions (<italic toggle="yes">p</italic> &lt; 0.05), whereas no significant differences were observed at day 1.</p><p>Over time, the number of DH82Ondpi cells significantly increased from day 0 to day 1 independent of the culture condition (<italic toggle="yes">p</italic> &lt; 0.05). From day 1 to day 3, the number of DH82Ondpi cells significantly decreased under hypoxia and starvation, respectively, compared to DH82Ondpi cells cultured under standard conditions (<italic toggle="yes">p</italic> &lt; 0.05).</p></sec><sec id="jcmm71409-sec-0014"><label>3.2</label><title>Persistent <styled-content style="fixed-case" toggle="no">CDV</styled-content> Infection Reshapes the Global Transcriptomic Landscape</title><p>To investigate the molecular effects of CDV‐based virotherapy of canine HS, transcriptomic profiling was performed on CDV‐infected and non‐infected DH82 cells cultured under standard, hypoxic, and starving conditions for 1 and 3 days. Principal component analysis (PCA) of normalized RNAseq data demonstrated a clear separation between infected and non‐infected cells, with a distinct clustering based on culture condition and duration of exposure. The first two principal components explained 54.3% (PC1) and 14.1% (PC2) of the total variance (Figure <xref rid="jcmm71409-fig-0002" ref-type="fig">2A</xref>).</p><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>(A) Principal component analysis (PCA) revealed a distinct clustering in the PCA plot, with PC1 (53.7% variance) and PC2 (14.4% variance) distinguishing samples based on infection and time point, respectively. (B) Heatmap with hierarchical clustering shows gene expression patterns in non‐infected and CDVOnd‐infected cells cultured under different conditions. C, control; d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently canine distemper virus strain Onderstepoort‐infected DH82 cells; H, hypoxia; S, starvation.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JCMM-30-e71409-g001.webp"/></fig><p>Transcriptomic changes were assessed by identifying DEGs through pairwise comparisons grouped into three categories: (i) persistently CDVOnd‐infected versus non‐infected DH82 cells at the same time point grown under the same conditions, (ii) CDVOnd‐infected DH82 cells cultured under various conditions versus control conditions at the same time point, and (iii) CDVOnd‐infected DH82 cells cultured under different conditions over time. The number of DEGs varied among comparisons, with CDVOnd‐infected cells showing consistently more DEGs than non‐infected cells (Table <xref rid="jcmm71409-tbl-0003" ref-type="table">3</xref>), particularly under starvation. Volcano plots and the top DEGs are shown in Figure <xref rid="jcmm71409-fig-0003" ref-type="fig">3</xref>, and the top 20 up‐ and downregulated genes for each comparison are listed in Tables <xref rid="jcmm71409-supitem-0002" ref-type="supplementary-material">S1–S3</xref>.</p><table-wrap position="float" id="jcmm71409-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Number of differentially expressed genes<xref rid="jcmm71409-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref> in DH82Ondpi cells cultured under control, hypoxic, and starving conditions at different time points compared to non‐infected controls.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Condition</th><th align="center" valign="bottom" rowspan="1" colspan="1">Timepoint</th><th align="center" valign="bottom" rowspan="1" colspan="1">Upregulated</th><th align="center" valign="bottom" rowspan="1" colspan="1">Downregulated</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total DEGs</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Control condition, infected vs. non‐infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td><td align="center" valign="top" rowspan="1" colspan="1">1407</td><td align="center" valign="top" rowspan="1" colspan="1">1541</td><td align="center" valign="top" rowspan="1" colspan="1">2948</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Control condition, infected vs. non‐infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td><td align="center" valign="top" rowspan="1" colspan="1">1224</td><td align="center" valign="top" rowspan="1" colspan="1">1694</td><td align="center" valign="top" rowspan="1" colspan="1">2918</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoxia, infected vs. non‐infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td><td align="center" valign="top" rowspan="1" colspan="1">1429</td><td align="center" valign="top" rowspan="1" colspan="1">1655</td><td align="center" valign="top" rowspan="1" colspan="1">3084</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoxia, infected vs. non‐infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td><td align="center" valign="top" rowspan="1" colspan="1">1316</td><td align="center" valign="top" rowspan="1" colspan="1">1822</td><td align="center" valign="top" rowspan="1" colspan="1">3138</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Starvation, infected vs. non‐infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 1</td><td align="center" valign="top" rowspan="1" colspan="1">1586</td><td align="center" valign="top" rowspan="1" colspan="1">2114</td><td align="center" valign="top" rowspan="1" colspan="1">3700</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Starvation, infected vs. non‐infected</td><td align="center" valign="top" rowspan="1" colspan="1">Day 3</td><td align="center" valign="top" rowspan="1" colspan="1">1495</td><td align="center" valign="top" rowspan="1" colspan="1">1893</td><td align="center" valign="top" rowspan="1" colspan="1">3388</td></tr></tbody></table><table-wrap-foot id="jcmm71409-ntgp-0002"><fn id="jcmm71409-note-0002"><label>
+<sup>a</sup>
+</label><p>log2FC &gt; 1, FDR &lt; 0.05.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Volcano plots of the gene expression pattern in DH82Ondpi cells cultured under standard (A, B), hypoxic (C, D), and starving (E, F) conditions compared to non‐infected controls at day 1 (A, C, E) and day 3 (B, D, F). DEGs were identified using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05 and |log<sub>2</sub> fold change| &gt; 1 as cutoffs. Significantly up‐ and downregulated genes are shown in red and blue, respectively. The top 10 upregulated and top 10 downregulated DEGs are labelled. C, control; d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently CDVOnd‐infected DH82 cells.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JCMM-30-e71409-g005.webp"/></fig></sec><sec id="jcmm71409-sec-0015"><label>3.3</label><title>Functional Enrichment Analysis Reveals Broad Transcriptional Reprogramming Under Persistent <styled-content style="fixed-case" toggle="no">CDV</styled-content> Infection Compared to Non‐Infected Cells</title><p>To investigate the biological functions of the DEGs, GO and KEGG enrichment analyses were performed to identify key biological processes associated with persistent CDV infection. Enrichment results from DAVID are provided in Tables <xref rid="jcmm71409-supitem-0003" ref-type="supplementary-material">S4–</xref>, <xref rid="jcmm71409-supitem-0005" ref-type="supplementary-material">S6</xref> and visualized in Figures <xref rid="jcmm71409-fig-0004" ref-type="fig">4</xref>, <xref rid="jcmm71409-fig-0005" ref-type="fig">5</xref>, <xref rid="jcmm71409-fig-0006" ref-type="fig">6</xref> and Table <xref rid="jcmm71409-tbl-0004" ref-type="table">4</xref>.</p><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Top 15 enriched gene ontology biological process terms identified from differentially expressed genes (DEGs) in DH82Ondpi cells compared to non‐infected controls under control conditions. (A) Up‐ and (B) down‐regulated terms in short‐term control conditions (d1). (C) Up‐ and (D) down‐regulated terms in prolonged control conditions (d3). Significance was considered using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05 and only terms with at least 5 associated genes were included. Bubble colour indicates enrichment significance, and bubble size reflects gene counts. C, control; d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently canine distemper virus strain Onderstepoort‐infected DH82 cells.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JCMM-30-e71409-g006.webp"/></fig><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Top 15 enriched gene ontology biological process terms identified from differentially expressed genes (DEGs) in DH82Ondpi cells compared to non‐infected controls under hypoxic conditions. (A) Up‐ and (B) down‐regulated terms in short term hypoxic conditions (d1). (C) Up‐ and (D) down‐regulated terms in prolonged hypoxic conditions (d3). Significance was considered using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05 and only terms with at least 5 associated genes were included. Bubble colour indicates enrichment significance, and bubble size reflects gene counts. d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently canine distemper virus strain Onderstepoort‐infected DH82 cells; H, hypoxia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="JCMM-30-e71409-g002.webp"/></fig><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Top 15 enriched gene ontology biological process terms identified from differentially expressed genes (DEGs) in DH82Ondpi cells compared to non‐infected controls under starving conditions. (A) Up‐ and (B) down‐regulated terms in short‐term starving conditions (d1). (C) Up‐ and (D) down‐regulated terms in prolonged starving conditions (d3). Significance was considered using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05 and only terms with at least 5 associated genes were included. Bubble colour indicates enrichment significance, and bubble size reflects gene counts. d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently canine distemper virus strain Onderstepoort‐infected DH82 cells; S, starvation.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="JCMM-30-e71409-g004.webp"/></fig><table-wrap position="float" id="jcmm71409-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Differentially expressed genes and functional annotation clusters (KEGG pathways) in DH82Ondpi cells compared to non‐infected controls, ranked by false discovery rate.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Comparisons</th><th align="center" valign="bottom" rowspan="1" colspan="1">Upregulation (FDR value)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Downregulation (FDR value)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Control condition, short‐term (d1) infected vs. non‐infected (total: 2948, up: 1407, down: 1541)</td><td align="center" valign="top" rowspan="1" colspan="1">Chemokine signalling pathway (&lt; 0.001), Influenza A (&lt; 0.001), Herpes simplex virus 1 infection (&lt; 0.001), Toll‐like receptor signalling pathway (&lt; 0.001), Cytokine‐cytokine receptor interaction (&lt; 0.001), Measles (&lt; 0.001), Chagas disease (&lt; 0.001), Rap1 signalling pathway (&lt; 0.001), Lipid and atherosclerosis (&lt; 0.001), JAK–STAT signalling pathway (&lt; 0.001)</td><td align="center" valign="top" rowspan="1" colspan="1">Cytoskeleton in muscle cells (&lt; 0.001), Pathways in cancer (&lt; 0.05), Calcium signalling pathway (&lt; 0.05), Focal adhesion (&lt; 0.05), PI3K‐Akt signalling pathway (&lt; 0.05), Cytokine‐cytokine receptor interaction (&lt; 0.05), ECM‐receptor interaction (&lt; 0.05), Gastric acid secretion (&lt; 0.05), Ras signalling pathway (&lt; 0.05), Cell adhesion molecules (&lt; 0.05)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Control condition, prolonged (d3) infected vs. non‐infected (total: 2918, up: 1224, down: 1694)</td><td align="center" valign="top" rowspan="1" colspan="1">Influenza A (&lt; 0.001), Measles (&lt; 0.001), Chemokine signalling pathway (&lt; 0.001), Herpes simplex virus 1 infection (&lt; 0.001), Toll‐like receptor signalling pathway (&lt; 0.01), Cytokine‐cytokine receptor interaction (&lt; 0.01), RIG‐I‐like receptor signalling pathway (&lt; 0.01), Viral protein interaction with cytokine and cytokine receptor (&lt; 0.01), Complement and coagulation cascades (&lt; 0.01), Cytosolic DNA‐sensing pathway (&lt; 0.05)</td><td align="center" valign="top" rowspan="1" colspan="1">Cytoskeleton in muscle cells (&lt; 0.001), Metabolic pathways (&lt; 0.05)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoxia condition, short‐term (d1) infected vs. non‐infected (total: 3084, up: 1429, down: 1655)</td><td align="center" valign="top" rowspan="1" colspan="1">Influenza A (&lt; 0.001), Measles (&lt; 0.001), Herpes simplex virus 1 infection (&lt; 0.001), Toll‐like receptor signalling pathway (&lt; 0.001), Cytokine‐cytokine receptor interaction (&lt; 0.001), Viral protein interaction with cytokine and cytokine receptor (&lt; 0.001), Chemokine signalling pathway (&lt; 0.01), RIG‐I‐like receptor signalling pathway (&lt; 0.01), Pertussis (&lt; 0.01), Hepatitis B (&lt; 0.01)</td><td align="center" valign="top" rowspan="1" colspan="1">Cytoskeleton in muscle cells (&lt; 0.001), ABC transporters (&lt; 0.01), Hypertrophic cardiomyopathy (&lt; 0.01), Arrhythmogenic right ventricular cardiomyopathy (&lt; 0.01), ECM‐receptor interaction (&lt; 0.01), Focal adhesion (&lt; 0.05), Calcium signalling pathway (&lt; 0.05), PI3K‐Akt signalling pathway (&lt; 0.05), Pathways in cancer (&lt; 0.05)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoxia condition, prolonged (d3) infected vs. non‐infected (total: 3138, up: 1316, down: 1822)</td><td align="center" valign="top" rowspan="1" colspan="1">Chemokine signalling pathway (&lt; 0.01), Relaxin signalling pathway (&lt; 0.05), PI3K‐Akt signalling pathway (&lt; 0.05), Cell cycle (&lt; 0.05), Transcriptional misregulation in cancer (&lt; 0.05)</td><td align="center" valign="top" rowspan="1" colspan="1">Cytoskeleton in muscle cells (&lt; 0.001), Cell adhesion molecules (&lt; 0.001), NF‐kappa B signalling pathway (&lt; 0.01), Pathways in cancer (&lt; 0.01), Calcium signalling pathway (&lt; 0.05), Cytokine‐cytokine receptor interaction (&lt; 0.05), Viral myocarditis (&lt; 0.05), Allograft rejection (&lt; 0.05)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Starvation condition, short‐term (d1) infected vs. non‐infected (total: 3700, up: 1586, down: 2114)</td><td align="center" valign="top" rowspan="1" colspan="1">Herpes simplex virus 1 infection (&lt; 0.001), Influenza A (&lt; 0.001), Chemokine signalling pathway (&lt; 0.001), Toll‐like receptor signalling pathway (&lt; 0.001), Epstein–Barr virus infection (&lt; 0.001), Measles (&lt; 0.001), RIG‐I‐like receptor signalling pathway (&lt; 0.001), Cytokine‐cytokine receptor interaction (&lt; 0.001), Pertussis (&lt; 0.001), Chagas disease (&lt; 0.001)</td><td align="center" valign="top" rowspan="1" colspan="1">Metabolic pathways (&lt; 0.01), Focal adhesion (&lt; 0.01), Pathways in cancer (&lt; 0.01), Cytoskeleton in muscle cells (&lt; 0.01), Hippo signalling pathway (&lt; 0.01), Gastric cancer (&lt; 0.01), PI3K‐Akt signalling pathway (&lt; 0.05), Small cell lung cancer (&lt; 0.05), Basal cell carcinoma (&lt; 0.05), Hypertrophic cardiomyopathy (&lt; 0.05)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Starvation condition, prolonged (d3) infected vs. non‐infected (total: 3388, up: 1495, down: 1893)</td><td align="center" valign="top" rowspan="1" colspan="1">Cell cycle (&lt; 0.001), Herpes simplex virus 1 infection (&lt; 0.001), Measles (&lt; 0.001), Epstein–Barr virus infection (&lt; 0.001), Influenza A (&lt; 0.01), Cytokine‐cytokine receptor interaction (&lt; 0.01), Cell adhesion molecules (&lt; 0.01), Fanconi anaemia pathway (&lt; 0.01), Chemokine signalling pathway (&lt; 0.01), Cytosolic DNA‐sensing pathway (&lt; 0.01)</td><td align="center" valign="top" rowspan="1" colspan="1">Cytoskeleton in muscle cells (&lt; 0.001), Calcium signalling pathway (&lt; 0.001), Metabolic pathways (&lt; 0.01), ABC transporters (&lt; 0.05)</td></tr></tbody></table><table-wrap-foot id="jcmm71409-ntgp-0003"><fn id="jcmm71409-note-0003"><p>Abbreviations: C, control; d1, day 1; d3, day 3; DH82Ondpi, persistently canine distemper virus‐infected canine histiocytic sarcoma cells; FDR, False Discovery Rate; H, hypoxia; n.s. = no significantly enriched KEGG pathways; S, starvation.</p></fn></table-wrap-foot></table-wrap><p>Under control conditions, CDV‐infected cells showed a marked enrichment of GO terms related to immune response, defence response, response to stimulus, and signal transduction compared to non‐infected cells at both timepoints. KEGG pathway analysis supported these findings, revealing a significant upregulation of immune‐ and infection‐related pathways, including chemokine signalling, Toll‐like receptor, JAK–STAT, Rap1, and Nod‐like receptor signalling, as well as pathways associated with viral infections such as influenza, measles, and Herpes simplex virus. In contrast, downregulated GO terms and KEGG pathways were primarily associated with developmental processes, particularly angiogenesis, cell adhesion, cell cycle regulation, metabolic pathways, cell movement and signalling pathways including PI3k‐Akt, and Ras signalling pathways.</p><p>Under hypoxic conditions, significant alterations in gene expression profiles of infected cells, compared to non‐infected cells, were observed, which were linked to several processes. Upregulated processes included GO terms associated with immune regulation and cellular responses to stress and stimuli at both time points. KEGG analysis demonstrated enrichment of immune and antiviral pathways, including Toll‐like, RIG‐I‐like, Nod‐like receptor, and TNF signalling pathways, whereas pathways related to extracellular matrix organization, cell adhesion, PI3K–Akt signalling and cancer progression were downregulated. Additionally, prolonged hypoxia upregulated pathways involved in regulation of cell proliferation and mitotic cell cycle processes.</p><p>Under starving conditions, the strongest transcriptomic changes in infected cells compared to non‐infected controls were observed after short‐term exposure (total of 3700 DEGs). Upregulated DEGs were predominantly linked to immune response, defence mechanisms, response to virus and cytokine‐related signalling, while downregulated genes were enriched in processes related to new blood vessel formation and cell adhesion. KEGG pathway analysis revealed a strong activation of viral infection pathways and immune signalling. In addition, a suppression of metabolic, adhesion, and cancer‐related pathways was present. These transcriptional patterns continued under prolonged starvation with an additional upregulation of cell cycle–related processes and downregulation of cell motility.</p></sec><sec id="jcmm71409-sec-0016"><label>3.4</label><title>Shared Enriched <styled-content style="fixed-case" toggle="no">GO</styled-content> Terms and Overlapping <styled-content style="fixed-case" toggle="no">DEGs</styled-content> Across Experimental Conditions Under Persistent <styled-content style="fixed-case" toggle="no">CDV</styled-content> Infection</title><p>To identify common genes associated with GO terms regulated in infected DH82 cells compared to non‐infected controls independent of the culture condition, overlapping DEGs associated with enriched immune system regulation (upregulation) and circulatory system development (downregulation) were analysed. This analysis identified 63 shared upregulated DEGs and 49 shared downregulated DEGs (Figure <xref rid="jcmm71409-fig-0007" ref-type="fig">7</xref> and Table <xref rid="jcmm71409-supitem-0006" ref-type="supplementary-material">S7–</xref>, <xref rid="jcmm71409-supitem-0007" ref-type="supplementary-material">S8</xref>).</p><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Venn diagram of common DEGs of all conditions compared to non‐infected DH82 cells. (A) Upregulated genes and 63 gene names associated with the GO term regulation of immune system process. (B) Downregulated genes and 49 gene names involved in the GO terms circulatory system development.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="JCMM-30-e71409-g003.webp"/></fig></sec><sec id="jcmm71409-sec-0017"><label>3.5</label><title>Culture Condition‐Dependent Transcriptional Modulation in Persistently Infected Cells Compared to Control Conditions</title><p>To evaluate the impact of environmental conditions on CDVOnd infected DH82 cells, the gene expression of cells cultured under hypoxia and starvation, respectively, was compared to infected cells maintained under control conditions (Table <xref rid="jcmm71409-tbl-0001" ref-type="table">1</xref>). Volcano plots and the top DEGs are shown in Figure <xref rid="jcmm71409-fig-0008" ref-type="fig">8</xref>. Hypoxia predominantly resulted in downregulation of immune‐related genes, while upregulated genes were connected to development and angiogenesis after short‐term exposure, and to cell cycle, apoptosis, cell movement, vasculature development and stress response after prolonged exposure. In contrast, short‐term starvation activated genes associated with the immune system and chemotaxis, but suppressed genes linked to development, particularly the circulatory system, and proliferation. Prolonged starvation upregulated genes associated with the cell cycle, immune system process, response to stress and metabolic process while downregulated genes were linked to tissue and circulatory system development, and cell adhesion (Figures <xref rid="jcmm71409-fig-0009" ref-type="fig">9</xref>, <xref rid="jcmm71409-fig-0010" ref-type="fig">10</xref>, <xref rid="jcmm71409-fig-0011" ref-type="fig">11</xref> and Table <xref rid="jcmm71409-tbl-0005" ref-type="table">5</xref>).</p><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0008" orientation="portrait"><label>FIGURE 8</label><caption><p>Volcano plots (A–D) of the gene expression pattern in DH82Ondpi cells cultured under hypoxia (A, B) at day 1 (A; short term exposure) and day 3 (B; prolonged exposure) and under starvation (C, D) at day 1 (C; short term exposure) and day 3 (D; prolonged exposure), compared to control conditions. Volcano plots (E–G) of DEGs in DH82Ondpi cells cultured under standard (E), hypoxia (F), and starvation (G) after prolonged exposure (3d) compared to a short time exposure (1d). DEGs were identified using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05 and |log<sub>2</sub> fold change| &gt; 1| as cutoffs. Significantly up‐ and downregulated genes are shown in red and blue, respectively. The top 10 upregulated and top 10 downregulated DEGs are labelled. C, control; d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently CDVOnd‐infected DH82 cells.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="JCMM-30-e71409-g011.webp"/></fig><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0009" orientation="portrait"><label>FIGURE 9</label><caption><p>Top 15 enriched gene ontology biological process terms identified from differentially expressed genes in DH82Ondpi cells under hypoxic conditions compared to control conditions. (A) Up‐ and (B) down‐regulated terms in short term hypoxia (d1). (C) Up‐ and (D) down‐regulated terms in prolonged hypoxia (d3). Significance was considered using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05, and only terms with at least 5 associated genes were included. Bubble colour indicates enrichment significance, and bubble size reflects gene counts. C, control; d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently canine distemper virus strain Onderstepoort‐infected DH82 cells; H, hypoxia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="JCMM-30-e71409-g008.webp"/></fig><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0010" orientation="portrait"><label>FIGURE 10</label><caption><p>Top 15 enriched gene ontology biological process terms identified from differentially expressed genes in DH82Ondpi cells under starving conditions compared to control conditions. (A) Up‐ and (B) down‐regulated terms in short term starvation (d1). (C) Up‐ and (D) down‐regulated terms in prolonged starvation (d3). Significance was considered using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05, and only terms with at least 5 associated genes were included. Bubble colour indicates enrichment significance, and bubble size reflects gene counts. C, control; d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently canine distemper virus strain Onderstepoort‐infected DH82 cells; S, starvation.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="JCMM-30-e71409-g010.webp"/></fig><fig position="float" fig-type="FIGURE" id="jcmm71409-fig-0011" orientation="portrait"><label>FIGURE 11</label><caption><p>Top 15 enriched gene ontology biological process terms identified from differentially expressed genes in DH82Ondpi cells after prolonged culture compared to short term culture under various conditions. (A) Up‐ and (B) down‐regulated terms in control conditions over time. (C) Up‐ and (D) down‐regulated terms in hypoxia over time. (E) Up‐ and (F) down‐regulated terms in starvation over time. Significance was considered using an adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05, and only terms with at least 5 associated genes were included. Bubble colour indicates enrichment significance, and bubble size reflects gene counts. C, control; d1, day 1; d3, day 3; DH82, canine histiocytic sarcoma cells; DH82Ondpi, persistently canine distemper virus strain Onderstepoort‐infected DH82 cells; H, hypoxia; S, starvation.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="JCMM-30-e71409-g009.webp"/></fig><table-wrap position="float" id="jcmm71409-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Differentially expressed genes and functional annotation clusters (KEGG pathways) in DH82Ondpi cells cultured under various conditions compared to control conditions ranked by false discovery rate.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Comparisons</th><th align="center" valign="bottom" rowspan="1" colspan="1">Upregulation (FDR value)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Downregulation (FDR value)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Short‐term hypoxia (1d) (total: 1068, Up: 372, Down: 696)</td><td align="center" valign="top" rowspan="1" colspan="1">TNF signalling pathway (&lt; 0.001), pathways in cancer (&lt; 0.001), PI3K‐Akt signalling pathway (&lt; 0.001), NF‐kappa B signalling pathway (&lt; 0.001), MAPK signalling pathway (&lt; 0.001), breast cancer (&lt; 0.001), IL‐17 signalling pathway (&lt; 0.001), alcoholic liver disease (&lt; 0.001), cytoskeleton in muscle cells (&lt; 0.001), JAK–STAT signalling pathway (&lt; 0.001)</td><td align="center" valign="top" rowspan="1" colspan="1">n.s.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Short‐term starvation (1d) (total: 1028, Up: 364, Down: 664)</td><td align="center" valign="top" rowspan="1" colspan="1">Cytokine‐cytokine receptor interaction (&lt; 0.001), Epstein–Barr virus infection (&lt; 0.001), viral protein interaction with cytokine and cytokine receptor (&lt; 0.001), Complement and coagulation cascades (&lt; 0.05), Allograft rejection (&lt; 0.05), Type I diabetes mellitus (&lt; 0.05), cell adhesion molecules (&lt; 0.05)</td><td align="center" valign="top" rowspan="1" colspan="1">Negative regulation of cell population proliferation (&lt; 0.001)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Prolonged hypoxia (3d) (total: 1102, Up: 551, Down: 551)</td><td align="center" valign="top" rowspan="1" colspan="1">Cytokine‐cytokine receptor interaction (&lt; 0.001), cell cycle (&lt; 0.001), IL‐17 signalling pathway (&lt; 0.001), malaria (&lt; 0.001), TNF signalling pathway (&lt; 0.001), rheumatoid arthritis (&lt; 0.001), cellular senescence (&lt; 0.001), pathways in cancer (&lt; 0.01), NF‐kappa B signalling pathway (&lt; 0.01), viral protein interaction with cytokine and cytokine receptor (&lt; 0.01)</td><td align="center" valign="top" rowspan="1" colspan="1">Herpes simplex virus 1 infection (&lt; 0.001), Epstein–Barr virus infection (&lt; 0.001), Influenza A (&lt; 0.01), calcium signalling pathway (&lt; 0.01), alcoholic liver disease (&lt; 0.01), NOD‐like receptor signalling pathway (&lt; 0.01), antigen processing and presentation (&lt; 0.01), viral protein interaction with cytokine and cytokine receptor (&lt; 0.01), measles (&lt; 0.01), viral myocarditis (&lt; 0.01)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Prolonged starvation (3d) (total: 1084) Up: 514Down: 570</td><td align="center" valign="top" rowspan="1" colspan="1">Cell cycle (&lt; 0.001), DNA replication (&lt; 0.001), cytokine‐cytokine receptor interaction (&lt; 0.001), Fanconi anaemia pathway (&lt; 0.01), viral protein interaction with cytokine and cytokine receptor (&lt; 0.05), homologous recombination (&lt; 0.05), complement and coagulation cascades (&lt; 0.05)</td><td align="center" valign="top" rowspan="1" colspan="1">Central carbon metabolism in cancer (&lt; 0.05), pathways in cancer (&lt; 0.05), Ras signalling pathway (&lt; 0.05)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Control over time (total: 1322) Up: 480 Down: 842</td><td align="center" valign="top" rowspan="1" colspan="1">n.s.</td><td align="center" valign="top" rowspan="1" colspan="1">Cell cycle (&lt; 0.001), DNA replication (&lt; 0.001), Fanconi anaemia pathway (&lt; 0.001), mismatch repair (&lt; 0.001), viral protein interaction with cytokine and cytokine receptor (&lt; 0.001), oocyte meiosis (&lt; 0.001), base excision repair (&lt; 0.01), steroid biosynthesis (&lt; 0.01), homologous recombination (&lt; 0.01), cellular senescence (&lt; 0.01)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoxia over time (total: 1555) Up: 832 Down: 723</td><td align="center" valign="top" rowspan="1" colspan="1">n.s.</td><td align="center" valign="top" rowspan="1" colspan="1">Steroid biosynthesis (&lt; 0.001), chemokine signalling pathway (&lt; 0.001), Epstein–Barr virus infection (&lt; 0.001), complement and coagulation cascades (&lt; 0.001), haematopoietic cell lineage (&lt; 0.001), Herpes simplex virus 1 infection (&lt; 0.01), viral protein interaction with cytokine and cytokine receptor (&lt; 0.01), Pertussis (&lt; 0.01), Toll‐like receptor signalling pathway (&lt; 0.01), cell adhesion molecules (&lt; 0.01)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Starvation over time (total: 849) Up: 296 Down: 553</td><td align="center" valign="top" rowspan="1" colspan="1">n.s.</td><td align="center" valign="top" rowspan="1" colspan="1">Steroid biosynthesis (&lt; 0.001), cell cycle (&lt; 0.001), DNA replication (&lt; 0.001), Fanconi anaemia pathway (&lt; 0.001), cytokine‐cytokine receptor interaction (&lt; 0.05), homologous recombination (&lt; 0.05), viral protein interaction with cytokine and cytokine receptor (&lt; 0.05)</td></tr></tbody></table><table-wrap-foot id="jcmm71409-ntgp-0004"><fn id="jcmm71409-note-0004"><p>Abbreviations: C, control; d1, day 1; d3, day 3; DH82Ondpi, persistently canine distemper virus‐infected canine histiocytic sarcoma cells; FDR, False Discovery Rate; H, hypoxia; n.s., no significantly enriched KEGG pathways; S, starvation.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion" id="jcmm71409-sec-0018"><label>4</label><title>Discussion</title><p>Canine distemper virus (CDV) has shown promising oncolytic potential and has been explored as an alternative tumour treatment [<xref rid="jcmm71409-bib-0014" ref-type="bibr">14</xref>, <xref rid="jcmm71409-bib-0015" ref-type="bibr">15</xref>, <xref rid="jcmm71409-bib-0020" ref-type="bibr">20</xref>]. This study focuses on transcriptomic changes in persistently CDV‐infected canine histiocytic sarcoma cells (DH82) cultured under various conditions to model virotherapy responses across distinct areas within a solid tumour. Comparisons between infected and non‐infected cells under the same conditions simulated virotherapy effects on non‐infected tumour cells, whereas comparisons between infected cells across culture conditions reflected zone‐specific adaptation after virotherapy, including potential resistance. In this study, persistently CDV‐infected DH82 cells with infection rates exceeding 90% were utilized to ensure the maximum effect of CDV infection [<xref rid="jcmm71409-bib-0026" ref-type="bibr">26</xref>]. Short‐ and prolonged exposure to modified culture conditions were designed to simulate intermediate and central tumour regions, respectively, while standard conditions reflected the tumour periphery. This approach is conceptually consistent with previous studies that simulated tumour microenvironment‐like conditions of solid tumours to investigate the effects of hypoxia, nutrient deprivation, and increased acidity on pancreatic tumour cell metabolism and behaviour or transcriptomic alterations in canine histiocytic sarcoma cells [<xref rid="jcmm71409-bib-0024" ref-type="bibr">24</xref>, <xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>].</p><p>The impact of oncolytic virotherapy on different zones of canine HS in vitro, compared to non‐infected cells indicated that CDV induced obvious transcriptomic alterations with both culture conditions and duration of exposure significantly influencing gene expression profiles. Persistently CDV‐infected DH82 cells exhibited more DEGs than non‐infected cells, particularly under starvation with the highest number observed during short‐term starvation. These findings suggest that CDV infection might increase cellular sensitivity to environmental stress, leading to enhanced transcriptional responses. The pronounced response to short‐term starvation indicates a rapid adaptive capacity to nutrient deprivation in CDV‐infected neoplastic cells, a response not observed in non‐infected DH82 cells [<xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>]. Similar responses have been observed in other cancer models. For example, short‐term starvation has been shown to enhance the sensitivity of breast cancer cell lines to chemotherapy [<xref rid="jcmm71409-bib-0029" ref-type="bibr">29</xref>], and colorectal carcinoma cell lines to oncolytic measles virus [<xref rid="jcmm71409-bib-0010" ref-type="bibr">10</xref>].</p><p>Functional enrichment revealed that upregulated genes in infected compared to non‐infected DH82 cells were under all conditions (control, hypoxia, and starvation) at all time points mainly involved in biological processes related to immune processes including defence response, response to stimuli, and pro‐inflammatory responses, particularly pathogen associated molecular pattern (PAMP) pathways such as Toll‐like receptor (TLR), Nod‐like receptor (NLR), and RIG‐I‐like receptor (RLR) signalling [<xref rid="jcmm71409-bib-0030" ref-type="bibr">30</xref>]. Obviously, regulation of immune system processes represented one of the most consistently enriched biological processes across all conditions, suggesting a core cellular response to CDV infection independent of the culture conditions. This suggests that CDV infection could enhance the activation of immune pathways in all areas of solid tumours. Consistent with previous findings, immune‐related genes were significantly up‐regulated following CDV infection in DH82 cells across different viral strains [<xref rid="jcmm71409-bib-0015" ref-type="bibr">15</xref>, <xref rid="jcmm71409-bib-0031" ref-type="bibr">31</xref>]. CDV infection modulates cytokine responses, including IL‐18 and IL‐7 signalling, promotes antigen‐specific immunity [<xref rid="jcmm71409-bib-0019" ref-type="bibr">19</xref>, <xref rid="jcmm71409-bib-0032" ref-type="bibr">32</xref>], and influences macrophage‐related immune gene expression, involving both M1 and M2 polarization [<xref rid="jcmm71409-bib-0015" ref-type="bibr">15</xref>]. Moreover, transplantation of DH82Ondpi cells displayed a spontaneous tumour regression after an initial tumour formation in immunocompromised mice, supporting a potential immunomodulatory effect [<xref rid="jcmm71409-bib-0020" ref-type="bibr">20</xref>].</p><p>In the context of host immune cells recognizing and detecting viral infections and initiating an immune response, pathogen‐recognition receptors (PRRs) including TLRs, RLRs, and NLRs, are crucial components, leading to the activation of the nuclear factor κB (NF‐κB), mitogen‐activated protein kinase (MAPK), and interferon regulatory factors [<xref rid="jcmm71409-bib-0030" ref-type="bibr">30</xref>]. Similarly, previous studies revealed that one of the significantly involved pathways in CDV infections is the NF‐κB pathway, contributing to innate immune response and antiviral defence [<xref rid="jcmm71409-bib-0031" ref-type="bibr">31</xref>, <xref rid="jcmm71409-bib-0033" ref-type="bibr">33</xref>]. The RLRs family involves DExDH box RNA helicases (DDX/DHX) such as RIG‐I, MDA‐5, and LGP‐2 genes. RIG‐I (<italic toggle="yes">DDX58</italic>) is associated with the recognition of many viruses such as measles and Newcastle disease virus [<xref rid="jcmm71409-bib-0034" ref-type="bibr">34</xref>]. Moreover, the combination of RIG‐I and MDA‐5 can induce IFN responses in human measles virus infection [<xref rid="jcmm71409-bib-0035" ref-type="bibr">35</xref>]. Based on these observations, pathway enrichment analyses revealed that most up‐regulated genes in this study were involved in RIG‐I and TLR signalling pathways, indicating a DH82 cell response to CDV infection through PAMP‐mediated pathways. Obviously, <italic toggle="yes">DDX60</italic> gene, which encodes a DDX/DHX box RNA helicase, was the most upregulated gene across all conditions and likely plays a key role in CDV‐induced antiviral responses, as it has been reported that RIG‐I‐ or MDA5‐dependent expression of Type I IFN was enhanced by <italic toggle="yes">DDX60</italic> expression [<xref rid="jcmm71409-bib-0036" ref-type="bibr">36</xref>]. In addition, recent studies have also reported that <italic toggle="yes">DDX60</italic> expression is associated with tumour progression and immune signalling pathways in several tumour types such as human pancreatic cancer, which is one of the most aggressive malignancies [<xref rid="jcmm71409-bib-0037" ref-type="bibr">37</xref>], suggesting that its upregulation may influence both antiviral and tumour‐related cellular processes [<xref rid="jcmm71409-bib-0036" ref-type="bibr">36</xref>, <xref rid="jcmm71409-bib-0037" ref-type="bibr">37</xref>].</p><p>Previous studies have demonstrated that oncolytic viruses can inhibit tumour angiogenesis, thus enhancing antitumor effects. For example, IL‐12‐expressing herpes simplex virus (HSV) suppresses angiogenesis and reduces tumour volume in a murine squamous cell carcinoma model [<xref rid="jcmm71409-bib-0038" ref-type="bibr">38</xref>]. Likewise, CDV reduces microvessel density in canine HS xenografts most likely through oxidative stress–induced dysregulation of HIF‐1α as demonstrated in vitro [<xref rid="jcmm71409-bib-0015" ref-type="bibr">15</xref>, <xref rid="jcmm71409-bib-0021" ref-type="bibr">21</xref>]. Consistent with these observations, the present study revealed a significant downregulation of genes associated with circulatory system development in persistently CDV‐infected DH82 cells across all conditions and time points compared to non‐infected controls. Among all genes, parvin alpha (<italic toggle="yes">PARVA</italic>) was the most downregulated gene across all conditions compared to non‐infected controls. <italic toggle="yes">PARVA</italic> has been involved in tumour progression, angiogenesis, and metastasis through integrin‐linked kinase (ILK)‐Akt‐VEGF signalling, including enhanced endothelial tube formation, which reflects the angiogenic potential relevant to vessel development in solid tumours [<xref rid="jcmm71409-bib-0039" ref-type="bibr">39</xref>, <xref rid="jcmm71409-bib-0040" ref-type="bibr">40</xref>]. Moreover, <italic toggle="yes">PARVA</italic> overexpression enhanced angiogenesis and metastasis in a mouse model of pulmonary adenocarcinoma [<xref rid="jcmm71409-bib-0039" ref-type="bibr">39</xref>]. These data support that a downregulation of <italic toggle="yes">PARVA</italic> might contribute to the anti‐angiogenic effect observed following CDV infection.</p><p>Moreover, one of the additional hallmarks of cancer is metabolic reprogramming, which is essential for the regulation of cellular energy supply and is connected to oncogenic pathways [<xref rid="jcmm71409-bib-0041" ref-type="bibr">41</xref>, <xref rid="jcmm71409-bib-0042" ref-type="bibr">42</xref>]. Numerous studies have investigated the dysregulated metabolism of tumour cells, as well as the pathways involved in restricted microenvironments, particularly a hallmark shift to glycolytic metabolism through glucose uptake, lactate production and mitochondrial respiration that support cell survival [<xref rid="jcmm71409-bib-0041" ref-type="bibr">41</xref>, <xref rid="jcmm71409-bib-0042" ref-type="bibr">42</xref>]. Nonetheless, this study demonstrated that CDV infection resulted in a decrease of gene expression in pathways linked to metabolism and cancer including the PI3K‐Akt signalling pathway compared to non‐infected controls. The latter signalling pathway interferes with cell proliferation, survival, metabolism, and angiogenesis across a range of tumours and is utilized for targeted therapy strategies [<xref rid="jcmm71409-bib-0007" ref-type="bibr">7</xref>, <xref rid="jcmm71409-bib-0043" ref-type="bibr">43</xref>]. Previous studies investigated the combination of inhibiting the PI3K‐Akt signalling pathway with oncolytic viruses to enhance the therapeutic efficacy of virotherapies, particularly in glioblastoma and other malignancies such as osteosarcoma [<xref rid="jcmm71409-bib-0012" ref-type="bibr">12</xref>, <xref rid="jcmm71409-bib-0044" ref-type="bibr">44</xref>]. These results collectively suggest that CDV infection exhibits oncolytic effects in all areas of solid tumours by stimulating the immune system, suppressing angiogenesis and adapting metabolic processes and pathways. These findings are in accordance with several studies showing an attenuation of HIF signalling and angiogenic pathways after oncolytic viral infections, including in vitro reovirus infection in human colon and renal carcinoma cells and in vivo adenovirus studies in solid tumour models such as human colon and lung carcinoma [<xref rid="jcmm71409-bib-0045" ref-type="bibr">45</xref>, <xref rid="jcmm71409-bib-0046" ref-type="bibr">46</xref>].</p><p>Finally, another considered aspect is that transcriptomic changes in infected cells reflect distinct zone‐specific responses compared to control conditions. In the simulated central zone, the lack of oxygen and nutrients was associated with a decline in cell numbers. However, pathways enriched under hypoxic conditions were linked to upregulated cell movement and vasculature development, together with downregulated immune‐related processes, suggesting adaptive transcriptional remodelling potentially associated with tumour progression [<xref rid="jcmm71409-bib-0047" ref-type="bibr">47</xref>], while cell death‐related processes were also upregulated. Although hypoxia has been widely reported to suppress tumour cell proliferation [<xref rid="jcmm71409-bib-0048" ref-type="bibr">48</xref>, <xref rid="jcmm71409-bib-0049" ref-type="bibr">49</xref>], prolonged hypoxia may induce adaptive transcriptional responses that prepare cells for survival and later recovery, as demonstrated by increased growth of human colon carcinoma cells after 2 weeks of hypoxia compared to normoxic conditions, indicating long‐term adaptive responses [<xref rid="jcmm71409-bib-0050" ref-type="bibr">50</xref>]. Furthermore, the observed enrichment of cell cycle‐related processes may reflect adaptive transcriptional responses to hypoxic stress, as hypoxia is known to interact with cell cycle control mechanisms that support cellular survival and maintain replication fidelity rather than directly indicating increased proliferation [<xref rid="jcmm71409-bib-0051" ref-type="bibr">51</xref>]. In contrast, starvation primarily upregulated cell cycle and immune system processes, while downregulated circulatory system development, likely enhancing the oncolytic efficacy [<xref rid="jcmm71409-bib-0010" ref-type="bibr">10</xref>, <xref rid="jcmm71409-bib-0052" ref-type="bibr">52</xref>]. Although starvation has been associated with reduced proliferation in various cancer cells, the responses are tumour‐type dependent [<xref rid="jcmm71409-bib-0052" ref-type="bibr">52</xref>, <xref rid="jcmm71409-bib-0053" ref-type="bibr">53</xref>, <xref rid="jcmm71409-bib-0054" ref-type="bibr">54</xref>]. Notably, pancreatic and colon cancer cell lines, as well as canine histiocytic sarcoma cells (DH82 cells) exhibit resistance to nutrient deprivation during the first 36 h. In contrast, liver carcinoma cells rapidly decline within this timeframe [<xref rid="jcmm71409-bib-0027" ref-type="bibr">27</xref>, <xref rid="jcmm71409-bib-0053" ref-type="bibr">53</xref>]. These findings align with previous reports on stress‐adaptive mechanisms [<xref rid="jcmm71409-bib-0006" ref-type="bibr">6</xref>, <xref rid="jcmm71409-bib-0051" ref-type="bibr">51</xref>, <xref rid="jcmm71409-bib-0055" ref-type="bibr">55</xref>, <xref rid="jcmm71409-bib-0056" ref-type="bibr">56</xref>] and signalling pathways in response to metabolic stress that regulates downstream cellular responses [<xref rid="jcmm71409-bib-0057" ref-type="bibr">57</xref>, <xref rid="jcmm71409-bib-0058" ref-type="bibr">58</xref>].</p><p>In the intermediate zone, similar to the simulated central zone, proliferation‐, immune‐, and angiogenesis‐related processes, as well as pathways in cancer, were dysregulated, indicating that viral oncolytic properties are influenced by microenvironmental conditions. Reduced immune system activation under hypoxic conditions has been described in both non‐tumour tissue and in tumours where hypoxia‐inducible factors contribute to immune escape [<xref rid="jcmm71409-bib-0047" ref-type="bibr">47</xref>, <xref rid="jcmm71409-bib-0059" ref-type="bibr">59</xref>]. This possible immune escape might limit the treatment efficacy of an oncolytic virotherapy. However, on the other hand, hypoxia‐induced necrosis of tumour cells might enhance the antigenic potential of infected neoplastic cells inducing an increased inflammatory cell infiltration. A similar effect has been observed in a subcutaneous murine xenotransplantation of DH82Ondpi cells. In this model, xenotransplanted DH82Ondpi cells initially led to a tumour formation like non‐infected DH82 cell transplants. While the latter showed a progressive growth, the DH82Ondpi xenotransplants completely regressed spontaneously [<xref rid="jcmm71409-bib-0015" ref-type="bibr">15</xref>]. Histologically, the inflammatory cell infiltrates in DH82Ondpi xenotransplants were much stronger than in non‐infected tumours and were interpreted to favour regression. To enhance this intratumoral infiltration with macrophages, a strain of CDVOnd was genetically engineered to express granulocyte‐macrophage colony stimulating factor (GM‐CSF; CDVOnd<sup>neon/GM‐CSF</sup>) [<xref rid="jcmm71409-bib-0060" ref-type="bibr">60</xref>]. Unfortunately, the effect of this virus strain on canine histiocytic sarcoma cells has only been characterized in vitro so far. Taken together, this study demonstrates that CDV infection induces transcriptomic alterations depending on culture conditions in canine histiocytic sarcoma cells indicating tumour zone‐specific responses to oncolytic virotherapy in solid tumours. Notably, CDV infection elicited conserved core effects across all simulated tumour zones, including activation of immune responses and suppression of angiogenesis, highlighting its therapeutic potential. In addition, hypoxia could be a main cause of tumour progression following oncolytic virotherapy through a variety of mechanisms [<xref rid="jcmm71409-bib-0051" ref-type="bibr">51</xref>] including activation of angiogenesis and pathways in cancer progression including transduction signalling pathways that promote tumour progression and metastasis in all zones of solid tumours [<xref rid="jcmm71409-bib-0047" ref-type="bibr">47</xref>, <xref rid="jcmm71409-bib-0051" ref-type="bibr">51</xref>, <xref rid="jcmm71409-bib-0058" ref-type="bibr">58</xref>]. However, it must be taken into account that the present study focuses on persistently CDV infected cells, which constantly show more than 90% infected cells to achieve the maximum effect. The persistent infection of the cells could lead to epigenetic and/or transcriptomic changes that might not occur after an acute infection, which limits the transferability of the results to a possible in vivo treatment of spontaneous canine histiocytic sarcomas. Therefore, further studies including ex vivo spontaneous canine histiocytic sarcoma samples with acute infections as an intermediate step are necessary to clarify the underlying mechanisms and identify specific genes that may serve as therapeutic targets or combination approaches to enhance the efficacy of CDV‐based virotherapy in canine histiocytic sarcomas and potentially other malignancies.</p></sec><sec id="jcmm71409-sec-0024"><title>Author Contributions</title><p>
+<bold>Thanaporn Asawapattanakul:</bold> conceptualization, methodology, formal analysis, investigation, data curation, visualization, writing – original draft, writing – review and editing. <bold>Klaus Schughart:</bold> methodology, formal analysis, writing – review and editing. <bold>Robert Geffers:</bold> methodology, validation, formal analysis, investigation, data curation, writing – original draft, writing – review and editing. <bold>Maren von Köckritz‐Blickwede:</bold> methodology, validation, investigation, resources, writing – original draft, writing – review and editing. <bold>Federico Armando:</bold> conceptualization, methodology, investigation, writing – original draft, writing – review and editing. <bold>Wolfgang Baumgärtner:</bold> conceptualization, validation, resources, funding acquisition, project administration, supervision, writing – original draft, writing – review and editing. <bold>Christina Puff:</bold> conceptualization, methodology, validation, formal analysis, investigation, data curation, project administration, supervision, writing – original draft, writing – review and editing.</p></sec><sec id="jcmm71409-sec-0020"><title>Funding</title><p>We acknowledge financial support from the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)—398066876/GRK 2485/2, Research Training Group VIPER. This study was also supported by intramural grants from the Helmholtz Association (Program Infection and Immunity) awarded to Klaus Schughart. Thanaporn Asawapattanakul received a scholarship from the Royal Thai Government.</p></sec><sec sec-type="COI-statement" id="jcmm71409-sec-0019"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jcmm71409-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1:</bold> Schematic overview of the experimental design. Canine distemper virus‐infected and non‐infected canine histiocytic sarcoma cells (DH82 cells) were cultured under three conditions (standard (C), hypoxia (H) and starvation (S)) and harvested at two time points (1 day and 3 days).</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCMM-30-e71409-s006.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jcmm71409-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold> The top 20 up‐ and down‐regulated expressed genes in DH82Ondpi cells cultured under standard conditions compared to non‐infected cells at day 1 and day 3.</p><p>
+<bold>Table S2:</bold> The top 20 up‐ and down‐regulated expressed genes in DH82Ondpi cells cultured under hypoxic conditions compared to non‐infected cells at day 1 and day 3.</p><p>
+<bold>Table S3:</bold> The top 20 up‐ and down‐regulated expressed genes in DH82Ondpi cells cultured under starving conditions compared to non‐infected cells at day 1 and day 3.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCMM-30-e71409-s004.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jcmm71409-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S4:</bold> Number of significantly enriched GO terms and KEGG pathways in DH82Ondpi cell cultures cultured under hypoxic, starving and control conditions for different time frames.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCMM-30-e71409-s007.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jcmm71409-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S5:</bold> Gene ontology terms of significantly differentially expressed genes in DH82Ondpi cells cultured under hypoxic, starving and control conditions for different time frames.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCMM-30-e71409-s002.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jcmm71409-supitem-0005" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S6:</bold> KEGG pathways of significantly differentially expressed genes in DH82Ondpi cells under hypoxic, starving and control conditions for different time frames.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCMM-30-e71409-s003.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jcmm71409-supitem-0006" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S7:</bold> The 63 upregulated gene symbols that overlap in the GO terms regulation of immune system process in DH82 cells persistently infected with CDVOnd cultured under standard, hypoxic and starving conditions for short‐ and prolonged exposure, compared to non‐infected DH82 cells.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCMM-30-e71409-s005.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jcmm71409-supitem-0007" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S8:</bold> The 49 downregulated gene symbols that overlap in the GO terms circular system development in DH82 cells persistently infected with CDVOnd cultured under standard, hypoxic and starving conditions for short‐ and prolonged exposure, compared to non‐infected DH82 cells.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCMM-30-e71409-s001.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="jcmm71409-sec-0023"><title>Acknowledgements</title><p>The authors would like to thank Danuta Waschke and Kerstin Schöne for their excellent technical support. We acknowledge financial support from the Open Access Publication Fund of the University of Veterinary Medicine, Hannover, Foundation. Thanaporn Asawapattanakul was supported by the Hannover Graduate School for Neurosciences, Infection Medicine and Veterinary Sciences (HGNI) of the University of Veterinary Medicine Hannover (TiHo).</p></ack><sec sec-type="data-availability" id="jcmm71409-sec-0022"><title>Data Availability Statement</title><p>Raw sequence reads and a normalized expression matrix are available at the GEO public database (GEO), ID: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE183324">GSE183324</ext-link>.</p></sec><ref-list content-type="cited-references" id="jcmm71409-bibl-0001"><title>References</title><ref id="jcmm71409-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0001">
+<string-name name-style="western">
+<given-names>V. K.</given-names>
+<surname>Affolter</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Moore</surname>
+</string-name>, “<article-title>Localized and Disseminated Histiocytic Sarcoma of Dendritic Cell Origin in Dogs</article-title>,” <source>Veterinary Pathology</source>
+<volume>39</volume> (<year>2002</year>): <fpage>74</fpage>–<lpage>83</lpage>, <pub-id pub-id-type="doi">10.1354/vp.39-1-74</pub-id>.<pub-id pub-id-type="pmid">12102221</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0002">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Toyoda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Vernau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Sturges</surname>
+</string-name>, et al., “<article-title>Clinicopathological Characteristics of Histiocytic Sarcoma Affecting the Central Nervous System in Dogs</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>34</volume> (<year>2020</year>): <fpage>828</fpage>–<lpage>837</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15673</pub-id>.<pub-id pub-id-type="pmcid">PMC7096655</pub-id><pub-id pub-id-type="pmid">31919895</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0003">
+<string-name name-style="western">
+<given-names>N. G.</given-names>
+<surname>Dervisis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kiupel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Qin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Cesario</surname>
+</string-name>, “<article-title>Clinical Prognostic Factors in Canine Histiocytic Sarcoma</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>15</volume> (<year>2017</year>): <fpage>1171</fpage>–<lpage>1180</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12252</pub-id>.<pub-id pub-id-type="pmid">27334037</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0004">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Odatzoglou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kearns</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Pittaway</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Dobson</surname>
+</string-name>, “<article-title>Impact of Palliative‐Intent Radiotherapy With or Without Chemotherapy on Lameness in Flat Coat Retrievers With Localised Periarticular Histiocytic Sarcoma–a Retrospective Cohort, Single Institution Study</article-title>,” <source>Veterinary and Comparative Oncology</source>
+<volume>22</volume> (<year>2024</year>): <fpage>22</fpage>–<lpage>29</lpage>, <pub-id pub-id-type="doi">10.1111/vco.12942</pub-id>.<pub-id pub-id-type="pmid">37935625</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0005">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Saint‐Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Castañeda‐Patlán</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Robles‐Flores</surname>
+</string-name>, “<article-title>The Role of Hypoxia Inducible Factors in Cancer Resistance</article-title>,” <source>Journal of Cellular Signaling</source>
+<volume>2</volume> (<year>2017</year>): <elocation-id>154</elocation-id>, <pub-id pub-id-type="doi">10.4172/2576-1471.1000154</pub-id>.</mixed-citation></ref><ref id="jcmm71409-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0006">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Osawa</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shibuya</surname>
+</string-name>, “<article-title>Targeting Cancer Cells Resistant to Hypoxia and Nutrient Starvation to Improve Anti‐Angiogeneic Therapy</article-title>,” <source>Cell Cycle</source>
+<volume>12</volume> (<year>2013</year>): <fpage>2519</fpage>–<lpage>2520</lpage>, <pub-id pub-id-type="doi">10.4161/cc.25729</pub-id>.<pub-id pub-id-type="pmcid">PMC3865031</pub-id><pub-id pub-id-type="pmid">23907114</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0007">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Courtnay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Ngo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Malik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ververis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Tortorella</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. C.</given-names>
+<surname>Karagiannis</surname>
+</string-name>, “<article-title>Cancer Metabolism and the Warburg Effect: The Role of HIF‐1 and PI3K</article-title>,” <source>Molecular Biology Reports</source>
+<volume>42</volume> (<year>2015</year>): <fpage>841</fpage>–<lpage>851</lpage>, <pub-id pub-id-type="doi">10.1007/s11033-015-3858-x</pub-id>.<pub-id pub-id-type="pmid">25689954</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0008">
+<string-name name-style="western">
+<given-names>H.‐R.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐J.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Lipid Metabolic Reprogramming in Tumor Microenvironment: From Mechanisms to Therapeutics</article-title>,” <source>Journal of Hematology &amp; Oncology</source>
+<volume>16</volume> (<year>2023</year>): <fpage>103</fpage>, <pub-id pub-id-type="doi">10.1186/s13045-023-01498-2</pub-id>.<pub-id pub-id-type="pmcid">PMC10498649</pub-id><pub-id pub-id-type="pmid">37700339</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0009">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Advanced Cancer Starvation Therapy by Simultaneous Deprivation of Lactate and Glucose Using a MOF Nanoplatform</article-title>,” <source>Advancement of Science</source>
+<volume>8</volume> (<year>2021</year>): <elocation-id>2101467</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202101467</pub-id>.<pub-id pub-id-type="pmcid">PMC8498878</pub-id><pub-id pub-id-type="pmid">34363341</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0010">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Scheubeck</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Berchtold</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Smirnow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schenk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Beil</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>U. M.</given-names>
+<surname>Lauer</surname>
+</string-name>, “<article-title>Starvation‐Induced Differential Virotherapy Using an Oncolytic Measles Vaccine Virus</article-title>,” <source>Viruses</source>
+<volume>11</volume> (<year>2019</year>): <elocation-id>614</elocation-id>, <pub-id pub-id-type="doi">10.3390/v11070614</pub-id>.<pub-id pub-id-type="pmcid">PMC6669668</pub-id><pub-id pub-id-type="pmid">31284426</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0011">
+<string-name name-style="western">
+<given-names>A. I.</given-names>
+<surname>Engleberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐T.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. Z.</given-names>
+<surname>Schall</surname>
+</string-name>, et al., “<article-title>Transcriptome Analysis of Canine Histiocytic Sarcoma Tumors and Cell Lines Reveals Multiple Targets for Therapy</article-title>,” <source>Cancers</source>
+<volume>17</volume> (<year>2025</year>): <elocation-id>954</elocation-id>, <pub-id pub-id-type="doi">10.3390/cancers17060954</pub-id>.<pub-id pub-id-type="pmcid">PMC11940154</pub-id><pub-id pub-id-type="pmid">40149290</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0012">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Jiang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhou</surname>
+</string-name>, “<article-title>The Phosphoinositide 3‐Kinase Inhibitor ZSTK474 Increases the Susceptibility of Osteosarcoma Cells to Oncolytic Vesicular Stomatitis Virus VSVΔ51 via Aggravating Endoplasmic Reticulum Stress</article-title>,” <source>Bioengineered</source>
+<volume>12</volume> (<year>2021</year>): <fpage>11847</fpage>–<lpage>11857</lpage>, <pub-id pub-id-type="doi">10.1080/21655979.2021.1999372</pub-id>.<pub-id pub-id-type="pmcid">PMC8809975</pub-id><pub-id pub-id-type="pmid">34720036</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0013">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Chiocca</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Caligiuri</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yu</surname>
+</string-name>, “<article-title>The Emerging Field of Oncolytic Virus‐Based Cancer Immunotherapy</article-title>,” <source>Trends Cancer</source>
+<volume>9</volume> (<year>2023</year>): <fpage>122</fpage>–<lpage>139</lpage>, <pub-id pub-id-type="doi">10.1016/j.trecan.2022.10.003</pub-id>.<pub-id pub-id-type="pmcid">PMC9877109</pub-id><pub-id pub-id-type="pmid">36402738</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0014">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Armando</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fayyad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Arms</surname>
+</string-name>, et al., “<article-title>Intratumoral Canine Distemper Virus Infection Inhibits Tumor Growth by Modulation of the Tumor Microenvironment in a Murine Xenograft Model of Canine Histiocytic Sarcoma</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>22</volume> (<year>2021</year>): <elocation-id>3578</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms22073578</pub-id>.<pub-id pub-id-type="pmcid">PMC8037597</pub-id><pub-id pub-id-type="pmid">33808256</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0015">
+<string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Pfankuche</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Spitzbarth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lapp</surname>
+</string-name>, et al., “<article-title>Reduced Angiogenic Gene Expression in Morbillivirus‐Triggered Oncolysis in a Translational Model for Histiocytic Sarcoma</article-title>,” <source>Journal of Cellular and Molecular Medicine</source>
+<volume>21</volume> (<year>2017</year>): <fpage>816</fpage>–<lpage>830</lpage>, <pub-id pub-id-type="doi">10.1111/jcmm.13023</pub-id>.<pub-id pub-id-type="pmcid">PMC5345635</pub-id><pub-id pub-id-type="pmid">27860224</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0016">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Xiong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐M.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.‐J.</given-names>
+<surname>Sun</surname>
+</string-name>, “<article-title>Tuning Cellular Metabolism for Cancer Virotherapy</article-title>,” <source>Cancer Letters</source>
+<volume>592</volume> (<year>2024</year>): <elocation-id>216924</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.canlet.2024.216924</pub-id>.<pub-id pub-id-type="pmid">38718886</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0017">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lapp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Pfankuche</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Baumgärtner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Puff</surname>
+</string-name>, “<article-title>Viral Oncolysis‐Can Insights From Measles Be Transferred to Canine Distemper Virus?</article-title>,” <source>Viruses</source>
+<volume>6</volume> (<year>2014</year>): <fpage>2340</fpage>–<lpage>2375</lpage>, <pub-id pub-id-type="doi">10.3390/v6062340</pub-id>.<pub-id pub-id-type="pmcid">PMC4074931</pub-id><pub-id pub-id-type="pmid">24921409</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0018">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Myers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Greiner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Harvey</surname>
+</string-name>, et al., “<article-title>Oncolytic Activities of Approved Mumps and Measles Vaccines for Therapy of Ovarian Cancer</article-title>,” <source>Cancer Gene Therapy</source>
+<volume>12</volume> (<year>2005</year>): <fpage>593</fpage>–<lpage>599</lpage>, <pub-id pub-id-type="doi">10.1038/sj.cgt.7700823</pub-id>.<pub-id pub-id-type="pmid">15746945</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0019">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zheng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Sun</surname>
+</string-name>, “<article-title>Viral Pathogenesis, Recombinant Vaccines, and Oncolytic Virotherapy: Applications of the Canine Distemper Virus Reverse Genetics System</article-title>,” <source>Viruses</source>
+<volume>12</volume> (<year>2020</year>): <elocation-id>339</elocation-id>, <pub-id pub-id-type="doi">10.3390/v12030339</pub-id>.<pub-id pub-id-type="pmcid">PMC7150803</pub-id><pub-id pub-id-type="pmid">32244946</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0020">
+<string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Lombardo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Armando</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Marek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Rohn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Baumgärtner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Puff</surname>
+</string-name>, “<article-title>Persistence of Infectious Canine Distemper Virus in Murine Xenotransplants of Canine Histiocytic Sarcoma Cells After Intratumoral Application</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>25</volume> (<year>2024</year>): <elocation-id>8297</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms25158297</pub-id>.<pub-id pub-id-type="pmcid">PMC11311720</pub-id><pub-id pub-id-type="pmid">39125874</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0021">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Armando</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gambini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Corradi</surname>
+</string-name>, et al., “<article-title>Oxidative Stress in Canine Histiocytic Sarcoma Cells Induced by an Infection With Canine Distemper Virus Led to a Dysregulation of HIF‐1α Downstream Pathway Resulting in a Reduced Expression of VEGF‐B <italic toggle="yes">In Vitro</italic>
+</article-title>,” <source>Viruses</source>
+<volume>12</volume> (<year>2020</year>): <elocation-id>200</elocation-id>, <pub-id pub-id-type="doi">10.3390/v12020200</pub-id>.<pub-id pub-id-type="pmcid">PMC7077254</pub-id><pub-id pub-id-type="pmid">32054075</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0022">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Armando</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gambini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Corradi</surname>
+</string-name>, et al., “<article-title>Mesenchymal to Epithelial Transition Driven by Canine Distemper Virus Infection of Canine Histiocytic Sarcoma Cells Contributes to a Reduced Cell Motility <italic toggle="yes">In Vitro</italic>
+</article-title>,” <source>Journal of Cellular and Molecular Medicine</source>
+<volume>24</volume> (<year>2020</year>): <fpage>9332</fpage>–<lpage>9348</lpage>, <pub-id pub-id-type="doi">10.1111/jcmm.15585</pub-id>.<pub-id pub-id-type="pmcid">PMC7417708</pub-id><pub-id pub-id-type="pmid">32627957</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0023">
+<string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Pfankuche</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sayed‐Ahmed</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. B.</given-names>
+<surname>Contioso</surname>
+</string-name>, et al., “<article-title>Persistent Morbillivirus Infection Leads to Altered Cortactin Distribution in Histiocytic Sarcoma Cells With Decreased Cellular Migration Capacity</article-title>,” <source>PLoS One</source>
+<volume>11</volume> (<year>2016</year>): <elocation-id>e0167517</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0167517</pub-id>.<pub-id pub-id-type="pmcid">PMC5135102</pub-id><pub-id pub-id-type="pmid">27911942</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0024">
+<string-name name-style="western">
+<given-names>G. L.</given-names>
+<surname>Gardner</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Stuart</surname>
+</string-name>, “<article-title>Tumor Microenvironment‐Like Conditions Alter Pancreatic Cancer Cell Metabolism and Behavior</article-title>,” <source>American Journal of Physiology. Cell Physiology</source>
+<volume>327</volume> (<year>2024</year>): <fpage>C959</fpage>–<lpage>C978</lpage>, <pub-id pub-id-type="doi">10.1152/ajpcell.00452.2024</pub-id>.<pub-id pub-id-type="pmid">39183564</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0025">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Najafi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Farhood</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mortezaee</surname>
+</string-name>, “<article-title>Cancer Stem Cells (CSCs) in Cancer Progression and Therapy</article-title>,” <source>Journal of Cellular Physiology</source>
+<volume>234</volume> (<year>2019</year>): <fpage>8381</fpage>–<lpage>8395</lpage>, <pub-id pub-id-type="doi">10.1002/jcp.27740</pub-id>.<pub-id pub-id-type="pmid">30417375</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0026">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Puff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Krudewig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Imbschweiler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Baumgärtner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Alldinger</surname>
+</string-name>, “<article-title>Influence of Persistent Canine Distemper Virus Infection on Expression of RECK, Matrix‐Metalloproteinases and Their Inhibitors in a Canine Macrophage/Monocytic Tumour Cell Line (DH82)</article-title>,” <source>Veterinary Journal</source>
+<volume>182</volume> (<year>2009</year>): <fpage>100</fpage>–<lpage>107</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2008.03.026</pub-id>.<pub-id pub-id-type="pmid">18684651</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0027">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Asawapattanakul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Schughart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>von Köckritz‐Blickwede</surname>
+</string-name>, et al., “<article-title>Transcriptomic Alterations of Canine Histiocytic Sarcoma Cells in Response to Different Stressors</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>26</volume> (<year>2025</year>): <elocation-id>6629</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms26146629</pub-id>.<pub-id pub-id-type="pmcid">PMC12294338</pub-id><pub-id pub-id-type="pmid">40724877</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0028">
+<string-name name-style="western">
+<given-names>S. X.</given-names>
+<surname>Ge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. W.</given-names>
+<surname>Son</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Yao</surname>
+</string-name>, “<article-title>iDEP: An Integrated Web Application for Differential Expression and Pathway Analysis of RNA‐Seq Data</article-title>,” <source>BMC Bioinformatics</source>
+<volume>19</volume> (<year>2018</year>): <fpage>534</fpage>, <pub-id pub-id-type="doi">10.1186/s12859-018-2486-6</pub-id>.<pub-id pub-id-type="pmcid">PMC6299935</pub-id><pub-id pub-id-type="pmid">30567491</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0029">
+<string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>Pateras</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Williams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. D.</given-names>
+<surname>Gianniou</surname>
+</string-name>, et al., “<article-title>Short Term Starvation Potentiates the Efficacy of Chemotherapy in Triple Negative Breast Cancer via Metabolic Reprogramming</article-title>,” <source>Journal of Translational Medicine</source>
+<volume>21</volume> (<year>2023</year>): <fpage>169</fpage>, <pub-id pub-id-type="doi">10.1186/s12967-023-03935-9</pub-id>.<pub-id pub-id-type="pmcid">PMC9983166</pub-id><pub-id pub-id-type="pmid">36869333</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0030">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Veklich</surname>
+</string-name>, “<article-title>Pattern‐Recognizing Receptors and the Innate Immune Response to Viral Infection</article-title>,” <source>Journal of V. N. Karazin Kharkiv National University, Series Medicine</source>
+<volume>36</volume> (<year>2018</year>): <fpage>96</fpage>–<lpage>102</lpage>, <pub-id pub-id-type="doi">10.26565/2313-6693-2018-36-13</pub-id>.</mixed-citation></ref><ref id="jcmm71409-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0031">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhao</surname>
+</string-name>, et al., “<article-title>RNA Sequencing Analyses of Gene Expressions in a Canine Macrophages Cell Line DH82 Infected With Canine Distemper Virus</article-title>,” <source>Infection, Genetics and Evolution</source>
+<volume>80</volume> (<year>2020</year>): <elocation-id>104206</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.meegid.2020.104206</pub-id>.<pub-id pub-id-type="pmid">31982604</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0032">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐g.</given-names>
+<surname>Yan</surname>
+</string-name>, et al., “<article-title>A Recombinant Canine Distemper Virus Expressing Interleukin‐7 Enhances Humoral Immunity</article-title>,” <source>Journal of General Virology</source>
+<volume>100</volume> (<year>2019</year>): <fpage>602</fpage>–<lpage>615</lpage>, <pub-id pub-id-type="doi">10.1099/jgv.0.001247</pub-id>.<pub-id pub-id-type="pmid">30875282</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0033">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Sun</surname>
+</string-name>, et al., “<article-title>Quantitative Analysis of Cellular Proteome Alterations in CDV‐Infected Mink Lung Epithelial Cells</article-title>,” <source>Frontiers in Microbiology</source>
+<volume>8</volume> (<year>2017</year>): <elocation-id>2564</elocation-id>, <pub-id pub-id-type="doi">10.3389/fmicb.2017.02564</pub-id>.<pub-id pub-id-type="pmcid">PMC5743685</pub-id><pub-id pub-id-type="pmid">29312244</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0034">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Barral</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Sarkar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.‐z.</given-names>
+<surname>Su</surname>
+</string-name>, et al., “<article-title>Functions of the Cytoplasmic RNA Sensors RIG‐I and MDA‐5: Key Regulators of Innate Immunity</article-title>,” <source>Pharmacology &amp; Therapeutics</source>
+<volume>124</volume> (<year>2009</year>): <fpage>219</fpage>–<lpage>234</lpage>, <pub-id pub-id-type="doi">10.1016/j.pharmthera.2009.06.012</pub-id>.<pub-id pub-id-type="pmcid">PMC3165056</pub-id><pub-id pub-id-type="pmid">19615405</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0035">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ikegame</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Takeda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ohno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Nakatsu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Nakanishi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yanagi</surname>
+</string-name>, “<article-title>Both RIG‐I and MDA5 RNA Helicases Contribute to the Induction of Alpha/Beta Interferon in Measles Virus‐Infected Human Cells</article-title>,” <source>Journal of Virology</source>
+<volume>84</volume> (<year>2010</year>): <fpage>372</fpage>–<lpage>379</lpage>, <pub-id pub-id-type="doi">10.1128/JVI.01690-09</pub-id>.<pub-id pub-id-type="pmcid">PMC2798399</pub-id><pub-id pub-id-type="pmid">19846522</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0036">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Miyashita</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Oshiumi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Matsumoto</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Seya</surname>
+</string-name>, “<article-title>DDX60, a DEXD/H Box Helicase, Is a Novel Antiviral Factor Promoting RIG‐I‐Like Receptor‐Mediated Signaling</article-title>,” <source>Molecular and Cellular Biology</source>
+<volume>31</volume> (<year>2011</year>): <fpage>3802</fpage>–<lpage>3819</lpage>, <pub-id pub-id-type="doi">10.1128/MCB.01368-10</pub-id>.<pub-id pub-id-type="pmcid">PMC3165724</pub-id><pub-id pub-id-type="pmid">21791617</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0037">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Cai</surname>
+</string-name>, et al., “<article-title>Deciphering the Potential Ability of DExD/H‐Box Helicase 60 (DDX60) on the Proliferation, Diagnostic and Prognostic Biomarker in Pancreatic Cancer: A Research Based on Silico, RNA‐Seq and Molecular Biology Experiment</article-title>,” <source>Hereditas</source>
+<volume>162</volume> (<year>2025</year>): <elocation-id>6</elocation-id>, <pub-id pub-id-type="doi">10.1186/s41065-024-00361-9</pub-id>.<pub-id pub-id-type="pmcid">PMC11753068</pub-id><pub-id pub-id-type="pmid">39844327</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0038">
+<string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Wong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.‐K.</given-names>
+<surname>Chan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yu</surname>
+</string-name>, et al., “<article-title>Angiogenesis Inhibition by an Oncolytic Herpes Virus Expressing Interleukin 12</article-title>,” <source>Clinical Cancer Research</source>
+<volume>10</volume> (<year>2004</year>): <fpage>4509</fpage>–<lpage>4516</lpage>, <pub-id pub-id-type="doi">10.1158/1078-0432.CCR-04-0081</pub-id>.<pub-id pub-id-type="pmid">15240543</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0039">
+<string-name name-style="western">
+<given-names>A.‐H.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐H.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐H.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.‐S.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J. W.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.‐L.</given-names>
+<surname>Yu</surname>
+</string-name>, “<article-title>PARVA Promotes Metastasis by Modulating ILK Signalling Pathway in Lung Adenocarcinoma</article-title>,” <source>PLoS One</source>
+<volume>10</volume> (<year>2015</year>): <elocation-id>e0118530</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0118530</pub-id>.<pub-id pub-id-type="pmcid">PMC4349696</pub-id><pub-id pub-id-type="pmid">25738875</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0040">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Takeda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ito</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kitahata</surname>
+</string-name>, et al., “<article-title>α‐Parvin Expression in Breast Cancer Tissues: Correlation With Clinical Parameters and Prognostic Significance</article-title>,” <source>Cells</source>
+<volume>13</volume> (<year>2024</year>): <elocation-id>1572</elocation-id>, <pub-id pub-id-type="doi">10.3390/cells13181572</pub-id>.<pub-id pub-id-type="pmcid">PMC11430769</pub-id><pub-id pub-id-type="pmid">39329755</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0041">
+<string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Pascale</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. F.</given-names>
+<surname>Calvisi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Simile</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Feo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Feo</surname>
+</string-name>, “<article-title>The Warburg Effect 97 Years After Its Discovery</article-title>,” <source>Cancers</source>
+<volume>12</volume> (<year>2020</year>): <elocation-id>2819</elocation-id>, <pub-id pub-id-type="doi">10.3390/cancers12102819</pub-id>.<pub-id pub-id-type="pmcid">PMC7599761</pub-id><pub-id pub-id-type="pmid">33008042</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0042">
+<string-name name-style="western">
+<given-names>P. S.</given-names>
+<surname>Ward</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Thompson</surname>
+</string-name>, “<article-title>Metabolic Reprogramming: A Cancer Hallmark Even Warburg Did Not Anticipate</article-title>,” <source>Cancer Cell</source>
+<volume>21</volume> (<year>2012</year>): <fpage>297</fpage>–<lpage>308</lpage>, <pub-id pub-id-type="doi">10.1016/j.ccr.2012.02.014</pub-id>.<pub-id pub-id-type="pmcid">PMC3311998</pub-id><pub-id pub-id-type="pmid">22439925</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0043">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Glaviano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S. C.</given-names>
+<surname>Foo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. Y.</given-names>
+<surname>Lam</surname>
+</string-name>, et al., “<article-title>PI3K/AKT/mTOR Signaling Transduction Pathway and Targeted Therapies in Cancer</article-title>,” <source>Molecular Cancer</source>
+<volume>22</volume> (<year>2023</year>): <fpage>138</fpage>, <pub-id pub-id-type="doi">10.1186/s12943-023-01827-6</pub-id>.<pub-id pub-id-type="pmcid">PMC10436543</pub-id><pub-id pub-id-type="pmid">37596643</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0044">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kanai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wakimoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Martuza</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Rabkin</surname>
+</string-name>, “<article-title>A Novel Oncolytic Herpes Simplex Virus That Synergizes With Phosphoinositide 3‐Kinase/Akt Pathway Inhibitors to Target Glioblastoma Stem Cells</article-title>,” <source>Clinical Cancer Research</source>
+<volume>17</volume> (<year>2011</year>): <fpage>3686</fpage>–<lpage>3696</lpage>, <pub-id pub-id-type="doi">10.1158/1078-0432.CCR-10-3142</pub-id>.<pub-id pub-id-type="pmcid">PMC3107877</pub-id><pub-id pub-id-type="pmid">21505062</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0045">
+<string-name name-style="western">
+<given-names>I. R.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Koh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Min</surname>
+</string-name>, et al., “<article-title>Down‐Regulation of HIF‐1α by Oncolytic Reovirus Infection Independently of VHL and p53</article-title>,” <source>Cancer Gene Therapy</source>
+<volume>17</volume> (<year>2010</year>): <fpage>365</fpage>–<lpage>372</lpage>, <pub-id pub-id-type="doi">10.1038/cgt.2009.84</pub-id>.<pub-id pub-id-type="pmid">20075985</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0046">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Yousaf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kaeppler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Frost</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. W.</given-names>
+<surname>Seymour</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Jacobus</surname>
+</string-name>, “<article-title>Attenuation of the Hypoxia Inducible Factor Pathway After Oncolytic Adenovirus Infection Coincides With Decreased Vessel Perfusion</article-title>,” <source>Cancers</source>
+<volume>12</volume> (<year>2020</year>): <elocation-id>851</elocation-id>, <pub-id pub-id-type="doi">10.3390/cancers12040851</pub-id>.<pub-id pub-id-type="pmcid">PMC7225929</pub-id><pub-id pub-id-type="pmid">32244697</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0047">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chouaib</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Messai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Couve</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Escudier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hasmim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. Z.</given-names>
+<surname>Noman</surname>
+</string-name>, “<article-title>Hypoxia Promotes Tumor Growth in Linking Angiogenesis to Immune Escape</article-title>,” <source>Frontiers in Immunology</source>
+<volume>3</volume> (<year>2012</year>): <elocation-id>21</elocation-id>, <pub-id pub-id-type="doi">10.3389/fimmu.2012.00021</pub-id>.<pub-id pub-id-type="pmcid">PMC3341970</pub-id><pub-id pub-id-type="pmid">22566905</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0048">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Miao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhong</surname>
+</string-name>, et al., “<article-title>VBP1 Promotes Tumor Proliferation as a Part of the Hypoxia‐Related Signature in Esophageal Squamous Cell Carcinoma</article-title>,” <source>Human Cell</source>
+<volume>37</volume> (<year>2024</year>): <fpage>1141</fpage>–<lpage>1155</lpage>, <pub-id pub-id-type="doi">10.1007/s13577-024-01068-9</pub-id>.<pub-id pub-id-type="pmcid">PMC11194215</pub-id><pub-id pub-id-type="pmid">38700744</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0049">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yu</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Hales</surname>
+</string-name>, “<article-title>Long‐Term Exposure to Hypoxia Inhibits Tumor Progression of Lung Cancer in Rats and Mice</article-title>,” <source>BMC Cancer</source>
+<volume>11</volume> (<year>2011</year>): <elocation-id>331</elocation-id>, <pub-id pub-id-type="doi">10.1186/1471-2407-11-331</pub-id>.<pub-id pub-id-type="pmcid">PMC3199866</pub-id><pub-id pub-id-type="pmid">21812995</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0050">
+<string-name name-style="western">
+<given-names>X.‐D.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Jia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐S.</given-names>
+<surname>Cao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yang</surname>
+</string-name>, “<article-title>Effect of Long‐Term Exposure to Hypoxia on the Proliferation of Colon Cancer Cells <italic toggle="yes">in Vitro</italic>
+</article-title>,” <source>Tumor</source>
+<volume>33</volume> (<year>2013</year>): <fpage>42</fpage>–<lpage>47</lpage>, <pub-id pub-id-type="doi">10.3781/j.issn.1000-7431.2013.01.007</pub-id>.</mixed-citation></ref><ref id="jcmm71409-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0051">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Druker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Wilson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Child</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shakir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fasanya</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rocha</surname>
+</string-name>, “<article-title>Role of Hypoxia in the Control of the Cell Cycle</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>22</volume> (<year>2021</year>): <elocation-id>4874</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms22094874</pub-id>.<pub-id pub-id-type="pmcid">PMC8124716</pub-id><pub-id pub-id-type="pmid">34062959</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0052">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lü</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Han</surname>
+</string-name>, et al., “<article-title>Starvation Stress Attenuates the miRNA‐Target Interaction in Suppressing Breast Cancer Cell Proliferation</article-title>,” <source>BMC Cancer</source>
+<volume>20</volume> (<year>2020</year>): <fpage>627</fpage>, <pub-id pub-id-type="doi">10.1186/s12885-020-07118-3</pub-id>.<pub-id pub-id-type="pmcid">PMC7339532</pub-id><pub-id pub-id-type="pmid">32631271</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0053">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Izuishi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ogura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kinoshita</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Esumi</surname>
+</string-name>, “<article-title>Remarkable Tolerance of Tumor Cells to Nutrient Deprivation: Possible New Biochemical Target for Cancer Therapy</article-title>,” <source>Cancer Research</source>
+<volume>60</volume> (<year>2000</year>): <fpage>6201</fpage>–<lpage>6207</lpage>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://aacrjournals.org/cancerres/article/60/21/6201/506825/Remarkable-Tolerance-of-Tumor-Cells-to-Nutrient" ext-link-type="uri">https://aacrjournals.org/cancerres/article/60/21/6201/506825/Remarkable‐Tolerance‐of‐Tumor‐Cells‐to‐Nutrient</ext-link>.<pub-id pub-id-type="pmid">11085546</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0054">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Raffaghello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Brandhorst</surname>
+</string-name>, et al., “<article-title>Fasting Cycles Retard Growth of Tumors and Sensitize a Range of Cancer Cell Types to Chemotherapy</article-title>,” <source>Science Translational Medicine</source>
+<volume>4</volume> (<year>2012</year>): <elocation-id>124ra27</elocation-id>, <pub-id pub-id-type="doi">10.1126/scitranslmed.3003293</pub-id>.<pub-id pub-id-type="pmcid">PMC3608686</pub-id><pub-id pub-id-type="pmid">22323820</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0055">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shao</surname>
+</string-name>, et al., “<article-title>Short‐Term Starvation Weakens the Efficacy of Cell Cycle Specific Chemotherapy Drugs Through G1 Arrest</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>24</volume> (<year>2023</year>): <elocation-id>2498</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms24032498</pub-id>.<pub-id pub-id-type="pmcid">PMC9917170</pub-id><pub-id pub-id-type="pmid">36768821</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0056">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yu</surname>
+</string-name>, “<article-title>IGF‐1 Protects Retinal Ganglion Cells From Hypoxia‐Induced Apoptosis by Activating the Erk‐1/2 and Akt Pathways</article-title>,” <source>Molecular Vision</source>
+<volume>19</volume> (<year>2013</year>): <fpage>1901</fpage>–<lpage>1912</lpage>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3774573/" ext-link-type="uri">https://pmc.ncbi.nlm.nih.gov/articles/PMC3774573/</ext-link>.<pub-id pub-id-type="pmcid">PMC3774573</pub-id><pub-id pub-id-type="pmid">24049436</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0057">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Crosas‐Molist</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Graziani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Maiques</surname>
+</string-name>, et al., “<article-title>AMPK Is a Mechano‐Metabolic Sensor Linking Cell Adhesion and Mitochondrial Dynamics to Myosin‐Dependent Cell Migration</article-title>,” <source>Nature Communications</source>
+<volume>14</volume> (<year>2023</year>): <fpage>2740</fpage>, <pub-id pub-id-type="doi">10.1038/s41467-023-38292-0</pub-id>.<pub-id pub-id-type="pmcid">PMC10202939</pub-id><pub-id pub-id-type="pmid">37217519</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0058">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. O.</given-names>
+<surname>Madu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lu</surname>
+</string-name>, “<article-title>HIF‐1α Promotes a Hypoxia‐Independent Cell Migration</article-title>,” <source>Open Biology Journal</source>
+<volume>3</volume> (<year>2010</year>): <fpage>8</fpage>–<lpage>14</lpage>, <pub-id pub-id-type="doi">10.2174/1874196701003010008</pub-id>.<pub-id pub-id-type="pmcid">PMC2946250</pub-id><pub-id pub-id-type="pmid">20882121</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0059">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>You</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nepovimova</surname>
+</string-name>, et al., “<article-title>Hypoxia‐Inducible Factors: Master Regulators of Hypoxic Tumor Immune Escape</article-title>,” <source>Journal of Hematology &amp; Oncology</source>
+<volume>15</volume> (<year>2022</year>): <fpage>77</fpage>, <pub-id pub-id-type="doi">10.1186/s13045-022-01292-6</pub-id>.<pub-id pub-id-type="pmcid">PMC9166526</pub-id><pub-id pub-id-type="pmid">35659268</pub-id></mixed-citation></ref><ref id="jcmm71409-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="jcmm71409-cit-0060">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Marek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Armando</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Asawapattanakul</surname>
+</string-name>, et al., “<article-title>Functional Granulocyte‐Macrophage Colony‐Stimulating Factor (GM‐CSF) Delivered by Canine Histiocytic Sarcoma Cells Persistently Infected With Engineered Attenuated Canine Distemper Virus</article-title>,” <source>Pathogens</source>
+<volume>12</volume> (<year>2023</year>): <elocation-id>877</elocation-id>, <pub-id pub-id-type="doi">10.3390/pathogens12070877</pub-id>.<pub-id pub-id-type="pmcid">PMC10385001</pub-id><pub-id pub-id-type="pmid">37513724</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

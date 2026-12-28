@@ -1,0 +1,424 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jvim70187" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12280042</article-id><article-id pub-id-type="pmcid-ver">PMC12280042.1</article-id><article-id pub-id-type="pmcaid">12280042</article-id><article-id pub-id-type="pmcaiid">12280042</article-id><article-id pub-id-type="pmid">40692207</article-id><article-id pub-id-type="doi">10.1111/jvim.70187</article-id><article-id pub-id-type="publisher-id">JVIM70187</article-id><article-id pub-id-type="other">JVIM-25-155.R2</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>STANDARD ARTICLE</subject><subj-group subj-group-type="heading"><subject>Small Animal Internal Medicine Nephrology/Urology</subject></subj-group></subj-group></article-categories><title-group><article-title>Clinical and Pathologic Characterization of Proteinuric Kidney Disease in Australian and New Zealand Dogs</article-title></title-group><contrib-group><contrib id="jvim70187-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kopecny</surname><given-names initials="L">Lucy</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6935-9463</contrib-id><xref rid="jvim70187-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>lkopecny@sashvets.com</email></address></contrib><contrib id="jvim70187-cr-0002" contrib-type="author"><name name-style="western"><surname>White</surname><given-names initials="JD">Joanna D.</given-names></name><xref rid="jvim70187-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jvim70187-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Small Animal Specialist Hospital North Ryde</institution>
+<city>North Ryde</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Lucy Kopecny (<email>lkopecny@sashvets.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>21</day><month>7</month><year>2025</year></pub-date><pub-date pub-type="collection"><season>Jul-Aug</season><year>2025</year></pub-date><volume>39</volume><issue seq="620">4</issue><issue-id pub-id-type="pmc-issue-id">489211</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v39.4</issue-id><elocation-id>e70187</elocation-id><history><date date-type="rev-recd"><day>15</day><month>6</month><year>2025</year></date><date date-type="received"><day>27</day><month>3</month><year>2025</year></date><date date-type="accepted"><day>27</day><month>6</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>21</day><month>07</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>22</day><month>07</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-07-23 10:25:42.443"><day>23</day><month>07</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Internal Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-39-e70187.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-39-e70187.pdf"/><abstract><title>ABSTRACT</title><sec id="jvim70187-sec-0001"><title>Background</title><p>The prevalence of immune complex‐mediated glomerulonephropathy (ICGN) in dogs with proteinuric kidney disease is approximately 50% in the United States and Europe but is unknown in other locations such as Australia and New Zealand.</p></sec><sec id="jvim70187-sec-0002"><title>Objectives</title><p>Determine the prevalence of ICGN in dogs biopsied for proteinuric kidney disease in Australia and New Zealand and compare clinicopathologic variables in dogs with specific pathologic lesions.</p></sec><sec id="jvim70187-sec-0003"><title>Animals</title><p>Fifty client‐owned dogs.</p></sec><sec id="jvim70187-sec-0004"><title>Methods</title><p>Retrospective case series. Reports from renal biopsy samples submitted to the Texas and International Veterinary Renal Pathology Services from dogs with proteinuric kidney disease (urine protein‐to‐creatinine ratio ≥ 0.5) between 2007 and 2023 were reviewed. Clinical data were retrieved and compared.</p></sec><sec id="jvim70187-sec-0005"><title>Results</title><p>Among 50 dogs with proteinuric renal disease, 15 dogs (30%) had ICGN and 35 (70%) had non‐ICGN. The most common category of ICGN was membranous glomerulonephropathy (6/15; 40%). Glomerulosclerosis was the most common category of non‐ICGN (17/35; 49%). Dogs with glomerulosclerosis (median, 10 years) were older than dogs with other types of lesions (membranoproliferative, mesangioproliferative or mixed pattern; median, 6 years; <italic toggle="no">p</italic> = 0.04) and those with membranous glomerulonephropathy (median, 4 years; <italic toggle="no">p</italic> = 0.005). Dogs with membranous glomerulonephropathy had lower serum albumin concentrations (median, 2.1 g/dL) than dogs with glomerulosclerosis (median, 3.0 g/dL; <italic toggle="no">p</italic> = 0.01) or other nephropathies (median, 3.0 g/dL; <italic toggle="no">p</italic> = 0.04).</p></sec><sec id="jvim70187-sec-0006"><title>Conclusions and Clinical Importance</title><p>The prevalence of ICGN is lower in dogs in Australia and New Zealand biopsied for proteinuric kidney disease, potentially because of a lower prevalence of infectious disease, particularly vector‐borne disease. The lower prevalence of ICGN emphasizes the importance of renal biopsy to optimize treatment.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim70187-kwd-0001">canine</kwd><kwd id="jvim70187-kwd-0002">glomerular disease</kwd><kwd id="jvim70187-kwd-0003">protein losing nephropathy</kwd><kwd id="jvim70187-kwd-0004">renal biopsy</kwd></kwd-group><counts><fig-count count="0"/><table-count count="1"/><page-count count="5"/><word-count count="4000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July/August 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.9 mode:remove_FC converted:22.07.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim70187-cit-1001">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Kopecny</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>White</surname>
+</string-name>, “<article-title>Clinical and Pathologic Characterization of Proteinuric Kidney Disease in Australian and New Zealand Dogs</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>39</volume>, no. <issue>4</issue> (<year>2025</year>): <elocation-id>e70187</elocation-id>, <pub-id pub-id-type="doi">10.1111/jvim.70187</pub-id>.<pub-id pub-id-type="pmcid">PMC12280042</pub-id><pub-id pub-id-type="pmid">40692207</pub-id></mixed-citation>
+</p><fn-group id="jvim70187-ntgp-0001"><fn fn-type="funding" id="jvim70187-note-0001"><p>
+<bold>Funding:</bold> The authors received no specific funding for this work.</p></fn></fn-group></notes></front><body id="jvim70187-body-0001"><def-list list-content="abbreviations" id="jvim70187-dl-0001"><title>Abbreviations</title><def-item><term id="jvim70187-li-0001">ICGN</term><def id="jvim70187-li-0002"><p>immune complex‐mediated glomerulonephropathy</p></def></def-item><def-item><term id="jvim70187-li-0003">RR</term><def id="jvim70187-li-0004"><p>reference range</p></def></def-item><def-item><term id="jvim70187-li-0005">UPCR</term><def id="jvim70187-li-0006"><p>urine protein‐to‐creatinine ratio</p></def></def-item></def-list><sec id="jvim70187-sec-0007"><label>1</label><title>Introduction</title><p>Glomerular disease, which can be immune or non‐immune complex‐mediated, is recognized in dogs worldwide. Understanding the prevalence of glomerular diseases in different regions could provide epidemiological evidence to clarify the underlying etiopathogeneses. At a regional level, disease prevalence also informs the pre‐test probability of specific glomerular diseases during investigations such as renal biopsy and can guide treatment while diagnostic test results are pending.</p><p>Renal biopsy samples from dogs in Europe, predominantly from Sweden, the United Kingdom, and the Netherlands, determined that 50% of dogs biopsied had immune complex‐mediated glomerulonephropathy (ICGN) [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>]. This finding is similar to results from North America, where 48% of dogs biopsied for suspected glomerular disease had ICGN [<xref rid="jvim70187-bib-0002" ref-type="bibr">2</xref>]. In contrast, renal biopsy samples from dogs in the United Kingdom with persistent proteinuria showed only 27% had ICGN [<xref rid="jvim70187-bib-0003" ref-type="bibr">3</xref>]. It was hypothesized that this difference could be associated with a lower prevalence of infectious disease in the United Kingdom compared with North America and Europe [<xref rid="jvim70187-bib-0003" ref-type="bibr">3</xref>].</p><p>Australia and New Zealand have a lower prevalence of infectious diseases, particularly vector‐borne diseases, which are associated with some forms of ICGN [<xref rid="jvim70187-bib-0004" ref-type="bibr">4</xref>]. Infection by <italic toggle="yes">Borrelia burgdorferi</italic>, an important cause of membranoproliferative glomerulonephritis, is not recognized in Australia and New Zealand [<xref rid="jvim70187-bib-0004" ref-type="bibr">4</xref>, <xref rid="jvim70187-bib-0005" ref-type="bibr">5</xref>]. Similarly, Australia is considered free from <italic toggle="yes">Leishmania infantum</italic>, which causes ICGN and tubulointerstitial inflammation [<xref rid="jvim70187-bib-0004" ref-type="bibr">4</xref>, <xref rid="jvim70187-bib-0006" ref-type="bibr">6</xref>]. Until recently, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Ehrlichia canis</italic>
+</styled-content> was exotic to Australia, and is still mostly reported in specific regions in northern Australia [<xref rid="jvim70187-bib-0007" ref-type="bibr">7</xref>]. <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Anaplasma platys</italic>
+</styled-content> also appears to be restricted to certain areas of Australia, such as free‐ranging dogs near Indigenous communities in central Australia and is less common in similar communities in northwestern New South Wales [<xref rid="jvim70187-bib-0008" ref-type="bibr">8</xref>]. <italic toggle="yes">Babesia vogeli</italic> is endemic in parts of Queensland and the Northern Territory [<xref rid="jvim70187-bib-0009" ref-type="bibr">9</xref>, <xref rid="jvim70187-bib-0010" ref-type="bibr">10</xref>], whereas <italic toggle="yes">Babesia gibsoni</italic> has only been detected in Australia in American Pit Bulls and likely is transmitted blood‐to‐blood by dog bites [<xref rid="jvim70187-bib-0011" ref-type="bibr">11</xref>, <xref rid="jvim70187-bib-0012" ref-type="bibr">12</xref>]. The prevalence of heartworm disease is low and also generally isolated to specific areas [<xref rid="jvim70187-bib-0013" ref-type="bibr">13</xref>].</p><p>We hypothesized that the prevalence of ICGN would be lower in Australian and New Zealand dogs than in dogs in North America and Europe. Therefore, our primary aim was to determine the prevalence of ICGN in dogs biopsied for evaluation of proteinuric kidney disease in Australia and New Zealand. A secondary aim was to evaluate the associations of clinicopathologic variables with specific glomerular lesions.</p></sec><sec sec-type="materials-and-methods" id="jvim70187-sec-0008"><label>2</label><title>Materials and Methods</title><sec id="jvim70187-sec-0009"><label>2.1</label><title>Case Selection Criteria and Medical Records Review</title><p>The International Veterinary Renal Pathology Service database was searched for renal biopsy samples in dogs from Australia and New Zealand. Dogs were eligible for inclusion in the study if they had undergone a renal biopsy for investigation of proteinuric kidney disease where the renal biopsy sample was evaluated by light microscopy and where indicated, by immunofluorescence and transmission electron microscopy. Proteinuric kidney disease was defined as urine protein‐to‐creatinine ratio (UPCR) persistently ≥ 0.5 [<xref rid="jvim70187-bib-0014" ref-type="bibr">14</xref>].</p><p>The medical records of included dogs were reviewed and information on breed, sex, neuter status, age, and blood pressure at the time of renal biopsy was recorded for each dog. Any available recent drug history also was included. Clinicopathologic data collected included serum creatinine and albumin concentrations and UPCR before renal biopsy.</p></sec><sec id="jvim70187-sec-0010"><label>2.2</label><title>Renal Biopsy</title><p>Renal biopsy samples submitted to the Texas Veterinary Renal Pathology Service or International Veterinary Renal Pathology Service were categorized by the nephropathologist using established pathological criteria [<xref rid="jvim70187-bib-0015" ref-type="bibr">15</xref>, <xref rid="jvim70187-bib-0016" ref-type="bibr">16</xref>]. Based on the renal biopsy report, glomerular disease was characterized as ICGN or non‐ICGN. Immune complex‐mediated glomerulonephropathy included dogs with glomerulonephritis and membranous glomerulonephropathy.</p><p>Dogs were further categorized using the renal biopsy report as:
+<list list-type="alpha-lower" id="jvim70187-list-0001"><list-item id="jvim70187-li-0007"><p>Glomerulonephritis including dogs with membranoproliferative glomerulonephritis, mesangioproliferative glomerulonephritis, and mixed immune complex–mediated glomerulonephritis.</p></list-item><list-item id="jvim70187-li-0008"><p>Membranous glomerulonephropathy.</p></list-item><list-item id="jvim70187-li-0009"><p>Glomerulosclerosis including dogs with focal segmental or global glomerulosclerosis.</p></list-item><list-item id="jvim70187-li-0010"><p>Other nephropathies including primary tubular and interstitial lesions with secondary glomerular changes, juvenile nephropathy, and acute tubular injury [<xref rid="jvim70187-bib-0015" ref-type="bibr">15</xref>, <xref rid="jvim70187-bib-0016" ref-type="bibr">16</xref>].</p></list-item></list>
+</p></sec><sec id="jvim70187-sec-0011"><label>2.3</label><title>Statistical Analysis</title><p>Descriptive data were generated for clinicopathological data stratified by pathology. Continuous variables were assessed for normality using the Shapiro–Wilk test and described by mean and SD and median and quartiles for parametric and non‐parametric variables, respectively. Differences in variables including age, sex, UPCR, and serum creatinine and albumin concentrations among pathological groups were compared using Kruskal–Wallis rank sum test (continuous variables) and Fisher's exact test (categorical variables). Where a significant difference was identified among all groups, subsequent pairwise comparisons were corrected for multiple comparisons using the Benjamini–Hochberg procedure (false discovery rate) and adjusted <italic toggle="yes">p</italic> values were assessed. The single dog with amyloidosis was removed for these comparisons because there was only one dog in this disease category.</p></sec></sec><sec sec-type="results" id="jvim70187-sec-0012"><label>3</label><title>Results</title><p>Renal biopsy samples from 50 dogs with proteinuric kidney disease from Australia and New Zealand were included between January 2007 and December 2023. Renal biopsy samples from 11 dogs with non‐proteinuric kidney disease were excluded. Renal biopsy samples were submitted from veterinary hospitals in New South Wales (39/50; 78%), Western Australia (6/50; 12%), South Australia (4/50; 8%), and New Zealand (1/50; 2%).</p><p>The median age at the time of biopsy was 6.0 (quartile 1–quartile 3 [Q1–Q3], 4.0–10.0) years. Of 50 dogs, 25 (50%) were neutered males, 17 (34%) spayed females, 5 (10%) intact females, and 3 (6%) intact males. The most common breed was Miniature Schnauzer (10/50; 20%). Other breeds represented were Boxer (2/50; 4%), Beagle (2/50; 4%), Border Collie (2/50; 4%), Cavalier King Charles Spaniel (2/50; 4%), Golden Retriever (2/50; 4%), Labrador Retriever (2/50; 4%), and Staffordshire Bull Terrier (2/50; 4%).</p><p>Before renal biopsy, four dogs had recently received antimicrobials, with three dogs receiving amoxicillin clavulanate for urinary tract infection, tooth root abscess, and possible bacterial cholangiohepatitis, and one dog receiving doxycycline for suspected lymphoplasmacytic rhinitis. Two dogs were receiving prednisolone at the time of renal biopsy for immune‐mediated polyarthritis and steroid‐responsive meningitis‐arteritis, respectively. One dog recently was treated with mycophenolate for suspected ICGN, but this medication was discontinued because of gastrointestinal adverse effects before renal biopsy; this dog had membranous glomerulonephropathy on biopsy.</p><p>The median UPCR at the time of renal biopsy was 4.1 (Q1–Q3, 2.8–9.0; reference range [RR], &lt; 0.2). At the time of biopsy, the median serum creatinine concentration was 2.0 (Q1–Q3, 1.1–3.4; RR, 0.8–1.5) mg/dL. The mean serum albumin concentration was 2.8 (standard deviation ±2.2; RR, 3.4–4.3) g/dL. The median systolic blood pressure was 146 (Q1–Q3, 134–170) mmHg.</p><p>Of 50 dogs, 15 (30%) had ICGN and 35 (70%) had non‐ICGN lesions. The most common category of ICGN was membranous glomerulonephropathy (6/15; 40%). Of 15 dogs with ICGN, 3 (20%) had a mixed pattern, 3 (20%) had ICGN that could not be further categorized, 2 (13%) had membranoproliferative glomerulonephritis, and 1 (7%) had mesangioproliferative glomerulonephritis.</p><p>Glomerulosclerosis was the most common category of non‐ICGN lesion (17/35; 49%). The most common category of glomerulosclerosis was focal segmental glomerulosclerosis (10/17), but many of these dogs had extension of focal segmental changes to include some global glomerulosclerosis. Of 17 dogs with glomerulosclerosis, 7 were female (41%) and 10 were male (59%). One dog had amyloidosis. Dogs with other nephropathies had juvenile nephropathy (1), interstitial nephritis (6), acute tubular injury (3), arterionephrosclerosis (3), glomerular hypertrophy (1), podocyte injury (1), tubular vacuolar degeneration (1), glomerular lipid deposits and glomerular lipid thromboemboli (1), and unclassified nephropathy (0).</p><p>Of the 10 miniature Schnauzers included, 4/10 (40%) had glomerulosclerosis and 2/10 (20%) had interstitial nephritis. One miniature Schnauzer (10%) had evidence of immune complex deposits, and 1 (10%) had glomerular lipid deposits and glomerular lipid thromboemboli.</p><p>Clinicopathological variables differed among dogs with different glomerular lesions. Overall, differences were found between pathological groups with regard to age (<italic toggle="yes">p</italic> &lt; 0.001) and serum albumin concentration (<italic toggle="yes">p</italic> &lt; 0.02). Specifically, after correction for pair‐wise comparisons, dogs with glomerulosclerosis (median, 10 years; Q1–Q3, 8–11 years) were older than dogs with membranoproliferative, mesangioproliferative, or a mixed pattern (median, 6 years; Q1–Q3, 5–8 years; <italic toggle="yes">p</italic> = 0.04), membranous glomerulonephropathy (median, 4 years; Q1–Q3, 2–5 years; <italic toggle="yes">p</italic> = 0.005), and other nephropathies (median, 4 years; Q1–Q3, 2.3–8.5 years; <italic toggle="yes">p</italic> = 0.005; Table <xref rid="jvim70187-tbl-0001" ref-type="table">1</xref>). Dogs with membranous glomerulonephropathy had lower serum albumin concentrations (median, 2.1 g/dL; Q1–Q3, 2.0–2.1 g/dL) than dogs with either glomerulosclerosis (median, 3.0 g/dL; Q1–Q3, 2.8–3.3 g/dL; <italic toggle="yes">p</italic> = 0.01) or other nephropathies (median, 3.0 g/dL; Q1–Q3, 2.6–33.7 g/dL; <italic toggle="yes">p</italic> = 0.04; Table <xref rid="jvim70187-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="jvim70187-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Clinicopathological variables from Australian and New Zealand dogs with protein losing nephropathies (50 dogs, 2007–2023).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pathology (number)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Age (years) median (Q1–Q3)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Sex (male:female) number</th><th align="center" valign="bottom" rowspan="1" colspan="1">Creatinine (mg/dL) median (Q1–Q3)</th><th align="center" valign="bottom" rowspan="1" colspan="1">UPC median (Q1–Q3)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Albumin (g/dL) median (Q1–Q3)</th><th align="center" valign="bottom" rowspan="1" colspan="1">SBP (mmHg) median (Q1–Q3)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">GN (9 dogs)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>6.0<sup>a</sup>
+</p>
+<p>(5.0–8.0)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">4:5 dogs</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>3.5<sup>a</sup>
+</p>
+<p>(1.9–4.7)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>2.9<sup>a</sup>
+</p>
+<p>(2.3–9.0)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>2.6<sup>a</sup>
+</p>
+<p>(1.8–3.0)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>140.0</p>
+<p>(118.8–168.5)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GS (17 dogs)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>10.0<sup>b,c</sup>
+</p>
+<p>(8.0–11.0)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">10:7 dogs</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>1.3<sup>a,b</sup>
+</p>
+<p>(0.9–2.0)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>5.1<sup>a,b</sup>
+</p>
+<p>(3.4–7.8)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>3.0<sup>a,b</sup>
+</p>
+<p>(2.8–3.3)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>150.5</p>
+<p>(140.0–170.0)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Membranous (5 dogs)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>4.0<sup>a,d,e</sup>
+</p>
+<p>(2.0–5.0)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3:2 dogs</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>1.8<sup>a,b,d</sup>
+</p>
+<p>(1.1–1.9)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>10.0<sup>a,b,c</sup>
+</p>
+<p>(6.4–14.1)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>2.1<sup>a,c,d</sup>
+</p>
+<p>(2.0–2.1)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>140.0</p>
+<p>(115.0–145.0)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Other (18 dogs)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>4.0<sup>a,d,e</sup>
+</p>
+<p>(2.3–8.5)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">10:8 dogs</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>3.1<sup>a,c,d</sup>
+</p>
+<p>(1.8–3.4)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>2.8<sup>a,c,d</sup>
+</p>
+<p>(1.5–4.1)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>3.0<sup>a,b,e</sup>
+</p>
+<p>(2.6–3.7)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>143.5</p>
+<p>(137.5–160.0)</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</td><td align="center" valign="top" rowspan="1" colspan="1">&lt; 0.001</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.01</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.5</td></tr></tbody></table><table-wrap-foot id="jvim70187-ntgp-0002"><fn id="jvim70187-note-0002"><p>
+<italic toggle="yes">Note:</italic> Values with different superscript letters in a column are significantly different (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="jvim70187-note-0003"><p>Abbreviations: GN, glomerulonephritis; GS, glomerulosclerosis; MGN, membranous glomerulopathy; SBP, systolic blood pressure; UPC, urine protein‐to‐creatinine ratio.</p></fn></table-wrap-foot></table-wrap><p>Overall, significant differences were found in proteinuria (<italic toggle="yes">p</italic> = 0.01) and serum creatinine concentrations (<italic toggle="yes">p</italic> = 0.02) between pathological groups. Specifically, after corrections for pair‐wise comparisons, dogs with other nephropathies had higher serum creatinine concentrations (median, 3.1 mg/dL; Q1–Q3, 1.8–3.4 mg/dL) than dogs with glomerulosclerosis (median, 1.3 mg/dL; Q1–Q3, 0.9–2.0 mg/dL; <italic toggle="yes">p</italic> = 0.03). Dogs with other nephropathies (median UPCR, 2.8; Q1–Q3, 1.5–4.1) had lesser degrees of proteinuria than dogs with either glomerulosclerosis (median UPCR, 5.1; Q1–Q3, 3.4–7.8; <italic toggle="yes">p</italic> = 0.05) or membranous glomerulonephropathy (median UPCR, 10.0; Q1–Q3, 6.4–14.1; <italic toggle="yes">p</italic> = 0.05; Table <xref rid="jvim70187-tbl-0001" ref-type="table">1</xref>).</p><p>No significant difference was found in systolic blood pressure (<italic toggle="yes">p</italic> = 0.5) or sex distribution (<italic toggle="yes">p</italic> = 0.9) between dogs with different proteinuric kidney diseases (Table <xref rid="jvim70187-tbl-0001" ref-type="table">1</xref>).</p></sec><sec sec-type="discussion" id="jvim70187-sec-0013"><label>4</label><title>Discussion</title><p>Dogs in Australia and New Zealand biopsied for persistent proteinuria had a lower prevalence of ICGN than similar dogs in North America and Europe [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70187-bib-0002" ref-type="bibr">2</xref>]. The prevalence in Australia is similar to that in the United Kingdom [<xref rid="jvim70187-bib-0003" ref-type="bibr">3</xref>]. The variation in ICGN prevalence across different countries could indirectly support an association of infectious agents, particularly those that are vector‐borne, in the pathogenesis of immune complex deposition in some forms of ICGN [<xref rid="jvim70187-bib-0004" ref-type="bibr">4</xref>].</p><p>Vector‐borne diseases are less common in Australia and New Zealand, with those such as <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">A. platys</italic>
+</styled-content>, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. canis</italic>
+</styled-content>, and <italic toggle="yes">B. vogeli</italic> mostly restricted to central and northern Australia [<xref rid="jvim70187-bib-0008" ref-type="bibr">8</xref>, <xref rid="jvim70187-bib-0009" ref-type="bibr">9</xref>, <xref rid="jvim70187-bib-0010" ref-type="bibr">10</xref>]. Because fewer veterinary referral hospitals are located in these regions, dogs from these regions were unlikely to be represented in our population, with included dogs being from veterinary hospitals in western, eastern and southern Australia. A study of Australian dogs that included dogs from an area in Sydney that is enzootic for <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Ixodes holocyclus</italic>
+</styled-content>, dogs from people with symptoms consistent with “Lyme disease‐like syndrome,” mostly from coastal New South Wales and Western Australia, dogs used for manufacture of tick antiserum for treatment of tick paralysis by exposure to <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">I. holocyclus</italic>
+</styled-content> and dogs from an Indigenous community in Western Australia found no evidence of infection with <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">B. burgdorferi</italic>
+</styled-content>, <italic toggle="yes">Ehrlichia</italic> spp., and <italic toggle="yes">Dirofilaria immitis</italic>. One dog had evidence of exposure to <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">A. platys</italic>
+</styled-content> [<xref rid="jvim70187-bib-0017" ref-type="bibr">17</xref>]. Some vector‐borne infections that have a stronger association with ICGN in dogs such as <italic toggle="yes">B. burgdorferei</italic> and <italic toggle="yes">L. infantum</italic> are not present in Australia or New Zealand [<xref rid="jvim70187-bib-0004" ref-type="bibr">4</xref>, <xref rid="jvim70187-bib-0017" ref-type="bibr">17</xref>]. Together, these observations support the likely low prevalence of vector‐borne disease in the population of dogs included in our study, but these dogs were not consistently tested for vector‐borne disease. Interestingly, Australian dogs diagnosed with immune‐mediated hemolytic anemia have a low prevalence of associative immune‐mediated hemolytic anemia, with 13% of dogs having an identified trigger for this disease and only 1.3% having infection as the likely trigger [<xref rid="jvim70187-bib-0018" ref-type="bibr">18</xref>]. The higher prevalence of ICGN in countries with more serology positive dogs such as North America and Europe might provide some epidemiological support for an association between infectious disease and ICGN, but ICGN likely represents a heterogeneous group with multiple possible causes. It is also possible that a genetic basis exists for the difference in prevalence of ICGN between Australian and New Zealand and North American and European dog populations.</p><p>Glomerulosclerosis was a common cause of proteinuric renal disease in dogs in our study and overseas studies [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70187-bib-0002" ref-type="bibr">2</xref>]. Glomerulosclerosis was the most common category of non‐ICGN disease (49%) in our study. As observed in our study, dogs with glomerulosclerosis tend to be older, whereas dogs with ICGN are younger than other dogs with glomerular disease [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70187-bib-0019" ref-type="bibr">19</xref>]. Although a previous study found that 62.3% of dogs were female, 41% of dogs with glomerulosclerosis were female in our study [<xref rid="jvim70187-bib-0019" ref-type="bibr">19</xref>].</p><p>Clinicopathologic data differed among different types of glomerular disease in dogs in our study, but there was substantial overlap. Given this overlap, renal biopsy remains the most important tool to optimize treatment for dogs with persistent renal proteinuria. Dogs with membranous glomerulonephropathy had lower serum albumin concentrations than other dogs with proteinuric kidney disease in our study. This observation is consistent with other studies in which serum albumin concentration was lower in dogs with amyloidosis, membranous glomerulonephropathy, membranoproliferative or mixed immune‐complex mediated glomerular disease than in dogs with minimal change disease, focal segmental glomerulosclerosis, and juvenile nephropathies [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>], reflecting more severe proteinuria. In our study, as in others, dogs with non‐glomerulosclerotic renal lesions had more severe azotemia than dogs with glomerulosclerosis [<xref rid="jvim70187-bib-0019" ref-type="bibr">19</xref>]. Other nephropathies in our study included dogs with juvenile nephropathy, interstitial nephritis, and acute tubular injury, which likely accounts for the higher serum creatinine concentrations and lower UPCR in these dogs.</p><p>Dogs in our study had some demographic differences compared with dogs undergoing renal biopsy in North America, the United Kingdom, and Europe [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70187-bib-0002" ref-type="bibr">2</xref>, <xref rid="jvim70187-bib-0003" ref-type="bibr">3</xref>]. The age of included dogs was similar [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70187-bib-0002" ref-type="bibr">2</xref>], but males outnumbered females in our study in contrast to those in North America, the United Kingdom, and Europe [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70187-bib-0002" ref-type="bibr">2</xref>, <xref rid="jvim70187-bib-0003" ref-type="bibr">3</xref>]. Golden Retrievers and Labrador Retrievers were uncommon breeds in our study, with these breeds being more common in other studies [<xref rid="jvim70187-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70187-bib-0002" ref-type="bibr">2</xref>]. Miniature Schnauzers were the most common breed, but they comprised only 2.5% of dogs registered with Dogs Australia, the Australian registration body for purebred dogs, in 2023 [<xref rid="jvim70187-bib-0020" ref-type="bibr">20</xref>]. Because only one Miniature Schnauzer (10%) in this study had ICGN and previous reports indicate a lower prevalence of ICGN (22%) in the United States, the higher number of Miniature Schnauzers in our study might have contributed to the lower ICGN prevalence in our study. That Miniature Schnauzers were the most common breed could reflect a genetic predisposition to proteinuric kidney disease such as glomerulosclerosis within the Australian and New Zealand dog population.</p><p>Limitations of our study include that renal biopsy samples were available from only 3 of 8 states and territories in Australia, likely reflecting the distribution of referral veterinary hospitals during the time period studied. Because renal biopsy is expensive, selection bias could have been present in the dogs undergoing this procedure. This possibility could be further impacted by the delay in results when renal biopsy samples are submitted because of the distance of Australia and New Zealand to overseas veterinary renal pathology laboratories; some dogs might receive treatment trials rather than renal biopsy.</p><p>A limitation of comparing clinicopathological variables between dogs with ICGN and non‐ICGN lesions is that some histological changes could represent a pattern of injury associated with multiple potential causes, rather than a specific disease [<xref rid="jvim70187-bib-0021" ref-type="bibr">21</xref>, <xref rid="jvim70187-bib-0022" ref-type="bibr">22</xref>, <xref rid="jvim70187-bib-0023" ref-type="bibr">23</xref>]. As an example, in the classification system currently used in dogs, dogs with focal segmental glomerulosclerosis are included in the non‐ICGN category, whereas primary focal segmental glomerulosclerosis in people is considered the consequence of an immunologic cause related to circulating glomerular permeability factor [<xref rid="jvim70187-bib-0022" ref-type="bibr">22</xref>] and Kidney Disease: Improving Global Outcomes guidelines recommend such people be treated with high‐dose immunosuppression [<xref rid="jvim70187-bib-0024" ref-type="bibr">24</xref>]. However, at present this relationship is unproven in dogs and requires more detailed investigation of dogs with this specific glomerular lesion.</p><p>In summary, dogs with protein‐losing nephropathies in Australia and New Zealand are more likely to have non‐immune complex‐mediated disease than dogs from North America and Europe, potentially because of lower exposure to infectious diseases. Overall, dogs with glomerulosclerosis are older, and dogs with membranous nephropathies have lower serum albumin concentrations than other proteinuric dogs, although substantial overlap exists in clinicopathological features.</p></sec><sec sec-type="COI-statement" id="jvim70187-sec-0014"><title>Disclosure</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim70187-sec-0015"><title>Ethics Statement</title><p>Authors declare no institutional animal care and use committee or other approval was needed. Authors declare human ethics approval was not needed.</p></sec><sec sec-type="COI-statement" id="jvim70187-sec-0016"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ref-list content-type="cited-references" id="jvim70187-bibl-0001"><title>References</title><ref id="jvim70187-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim70187-cit-0001">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Aresu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Martini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Benali</surname>
+</string-name>, et al., “<article-title>European Veterinary Renal Pathology Service: A Survey Over a 7‐Year Period (2008–2015)</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>31</volume>, no. <issue>5</issue> (<year>2017</year>): <fpage>1459</fpage>–<lpage>1468</lpage>.<pub-id pub-id-type="pmid">28763127</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.14796</pub-id><pub-id pub-id-type="pmcid">PMC5598877</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim70187-cit-0002">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Schneider</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Cianciolo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Nabity</surname>
+</string-name>, et al., “<article-title>Prevalence of Immune‐Complex Glomerulonephritides in Dogs Biopsied for Suspected Glomerular Disease: 501 Cases (2007‐2012)</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>27</volume> (<year>2013</year>): <fpage>S67</fpage>–<lpage>S75</lpage>.<pub-id pub-id-type="pmid">24635383</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.12247</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim70187-cit-0003">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vessieres</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Cianciolo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. G.</given-names>
+<surname>Gkoka</surname>
+</string-name>, et al., “<article-title>Occurrence, Management and Outcome of Immune‐Complex Glomerulonephritis in Dogs With Suspected Glomerulopathy in the UK</article-title>,” <source>Journal of Small Animal Practice</source>
+<volume>60</volume>, no. <issue>11</issue> (<year>2019</year>): <fpage>683</fpage>–<lpage>690</lpage>.<pub-id pub-id-type="pmid">31512262</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13065</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim70187-cit-0004">
+<string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Goldstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brovida</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>del Fernández‐ Palacio</surname>
+</string-name>, et al., “<article-title>Consensus Recommendations for Treatment for Dogs With Serology Positive Glomerular Disease</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>27</volume> (<year>2013</year>): <fpage>S60</fpage>–<lpage>S66</lpage>.<pub-id pub-id-type="pmid">24635382</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.12232</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim70187-cit-0005">
+<string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Collignon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Lum</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M. B.</given-names>
+<surname>Robson</surname>
+</string-name>, “<article-title>Does Lyme Disease Exist in Australia?</article-title>,” <source>Medical Journal of Australia</source>
+<volume>205</volume>, no. <issue>9</issue> (<year>2016</year>): <fpage>413</fpage>–<lpage>417</lpage>.<pub-id pub-id-type="pmid">27809728</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5694/mja16.00824</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0006"><label>6</label><mixed-citation publication-type="book" id="jvim70187-cit-0006">
+<collab collab-type="authors">NSW Department of Primary Industries</collab>
+, <source>Primefact 16/4: Lesihmaniasis</source> (<publisher-name>NSW Department of Primary Industries</publisher-name>, <year>2017</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0007/596833/Leishmaniasis-.pdf" ext-link-type="uri">https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0007/596833/Leishmaniasis‐.pdf</ext-link>.</mixed-citation></ref><ref id="jvim70187-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim70187-cit-0007">
+<string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Chaber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Easther</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Cumming</surname>
+</string-name>, et al., “<article-title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Ehrlichia canis</italic>
+</styled-content> Rapid Spread and Possible Enzooty in Northern South Australia and Distribution of Its Vector <italic toggle="yes">Rhipicephalus linnaei</italic>
+</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>100</volume>, no. <issue>11</issue> (<year>2022</year>): <fpage>533</fpage>–<lpage>538</lpage>.<pub-id pub-id-type="pmid">36053779</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/avj.13201</pub-id><pub-id pub-id-type="pmcid">PMC9804231</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim70187-cit-0008">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Shapiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Norris</surname>
+</string-name>, et al., “<article-title>Vector‐Borne and Zoonotic Diseases of Dogs in North‐West New South Wales and the Northern Territory, Australia</article-title>,” <source>BMC Veterinary Research</source>
+<volume>13</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>238</fpage>.<pub-id pub-id-type="pmid">28810870</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-017-1169-2</pub-id><pub-id pub-id-type="pmcid">PMC5558717</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim70187-cit-0009">
+<string-name name-style="western">
+<given-names>S. F.</given-names>
+<surname>Hii</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Kopp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>O'Leary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Rees</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Traub</surname>
+</string-name>, “<article-title>Canine Vector‐Borne Disease Pathogens in Dogs From South‐East Queensland and North‐East Northern Territory</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>90</volume>, no. <issue>4</issue> (<year>2012</year>): <fpage>130</fpage>–<lpage>135</lpage>.<pub-id pub-id-type="pmid">22443327</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.2012.00898.x</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim70187-cit-0010">
+<string-name name-style="western">
+<given-names>S. F.</given-names>
+<surname>Hii</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Traub</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Thompson</surname>
+</string-name>, et al., “<article-title>Canine Tick‐Borne Pathogens and Associated Risk Factors in Dogs Presenting With and Without Clinical Signs Consistent With Tick‐Borne Diseases in Northern Australia</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>93</volume>, no. <issue>3</issue> (<year>2015</year>): <fpage>58</fpage>–<lpage>66</lpage>.<pub-id pub-id-type="pmid">25708788</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/avj.12293</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim70187-cit-0011">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Jefferies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U. M.</given-names>
+<surname>Ryan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jardine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>Broughton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. D.</given-names>
+<surname>Robertson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Irwin</surname>
+</string-name>, “<article-title>Blood, Bull Terriers and Babesiosis: Further Evidence for Direct Transmission of <italic toggle="yes">Babesia gibsoni</italic> in Dogs</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>85</volume>, no. <issue>11</issue> (<year>2007</year>): <fpage>459</fpage>–<lpage>463</lpage>.<pub-id pub-id-type="pmid">17970851</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.2007.00220.x</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim70187-cit-0012">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Jefferies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U. M.</given-names>
+<surname>Ryan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Muhlnickel</surname>
+</string-name>, et al., “<article-title>Two Species of Canine <italic toggle="yes">Babesia</italic> in Australia: Detection and Characterization by PCR</article-title>,” <source>Journal of Parasitology</source>
+<volume>89</volume>, no. <issue>2</issue> (<year>2003</year>): <fpage>409</fpage>–<lpage>412</lpage>.<pub-id pub-id-type="pmid">12760669</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1645/0022-3395(2003)089[0409:TSOCBI]2.0.CO;2</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim70187-cit-0013">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Nguyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. L.</given-names>
+<surname>Koh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Casteriano</surname>
+</string-name>, et al., “<article-title>Mosquito‐Borne Heartworm <italic toggle="yes">Dirofilaria immitis</italic> in Dogs From Australia</article-title>,” <source>Parasites &amp; Vectors</source>
+<volume>9</volume>, no. <issue>1</issue> (<year>2016</year>): <fpage>1</fpage>–<lpage>11</lpage>.<pub-id pub-id-type="pmid">27717406</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13071-016-1821-x</pub-id><pub-id pub-id-type="pmcid">PMC5055658</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim70187-cit-0014">
+<string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Lees</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Elliott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Grauer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Vaden</surname>
+</string-name>, and <collab collab-type="authors">American College of Veterinary Internal Medicine</collab>
+, “<article-title>Assessment and Management of Proteinuria in Dogs and Cats: 2004 ACVIM Forum Consensus Statement (Small Animal)</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>19</volume>, no. <issue>3</issue> (<year>2005</year>): <fpage>377</fpage>–<lpage>385</lpage>.<pub-id pub-id-type="pmid">15954557</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2005)19[377:aamopi]2.0.co;2</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim70187-cit-0015">
+<string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Cianciolo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. C.</given-names>
+<surname>Mohr</surname>
+</string-name>, et al., “<article-title>Pathologic Evaluation of Canine Renal Biopsies: Methods for Identifying Features That Differentiate Immune‐Mediated Glomerulonephritides From Other Categories of Glomerular Diseases</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>27</volume> (<year>2013</year>): <fpage>S10</fpage>–<lpage>S18</lpage>.<pub-id pub-id-type="pmid">24635375</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.12226</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim70187-cit-0016">
+<string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Cianciolo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. C.</given-names>
+<surname>Mohr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Aresu</surname>
+</string-name>, et al., “<article-title>World Small Animal Veterinary Association Renal Pathology Initiative: Classification of Glomerular Diseases in Dogs</article-title>,” <source>Veterinary Pathology</source>
+<volume>53</volume>, no. <issue>1</issue> (<year>2016</year>): <fpage>113</fpage>–<lpage>135</lpage>.<pub-id pub-id-type="pmid">25957358</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985815579996</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jvim70187-cit-0017">
+<string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Irwin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. D.</given-names>
+<surname>Robertson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Westman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Perkins</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Straubinger</surname>
+</string-name>, “<article-title>Searching for Lyme Borreliosis in Australia: Results of a Canine Sentinel Study</article-title>,” <source>Parasites &amp; Vectors</source>
+<volume>10</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>114</fpage>.<pub-id pub-id-type="pmid">28285585</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13071-017-2058-z</pub-id><pub-id pub-id-type="pmcid">PMC5346834</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim70187-cit-0018">
+<string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Woodward</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>White</surname>
+</string-name>, “<article-title>The Utility of Screening Diagnostic Tests in Identifying Associative Immune‐Mediated Haemolytic Anaemia in Dogs</article-title>,” <source>Australian Veterinary Journal</source>
+<volume>98</volume>, no. <issue>12</issue> (<year>2020</year>): <fpage>586</fpage>–<lpage>590</lpage>.<pub-id pub-id-type="pmid">32935334</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/avj.13016</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim70187-cit-0019">
+<string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Lorbach</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Hokamp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Quimby</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Cianciolo</surname>
+</string-name>, “<article-title>Clinicopathologic Characteristics, Pathology, and Prognosis of 77 Dogs With Focal Segmental Glomerulosclerosis</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>34</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>1948</fpage>–<lpage>1956</lpage>.<pub-id pub-id-type="pmid">33463760</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15837</pub-id><pub-id pub-id-type="pmcid">PMC7517845</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0020"><label>20</label><mixed-citation publication-type="book" id="jvim70187-cit-0020">
+<collab collab-type="authors">Dogs Australia</collab>
+, <source>National Animal Registration Analysis 2018‐2024</source> (<publisher-name>Dogs Australia</publisher-name>, <year>2024</year>), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://dogsaustralia.org.au/media/10305/rego-stats-list_2018-2024.pdf" ext-link-type="uri">https://dogsaustralia.org.au/media/10305/rego‐stats‐list_2018‐2024.pdf</ext-link>.</mixed-citation></ref><ref id="jvim70187-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim70187-cit-0021">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sethi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. H.</given-names>
+<surname>Beck</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Glassock</surname>
+</string-name>, et al., “<article-title>Mayo Clinic Consensus Report on Membranous Nephropathy: Proposal for a Novel Classification</article-title>,” <source>Kidney International</source>
+<volume>104</volume> (<year>2023</year>): <fpage>1092</fpage>–<lpage>1102</lpage>.<pub-id pub-id-type="pmid">37795587</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.kint.2023.06.032</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim70187-cit-0022">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>de Cos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Meliambro</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Campbell</surname>
+</string-name>, “<article-title>Novel Treatment Paradigms: Focal Segmental Glomerulosclerosis</article-title>,” <source>Kidney International Reports</source>
+<volume>8</volume>, no. <issue>1</issue> (<year>2022</year>): <fpage>30</fpage>–<lpage>35</lpage>.<pub-id pub-id-type="pmid">36644367</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ekir.2022.10.004</pub-id><pub-id pub-id-type="pmcid">PMC9831941</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim70187-cit-0023">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sethi</surname>
+</string-name> and <string-name name-style="western">
+<given-names>F. C.</given-names>
+<surname>Fervenza</surname>
+</string-name>, “<article-title>Standardized Classification and Reporting of Glomerulonephritis</article-title>,” <source>Nephrology, Dialysis, Transplantation</source>
+<volume>34</volume>, no. <issue>2</issue> (<year>2019</year>): <fpage>193</fpage>–<lpage>199</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ndt/gfy220</pub-id><pub-id pub-id-type="pmid">30124958</pub-id></mixed-citation></ref><ref id="jvim70187-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim70187-cit-0024">
+<string-name name-style="western">
+<given-names>B. H.</given-names>
+<surname>Rovin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Adler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Barratt</surname>
+</string-name>, et al., “<article-title>KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases</article-title>,” <source>Kidney International</source>
+<volume>100</volume>, no. <issue>4</issue> (<year>2021</year>): <fpage>S1</fpage>–<lpage>S276</lpage>.<pub-id pub-id-type="pmid">34556256</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.kint.2021.05.021</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

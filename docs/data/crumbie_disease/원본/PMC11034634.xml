@@ -1,0 +1,901 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms31453" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11034634</article-id><article-id pub-id-type="pmcid-ver">PMC11034634.1</article-id><article-id pub-id-type="pmcaid">11034634</article-id><article-id pub-id-type="pmcaiid">11034634</article-id><article-id pub-id-type="pmid">38648253</article-id><article-id pub-id-type="doi">10.1002/vms3.1453</article-id><article-id pub-id-type="publisher-id">VMS31453</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>DOGS</subject><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></subj-group></article-categories><title-group><article-title>Investigation of the relationship between atopic dermatitis of dogs and intestinal epithelial damage</article-title><alt-title alt-title-type="left-running-head">EKICI and OK</alt-title></title-group><contrib-group><contrib id="vms31453-cr-0001" contrib-type="author"><name name-style="western"><surname>Ekici</surname><given-names initials="YE">Yusuf Emre</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0208-1169</contrib-id><xref rid="vms31453-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31453-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ok</surname><given-names initials="M">Mahmut</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8210-6735</contrib-id><xref rid="vms31453-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>mok@selcuk.edu.tr</email></address></contrib></contrib-group><aff id="vms31453-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Internal Medicine</named-content>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>
+<institution>Selcuk University</institution>
+<city>Konya</city>
+<country country="TR">Turkey</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Mahmut Ok, Department of Internal Medicine, Faculty of Veterinary Medicine, Selcuk University, Konya, 42003, Turkey.<break/> Email: <email>mok@selcuk.edu.tr</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>4</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2024</year></pub-date><volume>10</volume><issue seq="450">3</issue><issue-id pub-id-type="pmc-issue-id">458161</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v10.3</issue-id><elocation-id>e1453</elocation-id><history><date date-type="received"><day>24</day><month>5</month><year>2023</year></date><date date-type="accepted"><day>04</day><month>4</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>22</day><month>04</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>22</day><month>04</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-23 21:25:14.610"><day>23</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Authors. <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-10-e1453.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-10-e1453.pdf"/><abstract><title>Abstract</title><sec id="vms31453-sec-0010"><title>Background</title><p>A significant association between atopic dermatitis and leaky gut syndrome has been demonstrated in humans. No studies have been conducted to determine whether there is an association between atopic dermatitis and intestinal damage in dogs.</p></sec><sec id="vms31453-sec-0020"><title>Objectives</title><p>This study aimed to determine whether there is an association between canine atopic dermatitis and intestinal damage using selected intestinal‐related biomarkers.</p></sec><sec id="vms31453-sec-0030"><title>Methods</title><p>Twenty‐six dogs with atopic dermatitis and 10 healthy dogs were included. Moderate‐to‐severe pruritus, erythema, erosion and alopecia on different parts of the body were sought in dogs to suspect atopic dermatitis. The presence of atopic dermatitis was confirmed by an allergic skin test. Serum biomarkers including intestinal fatty acid binding protein (I‐FABP), intestinal alkaline phosphatase (IAP), trefoil factor‐3 (TFF‐3), immunoglobulin E (IgE), interleukin‐4 (IL‐4) and interleukin‐13 (IL‐13) concentrations were measured from venous blood samples.</p></sec><sec id="vms31453-sec-0040"><title>Results</title><p>Of the 26 dogs tested for allergens, 16 were found to be sensitive to mould mites, 10 to vernal grass, eight to house dust mites, five to wheat dust and five to grass pollen mix allergens. Significant increases in serum IAP, TFF‐3, IgE, IL‐4 and IL‐13 concentrations were determined.</p></sec><sec id="vms31453-sec-0050"><title>Conclusion</title><p>It was thought that the increase in TFF‐3 and IAP concentrations may be due to the presence of intestinal epithelial damage and the repair of this damage. In addition, the development of atopic dermatitis may be predisposed to the entry of allergens into the body through sites of intestinal damage.</p></sec></abstract><abstract id="vms31453-abs-0001" abstract-type="graphical"><p>Using selected gut‐related biomarkers, this study investigated whether there is an association between canine atopic dermatitis and intestinal damage. Increased intestinal biomarkers in dogs with atopic dermatitis may indicate the presence of intestinal damage. In addition, the development of atopic dermatitis may be predisposed to the entry of allergens into the body through sites of intestinal damage. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-10-e1453-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms31453-kwd-0001">allergens</kwd><kwd id="vms31453-kwd-0002">atopic dermatitis</kwd><kwd id="vms31453-kwd-0003">biomarkers</kwd><kwd id="vms31453-kwd-0004">dog</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Selcuk University Scientific Research Projects Coordinatorship</funding-source><award-id>20203011</award-id></award-group></funding-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="11"/><word-count count="8119"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.4.0 mode:remove_FC converted:22.04.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vms31453-cit-1055">
+<string-name name-style="western">
+<surname>Ekici</surname>, <given-names>Y. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name> (<year>2024</year>). <article-title>Investigation of the relationship between atopic dermatitis of dogs and intestinal epithelial damage</article-title>. <source>Veterinary Medicine and Science</source>, <volume>10</volume>, <elocation-id>e1453</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.1453</pub-id>
+<pub-id pub-id-type="pmcid">PMC11034634</pub-id><pub-id pub-id-type="pmid">38648253</pub-id></mixed-citation>
+</p></notes></front><body><sec id="vms31453-sec-0060"><label>1</label><title>INTRODUCTION</title><p>Canine atopic dermatitis is defined as an allergic skin disease characterised by cutaneous erythema, oedema, erosions and moderate‐to‐severe pruritus. In atopic dermatitis, lesions occur on the face, concave surface of the auricle, lower abdomen, axilla, inguinal region, perineal region and distal extremities (Adam et al., <xref rid="vms31453-bib-0003" ref-type="bibr">2022</xref>; Bizikova et al., <xref rid="vms31453-bib-0005" ref-type="bibr">2015</xref>). Atopy is a type 1 hypersensitivity reaction of the body with immunoglobulin E (IgE) antibodies formed in the skin or in the blood circulation against environmental antigens (Maden et al., <xref rid="vms31453-bib-0023" ref-type="bibr">2013</xref>; Olivry &amp; Baumer, <xref rid="vms31453-bib-0034" ref-type="bibr">2015</xref>; Pucheu‐Haston et al., <xref rid="vms31453-bib-0036" ref-type="bibr">2015</xref>). Although environmental allergens such as indoor allergens, harmful dust, pollen, mould mites and grass play an important role in the aetiology of atopic dermatitis, it was reported that consumed allergenic foods also predispose to the disease (Bizikova et al., <xref rid="vms31453-bib-0005" ref-type="bibr">2015</xref>; Pucheu‐Haston et al., <xref rid="vms31453-bib-0036" ref-type="bibr">2015</xref>). The most common allergy is to a specific protein, but many dogs are allergic to more than one food ingredient (Shimakura &amp; Kawano, <xref rid="vms31453-bib-0041" ref-type="bibr">2021</xref>). Although contact allergens are the major contributors to the development of atopic dermatitis in dogs, food allergens are also known to predispose to the occurrence of atopic dermatitis. Foods can induce non‐immune (food intolerance) or immune (IgE‐mediated hypersensitivity) reactions (Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>; Tizard, <xref rid="vms31453-bib-0045" ref-type="bibr">2019</xref>).</p><p>In recent years, human medicine has shown that chronic intestinal diseases (such as irritable bowel syndrome, Crohn's disease and celiac disease) predispose to dysbiosis as a result of disruption of the intestinal microbiota or leaky gut syndrome by causing damage to the intestinal wall (Hua et al., <xref rid="vms31453-bib-0018" ref-type="bibr">2016</xref>; Pascal et al., <xref rid="vms31453-bib-0035" ref-type="bibr">2018</xref>; Salameh et al., <xref rid="vms31453-bib-0038" ref-type="bibr">2019</xref>; Stewart et al., <xref rid="vms31453-bib-0044" ref-type="bibr">2017</xref>). The entry of toxins and allergens into the organism through the tight junctions of intestinal epithelial cells that are damaged in leaky gut syndrome is thought to contribute to the development of atopic dermatitis (Kim &amp; Kim, <xref rid="vms31453-bib-0020" ref-type="bibr">2019</xref>; Tizard, <xref rid="vms31453-bib-0045" ref-type="bibr">2019</xref>). Invasive histopathological methods are used to determine the location and extent of intestinal damage. Recently, intestinal damage and repair biomarkers such as I‐FABP, TFF‐3, IAP, claudin and gamma‐enteric smooth muscle actin (ACTG2) have been used as non‐invasive methods to determine intestinal epithelial damage (Durgut &amp; Ok, <xref rid="vms31453-bib-0008" ref-type="bibr">2023</xref>; Gollin et al., <xref rid="vms31453-bib-0013" ref-type="bibr">1993</xref>; Ng et al., <xref rid="vms31453-bib-0030" ref-type="bibr">2013</xref>; Ok et al., <xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>; Shaaban et al., <xref rid="vms31453-bib-0040" ref-type="bibr">2021</xref>; I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>; R. Yildiz et al., <xref rid="vms31453-bib-0053" ref-type="bibr">2019</xref>). In the acute phase, I‐FABP, which is localised in enterocytes, enters the blood circulation as a result of cell injury/destruction (Abdel‐Haie et al., <xref rid="vms31453-bib-0002" ref-type="bibr">2017</xref>) and can be used in the evaluation of intestinal injury (Gulersoy et al., <xref rid="vms31453-bib-0015" ref-type="bibr">2020</xref>, <xref rid="vms31453-bib-0014" ref-type="bibr">2023</xref>; Ok et al., <xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>; I. B. Yıldız &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>; R. Yıldız et al., <xref rid="vms31453-bib-0054" ref-type="bibr">2018</xref>). In the chronic phase, trefoil factors (TFF‐1, 2 and 3) are peptides that play a role in the protection and repair of epithelial surfaces, including the gastrointestinal tract (Aamann et al., <xref rid="vms31453-bib-0001" ref-type="bibr">2017</xref>). Also, as a result of the organism's type 1 hypersensitivity response to environmental allergens in atopic dermatitis, a significant increase in IL‐4 and IL‐13 concentrations in addition to intense IgE production has been reported (Chaudhary et al., <xref rid="vms31453-bib-0007" ref-type="bibr">2019</xref>; Maden et al., <xref rid="vms31453-bib-0023" ref-type="bibr">2013</xref>; Majewska et al., <xref rid="vms31453-bib-0024" ref-type="bibr">2016</xref>)</p><p>In recent years, it has been established in human medicine that chronic intestinal diseases (such as irritable colon syndrome, Crohn's disease and celiac disease) predispose to dysbiosis as a result of disruption of the intestinal microbiota or leaky gut by causing damage to the intestinal wall and that this condition may form the basis of the development of atopic dermatitis. However, no studies have been conducted to determine whether there is an association between atopic dermatitis and intestinal damage in dogs. Therefore, this study has two main objectives. First, to determine if there is an association between canine atopic dermatitis and possible intestinal epithelial barrier damage (leaky gut). Second, to determine which environmental allergens commonly play a role in the aetiology of canine atopic dermatitis and, in particular, to determine whether there is an association between canine atopic dermatitis and intestinal epithelial damage using selected intestinal‐specific damage biomarkers.</p></sec><sec id="vms31453-sec-0070"><label>2</label><title>MATERIAL AND METHOD</title><sec id="vms31453-sec-0080"><label>2.1</label><title>Animals</title><p>Twenty‐six dogs with atopic dermatitis (experimental group) and 10 healthy dogs (control group) of different breeds, aged between 1 and 14 years were included. All were admitted to the small animal clinic of the Department of Internal Medicine, Faculty of Veterinary Medicine, Selcuk University, with complaints suspecting the presence of atopic dermatitis. Favrot 2010 (Favrot et al., <xref rid="vms31453-bib-0009" ref-type="bibr">2010</xref>) criteria were used to diagnose atopy, and dogs meeting five criteria are considered atopic. These criteria are: affected pinnae (but not pinnae margins), affected forelimbs, age at onset &lt;3 years, chronic or recurrent yeast infections, predominantly indoor lifestyle, pruritus responsive to corticosteroids, unaffected dorsolumbar area, pruritus without skin lesion at onset. An allergic skin test was performed to confirm atopic dermatitis.</p></sec><sec id="vms31453-sec-0090"><label>2.2</label><title>Selection of healthy dogs</title><p>The control group consisted of 10 healthy dogs that were admitted to the clinic either for vaccination or routine check‐up purposes. Animal owner's consent was obtained for each dog. Dogs whose results of routine clinical and laboratory examinations (haemogram and blood gas analysis) were within reference values and without skin lesions were considered healthy and included in the control group.</p></sec><sec id="vms31453-sec-0100"><label>2.3</label><title>Selecting dogs with atopic dermatitis</title><p>The experimental group consisted of 26 dogs with atopic dermatitis. Routine clinical and dermatologic examination of dogs with skin problems and moderate‐to‐severe pruritus was performed. The dermatologic examination included an evaluation of the lesion structure of the skin. Skin scrapings were taken from the lesion sites for parasitic (scabies) and fungal (ringworm) examination. Skin scrapings were sent to the parasitology laboratory for parasitic examination. For fungal examination, the lesioned area was first examined with a Wood's lamp, and at the same time, skin scrapings were sent to the microbiology laboratory for fungal culture. To diagnose atopic dermatitis in dogs, a solution containing allergens was applied intradermally. Dogs treated with corticosteroids, cyclosporine and antihistamines were excluded from the study. The dogs with atopic dermatitis were followed and monitored throughout the treatment period.</p></sec><sec id="vms31453-sec-0110"><label>2.4</label><title>Application and interpretation of allergic skin testing</title><p>To perform the allergy test, the right chest area of the dogs was carefully shaved with a clipper. No chemicals were used in the aseptic preparation of the shaved area because of the risk of an allergic reaction affecting the results. The sites to be injected with the allergen test solution were marked with a pencil at 2 cm intervals. A 0.05 mL of allergen solution was applied to the first, second, third, fourth and fifth marked areas, a negative solution was applied to the sixth marked area, and a positive control solution was applied to the seventh marked area using a sterile insulin syringe. Evaluation of allergen test results was performed 20 min after application.</p><p>Procedure for test evaluation: A ruler was used to measure the reaction diameter at the site where the Atruvetrin negative and positive control solutions were applied. The result of the negative control + the result of the positive control was divided by two (e.g., 6 mm (negative) + 12 mm (positive): 2 = 9). Allergic reactions equal to or greater than the calculated result were considered positive (Miller et al., <xref rid="vms31453-bib-0027" ref-type="bibr">2012</xref>).</p></sec><sec id="vms31453-sec-0120"><label>2.5</label><title>Selected allergens used to determine the aetiology of atopic dermatitis</title><p>In this study, allergens and pollen were selected because of their wide geographic variability. Selected allergen extracts are presented below.
+<list list-type="bullet" id="vms31453-list-0001"><list-item><p>Grass pollen mixture allergens [1000 NU of extract of dog's tooth grass (<italic toggle="yes">Cynodon dactylon</italic>), pigweed (<italic toggle="yes">Dactylis glomerata</italic>), meadow dog tail grass (<italic toggle="yes">Phleum pratense</italic>) and velvet grass (<italic toggle="yes">Holcus lanatus</italic>) per mL)], vernal grass allergen (<italic toggle="yes">Anthoxanthum odoratum</italic>) 1000 NU extract per mL), wheat dust allergen (<italic toggle="yes">Triticum aestivum</italic>, 1000 NU extract per mL), mould mite allergen (<italic toggle="yes">Tyrophagus putrescentiae</italic>, 100 NU extract per mL), house dust mite allergen (<italic toggle="yes">Dermatophagoides pteronyssinus</italic>, 100 NU extract per mL), positive control (0.1 mg of histamine phosphate in each mL) and negative control (physiological phosphate buffer), Artuvetrin, ARTUVET Animal Health BV).</p></list-item></list>
+</p></sec><sec id="vms31453-sec-0130"><label>2.6</label><title>Blood sample collection</title><p>Blood sampling was performed via <italic toggle="yes">vena saphenous</italic> or <italic toggle="yes">vena cephalica</italic> venipuncture in all the dogs. Tubes with K<sub>3</sub>EDTA for haemogram and serum tubes with gel for biochemical parameter measurements were used. Haemogram measurement was performed within 15 min after sampling. Sera were stored in a deep freezer at −80°C until biomarker measurement.</p></sec><sec id="vms31453-sec-0140"><label>2.7</label><title>Treatment protocol</title><p>Treatment of atopic dermatitis consisted of symptomatic treatment and diet. Prednisolone (Prednol, Mustafa Nevzat) 1 mg/kg twice daily for 10 days, cetirizine (Zyrtec, UCB Pharma) 0.5 mg/kg twice daily for 5 days, cefuroxime (Cefaks, Deva) 20 mg/kg twice daily for 10 days were given orally to dogs with atopic dermatitis. Skin lesions were washed with chlorhexidine shampoo (Diafarm chlorhexidine shampoo) twice a week for 4 weeks. Cream containing tacrolimus monohydrate (Tacrolin, Farma‐Tek) was applied to the lesion areas twice daily for 10 days. Fish oil tablets (Omepa Q10, TAB İlaç) were administered orally 1 tablet per day for 15 days. The dogs were fed with an atopic diet (Atopic Care, Advance) until the skin lesions healed. However, <italic toggle="yes">Demodex</italic> scabies was detected in three dogs with atopic dermatitis. In addition to the aforementioned treatment, the dogs received peroral ivermectin (Ivomec, Boehringer) for <italic toggle="yes">Demodex</italic> scabies at a dose of 0.1 mg/kg on Day 1, 0.2 mg/kg on Day 2, 0.3 mg/kg on Day 3, 0.4 mg/kg on Day 4, 0.5 mg/kg on Day 5, 0.6 mg/kg on Day 6 and 0.4 mg/kg on the other days for 2 months.</p></sec><sec id="vms31453-sec-0150"><label>2.8</label><title>Haemogram analysis</title><p>Within the scope of haemogram analysis, white blood cells (WBC), lymphocytes (Lym), monocytes (Mon), granulocytes (Gra), eosinophils (Eos), red blood cells (RBC) and platelets (THR) were measured using MS4e device (CFE 279, Haematology Analyser Melet Schlosing Laboratories). In addition, a peripheral blood smear (Giemsa stain) was prepared for formula leukocyte count. The formula leukocyte was counted using a light microscope (x100 magnification with immersion oil).</p></sec><sec id="vms31453-sec-0160"><label>2.9</label><title>Biomarkers analyses</title><p>Serum concentrations of I‐FABP, TFF‐3, IAP, IgE, IL‐4 and IL‐13 (Bioassay Technology Laboratory Co.) were measured using commercial canine‐specific Enyzme‐Linked Immunosorbent Assay (ELISA) test kits according to the manufacturer's instructions. Canine I‐FABP commercial ELISA kit (Bioassay Technology Laboratory Co., No: E0304Ca), Canine TFF‐3 commercial ELISA kit (Bioassay Technology Laboratory Co., Cat. No: E0305Ca), Canine IAP commercial ELISA kit (Bioassay Technology Laboratory Co., Cat. No: E0438Ca), Canine IgE commercial ELISA kit (Bioassay Technology Laboratory Co., Cat. No: E0208Ca), Canine IL‐4 commercial ELISA kit (Bioassay Technology Laboratory Co., Cat. No: E0003Ca), Canine IL‐13 commercial ELISA kit (Bioassay Technology Laboratory Co., Cat. No: E0351Ca) were used for ELISA analysis of biomarkers. The intra‐assay coefficient of variation (CV), inter‐assay CV and minimum detectable concentrations for the biomarkers were &lt;8%, &lt;12% 0.12 ng/mL for I‐FABP, &lt;8%, &lt;10% 0. 29 ng/mL for TFF‐3, &lt;8%, &lt;10% 0.26 ng/mL for IAP, &lt;8%, &lt;10% 0.026 µg/mL for IgE, &lt;8%, &lt;10% 1.02 pg/mL for IL‐4 and &lt;8%, &lt;10% 3.18 ng/mL for IL‐13.</p></sec><sec id="vms31453-sec-0170"><label>2.10</label><title>Statistical methods</title><p>To determine the normality of the present data, the Shapiro–Wilks test was utilised. Since all variables were normally distributed, the results were presented as mean ± SEM. Independent <italic toggle="yes">t</italic> test was used to determine the difference between the groups. SPSS 22.0 for Windows package program was used for the test. Pearson's test was used to determine the correlation between variables. The significance level was accepted as <italic toggle="yes">p</italic> &lt; 0.05.</p></sec></sec><sec id="vms31453-sec-0180"><label>3</label><title>RESULTS</title><sec id="vms31453-sec-0190"><label>3.1</label><title>Clinical results</title><p>In 26 dogs with atopic dermatitis, skin lesions had a distribution under the jaw, around the mouth and eyes, neck, legs, back and chest, tail, under the abdomen and at the cranial thorax. Dogs with atopic dermatitis were found to have moderate‐to‐severe pruritus, erythema, erosions and hair loss for 1 month. It was found that 20 out of 26 dogs with atopic dermatitis had diarrhoea for several (1.5–3) months. Of the 26 dogs with atopic dermatitis, 18 were fed on homemade food, seven were fed on commercial dry dog food and one was fed on chicken.</p></sec><sec id="vms31453-sec-0200"><label>3.2</label><title>Allergen skin test results</title><p>Allergen sensitivities of the dogs with atopic dermatitis are presented in Table <xref rid="vms31453-tbl-0001" ref-type="table">1</xref> and Figure <xref rid="vms31453-fig-0001" ref-type="fig">1</xref>. Sixteen dogs were determined to be sensitive to mould mites (37%), 10 to vernal grass (23%), eight to house dust mites (18%), five to wheat dust (11%) and five to grass pollen mix (11%) allergens. It was also observed that dogs are sensitive to at least one allergen (Table <xref rid="vms31453-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="vms31453-fig-0001" ref-type="fig">1</xref>).</p><table-wrap position="float" id="vms31453-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Sensitisation of dogs with atopic dermatitis to allergens.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Case no</th><th align="left" rowspan="1" colspan="1">Grass pollen mixture</th><th align="left" rowspan="1" colspan="1">Vernal grass</th><th align="left" rowspan="1" colspan="1">Wheat dust</th><th align="left" rowspan="1" colspan="1">Mould mite</th><th align="left" rowspan="1" colspan="1">House dust mite</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">17</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">18</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">19</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">20</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">21</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">22</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">23</td><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">24</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">25</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">26</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">
+<bold>+</bold>
+</td><td align="left" rowspan="1" colspan="1"/></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vms31453-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Distribution of allergen sensitisation in dogs with atopic dermatitis.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-10-e1453-g001.jpg"/></fig></sec><sec id="vms31453-sec-0210"><label>3.3</label><title>Biomarker and haemogram results</title><p>Biomarker concentration measurement results of the atopic and the healthy dogs are presented in Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>. Serum concentrations of IAP (<italic toggle="yes">p</italic> &lt; 0.01), TFF‐3 (<italic toggle="yes">p</italic> &lt; 0.01), IgE (<italic toggle="yes">p</italic> &lt; 0.01), IL‐4 (<italic toggle="yes">p</italic> &lt; 0.01) and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01) were significantly higher in dogs with atopic dermatitis, compared to the healthy ones. There was no statistically significant difference in serum I‐FABP concentrations (<italic toggle="yes">p</italic> &gt; 0.05) between the groups (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>, Figure <xref rid="vms31453-fig-0002" ref-type="fig">2</xref>). While there was a statistically significant increase in Mon (<italic toggle="yes">p</italic> &lt; 0.01) and Eos (<italic toggle="yes">p</italic> &lt; 0.001) counts in the dogs with atopic dermatitis, compared to the healthy ones, no difference was found in WBC, Lym, Gra, RBC and THR counts (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="vms31453-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Means and significance of parameters in healthy and atopic dermatitis dogs (mean ± SEM).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="plusmn" span="1"/><col align="char" char="plusmn" span="1"/><col align="char" char="." span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameters</th><th align="left" rowspan="1" colspan="1">Control group (<italic toggle="yes">n</italic>:10)</th><th align="left" rowspan="1" colspan="1">Experimental group (<italic toggle="yes">n</italic>:26)</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">IAP (ng/mL)</td><td align="char" rowspan="1" colspan="1">9.56 ± 1.40</td><td align="char" rowspan="1" colspan="1">19.67 ± 1.50</td><td align="char" rowspan="1" colspan="1">0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">I‐FABP (ng/mL)</td><td align="char" rowspan="1" colspan="1">9.08 ± 0.46</td><td align="char" rowspan="1" colspan="1">10.77 ± 0.79</td><td align="char" rowspan="1" colspan="1">0.074</td></tr><tr><td align="left" rowspan="1" colspan="1">TFF‐3 (ng/mL)</td><td align="char" rowspan="1" colspan="1">12.49 ± 0.67</td><td align="char" rowspan="1" colspan="1">17.50 ± 1.70</td><td align="char" rowspan="1" colspan="1">0.012</td></tr><tr><td align="left" rowspan="1" colspan="1">IgE (µg/mL)</td><td align="char" rowspan="1" colspan="1">1.74 ± 0.09</td><td align="char" rowspan="1" colspan="1">2.18 ± 0.14</td><td align="char" rowspan="1" colspan="1">0.015</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐4 (pg/mL)</td><td align="char" rowspan="1" colspan="1">58.06 ± 2.70</td><td align="char" rowspan="1" colspan="1">78.3 ± 4.80</td><td align="char" rowspan="1" colspan="1">0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐13 (pg/mL)</td><td align="char" rowspan="1" colspan="1">131.50 ± 7.30</td><td align="char" rowspan="1" colspan="1">176.00 ± 9.10</td><td align="char" rowspan="1" colspan="1">0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">WBC (m/mm<sup>3</sup>)</td><td align="char" rowspan="1" colspan="1">12.88 ± 1.27</td><td align="char" rowspan="1" colspan="1">14.73 ± 1.17</td><td align="char" rowspan="1" colspan="1">0.296</td></tr><tr><td align="left" rowspan="1" colspan="1">LYM (m/mm<sup>3</sup>)</td><td align="char" rowspan="1" colspan="1">3.63 ± 0.40</td><td align="char" rowspan="1" colspan="1">4.60 ± 0.62</td><td align="char" rowspan="1" colspan="1">0.201</td></tr><tr><td align="left" rowspan="1" colspan="1">MON (m/mm<sup>3</sup>)</td><td align="char" rowspan="1" colspan="1">0.44 ± 0.04</td><td align="char" rowspan="1" colspan="1">1.11 ± 0.22</td><td align="char" rowspan="1" colspan="1">0.007</td></tr><tr><td align="left" rowspan="1" colspan="1">GRA (m/mm<sup>3</sup>)</td><td align="char" rowspan="1" colspan="1">8.80 ± 1.16</td><td align="char" rowspan="1" colspan="1">9.01 ± 0.84</td><td align="char" rowspan="1" colspan="1">0.886</td></tr><tr><td align="left" rowspan="1" colspan="1">EOS (m/mm<sup>3</sup>)</td><td align="char" rowspan="1" colspan="1">0.02 ± 0.33</td><td align="char" rowspan="1" colspan="1">0.08 ± 0.46</td><td align="char" rowspan="1" colspan="1">0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">RBC (m/mm<sup>3</sup>)</td><td align="char" rowspan="1" colspan="1">7.26 ± 0.27</td><td align="char" rowspan="1" colspan="1">7.50 ± 0.18</td><td align="char" rowspan="1" colspan="1">0.490</td></tr><tr><td align="left" rowspan="1" colspan="1">THR (m/mm<sup>3</sup>)</td><td align="char" rowspan="1" colspan="1">167.27 ± 22.75</td><td align="char" rowspan="1" colspan="1">206.16 ± 17.91</td><td align="char" rowspan="1" colspan="1">0.193</td></tr></tbody></table><table-wrap-foot><fn id="vms31453-tbl2-note-0001"><p>Abbreviations: EOS, eosinophils; GRAs, granulocytes; IgE, immunoglobulin E; IL‐13, interleukin‐13; IL‐4, interleukin‐4; IAP, intestinal alkaline phosphatase; I‐FABP, intestinal fatty acid binding protein; LYMs, lymphocytes; MONs, monocytes; RBC, red blood cells; THR, platelets; TFF‐3, trefoil factor 3; WBC, white blood cells.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vms31453-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Biomarker concentrations in healthy and atopic dogs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-10-e1453-g002.jpg"/></fig></sec><sec id="vms31453-sec-0220"><label>3.4</label><title>Results of correlation analysis</title><p>The results of the correlation analysis between intestinal IAP, I‐FABP, TFF‐3, IgE, IL‐4, IL‐13, monocyte and eosinophil are presented in Table <xref rid="vms31453-tbl-0003" ref-type="table">3</xref>. Significant positive correlations were determined between IAP and I‐FABP, TFF‐3, IgE, IL‐4, IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01) and eosinophils (<italic toggle="yes">p</italic> &lt; 0.05). A positive correlation was determined between I‐FABP and IAP, TFF‐3, IgE, IL‐4 and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01). A significant positive correlation was determined between TFF‐3 and IAP, I‐FABP, IgE, IL‐4 and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01). A significant positive correlation was determined between IgE and IL‐4 and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01). A significant positive correlation (<italic toggle="yes">p</italic> &lt; 0.01) was determined between IL‐4 and IL‐13 (Table <xref rid="vms31453-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="vms31453-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Pearson correlation analysis between serum IAP, I‐FABP, TFF‐3, IgE, IL‐4, IL‐13, monocyte and eosinophil parameters in dogs with atopic dermatitis.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="left" rowspan="1" colspan="1">IAP</th><th align="left" rowspan="1" colspan="1">I‐FABP</th><th align="left" rowspan="1" colspan="1">TFF‐3</th><th align="left" rowspan="1" colspan="1">IgE</th><th align="left" rowspan="1" colspan="1">IL‐4</th><th align="left" rowspan="1" colspan="1">IL‐13</th><th align="left" rowspan="1" colspan="1">Monocyte</th><th align="left" rowspan="1" colspan="1">Eosinophil</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">IAP</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.558<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.524<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.626<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.458<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.548<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.326</td><td align="left" rowspan="1" colspan="1">0.391<xref rid="vms31453-tbl3-note-0002" ref-type="table-fn">
+<sup>*</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">I‐FABP</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.826<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.739<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.727<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.693<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">−0.017</td><td align="left" rowspan="1" colspan="1">0.027</td></tr><tr><td align="left" rowspan="1" colspan="1">TFF‐3</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.761<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.686<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.781<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">−0.031</td><td align="left" rowspan="1" colspan="1">0.095</td></tr><tr><td align="left" rowspan="1" colspan="1">IgE</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.571<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.731<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">0.045</td><td align="left" rowspan="1" colspan="1">0.128</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐4</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.674<xref rid="vms31453-tbl3-note-0003" ref-type="table-fn">
+<sup>**</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">−0.139</td><td align="left" rowspan="1" colspan="1">0.150</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐13</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.061</td><td align="left" rowspan="1" colspan="1">0.312</td></tr><tr><td align="left" rowspan="1" colspan="1">Monocyte</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.275</td></tr><tr><td align="left" rowspan="1" colspan="1">Eosinophil</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">1</td></tr></tbody></table><table-wrap-foot><fn id="vms31453-tbl3-note-0001"><p>Abbreviations: I‐FABP, intestinal fatty acid binding protein; IgE, immunoglobulin E; IL‐13, interleukin‐13; IL‐4, interleukin‐4; IAP, intestinal alkaline phosphatase; TFF‐3, trefoil factor 3.</p></fn><fn id="vms31453-tbl3-note-0002"><label>*</label><p>
+<italic toggle="yes">p</italic> &lt; 0.05.</p></fn><fn id="vms31453-tbl3-note-0003"><label>**</label><p>
+<italic toggle="yes">p</italic> &lt; 0.01.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms31453-sec-0230"><label>4</label><title>DISCUSSION</title><p>In this study, 16 out of 26 dogs with atopic dermatitis were determined to be sensitive to dust mites, 10 to vernal grass, eight to house dust mites, five to wheat dust, and five to grass pollen allergen. In addition, most dogs with atopic dermatitis were found to be sensitive to at least one allergen (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>, Figure <xref rid="vms31453-fig-0001" ref-type="fig">1</xref>). In accordance with the previous reports (Adam et al., <xref rid="vms31453-bib-0003" ref-type="bibr">2022</xref>; Favrot et al., <xref rid="vms31453-bib-0009" ref-type="bibr">2010</xref>; Gedon &amp; Mueller <xref rid="vms31453-bib-0011" ref-type="bibr">2015</xref>; Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>), house dust mites, wheat dust, meadow and grass pollen play a role in the aetiology of the occurrence of atopic dermatitis. In the present study, it was observed that dust mites, vernal grass, grass pollen, house dust mites and wheat dust allergens play an important role in atopic dermatitis in dogs.</p><p>Atopic dermatitis in dogs is thought to be associated with exposure to house dust mite, wheat dust, meadow and grass pollen. However, allergens have been reported to cause seasonal (pollen) or non‐seasonal (mites in dust or food) atopic dermatitis (Gedon &amp; Mueller, <xref rid="vms31453-bib-0011" ref-type="bibr">2015</xref>; Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>; K. Ural, <xref rid="vms31453-bib-0048" ref-type="bibr">2022</xref>). In this study, mould mite allergen was detected in 16 out of 26 atopic dermatitis cases, fragrant meadow grass allergen in 10, house dust mite allergen in eight, wheat dust allergen in five, and grass pollen allergen in five. In addition, some of the atopic dogs gave reactions to one or more allergens (Table <xref rid="vms31453-tbl-0001" ref-type="table">1</xref>). In accordance with the aforementioned reports (Gedon &amp; Mueller, <xref rid="vms31453-bib-0011" ref-type="bibr">2015</xref>; Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>; K. Ural, <xref rid="vms31453-bib-0048" ref-type="bibr">2022</xref>), house dust mite, wheat dust, meadow and grass pollen play a role in the aetiology of atopic dermatitis. Although fragrant meadow grass, grass pollen, house dust mite and wheat dust allergens played an important role in the present study, mould mite allergens were determined to be the most prominent allergens. We believe that the probable reason why dust mite allergens caused atopic dermatitis in dogs in the study may be related to the fact that these dogs were kept in kennels and the floors of the kennels were damp. This is because wet floors are the primary environment for the reproduction of mould mites. In addition, many researchers (Gedon &amp; Mueller, <xref rid="vms31453-bib-0011" ref-type="bibr">2015</xref>; Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>; K. Ural, <xref rid="vms31453-bib-0048" ref-type="bibr">2022</xref>) reported that allergens can cause atopic dermatitis seasonally (pollen) or non‐seasonally (mites in dust or food). The observation of atopic dermatitis cases in April and October and the identification of pollen allergens (grass pollen mix, meadow grass and wheat dust) and mite allergens (mould and house dust mite) in the occurrence of atopic dermatitis in this study are consistent with the findings of the above‐mentioned researchers.</p><p>Although contact allergens are the major contributors to the development of atopic dermatitis in dogs, food allergens are also known to predispose to the occurrence of atopic dermatitis. Foods can induce non‐immune (food intolerance) or immune (IgE‐mediated hypersensitivity) reactions (Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>; Tizard, <xref rid="vms31453-bib-0045" ref-type="bibr">2019</xref>). The most common allergy is to a specific protein, but many dogs are allergic to more than one food ingredient (Shimakura &amp; Kawano, <xref rid="vms31453-bib-0041" ref-type="bibr">2021</xref>). Gastrointestinal disorder findings such as vomiting, diarrhoea, tenesmus, soft stools, flatulence and increased bowel movements have been reported in atopic dermatitis due to food allergy (Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>). In this study, 18 dogs with atopic dermatitis were fed on homemade diets, one dog was fed on chicken and seven dogs were fed on commercial dry dog food. We believe that the fact that 18 dogs with atopic dermatitis were fed home‐cooked food, the fact that home‐cooked food consisted mostly of unbalanced and poor quality incompatible foods with unknown ingredients, and the reactions to these foods may have predisposed the skin to environmental allergen sensitisation. The fact that 20 of the 26 dogs with atopic dermatitis had an episode of diarrhoea several (1.5–3) months ago further strengthens our hypothesis that food reactions may contribute to the occurrence of atopic dermatitis. Additionally, this hypothesis has been supported in many studies (Hensel et al., <xref rid="vms31453-bib-0016" ref-type="bibr">2015</xref>; Tizard, <xref rid="vms31453-bib-0045" ref-type="bibr">2019</xref>).</p><p>In recent years, it has been established in human medicine that chronic intestinal diseases (such as irritable colon syndrome, Crohn's disease and celiac disease) predispose to dysbiosis as a result of disruption of the intestinal microbiota or leaky gut by causing damage to the intestinal wall and that this condition may form the basis of the development of atopic dermatitis (Hua et al., <xref rid="vms31453-bib-0018" ref-type="bibr">2016</xref>; Pascal et al., <xref rid="vms31453-bib-0035" ref-type="bibr">2018</xref>; Rostaher et al., <xref rid="vms31453-bib-0037" ref-type="bibr">2022</xref>; Salameh et al., <xref rid="vms31453-bib-0038" ref-type="bibr">2019</xref>; Stewart et al., <xref rid="vms31453-bib-0044" ref-type="bibr">2017</xref>). As a result of the disruption of the mucosal epithelial barrier in the leaky gut, allergens and toxins are thought to pass into the organism and predispose it to atopic dermatitis (Pascal et al., <xref rid="vms31453-bib-0035" ref-type="bibr">2018</xref>; Thomsen et al., <xref rid="vms31453-bib-0046" ref-type="bibr">2023</xref>). Dysbiotic microbiota crossing the damaged gut barrier may play a role in the development of allergies and autoimmune and chronic diseases (Akdis, <xref rid="vms31453-bib-0004" ref-type="bibr">2021</xref>). Sugita et al. (<xref rid="vms31453-bib-0043" ref-type="bibr">2023</xref>) reported that the gut microbiota plays a pivotal role in the pathogenesis of canine atopic dermatitis and that oral faecal microbiota transplantation may be a novel therapeutic approach to target the gut microbiota in canine atopic dermatitis. Similarly, K. Ural (<xref rid="vms31453-bib-0048" ref-type="bibr">2022</xref>) reported that faecal microbiota transplantation capsules were beneficial in the treatment of canine atopic dermatitis. In this study, we investigated whether there is an association between canine atopic dermatitis and intestinal epithelial barrier damage. The biomarkers I‐FABP, TFF‐3, IAP, IgE, IL‐4 and IL‐13, which indicate intestinal damage and inflammation in dogs, were evaluated. There was a statistically significant increase in serum TFF‐3 (<italic toggle="yes">p</italic> &lt; 0.012) and IAP (<italic toggle="yes">p</italic> &lt; 0.001) concentrations in dogs with atopic dermatitis, compared to the healthy dogs, while there was no difference in I‐FABP concentration (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>). Increased serum concentrations of TFF‐3 and IAP in the atopic dogs may indicate the presence of damage to the intestinal epithelial barrier. Elevated serum concentrations of IAP and TFF‐3 may indicate the possibility of the development of a leaky gut in dogs with atopic dermatitis. Because TFF‐3 and IAP biomarkers are involved in the repair and protection of the intestinal mucosal epithelial barrier, these biomarkers are intensively released from the intestine to repair the developing intestinal damage. The fact that 20 out of 26 dogs with atopic dermatitis had a history of illness with diarrhoea between 1.5 and 3 months ago may further suggest the possibility that these dogs may develop leaky gut as in humans. We suggest that toxins and allergens entering the organism through the disrupted intestinal barrier and the development of dysbiotic microbiota may have contributed to the development of atopic dermatitis in these dogs (Hua et al., <xref rid="vms31453-bib-0018" ref-type="bibr">2016</xref>; Pascal et al., <xref rid="vms31453-bib-0035" ref-type="bibr">2018</xref>; Rostaher et al., <xref rid="vms31453-bib-0037" ref-type="bibr">2022</xref>; Stewart et al., <xref rid="vms31453-bib-0044" ref-type="bibr">2017</xref>; K. Ural, <xref rid="vms31453-bib-0048" ref-type="bibr">2022</xref>). The fact that D. A. Ural (<xref rid="vms31453-bib-0049" ref-type="bibr">2022</xref>) reported that leaky gut and intestinal permeability increased in calves with <italic toggle="yes">Giardia duodenalis</italic>‐infected diarrhoea supports our view.</p><p>It has been demonstrated that serum I‐FABP concentration significantly increases in enteritis caused by various agents in humans and animals, and this marker can be used in the diagnosis of intestinal damage (Durgut &amp; Ok, <xref rid="vms31453-bib-0008" ref-type="bibr">2023</xref>; Ng et al., <xref rid="vms31453-bib-0030" ref-type="bibr">2013</xref>; Ok et al., <xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>; Shaaban et al., <xref rid="vms31453-bib-0040" ref-type="bibr">2021</xref>; I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>; R. Yildiz et al., <xref rid="vms31453-bib-0053" ref-type="bibr">2019</xref>). It has been reported that I‐FABP may be an important biomarker in the early diagnosis of necrotising enterocolitis (NEC; Shaaban et al., <xref rid="vms31453-bib-0040" ref-type="bibr">2021</xref>). The increase in serum I‐FABP and L‐FABP concentrations in calves with atresia coli was associated with the development of ischemic damage due to wall compression by the contents accumulated in the anterior part of the closed colon (R. Yildiz et al., <xref rid="vms31453-bib-0054" ref-type="bibr">2018</xref>). On the other hand, it has been shown that there is a significant increase in serum I‐FABP concentration in people with celiac disease (Oldenburger et al., <xref rid="vms31453-bib-0033" ref-type="bibr">2018</xref>). It has been reported that I‐FABP concentrations are higher in humans with inflammatory bowel disease, compared to healthy individuals (Sarikaya et al., <xref rid="vms31453-bib-0039" ref-type="bibr">2015</xref>). Ok et al. (<xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>) showed that serum I‐FABP and L‐FABP concentrations were significantly increased in calves with diarrhoea caused by various infectious agents, and they reported that these biomarkers are important and reliable in determining intestinal epithelial damage. It was also reported that serum I‐FABP concentrations were significantly elevated in dogs with parvoviral enteritis, compared to healthy dogs, and I‐FABP is a useful marker not only in determining intestinal epithelial damage but also in predicting mortality in patients (Gulersoy et al., <xref rid="vms31453-bib-0015" ref-type="bibr">2020</xref>). I. B. Yildiz and Ok (<xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>) found that serum I‐FABP concentration was statistically significantly higher in dogs with isosporiasis than in healthy dogs, and I‐FABP concentration decreased significantly after treatment. Durgut and Ok (<xref rid="vms31453-bib-0008" ref-type="bibr">2023</xref>) found a statistically significant increase in serum I‐FABP concentration in calves with coccidiosis, compared to healthy calves. In the present study, serum I‐FABP concentrations in the atopic dogs were not statistically different from the healthy dogs. However, significant positive correlations were found between I‐FABP and IAP, TFF‐3, IgE, IL‐4 and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01; Table <xref rid="vms31453-tbl-0003" ref-type="table">3</xref>). The reason why I‐FABP concentration did not change in the present study may be related to the elevation of this biomarker in acute intestinal injury. The finding that most of the dogs with atopic dermatitis (20 cases) had enteritis 1.5 to 3 months ago can be interpreted as chronic cases. In addition, the significant (<italic toggle="yes">p</italic> &lt; 0.01) positive correlation between I‐FABP and IAP and TFF‐3 suggests the possibility of intestinal injury.</p><p>Several researchers have reported that TFF‐3 is a peptide that plays a role in intestinal epithelial barrier repair and protection (Gulersoy et al., <xref rid="vms31453-bib-0015" ref-type="bibr">2020</xref>; Ok et al., <xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>; Srivastava et al., <xref rid="vms31453-bib-0042" ref-type="bibr">2015</xref>; Wang et al., <xref rid="vms31453-bib-0050" ref-type="bibr">2019</xref>; Yang et al., <xref rid="vms31453-bib-0051" ref-type="bibr">2021</xref>; I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>). They demonstrated that serum TFF‐3 concentrations were higher in dogs with parvoviral enteritis, compared to healthy dogs, and its evaluation together with I‐FABP is a useful marker for predicting intestinal damage and mortality (Gulersoy et al., <xref rid="vms31453-bib-0015" ref-type="bibr">2020</xref>). Ok et al. (<xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>) found that serum TFF‐3 concentrations were significantly increased in enteritis caused by various infectious agents in neonatal calves and TFF‐3 along with I‐FABP, L‐FABP and IAP were useful and reliable biomarkers in determining intestinal epithelial damage. In dogs with isosporiasis (I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>) and in calves with coccidiosis (Durgut &amp; Ok, <xref rid="vms31453-bib-0008" ref-type="bibr">2023</xref>), there was no statistical difference in serum TFF‐3 concentration, compared to healthy animals before treatment, but there was a significant increase after treatment. In the present study, serum TFF‐3 concentrations were found to be statistically significantly higher in the dogs with atopic dermatitis, compared to the healthy dogs (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>). Significant positive correlations were observed between TFF‐3 and IgE, IL‐4 and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01; Table <xref rid="vms31453-tbl-0003" ref-type="table">3</xref>). The elevated TFF‐3 concentration may be related to the intensive release from goblet cells to repair the damaged epithelial barrier associated with intestinal epithelial barrier damage in dogs with atopic dermatitis. The fact that the increased serum TFF‐3 concentrations in calves with coccidiosis (Durgut &amp; Ok, <xref rid="vms31453-bib-0008" ref-type="bibr">2023</xref>) and in dogs with isosporiasis (I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>) were due to the intense release of TFF‐3 from goblet cells to repair the epithelial damage caused by <italic toggle="yes">Eimeria</italic> oocysts in the intestine supports the present findings. However, the significant (<italic toggle="yes">p</italic> &lt; 0.01) positive correlations between TFF‐3 and I‐FABP and IAP suggest that these biomarkers are important diagnostic parameters in the detection of intestinal injury. The present results were consistent with the previous reports (Gulersoy et al., <xref rid="vms31453-bib-0015" ref-type="bibr">2020</xref>; Ok et al., <xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>; Srivastava et al., <xref rid="vms31453-bib-0042" ref-type="bibr">2015</xref>; Wang et al., <xref rid="vms31453-bib-0050" ref-type="bibr">2019</xref>; Yang et al., <xref rid="vms31453-bib-0051" ref-type="bibr">2021</xref>; I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>; R. Yildiz et al., <xref rid="vms31453-bib-0054" ref-type="bibr">2018</xref>).</p><p>Intestinal alkaline phosphatase is released from the apical microvilli of enterocytes into the intestinal lumen. IAP is mainly released from the duodenum and jejunum but to a much lesser extent from the ileum and colon (Malo et al., <xref rid="vms31453-bib-0025" ref-type="bibr">2014</xref>). Kampanatkosol et al. (<xref rid="vms31453-bib-0019" ref-type="bibr">2014</xref>) reported that serum IAP levels were significantly increased in humans with NEC, and this marker can be used in the early diagnosis of NEC. An experimental study showed that IAP is an important factor in protecting against intestinal mucosal damage (Kühn et al., <xref rid="vms31453-bib-0021" ref-type="bibr">2020</xref>). It was reported that IAP was significantly higher in humans with intestinal necrosis, compared to healthy individuals (McLachlan et al., <xref rid="vms31453-bib-0026" ref-type="bibr">1993</xref>). It was reported that serum IAP concentrations were significantly increased in calves with atresia coli (R. Yildiz et al., <xref rid="vms31453-bib-0054" ref-type="bibr">2018</xref>), calves with neonatal diarrhoea (Ok et al., <xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>) and dogs with isosporiasis (I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>). However, Durgut and Ok (<xref rid="vms31453-bib-0008" ref-type="bibr">2023</xref>) reported no statistical difference in serum IAP concentration in calves with coccidiosis before and after treatment, compared to healthy calves. The lack of increase in IAP level was attributed to the damage caused by <italic toggle="yes">Eimeria</italic> oocysts in the cecum and colon where IAP release is limited. In the present study, a statistically significant increase in serum IAP (<italic toggle="yes">p</italic> &lt; 0.001) concentration was found in the atopic dogs, compared to the healthy dogs (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>). In addition, significant positive correlations were determined between IAP and I‐FABP, IgE, IL‐4, IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01), and eosinophils (<italic toggle="yes">p</italic> &lt; 0.05; Table <xref rid="vms31453-tbl-0003" ref-type="table">3</xref>). Similar to reports by many investigators in intestinal inflammations of various aetiologies (Goldberg et al., <xref rid="vms31453-bib-0012" ref-type="bibr">2008</xref>; Kampanatkosol et al., <xref rid="vms31453-bib-0019" ref-type="bibr">2014</xref>; Kühn et al., <xref rid="vms31453-bib-0021" ref-type="bibr">2020</xref>; Molnar et al., <xref rid="vms31453-bib-0028" ref-type="bibr">2012</xref>; Ok et al., <xref rid="vms31453-bib-0032" ref-type="bibr">2020</xref>; I. B. Yildiz &amp; Ok, <xref rid="vms31453-bib-0052" ref-type="bibr">2022</xref>; R. Yildiz et al., <xref rid="vms31453-bib-0054" ref-type="bibr">2018</xref>), our serum IAP levels were significantly increased in dogs with atopic dermatitis. The present study revealed an increase in serum IAP concentration in dogs with atopic dermatitis. The fact that the majority of dogs with atopic dermatitis (20 cases) had diarrhoea a few months ago, the intestine had not yet fully healed, and the damage to the intestinal mucosal barrier had not been repaired, may have increased the release of IAP. Since the most important role of IAP is to repair the intestinal mucosal barrier, another role is to prevent bacterial translocation in the intestine (Lalles, <xref rid="vms31453-bib-0022" ref-type="bibr">2012</xref>) and to reduce inflammation in enterocolitis caused by bacterial endotoxins (Tuin et al., <xref rid="vms31453-bib-0047" ref-type="bibr">2009</xref>). In the present study, it was interpreted that the increase in the concentrations of TFF‐3 (<italic toggle="yes">p</italic> &lt; 0.012) and IAP (<italic toggle="yes">p</italic> &lt; 0.001), which repair intestinal mucosal barrier damage in dogs with atopic dermatitis, may indicate the presence of long‐term damage in the intestine. Particularly in this study, the lack of increase in I‐FABP, a biomarker of intestinal damage in the acute phase, may confirm this. In addition, the finding of a highly significant (<italic toggle="yes">p</italic> &lt; 0.01) positive correlation between TFF‐3 and I‐FABP with IAP may indicate that these biomarkers are important diagnostic parameters in the detection of intestinal injury.</p><p>In dogs, abundant IgE production occurs as a result of the organism's type 1 hypersensitivity response to environmental allergens such as house dust mites, mould mites, wheat dust, grass or vernal grass allergens, pollen, epidermal antigens, insect antigens and feathers, resulting in a significant increase in serum IgE levels (Fraser et al., <xref rid="vms31453-bib-0010" ref-type="bibr">2003</xref>). Many researchers (Maden et al., <xref rid="vms31453-bib-0023" ref-type="bibr">2013</xref>; Pucheu‐Haston et al., <xref rid="vms31453-bib-0036" ref-type="bibr">2015</xref>) have reported high IgE production in house dust mite‐induced atopic dermatitis in dogs. Allergen‐specific IgE concentrations were found to be higher in environmental mite‐induced atopy (Pucheu‐Haston et al., <xref rid="vms31453-bib-0036" ref-type="bibr">2015</xref>). Adam et al. (<xref rid="vms31453-bib-0003" ref-type="bibr">2022</xref>) and Chaudhary et al. (<xref rid="vms31453-bib-0007" ref-type="bibr">2019</xref>) found significant increases in serum IgE concentrations against environmental allergens in dogs with atopic dermatitis. In the present study, serum IgE concentrations of the atopic dogs were statistically increased (<italic toggle="yes">p</italic> &lt; 0.012), compared to the healthy dogs (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>). However, significant positive correlations were determined between IgE and IL‐4 and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.01). The present results are in agreement with the previous reports (Adam et al., <xref rid="vms31453-bib-0003" ref-type="bibr">2022</xref>; Chaudhary et al., <xref rid="vms31453-bib-0007" ref-type="bibr">2019</xref>; Pucheu‐Haston et al., <xref rid="vms31453-bib-0036" ref-type="bibr">2015</xref>). In the present study, elevated serum IgE concentrations in dogs with atopic dermatitis were associated with type I hypersensitivity reactions to house dust mites, mould mites, wheat dust, grass pollen and vernal grass allergens. This finding was supported by the fact that the aforementioned environmental allergens have been detected in dogs with atopic dermatitis by skin allergy testing. The significant positive correlations between IgE and IL‐4 and IL‐13 (Table <xref rid="vms31453-tbl-0003" ref-type="table">3</xref>) indicate that the immunologic response to type I hypersensitivity reaction in atopic dermatitis is caused by environmental allergens in dogs by increasing IgE, IL‐4 and IL‐13 production. In atopic dermatitis, the immune response to environmental allergens causes eosinophil degranulation, neutrophil and lymphocyte activation, and the release of some cytokines (Nemoto‐Hasebe et al., <xref rid="vms31453-bib-0029" ref-type="bibr">2009</xref>). Increased concentrations of IL‐4, IL‐12, IL‐13 and IL‐18 have been found in humans with atopic dermatitis (Howell et al., <xref rid="vms31453-bib-0017" ref-type="bibr">2009</xref>). Nuttall et al. (<xref rid="vms31453-bib-0031" ref-type="bibr">2014</xref>) reported a significant increase in IL‐4 concentrations in dogs with atopic dermatitis, while no change in IL‐6 and IL‐10. It has been reported that the specific diagnostic cytokines of atopic dermatitis are IL‐4 and IL‐13 (Chan, <xref rid="vms31453-bib-0006" ref-type="bibr">2018</xref>). In dogs with atopic dermatitis, serum IL‐13 increased more than IL‐4, suggesting that IL‐13 may play an important role in the development of the atopic response, compared to IL‐4 (Majewska et al., <xref rid="vms31453-bib-0024" ref-type="bibr">2016</xref>). Similarly, Majewska et al. (<xref rid="vms31453-bib-0024" ref-type="bibr">2016</xref>) reported that IL‐13 concentrations were significantly increased in dogs with atopic dermatitis, while IL‐4 did not change. It has been reported that IL‐17, IL‐31 and IgE concentrations are significantly increased in dogs with atopic dermatitis (Chaudhary et al., <xref rid="vms31453-bib-0007" ref-type="bibr">2019</xref>). In the present study, a statistically significant increase in serum IL‐4 (<italic toggle="yes">p</italic> &lt; 0.001) and IL‐13 (<italic toggle="yes">p</italic> &lt; 0.001) concentrations was determined in dogs with atopic dermatitis, compared to the healthy ones (Table <xref rid="vms31453-tbl-0002" ref-type="table">2</xref>). In addition, a significant positive correlation (<italic toggle="yes">p</italic> &lt; 0.01) was observed between IL‐4 and IL‐13 (Table <xref rid="vms31453-tbl-0003" ref-type="table">3</xref>). As previously reported (Chan, <xref rid="vms31453-bib-0006" ref-type="bibr">2018</xref>; Howell et al., <xref rid="vms31453-bib-0017" ref-type="bibr">2009</xref>; Nuttall et al., <xref rid="vms31453-bib-0031" ref-type="bibr">2014</xref>), the increase in serum IL‐4 and IL‐13 concentrations in dogs with atopic dermatitis in this study may indicate that the cytokine response to allergens in atopic dermatitis caused by environmental allergens in dogs is mainly mediated by IL‐4 and IL‐13. Although Majewska et al. (<xref rid="vms31453-bib-0024" ref-type="bibr">2016</xref>) reported that IL‐13 may play an important role in the formation of atopic response, compared to IL‐4 in dogs with atopic dermatitis, in the present study, it was shown that both IL‐4 and IL‐13 cytokine responses to environmental allergens occur in dogs with atopic dermatitis. The present finding was also in agreement with Chan (<xref rid="vms31453-bib-0006" ref-type="bibr">2018</xref>) that the specific diagnostic cytokines of atopic dermatitis are IL‐4 and IL‐13.</p><p>In conclusion, it was demonstrated that mould mites, house dust mites, grass pollen mix, spring grass and wheat dust allergens play an important role in the aetiology of atopic dermatitis in dogs. The high concentrations of serum TFF‐3 and IAP biomarkers suggest that intestinal damage has occurred, and these markers were intensively released from the intestine to repair this damage. It was interpreted that this condition is probably related to chronic intestinal damage (leaky gut). Possibly, in the formation of atopic dermatitis, the entry of allergens into the organism from the damaged areas of the intestine may predispose the formation of atopic dermatitis.</p></sec><sec id="vms31453-sec-0240"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Yusuf Emre Ekici</bold>: Investigation; conceptualisation; validation; writing; resources; data curation; software. <bold>Mahmut Ok</bold>: Supervision; conceptualisation; project administration; validation; data curation; methodology; investigation; writing—original draft; writing—review and editing.</p></sec><sec sec-type="COI-statement" id="vms31453-sec-0260"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflicts of interest.</p></sec><sec id="vms31453-sec-0270"><title>FUNDING INFORMATION</title><p>The Selcuk University Scientific Research Projects Coordinatorship under grant number 20203011</p></sec><sec id="vms31453-sec-0300"><title>ETHICS STATEMENT</title><p>The authors confirm that the ethical policies of the journal, as noted on the journal's guidelines page, have been adhered to and the appropriate ethical review committee approval has been received. The study was conducted with the approval of the Selcuk University Veterinary Faculty Experimental Animal Production and Research Center Ethics Committee with decision number 2020/66.</p></sec></body><back><ack id="vms31453-sec-0250"><title>ACKNOWLEDGEMENTS</title><p>This article was produced from the PhD thesis of Dr. Yusuf Emre Ekici.</p></ack><sec sec-type="data-availability" id="vms31453-sec-0290"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are openly available in [repository name e.g “figshare” at http://doi.org/[doi], reference number [reference number].</p></sec><ref-list id="vms31453-bibl-0001"><title>REFERENCES</title><ref id="vms31453-bib-0001"><mixed-citation publication-type="journal" id="vms31453-cit-0001">
+<string-name name-style="western">
+<surname>Aamann</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vestergaard</surname>, <given-names>E. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Grønbæk</surname>, <given-names>H.</given-names>
+</string-name> (<year>2017</year>). <article-title>Trefoil factors in inflammatory bowel disease</article-title>. <source>World Journal of Gastroenterology</source>, <volume>28</volume>, <fpage>3223</fpage>–<lpage>3230</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3748/wjg.v20.i12.3223</pub-id><pub-id pub-id-type="pmcid">PMC3964394</pub-id><pub-id pub-id-type="pmid">24696606</pub-id></mixed-citation></ref><ref id="vms31453-bib-0002"><mixed-citation publication-type="journal" id="vms31453-cit-0002">
+<string-name name-style="western">
+<surname>Abdel‐Haie</surname>, <given-names>O. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behiry</surname>, <given-names>E. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abd Almonaem</surname>, <given-names>E. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmad</surname>, <given-names>E. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Assar</surname>, <given-names>E. H.</given-names>
+</string-name> (<year>2017</year>). <article-title>Predictive and diagnostic value of serum intestinal fatty acid binding protein in neonatal necrotizing enterocolitis (case series)</article-title>. <source>Annals of Medicine and Surgery</source>, <volume>26</volume>, <fpage>9</fpage>–<lpage>13</lpage>.<pub-id pub-id-type="pmid">28761640</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.amsu.2017.05.010</pub-id><pub-id pub-id-type="pmcid">PMC5524222</pub-id></mixed-citation></ref><ref id="vms31453-bib-0003"><mixed-citation publication-type="journal" id="vms31453-cit-0003">
+<string-name name-style="western">
+<surname>Adam</surname>, <given-names>G. O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>, <given-names>Y.‐G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cho</surname>, <given-names>J.‐H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Oh</surname>, <given-names>H.‐G.</given-names>
+</string-name> (<year>2022</year>). <article-title>Detecting common allergens in dog with atopic dermatitis in South Korean Provinces using a serological immunoglobulin E‐specific allergen test</article-title>. <source>Veterinary World</source>, <volume>15</volume>, <fpage>1996</fpage>–<lpage>2003</lpage>.<pub-id pub-id-type="pmid">36313853</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.14202/vetworld.2022.1996-2003</pub-id><pub-id pub-id-type="pmcid">PMC9615500</pub-id></mixed-citation></ref><ref id="vms31453-bib-0004"><mixed-citation publication-type="journal" id="vms31453-cit-0004">
+<string-name name-style="western">
+<surname>Akdis</surname>, <given-names>C. A.</given-names>
+</string-name> (<year>2021</year>). <article-title>Does the epithelial barrier hypothessis explain the increase in allergy, autoimmunity and other chronic conditions?</article-title>
+<source>Immunology</source>, <volume>21</volume>, <fpage>739</fpage>–<lpage>751</lpage>.<pub-id pub-id-type="pmid">33846604</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41577-021-00538-7</pub-id></mixed-citation></ref><ref id="vms31453-bib-0005"><mixed-citation publication-type="journal" id="vms31453-cit-0005">
+<string-name name-style="western">
+<surname>Bizikova</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pucheu‐Haston</surname>, <given-names>C. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eisenschenk</surname>, <given-names>M. N. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marsella</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuttall</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Santoro</surname>, <given-names>D.</given-names>
+</string-name> (<year>2015</year>). <article-title>Role of genetics and the environment in the pathogenesis of canine atopic dermatitis</article-title>. <source>Veterinary Dermatology</source>, <volume>26</volume>(<issue>2</issue>), <fpage>95</fpage>–<lpage>99</lpage>.<pub-id pub-id-type="pmid">25703290</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12198</pub-id></mixed-citation></ref><ref id="vms31453-bib-0006"><mixed-citation publication-type="journal" id="vms31453-cit-0006">
+<string-name name-style="western">
+<surname>Chan</surname>, <given-names>K. T. M.</given-names>
+</string-name> (<year>2018</year>). <article-title>Dysbiosis, gut, cognitive movement disorders and nonmotor skin diseases</article-title>. <source>Advences in Cell Science and Tissue Culture</source>, <volume>2</volume>(<issue>1</issue>), <fpage>21</fpage>–<lpage>25</lpage>.</mixed-citation></ref><ref id="vms31453-bib-0007"><mixed-citation publication-type="journal" id="vms31453-cit-0007">
+<string-name name-style="western">
+<surname>Chaudhary</surname>, <given-names>S. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>, <given-names>S. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumari</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kanwal</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soman</surname>, <given-names>S. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choudhury</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Garg</surname>, <given-names>S. K.</given-names>
+</string-name> (<year>2019</year>). <article-title>Alterations in circulating concentrations of IL‐17, IL‐31 and total IgE in dogs with atopic dermatitis</article-title>. <source>Veterinary Dermatology</source>, <volume>30</volume>(<issue>5</issue>), <fpage>383</fpage>–<lpage>386</lpage>.<pub-id pub-id-type="pmid">31218782</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12762</pub-id></mixed-citation></ref><ref id="vms31453-bib-0008"><mixed-citation publication-type="journal" id="vms31453-cit-0008">
+<string-name name-style="western">
+<surname>Durgut</surname>, <given-names>M. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name> (<year>2023</year>). <article-title>Evaluation of some intestinal biomarkers in the determination of intestinal injury in calves with coccidiosis</article-title>. <source>Tropical Animal Science Journal</source>, <volume>46</volume>(<issue>2</issue>), <fpage>221</fpage>–<lpage>230</lpage>.</mixed-citation></ref><ref id="vms31453-bib-0009"><mixed-citation publication-type="journal" id="vms31453-cit-0009">
+<string-name name-style="western">
+<surname>Favrot</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steffan</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seewald</surname>, <given-names>W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Picco</surname>, <given-names>F.</given-names>
+</string-name> (<year>2010</year>). <article-title>A prospective study on the clinical features of chronic canine atopic dermatitis and its diagnosis</article-title>. <source>Veterinary Dermatology</source>, <volume>21</volume>, <fpage>23</fpage>–<lpage>31</lpage>.<pub-id pub-id-type="pmid">20187911</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3164.2009.00758.x</pub-id></mixed-citation></ref><ref id="vms31453-bib-0010"><mixed-citation publication-type="journal" id="vms31453-cit-0010">
+<string-name name-style="western">
+<surname>Fraser</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mcneil</surname>, <given-names>P. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gettinby</surname>, <given-names>G.</given-names>
+</string-name> (<year>2003</year>). <article-title>Studies of serum total immunoglobulin E concentrations in atopic and non‐atopic dogs</article-title>. <source>The Veterinary Record</source>, <volume>152</volume>, <fpage>159</fpage>–<lpage>163</lpage>.<pub-id pub-id-type="pmid">12622285</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.152.6.159</pub-id></mixed-citation></ref><ref id="vms31453-bib-0011"><mixed-citation publication-type="journal" id="vms31453-cit-0011">
+<string-name name-style="western">
+<surname>Gedon</surname>, <given-names>N. K. Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mueller</surname>, <given-names>R. S.</given-names>
+</string-name> (<year>2015</year>). <article-title>Atopic dermatitis in cats and dogs: A difficult disease for animals and owners</article-title>. <source>Clinical and Translational Allergy</source>, <volume>8</volume>(<issue>41</issue>), <fpage>1</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13601-018-0228-5</pub-id><pub-id pub-id-type="pmcid">PMC6172809</pub-id><pub-id pub-id-type="pmid">30323921</pub-id></mixed-citation></ref><ref id="vms31453-bib-0012"><mixed-citation publication-type="journal" id="vms31453-cit-0012">
+<string-name name-style="western">
+<surname>Goldberg</surname>, <given-names>R. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Austen</surname>, <given-names>W. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munene</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mostafa</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biswas</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mccormack</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eberlin</surname>, <given-names>K. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>, <given-names>J. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tatlidede</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warren</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narisawa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millán</surname>, <given-names>J. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hodin</surname>, <given-names>R. A.</given-names>
+</string-name> (<year>2008</year>). <article-title>Intestinal alkaline phosphatase is a gut mucosal defense factor maintained by enteral nutrition</article-title>. <source>PNAS</source>, <volume>105</volume>(<issue>9</issue>), <fpage>3551</fpage>–<lpage>3556</lpage>.<pub-id pub-id-type="pmid">18292227</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0712140105</pub-id><pub-id pub-id-type="pmcid">PMC2265168</pub-id></mixed-citation></ref><ref id="vms31453-bib-0013"><mixed-citation publication-type="journal" id="vms31453-cit-0013">
+<string-name name-style="western">
+<surname>Gollin</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marks</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Marks</surname>, <given-names>W. H.</given-names>
+</string-name> (<year>1993</year>). <article-title>Intestinal fatty acid binding protein in serum and urine reflects early ischemic injury to the small bowel</article-title>. <source>Surgery</source>, <volume>113</volume>(<issue>5</issue>), <fpage>545</fpage>–<lpage>551</lpage>.<pub-id pub-id-type="pmid">8488474</pub-id>
+</mixed-citation></ref><ref id="vms31453-bib-0014"><mixed-citation publication-type="journal" id="vms31453-cit-0014">
+<string-name name-style="western">
+<surname>Gulersoy</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Üney</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Durgut</surname>, <given-names>M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parlak</surname>, <given-names>T. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ekici</surname>, <given-names>Y. E.</given-names>
+</string-name> (<year>2023</year>). <article-title>Intestinal injury and vasculitis biomarkers in cats with feline enteric coronavirus and effusive feline infectious peritonitis</article-title>. <source>Veterinary Medicine and Science</source>, <volume>9</volume>(<issue>6</issue>), <fpage>2420</fpage>–<lpage>2429</lpage>.<pub-id pub-id-type="pmid">37872840</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vms3.1299</pub-id><pub-id pub-id-type="pmcid">PMC10650239</pub-id></mixed-citation></ref><ref id="vms31453-bib-0015"><mixed-citation publication-type="journal" id="vms31453-cit-0015">
+<string-name name-style="western">
+<surname>Gulersoy</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yildiz</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koral</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ider</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sevinc</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zhunushova</surname>, <given-names>A.</given-names>
+</string-name> (<year>2020</year>). <article-title>Assessment of intestinal and cardiac‐related biomarkers in dogs with parvoviral enteritis</article-title>. <source>Polish Journal of Veterinary Sciences</source>, <volume>23</volume>(<issue>2</issue>), <fpage>211</fpage>–<lpage>219</lpage>.<pub-id pub-id-type="pmid">32627989</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.24425/pjvs.2020.133635</pub-id></mixed-citation></ref><ref id="vms31453-bib-0016"><mixed-citation publication-type="journal" id="vms31453-cit-0016">
+<string-name name-style="western">
+<surname>Hensel</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santoro</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Favrot</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hill</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Griffin</surname>, <given-names>C.</given-names>
+</string-name> (<year>2015</year>). <article-title>Canine atopic dermatitis: Detailed guidelines for diagnosis and allergen identification</article-title>. <source>BMC Veterinary Research</source>, <volume>11</volume>, <fpage>196</fpage>.<pub-id pub-id-type="pmid">26260508</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-015-0515-5</pub-id><pub-id pub-id-type="pmcid">PMC4531508</pub-id></mixed-citation></ref><ref id="vms31453-bib-0017"><mixed-citation publication-type="journal" id="vms31453-cit-0017">
+<string-name name-style="western">
+<surname>Howell</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>B. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grant</surname>, <given-names>A. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boguniewicz</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Debenedetto</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schneider</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beck</surname>, <given-names>L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barnes</surname>, <given-names>K. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leung</surname>, <given-names>D. Y. M.</given-names>
+</string-name> (<year>2009</year>). <article-title>Cytokine modulation of atopic dermatitis filaggrin skin expression</article-title>. <source>Journal of Allergy and Clinical Immunology</source>, <volume>124</volume>(<issue>3</issue>), <fpage>7</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2009.07.012</pub-id><pub-id pub-id-type="pmcid">PMC13237620</pub-id><pub-id pub-id-type="pmid">19720210</pub-id></mixed-citation></ref><ref id="vms31453-bib-0018"><mixed-citation publication-type="journal" id="vms31453-cit-0018">
+<string-name name-style="western">
+<surname>Hua</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goedert</surname>, <given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shi</surname>, <given-names>J.</given-names>
+</string-name> (<year>2016</year>). <article-title>Allergy associations with the adult fecal microbiota: Analysis of the American Gut Project</article-title>. <source>EBioMedicine</source>, <volume>3</volume>, <fpage>172</fpage>–<lpage>179</lpage>.<pub-id pub-id-type="pmid">26870828</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ebiom.2015.11.038</pub-id><pub-id pub-id-type="pmcid">PMC4739432</pub-id></mixed-citation></ref><ref id="vms31453-bib-0019"><mixed-citation publication-type="journal" id="vms31453-cit-0019">
+<string-name name-style="western">
+<surname>Kampanatkosol</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomson</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Habeeb</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glynn</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dechristopher</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yong</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeske</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maheshwari</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Muraskas</surname>, <given-names>J.</given-names>
+</string-name> (<year>2014</year>). <article-title>The relationship between reticulated platelets, intestinal alkaline phosphatase, and necrotizing enterocolitis</article-title>. <source>Journal of Pediatric Surgery</source>, <volume>49</volume>(<issue>2</issue>), <fpage>273</fpage>–<lpage>276</lpage>.<pub-id pub-id-type="pmid">24528965</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpedsurg.2013.11.037</pub-id><pub-id pub-id-type="pmcid">PMC4423723</pub-id></mixed-citation></ref><ref id="vms31453-bib-0020"><mixed-citation publication-type="journal" id="vms31453-cit-0020">
+<string-name name-style="western">
+<surname>Kim</surname>, <given-names>J. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kim</surname>, <given-names>H. S.</given-names>
+</string-name> (<year>2019</year>). <article-title>Microbiome of the skin and gut in atopic dermatitis (AD): Understanding the pathophysiology and finding novel management strategies</article-title>. <source>Journal of Clinical Medicine</source>, <volume>8</volume>(<issue>444</issue>), <fpage>1</fpage>–<lpage>23</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm8040444</pub-id><pub-id pub-id-type="pmcid">PMC6518061</pub-id><pub-id pub-id-type="pmid">30987008</pub-id></mixed-citation></ref><ref id="vms31453-bib-0021"><mixed-citation publication-type="journal" id="vms31453-cit-0021">
+<string-name name-style="western">
+<surname>Kühn</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adiliaghdam</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cavallaro</surname>, <given-names>P. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamarneh</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsurumi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoda</surname>, <given-names>R. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munoz</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dhole</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramirez</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vasan</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Samarbafzadeh</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nunez</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farber</surname>, <given-names>M. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chopra</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malo</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahme</surname>, <given-names>L. G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hodin</surname>, <given-names>R. A.</given-names>
+</string-name> (<year>2020</year>). <article-title>Intestinal alkaline phosphatase targets the gut barrier to prevent aging</article-title>. <source>JCI Insight</source>, <volume>5</volume>(<issue>6</issue>), <elocation-id>134049</elocation-id>.<pub-id pub-id-type="pmid">32213701</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/jci.insight.134049</pub-id><pub-id pub-id-type="pmcid">PMC7213802</pub-id></mixed-citation></ref><ref id="vms31453-bib-0022"><mixed-citation publication-type="journal" id="vms31453-cit-0022">
+<string-name name-style="western">
+<surname>Lallès</surname>, <given-names>J.‐P.</given-names>
+</string-name> (<year>2012</year>). <article-title>Intestinal alkaline phosphatase: Multiple biological roles in maintenance of intestinal homeostasis and modulation by diet</article-title>. <source>Nutrition Reviews</source>, <volume>68</volume>(<issue>6</issue>), <fpage>323</fpage>–<lpage>332</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1753-4887.2010.00292.x</pub-id><pub-id pub-id-type="pmid">20536777</pub-id></mixed-citation></ref><ref id="vms31453-bib-0023"><mixed-citation publication-type="journal" id="vms31453-cit-0023">
+<string-name name-style="western">
+<surname>Maden</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Birdane</surname>, <given-names>F. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ucan</surname>, <given-names>U. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Altunok</surname>, <given-names>V.</given-names>
+</string-name> (<year>2013</year>). <article-title>Concentrations of total serum immunoglobulin E, A, G and M in stray dogs with healthy and dermatological problems</article-title>. <source>Kafkas Üniv Vet Fak Derg</source>, <volume>19</volume>(<issue>2</issue>), <fpage>347</fpage>–<lpage>350</lpage>.</mixed-citation></ref><ref id="vms31453-bib-0024"><mixed-citation publication-type="journal" id="vms31453-cit-0024">
+<string-name name-style="western">
+<surname>Majewska</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gajewska</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dembele</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maciejewski</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prostek</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jank</surname>, <given-names>M.</given-names>
+</string-name> (<year>2016</year>). <article-title>Lymphocytic, cytokine and transcriptomic profiles in peripheral blood of dogs with atopic dermatitis</article-title>. <source>BMC Veterinary Research</source>, <volume>12</volume>(<issue>1</issue>), <fpage>174</fpage>.<pub-id pub-id-type="pmid">27553600</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-016-0805-6</pub-id><pub-id pub-id-type="pmcid">PMC4995625</pub-id></mixed-citation></ref><ref id="vms31453-bib-0025"><mixed-citation publication-type="journal" id="vms31453-cit-0025">
+<string-name name-style="western">
+<surname>Malo</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moaven</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muhammad</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biswas</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alam</surname>, <given-names>S. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Economopoulos</surname>, <given-names>K. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gul</surname>, <given-names>S. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamarneh</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malo</surname>, <given-names>N. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teshager</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mohamed</surname>, <given-names>M. M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tao</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narisawa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millán</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hohmann</surname>, <given-names>E. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warren</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robson</surname>, <given-names>S. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hodin</surname>, <given-names>R. A.</given-names>
+</string-name> (<year>2014</year>). <article-title>Intestinal alkaline phosphatase promotes gut bacterial growth by reducing the concentration of luminal nucleotide triphosphates</article-title>. <source>American Journal of Physiology Gastrointestinal and Liver Physiology</source>, <volume>306</volume>(<issue>10</issue>), <fpage>826</fpage>–<lpage>838</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpgi.00357.2013</pub-id><pub-id pub-id-type="pmcid">PMC4024727</pub-id><pub-id pub-id-type="pmid">24722905</pub-id></mixed-citation></ref><ref id="vms31453-bib-0026"><mixed-citation publication-type="journal" id="vms31453-cit-0026">
+<string-name name-style="western">
+<surname>Mclachlan</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coakley</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murton</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Campbell</surname>, <given-names>N.</given-names>
+</string-name> (<year>1993</year>). <article-title>Plasma intestinal alkaline phosphatase isoenzymes in neonates with bowel necrosis</article-title>. <source>Journal of Clinical Pathology</source>, <volume>46</volume>(<issue>7</issue>), <fpage>654</fpage>–<lpage>659</lpage>.<pub-id pub-id-type="pmid">8157755</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jcp.46.7.654</pub-id><pub-id pub-id-type="pmcid">PMC501397</pub-id></mixed-citation></ref><ref id="vms31453-bib-0027"><mixed-citation publication-type="book" id="vms31453-cit-0027">
+<string-name name-style="western">
+<surname>Miller</surname>, <given-names>W. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffin</surname>, <given-names>C. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Campbell</surname>, <given-names>K. L.</given-names>
+</string-name> (<year>2012</year>). <source>Muller and Kirk's small animal dermatology</source> (<edition>7th ed.</edition>, pp. <fpage>57</fpage>–<lpage>107</lpage>). <publisher-name>Elsevier Health Sciences</publisher-name>.</mixed-citation></ref><ref id="vms31453-bib-0028"><mixed-citation publication-type="journal" id="vms31453-cit-0028">
+<string-name name-style="western">
+<surname>Molnár</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vannay</surname>, <given-names>Á.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szebeni</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bánki</surname>, <given-names>N. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sziksz</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cseh</surname>, <given-names>Á.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Győrffy</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lakatos</surname>, <given-names>P. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papp</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arató</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Veres</surname>, <given-names>G.</given-names>
+</string-name> (<year>2012</year>). <article-title>Intestinal alkaline phosphatase in the colonic mucosa of children with inflammatory bowel disease</article-title>. <source>World Journal of Gastroenterology</source>, <volume>18</volume>(<issue>25</issue>), <fpage>3254</fpage>–<lpage>3259</lpage>.<pub-id pub-id-type="pmid">22783049</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3748/wjg.v18.i25.3254</pub-id><pub-id pub-id-type="pmcid">PMC3391762</pub-id></mixed-citation></ref><ref id="vms31453-bib-0029"><mixed-citation publication-type="journal" id="vms31453-cit-0029">
+<string-name name-style="western">
+<surname>Nemoto‐Hasebe</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akiyama</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nomura</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sandilands</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Irwin Mclean</surname>, <given-names>W. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shimizu</surname>, <given-names>H.</given-names>
+</string-name> (<year>2009</year>). <article-title>Clinical severity correlates with impaired barrier in filaggrin‐related eczema</article-title>. <source>Journal of Investigative Dermatology</source>, <volume>129</volume>(<issue>3</issue>), <fpage>682</fpage>–<lpage>689</lpage>.<pub-id pub-id-type="pmid">18818676</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/jid.2008.280</pub-id></mixed-citation></ref><ref id="vms31453-bib-0030"><mixed-citation publication-type="journal" id="vms31453-cit-0030">
+<string-name name-style="western">
+<surname>Ng</surname>, <given-names>E. W. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poon</surname>, <given-names>T. C. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lam</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheung</surname>, <given-names>H. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>T. P. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>, <given-names>K. Y. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>, <given-names>R. P. O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leung</surname>, <given-names>K. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lam</surname>, <given-names>M. M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ng</surname>, <given-names>P. C.</given-names>
+</string-name> (<year>2013</year>). <article-title>Gut‐associated biomarkers L‐FABP, I‐FABP, and TFF3 and LIT score for diagnosis of surgical necrotizing enterocolitis in preterm infants</article-title>. <source>Annals of Surgery</source>, <volume>258</volume>(<issue>6</issue>), <fpage>1111</fpage>–<lpage>1118</lpage>.<pub-id pub-id-type="pmid">23470582</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/SLA.0b013e318288ea96</pub-id></mixed-citation></ref><ref id="vms31453-bib-0031"><mixed-citation publication-type="journal" id="vms31453-cit-0031">
+<string-name name-style="western">
+<surname>Nuttall</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reece</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Roberts</surname>, <given-names>E.</given-names>
+</string-name> (<year>2014</year>). <article-title>Life‐long diseases need life‐long treatment: Long‐term safety of ciclosporin in canine atopic dermatitis</article-title>. <source>Veterinary Record</source>, <volume>174</volume>(Suppl <issue>2</issue>), <fpage>3</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.102471</pub-id><pub-id pub-id-type="pmcid">PMC3995266</pub-id><pub-id pub-id-type="pmid">24682696</pub-id></mixed-citation></ref><ref id="vms31453-bib-0032"><mixed-citation publication-type="journal" id="vms31453-cit-0032">
+<string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yildiz</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hatipoglu</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baspinar</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ider</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Üney</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ertürk</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Durgut</surname>, <given-names>M. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Terzi</surname>, <given-names>F.</given-names>
+</string-name> (<year>2020</year>). <article-title>Use of intestine‐related biomarkers for detecting intestinal epithelial damage in neonatal calves with diarrhea</article-title>. <source>American Journal of Veterinary Research</source>, <volume>81</volume>(<issue>2</issue>), <fpage>139</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="pmid">31985285</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.81.2.139</pub-id></mixed-citation></ref><ref id="vms31453-bib-0033"><mixed-citation publication-type="journal" id="vms31453-cit-0033">
+<string-name name-style="western">
+<surname>Oldenburger</surname>, <given-names>I. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolters</surname>, <given-names>V. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kadrol‐Hoefnagel</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houwen</surname>, <given-names>R. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Otten</surname>, <given-names>H. G.</given-names>
+</string-name> (<year>2018</year>). <article-title>Serum intestinal fatty acid‐binding protein in the noninvasive diagnose of celiac disease</article-title>. <source>AMPIS</source>, <volume>126</volume>, <fpage>186</fpage>–<lpage>190</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/apm.12800</pub-id><pub-id pub-id-type="pmid">29383769</pub-id></mixed-citation></ref><ref id="vms31453-bib-0034"><mixed-citation publication-type="book" id="vms31453-cit-0034">
+<string-name name-style="western">
+<surname>Olivry</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Baumer</surname>, <given-names>W.</given-names>
+</string-name> (<year>2015</year>). <part-title>Atopic itch in dogs: Pharmacology and modeling</part-title>. In <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cowan</surname>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yosipovitch</surname>
+</string-name>
+</person-group> (Eds.), <source>Pharmacology of itch</source> (Vol. <volume>226</volume>, pp. <fpage>357</fpage>–<lpage>369</lpage>). <publisher-name>Springer</publisher-name>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-3-662-44605-8_19</pub-id><pub-id pub-id-type="pmid">25861789</pub-id></mixed-citation></ref><ref id="vms31453-bib-0035"><mixed-citation publication-type="journal" id="vms31453-cit-0035">
+<string-name name-style="western">
+<surname>Pascal</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perez‐Gordo</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caballero</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escribese</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez Longo</surname>, <given-names>M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luengo</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manso</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matheu</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seoane</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zamorano</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Labrador</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mayorga</surname>, <given-names>C.</given-names>
+</string-name> (<year>2018</year>). <article-title>Microbiome and allergic diseases</article-title>. <source>Frontiers in Immunology</source>, <volume>9</volume>, <fpage>1</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="pmid">30065721</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2018.01584</pub-id><pub-id pub-id-type="pmcid">PMC6056614</pub-id></mixed-citation></ref><ref id="vms31453-bib-0036"><mixed-citation publication-type="journal" id="vms31453-cit-0036">
+<string-name name-style="western">
+<surname>Pucheu‐Haston</surname>, <given-names>C. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bizikova</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eisenschenk</surname>, <given-names>M. N. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santoro</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuttall</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Marsella</surname>, <given-names>R.</given-names>
+</string-name> (<year>2015</year>). <article-title>The role of antibodies, autoantigens and food allergens in canine atopic dermatitis</article-title>. <source>Veterinary Dermatology</source>, <volume>26</volume>(<issue>2</issue>), <fpage>115</fpage>–<lpage>130</lpage>.<pub-id pub-id-type="pmid">25728611</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12201</pub-id></mixed-citation></ref><ref id="vms31453-bib-0037"><mixed-citation publication-type="journal" id="vms31453-cit-0037">
+<string-name name-style="western">
+<surname>Rostaher</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morsy</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Favrot</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Unterer</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schnyder</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scharl</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fischer</surname>, <given-names>N. M.</given-names>
+</string-name> (<year>2022</year>). <article-title>Comparison of the microbiome between atopic and healthy dogs—Preliminary date</article-title>. <source>Animals</source>, <volume>12</volume>(<issue>18</issue>), <fpage>2377</fpage>.<pub-id pub-id-type="pmid">36139237</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani12182377</pub-id><pub-id pub-id-type="pmcid">PMC9495170</pub-id></mixed-citation></ref><ref id="vms31453-bib-0038"><mixed-citation publication-type="journal" id="vms31453-cit-0038">
+<string-name name-style="western">
+<surname>Salameh</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burney</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mhaimeed</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laswi</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yousri</surname>, <given-names>N. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bendriss</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zakaria</surname>, <given-names>D.</given-names>
+</string-name> (<year>2019</year>). <article-title>The role of gut microbiota in atopic asthma and allergy, implications in the understanding of disease pathogenesis</article-title>. <source>Scandinavian Journal of Immunology</source>, <volume>91</volume>, <fpage>1</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/sji.12855</pub-id><pub-id pub-id-type="pmid">31793015</pub-id></mixed-citation></ref><ref id="vms31453-bib-0039"><mixed-citation publication-type="journal" id="vms31453-cit-0039">
+<string-name name-style="western">
+<surname>Sarikaya</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ergül</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doğan</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Filik</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Can</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Arslan</surname>, <given-names>L.</given-names>
+</string-name> (<year>2015</year>). <article-title>Intestinal fatty acid binding protein (I‐FABP) as a promising test for Crohn's disease: A preliminary study</article-title>. <source>Clinical Laboratory</source>, <volume>61</volume>(<issue>1‐2</issue>), <fpage>87</fpage>–<lpage>91</lpage>.<pub-id pub-id-type="pmid">25807642</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7754/clin.lab.2014.140518</pub-id></mixed-citation></ref><ref id="vms31453-bib-0040"><mixed-citation publication-type="journal" id="vms31453-cit-0040">
+<string-name name-style="western">
+<surname>Shaaban</surname>, <given-names>A. I. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alfqy</surname>, <given-names>O. A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaaban</surname>, <given-names>H. M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maqsoud</surname>, <given-names>Y. H. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Assar</surname>, <given-names>E. H.</given-names>
+</string-name> (<year>2021</year>). <article-title>Potential role of serum intestinal fatty acid‐binding protein as a marker for early prediction and diagnosis of necrotizing enterocolitis in preterm neonates</article-title>. <source>Journal of Indian Association of Pediatric Surgeons</source>, <volume>26</volume>(<issue>6</issue>), <fpage>393</fpage>–<lpage>400</lpage>.<pub-id pub-id-type="pmid">34912135</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/jiaps.JIAPS_218_20</pub-id><pub-id pub-id-type="pmcid">PMC8637987</pub-id></mixed-citation></ref><ref id="vms31453-bib-0041"><mixed-citation publication-type="journal" id="vms31453-cit-0041">
+<string-name name-style="western">
+<surname>Shimakura</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kawano</surname>, <given-names>K.</given-names>
+</string-name> (<year>2021</year>). <article-title>Results of food challenge in dogs with cutaneous adverse food reactions</article-title>. <source>Veterinary Dermatology</source>, <volume>32</volume>, <fpage>93</fpage>–<lpage>97</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12953</pub-id><pub-id pub-id-type="pmid">33830555</pub-id></mixed-citation></ref><ref id="vms31453-bib-0042"><mixed-citation publication-type="journal" id="vms31453-cit-0042">
+<string-name name-style="western">
+<surname>Srivastava</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kedia</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pratap Mouli</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dhingra</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sachdev</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tiwari</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurrey</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pradhan</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ahuja</surname>, <given-names>V.</given-names>
+</string-name> (<year>2015</year>). <article-title>Serum human trefoil factor 3 is a biomarker for mucosal healing in ulcerative colitis patients with minimal disease activity</article-title>. <source>Journal of Crohn's and Colitis</source>, <volume>9</volume>(<issue>7</issue>), <fpage>575</fpage>–<lpage>579</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ecco-jcc/jjv075</pub-id><pub-id pub-id-type="pmid">25964429</pub-id></mixed-citation></ref><ref id="vms31453-bib-0043"><mixed-citation publication-type="journal" id="vms31453-cit-0043">
+<string-name name-style="western">
+<surname>Sugita</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shima</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takahashi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ishihara</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawano</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ohmori</surname>, <given-names>K.</given-names>
+</string-name> (<year>2023</year>). <article-title>Polit evaluation of a single oral fecal microbiota transplantation for canine atopic dermatitis</article-title>. <source>Scientific Reports</source>, <volume>13</volume>, <fpage>8824</fpage>.<pub-id pub-id-type="pmid">37258604</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-023-35565-y</pub-id><pub-id pub-id-type="pmcid">PMC10230478</pub-id></mixed-citation></ref><ref id="vms31453-bib-0044"><mixed-citation publication-type="journal" id="vms31453-cit-0044">
+<string-name name-style="western">
+<surname>Stewart</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pratt‐Phillips</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gonzalez</surname>, <given-names>L. M.</given-names>
+</string-name> (<year>2017</year>). <article-title>Alterations in intestinal permeability: The role of the “leaky gut” in health and disease</article-title>. <source>Journal of Equine Veterinary Science</source>, <volume>52</volume>, <fpage>10</fpage>–<lpage>22</lpage>.<pub-id pub-id-type="pmid">31000910</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jevs.2017.02.009</pub-id><pub-id pub-id-type="pmcid">PMC6467570</pub-id></mixed-citation></ref><ref id="vms31453-bib-0045"><mixed-citation publication-type="book" id="vms31453-cit-0045">
+<string-name name-style="western">
+<surname>Tizard</surname>, <given-names>I.</given-names>
+</string-name>, <year>2019</year>. <source>Veterinary immunology: An introduction</source> (<edition>10th ed.</edition>, pp. <fpage>345</fpage>–<lpage>368</lpage>). <publisher-name>Elsevier/Saunders</publisher-name>.</mixed-citation></ref><ref id="vms31453-bib-0046"><mixed-citation publication-type="journal" id="vms31453-cit-0046">
+<string-name name-style="western">
+<surname>Thomsen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Künstner</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wohlers</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olbrich</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lenfers</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osumi</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shimazaki</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nishifuji</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ibrahim</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watson</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Busch</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hirose</surname>, <given-names>M.</given-names>
+</string-name> (<year>2023</year>). <article-title>A comprehensive analysis of gut and skin microbiota in canine atopic dermatitis in Shiba Inu dogs</article-title>. <source>Microbiome</source>, <volume>11</volume>(<issue>1</issue>), <fpage>232</fpage>.<pub-id pub-id-type="pmid">37864204</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40168-023-01671-2</pub-id><pub-id pub-id-type="pmcid">PMC10590023</pub-id></mixed-citation></ref><ref id="vms31453-bib-0047"><mixed-citation publication-type="journal" id="vms31453-cit-0047">
+<string-name name-style="western">
+<surname>Tuin</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poelstra</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Jager‐Krikken</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bok</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raaben</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Velders</surname>, <given-names>M. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dijkstra</surname>, <given-names>G.</given-names>
+</string-name> (<year>2009</year>). <article-title>Role of alkaline phosphatase in colitis in man and rats</article-title>. <source>Gut</source>, <volume>58</volume>(<issue>3</issue>), <fpage>379</fpage>–<lpage>387</lpage>.<pub-id pub-id-type="pmid">18852260</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/gut.2007.128868</pub-id></mixed-citation></ref><ref id="vms31453-bib-0048"><mixed-citation publication-type="journal" id="vms31453-cit-0048">
+<string-name name-style="western">
+<surname>Ural</surname>, <given-names>K.</given-names>
+</string-name> (<year>2022</year>). <article-title>Fecal microbiata transplantation capsule theraphy via oral route for combatting atopic dermatitis in dogs</article-title>. <source>Ankara Üniversitesi Veteriner Fakültesi Dergisi</source>, <volume>69</volume>, <fpage>211</fpage>–<lpage>2019</lpage>.</mixed-citation></ref><ref id="vms31453-bib-0049"><mixed-citation publication-type="journal" id="vms31453-cit-0049">
+<string-name name-style="western">
+<surname>Ural</surname>, <given-names>D. A.</given-names>
+</string-name> (<year>2022</year>). <article-title>Buzağılarda sızıntılı bağırsak ve <italic toggle="yes">Giardia duodenalis</italic> enfeksiyonu ile ilişkili serum zonulin seviyeleri: Randomize klinik çalışma</article-title>. <source>Türkiye Klinikleri Vet Med Sci</source>, <volume>13</volume>(<issue>2</issue>), <fpage>46</fpage>–<lpage>50</lpage>.</mixed-citation></ref><ref id="vms31453-bib-0050"><mixed-citation publication-type="journal" id="vms31453-cit-0050">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liang</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kong</surname>, <given-names>W.</given-names>
+</string-name> (<year>2019</year>). <article-title>Intestinal trefoil factor 3 alleviates the intestinal barrier function through reducing the expression of TLR4 in rats with nonalcoholic steatohepatitis</article-title>. <source>Archives of Medical Research</source>, <volume>50</volume>(<issue>1</issue>), <fpage>2</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="pmid">31101239</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.arcmed.2019.03.004</pub-id></mixed-citation></ref><ref id="vms31453-bib-0051"><mixed-citation publication-type="journal" id="vms31453-cit-0051">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Syed</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xia</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanyal</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shah</surname>, <given-names>V. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chalasani</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lou</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Li</surname>, <given-names>W.</given-names>
+</string-name> (<year>2021</year>). <article-title>Blood biomarkers of intestinal epithelium damage regenerating islet‐derived protein 3α and trefoil factor 3 are persistently elevated in patients with alcoholic hepatitis</article-title>. <source>Alcoholism, Clinical and Experimental Research</source>, <volume>45</volume>(<issue>4</issue>), <fpage>720</fpage>–<lpage>731</lpage>.<pub-id pub-id-type="pmid">33587293</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/acer.14579</pub-id><pub-id pub-id-type="pmcid">PMC8076084</pub-id></mixed-citation></ref><ref id="vms31453-bib-0052"><mixed-citation publication-type="journal" id="vms31453-cit-0052">
+<string-name name-style="western">
+<surname>Yildiz</surname>, <given-names>I. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name> (<year>2022</year>). <article-title>Evaluation of selected intestinal damage biomarkers to determine intestinal damage in dogs with isosporosis</article-title>. <source>Magyar Allotorvosok Lapja</source>, <volume>144</volume>, <fpage>101</fpage>–<lpage>113</lpage>.</mixed-citation></ref><ref id="vms31453-bib-0053"><mixed-citation publication-type="journal" id="vms31453-cit-0053">
+<string-name name-style="western">
+<surname>Yildiz</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ider</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akar</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naseri</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Koral</surname>, <given-names>E.</given-names>
+</string-name> (<year>2019</year>). <article-title>The changes in biomarkers for necrotising enterocolitis in premature calves with respiratory distress syndrome</article-title>. <source>Veterinární Medicína</source>, <volume>64</volume>(<issue>10</issue>), <fpage>440</fpage>–<lpage>447</lpage>.</mixed-citation></ref><ref id="vms31453-bib-0054"><mixed-citation publication-type="journal" id="vms31453-cit-0054">
+<string-name name-style="western">
+<surname>Yildiz</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ok</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ider</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aydogdu</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naseri</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parlak</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gulersoy</surname>, <given-names>E.</given-names>
+</string-name> (<year>2018</year>). <article-title>Evaluation of intestinal damage biomarkers in calves with atresia coli</article-title>. <source>Journal of Veterinary Research</source>, <volume>62</volume>(<issue>3</issue>), <fpage>379</fpage>–<lpage>384</lpage>.<pub-id pub-id-type="pmid">30584620</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2478/jvetres-2018-0054</pub-id><pub-id pub-id-type="pmcid">PMC6295999</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

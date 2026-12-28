@@ -1,0 +1,525 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms370947" xml:lang="en" article-type="case-study" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13054830</article-id><article-id pub-id-type="pmcid-ver">PMC13054830.1</article-id><article-id pub-id-type="pmcaid">13054830</article-id><article-id pub-id-type="pmcaiid">13054830</article-id><article-id pub-id-type="pmid">41944388</article-id><article-id pub-id-type="doi">10.1002/vms3.70947</article-id><article-id pub-id-type="publisher-id">VMS370947</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Case Report</subject><subj-group subj-group-type="heading"><subject>Dogs</subject></subj-group></subj-group></article-categories><title-group><article-title>Computed Tomography Findings of Pulmonary Lymphoma in a Dog and Two Cats</article-title></title-group><contrib-group><contrib id="vms370947-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tanaka</surname><given-names initials="T">Toshiyuki</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7911-913X</contrib-id><xref rid="vms370947-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vms370947-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>toshiyukitanaka001@gmail.com</email></address></contrib><contrib id="vms370947-cr-0002" contrib-type="author"><name name-style="western"><surname>Wada</surname><given-names initials="Y">Yusuke</given-names></name><xref rid="vms370947-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vms370947-cr-0003" contrib-type="author"><name name-style="western"><surname>Kusaka</surname><given-names initials="T">Takuya</given-names></name><xref rid="vms370947-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="vms370947-cr-0004" contrib-type="author"><name name-style="western"><surname>Tomihari</surname><given-names initials="M">Mizuki</given-names></name><xref rid="vms370947-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370947-cr-0005" contrib-type="author"><name name-style="western"><surname>Hasegawa</surname><given-names initials="T">Takashi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-5332-2735</contrib-id><xref rid="vms370947-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vms370947-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Veterinary Advanced Diagnosis and Treatment</named-content>
+<named-content content-type="organisation-division">School of Veterinary Science</named-content>
+<institution>Osaka Metropolitan University</institution>
+<city>Osaka</city>
+<country country="JP">Japan</country>
+</aff><aff id="vms370947-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Kinki Animal Medical Training Institute &amp; Veterinary Clinic</institution>
+<city>Osaka</city>
+<country country="JP">Japan</country>
+</aff><aff id="vms370947-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Japan Animal Referral Medical Center</named-content>
+<institution>Osaka Hospital</institution>
+<city>Osaka</city>
+<country country="JP">Japan</country>
+</aff><aff id="vms370947-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Veterinary Medical Center</named-content>
+<named-content content-type="organisation-division">School of Veterinary Science</named-content>
+<institution>Osaka Metropolitan University</institution>
+<city>Osaka</city>
+<country country="JP">Japan</country>
+</aff><pub-date pub-type="epub"><day>07</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2026</year></pub-date><volume>12</volume><issue seq="290">3</issue><issue-id pub-id-type="pmc-issue-id">510736</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.3</issue-id><elocation-id>e70947</elocation-id><history><date date-type="rev-recd"><day>05</day><month>10</month><year>2025</year></date><date date-type="received"><day>18</day><month>5</month><year>2025</year></date><date date-type="accepted"><day>23</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-08 10:25:14.207"><day>08</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e70947.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e70947.pdf"/><abstract><title>ABSTRACT</title><p>This case series assessed CT findings of pulmonary lymphoma in a dog and two cats. The dog (Case 1) showed defined consolidation and nodules with enlarged sternal and mediastinal lymph nodes. Air bronchogram and distinct pulmonary vessels were observed within the lesion. Several nodules were also found in the kidneys. Pulmonary and kidney lesions were diagnosed as B cell lymphoma. One cat (Case 2) showed well‐defined consolidation with an enlarged tracheobronchial lymph node. Air bronchogram and distinct pulmonary vessels were also observed in the lesion. No additional lesions were detected. The pulmonary lesion was diagnosed as B cell lymphoma. Another cat (Case 3) showed a nasopharyngeal mass and multiple well‐defined pulmonary nodules without lymphadenomegaly. Pulmonary nodules and the nasopharyngeal mass were diagnosed as lymphoma. In Case 3, T/B classification was not performed. Of three pulmonary lymphoma cases, the distinguishing imaging feature was a well‐defined lesion with distinct air bronchograms, pulmonary vessels and homogeneous enhancement.</p></abstract><abstract id="vms370947-abs-0001" abstract-type="graphical"><p>This study was retrospective case series analysis of CT findings of pulmonary lymphoma in a dog and two cats. Of three pulmonary lymphoma cases, the distinguishing CT feature was a well‐defined lesion with distinct air bronchograms, pulmonary vessels, and homogeneous enhancement.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e70947-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms370947-kwd-0001">canine</kwd><kwd id="vms370947-kwd-0002">feline</kwd><kwd id="vms370947-kwd-0003">primary</kwd><kwd id="vms370947-kwd-0004">pulmonary lymphoma</kwd><kwd id="vms370947-kwd-0005">secondary</kwd></kwd-group><counts><fig-count count="2"/><table-count count="2"/><page-count count="6"/><word-count count="3961"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:07.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms370947-sec-0010"><label>1</label><title>Introduction</title><p>Pulmonary involvement in lymphoma is classified as either primary or secondary, with secondary occurring as part of multicentric or extranodal disease (Vail <xref rid="vms370947-bib-0032" ref-type="bibr">2007</xref>). Pulmonary involvement is reported in more than 60% of dogs with lymphoma (Geyer et al. <xref rid="vms370947-bib-0013" ref-type="bibr">2010</xref>; Hawkins et al. <xref rid="vms370947-bib-0014" ref-type="bibr">1993</xref>), while pulmonary involvement in cats is unusual (Geyer et al. <xref rid="vms370947-bib-0013" ref-type="bibr">2010</xref>; Gabor et al. <xref rid="vms370947-bib-0012" ref-type="bibr">1998</xref>; Taylor et al. <xref rid="vms370947-bib-0030" ref-type="bibr">2009</xref>). Among cats with lymphoma, 12.8% exhibited pulmonary involvement, all of which were classified as secondary pulmonary lymphoma (Leite‐Filho et al. <xref rid="vms370947-bib-0018" ref-type="bibr">2018</xref>). The mixed anatomical category, in which two or more anatomical forms are involved, is the most common type of lymphoma observed, accounting for 50% of cases (Gabor et al. <xref rid="vms370947-bib-0012" ref-type="bibr">1998</xref>; Louwerens et al. <xref rid="vms370947-bib-0019" ref-type="bibr">2005</xref>). Although there are limited reports evaluating pulmonary lymphoma treatment, chemotherapy is frequently administered (McKay et al. <xref rid="vms370947-bib-0021" ref-type="bibr">2004</xref>; Leach and Van Camp <xref rid="vms370947-bib-0017" ref-type="bibr">2010</xref>).</p><p>In dogs, carcinoma is the most commonly observed pulmonary tumour, followed by sarcoma, adenoma, pulmonary neuroendocrine tumour, plasmacytoma and carcinosarcoma (McPhetridge et al. <xref rid="vms370947-bib-0022" ref-type="bibr">2021</xref>). In cats, adenocarcinoma is the most common pulmonary tumour, followed by adenosquamous cell carcinoma and undifferentiated squamous cell carcinoma, both typically of bronchial origin (Aarsvold et al. <xref rid="vms370947-bib-0001" ref-type="bibr">2015</xref>). The decision to pursue surgical resection depends on the suspected tumour type, expected survival time and likely perioperative morbidity and mortality rates (McPhetridge et al. <xref rid="vms370947-bib-0022" ref-type="bibr">2021</xref>).</p><p>CT is an effective tool for preoperative staging of pulmonary tumours, enabling detailed evaluation (Ballegeer et al. <xref rid="vms370947-bib-0003" ref-type="bibr">2010</xref>; Nunley et al. <xref rid="vms370947-bib-0025" ref-type="bibr">2015</xref>). In dogs and cats, CT findings of pulmonary tumours including carcinoma, fibrosarcoma, bronchial origin tumour, adenosquamous cell carcinoma, undifferentiated squamous cell carcinoma and eosinophilic pulmonary granulomatosis are reported (Aarsvold et al. <xref rid="vms370947-bib-0001" ref-type="bibr">2015</xref>; Marolf et al. <xref rid="vms370947-bib-0020" ref-type="bibr">2011</xref>; Almendros et al. <xref rid="vms370947-bib-0002" ref-type="bibr">2022</xref>). As pulmonary lesion biopsy or resection is invasive and impractical in many patients (Zekas et al. <xref rid="vms370947-bib-0036" ref-type="bibr">2005</xref>; Turner et al. <xref rid="vms370947-bib-0031" ref-type="bibr">2017</xref>), improved tumour differentiation based on CT findings is optimal. Because lymphoma has some treatment options, we believe identifying the CT findings of pulmonary lymphoma is needed. To the best of our knowledge, there are no detailed reports of pulmonary lymphoma CT evaluation in dogs and cats. This study seeks to address this by retrospectively assessing the CT findings of pulmonary lymphoma in dogs and cats.</p></sec><sec id="vms370947-sec-0020"><label>2</label><title>Methods</title><p>This study was conducted as a retrospective case series analysis. Owners of the animals described in this study provided informed consent for the diagnostic procedures, treatment and use of clinical data (such as medical history, imaging studies and histopathological findings) for research and publication purposes. As all diagnostic studies and treatments were part of daily clinical activities, the threshold for submission to the local ethics and welfare committee was not reached.</p><p>All animals suspected of pulmonary lesions that underwent CT examinations at our institution between 2015 and 2024 were considered for inclusion in the study. Inclusion criterion was histopathological confirmation of the pulmonary lesion as lymphoma. Animals with multiple concurrent neoplasms were excluded. Animals were selected for inclusion or exclusion by a veterinarian with 19 years of clinical experience. A dog (Case 1) and two cats (Case 2 and 3) with histologically confirmed lymphoma that underwent whole‐body CT examination were identified. For the CT examination, the animals were anaesthetized with intravenous propofol (propofol 1%; MSD Animal Health K.K., Tokyo, Japan) and maintained with isoflurane and oxygen. All animals were placed under general anaesthesia and placed in the supine or prone position. CT examinations were performed using a SOMATOM Scope (Siemens AG, Munich, Germany) or Activion 16 (Canon Medical Systems Corporation, Tochigi, Japan). CT acquisition settings of the SOMATOM Scope and Activion 16 were standardized according to our previous protocol (Tanaka et al. <xref rid="vms370947-bib-0029" ref-type="bibr">2019</xref>).</p><p>For contrast‐enhanced imaging, all animals were administered 2 mL/kg (300 mgI/mL) of the non‐ionic contrast medium iohexol (Ioverin 300; Teva Pharma Japan, Inc., Aichi, Japan) via an indwelling intravenous catheter placed in the cephalic vein. The injection duration was 20 s. A contrast‐enhanced study was performed in the arterial (20 s after the injection of contrast medium), portal (60 s) and equilibrium phases (180 s). Images were displayed in an abdominal window setting (window level = 35 Hounsfield units [HU], window width = 360 HU) and pulmonary window setting (window level = −600 HU, window width = 1500 HU) to assess pulmonary lesions.</p><p>In Cases 1 and 2, contrast enhancement was taken in three phases at the chest. Contrast enhancement of other parts of the body was performed in only the portal phase. In Case 3, contrast enhancement was taken in three phases at the head. Contrast enhancement of other parts (including thorax and abdomen) were only performed in the portal phase.</p><p>Image analyses were performed using a commercially available DICOM image viewing software (OsiriX 13.0.1, 64 bit, Pixmeo, Switzerland). All CT images were reviewed by two veterinarians, each with at least 10 years of specialty veterinary radiology experience, with CT features recorded by consensus. Observers were aware of final diagnoses at the time of CT image review. Images were assessed in random order three times with at least a 2‐week interval to avoid potential bias; mean CT values were then calculated.</p><p>The following qualitative CT features were recorded: shape of pulmonary lesion (consolidation or nodule), pulmonary lesion area involved, other involved organs, lesion enhancement pattern in each post‐contrast phase (homogeneous or heterogeneous), lymphadenomegaly (presence or absence) and location of lymphadenomegaly.</p><p>Consolidation is defined as a non‐nodular area of increased attenuation that obscures underlying vessels on pre‐contrast CT with a pulmonary filter (Wislez et al. <xref rid="vms370947-bib-0034" ref-type="bibr">1999</xref>). A nodule was defined as an oval‐shaped lesion with a diameter of less than 3 cm (Leite‐Filho et al. <xref rid="vms370947-bib-0018" ref-type="bibr">2018</xref>). The enhancement pattern in each phase was considered homogeneous or heterogeneous, depending upon whether there was less than or more than 10 HU difference in enhancement (Zhu et al. <xref rid="vms370947-bib-0038" ref-type="bibr">2012</xref>). Attenuation, in HU, was measured on pre‐contrast and post‐contrast images by manually selecting three regions of interest (ROI) to fit the lesion, excluding vessels and bronchi. Lymphadenomegaly was defined as lymph node length, width or thickness exceeding the mean dimensions of normal lymph nodes (Milovancev et al. <xref rid="vms370947-bib-0023" ref-type="bibr">2017</xref>; Smith et al. <xref rid="vms370947-bib-0028" ref-type="bibr">2020</xref>; Kayanuma et al. <xref rid="vms370947-bib-0015" ref-type="bibr">2020</xref>).</p></sec><sec id="vms370947-sec-0030"><label>3</label><title>Results</title><sec id="vms370947-sec-0040"><label>3.1</label><title>Case 1 (Canine Case)</title><p>A 10‐year‐old female Chihuahua was presented due to an incidentally detected chest mass without clinical sign. Clinical examination was normal, as were haematological and serum biochemical analyses. CT examination revealed well‐defined areas of consolidation and nodules located in the basal or peripheral regions of the right cranial, right caudal and left caudal lobes. An air bronchogram and distinct pulmonary vessels were observed within the lesion, with the lesion also demonstrating homogeneous contrast enhancement. Lymphadenomegaly was identified in sternal and mediastinal lymph nodes. Several nodules were also found in the kidneys. Pulmonary and kidney lesions were diagnosed as B cell lymphoma by fine needle aspiration (FNA) and clonality testing.</p></sec><sec id="vms370947-sec-0050"><label>3.2</label><title>Case 2 (Feline Case)</title><p>A 7‐year‐old neutered female mixed‐breed cat was presented with respiratory distress and cough. On radiography, a thoracic mass was detected. Despite 2 weeks of antibiotic treatment, the appearance of the mass remained unchanged. Clinical examination was normal, as were haematological and serum biochemical analyses. CT examination revealed well‐defined consolidation involving the entire right middle, right caudal and right accessory lung lobes. Air bronchograms and distinct pulmonary vessels were observed within the lesion. This lesion also showed homogeneous enhancement. Lymphadenomegaly was detected in tracheobronchial lymph nodes. No other lesions were detected. The pulmonary lesion was diagnosed as B cell lymphoma by FNA and clonality testing.</p></sec><sec id="vms370947-sec-0060"><label>3.3</label><title>Case 3 (Feline Case)</title><p>A 5‐year‐old neutered female mixed‐breed cat was presented with respiratory distress and anorexia, also testing positive for feline immunodeficiency virus. On radiography, a chest mass was detected. Clinical examination was normal, as were haematological and serum biochemical analyses. CT examination revealed a nasopharyngeal mass and multiple well‐defined pulmonary nodules located in the basal regions of the right middle and right caudal lung lobes. The pulmonary nodules showed homogeneous enhancement. Lymphadenomegaly was not detected. Pulmonary nodules and nasopharyngeal mass were diagnosed as lymphoma by FNA.</p><p>Representative figures for these three cases are shown in Figure <xref rid="vms370947-fig-0001" ref-type="fig">1</xref>. CT findings and clinical information of the three cases are summarized in Table <xref rid="vms370947-tbl-0001" ref-type="table">1</xref>.</p><fig position="float" fig-type="FIGURE" id="vms370947-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Representative CT images of pulmonary lymphoma including (A–C) Case 1, (D–F) Case 2 and (G–I) Case 3. Images in (A, D, G) multiplanar reconstruction, (B, E, H) transverse pre‐contrast and (C, F, I) transverse portal‐phase post‐contrast phases. (A, black arrows) Case 1 revealed well‐defined consolidation and nodules, (D, black arrows) Case 2 revealed well‐defined consolidation and (G, black arrows) Case 3 revealed nodules. (C, F, I) The consolidation and large nodule indicated distinct air bronchogram, pulmonary vessels (arrowheads) and homogeneous enhancement.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e70947-g001.jpg"/></fig><table-wrap position="float" id="vms370947-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>CT findings and clinical information of pulmonary lymphoma.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Case</th><th align="center" rowspan="1" colspan="1">
+<p>Animal</p>
+<p>(breed)</p>
+</th><th align="center" rowspan="1" colspan="1">Sex</th><th align="center" rowspan="1" colspan="1">
+<p>Age</p>
+<p>(year)</p>
+</th><th align="center" rowspan="1" colspan="1">BT</th><th align="center" rowspan="1" colspan="1">Diagnosis</th><th align="center" rowspan="1" colspan="1">Clinical sign</th><th align="center" rowspan="1" colspan="1">Lesion shape</th><th align="center" rowspan="1" colspan="1">Feature</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">
+<p>Dog</p>
+<p>(Chihuahua)</p>
+</td><td align="center" rowspan="1" colspan="1">F</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">WNL</td><td align="center" rowspan="1" colspan="1">B lymphoma</td><td align="center" rowspan="1" colspan="1">None.</td><td align="center" rowspan="1" colspan="1">
+<p>Consolidation.</p>
+<p>Nodule.</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>Air bronchograms.</p>
+<p>Pulmonary vessels.</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">
+<p>Cat</p>
+<p>(mix)</p>
+</td><td align="center" rowspan="1" colspan="1">SF</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">WNL</td><td align="center" rowspan="1" colspan="1">B lymphoma</td><td align="center" rowspan="1" colspan="1">
+<p>Respiratory distress.</p>
+<p>Cough.</p>
+</td><td align="center" rowspan="1" colspan="1">Consolidation.</td><td align="center" rowspan="1" colspan="1">
+<p>Air bronchograms.</p>
+<p>Pulmonary vessels.</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">
+<p>Cat</p>
+<p>(mix)</p>
+</td><td align="center" rowspan="1" colspan="1">SF</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">WNL</td><td align="center" rowspan="1" colspan="1">Lymphoma<xref rid="vms370947-tbl1-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">
+<p>Respiratory distress.</p>
+<p>Anorexia.</p>
+</td><td align="center" rowspan="1" colspan="1">Nodule.</td><td align="center" rowspan="1" colspan="1">
+<p>Air bronchograms.</p>
+<p>Pulmonary vessels.</p>
+</td></tr></tbody></table><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">
+<p>CE</p>
+<p>arterial</p>
+</th><th align="center" rowspan="1" colspan="1">
+<p>CE</p>
+<p>portal</p>
+</th><th align="center" rowspan="1" colspan="1">
+<p>CE</p>
+<p>equilibrium</p>
+</th><th align="center" rowspan="1" colspan="1">Lymphadenomegaly</th><th align="center" rowspan="1" colspan="1">Other lesions</th><th align="center" rowspan="1" colspan="1">Involved area</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Homo</td><td align="center" rowspan="1" colspan="1">Homo</td><td align="center" rowspan="1" colspan="1">Homo</td><td align="center" rowspan="1" colspan="1">
+<p>Sternal</p>
+<p>mediastinal</p>
+</td><td align="center" rowspan="1" colspan="1">Kidney</td><td align="center" rowspan="1" colspan="1">Basal or peripheral part of right cranial, right caudal and left caudal lobes.</td></tr><tr><td align="left" rowspan="1" colspan="1">Homo</td><td align="center" rowspan="1" colspan="1">Homo</td><td align="center" rowspan="1" colspan="1">Homo</td><td align="center" rowspan="1" colspan="1">Tracheobronchial</td><td align="center" rowspan="1" colspan="1">None</td><td align="center" rowspan="1" colspan="1">
+<p>Entire right middle lobe.</p>
+<p>Entire right caudal lobe.</p>
+<p>Right accessory lobe.</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">N/A</td><td align="center" rowspan="1" colspan="1">Homo</td><td align="center" rowspan="1" colspan="1">N/A</td><td align="center" rowspan="1" colspan="1">None</td><td align="center" rowspan="1" colspan="1">Nasopharynx</td><td align="center" rowspan="1" colspan="1">
+<p>Basal part of right middle lobe.</p>
+<p>Right caudal lobe.</p>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms370947-tbl1-note-0001"><p>Abbreviations: BT, blood test; CE, contrast enhancement; F, female; SF, spayed female; WNL, within normal limits.</p></fn><fn id="vms370947-tbl1-note-0002"><label>
+<sup>a</sup>
+</label><p>T/B classification not performed.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms370947-sec-0070"><label>4</label><title>Discussion</title><p>Characteristic CT findings of pulmonary lymphoma in this study included a well‐defined lesion with distinct air bronchograms, clearly visualized pulmonary vessels and homogeneous contrast enhancement. In humans, primary pulmonary lymphoma typically shows a peribronchial and perivascular distribution histologically (Geyer et al. <xref rid="vms370947-bib-0013" ref-type="bibr">2010</xref>), with consolidation of homogeneous attenuation, air bronchograms and vascular signs as characteristic imaging features (Cozzi et al. <xref rid="vms370947-bib-0007" ref-type="bibr">2019</xref>). However, there are no reports evaluating histopathological lymphoma distribution in dogs and cats with primary pulmonary lymphoma. In cats with secondary pulmonary lymphoma, neoplastic lymphocytes are predominantly distributed in a peribronchial and perivascular pattern, followed by pleural, interstitial, nodular and alveolar distributions (Leite‐Filho et al. <xref rid="vms370947-bib-0018" ref-type="bibr">2018</xref>; Brown et al. <xref rid="vms370947-bib-0005" ref-type="bibr">2011</xref>). Peribronchial and perivascular infiltration are observed in large granular lymphocyte lymphoma (Darbès et al. <xref rid="vms370947-bib-0010" ref-type="bibr">1998</xref>). CT findings, such as distinct air bronchograms and pulmonary vessels, may reflect neoplastic lymphocyte distribution. Primary pulmonary tumours in dogs and cats cause bronchial compression or invasion, leading to varying degrees of bronchial narrowing (Aarsvold et al. <xref rid="vms370947-bib-0001" ref-type="bibr">2015</xref>; Marolf et al. <xref rid="vms370947-bib-0020" ref-type="bibr">2011</xref>). Gas‐containing cavities are identified in feline tumours of bronchial origin (Aarsvold et al. <xref rid="vms370947-bib-0001" ref-type="bibr">2015</xref>). Most primary pulmonary tumours have mild to moderate heterogeneous contrast enhancement (Marolf et al. <xref rid="vms370947-bib-0020" ref-type="bibr">2011</xref>). In the cases presented, the degree of consolidation and presence of large nodules were associated with distinct air bronchograms. Thus, the presence of clear air bronchograms, distinct pulmonary vessels and homogeneous enhancement may assist in identifying pulmonary lymphoma.</p><p>At the time of diagnosis for Case 2, only pulmonary lesions and enlargement of tracheobronchial lymph nodes were observed, suggesting primary pulmonary lymphoma. Human primary pulmonary lymphoma is distinguished from secondary pulmonary involvement of systemic lymphoma by the absence of extrapulmonary disease at the time of diagnosis and no detection in other organs, even after 3 months (Sanguedolce et al. <xref rid="vms370947-bib-0026" ref-type="bibr">2021</xref>; Freeman et al. <xref rid="vms370947-bib-0011" ref-type="bibr">1972</xref>). Unfortunately, 3‐month follow‐up was not performed in Case 2. Therefore, confirming a diagnosis of primary pulmonary lymphoma was not possible. In Cases 1 and 3, lesions were observed in multiple organs at the time of diagnosis, suggesting secondary pulmonary lymphoma. Pulmonary lymphoma resulted in consolidation and/or nodule formation in these cases. Canine and feline pulmonary lymphoma exhibits variable radiographic appearances, ranging from normal findings to alveolar and/or unstructured interstitial infiltrates, nodules and/or masses and bronchial infiltrates (Geyer et al. <xref rid="vms370947-bib-0013" ref-type="bibr">2010</xref>). Based on T/B classification, B cell lymphoma typically shows multiple pulmonary mass lesions (Wilson <xref rid="vms370947-bib-0033" ref-type="bibr">2017</xref>). Unfortunately, Case 3 was not differentiated as to B‐ or T‐cell origin. CT findings of human primary pulmonary lymphoma indicate one or more well‐defined nodules or masses, often with an air bronchogram inside the lesion (Wislez et al. <xref rid="vms370947-bib-0034" ref-type="bibr">1999</xref>; Cordier et al. <xref rid="vms370947-bib-0006" ref-type="bibr">1993</xref>). Nodules were also observed in this study. However, air bronchograms were not identified within the small nodules. Further studies are required to evaluate differences in CT findings between primary/secondary and B/T cell lymphomas in a larger cohort of dogs and cats.</p><p>CT findings of human pulmonary lymphoma correlate with gross pathological appearance and were related to a neoplastic lymphocyte distribution (Wislez et al. <xref rid="vms370947-bib-0034" ref-type="bibr">1999</xref>). However, 56.2% of feline pulmonary lymphomas do not show gross abnormalities (Leite‐Filho et al. <xref rid="vms370947-bib-0018" ref-type="bibr">2018</xref>). Therefore, pulmonary lymphoma may extend beyond the abnormal findings detected on CT examination. Unfortunately, our cases were diagnosed by FNA; therefore, the extent of neoplastic lymphocyte infiltration beyond the lesion detected by CT is unclear.</p><p>Image interpretation can be subjective and greatly influenced by education and experience (Bouhali et al. <xref rid="vms370947-bib-0004" ref-type="bibr">2022</xref>). In humans, along with the computer application technology progress, machine learning have been applied for various fields of medical image analysis, including breast cancer detection, tumour screening, lung nodule classification and prediction of the treatment outcomes (Yin et al. <xref rid="vms370947-bib-0035" ref-type="bibr">2024</xref>; Zhao et al. <xref rid="vms370947-bib-0037" ref-type="bibr">2023</xref>). The advantage of deep learning lies in its ability to bypass complex feature extraction steps, directly simplifying the original multi‐stage detection process into an end‐to‐end network (Laghari et al. <xref rid="vms370947-bib-0016" ref-type="bibr">2023</xref>). In cancer precision medicine, CT features and machine learning are used as paradigm shifts in complementing cancer experts (Munir et al. <xref rid="vms370947-bib-0024" ref-type="bibr">2024</xref>). In veterinary medicine as well, there is a growing interest in machine learning (Shaker et al. <xref rid="vms370947-bib-0027" ref-type="bibr">2021</xref>; Currie and Rohren <xref rid="vms370947-bib-0009" ref-type="bibr">2022</xref>; Currie et al. <xref rid="vms370947-bib-0008" ref-type="bibr">2023</xref>). Identifying the CT findings of pulmonary lymphoma with a larger sample size may enable future diagnosis and prediction of treatment outcomes using machine learning.</p><p>In conclusion, CT findings in canine and feline pulmonary lymphomas include distinct air bronchograms, pulmonary vessels and homogeneous enhancement.</p></sec><sec id="vms370947-sec-0080"><title>Author Contributions</title><p>T.T. is the principal investigator and first author of this manuscript. T.T. conceived the study and supervised the surveillance components. T.T., Y.W., T.K., M.T. and T.H. validated, analysed and interpreted the data. T.T. prepared the initial draft, figure and table. All authors contributed to the writing and editing of the manuscript.</p></sec><sec id="vms370947-sec-0100"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="vms370947-sec-0110"><title>Ethics Statement</title><p>The owners of the animals described in this study provided informed consent for the diagnostic procedures, treatment and use of clinical data such as medical history, imaging studies and histopathological findings for research and publication purposes. Since all diagnostic studies and initiated treatments were part of daily clinical activities, the study did not reach the threshold for submission to the local ethics and welfare committee.</p></sec><sec sec-type="COI-statement" id="vms370947-sec-0120"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vms370947-sec-0090"><title>Acknowledgements</title><p>We thank the staff of the Veterinary Medical Centre of Osaka Metropolitan University and the Kinki Animal Medical Training Institute for their assistance with the manuscript and patient care.</p></ack><sec sec-type="data-availability" id="vms370947-sec-0140"><title>Data Availability Statement</title><p>Data supporting the findings of this study are available from the first author (T.T.) upon reasonable request.</p></sec><ref-list id="vms370947-bibl-0001"><title>References</title><ref id="vms370947-bib-0001"><mixed-citation publication-type="journal" id="vms370947-cite-0001">
+<string-name name-style="western">
+<surname>Aarsvold</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Reetz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Reichle</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Computed Tomographic Findings in 57 Cats With Primary Pulmonary Neoplasia</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>56</volume>, no. <issue>3</issue>: <fpage>272</fpage>–<lpage>277</lpage>.<pub-id pub-id-type="pmid">25605501</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.12240</pub-id></mixed-citation></ref><ref id="vms370947-bib-0002"><mixed-citation publication-type="journal" id="vms370947-cite-0002">
+<string-name name-style="western">
+<surname>Almendros</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Lai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Giuliano</surname>
+</string-name>. <year>2022</year>. “<article-title>Eosinophilic Pulmonary Granulomatosis Resembling a Pulmonary Carcinoma in a Dog in Hong Kong</article-title>.” <source>Open Veterinary Journal</source>
+<volume>12</volume>, no. <issue>5</issue>: <fpage>612</fpage>–<lpage>617</lpage>.<pub-id pub-id-type="pmid">36589391</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5455/OVJ.2022.v12.i5.3</pub-id><pub-id pub-id-type="pmcid">PMC9789769</pub-id></mixed-citation></ref><ref id="vms370947-bib-0003"><mixed-citation publication-type="journal" id="vms370947-cite-0003">
+<string-name name-style="western">
+<surname>Ballegeer</surname>, <given-names>E. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Adams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. R.</given-names>
+<surname>Dubielzig</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Computed Tomography Characteristics of Canine Tracheobronchial Lymph Node Metastasis</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>51</volume>, no. <issue>4</issue>: <fpage>397</fpage>–<lpage>403</lpage>.<pub-id pub-id-type="pmid">20806871</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2010.01675.x</pub-id></mixed-citation></ref><ref id="vms370947-bib-0004"><mixed-citation publication-type="journal" id="vms370947-cite-0004">
+<string-name name-style="western">
+<surname>Bouhali</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Bensmail</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sheharyar</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>A Review of Radiomics and Artificial Intelligence and Their Application in Veterinary Diagnostic Imaging</article-title>.” <source>Veterinary Science</source>
+<volume>9</volume>, no. <issue>11</issue>: <fpage>620</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci9110620</pub-id><pub-id pub-id-type="pmcid">PMC9693121</pub-id><pub-id pub-id-type="pmid">36356097</pub-id></mixed-citation></ref><ref id="vms370947-bib-0005"><mixed-citation publication-type="journal" id="vms370947-cite-0005">
+<string-name name-style="western">
+<surname>Brown</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Beatty</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Nicoll</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>Dyspnoea and Pulmonary Consolidation in a Cat With T‐Cell Lymphoma</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>13</volume>, no. <issue>10</issue>: <fpage>772</fpage>–<lpage>775</lpage>.<pub-id pub-id-type="pmid">21723172</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2011.05.018</pub-id><pub-id pub-id-type="pmcid">PMC10832769</pub-id></mixed-citation></ref><ref id="vms370947-bib-0006"><mixed-citation publication-type="journal" id="vms370947-cite-0006">
+<string-name name-style="western">
+<surname>Cordier</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Chailleux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Lauque</surname>
+</string-name>, et al. <year>1993</year>. “<article-title>Primary Pulmonary Lymphomas. A Clinical Study of 70 Cases in Nonimmunocompromised Patients</article-title>.” <source>Chest</source>
+<volume>103</volume>, no. <issue>1</issue>: <fpage>201</fpage>–<lpage>208</lpage>.<pub-id pub-id-type="pmid">8417879</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1378/chest.103.1.201</pub-id></mixed-citation></ref><ref id="vms370947-bib-0007"><mixed-citation publication-type="journal" id="vms370947-cite-0007">
+<string-name name-style="western">
+<surname>Cozzi</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Dini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Mungai</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Primary Pulmonary Lymphoma: Imaging Findings in 30 Cases</article-title>.” <source>Radiology and Medical</source>
+<volume>124</volume>, no. <issue>12</issue>: <fpage>1262</fpage>–<lpage>1269</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11547-019-01091-z</pub-id><pub-id pub-id-type="pmid">31583557</pub-id></mixed-citation></ref><ref id="vms370947-bib-0008"><mixed-citation publication-type="journal" id="vms370947-cite-0008">
+<string-name name-style="western">
+<surname>Currie</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Hespel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Carstens</surname>
+</string-name>. <year>2023</year>. “<article-title>Australian Perspectives on Artificial Intelligence in Veterinary Practice</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>64</volume>, no. <issue>3</issue>: <fpage>473</fpage>–<lpage>483</lpage>.<pub-id pub-id-type="pmid">37022301</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.13234</pub-id></mixed-citation></ref><ref id="vms370947-bib-0009"><mixed-citation publication-type="journal" id="vms370947-cite-0009">
+<string-name name-style="western">
+<surname>Currie</surname>, <given-names>G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Rohren</surname>
+</string-name>. <year>2022</year>. “<article-title>Intelligent Imaging: Applications of Machine Learning and Deep Learning in Radiology</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>63</volume>, no. <issue>1</issue>: <fpage>880</fpage>–<lpage>888</lpage>.<pub-id pub-id-type="pmid">36514225</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.13144</pub-id></mixed-citation></ref><ref id="vms370947-bib-0010"><mixed-citation publication-type="journal" id="vms370947-cite-0010">
+<string-name name-style="western">
+<surname>Darbès</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Majzoub</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Breuer</surname>
+</string-name>, et al. <year>1998</year>. “<article-title>Large Granular Lymphocyte Leukemia/Lymphoma in Six Cats</article-title>.” <source>Veterinary Pathology</source>
+<volume>35</volume>, no. <issue>5</issue>: <fpage>370</fpage>–<lpage>379</lpage>.<pub-id pub-id-type="pmid">9754542</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/030098589803500506</pub-id></mixed-citation></ref><ref id="vms370947-bib-0011"><mixed-citation publication-type="journal" id="vms370947-cite-0011">
+<string-name name-style="western">
+<surname>Freeman</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Berg</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Cutler</surname>
+</string-name>. <year>1972</year>. “<article-title>Occurrence and Prognosis of Extranodal Lymphomas</article-title>.” <source>Cancer</source>
+<volume>29</volume>, no. <issue>1</issue>: <fpage>252</fpage>–<lpage>260</lpage>.<pub-id pub-id-type="pmid">5007387</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/1097-0142(197201)29:1&lt;252::aid-cncr2820290138&gt;3.0.co;2-#</pub-id></mixed-citation></ref><ref id="vms370947-bib-0012"><mixed-citation publication-type="journal" id="vms370947-cite-0012">
+<string-name name-style="western">
+<surname>Gabor</surname>, <given-names>L. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Malik</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Canfield</surname>
+</string-name>. <year>1998</year>. “<article-title>Clinical and Anatomical Features of Lymphosarcoma in 118 Cats</article-title>.” <source>Australian Veterinary Journal</source>
+<volume>76</volume>, no. <issue>11</issue>: <fpage>725</fpage>–<lpage>732</lpage>.<pub-id pub-id-type="pmid">9862061</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.1998.tb12300.x</pub-id></mixed-citation></ref><ref id="vms370947-bib-0013"><mixed-citation publication-type="journal" id="vms370947-cite-0013">
+<string-name name-style="western">
+<surname>Geyer</surname>, <given-names>N. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Reichle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Valdés‐Martínez</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Radiographic Appearance of Confirmed Pulmonary Lymphoma in Cats and Dogs</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>51</volume>, no. <issue>4</issue>: <fpage>386</fpage>–<lpage>390</lpage>.<pub-id pub-id-type="pmid">20806869</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2010.01683.x</pub-id></mixed-citation></ref><ref id="vms370947-bib-0014"><mixed-citation publication-type="journal" id="vms370947-cite-0014">
+<string-name name-style="western">
+<surname>Hawkins</surname>, <given-names>E. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Morrison</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. B.</given-names>
+<surname>DeNicola</surname>
+</string-name>, et al. <year>1993</year>. “<article-title>Cytologic Analysis of Bronchoalveolar Lavage Fluid From 47 Dogs With Multicentric Malignant Lymphoma</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>203</volume>, no. <issue>10</issue>: <fpage>1418</fpage>–<lpage>1425</lpage>.<pub-id pub-id-type="pmid">8276700</pub-id>
+</mixed-citation></ref><ref id="vms370947-bib-0015"><mixed-citation publication-type="journal" id="vms370947-cite-0015">
+<string-name name-style="western">
+<surname>Kayanuma</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yamada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Maruo</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Computed Tomography of Thoracic Lymph Nodes in 100 Dogs With No Abnormalities in the Dominated Area</article-title>.” <source>Journal of Veterinary Medical Science</source>
+<volume>82</volume>, no. <issue>3</issue>: <fpage>279</fpage>–<lpage>285</lpage>.<pub-id pub-id-type="pmid">31969520</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.19-0413</pub-id><pub-id pub-id-type="pmcid">PMC7118489</pub-id></mixed-citation></ref><ref id="vms370947-bib-0016"><mixed-citation publication-type="journal" id="vms370947-cite-0016">
+<string-name name-style="western">
+<surname>Laghari</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alhussein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Aurangzeb</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Anwar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rashid</surname>
+</string-name>. <year>2023</year>. “<article-title>Deep Residual‐Dense Network Based on Bidirectional Recurrent Neural Network for Atrial Fibrillation Detection</article-title>.” <source>Scientific Reports</source>
+<volume>13</volume>, no. <issue>1</issue>: <elocation-id>15109</elocation-id>.<pub-id pub-id-type="pmid">37704659</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-023-40343-x</pub-id><pub-id pub-id-type="pmcid">PMC10499947</pub-id></mixed-citation></ref><ref id="vms370947-bib-0017"><mixed-citation publication-type="journal" id="vms370947-cite-0017">
+<string-name name-style="western">
+<surname>Leach</surname>, <given-names>L. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Van Camp</surname>
+</string-name>. <year>2010</year>. “<article-title>What Is Your Diagnosis? Pulmonary Lymphosarcoma in a Dog</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>236</volume>, no. <issue>8</issue>: <fpage>827</fpage>–<lpage>828</lpage>.<pub-id pub-id-type="pmid">20392175</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.236.8.827</pub-id></mixed-citation></ref><ref id="vms370947-bib-0018"><mixed-citation publication-type="journal" id="vms370947-cite-0018">
+<string-name name-style="western">
+<surname>Leite‐Filho</surname>, <given-names>R. V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Panziera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Bandinelli</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Pathological Characterization of Lymphoma With Pulmonary Involvement in Cats</article-title>.” <source>Journal of Comparative Pathology</source>
+<volume>165</volume>: <fpage>6</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="pmid">30502798</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2018.09.007</pub-id></mixed-citation></ref><ref id="vms370947-bib-0019"><mixed-citation publication-type="journal" id="vms370947-cite-0019">
+<string-name name-style="western">
+<surname>Louwerens</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>London</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Pedersen</surname>
+</string-name>, et al. <year>2005</year>. “<article-title>Feline Lymphoma in the Post‐Feline Leukemia Virus Era</article-title>.” <source>Journal of Veterinary Internal Medicine</source>
+<volume>19</volume>, no. <issue>3</issue>: <fpage>329</fpage>–<lpage>335</lpage>.<pub-id pub-id-type="pmid">15954547</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2005)19[329:flitpl]2.0.co;2</pub-id></mixed-citation></ref><ref id="vms370947-bib-0020"><mixed-citation publication-type="journal" id="vms370947-cite-0020">
+<string-name name-style="western">
+<surname>Marolf</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Gibbons</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Podell</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>Computed Tomographic Appearance of Primary Lung Tumors in Dogs</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>52</volume>, no. <issue>2</issue>: <fpage>168</fpage>–<lpage>172</lpage>.<pub-id pub-id-type="pmid">21388468</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2010.01759.x</pub-id></mixed-citation></ref><ref id="vms370947-bib-0021"><mixed-citation publication-type="journal" id="vms370947-cite-0021">
+<string-name name-style="western">
+<surname>McKay</surname>, <given-names>L. W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Levy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Thompson</surname>
+</string-name>. <year>2004</year>. “<article-title>What Is Your Diagnosis? Pulmonary Lymphoma</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>224</volume>, no. <issue>10</issue>: <fpage>1587</fpage>–<lpage>1588</lpage>.<pub-id pub-id-type="pmid">15154724</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2004.224.1587</pub-id></mixed-citation></ref><ref id="vms370947-bib-0022"><mixed-citation publication-type="journal" id="vms370947-cite-0022">
+<string-name name-style="western">
+<surname>McPhetridge</surname>, <given-names>J. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V. F.</given-names>
+<surname>Scharf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Regier</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Distribution of Histopathologic Types of Primary Pulmonary Neoplasia in Dogs and Outcome of Affected Dogs: 340 Cases (2010‐2019)</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>260</volume>, no. <issue>2</issue>: <fpage>234</fpage>–<lpage>243</lpage>.<pub-id pub-id-type="pmid">34851850</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.20.12.0698</pub-id></mixed-citation></ref><ref id="vms370947-bib-0023"><mixed-citation publication-type="journal" id="vms370947-cite-0023">
+<string-name name-style="western">
+<surname>Milovancev</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nemanic</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bobe</surname>
+</string-name>. <year>2017</year>. “<article-title>Computed Tomographic Assessment of Sternal Lymph Node Dimensions and Attenuation in Healthy Dogs</article-title>.” <source>American Journal of Veterinary Research</source>
+<volume>78</volume>, no. <issue>3</issue>: <fpage>289</fpage>–<lpage>294</lpage>.<pub-id pub-id-type="pmid">28240950</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.78.3.289</pub-id></mixed-citation></ref><ref id="vms370947-bib-0024"><mixed-citation publication-type="journal" id="vms370947-cite-0024">
+<string-name name-style="western">
+<surname>Munir</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Asif</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shah</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Enhancing Gene Mutation Prediction With Sparse Regularized Autoencoders in Lung Cancer Radiomics Analysis</article-title>.” <source>IEEE Access</source>
+<volume>13</volume>: <fpage>7407</fpage>–<lpage>7425</lpage>.</mixed-citation></ref><ref id="vms370947-bib-0025"><mixed-citation publication-type="journal" id="vms370947-cite-0025">
+<string-name name-style="western">
+<surname>Nunley</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sutton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Culp</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Primary Pulmonary Neoplasia in Cats: Assessment of Computed Tomography Findings and Survival</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>56</volume>, no. <issue>11</issue>: <fpage>651</fpage>–<lpage>656</lpage>.<pub-id pub-id-type="pmid">26420583</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.12401</pub-id></mixed-citation></ref><ref id="vms370947-bib-0026"><mixed-citation publication-type="journal" id="vms370947-cite-0026">
+<string-name name-style="western">
+<surname>Sanguedolce</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zanelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zizzo</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Primary Pulmonary B‐Cell Lymphoma: A Review and Update</article-title>.” <source>Cancers</source>
+<volume>13</volume>, no. <issue>3</issue>: <fpage>415</fpage>.<pub-id pub-id-type="pmid">33499258</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cancers13030415</pub-id><pub-id pub-id-type="pmcid">PMC7865219</pub-id></mixed-citation></ref><ref id="vms370947-bib-0027"><mixed-citation publication-type="journal" id="vms370947-cite-0027">
+<string-name name-style="western">
+<surname>Shaker</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wilke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ober</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Machine Learning Model Development for Quantitative Analysis of CT Heterogeneity in Canine Hepatic Masses May Predict Histologic Malignancy</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>62</volume>, no. <issue>6</issue>: <fpage>711</fpage>–<lpage>719</lpage>.<pub-id pub-id-type="pmid">34448312</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.13012</pub-id></mixed-citation></ref><ref id="vms370947-bib-0028"><mixed-citation publication-type="journal" id="vms370947-cite-0028">
+<string-name name-style="western">
+<surname>Smith</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Sutton</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Major</surname>
+</string-name>. <year>2020</year>. “<article-title>CT Appearance of Presumptively Normal Intrathoracic Lymph Nodes in Cats</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>22</volume>, no. <issue>10</issue>: <fpage>875</fpage>–<lpage>881</lpage>.<pub-id pub-id-type="pmid">31710271</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X19886672</pub-id><pub-id pub-id-type="pmcid">PMC10814401</pub-id></mixed-citation></ref><ref id="vms370947-bib-0029"><mixed-citation publication-type="journal" id="vms370947-cite-0029">
+<string-name name-style="western">
+<surname>Tanaka</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Akiyoshi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mie</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Contrast‐Enhanced Computed Tomography May Be Helpful for Characterizing and Staging Canine Gastric Tumors</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>60</volume>, no. <issue>1</issue>: <fpage>7</fpage>–<lpage>18</lpage>.<pub-id pub-id-type="pmid">30123960</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.12677</pub-id></mixed-citation></ref><ref id="vms370947-bib-0030"><mixed-citation publication-type="journal" id="vms370947-cite-0030">
+<string-name name-style="western">
+<surname>Taylor</surname>, <given-names>S. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Goodfellow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Browne</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>Feline Extranodal Lymphoma: Response to Chemotherapy and Survival in 110 Cats</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>50</volume>, no. <issue>11</issue>: <fpage>584</fpage>–<lpage>592</lpage>.<pub-id pub-id-type="pmid">19891724</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2009.00813.x</pub-id></mixed-citation></ref><ref id="vms370947-bib-0031"><mixed-citation publication-type="journal" id="vms370947-cite-0031">
+<string-name name-style="western">
+<surname>Turner</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Séguin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Worley</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Prognosis for Dogs With Stage III Osteosarcoma Following Treatment With Amputation and Chemotherapy With and Without Metastasectomy</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>251</volume>, no. <issue>11</issue>: <fpage>1293</fpage>–<lpage>1305</lpage>.<pub-id pub-id-type="pmid">29154712</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.251.11.1293</pub-id></mixed-citation></ref><ref id="vms370947-bib-0032"><mixed-citation publication-type="book" id="vms370947-cite-0032">
+<string-name name-style="western">
+<surname>Vail</surname>, <given-names>D.</given-names>
+</string-name>
+<year>2007</year>. “<part-title>Feline Lymphoma and Leukemia</part-title>.” In <source>Withrow and MacEwen's Small Animal Clinical Oncology</source>. <edition>4th ed.</edition>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Withrow</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Vail</surname>
+</string-name>
+</person-group>, <fpage>733</fpage>–<lpage>769</lpage>
+<publisher-name>. Elsevier</publisher-name>.</mixed-citation></ref><ref id="vms370947-bib-0033"><mixed-citation publication-type="book" id="vms370947-cite-0033">
+<string-name name-style="western">
+<surname>Wilson</surname>, <given-names>D. W.</given-names>
+</string-name>
+<year>2017</year>. “<part-title>Tumors of the Respiratory Tract</part-title>.” In <source>Tumors in Domestic Animals</source>. <edition>5th ed.,</edition> edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Meuten</surname>
+</string-name>
+</person-group>, <fpage>467</fpage>–<lpage>498</lpage>. <publisher-name>John Wiley &amp; Sons, Inc</publisher-name>.</mixed-citation></ref><ref id="vms370947-bib-0034"><mixed-citation publication-type="journal" id="vms370947-cite-0034">
+<string-name name-style="western">
+<surname>Wislez</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cadranel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Antoine</surname>
+</string-name>, et al. <year>1999</year>. “<article-title>Lymphoma of Pulmonary Mucosa‐Associated Lymphoid Tissue: CT Scan Findings and Pathological Correlations</article-title>.” <source>European Respiratory Journal</source>
+<volume>14</volume>, no. <issue>2</issue>: <fpage>423</fpage>–<lpage>429</lpage>.<pub-id pub-id-type="pmid">10515424</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1034/j.1399-3003.1999.14b30.x</pub-id></mixed-citation></ref><ref id="vms370947-bib-0035"><mixed-citation publication-type="journal" id="vms370947-cite-0035">
+<string-name name-style="western">
+<surname>Yin</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Teng</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Brain CT Image Classification Based on Mask RCNN and Attention Mechanism</article-title>.” <source>Scientific Reports</source>
+<volume>14</volume>, no. <issue>1</issue>: <elocation-id>29300</elocation-id>.<pub-id pub-id-type="pmid">39905102</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-024-78566-1</pub-id><pub-id pub-id-type="pmcid">PMC11794603</pub-id></mixed-citation></ref><ref id="vms370947-bib-0036"><mixed-citation publication-type="journal" id="vms370947-cite-0036">
+<string-name name-style="western">
+<surname>Zekas</surname>, <given-names>L. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Crawford</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. T.</given-names>
+<surname>O'Brien</surname>
+</string-name>. <year>2005</year>. “<article-title>Computed Tomography‐Guided Fine‐Needle Aspirate and Tissue‐Core Biopsy of Intrathoracic Lesions in Thirty Dogs and Cats</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>46</volume>, no. <issue>3</issue>: <fpage>200</fpage>–<lpage>204</lpage>.<pub-id pub-id-type="pmid">16050276</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2005.00043.x</pub-id></mixed-citation></ref><ref id="vms370947-bib-0037"><mixed-citation publication-type="journal" id="vms370947-cite-0037">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yang</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Assessing Treatment Outcomes of Chemoimmunotherapy in Extensive‐Stage Small Cell Lung Cancer: An Integrated Clinical and Radiomics Approach</article-title>.” <source>Journal for ImmunoTherapy of Cancer</source>
+<volume>11</volume>, no. <issue>9</issue>: <elocation-id>e007492</elocation-id>.<pub-id pub-id-type="pmid">37730276</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jitc-2023-007492</pub-id><pub-id pub-id-type="pmcid">PMC10514620</pub-id></mixed-citation></ref><ref id="vms370947-bib-0038"><mixed-citation publication-type="journal" id="vms370947-cite-0038">
+<string-name name-style="western">
+<surname>Zhu</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ghimire</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>CT Features of Peripheral T‐Cell Lymphoma in the Gastrointestinal Tract in Chinese Population and Literature Review</article-title>.” <source>Journal of Medical Imaging and Radiation Oncology</source>
+<volume>56</volume>, no. <issue>2</issue>: <fpage>143</fpage>–<lpage>150</lpage>.<pub-id pub-id-type="pmid">22498185</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1754-9485.2011.02329.x</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

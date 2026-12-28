@@ -1,0 +1,812 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vetr70622" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Rec</journal-id><journal-id journal-id-type="iso-abbrev">Vet Rec</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0031164</journal-id><journal-id journal-id-type="publisher-id">VETR</journal-id><journal-title-group><journal-title>The Veterinary Record</journal-title></journal-title-group><issn pub-type="ppub">0042-4900</issn><issn pub-type="epub">2042-7670</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13674718</article-id><article-id pub-id-type="pmcid-ver">PMC13674718.1</article-id><article-id pub-id-type="pmcaid">13674718</article-id><article-id pub-id-type="pmcaiid">13674718</article-id><article-id pub-id-type="pmid">42050858</article-id><article-id pub-id-type="doi">10.1002/vetr.70622</article-id><article-id pub-id-type="publisher-id">VETR70622</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Research</subject><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></subj-group></article-categories><title-group><article-title>Evaluation of thyroglobulin autoantibodies in dogs at the time of diagnosis of hypoadrenocorticism and during treatment</article-title><alt-title alt-title-type="left-running-head">Veterinary record</alt-title></title-group><contrib-group><contrib id="vetr70622-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Emming</surname><given-names initials="C">Christin</given-names></name><xref rid="vetr70622-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>Christin.Emming@gmx.de</email></address></contrib><contrib id="vetr70622-cr-0002" contrib-type="author"><name name-style="western"><surname>Strey</surname><given-names initials="S">Sina</given-names></name><xref rid="vetr70622-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vetr70622-cr-0003" contrib-type="author"><name name-style="western"><surname>Leiter</surname><given-names initials="I">Ina</given-names></name><xref rid="vetr70622-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vetr70622-cr-0004" contrib-type="author"><name name-style="western"><surname>Mischke</surname><given-names initials="R">Reinhard</given-names></name><xref rid="vetr70622-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vetr70622-cr-0005" contrib-type="author"><name name-style="western"><surname>Volk</surname><given-names initials="H">Holger</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7312-638X</contrib-id><xref rid="vetr70622-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vetr70622-cr-0006" contrib-type="author"><name name-style="western"><surname>Schmicke</surname><given-names initials="M">Marion</given-names></name><xref rid="vetr70622-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vetr70622-cr-0007" contrib-type="author"><name name-style="western"><surname>Rieder</surname><given-names initials="J">Johanna</given-names></name><xref rid="vetr70622-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vetr70622-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Small Animal Medicine and Surgery</named-content>
+<institution>University of Veterinary Medicine Hannover</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><aff id="vetr70622-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Endocrinology and Laboratory Diagnostics</named-content>
+<institution>University of Veterinary Medicine Hannover</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Christin Emming, Department of Small Animal Medicine and Surgery, University of Veterinary Medicine Hannover, Hannover, Germany.<break/> Email: <email>Christin.Emming@gmx.de</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>28</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="ppub"><day>17</day><month>10</month><year>2026</year></pub-date><volume>199</volume><issue seq="240">8</issue><issue-id pub-id-type="pmc-issue-id">523501</issue-id><issue-id pub-id-type="doi">10.1002/vetr.v199.8</issue-id><fpage>e350</fpage><lpage>e358</lpage><history><date date-type="rev-recd"><day>28</day><month>1</month><year>2026</year></date><date date-type="received"><day>04</day><month>8</month><year>2025</year></date><date date-type="accepted"><day>06</day><month>3</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>16</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>17</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-17 16:15:13.357"><day>17</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Record</italic> published by John Wiley &amp; Sons Ltd on behalf of British Veterinary Association.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VETR-199-.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VETR-199-.pdf"/><abstract><title>Abstract</title><sec id="vetr70622-sec-0010"><title>Background</title><p>Autoimmune thyroiditis (AIT) may occur more frequently in dogs with hypoadrenocorticism (HA) than previously recognised. The objective of this study was to determine the presence of thyroglobulin autoantibodies (TgAAs) in dogs with HA.</p></sec><sec id="vetr70622-sec-0020"><title>Methods</title><p>Dogs were included if HA was confirmed by an adrenocorticotropic hormone stimulation test conducted between 2019 and 2023. Serum total thyroxine, thyrotropin and TgAA were analysed from samples taken before and during HA treatment.</p></sec><sec id="vetr70622-sec-0030"><title>Results</title><p>Thirty‐seven dogs were enrolled, with nine dogs showing positive TgAA titres at enrolment. Following HA treatment, TgAA became undetectable in six dogs; two showed persistent positive TgAA results and one was lost to follow‐up. Additionally, two dogs that were initially TgAA negative developed hypothyroidism during the follow‐up period. The overall prevalence of concurrent HA and hypothyroidism after initiation of hormone replacement therapy was three of 30 among the dogs for which follow‐up data were available.</p></sec><sec id="vetr70622-sec-0040"><title>Limitations</title><p>The retrospective nature of the study, small sample size and incomplete follow‐up data for some patients limit the conclusions that can be drawn.</p></sec><sec id="vetr70622-sec-0050"><title>Conclusion</title><p>Our findings demonstrate the concurrent occurrence of two different autoimmune diseases, AIT and HA, and show that the presence of TgAA can completely resolve with cortisol replacement therapy. Therefore, it is recommended to reassess thyroid function after initiating HA treatment to avoid unnecessary lifelong thyroxine supplementation.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vetr70622-kwd-0001">autoimmune</kwd><kwd id="vetr70622-kwd-0002">dog</kwd><kwd id="vetr70622-kwd-0003">hypoadrenocorticism</kwd><kwd id="vetr70622-kwd-0004">polyendocrine syndrome</kwd><kwd id="vetr70622-kwd-0005">thyroiditis</kwd></kwd-group><counts><fig-count count="3"/><table-count count="1"/><ref-count count="44"/><page-count count="10"/><word-count count="7423"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>17/24 October 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:16.10.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vetr70622-sec-0060"><title>INTRODUCTION</title><p>Hypoadrenocorticism (HA) is a rare endocrine disease. However, a higher incidence is reported in dogs than in other species, with prevalences up to 100 times higher than those observed in people.<xref rid="vetr70622-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr70622-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The most common cause of primary HA in both species is the autoimmune‐related destruction of the adrenal cortex, with previous histopathological studies showing lymphoplasmacytic inflammation in the adrenal cortex.<xref rid="vetr70622-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr70622-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Most autoimmune diseases are characterised by the presence of autoantibodies targeting host tissues, resulting in tissue destruction caused by autoreactive lymphocytes.<xref rid="vetr70622-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Hypothyroidism in dogs can be the result of an autoimmune thyroiditis (AIT) with infiltration of lymphocytes in the thyroid glands and subsequent tissue damage, which results in functional failure.<xref rid="vetr70622-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70622-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Canine hypothyroidism shares many similarities with human Hashimoto's thyroiditis.<xref rid="vetr70622-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Circulating thyroglobulin autoantibodies (TgAAs), which target thyroglobulin, the major protein of the thyroid gland, have been detected in 60%–80% of people and approximately 50% of dogs with hypothyroidism and are regarded as a specific indicator of AIT.<xref rid="vetr70622-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr70622-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70622-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vetr70622-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p><p>The progression of AIT is insidious and consists of four distinct stages.<xref rid="vetr70622-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> The first, subclinical (or silent) thyroiditis, involves lymphocytic infiltrates in the thyroid gland with detectable TgAA, while total thyroxine (TT4) and thyrotropin (TSH) levels remain normal.<xref rid="vetr70622-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr70622-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> The subsequent stage, antibody‐positive subclinical hypothyroidism, is marked by pathological changes in 60%–70% of the thyroid tissue, causing a compensatory TSH increase, with TgAA still present.<xref rid="vetr70622-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> As a result of compensatory TSH secretion, TT4 concentrations remain within the normal range during the subclinical stage. As the disease progresses, TT4 concentration decreases, and clinical hypothyroidism becomes apparent in the third stage, known as antibody‐positive overt hypothyroidism, where thyroid follicles are almost completely destroyed.<xref rid="vetr70622-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> This stage is characterised by reduced TT4, increased TSH and detectable TgAA. The final stage, non‐inflammatory atrophic hypothyroidism, is characterised by an atrophic histopathological appearance and the disappearance of TgAA.<xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</p><p>The measurement of TT4 provides excellent diagnostic sensitivity; however, its specificity is compromised due to the influence of exogenous factors such as medications or other non‐thyroidal diseases.<xref rid="vetr70622-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Furthermore, breed‐specific reference intervals (RIs) should be considered. On the other hand, TSH screening offers high specificity but limited sensitivity, as approximately one‐quarter of hypothyroid dogs may have TSH levels within the RI.<xref rid="vetr70622-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> According to recent guidelines, a definitive diagnosis of hypothyroidism is characterised by TT4 and free T4 (fT4) concentrations below the RI, along with a TSH concentration above the RI.<xref rid="vetr70622-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> However, up to 40% of hypothyroid dogs may show low TT4 and low fT4 but normal TSH concentrations, a pattern that can also occur in non‐thyroidal illness and may complicate diagnosis.<xref rid="vetr70622-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> In such scenarios, when clinical suspicion remains high, further diagnostic testing (e.g., TSH or Thyrotropin‐Releasing Hormone (TRH) stimulation testing) is warranted.<xref rid="vetr70622-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="vetr70622-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> The percentage measurement of TgAA binding is widely used and is regarded as highly specific, with positive results typically indicating underlying AIT and only rarely being associated with non‐thyroidal illnesses.<xref rid="vetr70622-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr70622-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> A recent study on hypothyroidism in Eurasians underscores the value of TgAA as a predictive marker for the development of hypothyroidism.<xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> In addition to TgAA, assays for the detection of autoantibodies targeting TT4, triiodothyronine (T3) and thyroid peroxidase (TPO) have been described in the literature, although they are not always commercially available.<xref rid="vetr70622-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>The dysfunction and involvement of two or more immune‐mediated endocrinological diseases is defined as autoimmune polyendocrine syndrome (APS).<xref rid="vetr70622-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr70622-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vetr70622-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> This is well described in human medicine. According to previous studies, at least half of human patients who suffer from HA have autoimmune comorbidity.<xref rid="vetr70622-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="vetr70622-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="vetr70622-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> The combination of HA and AIT, which is the most commonly observed, is classified as APS‐II, also known as Schmidt syndrome.<xref rid="vetr70622-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vetr70622-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> In veterinary medicine, autoimmune comorbidities have rarely been reported in individual case reports and a few retrospective studies.<xref rid="vetr70622-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vetr70622-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vetr70622-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="vetr70622-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> The overall prevalence of APS in dogs was 4.9% (11/225 dogs) according to one retrospective study.<xref rid="vetr70622-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> Blois et al. reported that the combination of HA and AIT being the second most common constellation, with an incidence of 22.9% (8/35 dogs).<xref rid="vetr70622-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</p><p>To the authors’ knowledge, only limited data are available regarding the presence and progression of TgAA during the treatment course in dogs with HA.<xref rid="vetr70622-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> The objectives of the current study were to ascertain the prevalence of AIT based on TgAA, TT4 and TSH testing in dogs at the time of HA diagnosis and during treatment. We hypothesised that positive TgAA titres might be more prevalent in dogs with HA than previously expected.</p></sec><sec id="vetr70622-sec-0070"><title>MATERIALS AND METHODS</title><sec id="vetr70622-sec-0080"><title>Study cohort</title><p>Medical records of client‐owned dogs presented to the Department of Small Animal Medicine and Surgery at the University of Veterinary Medicine Hannover between 2019 and 2023 were retrospectively screened and enrolled in the study. A subset of the baseline data was obtained from a pilot study.<xref rid="vetr70622-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> The diagnostic workup included a complete blood count, biochemical analysis and adrenocorticotropic hormone (ACTH) stimulation test. Except for two dogs, all dogs underwent detailed abdominal ultrasound examination (35/37 patients). Dogs were included if their 1‐hour post‐ACTH serum cortisol concentration was below 55.2 nmol/L and if their clinical presentation was consistent with HA. Dogs were excluded if they were pretreated with glucocorticoids (oral, parenteral, topical) in the 6 weeks before the ACTH stimulation test or if they were undergoing therapy controls as part of trilostane therapy. Furthermore, none of the dogs had received gestagen hormone treatment with potential glucocorticoid activity. Follow‐up data were available for all dogs except for seven and were collected during routine monitoring of HA treatment.</p></sec><sec id="vetr70622-sec-0090"><title>Analytical testing</title><p>For the ACTH stimulation test, blood samples were taken before and 1 hour after administering an intravenous dose of 5 µg/kg synthetic ACTH (Cosacthen, Dechra Veterinary Products Deutschland, or Synacthen, Alfasigma). Blood samples were collected into serum tubes and centrifuged after clotting. The serum was transferred into plastic tubes and promptly transported to the clinical endocrinology laboratory at the University of Veterinary Medicine Hannover. Cortisol measurements were conducted promptly, and the serum was subsequently stored at ‒20°C until thyroid parameters were analysed. Serum cortisol concentrations were determined using the chemiluminescent enzyme immunoassay (IMMULITE 2000 Cortisol Assay, VCOR) on the IMMULITE 2000 analyser (Siemens Healthineers). A pooled serum sample from randomly selected healthy dogs was tested 10 times to determine the intra‐assay coefficient of variation (CV), which was 7.8% (medium concentration).</p><p>For the measurement of serum TT4 and TSH, a two‐site chemiluminescent immunometric assay based on the IMMULITE 1000 analyser was used (IMMULITE assays, canine total T4 and canine TSH, Siemens Healthineers). The detection limit of the TT4 test was 1.5 nmol/L, and that of the TSH assay was 0.01 ng/mL. The intra‐assay CV was determined by analysing two pooled sera (low and high concentrations) 10 times in one test routine, while the inter‐assay CV was calculated by measuring the pooled sera on 10 consecutive days. The intra‐assay CVs for TT4 and TSH were 5.8% and 7.2%, respectively. Meanwhile, the inter‐assay CVs for TT4 and TSH were 8.2% and 8.5%, respectively. RI used for TT4 was 14.2–55.5 nmol/L, and for TSH, RI was less than 5.05 mU/L. In dogs diagnosed in 2023, the concentrations of TT4 and TSH were measured using the IMMULITE 2000 analyser, and the RI for TT4 changed to 28.1–55.5 nmol/L.</p><p>The detection of TgAA was performed using the canine TgAA enzyme immunoassay (VT10, TgAA EIA kit, Oxford Laboratories). The RI for TgAA was less than 10%, with values between 10% and 25% considered borderline. All results in this study were confirmed by analysing TgAA a second time using the TgAA immunoassay with non‐specific binding (VT12, TgAA EIA kit, Oxford Laboratories). The intra‐assay CVs were 3.2% and 11.7%, respectively, as determined in‐house using pooled sera from randomly selected dogs, measured 10 times.</p></sec><sec id="vetr70622-sec-0100"><title>Clinical outcome</title><p>Follow‐up after the start of HA treatment was conducted for most of the included dogs. Follow‐up data for all but one of the dogs with elevated TgAA titres at enrolment were available for review. The frequency of follow‐up visits varied among patients. Convenience sampling was used to collect data, and surplus serum samples obtained during these rechecks were analysed for thyroid parameters</p></sec><sec id="vetr70622-sec-0110"><title>Thyroid status categorisation using TgAA, TT4, and TSH measurements</title><p>The classification of enrolled dogs into different groups based on their thyroid results at the time of HA diagnosis and during follow‐up was guided by criteria from previous studies.<xref rid="vetr70622-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Initially, the dogs were divided into those that were TgAA‐positive (group A) and those that were TgAA‐negative (group B). Subsequently, the dogs were further categorised into the following groups:
+<list list-type="order" id="vetr70622-list-0001"><list-item><p>Normal TT4 and TSH</p></list-item><list-item><p>Normal TT4 and increased TSH</p></list-item><list-item><p>Hypothyroidism (decreased TT4 and increased TSH)</p></list-item><list-item><p>Potential non‐thyroidal illness (decreased TT4 and non‐elevated TSH)</p></list-item></list>
+</p></sec><sec id="vetr70622-sec-0120"><title>Statistical analysis</title><p>Statistical analysis was performed using GraphPad Prism version 10 (GraphPad Software). The normality of the collected data was assessed using the Shapiro‒Wilk tests. Prevalences were presented as absolute numbers and percentages, including 95% confidence intervals (CIs), which were calculated using the Wald method. In the descriptive statistics, normally distributed data are presented as mean (± standard deviation [SD]), and non‐normally distributed data are presented as median (interquartile range [IQR]). Given the different TT4 reference ranges, <italic toggle="yes">Z</italic>‐standardisation was conducted to facilitate statistical analysis. The comparisons between TgAA‐positive and TgAA‐negative dogs for age, weight, hospitalisation status and initial TT4 and TSH concentrations were performed using the Mann‒Whitney test for non‐parametric data and the unpaired <italic toggle="yes">t</italic>‐test for parametric data. Changes in TgAA, TT4 and TSH concentrations in TgAA‐positive dogs between the time of HA diagnosis and follow‐up were analysed using the Wilcoxon test for non‐parametric data and the paired <italic toggle="yes">t</italic>‐test for parametric data. The results were considered statistically significant at a <italic toggle="yes">p</italic>‐value of less than 0.05.</p></sec></sec><sec id="vetr70622-sec-0130"><title>RESULTS</title><sec id="vetr70622-sec-0140"><title>Study population</title><p>Thirty‐seven dogs with confirmed HA were included in the study. Of these dogs, 20 were male (14 neutered) and 17 were female (10 neutered), with a median age of 4.96 years (IQR: 3.1–7.2 years). The mean bodyweight at the time of HA diagnosis was 16.7 kg (SD: ±9.5 kg). The cohort consisted of 12 crossbreed and 25 purebred dogs. Among the purebred dogs, there were three Jack Russell Terriers, two Labrador Retrievers and two Portuguese Water Dogs. The remaining breeds were each represented by one dog and included: Pug, Bodeguero Terrier, Airedale Terrier, Magyar Vizsla, Boston Terrier, Bolonka, German Shorthaired Pointer, Labradoodle, Papillon, Australian Terrier, Australian Shepherd dog, Samoyed, Cocker Spaniel, Miniature Wire‐Haired Dachshund, Poodle, Chihuahua, Nova Scotia Duck Tolling Retriever and French Bulldog.</p><p>At the initial presentation, 25 dogs (68%; 95% CI: 51%–80%) were presented with hyperkalaemia and hyponatraemia, while one dog exhibited only hyperkalaemia. Eukalaemia and hyponatraemia were observed in five dogs, and six dogs had unremarkable electrolyte levels. Initially, seven dogs were managed as outpatients, while 30 dogs required hospitalisation with a median stay of 5 days (IQR: 3–6 days).</p><p>All dogs initially received prednisolone at a median starting dose of 0.5 mg/kg/day intravenously or orally (IQR: 0.2–0.5 mg/kg every 12‒24 hours), based on the patient's individual needs. In addition to glucocorticoid therapy, most dogs initially received mineralocorticoid therapy, either with fludrocortisone (Astonin H 0.1 mg tablets, Merck; 0.01 mg/kg orally every 12 hours) or deoxycorticosterone pivalate (Zycortal, Dechra Veterinary Products Deutschland; median: 1.8 mg/kg; IQR: 1.5–2.1 mg/kg subcutaneously every 28 days). Six dogs with eukalaemic and eunatraemic HA were exclusively treated with prednisolone for long‐term therapy. Thirty dogs were available for ongoing monitoring, while seven dogs were lost to follow‐up. Dosage adjustments of glucocorticoid and mineralocorticoid therapy were individualised based on vital signs, laboratory parameters and potential adverse effects. In one dog, prednisolone treatment was discontinued, and only fludrocortisone (0.01 mg/kg/day) was administered. The mean prednisolone dose for the remaining 29 dogs during long‐term therapy was 0.14 mg/kg/day (SD: ±0.06 mg/kg/day).</p></sec><sec id="vetr70622-sec-0150"><title>Evaluation of serum TT4, TSH and TgAA binding at time of diagnosis of HA</title><p>In this study population, nine of 37 dogs (24%; 95% CI: 13%–40%) had a TT4 concentration below the RI. TSH level was above the RI in eight of 37 dogs (22%; 95% CI: 11%–37%) with a median concentration of 2.92 mU/L (IQR: 1.1–4.8 mU/L). The overall prevalence of elevated TgAA binding (group A) was nine of 37 (24%; 95% CI: 13%–40%), as illustrated in Figure <xref rid="vetr70622-fig-0001" ref-type="fig">1</xref>. The thyroid parameters obtained in group A are summarised in Table <xref rid="vetr70622-tbl-0001" ref-type="table">1</xref>. The median TgAA binding in group A was 47% (IQR: 15.4%–119.4%), with four dogs showing borderline TgAA titres. There was no significant difference in TT4 and TSH concentrations between groups A and B (<italic toggle="yes">p</italic> = 0.256 and 0.118, respectively), as demonstrated in Figure <xref rid="vetr70622-fig-0002" ref-type="fig">2</xref>. Age, sex, weight and hospitalisation time did not significantly differ between groups A and B (age, <italic toggle="yes">p</italic> = 0.893; weight, <italic toggle="yes">p</italic> = 0.964; hospitalisation, <italic toggle="yes">p</italic> = 0.529).</p><fig position="float" fig-type="FIGURE" id="vetr70622-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Flow chart showing thyroid‐based patient grouping. The study cohort consisted of 37 dogs with confirmed hypoadrenocorticism. According to the presence of thyroglobulin autoantibodies (TgAAs), dogs were divided into group A (TgAA positive) or group B (TgAA negative). Subgroups were defined based on thyroid parameters: (1) total thyroxine (TT4) and thyrotropin (TSH) within the reference intervals (RIs); (2) isolated TSH elevation with TT4 within the RI; (3) hypothyroidism (decreased TT4 and increased TSH); and (4) potential non‐thyroidal illness (decreased TT4 and normal TSH).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VETR-199--g001.webp"/></fig><table-wrap position="float" id="vetr70622-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Serum concentrations of total thyroxine (TT4), thyrotropin (TSH) and thyroglobulin autoantibodies (TgAA) in dogs that were initially positive for TgAA (group A) at baseline and during hypoadrenocorticism (HA) treatment</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Hormones</th><th align="left" rowspan="1" colspan="1">Dog 1</th><th align="left" rowspan="1" colspan="1">Dog 2</th><th align="left" rowspan="1" colspan="1">Dog 3</th><th align="left" rowspan="1" colspan="1">Dog 4</th><th align="left" rowspan="1" colspan="1">Dog 5</th><th align="left" rowspan="1" colspan="1">Dog 6</th><th align="left" rowspan="1" colspan="1">Dog 7</th><th align="left" rowspan="1" colspan="1">Dog 8</th><th align="left" rowspan="1" colspan="1">Dog 9</th><th align="left" rowspan="1" colspan="1">Hormone status (%)</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Total T4 (nmol/L)</td><td align="left" rowspan="1" colspan="1">Initial</td><td align="left" rowspan="1" colspan="1">15.6</td><td align="left" rowspan="1" colspan="1">0.64</td><td align="left" rowspan="1" colspan="1">22.2</td><td align="left" rowspan="1" colspan="1">0.64</td><td align="left" rowspan="1" colspan="1">32.4</td><td align="left" rowspan="1" colspan="1">36.3</td><td align="left" rowspan="1" colspan="1">44.0</td><td align="left" rowspan="1" colspan="1">49.5</td><td align="left" rowspan="1" colspan="1">26.9</td><td align="left" rowspan="1" colspan="1">
+<p>Below RI: 33</p>
+<p>Within RI: 67</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Recheck</td><td align="left" rowspan="1" colspan="1">#27.7</td><td align="left" rowspan="1" colspan="1">*19.2</td><td align="left" rowspan="1" colspan="1">×</td><td align="left" rowspan="1" colspan="1">#9.7</td><td align="left" rowspan="1" colspan="1">#30.4</td><td align="left" rowspan="1" colspan="1">#35.1</td><td align="left" rowspan="1" colspan="1">#15.6</td><td align="left" rowspan="1" colspan="1">#47.5</td><td align="left" rowspan="1" colspan="1">#4.68</td><td align="left" rowspan="1" colspan="1">
+<p>Within RI: 56</p>
+<p>Above RI: 44</p>
+</td></tr><tr><td rowspan="2" align="left" colspan="1">
+<p>TSH (mU/L)</p>
+<p>RI &lt; 5.05</p>
+</td><td align="left" rowspan="1" colspan="1">Initial</td><td align="left" rowspan="1" colspan="1">1.0</td><td align="left" rowspan="1" colspan="1">40.36</td><td align="left" rowspan="1" colspan="1">2.92</td><td align="left" rowspan="1" colspan="1">59.42</td><td align="left" rowspan="1" colspan="1">3.37</td><td align="left" rowspan="1" colspan="1">7.64</td><td align="left" rowspan="1" colspan="1">1.8</td><td align="left" rowspan="1" colspan="1">6.49</td><td align="left" rowspan="1" colspan="1">1.75</td><td align="left" rowspan="1" colspan="1">
+<p>Within RI: 56</p>
+<p>Above RI: 44</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Recheck</td><td align="left" rowspan="1" colspan="1">0.35</td><td align="left" rowspan="1" colspan="1">4.2</td><td align="left" rowspan="1" colspan="1">×</td><td align="left" rowspan="1" colspan="1">0.35</td><td align="left" rowspan="1" colspan="1">0.35</td><td align="left" rowspan="1" colspan="1">1.91</td><td align="left" rowspan="1" colspan="1">0.35</td><td align="left" rowspan="1" colspan="1">6.85</td><td align="left" rowspan="1" colspan="1">1.46</td><td align="left" rowspan="1" colspan="1">
+<p>Within RI: 87.5</p>
+<p>Above RI: 12.5</p>
+</td></tr><tr><td rowspan="2" align="left" colspan="1">
+<p>TgAA (%)</p>
+<p>RI &lt; 10%</p>
+</td><td align="left" rowspan="1" colspan="1">Initial</td><td align="left" rowspan="1" colspan="1">17.04</td><td align="left" rowspan="1" colspan="1">427.34</td><td align="left" rowspan="1" colspan="1">87.34</td><td align="left" rowspan="1" colspan="1">151.4</td><td align="left" rowspan="1" colspan="1">81.95</td><td align="left" rowspan="1" colspan="1">16.9</td><td align="left" rowspan="1" colspan="1">12.6</td><td align="left" rowspan="1" colspan="1">46.9</td><td align="left" rowspan="1" colspan="1">13.8</td><td align="left" rowspan="1" colspan="1">Above RI: 100</td></tr><tr><td align="left" rowspan="1" colspan="1">Recheck</td><td align="left" rowspan="1" colspan="1">&lt;10</td><td align="left" rowspan="1" colspan="1">&lt;10</td><td align="left" rowspan="1" colspan="1">×</td><td align="left" rowspan="1" colspan="1">32.4</td><td align="left" rowspan="1" colspan="1">&lt;10</td><td align="left" rowspan="1" colspan="1">&lt;10</td><td align="left" rowspan="1" colspan="1">&lt;10</td><td align="left" rowspan="1" colspan="1">13.2</td><td align="left" rowspan="1" colspan="1">&lt;10</td><td align="left" rowspan="1" colspan="1">
+<p>Below RI: 75</p>
+<p>Above RI: 25</p>
+</td></tr><tr><td colspan="2" align="left" rowspan="1">Recheck interval (days)</td><td align="left" rowspan="1" colspan="1">1409</td><td align="left" rowspan="1" colspan="1">230</td><td align="left" rowspan="1" colspan="1">×</td><td align="left" rowspan="1" colspan="1">145</td><td align="left" rowspan="1" colspan="1">526</td><td align="left" rowspan="1" colspan="1">261</td><td align="left" rowspan="1" colspan="1">422</td><td align="left" rowspan="1" colspan="1">274</td><td align="left" rowspan="1" colspan="1">44</td><td align="left" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="vetr70622-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: The proportion of cases with TT4, TSH and TgAA levels below, within or above the respective reference interval (RI) at each time point is shown in the last column. The last row indicates the time interval (days) between HA diagnosis and the individual recheck. Dog 3 was lost to follow‐up, and no additional data were available. TT4 RI 14.2–55.5 nmol/L (IMMULITE 1000) is marked as ‘*’, and 2023 cases (IMMULITE 2000): 28.1–55.5 nmol/L are marked as ‘#’.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vetr70622-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Comparison between dogs with positive (group A) or negative (group B) thyroglobulin autoantibodies (TgAAs) concentrations regarding total thyroxine (TT4) and thyrotropin (TSH) concentrations at the time of hypoadrenocorticism (HA) diagnosis. There was no significant difference between groups A and B in TT4 (<italic toggle="yes">p</italic> = 0.256) or TSH concentrations (<italic toggle="yes">p</italic> = 0.118). <italic toggle="yes">Z</italic>‐standardisation was applied to normalise differences between TT4 reference ranges. The dotted lines represent the upper limits of the reference interval.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VETR-199--g002.webp"/></fig></sec><sec id="vetr70622-sec-0160"><title>Thyroid parameter monitoring during HA therapy in dogs initially positive for TgAA</title><p>Eight of the nine dogs underwent routine follow‐up examinations for HA and thyroid status, and the data are presented in Table <xref rid="vetr70622-tbl-0001" ref-type="table">1</xref>. At recheck, the mean prednisolone dose was 0.17 mg/kg/day (SD: ±0.06 mg/kg/day). One dog (dog 8) received only fludrocortisone (0.01 mg/kg/day), and prednisolone was omitted. Both TgAA titres and TSH concentrations decreased significantly between the initial and follow‐up examinations (<italic toggle="yes">p</italic> = 0.008 and 0.023, respectively). In contrast, TT4 values did not change significantly between the two time points (<italic toggle="yes">p</italic> = 0.373). All data on thyroid hormone changes are illustrated in Figure <xref rid="vetr70622-fig-0003" ref-type="fig">3</xref>. TgAA titres were no longer detectable in six of eight dogs (75%; 95% CI: 40%–94%), while one dog (dog 8) had TgAA binding in the questionable range. The final dog (dog 4) consistently showed a threefold increase in TgAA (Table <xref rid="vetr70622-tbl-0001" ref-type="table">1</xref>). In this dog, the TSH level was not detectable in the follow‐up examination, and the TT4 concentration increased during HA therapy but remained just below the RI. This dog also presented clinical signs consistent with hypothyroidism, leading to the initiation of levothyroxine treatment (Forthyron, Dechra Veterinary Products Deutschland; 10 µg/kg every 12 hours).</p><fig position="float" fig-type="FIGURE" id="vetr70622-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Changes in serum thyroglobulin autoantibodies (TgAAs), thyrotropin (TSH) and total thyroxine (TT4) concentrations in eight dogs with initially positive TgAA (group A) at the time of hypoadrenocorticism (HA) diagnosis and during follow‐up examinations after HA treatment. TgAA (<italic toggle="yes">p</italic> = 0.0078) and TSH (<italic toggle="yes">p</italic> = 0.0234) concentrations decreased significantly during HA therapy. TT4 concentrations did not differ significantly between time points (<italic toggle="yes">p</italic> = 0.3734). The significance levels are indicated as follows: <sup>*</sup>
+<italic toggle="yes">p</italic> &lt; 0.05; <sup>**</sup>
+<italic toggle="yes">p</italic> &lt; 0.01; <sup>***</sup>
+<italic toggle="yes">p</italic> &lt; 0.001. The dotted lines represent the upper limit of the reference interval.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VETR-199--g003.webp"/></fig></sec><sec id="vetr70622-sec-0170"><title>Thyroid parameter monitoring during HA therapy in TgAA‐negative dogs</title><p>Twenty‐two dogs from group B were regularly monitored during HA therapy. As part of the HA controls, thyroid parameters were re‐evaluated in seven dogs due to clinical suspicion of hypothyroidism. In two of seven dogs, TT4 concentrations were reduced and contemporaneously increased TSH concentrations were confirmed. One of these dogs tested negative for TgAA, while TgAA was not measured in the other dog. In the remaining 15 dogs, thyroid parameters were not assessed because their clinical condition was unremarkable and there was no evidence of hypothyroidism.</p></sec><sec id="vetr70622-sec-0180"><title>Overall prevalence of concurrent HA and hypothyroidism</title><p>At the time of HA diagnosis, two dogs from group A and one dog from group B were hypothyroid, resulting in a prevalence of concurrent HA and hypothyroidism of three of 37 (8%; 95% CI: 2%–22%). One of the TgAA‐positive dogs (dog 2) showed complete recovery from AIT, while another (dog 4) remained hypothyroid despite a decrease in TSH concentration. The dog from group B that was initially hypothyroid did not undergo follow‐up thyroid testing, but its clinical appearance was not consistent with hypothyroidism. During the course of the disease, two additional dogs from group B developed hypothyroidism. Consequently, the final overall prevalence of concurrent HA and hypothyroidism after hormone replacement therapy was three out of 30 dogs for which follow‐up data were available (10%; 95% CI: 3%–26%), including one TgAA‐positive (dog 4) and two TgAA‐negative dogs.</p></sec></sec><sec id="vetr70622-sec-0190"><title>DISCUSSION</title><p>The current study presents data on serum TgAA, TT4 and TSH concentrations in 37 dogs with HA before initiation of glucocorticoid and, in most cases, mineralocorticoid replacement therapy, as well as follow‐up data from a subset of dogs. In nearly one‐quarter of dogs with an HA diagnosis, TgAA serum levels were increased. Furthermore, TgAA and TSH serum levels normalised in most dogs following glucocorticoid therapy. Based on these results, TgAA and thyroid parameters in dogs recently diagnosed with HA should be interpreted with caution to avoid misdiagnosis of hypothyroidism.</p><p>In human medicine, patients suffering from HA have an increased risk of developing a second autoimmune disease. The most common additional disease is AIT, which occurs in approximately 50% of females and 25% of males.<xref rid="vetr70622-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Interestingly, the female predisposition could not be confirmed in our canine study population. While numerous canine case reports suggest a female predilection,<xref rid="vetr70622-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vetr70622-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vetr70622-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="vetr70622-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> a previous retrospective study also failed to establish a sex predisposition in dogs with HA and AIT.<xref rid="vetr70622-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Furthermore, our study did not identify other predictors that are purportedly more strongly associated with TgAA positivity (e.g., age, weight, hospitalisation time and electrolyte changes).</p><p>In general, it is presumed that the prevalence of multiple autoimmune diseases in veterinary medicine is underestimated.<xref rid="vetr70622-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> A study conducted in the USA regarding autoimmune diseases in Italian Greyhounds reported an overall incidence of 9%. More than half of the dogs developed more than one autoimmune disease during their lifetime, such as HA and immune‐mediated haemolytic anaemia (IMHA), thyroiditis and IMHA, or meningitis and IMHA.<xref rid="vetr70622-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> A recently published study reported a prevalence of hypothyroidism in dogs with HA of 8% (5/66 dogs). In most cases, hypothyroidism was diagnosed after the diagnosis of HA, whereas in one dog, it was diagnosed concurrently with HA. Detectable TgAA was found in only one dog in which hypothyroidism was ultimately confirmed; however, TgAA levels were not evaluated in all dogs.<xref rid="vetr70622-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+</p><p>In the present study, nine dogs tested positive for TgAA, indicating the presence of AIT at the time of HA diagnosis. Two of these dogs (dogs 2 and 4, Table <xref rid="vetr70622-tbl-0001" ref-type="table">1</xref>) exhibited markedly elevated TgAA levels, along with TT4 and TSH concentrations significantly deviating from the RI, suggesting a diagnosis of hypothyroidism. All dogs received glucocorticoid replacement therapy for the treatment of adrenal insufficiency; however, no thyroid hormone supplementation was initiated in any of them. All initially TgAA‐positive dogs, except for one, underwent thyroid hormone reassessment during follow‐up at our veterinary clinic. Six out of eight dogs tested completely negative for TgAA within a few weeks. Dog 8 had a persistently elevated TSH concentration and a borderline TgAA titre, along with a normal TT4 concentration, indicating subclinical hypothyroidism (Table <xref rid="vetr70622-tbl-0001" ref-type="table">1</xref>). In dog 4, a recheck examination was performed 145 days post‐diagnosis, showing normalisation of the TSH concentration with persistently positive TgAA and an abnormal TT4 concentration (Table <xref rid="vetr70622-tbl-0001" ref-type="table">1</xref>). This dog was receiving physiological replacement therapy with prednisolone at a dosage of 0.11 mg/kg once daily. A second thyroid assessment was performed 230 days after diagnosis (data not shown). At that time, the dog was still receiving prednisolone at the same dosage. The TSH concentration remained within the RI, while TgAA remained increased and TT4 was decreased. The dog also showed clinical signs consistent with hypothyroidism (lethargy, weight gain and dull coat). Following initiation of levothyroxine therapy, the dog showed a favourable response. As previously mentioned, dog 2 initially showed laboratory diagnostic changes consistent with TgAA‐positive hypothyroidism, but the follow‐up examination confirmed a complete recovery of all thyroid parameters (Table <xref rid="vetr70622-tbl-0001" ref-type="table">1</xref>). Interestingly, two dogs that initially tested negative for TgAA later developed hypothyroidism. This suggests that the prevalence of concurrent HA and hypothyroidism may be higher than previously described in dogs, although it remains significantly lower than what is reported in people.<xref rid="vetr70622-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> However, the small sample size due to the low prevalence of HA affects the robustness of the findings and limits the study's overall validity. Our results show that glucocorticoid replacement therapy led to remission of AIT in most cases, although it failed in some instances. Physiological and pharmacological doses of glucocorticoids exert a negative feedback mechanism on TSH levels by acting on the pituitary gland, but they do not directly affect TT4.<xref rid="vetr70622-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> This effect is absent in adrenal insufficiency and, consequently, the TSH concentration may be elevated at the time of HA diagnosis.<xref rid="vetr70622-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="vetr70622-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> This phenomenon would explain the significant steroid‐responsive reduction in TSH levels in our study population, but an impact on autoimmunity by cortisol replacement therapy seems doubtful. Reusch et al. reported that 11 out of 30 dogs with HA exhibited elevated TSH concentrations at the time of diagnosis, which normalised quickly after the start of HA therapy.<xref rid="vetr70622-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> However, none of the dogs with TSH elevation showed a concomitant decrease in TT4 concentrations. This contrasts with our data, where two TgAA‐positive dogs showed both a decrease in TT4 level and an increase in TSH level, and one dog with TgAA‐negative hypothyroidism was also observed. In human medicine, only a few reports exist regarding normalisation of thyroid function under cortisol therapy in patients with HA.<xref rid="vetr70622-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="vetr70622-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="vetr70622-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+</p><p>There are two possible explanations for the regression of the thyroid function during glucocorticoid replacement therapy. The first hypothesis is that prednisolone therapy in this specific formulation, despite the low dose, exerted an immunomodulatory effect in the cohort, resulting in resolution of autoimmunity in most animals. Recent studies report cytokine shifting from a pro‐inflammatory to an anti‐inflammatory state due to physiological steroid levels, highlighting an immunomodulatory effect.<xref rid="vetr70622-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> In our study cohort, the mean prednisolone dose in dogs initially positive for TgAA was 0.17 mg/kg/day, which corresponds to a physiological cortisol replacement dose and is consistent with this hypothesis.</p><p>The second possible explanation could be spontaneous remission of the thyroiditis and normalisation of TgAA, which has been reported in dogs without HA. A recent study by Egbert et al. assessed thyroid parameters in dogs with subclinical thyroiditis and found that 14% of initially TgAA‐positive dogs became TgAA‐negative without any treatment, and they remained euthyroid.<xref rid="vetr70622-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Additionally, another study examined the presence of TgAA in hypothyroid dogs (<italic toggle="yes">n</italic> = 118) and in euthyroid dogs with non‐thyroidal diseases (<italic toggle="yes">n</italic> = 2496). In the latter group, TgAA was present in 6.3% of the cases (<italic toggle="yes">n</italic> = 156). In 14.1% of the cases, TgAA binding decreased, while 22.5% of the dogs eventually developed overt hypothyroidism.<xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr70622-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p><p>A study by Boag et al. tested different antibodies in dogs with HA, and antibodies to the cytochrome P450 side‐chain cleavage enzyme (P450scc) appeared promising, as 51 out of 213 (24%) dogs with HA tested positive for P450scc antibodies.<xref rid="vetr70622-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> A follow‐up study analysed the presence of P450scc antibodies in 32 dogs over the long term, using repeat blood samples to observe the dynamics of the autoimmune response. Interestingly, five dogs remained antibody positive, in three dogs the antibody status became negative, one dog was initially negative and tested positive after 18 months, and 23 dogs remained negative.<xref rid="vetr70622-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> This indicates that autoantibodies can persist, disappear or develop newly over the course of the disease. The persistence of autoantibodies may reflect ongoing antigen stimulation and inflammation; therefore, retesting for autoantibodies in dogs with endocrine diseases of autoimmune aetiology is recommended.</p><p>Diagnosing hypothyroidism in dogs is generally challenging, as both individual thyroid parameters and the combination of laboratory results can lead to misdiagnosis. As mentioned earlier, TSH concentration can be temporarily elevated in untreated dogs with HA.<xref rid="vetr70622-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> Additionally, acute illness can affect thyroid hormone levels, sometimes resulting in an elevated TSH concentration during the recovery period; however, a recent study did not find concurrent low TT4 and elevated TSH concentrations.<xref rid="vetr70622-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>TgAA measurement is a well‐established marker of AIT, and a positive TgAA result supports the diagnosis of hypothyroidism when abnormal TT4 and TSH values are present.<xref rid="vetr70622-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vetr70622-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr70622-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Additionally, detectable TgAA can also predict the potential development of hypothyroidism.<xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> For this reason, TgAA titres are frequently used to guide breeding decisions.<xref rid="vetr70622-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> The prevalence of autoantibodies against TT4 and T3 is typically lower compared to TgAA, and they are usually detected alongside positive TgAA results.<xref rid="vetr70622-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vetr70622-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr70622-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> Thus, these autoantibodies are measured less frequently in veterinary medicine. Nevertheless, circulating autoantibodies against TT4 can cross‐react with the TT4 assay, causing falsely elevated TT4 results. As such, the detection of TT4 autoantibodies can still be a useful diagnostic tool.<xref rid="vetr70622-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>This study highlights that TgAA can be detected in a notable proportion of dogs with HA. Despite several similarities to the study by Sieber‐Ruckstuhl et al., our findings contrast with their data.<xref rid="vetr70622-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> In both studies, the same assay (ELISA; Oxford Laboratories) was used for TgAA measurement. However, in the present study, analyses were performed in‐house, whereas in the study by Sieber‐Ruckstuhl et al. measurements were conducted at Michigan State University.<xref rid="vetr70622-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Although the number of dogs at the time of HA diagnosis was similar in both studies, the descriptive statistics reported by Sieber‐Ruckstuhl et al. were based on all dogs included over the entire disease course (<italic toggle="yes">n</italic> = 66).<xref rid="vetr70622-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> When comparing their full cohort with our study population, age and median bodyweight appeared broadly comparable. Their study included 62% female dogs, whereas 46% of the dogs in our cohort were female. Both studies comprised a wide range of purebred and mixed‐breed dogs, with overlap in several breeds (e.g., Jack Russell Terrier, Labrador Retriever, Poodle and Labradoodle). In contrast to the findings of Sieber‐Ruckstuhl et al.,<xref rid="vetr70622-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> in which only one dog developed increased TgAA concentrations and hypothyroidism during the course of HA, we identified increased TgAA concentrations in nine dogs.</p><p>Possible explanations for these differing results include preanalytical or analytical factors, differences in laboratory settings, and potentially unrecognised environmental or clinical influences. Furthermore, both studies included relatively small numbers of patients, and additional research is needed to confirm these findings. It would also be of interest to investigate results from other countries, particularly those geographically more distant from Europe.</p><p>Overall, the clinical utility of measuring TgAA in dogs with newly diagnosed HA appears to be limited. We recommend using TgAA as an additional parameter alongside other thyroid hormone levels, clinical presentation and further diagnostic tests. Our data further demonstrate that complete resolution of AIT, including TgAA‐positive hypothyroidism, seems possible.</p><p>The major limitation of this study is the small sample size, which is due to the rarity of the disease. The comparison of thyroid parameters between groups A and B did not reveal significant differences; however, the limited sample size and statistical power may have resulted in a type II error, potentially masking true differences between the groups. Future studies with a larger case number, using a multicentre setting, are needed to confirm or refute these observations. Additionally, fine‐needle aspirates or biopsies were not obtained from the adrenal or thyroid glands of the dogs to detect lymphocytic inflammation, which could have confirmed an autoimmune reaction. These invasive procedures were avoided as the associated risks were considered to outweigh the potential benefits. Despite the absence of cytological or histopathological results, we presumed a diagnosis of AIT in cases where a positive TgAA titre was detected, and autoimmune HA based on the diagnostic tests performed and the exclusion of other potential causes (e.g., neoplasia and drug‐induced aetiologies). Additionally, not all dogs underwent follow‐up assessments for thyroid hormones and TgAA titres. There was variability in the duration of available rechecks for initially TgAA‐positive dogs, ranging up to a maximum of 1409 days. Furthermore, endogenous ACTH, fT4 concentrations and autoantibodies targeting TT4, T3 and TPO were not measured in any patient. The thyroid status of the included dogs was not confirmed via TSH stimulation test or scintigraphy due to the retrospective nature of the study and the limited availability of these diagnostic methods at our institution.</p></sec><sec id="vetr70622-sec-0200"><title>CONCLUSION</title><p>In conclusion, the overall incidence of concurrent HA and hypothyroidism seems generally underestimated. Additional thyroid disease should be considered in dogs with HA exhibiting suitable clinical signs, and appropriate testing should be initiated. However, it is important to acknowledge the normalisation of AIT with cortisol replacement therapy in several patients diagnosed with HA. Delaying the initiation of thyroid hormone substitution and conducting regular follow‐up examinations are recommended to prevent the erroneous diagnosis of concurrent hypothyroidism. This approach will help avoid unnecessary lifelong thyroxine supplementation.</p></sec><sec id="vetr70622-sec-0210"><title>AUTHOR CONTRIBUTIONS</title><p>
+<italic toggle="yes">Conceptualisation, data curation, investigation, methodology, project administration, software, formal analysis, writing—original draft preparation (lead) and writing—reviewing and editing</italic>: Christin Emming. <italic toggle="yes">Data curation, investigation, methodology, project administration and software</italic>: Sina Strey and Ina Leiter. <italic toggle="yes">Conceptualisation, resources, project administration, writing—review and editing, and validation</italic>: Reinhard Mischke and Holger Volk. <italic toggle="yes">Conceptualisation, resources, project administration, writing—review and editing, and supervision</italic>: Marion Schmicke and Johanna Rieder.</p></sec><sec sec-type="COI-statement" id="vetr70622-sec-0230"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare they have no conflicts of interest.</p></sec><sec id="vetr70622-sec-0240"><title>FUNDING INFORMATION</title><p>The authors received no specific funding for the conduct or implementation of this study.</p></sec><sec id="vetr70622-sec-0270"><title>ETHICS STATEMENT</title><p>This study was exempt from ethics committee approval as it involved a retrospective analysis of electronic data collected during clinician‐driven care provided to patients at the institution's hospital. No identifying information about clients or patients is included.</p></sec></body><back><ack id="vetr70622-sec-0220"><title>ACKNOWLEDGEMENTS</title><p>We acknowledge that parts of the dataset originated from a pilot study conducted previously by a subset of the authors.<xref rid="vetr70622-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> A part of the data was presented at the 33rd European College of Veterinary Internal Medicine‐Companion Animals (ECVIM‐CA) Annual Congress in Barcelona, Spain (21–23 September 2023) as part of a poster presentation. For translation assistance, we used DeepL Write (alpha version) by DeepL SE (2023, Colon, Germany; retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.deepl.com/write/" ext-link-type="uri">https://www.deepl.com/write/</ext-link>) and for paraphrasing and language editing, we acknowledge the use of the artificial intelligence tool: ChatGPT‐4 (OpenAI, San Francisco, CA, USA; retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://chat.openai.com/" ext-link-type="uri">https://chat.openai.com/</ext-link>). We acknowledge financial support from the Open Access Publication Fund of the University of Veterinary Medicine Hannover Foundation.</p><p>Open access funding enabled and organized by Projekt DEAL.</p></ack><sec sec-type="data-availability" id="vetr70622-sec-0260"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vetr70622-bibl-0001"><title>REFERENCES</title><ref id="vetr70622-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vetr70622-cite-0002">
+<string-name name-style="western">
+<surname>Boag</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christie</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McLaughlin</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Syme</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graham</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Catchpole</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Autoantibodies against cytochrome P450 side‐chain cleavage enzyme in dogs (<italic toggle="yes">Canis lupus familiaris</italic>) affected with hypoadrenocorticism (Addison's disease)</article-title>. <source>PLoS One</source>. <year>2015</year>;<volume>10</volume>(<issue>11</issue>):<elocation-id>e0143458</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0143458</pub-id><pub-id pub-id-type="pmcid">PMC4664467</pub-id><pub-id pub-id-type="pmid">26618927</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vetr70622-cite-0003">
+<string-name name-style="western">
+<surname>Boag</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Catchpole</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>A review of the genetics of hypoadrenocorticism</article-title>. <source>Top Companion Anim Med</source>. <year>2014</year>;<volume>29</volume>(<issue>4</issue>):<fpage>96</fpage>–<lpage>101</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.tcam.2015.01.001</pub-id><pub-id pub-id-type="pmid">25813849</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vetr70622-cite-0004">
+<string-name name-style="western">
+<surname>Guzman Ramos</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bennaim</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shiel</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mooney</surname>
+<given-names>CT</given-names>
+</string-name>. <article-title>Diagnosis of canine spontaneous hypoadrenocorticism</article-title>. <source>Canine Med Genet</source>. <year>2022</year>;<volume>9</volume>(<issue>1</issue>):<fpage>6</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40575-022-00119-4</pub-id><pub-id pub-id-type="pmcid">PMC9066729</pub-id><pub-id pub-id-type="pmid">35505424</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vetr70622-cite-0005">
+<string-name name-style="western">
+<surname>Friedenberg</surname>
+<given-names>SG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>DL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meurs</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Law</surname>
+<given-names>JM</given-names>
+</string-name>. <article-title>Lymphocyte subsets in the adrenal glands of dogs with primary hypoadrenocorticism</article-title>. <source>Vet Pathol</source>. <year>2018</year>;<volume>55</volume>(<issue>1</issue>):<fpage>177</fpage>–<lpage>181</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985816684914</pub-id><pub-id pub-id-type="pmcid">PMC5501750</pub-id><pub-id pub-id-type="pmid">28005496</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vetr70622-cite-0006">
+<string-name name-style="western">
+<surname>Skopek</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patzl</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nachreiner</surname>
+<given-names>RF</given-names>
+</string-name>. <article-title>Detection of autoantibodies against thyroid peroxidase in serum samples of hypothyroid dogs</article-title>. <source>Am J Vet Res</source>. <year>2006</year>;<volume>67</volume>(<issue>5</issue>):<fpage>809</fpage>–<lpage>814</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.67.5.809</pub-id><pub-id pub-id-type="pmid">16649914</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vetr70622-cite-0007">
+<string-name name-style="western">
+<surname>Graham</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Refsal</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nachreiner</surname>
+<given-names>RF</given-names>
+</string-name>. <article-title>Etiopathologic findings of canine hypothyroidism</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2007</year>;<volume>37</volume>(<issue>4</issue>):<fpage>617</fpage>–<lpage>631</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2007.05.002</pub-id><pub-id pub-id-type="pmid">17619002</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vetr70622-cite-0008">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Popiel</surname>
+<given-names>J</given-names>
+</string-name>, <article-title>Chelmonska‐Soyta A. Humoral and cellular immune response in canine hypothyroidism</article-title>. <source>J Comp Pathol</source>. <year>2015</year>;<volume>153</volume>(<issue>1</issue>):<fpage>28</fpage>–<lpage>37</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2015.03.003</pub-id><pub-id pub-id-type="pmid">25958183</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vetr70622-cite-0009">
+<string-name name-style="western">
+<surname>Dixon</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mooney</surname>
+<given-names>CT</given-names>
+</string-name>. <article-title>Canine serum thyroglobulin autoantibodies in health, hypothyroidism and non‐thyroidal illness</article-title>. <source>Res Vet Sci</source>. <year>1999</year>;<volume>66</volume>(<issue>3</issue>):<fpage>243</fpage>–<lpage>246</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/rvsc.1998.0268</pub-id><pub-id pub-id-type="pmid">10333466</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vetr70622-cite-0010">
+<string-name name-style="western">
+<surname>Graham</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nachreiner</surname>
+<given-names>RF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Refsal</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Provencher‐Bolliger</surname>
+<given-names>AL</given-names>
+</string-name>. <article-title>Lymphocytic thyroiditis</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2001</year>;<volume>31</volume>(<issue>5</issue>):<fpage>915</fpage>–<lpage>933</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(01)50005-4</pub-id><pub-id pub-id-type="pmid">11570132</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vetr70622-cite-0011">
+<string-name name-style="western">
+<surname>Egbert</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Basu</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Refsal</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petroff</surname>
+<given-names>MG</given-names>
+</string-name>, <article-title>Petroff BK. Changes in thyroid hormone concentrations over time in dogs with autoimmune thyroiditis</article-title>. <source>Am J Vet Res</source>. <year>2024</year>;<volume>85</volume>: <fpage>1</fpage>–<lpage>6</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.23.08.0190</pub-id><pub-id pub-id-type="pmid">38697191</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vetr70622-cite-0012">
+<string-name name-style="western">
+<surname>Fichna</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fichna</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gryczynska</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walkowiak</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zurawek</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sowinski</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Screening for associated autoimmune disorders in Polish patients with Addison's disease</article-title>. <source>Endocrine</source>. <year>2010</year>;<volume>37</volume>(<issue>2</issue>):<fpage>349</fpage>–<lpage>360</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12020-010-9312-x</pub-id><pub-id pub-id-type="pmid">20960274</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vetr70622-cite-0013">
+<string-name name-style="western">
+<surname>Caturegli</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Remigis</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rose</surname>
+<given-names>NR</given-names>
+</string-name>. <article-title>Hashimoto thyroiditis: clinical and diagnostic criteria</article-title>. <source>Autoimmun Rev</source>. <year>2014</year>;<volume>13</volume>(<issue>4–5</issue>):<fpage>391</fpage>–<lpage>397</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.autrev.2014.01.007</pub-id><pub-id pub-id-type="pmid">24434360</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vetr70622-cite-0014">
+<string-name name-style="western">
+<surname>Schlipf</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patzl</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pankraz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dick</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Laboratory indicators of hypothyroidism and TgAA‐positivity in the Eurasian dog breed</article-title>. <source>PLoS One</source>. <year>2023</year>;<volume>18</volume>(<issue>1</issue>):<elocation-id>e0280906</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0280906</pub-id><pub-id pub-id-type="pmcid">PMC9873187</pub-id><pub-id pub-id-type="pmid">36693083</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vetr70622-cite-0015">
+<string-name name-style="western">
+<surname>Mooney</surname>
+<given-names>CT</given-names>
+</string-name>. <article-title>Canine hypothyroidism: a review of aetiology and diagnosis</article-title>. <source>N Z Vet J</source>. <year>2011</year>;<volume>59</volume>(<issue>3</issue>):<fpage>105</fpage>–<lpage>114</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/00480169.2011.563729</pub-id><pub-id pub-id-type="pmid">21541883</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vetr70622-cite-0016">
+<string-name name-style="western">
+<surname>Strey</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mischke</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rieder</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Hypothyroidism in dogs: an overview</article-title>. <source>Tierarztl Prax Ausg K Kleintiere Heimtiere</source>. <year>2021</year>;<volume>49</volume>(<issue>3</issue>):<fpage>195</fpage>–<lpage>205</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/a-1367-3387</pub-id><pub-id pub-id-type="pmid">34157761</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vetr70622-cite-0017">
+<string-name name-style="western">
+<surname>Ferguson</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Testing for hypothyroidism in dogs</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2007</year>;<volume>37</volume>(<issue>4</issue>):<fpage>647</fpage>–<lpage>669</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2007.05.015</pub-id><pub-id pub-id-type="pmid">17619004</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vetr70622-cite-0018">
+<string-name name-style="western">
+<surname>Bugbee</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rucinsky</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cazabon</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kvitko‐White</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lathan</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nichelason</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>2023 AAHA selected endocrinopathies of dogs and cats guidelines</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>2023</year>;<volume>59</volume>(<issue>3</issue>):<fpage>113</fpage>–<lpage>135</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/JAAHA-MS-7368</pub-id><pub-id pub-id-type="pmid">37167252</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vetr70622-cite-0019">
+<string-name name-style="western">
+<surname>Corsini</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Baldo</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lunetta</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ribichini</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giunti</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fidanzio</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Total thyroxine, triiodothyronine, and thyrotropin concentrations during acute nonthyroidal illness and recovery in dogs</article-title>. <source>J Vet Intern Med</source>. <year>2024</year>;<volume>38</volume>(<issue>3</issue>):<fpage>1345</fpage>–<lpage>1352</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.17059</pub-id><pub-id pub-id-type="pmcid">PMC11099717</pub-id><pub-id pub-id-type="pmid">38654457</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vetr70622-cite-0020">
+<string-name name-style="western">
+<surname>Pijnacker</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kooistra</surname>
+<given-names>HS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vermeulen</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Vinne</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prins</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galac</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Use of basal and TRH‐stimulated plasma growth hormone concentrations to differentiate between primary hypothyroidism and nonthyroidal illness in dogs</article-title>. <source>J Vet Intern Med</source>. <year>2018</year>;<volume>32</volume>(<issue>4</issue>):<fpage>1319</fpage>–<lpage>1324</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15139</pub-id><pub-id pub-id-type="pmcid">PMC6060312</pub-id><pub-id pub-id-type="pmid">29736988</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vetr70622-cite-0021">
+<string-name name-style="western">
+<surname>Treeful</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coffey</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Friedenberg</surname>
+<given-names>SG</given-names>
+</string-name>. <article-title>A scoping review of autoantibodies as biomarkers for canine autoimmune disease</article-title>. <source>J Vet Intern Med</source>. <year>2022</year>;<volume>36</volume>(<issue>2</issue>):<fpage>363</fpage>–<lpage>378</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16392</pub-id><pub-id pub-id-type="pmcid">PMC8965235</pub-id><pub-id pub-id-type="pmid">35192227</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vetr70622-cite-0022">
+<string-name name-style="western">
+<surname>Cartwright</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stone</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rick</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunning</surname>
+<given-names>MD</given-names>
+</string-name>. <article-title>Polyglandular endocrinopathy type II (Schmidt's syndrome) in a Dobermann pinscher</article-title>. <source>J Small Anim Pract</source>. <year>2016</year>;<volume>57</volume>(<issue>9</issue>):<fpage>491</fpage>–<lpage>494</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.12535</pub-id><pub-id pub-id-type="pmid">27487017</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vetr70622-cite-0023">
+<string-name name-style="western">
+<surname>Blois</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dickie</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kruth</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allen</surname>
+<given-names>DG</given-names>
+</string-name>. <article-title>Multiple endocrine diseases in dogs: 35 cases (1996–2009)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2011</year>;<volume>238</volume>(<issue>12</issue>):<fpage>1616</fpage>–<lpage>1621</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.238.12.1616</pub-id><pub-id pub-id-type="pmid">21671817</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vetr70622-cite-0024">
+<string-name name-style="western">
+<surname>Husebye</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allolio</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arlt</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Badenhoop</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bensing</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Betterle</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Consensus statement on the diagnosis, treatment and follow‐up of patients with primary adrenal insufficiency</article-title>. <source>J Intern Med</source>. <year>2014</year>;<volume>275</volume>(<issue>2</issue>):<fpage>104</fpage>–<lpage>115</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/joim.12162</pub-id><pub-id pub-id-type="pmid">24330030</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vetr70622-cite-0025">
+<string-name name-style="western">
+<surname>Erichsen</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lovas</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skinningsrud</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolff</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Undlien</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Svartberg</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Clinical, immunological, and genetic features of autoimmune primary adrenal insufficiency: observations from a Norwegian registry</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2009</year>;<volume>94</volume>(<issue>12</issue>):<fpage>4882</fpage>–<lpage>4890</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2009-1368</pub-id><pub-id pub-id-type="pmid">19858318</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vetr70622-cite-0026">
+<string-name name-style="western">
+<surname>Bornstein</surname>
+<given-names>SR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allolio</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arlt</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barthel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Don‐Wauchope</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hammer</surname>
+<given-names>GD</given-names>
+</string-name>, et al. <article-title>Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2016</year>;<volume>101</volume>(<issue>2</issue>):<fpage>364</fpage>–<lpage>389</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2015-1710</pub-id><pub-id pub-id-type="pmcid">PMC4880116</pub-id><pub-id pub-id-type="pmid">26760044</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vetr70622-cite-0027">
+<string-name name-style="western">
+<surname>Adissu</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamel‐Jolette</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foster</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>Lymphocytic adenohypophysitis and adrenalitis in a dog with adrenal and thyroid atrophy</article-title>. <source>Vet Pathol</source>. <year>2010</year>;<volume>47</volume>(<issue>6</issue>):<fpage>1082</fpage>–<lpage>1085</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985810382520</pub-id><pub-id pub-id-type="pmid">20807820</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vetr70622-cite-0028">
+<string-name name-style="western">
+<surname>Hwang</surname>
+<given-names>SY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>An</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kyu Chae</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>KB</given-names>
+</string-name>, et al. <article-title>Autoimmune polyendocrine syndrome with hypoadrenocorticism and diabetes mellitus in a dog: a rare case</article-title>. <source>Vet Med Sci</source>. <year>2021</year>;<volume>7</volume>(<issue>6</issue>):<fpage>2120</fpage>–<lpage>2123</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vms3.625</pub-id><pub-id pub-id-type="pmcid">PMC8604114</pub-id><pub-id pub-id-type="pmid">34480407</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vetr70622-cite-0029">
+<string-name name-style="western">
+<surname>Peterson</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kintzer</surname>
+<given-names>PP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kass</surname>
+<given-names>PH</given-names>
+</string-name>. <article-title>Pretreatment clinical and laboratory findings in dogs with hypoadrenocorticism: 225 cases (1979–1993)</article-title>. <source>J Am Vet Med Assoc</source>. <year>1996</year>;<volume>208</volume>(<issue>1</issue>):<fpage>85</fpage>–<lpage>91</lpage>.<pub-id pub-id-type="pmid">8682712</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vetr70622-cite-0030">
+<string-name name-style="western">
+<surname>Strey</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mischke</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rieder</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Polyendocrine syndromes in dogs</article-title>. <source>Tierarztl Prax Ausg K Kleintiere Heimtiere</source>. <year>2023</year>;<volume>51</volume>(<issue>5</issue>):<fpage>313</fpage>–<lpage>325</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/a-2183-0654</pub-id><pub-id pub-id-type="pmid">37956663</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vetr70622-cite-0031">
+<string-name name-style="western">
+<surname>Sieber‐Ruckstuhl</surname>
+<given-names>NS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riond</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fracassi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuemmerle‐Fraune</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meunier</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofmann‐Lehmann</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Longitudinal assessment of thyroid function in dogs with hypoadrenocorticism: clinical outcomes and prevalence of autoantibodies</article-title>. <source>J Vet Intern Med</source>. <year>2025</year>;<volume>39</volume>(<issue>1</issue>):<elocation-id>e17232</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.17232</pub-id><pub-id pub-id-type="pmcid">PMC11627518</pub-id><pub-id pub-id-type="pmid">39531378</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vetr70622-cite-0032">
+<string-name name-style="western">
+<surname>Strey</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leiter</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mischke</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmicke</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rieder</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Evaluation of endogenous aldosterone concentrations and thyroid parameters in dogs with hypoadrenocorticism—a pilot study</article-title>. <source>Tierarztl Prax Ausg K Kleintiere Heimtiere</source>. <year>2025</year>;<volume>53</volume>(<issue>4</issue>):<fpage>202</fpage>–<lpage>208</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/a-2620-8062</pub-id><pub-id pub-id-type="pmid">40897179</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vetr70622-cite-0033">
+<string-name name-style="western">
+<surname>Kooistra</surname>
+<given-names>HS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rijnberk</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van den Ingh</surname>
+<given-names>TS</given-names>
+</string-name>. <article-title>Polyglandular deficiency syndrome in a boxer dog: thyroid hormone and glucocorticoid deficiency</article-title>. <source>Vet Q</source>. <year>1995</year>;<volume>17</volume>(<issue>2</issue>):<fpage>59</fpage>–<lpage>63</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/01652176.1995.9694533</pub-id><pub-id pub-id-type="pmid">7571281</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vetr70622-cite-0034">
+<string-name name-style="western">
+<surname>Paik</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kang</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>MP</given-names>
+</string-name>. <article-title>Cardiogenic pulmonary edema in a dog following initiation of therapy for concurrent hypoadrenocorticism and hypothyroidism</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>2016</year>;<volume>52</volume>(<issue>6</issue>):<fpage>378</fpage>–<lpage>384</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/JAAHA-MS-6225</pub-id><pub-id pub-id-type="pmid">27685367</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vetr70622-cite-0035">
+<string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>NC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greenfield</surname>
+<given-names>DL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Echols</surname>
+<given-names>LG</given-names>
+</string-name>. <article-title>Multiple autoimmune diseases syndrome in Italian Greyhounds: preliminary studies of genome‐wide diversity and possible associations within the dog leukocyte antigen (DLA) complex</article-title>. <source>Vet Immunol Immunopathol</source>. <year>2012</year>;<volume>145</volume>(<issue>1–2</issue>):<fpage>264</fpage>–<lpage>276</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetimm.2011.11.015</pub-id><pub-id pub-id-type="pmid">22178273</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vetr70622-cite-0036">
+<string-name name-style="western">
+<surname>Candrina</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giustina</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Addison's disease and corticosteroid‐reversible hypothyroidism</article-title>. <source>J Endocrinol Invest</source>. <year>1987</year>;<volume>10</volume>(<issue>5</issue>):<fpage>523</fpage>–<lpage>526</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF03348185</pub-id><pub-id pub-id-type="pmid">3429791</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vetr70622-cite-0037">
+<string-name name-style="western">
+<surname>Bolton</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panciera</surname>
+<given-names>DL</given-names>
+</string-name>. <article-title>Influence of medications on thyroid function in dogs: an update</article-title>. <source>J Vet Intern Med</source>. <year>2023</year>;<volume>37</volume>(<issue>5</issue>):<fpage>1626</fpage>–<lpage>1640</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16823</pub-id><pub-id pub-id-type="pmcid">PMC10473007</pub-id><pub-id pub-id-type="pmid">37498128</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vetr70622-cite-0038">
+<string-name name-style="western">
+<surname>Hangaard</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grodum</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koldkjaer</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hagen</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Pulsatile thyrotropin secretion in patients with Addison's disease during variable glucocorticoid therapy</article-title>. <source>J Clin Endocrinol Metab</source>. <year>1996</year>;<volume>81</volume>(<issue>7</issue>):<fpage>2502</fpage>–<lpage>2507</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jcem.81.7.8675567</pub-id><pub-id pub-id-type="pmid">8675567</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vetr70622-cite-0039">
+<string-name name-style="western">
+<surname>Reusch</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fracassi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sieber‐Ruckstuhl</surname>
+<given-names>NS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burkhardt</surname>
+<given-names>WA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofer‐Inteeworn</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuppisser</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Altered serum thyrotropin concentrations in dogs with primary hypoadrenocorticism before and during treatment</article-title>. <source>J Vet Intern Med</source>. <year>2017</year>;<volume>31</volume>(<issue>6</issue>):<fpage>1643</fpage>–<lpage>1648</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.14840</pub-id><pub-id pub-id-type="pmcid">PMC5697207</pub-id><pub-id pub-id-type="pmid">29024024</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vetr70622-cite-0040">
+<string-name name-style="western">
+<surname>Burrows</surname>
+<given-names>AW</given-names>
+</string-name>. <article-title>Reversible hypothyroidism after steroid replacement for Addison's disease</article-title>. <source>Postgrad Med J</source>. <year>1981</year>;<volume>57</volume>(<issue>668</issue>):<fpage>368</fpage>–<lpage>370</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/pgmj.57.668.368</pub-id><pub-id pub-id-type="pmcid">PMC2424895</pub-id><pub-id pub-id-type="pmid">7301682</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vetr70622-cite-0041">
+<string-name name-style="western">
+<surname>Sahoo</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Selviambigapathy</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kamalanathan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagarajan</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vivekanandan</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Effect of steroid replacement on thyroid function and thyroid autoimmunity in Addison's disease with primary hypothyroidism</article-title>. <source>Indian J Endocrinol Metab</source>. <year>2016</year>;<volume>20</volume>(<issue>2</issue>):<fpage>162</fpage>–<lpage>166</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/2230-8210.176356</pub-id><pub-id pub-id-type="pmcid">PMC4792014</pub-id><pub-id pub-id-type="pmid">27042409</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vetr70622-cite-0042">
+<string-name name-style="western">
+<surname>Sternberg</surname>
+<given-names>EM</given-names>
+</string-name>. <article-title>Neuroendocrine regulation of autoimmune/inflammatory disease</article-title>. <source>J Endocrinol</source>. <year>2001</year>;<volume>169</volume>(<issue>3</issue>):<fpage>429</fpage>–<lpage>435</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1677/joe.0.1690429</pub-id><pub-id pub-id-type="pmid">11375112</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vetr70622-cite-0043">
+<string-name name-style="western">
+<surname>Breyer</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reese</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deeg</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaspers</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kraft</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Diagnostic and predictive value of autoantibodies to thyroglobulin (TgAA) in dogs</article-title>. <source>Tierarztl Prax Ausg K Kleintiere Heimtiere.</source>
+<year>2004</year>;<volume>32</volume>:<fpage>207</fpage>–<lpage>213</lpage>
+</mixed-citation></ref><ref id="vetr70622-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vetr70622-cite-0044">
+<string-name name-style="western">
+<surname>Boag</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christie</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McLaughlin</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Syme</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graham</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Catchpole</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>A longitudinal study of autoantibodies against cytochrome P450 side‐chain cleavage enzyme in dogs (<italic toggle="yes">Canis lupus familiaris</italic>) affected with hypoadrenocorticism (Addison's disease)</article-title>. <source>Vet Immunol Immunopathol</source>. <year>2018</year>;<volume>202</volume>:<fpage>41</fpage>–<lpage>45</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetimm.2018.05.013</pub-id><pub-id pub-id-type="pmid">30078597</pub-id></mixed-citation></ref><ref id="vetr70622-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vetr70622-cite-0045">
+<string-name name-style="western">
+<surname>Patzl</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mostl</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Determination of autoantibodies to thyroglobulin, thyroxine and triiodothyronine in canine serum</article-title>. <source>J Vet Med A Physiol Pathol Clin Med</source>. <year>2003</year>;<volume>50</volume>(<issue>2</issue>):<fpage>72</fpage>–<lpage>78</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1439-0442.2003.00491.x</pub-id><pub-id pub-id-type="pmid">12667197</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

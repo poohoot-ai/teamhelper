@@ -1,0 +1,493 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="tbed9995679" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Transbound Emerg Dis</journal-id><journal-id journal-id-type="iso-abbrev">Transbound Emerg Dis</journal-id><journal-id journal-id-type="pmc-domain-id">4732</journal-id><journal-id journal-id-type="pmc-domain">tbed</journal-id><journal-id journal-id-type="nlm-id">101319538</journal-id><journal-id journal-id-type="publisher-id">TBED</journal-id><journal-title-group><journal-title>Transboundary and Emerging Diseases</journal-title></journal-title-group><issn pub-type="ppub">1865-1674</issn><issn pub-type="epub">1865-1682</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12701322</article-id><article-id pub-id-type="pmcid-ver">PMC12701322.1</article-id><article-id pub-id-type="pmcaid">12701322</article-id><article-id pub-id-type="pmcaiid">12701322</article-id><article-id pub-id-type="pmid">41395238</article-id><article-id pub-id-type="doi">10.1155/tbed/9995679</article-id><article-id pub-id-type="publisher-id">TBED9995679</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Emerging Trichomonad Infections in Companion Animals: Rapid Visual Detection of <italic toggle="yes">Pentatrichomonas hominis</italic> and <italic toggle="yes">Tritrichomonas foetus</italic> Using an RPA‐CRISPR/Cas12a Assay</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Zou</surname><given-names initials="Y">Yang</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Yao</surname><given-names initials="ZW">Zhi-Wen</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Xiao</surname><given-names initials="T">Tao</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Ma</surname><given-names initials="YR">Ying-Rui</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>He</surname><given-names initials="J">Jun</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="LM">Liu-Min</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Chen</surname><given-names initials="XQ">Xiao-Qing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5181-3728</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>chenxiaoqing2013jl@163.com</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0008" contrib-type="editor"><name name-style="western"><surname>Chen</surname><given-names initials="N">Nanhua</given-names></name><address><email>hnchen@yzu.edu.cn</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>College of Animal Science and Technology</institution>, <institution>Jiangxi Agricultural University</institution>, <city>Nanchang</city>, <postal-code>330045</postal-code>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://jxau.edu.cn" ext-link-type="uri">jxau.edu.cn</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">State Key Laboratory of Veterinary Etiological Biology</named-content>, <named-content content-type="organisation-division">Key Laboratory of Veterinary Parasitology of Gansu Province</named-content>, <institution>Lanzhou Veterinary Research Institute</institution>, <institution>Chinese Academy of Agricultural Sciences</institution>, <city>Lanzhou</city>, <postal-code>730046</postal-code>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://caas.cn" ext-link-type="uri">caas.cn</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>National Key Laboratory for Swine Genetic Improvement and Production Technology</institution>, <institution>Ministry of Science and Technology of China</institution>, <institution>Jiangxi Agricultural University</institution>, <city>Nanchang</city>, <country>China</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://jxau.edu.cn" ext-link-type="uri">jxau.edu.cn</ext-link>
+</aff><pub-date pub-type="epub"><day>12</day><month>12</month><year>2025</year></pub-date><pub-date pub-type="collection"><year>2025</year></pub-date><volume>2025</volume><issue-id pub-id-type="pmc-issue-id">487092</issue-id><elocation-id>9995679</elocation-id><history><date date-type="rev-recd"><day>29</day><month>10</month><year>2025</year></date><date date-type="received"><day>25</day><month>8</month><year>2025</year></date><date date-type="accepted"><day>13</day><month>11</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>12</day><month>12</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>14</day><month>12</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-18 06:21:11.590"><day>18</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2025 Yang Zou et al. Transboundary and Emerging Diseases published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2025</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link>, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TBED-2025-9995679.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TBED-2025-9995679.pdf"/><abstract><p>
+<italic toggle="yes">Pentatrichomonas hominis (P. hominis)</italic> and <italic toggle="yes">Tritrichomonas foetus (T. foetus)</italic> are prevalent intestinal protozoa. <italic toggle="yes">P. hominis</italic> is associated with chronic diarrhea in humans and animals, whereas <italic toggle="yes">T. foetus</italic> causes gastrointestinal disease in companion animals and reproductive‐tract infection in cattle. Rapid and accurate identification of these infections at the point‐of‐care (POC) is crucial for the diagnosis and effective management of zoonotic diseases. In this study, we developed two novel recombinase polymerase amplification (RPA) assays coupled with CRISPR/Cas12a detection. The dual‐species assay, using a lateral‐flow format, targeted species‐specific regions of the 18S rRNA gene of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic>, and under ideal conditions, delivered visual results within 40 min for a single sample at 37°C. <italic toggle="yes">P. hominis</italic>‐specific assay: To differentiate <italic toggle="yes">P. hominis</italic> in mixed infections with <italic toggle="yes">T. foetus</italic>, a second assay targeted the highly conserved <italic toggle="yes">Spo11-1</italic> gene of <italic toggle="yes">P. hominis</italic>. Optimal crRNA‐412 and RPA primers were selected for maximal Cas12a cleavage efficiency. Analytical sensitivity and specificity were compared with conventional nested polymerase chain reaction (PCR) and Sanger sequencing. The results showed that The dual‐species assay detected as few as 50 DNA copies/µL of either parasite with no cross‐reactivity to <italic toggle="yes">Giardia lamblia</italic>, <italic toggle="yes">Cystoisospora canis</italic>, <italic toggle="yes">Cryptosporidium</italic> spp., <italic toggle="yes">Toxoplasma gondii</italic>, <italic toggle="yes">Toxocara canis</italic>, and <italic toggle="yes">Toxascaris leonina</italic>. Among 70 fecal samples of companion animal (48 dogs and 22 cats), 14 (29.2%) dogs tested positive for <italic toggle="yes">P. hominis</italic>, and eight cats (36.4%) tested positive for <italic toggle="yes">T. foetus</italic> by nested PCR. Due to financial and logistical constraints, we selected a smaller subset for subsequent analysis with the RPA‐CRISPR/Cas12a lateral‐flow strip (LFS) assay, which showed 100% diagnostic concordance with PCR. The Spo11‐1 assay achieved a limit of detection of 20 DNA copies/µL and specifically recognized <italic toggle="yes">P. hominis</italic> among a panel that included seven non‐target protozoa and helminths. Validation on 10 additional canine and feline samples (four positives and six negatives) showed complete agreement with nested‐PCR results. In conclusion, this CRISPR–based diagnostic approach significantly enhances the efficiency and accuracy of Trichomonads detection, offering a practical, cost‐effective solution particularly suitable for veterinary and potentially human healthcare diagnostics in resource‐limited settings.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">companion animal</kwd><kwd id="kwd-0002"><italic toggle="yes">Pentatrichomonas hominis</italic></kwd><kwd id="kwd-0003">RPA-CRISPR/Cas12a</kwd><kwd id="kwd-0004"><italic toggle="yes">Tritrichomonas foetus</italic></kwd><kwd id="kwd-0005">veterinary diagnostics</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>32202839</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Natural Science Foundation of Jiangxi Province</institution><institution-id institution-id-type="doi">10.13039/501100004479</institution-id></institution-wrap>
+</funding-source><award-id>20242BAB20312</award-id></award-group></funding-group><counts><fig-count count="15"/><table-count count="2"/><ref-count count="27"/><page-count count="9"/><word-count count="4203"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.1 mode:remove_FC converted:06.03.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="tbed9995679-cit-2001">
+<string-name name-style="western">
+<surname>Zou</surname>, <given-names>Yang</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yao</surname>, <given-names>Zhi‐Wen</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xiao</surname>, <given-names>Tao</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>, <given-names>Ying‐Rui</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>He</surname>, <given-names>Jun</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Liu‐Min</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Xiao‐Qing</given-names>
+</string-name>, 
+<article-title>Emerging Trichomonad Infections in Companion Animals: Rapid Visual Detection of <italic toggle="yes">Pentatrichomonas hominis</italic> and <italic toggle="yes">Tritrichomonas foetus</italic> Using an RPA‐CRISPR/Cas12a Assay</article-title>, 
+<source>Transboundary and Emerging Diseases</source>, <volume>2025</volume>, <elocation-id>9995679</elocation-id>, 9 pages, <year>2025</year>. 
+<pub-id pub-id-type="doi">10.1155/tbed/9995679</pub-id>
+<pub-id pub-id-type="pmid">41395238</pub-id>
+<pub-id pub-id-type="pmcid">PMC12701322</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Guest Editor:</bold> Nanhua Chen</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>
+<italic toggle="yes">Pentatrichomonas hominis</italic> (<italic toggle="yes">P. hominis</italic>) and <italic toggle="yes">Tritrichomonas foetus</italic> (<italic toggle="yes">T. foetus</italic>) are two agents of organisms that belong to the group known as Trichomonads. They are commonly associated with gastrointestinal disorders in companion animals and have garnered increasing attention due to their zoonotic potential and veterinary importance [<xref rid="bib-0001" ref-type="bibr">1</xref>]. <italic toggle="yes">P. hominis</italic> has been found in the gastrointestinal tract of various mammalian hosts, including humans [<xref rid="bib-0002" ref-type="bibr">2</xref>], domestic pets [<xref rid="bib-0003" ref-type="bibr">3</xref>], livestock [<xref rid="bib-0004" ref-type="bibr">4</xref>–<xref rid="bib-0007" ref-type="bibr">7</xref>], non‐human primates [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>], farmed wild animals, rex rabbits, and fur‐bearing species [<xref rid="bib-0010" ref-type="bibr">10</xref>]. Transmission occurs primarily via the fecal‐oral route, and infections have been implicated in gastrointestinal and respiratory illnesses, particularly among vulnerable populations such as children and the elderly [<xref rid="bib-0011" ref-type="bibr">11</xref>]. Notably, a previous study reported a <italic toggle="yes">P. hominis</italic> infection rate as high as 41.54% in patients with gastrointestinal malignancies, indicating its potential association with serious health conditions and underscoring its relevance to public health [<xref rid="bib-0012" ref-type="bibr">12</xref>]. <italic toggle="yes">T. foetus</italic>, initially recognized as the causative agent of bovine trichomoniasis, was later identified as an emerging enteric pathogen in domestic cats [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0014" ref-type="bibr">14</xref>]. Cats infected with <italic toggle="yes">T. foetus</italic> possibly present large‐bowel diarrhea characterized by the presence of mucus or fresh blood in the feces, which can result in poor body condition and colonic inflammation [<xref rid="bib-0015" ref-type="bibr">15</xref>]. Due to its high transmissibility in multicat environments, such as shelters and catteries, <italic toggle="yes">T. foetus</italic> infection has become an increasing concern in feline medicine.</p><p>Current detection methods for trichomonads primarily rely on microscopy, culture‐based techniques, polymerase chain reaction (PCR) assays, and loop‐mediated isothermal amplification (LAMP) [<xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>]. Recently, recombinase polymerase amplification (RPA), an isothermal amplification technique, has been integrated with the CRISPR/Cas12a system, revolutionizing point‐of‐care (POC) biosensing by providing simplicity, speed, and high specificity [<xref rid="bib-0018" ref-type="bibr">18</xref>, <xref rid="bib-0019" ref-type="bibr">19</xref>]. For instance, RPA coupled with CRISPR/Cas12a has been successfully used to detect <italic toggle="yes">Tritrichomonas vaginalis</italic> (<italic toggle="yes">T. vaginalis)</italic> in clinical samples [<xref rid="bib-0020" ref-type="bibr">20</xref>], highlighting the broad applicability of this approach for trichomonads diagnostics. While PCR is highly sensitive, it can be prone to contamination and requires more sophisticated equipment. Unlike conventional PCR, which requires thermal cyclers and complex protocols, RPA is an isothermal amplification method that does not need temperature cycling. LAMP, on the other hand, is also isothermal and provides fast results, but it often lacks the specificity offered by CRISPR–based detection [<xref rid="bib-0021" ref-type="bibr">21</xref>].</p><p>In this study, we developed dual‐species and single‐species assays for the highly specific detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> by coupling RPA with CRISPR/Cas12a–based nucleic acid detection and a lateral‐flow strip (LFS) readout. The assays allow for result visualization without the need for complex instrumentation, making it especially well‐suited for field diagnostics and resource‐limited settings. The assays offers high sensitivity and specificity, with no cross‐reactivity to other protozoa. Furthermore, under ideal conditions, the entire workflow, from sample preparation to result visualization, can be completed within 40 min for a single sample, significantly reducing diagnostic time compared to conventional methods. This approach represents a valuable tool for on‐site surveillance and early intervention of protozoan infections in veterinary and potentially zoonotic contexts, and offers a scalable strategy adaptable to other parasitic pathogens.</p></sec><sec id="sec-0002"><title>2. Materials and Methods</title><sec id="sec-0003"><title>2.1. Sample Preparation</title><p>A total of 48 canine fecal samples were collected from a police dog training facility and 22 feline fecal samples were obtained from multiple veterinary clinics located in Nanchang, Jiangxi Province, China, between 2022 and 2024. Approximately 50 g of each fecal sample was collected in sterile sampling tubes. Sample metadata, including host species and collection details, were recorded immediately. Samples were transported to the laboratory under cold chain conditions using foam containers with ice packs. Upon laboratory arrival, aliquots were prepared for microscopic parasitological examination and subsequent DNA extraction. The 200 mg of fecal sediment were used for genomic DNA extraction using the OMEGA E.Z.N.A. Stool DNA Kit, following the manufacturer’s instructions. Proteinase K digestion and silica‐membrane‐based DNA extraction with multiple wash steps were employed to remove PCR inhibitors from the fecal samples. Samples of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> were isolated during this study. Additionally, genomic DNA from <italic toggle="yes">Giardia lamblia</italic> (<italic toggle="yes">G. lamblia</italic>), <italic toggle="yes">Cryptosporidium</italic> spp., <italic toggle="yes">Toxoplasma gondii</italic> (<italic toggle="yes">T. gondii</italic>), <italic toggle="yes">Cystoisospora canis</italic> (<italic toggle="yes">C. canis</italic>), <italic toggle="yes">Toxocara canis</italic> (<italic toggle="yes">T. canis</italic>), and <italic toggle="yes">Toxascaris leonina</italic> (<italic toggle="yes">T. leonina</italic>) were provided by the Parasitology Laboratory, College of Veterinary Medicine, Shanxi Agricultural University.</p></sec><sec id="sec-0004"><title>2.2. DNA Extraction</title><p>Approximately 250 mg of each fresh fecal sample from dogs and cats was homogenized and digested with proteinase K. Genomic DNA was subsequently extracted using the TIANamp Genomic DNA Kit (TIANGEN, DP328, Beijing, China), according to the manufacturer’s protocol. Extracted DNA was stored at −80°C until further analysis.</p></sec><sec id="sec-0005"><title>2.3. Construction of the pMD19‐T‐18S rRNA Plasmid</title><p>A 339‐bp fragment of the 18S rRNA gene, corresponding to a region conserved in both <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic>, was amplified by nested PCR. In parallel, a <italic toggle="yes">P. hominis</italic>‐specific fragment of the <italic toggle="yes">Spo11-1</italic> gene was amplified by conventional PCR. <italic toggle="yes">Spo11-1</italic> was selected because of its crucial role in meiotic recombination, a function that is highly conserved in <italic toggle="yes">P. hominis</italic>, and its minimal homology with comparable genes in other related species. Following amplification, the PCR product was purified using a gel extraction procedure. The purified DNA fragment was then ligated into the pMD19‐T vector to construct a recombinant plasmid, designated pMD19‐T‐18S and pMD19‐T‐Spo11‐1 rRNA, serving as a positive control template. The resulting plasmid was transformed into <italic toggle="yes">Escherichia coli</italic> DH5<italic toggle="yes">α</italic> competent cells, and positive clones were confirmed by colony PCR and Sanger sequencing. The confirmed pMD19‐T‐18S and pMD19‐T‐Spo11‐1 rRNA plasmid was extracted using a commercial plasmid miniprep kit, quantified, and subsequently diluted to appropriate concentrations. Aliquots of the plasmid were stored at −20°C for downstream applications, including CRISPR/Cas12a–based detection assays.</p></sec><sec id="sec-0006"><title>2.4. Design of Target DNA</title><p>The 18S rRNA gene (GenBank: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="OM763804.1">OM763804.1</ext-link>), widely utilized for trichomonad identification, was selected for target region identification. Conserved sequences shared by <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> were identified via sequence alignment. Candidate crRNA target sites were designed downstream of TTTN PAM motifs using an online tool (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://grna.ctegd.uga.edu/" ext-link-type="uri">http://grna.ctegd.uga.edu/</ext-link>). Ten target sequences (PT‐1 to PT‐10) overlapping previously validated amplification regions were chosen (Table <xref rid="sec-0030" ref-type="sec">S1</xref>). To further enhance assay specificity for <italic toggle="yes">P. hominis</italic>, a positive‐control plasmid containing a partial fragment of the <italic toggle="yes">Spo11-1</italic> gene was constructed. Four CRISPR target sites were then selected with the online tool at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://grna.ctegd.uga.edu/" ext-link-type="uri">http://grna.ctegd.uga.edu/</ext-link> and designated PH‐1 to PH‐4 (Table <xref rid="sec-0030" ref-type="sec">S2</xref>).</p></sec><sec id="sec-0007"><title>2.5. crRNA Synthesis and Screening</title><p>A universal forward primer (crRNA‐F) was generated based on the structure comprising the T7 promoter (TAATACGACTCACTATAGG), LbCas12a scaffold (aatttctactaagtgtagat), and the target sequence. Ten reverse primers (crRNA‐R, PT‐1–PT‐10) specific to the 18S rRNA targets (Table <xref rid="tbl-0001" ref-type="table">1</xref>) and four additional reverse primers (PH‐1toPH‐4) specific to the <italic toggle="yes">Spo11-1</italic> targets of <italic toggle="yes">P. hominis</italic> were designed individually and are listed in Table <xref rid="tbl-0002" ref-type="table">2</xref>. All primers were synthesized by Sangon Biotech (Shanghai, China). Each crRNA template was generated by PCR using previously validated genomic DNA from <italic toggle="yes">P. hominis</italic> or <italic toggle="yes">T. foetus</italic> as the template. The PCR mixture (25 μL) consisted of 1 μL each forward and reverse primer (10 μM), 12.5 μL Premix Taq (Ex Taq Version 2.0 plus dye), and ddH<sub>2</sub>O. Cycling parameters were 95°C initial denaturation (5 min); 35 cycles of 95°C (30 s), 60°C (45 s), and 72°C (10 s); final extension at 72°C (10 min), and 12°C hold (5 min). PCR products were confirmed by 2% agarose gel electrophoresis.</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>crRNA primers designed for the dual‐species RPA‐CRISPR/Cas12a‐LFS.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Primer’s name</th><th align="center" rowspan="1" colspan="1">Primer’s sequence</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">crRNA‐F</td><td align="center" rowspan="1" colspan="1">GAAATTAATACGACTCACTATAGGGTGGATAATTTCTACTGTTGTAGAT</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐175‐R</td><td align="center" rowspan="1" colspan="1">TAAGTTTCCCCGTGTTGATTATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐215‐R</td><td align="center" rowspan="1" colspan="1">GACCCGAAGCCTGTCAGTCAATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐239‐R</td><td align="center" rowspan="1" colspan="1">ACCACCAAAAGCAATATCCTATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐254‐R</td><td align="center" rowspan="1" colspan="1">CACCAACGGCCATGCACCACATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐148‐R</td><td align="center" rowspan="1" colspan="1">TTAATTTGAATCAACACGGGATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐78‐R</td><td align="center" rowspan="1" colspan="1">GGAACTACGACCGCAAGGCTATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐69‐R</td><td align="center" rowspan="1" colspan="1">CCAAGAACTATGATTTCTCTATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐70‐R</td><td align="center" rowspan="1" colspan="1">CCCAAGAACTATGATTTCTCATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐212‐R</td><td align="center" rowspan="1" colspan="1">CCGAAGCCTGTCAGTCATAAATCTACAACAGTAGAAATTATCCACCCTATA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐213‐R</td><td align="center" rowspan="1" colspan="1">CCCGAAGCCTGTCAGTCATAATCTACAACAGTAGAAATTATCCACCCTATA</td></tr></tbody></table></table-wrap><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>crRNA primers designed for the <italic toggle="yes">P. hominis</italic>‐specific RPA–CRISPR/Cas12a‐LFS assay.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Primer’s name</th><th align="center" rowspan="1" colspan="1">Primer’s sequence</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">crRNA‐412</td><td align="center" rowspan="1" colspan="1">GGGUGGAUAAUUUCUACUGUUGUAGAUAACCAACACUAUUUGGUUCU</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐565</td><td align="center" rowspan="1" colspan="1">GGGUGGAUAAUUUCUACUGUUGUAGAUGCUCGUCCACCACUAUCUGC</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐356</td><td align="center" rowspan="1" colspan="1">GGGUGGAUAAUUUCUACUGUUGUAGAUAACAACUGCUAGUACUUUGA</td></tr><tr><td align="left" rowspan="1" colspan="1">crRNA‐566</td><td align="center" rowspan="1" colspan="1">GGGUGGAUAAUUUCUACUGUUGUAGAUGGCUCGUCCACCACUAUCUG</td></tr></tbody></table></table-wrap></sec><sec id="sec-0008"><title>2.6. RPA Primer Design and Selection</title><p>RPA primers were designed in Primer Premier 6.0 according to standard RPA guidelines. For the dual‐species assay, eight forward and 10 reverse primers targeting <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> were generated, whereas the <italic toggle="yes">P. hominis</italic>‐specific assay employed eight forward and six reverse primers. All oligonucleotides were synthesized by Sangon Biotech (Shanghai, China) (Tables <xref rid="sec-0030" ref-type="sec">S3</xref> and <xref rid="sec-0030" ref-type="sec">S4</xref>).</p></sec><sec id="sec-0009"><title>2.7. RPA‐CRISPR/Cas12a Assay Establishment</title><p>Amplification products from RPA reactions required purification prior to CRISPR–Cas12a detection to remove inhibitory components. Purification utilized a commercial DNA purification kit following manufacturer guidelines. The RPA reaction utilized the TwistDx Liquid Basic kit, assembled according to manufacturer instructions with the selected primer pairs. Purified amplicons were analyzed using fluorescence and lateral flow assays. For fluorescence detection, 2 μL purified RPA product was mixed with 5 μL Cas12a enzyme, 3 μL 10 × NEBuffer r2.1, 1 μL fluorophore‐quencher probe (YgCas12a), 1 μL crRNA, and nuclease‐free water to 30 μL total volume, incubated at 37°C for 40 min using an Easy PGX real‐time PCR system. FAM fluorescence signals were recorded every minute. For lateral LFS detection, 10 μL purified RPA product was mixed with 5 μL Cas12a enzyme, 3 μL 10 × NEBuffer r2.1, 1 μL LFS probe (TzCas12a), 1 μL crRNA, and nuclease‐free water to 30 μL total volume, incubated at 37°C for 30 min. The volume was adjusted to 50 μL and an LFS was inserted for 5 min before visual interpretation.</p></sec><sec id="sec-0010"><title>2.8. RPA‐CRISPR/Cas12 Combined Lateral Flow Chromatography Test Strip</title><p>The CRISPR/Cas12a–based LFS used in this study is coated with streptavidin (SA) at the C‐line and anti‐mouse secondary antibody at the T‐line. Colloidal gold‐labeled anti‐FITC/FAM monoclonal antibodies are employed for detection. The TzCas12a probe, synthesized with biotin at one end and FAM or FITC at the other, ensures colloidal gold is captured at the C‐line. Upon cleavage by Cas12a, the gold bound to the cleaved fragment is no longer captured at the C‐line and migrates upward, forming a signal at the T‐line. During probe concentration optimization, the TzCas12a probe binds colloidal gold in the conjugate pad, and as the solution moves upward, the probe is adsorbed at the C‐line. When the probe concentration is lower than the gold, unbound gold‐labeled antibodies migrate further and are captured at the T‐line.</p></sec><sec id="sec-0011"><title>2.9. Analytical Sensitivity and Specificity</title><p>Specificity was assessed by testing genomic DNA from non‐target protozoa and other helminths, including <italic toggle="yes">P. hominis</italic>, <italic toggle="yes">T. foetus</italic>, <italic toggle="yes">G. lamblia</italic>, <italic toggle="yes">Cryptosporidium</italic> spp., <italic toggle="yes">C. canis</italic>, <italic toggle="yes">T. canis</italic>, <italic toggle="yes">T. leonina</italic>, and <italic toggle="yes">T. gondii</italic>. Analytical sensitivity was evaluated by testing serial dilutions (10<sup>0</sup>–10<sup>2</sup>copies/μL) of pMD19‐T‐18S rRNA and pMD19‐T‐Spo11‐1 plasmid DNA. Nuclease‐free water was used as a negative control.</p></sec><sec id="sec-0012"><title>2.10. Clinical Sample Detection</title><p>Nested PCR was first applied to 70 clinical fecal samples—48 canine and 22 feline—targeting the conserved 18S rRNA region of <italic toggle="yes">P. hominis</italic> and the ITS1‐5.8S‐ITS2 region of <italic toggle="yes">T. foetus</italic>. Amplicons were sequenced by Sangon Biotech (Shanghai, China) and their identities confirmed by BLAST analysis against the NCBI database. Eight PCR‐positive samples (three canine and five feline) and 17 PCR‐negative samples were then examined with the dual‐species RPA‐CRISPR/Cas12a lateral‐flow assay developed in this study. Finally, four <italic toggle="yes">P. hominis</italic>‐positive and six negative samples were analyzed with the single‐species <italic toggle="yes">P. hominis</italic> RPA‐CRISPR/Cas12a assay.</p></sec></sec><sec id="sec-0013"><title>3. Results</title><sec id="sec-0014"><title>3.1. Selection of High‐Efficiency crRNAs for Detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic>
+</title><p>For the dual‐species RPA‐CRISPR/Cas12a detection assay, crRNAs targeting conserved regions of the <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> 18S rRNA genes were generated via PCR amplification followed by in vitro transcription. A universal forward primer (crRNA‐F) containing a T7 promoter sequence at the 5’ end and 10 distinct reverse primers specific to each target region were used to amplify double‐stranded DNA templates (~47 bp) encoding the crRNAs. These PCR amplicons served as templates for in vitro transcription using T7 RNA polymerase and yielding 47‐bp crRNA transcripts (Figure <xref rid="fig-0001" ref-type="fig">1</xref>A). The resulting crRNAs‐designated crRNA‐175, crRNA‐215, crRNA‐239, crRNA‐254, crRNA‐148, crRNA‐78, crRNA‐69, crRNA‐70, crRNA‐212, and crRNA‐213 were tested for performance in the CRISPR/Cas12a–based fluorescence detection system. Four of the 10 crRNAs (crRNA‐69, crRNA‐70, crRNA‐212, and crRNA‐213) exhibited robust target binding and efficient Cas12a‐mediated collateral cleavage of a single‐stranded DNA (ssDNA) fluorescent reporter, resulting in strong fluorescence upon target recognition. Among these, crRNA‐70 reached the predefined fluorescence threshold in the shortest time (Figure <xref rid="fig-0001" ref-type="fig">1</xref>B). Based on these results, crRNA‐70 was selected for further testing.</p><fig-group position="float" id="fig-0001" content-type="Figure" orientation="portrait"><label>Figure 1</label><caption><p>The crRNA screening and RPA condition optimization for sensitive detection for dual‐species RPA‐CRISPR/Cas12a‐lateral flow assay (LFS). (A) The electrophoresis of crRNA by transcription in vitro. Lanes: 1–10: Template for crRNA transcription. (B) The screening of crRNA by fluorescence value. (C) The electrophoresis of F7/R9 RPA primer pair amplification. (D) Electrophoretic analysis of RPA at various temperatures. (E) Electrophoretic analysis of recombinase polymerase amplification at different time intervals. M, DNA maker; NC, Naive control.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0001" orientation="portrait"><caption><p>(A)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TBED-2025-9995679-g001.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0002" orientation="portrait"><caption><p>(B)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TBED-2025-9995679-g002.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0003" orientation="portrait"><caption><p>(C)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TBED-2025-9995679-g003.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0004" orientation="portrait"><caption><p>(D)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TBED-2025-9995679-g004.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0005" orientation="portrait"><caption><p>(E)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TBED-2025-9995679-g006.jpg"/></fig></fig-group></sec><sec id="sec-0015"><title>3.2. Establishing an Optimized RPA Protocol for 18S rRNA Detection</title><p>The combined RPA‐CRISPR/Cas12a assay for detecting <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> was established by designing RPA primers RPA‐F7 and RPA‐R9 to target the 18S rRNA gene region in conjunction with crRNA‐70 (Table <xref rid="sec-0030" ref-type="sec">S3</xref> and Figure <xref rid="sec-0030" ref-type="sec">S1</xref>A,B). RPA amplification was carried out using 10<sup>3</sup> copies of the pMD19‐T‐18S rRNA plasmid as a positive control and nuclease‐free water as a negative control. Agarose gel electrophoresis revealed a distinct band at the expected size for the positive control, while no amplification was observed in the negative control (Figure <xref rid="fig-0001" ref-type="fig">1</xref>C). To optimize the assay, sensitivity was assessed under varying reaction temperatures and incubation times. The results demonstrated that a temperature of 42°C for 20 min provided the most efficient and distinct amplification signals (Figure <xref rid="fig-0001" ref-type="fig">1</xref>D,E).</p></sec><sec id="sec-0016"><title>3.3. RPA‐CRISPR/Cas12a Assay System Coupled With LFS for Detection</title><p>The RPA‐CRISPR/Cas12a–based LFS (RPA‐CRISPR/Cas12a‐LFS) successfully detected target sequences (Figure <xref rid="fig-0002" ref-type="fig">2</xref>A). In the absence of cleavage, colloidal gold was captured at the C‐line. Upon Cas12a‐mediated cleavage of the TzCas12a probe, colloidal gold failed to be captured at the C‐line and migrated upwards to form a distinct signal at the T‐line. Optimization of the probe concentration showed that as the probe concentration decreased from 50 nM to 1 μM, the T‐line signal intensity gradually diminished. At a probe concentration of 100 nM, the T‐line became undetectable (Figure <xref rid="fig-0002" ref-type="fig">2</xref>B).</p><fig-group position="float" id="fig-0002" content-type="Figure" orientation="portrait"><label>Figure 2</label><caption><p>Analytical and diagnostic validation of the dual‐species RPA‐CRISPR/Cas12a‐LFS detection assay for <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic>. (A) Schematic illustration of the detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> in canine and feline samples based on dual‐species RPA‐CRISPR/Cas12a‐LFS. (B) Screening for optimal probe concentration on lateral flow strips. (C) The sensitivity analysis of dual‐species RPA‐CRISPR/Cas12a‐LFS. (D) The specificity analysis of dual‐species RPA‐CRISPR/Cas12a‐LFS. (E) Diagnostic validation of the RPA‐CRISPR/Cas12a‐LFS for the detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> in canine and feline fecal samples. NC, negative control. 1–17, negative samples. 18–25, positive samples.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0006" orientation="portrait"><caption><p>(A)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TBED-2025-9995679-g007.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0007" orientation="portrait"><caption><p>(B)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="TBED-2025-9995679-g008.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0008" orientation="portrait"><caption><p>(C)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="TBED-2025-9995679-g009.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0009" orientation="portrait"><caption><p>(D)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="TBED-2025-9995679-g010.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0010" orientation="portrait"><caption><p>(E)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="TBED-2025-9995679-g005.jpg"/></fig></fig-group></sec><sec id="sec-0017"><title>3.4. Assessing the Specificity and Sensitivity of RPA‐CRISPR/Cas12a‐LFS</title><p>The specificity of the RPA‐CRISPR/Cas12a detection method was evaluated using genomic DNA samples from <italic toggle="yes">G. lamblia</italic>, <italic toggle="yes">Cryptosporidium</italic> spp., <italic toggle="yes">C. canis</italic>, <italic toggle="yes">T. canis</italic>, <italic toggle="yes">T. leonina</italic>, and <italic toggle="yes">T. gondii</italic> as negative controls, compared with <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> genomic DNA samples. The results showed that only <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> exhibited a band at the T‐line, while the DNA samples from the other six protozoan species showed bands at the C‐line with no signal at the T‐line (Figure <xref rid="fig-0002" ref-type="fig">2</xref>C). These findings confirm the high specificity of the RPA‐CRISPR/Cas12a detection method. For further sensitivity testing, RPA amplification was performed using positive DNA templates with copy numbers ranging from 5 × 10<sup>0</sup> to 5 × 10<sup>2</sup> copies/μL. The results indicated that the minimum detection limit was 5 × 10<sup>1</sup> copies/μL, as a visible T‐line was observed at this concentration and higher (Figure <xref rid="fig-0002" ref-type="fig">2</xref>D).</p></sec><sec id="sec-0018"><title>3.5. Evaluation of Diagnostic Performance Using RPA‐CRISPR/Cas12a‐LFS</title><p>A total of 70 fecal samples, including 48 from dogs and 22 from cats, were collected. Among them, 14 (29.2%) <italic toggle="yes">P. hominis</italic>‐positive samples from dogs and 8 (36.4%) <italic toggle="yes">T. foetus</italic>‐positive samples from cats were successfully sequenced by nested PCR (Figure <xref rid="sec-0030" ref-type="sec">S2</xref>A–C). A total of 25 samples, including eight positive and 17 negative samples, were selected to evaluate the diagnostic performance of the established RPA‐CRISPR/Cas12a‐LFS detection method. The results showed that for the eight positive samples, both the C‐line and T‐line on the test strips displayed visible signals. In contrast, for the 17 negative samples, only the C‐line exhibited a visible signal, while the T‐line remained uncolored (Figure <xref rid="fig-0002" ref-type="fig">2</xref>E).</p></sec><sec id="sec-0019"><title>3.6. Construction of <italic toggle="yes">P. hominis</italic>‐Specific RPA‐CRISPR/Cas12a‐LFS</title><p>For the <italic toggle="yes">P. hominis</italic>‐specific RPA–CRISPR/Cas12a assay, four candidate crRNAs (crRNA‐412, ‐565, ‐356, and ‐566) were designed against conserved regions of the <italic toggle="yes">Spo11-1</italic> gene and synthesized commercially. Cleavage kinetics, monitored on an Easy PGX real‐time PCR platform with nuclease‐free water as the no‐template control, showed that crRNA‐412 generated the highest fluorescence signal and was, therefore, selected for further work (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A). Primer screening identified the RPA pair F1/R6 as optimal for amplifying Spo11‐1 in conjunction with crRNA‐412 (Supporting Information: Table <xref rid="sec-0030" ref-type="sec">S4</xref>). Using 10<sup>3</sup> copies of the pMD19‐T‐Spo11‐1 plasmid as a positive control, RPA yielded the expected amplicon, confirmed by 2% agarose electrophoresis (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B).</p><fig-group position="float" id="fig-0003" content-type="Figure" orientation="portrait"><label>Figure 3</label><caption><p>Specific detection of <italic toggle="yes">P. hominis</italic> using a <italic toggle="yes">Spo11-1</italic>‐based RPA‐CRISPR/Cas12a‐lateral flow assay (LFS). (A) The screening of candidate crRNA by fluorescence value for the <italic toggle="yes">P. hominis</italic>‐specific RPA–CRISPR/Cas12a assay. (B) Agarose gel electrophoresis of amplification products generated using the RPA primer pair F1/R6. (C) The specificity analysis of <italic toggle="yes">P. hominis</italic>‐specific RPA–CRISPR/Cas12a‐LFS assay against non‐target parasite. (D) Sensitivity analysis of the assay using serial dilutions of pMD19‐T‐Spo11‐1 plasmid DNA. (E) Diagnostic validation of the <italic toggle="yes">P. hominis</italic>‐specific RPA‐CRISPR/Cas12a‐LFS assay in canine and feline fecal samples. Lanes 1–6, negative samples. NC, negative control. Lanes 7–10, positive samples.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0011" orientation="portrait"><caption><p>(A)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="TBED-2025-9995679-g011.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0012" orientation="portrait"><caption><p>(B)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-23" orientation="portrait" xlink:href="TBED-2025-9995679-g012.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0013" orientation="portrait"><caption><p>(C)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-25" orientation="portrait" xlink:href="TBED-2025-9995679-g013.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0014" orientation="portrait"><caption><p>(D)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-27" orientation="portrait" xlink:href="TBED-2025-9995679-g014.jpg"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0015" orientation="portrait"><caption><p>(E)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-29" orientation="portrait" xlink:href="TBED-2025-9995679-g015.jpg"/></fig></fig-group><p>Specificity testing demonstrated that only <italic toggle="yes">P. hominis</italic> genomic DNA produced a T‐line signal on the LFS, whereas DNA from seven heterologous protozoan parasites generated a C‐line signal only (Figure <xref rid="fig-0003" ref-type="fig">3</xref>C). Sensitivity analysis revealed a clearly discernible T‐line at plasmid concentrations as low as 2 × 10<sup>1</sup> copies/µL, establishing a limit of detection of 2 × 10<sup>1</sup> copies/µL (Figure <xref rid="fig-0003" ref-type="fig">3</xref>D). Clinical validation with 10 fecal specimens showed 100% concordance with nested‐PCR results: all four PCR‐positive samples yielded dual C‐ and T‐line signals, whereas all six PCR‐negative samples displayed a C‐line only (Figure <xref rid="fig-0003" ref-type="fig">3</xref>E).</p></sec></sec><sec id="sec-0020"><title>4. Discussion</title><p>
+<italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> are recognized as significant pathogens affecting companion animal health, particularly responsible for chronic diarrheal conditions in felines, especially in kittens and immunocompromised individuals [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>]. Sporadic human infections underscore their zoonotic potential and public health relevance [<xref rid="bib-0023" ref-type="bibr">23</xref>]. Current diagnostic approaches for trichomonad infections mainly include direct fecal microscopy, culture techniques, histopathological examination, and PCR assays [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Nonetheless, these conventional methodologies are often labor‐intensive, technically demanding, and time‐consuming, limiting their practicality for rapid, on‐site diagnostics or application in resource‐constrained environments. Our diagnostic assay is more cost‐effective than conventional PCR, as it eliminates the need for expensive reagents and complex equipment, such as thermal cyclers and fluorescence readers. By utilizing LFS, the assay is also well‐suited for high‐throughput diagnostics. In contrast to PCR, which requires specialized infrastructure, our assay can be conducted with minimal equipment, including a portable incubator and LFS, thereby reducing both setup and operational costs. The assay provides rapid results and does not depend on extensive laboratory facilities, making it an ideal solution for POC diagnostics, particularly in remote or resource‐limited settings, such as veterinary clinics.</p><p>In response to these challenges, the present study developed dual‐species or <italic toggle="yes">P. hominis</italic>‐specific RPA–CRISPR/Cas12a assay designed for the rapid and specific detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic>. The dual‐species RPA–CRISPR/Cas12a assay demonstrated high specificity, accurately identifying the target <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> without cross‐reactivity with other protozoan species previously reported [<xref rid="bib-0020" ref-type="bibr">20</xref>, <xref rid="bib-0025" ref-type="bibr">25</xref>–<xref rid="bib-0027" ref-type="bibr">27</xref>], and exhibited high sensitivity with a detection limit as low as 5 × 10<sup>1</sup> copies/μL. The diagnostic performance of the assay was evaluated using clinical fecal samples from dogs and cats, and the results were consistent with those obtained from traditional nested PCR, indicating comparable accuracy. For targeted identification of <italic toggle="yes">P. hominis</italic> in mixed infections, a single‐species assay based on the Spo11‐1 locus further lowered the detection threshold to 2 × 10<sup>1</sup> copies/µL.</p><p>Moreover, this novel RPA‐CRISPR/Cas12a assay presents several advantages. Under ideal conditions, it significantly reduces detection time, providing results within approximately 40 min for a single sample, and eliminates the need for complex laboratory equipment. The straightforward visual readout further enhances its practicality for clinical application and particularly in resource‐limited settings.</p><p>However, the overall workflow‐including DNA extraction, RPA amplification, post‐RPA purification, and CRISPR–based detection‐involves multiple steps that require hands‐on time and introduces additional opportunities for contamination. While the assay is designed to be rapid, the total time for processing a single sample may exceed 1 h when considering all steps. Furthermore, processing multiple samples will increase the turnaround time, potentially approaching several hours, particularly when factoring in sample preparation and postamplification steps. Therefore, although the method provides rapid results for a small number of samples, the overall turnaround time for larger batches may be longer, particularly in settings where throughput is a crucial. Additionaly, the reliance on proprietary RPA kits and custom LFS limits accessibility, particularly in lower‐resource settings. Further are necessary to rigorously assess the performance of this method across a broader range of clinical samples, especially those with low parasite burdens, to ensure its reliability and robustness under diverse clinical conditions.</p></sec><sec id="sec-0021"><title>5. Conclusion</title><p>In this study, we have established an RPA‐CRISPR/Cas12a detection assay that marks a significant advancement in the molecular diagnosis of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> infections. Given its high sensitivity, specificity, and rapid detection time, this assay shows strong potential as a preferred diagnostic tool for trichomoniasis in dogs and cats, especially in resource‐limited settings. This indicates the possibility of using a rapid test for the diagnosis of trichomonads in the future. However, further additional studies are needed, and especially in connection with the clinical condition of the patient.</p></sec><sec id="sec-0024"><title>Ethics Statement</title><p>The animal experiments performed in this study were approved by the Animal Ethics Committee of the Department of Veterinary Preventive Medicine, College of Animal Science and Technology, Jiangxi Agricultural University (Number JXAULL‐2022‐01‐21). All procedures complied with international guidelines for the care and use of laboratory animals.</p></sec><sec id="sec-0025"><title>Disclosure</title><p>All authors proofread and approved the final version of manuscript.</p></sec><sec sec-type="COI-statement" id="sec-0026"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0027"><title>Author Contributions</title><p>Xiao‐Qing Chen designed the project. Zhi‐Wen Yao performed the experiments. Zhi‐Wen Yao and Yang Zou analyzed the data. Tao Xiao, Ying‐Rui Ma, Jun He, and Liu‐Min Chen contributed reagents/materials/analysis tools. Yang Zou wrote the manuscript. The manuscript was written through contributions of all authors. Yang Zou and Zhi‐Wen Yao contributed equally to this work.</p></sec><sec id="sec-0028"><title>Funding</title><p>This work was supported by the fund of the National Natural Science Foundation of China (Grant 32202839) and the Jiangxi Province Natural Science Foundation (Grant 20242BAB20312).</p></sec><sec id="sec-0030"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Figure S1: The electrophoresis of RPA primer screen. A. The electrophoresis of RPA upstream primer screen; B. The electrophoresis of RPA downstream primer screen. M, DNA Maker DL2000. Figure S2: Electrophoretic analysis of nested PCR amplification for the detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic> in fecal samples from dogs and cats A. The nested PCR amplification recognizing of <italic toggle="yes">P. hominis</italic> in canine fecal samples; B. The nested PCR amplification recognizing of <italic toggle="yes">P. hominis</italic> in feline fecal samples. C. The nested PCR amplification recognizing of <italic toggle="yes">T. foetus</italic> in feline fecal samples. M, DNA maker DL2000; NC, Negative control; numbers, canine and feline fecal samples. Table S1: Target sequence designed for 18S rRNA. Table S2: crRNA sequences for detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic>. Table S3: RPA primers designed for the detection of <italic toggle="yes">P. hominis</italic> and <italic toggle="yes">T. foetus</italic>. Table S4: RPA primers for amplifying <italic toggle="yes">Spo11-1</italic> gene in conjunction with crRNA‐412.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TBED-2025-9995679-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0029"><title>Acknowledgments</title><p>During the preparation of this work the author used ChatGPT4.0 in order to improve language and readability. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the publication. We used Turnitin’s AI detection tool (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.turnitinchatgpt.com" ext-link-type="uri">https://www.turnitinchatgpt.com</ext-link>) to verify and review any machine‐generated content, with results showing that the AI‐generated content scored below the 20% threshold.</p></ack><sec sec-type="data-availability" id="sec-0023"><title>Data Availability Statement</title><p>The data supporting the findings of this study have not been deposited in a public repository but are available from the corresponding authors upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tong</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Z.</given-names>
+</string-name>, et al.<article-title>Gastrointestinal Protozoa in Pet Cats From Anhui Province: Prevalence and Molecular Characterization</article-title>, <source>Frontiers in Cellular and Infection Microbiology</source>. (<year>2025</year>) <volume>15</volume>, <pub-id pub-id-type="doi">10.3389/fcimb.2025.1522176</pub-id>, <elocation-id>1522176</elocation-id>.<pub-id pub-id-type="pmid">39931361</pub-id>
+<pub-id pub-id-type="pmcid">PMC11808151</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Honigberg</surname>
+<given-names>B. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mattern</surname>
+<given-names>C. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Daniel</surname>
+<given-names>W. A.</given-names>
+</string-name>, <article-title>Structure of <italic toggle="yes">Pentatrichomonas Hominis</italic> (Davaine) as Revealed by Electron Microscopy</article-title>, <source>The Journal of Protozoology</source>. (<year>1968</year>) <volume>15</volume>, no. 3, <fpage>419</fpage>–<lpage>430</lpage>, <pub-id pub-id-type="doi">10.1111/j.1550-7408.1968.tb02151.x</pub-id>, 2-s2.0-0014316156.<pub-id pub-id-type="pmid">5703074</pub-id>
+</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Bastos</surname>
+<given-names>B. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brener</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Figueiredo</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Leles</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mendes-de-Almeida</surname>
+<given-names>F.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Pentatrichomonas Hominis</italic> Infection in Two Domestic Cats With Chronic Diarrhea</article-title>, <source>Journal of Feline Medicine and Surgery Open Reports</source>. (<year>2018</year>) <volume>4</volume>, no. 1, <pub-id pub-id-type="doi">10.1177/2055116918774959</pub-id>, <elocation-id>2055116918774959</elocation-id>.<pub-id pub-id-type="pmid">29872537</pub-id>
+<pub-id pub-id-type="pmcid">PMC5977435</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.-C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>J.-M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fang</surname>
+<given-names>Z.</given-names>
+</string-name>, et al.<article-title>Prevalence of <italic toggle="yes">Tetratrichomonas Buttreyi</italic> and <italic toggle="yes">Pentatrichomonas Hominis</italic> in Yellow Cattle, Dairy Cattle, and Water Buffalo in China</article-title>, <source>Parasitology Research</source>. (<year>2020</year>) <volume>119</volume>, no. 2, <fpage>637</fpage>–<lpage>647</lpage>, <pub-id pub-id-type="doi">10.1007/s00436-019-06550-0</pub-id>.<pub-id pub-id-type="pmid">31823007</pub-id>
+</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>L. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gu</surname>
+<given-names>Y. F.</given-names>
+</string-name>, <article-title>Survey and Molecular Characterization of Trichomonads in Pigs in Anhui Province, East China, 2014</article-title>, <source>Iranian Journal of Parasitology</source>. (<year>2018</year>) <volume>13</volume>, no. 4, <fpage>602</fpage>–<lpage>610</lpage>.<pub-id pub-id-type="pmid">30697314</pub-id>
+<pub-id pub-id-type="pmcid">PMC6348207</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gu</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Occurrence of <italic toggle="yes">Blastocystis</italic> sp. and <italic toggle="yes">Pentatrichomonas hominis</italic> in Sheep and Goats in China</article-title>, <source>Parasites &amp; Vectors</source>. (<year>2018</year>) <volume>11</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13071-018-2671-5</pub-id>, 2-s2.0-85042152074, <elocation-id>93</elocation-id>.<pub-id pub-id-type="pmid">29454366</pub-id>
+<pub-id pub-id-type="pmcid">PMC5816562</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gong</surname>
+<given-names>P.</given-names>
+</string-name>, et al.<article-title>The Prevalence of Intestinal Trichomonads in Chinese Pigs</article-title>, <source>Veterinary Parasitology</source>. (<year>2015</year>) <volume>211</volume>, no. 1-2, <fpage>12</fpage>–<lpage>15</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetpar.2015.04.028</pub-id>, 2-s2.0-84930756664.<pub-id pub-id-type="pmid">25981103</pub-id>
+</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.-C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ying</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gong</surname>
+<given-names>P.-T.</given-names>
+</string-name>, et al.<article-title>
+<italic toggle="yes">Pentatrichomonas Hominis</italic>: Prevalence and Molecular Characterization in Humans, Dogs, and Monkeys in Northern China</article-title>, <source>Parasitology Research</source>. (<year>2016</year>) <volume>115</volume>, no. 2, <fpage>569</fpage>–<lpage>574</lpage>, <pub-id pub-id-type="doi">10.1007/s00436-015-4773-8</pub-id>, 2-s2.0-84955408570.<pub-id pub-id-type="pmid">26481488</pub-id>
+</mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Inoue</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hayashimoto</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yasuda</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sasaki</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Itoh</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Pentatrichomonas Hominis</italic> in Laboratory-Bred Common Marmosets</article-title>, <source>Experimental Animals</source>. (<year>2015</year>) <volume>64</volume>, no. 4, <fpage>363</fpage>–<lpage>368</lpage>, <pub-id pub-id-type="doi">10.1538/expanim.15-0010</pub-id>, 2-s2.0-84944722511.<pub-id pub-id-type="pmid">26156572</pub-id>
+<pub-id pub-id-type="pmcid">PMC4637372</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gong</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Prevalence of <italic toggle="yes">Pentatrichomonas Hominis</italic> Infections in Six Farmed Wildlife Species in Jilin, China</article-title>, <source>Veterinary Parasitology</source>. (<year>2017</year>) <volume>244</volume>, <fpage>160</fpage>–<lpage>163</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetpar.2017.07.032</pub-id>, 2-s2.0-85027402208.<pub-id pub-id-type="pmid">28917308</pub-id>
+</mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Meloni</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mantini</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Goustille</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Molecular Identification of <italic toggle="yes">Pentatrichomonas Hominis</italic> in Two Patients With Gastrointestinal Symptoms</article-title>, <source>Journal of Clinical Pathology</source>. (<year>2011</year>) <volume>64</volume>, no. 10, <fpage>933</fpage>–<lpage>935</lpage>, <pub-id pub-id-type="doi">10.1136/jcp.2011.089326</pub-id>, 2-s2.0-80053205076.<pub-id pub-id-type="pmid">21551465</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>High Prevalence of <italic toggle="yes">Pentatrichomonas Hominis</italic> Infection in Gastrointestinal Cancer Patients</article-title>, <source>Parasites &amp; Vectors</source>. (<year>2019</year>) <volume>12</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13071-019-3684-4</pub-id>, 2-s2.0-85071614043, <elocation-id>423</elocation-id>.<pub-id pub-id-type="pmid">31462294</pub-id>
+<pub-id pub-id-type="pmcid">PMC6714378</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.-C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>L.-F.</given-names>
+</string-name>, et al.<article-title>Prevalence of <italic toggle="yes">Pentatrichomonas Hominis</italic> and <italic toggle="yes">Tritrichomonas Foetus</italic> in Dogs and Cats in Nanchang City, China</article-title>, <source>Parasite</source>. (<year>2025</year>) <volume>32</volume>, <pub-id pub-id-type="doi">10.1051/parasite/2025016</pub-id>.<pub-id pub-id-type="pmcid">PMC11987504</pub-id><pub-id pub-id-type="pmid">40214163</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Parsonson</surname>
+<given-names>I. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Clark</surname>
+<given-names>B. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dufty</surname>
+<given-names>J. H.</given-names>
+</string-name>, <article-title>Early Pathogenesis and Pathology of <italic toggle="yes">Tritrichomonas Foetus</italic> Infection in Virgin Heifers</article-title>, <source>Journal of Comparative Pathology</source>. (<year>1976</year>) <volume>86</volume>, no. 1, <fpage>59</fpage>–<lpage>66</lpage>, <pub-id pub-id-type="doi">10.1016/0021-9975(76)90028-1</pub-id>, 2-s2.0-0017286513.<pub-id pub-id-type="pmid">1254746</pub-id>
+</mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Bastos</surname>
+<given-names>B. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Almeida</surname>
+<given-names>F. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Brener</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>What Is Known About <italic toggle="yes">Tritrichomonas Foetus</italic> Infection in Cats?</article-title>, <source>Revista Brasileira de Parasitologia Veterinária</source>. (<year>2019</year>) <volume>28</volume>, no. 1, <fpage>1</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.1590/S1984-29612019005</pub-id>, 2-s2.0-85063926113.<pub-id pub-id-type="pmid">30892464</pub-id>
+</mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Tuska-Szalay</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gilbert</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Takács</surname>
+<given-names>N.</given-names>
+</string-name>, et al.<article-title>Molecular-Phylogenetic Investigation of Trichomonads in Dogs and Cats Reveals a Novel <italic toggle="yes">Tritrichomonas Species</italic>
+</article-title>, <source>Parasites &amp; Vectors</source>. (<year>2024</year>) <volume>17</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13071-024-06343-0</pub-id>, <elocation-id>271</elocation-id>.<pub-id pub-id-type="pmid">38926778</pub-id>
+<pub-id pub-id-type="pmcid">PMC11210186</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H.</given-names>
+</string-name>, et al.<article-title>Development of a Convenient Detection Method for <italic toggle="yes">Trichomonas Vaginalis</italic> Based on Loop-Mediated Isothermal Amplification Targeting Adhesion Protein 65</article-title>, <source>BMC Infectious Diseases</source>. (<year>2020</year>) <volume>20</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12879-020-05048-w</pub-id>, <elocation-id>319</elocation-id>.<pub-id pub-id-type="pmid">32357839</pub-id>
+<pub-id pub-id-type="pmcid">PMC7195720</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Ge</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Development of a Highly Sensitive, High-Throughput and Automated CRISPR-Based Device for the Contamination-Free Pathogen Detection</article-title>, <source>Biosensors and Bioelectronics</source>. (<year>2025</year>) <volume>278</volume>, <pub-id pub-id-type="doi">10.1016/j.bios.2025.117323</pub-id>, <elocation-id>117323</elocation-id>.<pub-id pub-id-type="pmid">40055023</pub-id>
+</mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, et al.<article-title>Development of a Single-Tube RPA/CRISPR-cas12A Detection Platform for Monkeypox Virus</article-title>, <source>Biosensors and Bioelectronics</source>. (<year>2025</year>) <volume>278</volume>, <pub-id pub-id-type="doi">10.1016/j.bios.2025.117221</pub-id>, <elocation-id>117221</elocation-id>.<pub-id pub-id-type="pmid">40054154</pub-id>
+</mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>Y.</given-names>
+</string-name>, et al.<article-title>Establishment and Application of a CRISPR-Cas12a-Based RPA-LFS and Fluorescence for the Detection of <italic toggle="yes">Trichomonas Vaginalis</italic>
+</article-title>, <source>Parasites &amp; Vectors</source>. (<year>2022</year>) <volume>15</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13071-022-05475-5</pub-id>, <elocation-id>350</elocation-id>.<pub-id pub-id-type="pmid">36180879</pub-id>
+<pub-id pub-id-type="pmcid">PMC9526244</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Ahmadi</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cui</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>W. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Andersson</surname>
+<given-names>M. I.</given-names>
+</string-name>, <article-title>Loop-Mediated Isothermal Amplification (LAMP) for the Diagnosis of Sexually Transmitted Infections: A Review</article-title>, <source>Microbial Biotechnology</source>. (<year>2025</year>) <volume>18</volume>, no. 5, <pub-id pub-id-type="doi">10.1111/1751-7915.70153</pub-id>, <elocation-id>e70153</elocation-id>.<pub-id pub-id-type="pmid">40317856</pub-id>
+<pub-id pub-id-type="pmcid">PMC12047449</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Levy</surname>
+<given-names>M. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gookin</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Poore</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Birkenheuer</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dykstra</surname>
+<given-names>M. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Litaker</surname>
+<given-names>R. W.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">Tritrichomonas Foetus</italic> and Not <italic toggle="yes">Pentatrichomonas Hominis</italic> is the Etiologic Agent of Feline Trichomonal Diarrhea</article-title>, <source>Journal of Parasitology</source>. (<year>2003</year>) <volume>89</volume>, no. 1, <fpage>99</fpage>–<lpage>104</lpage>, [0099:TFANPH]2.0.CO;2.<pub-id pub-id-type="pmid">12659310</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1645/0022-3395(2003)089[0099:TFANPH]2.0.CO;2</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Maritz</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Land</surname>
+<given-names>K. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Carlton</surname>
+<given-names>J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hirt</surname>
+<given-names>R. P.</given-names>
+</string-name>, <article-title>What is the Importance of Zoonotic Trichomonads for Human Health?</article-title>, <source>Trends in Parasitology</source>. (<year>2014</year>) <volume>30</volume>, no. 7, <fpage>333</fpage>–<lpage>341</lpage>, <pub-id pub-id-type="doi">10.1016/j.pt.2014.05.005</pub-id>, 2-s2.0-84903442735.<pub-id pub-id-type="pmid">24951156</pub-id>
+<pub-id pub-id-type="pmcid">PMC7106558</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Gookin</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hanrahan</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Levy</surname>
+<given-names>M. G.</given-names>
+</string-name>, <article-title>The Conundrum of Feline Trichomonosis</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2017</year>) <volume>19</volume>, no. 3, <fpage>261</fpage>–<lpage>274</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X17693499</pub-id>, 2-s2.0-85014643161.<pub-id pub-id-type="pmid">28245739</pub-id>
+<pub-id pub-id-type="pmcid">PMC11119535</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fan</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chu</surname>
+<given-names>H.</given-names>
+</string-name>, et al.<article-title>RPA-CRISPR/Cas12a-LFA Combined With a Digital Visualization Instrument to Detect <italic toggle="yes">Toxoplasma Gondii</italic> in Stray Dogs and Cats in Zhejiang Province, China</article-title>, <source>Microbiology Spectrum</source>. (<year>2024</year>) <volume>12</volume>, no. 7, <pub-id pub-id-type="doi">10.1128/spectrum.03998-23</pub-id>, <elocation-id>e0399823</elocation-id>.<pub-id pub-id-type="pmid">38809001</pub-id>
+<pub-id pub-id-type="pmcid">PMC11218441</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>CRISPR/Cas12a Combined With RPA for Detection of <italic toggle="yes">T. Gondii</italic> in Mouse Whole Blood</article-title>, <source>Parasites &amp; Vectors</source>. (<year>2023</year>) <volume>16</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13071-023-05868-0</pub-id>, <elocation-id>256</elocation-id>.<pub-id pub-id-type="pmid">37518013</pub-id>
+<pub-id pub-id-type="pmcid">PMC10387196</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shao</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Establishment of an RPA-CRISPR/Cas12A Combined Diagnostic System for <italic toggle="yes">Pneumocystis jirovecii Pneumonia</italic>
+</article-title>, <source>PLOS Neglected Tropical Diseases</source>. (<year>2025</year>) <volume>19</volume>, no. 3, <pub-id pub-id-type="doi">10.1371/journal.pntd.0012922</pub-id>, <elocation-id>e0012922</elocation-id>.<pub-id pub-id-type="pmid">40100800</pub-id>
+<pub-id pub-id-type="pmcid">PMC11918415</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

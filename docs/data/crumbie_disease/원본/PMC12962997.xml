@@ -1,0 +1,1312 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Diagn Invest</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Diagn Invest</journal-id><journal-id journal-id-type="pmc-domain-id">3672</journal-id><journal-id journal-id-type="pmc-domain">vdi</journal-id><journal-id journal-id-type="nlm-id">9011490</journal-id><journal-id journal-id-type="publisher-id">VDI</journal-id><journal-title-group><journal-title>Journal of Veterinary Diagnostic Investigation: Official Publication of the American Association of Veterinary Laboratory Diagnosticians, Inc</journal-title></journal-title-group><issn pub-type="ppub">1040-6387</issn><issn pub-type="epub">1943-4936</issn><publisher><publisher-name>SAGE Publications</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12962997</article-id><article-id pub-id-type="pmcid-ver">PMC12962997.1</article-id><article-id pub-id-type="pmcaid">12962997</article-id><article-id pub-id-type="pmcaiid">12962997</article-id><article-id pub-id-type="pmid">41782298</article-id><article-id pub-id-type="doi">10.1177/10406387261418009</article-id><article-id pub-id-type="publisher-id">10.1177_10406387261418009</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Diffuse alveolar damage, acute respiratory distress syndrome (ARDS), and non-cardiogenic pulmonary edema. Part 1: ARDS endotypes, including systemic inflammatory response syndrome and sepsis, with dog and cat examples</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9530-7106</contrib-id><name name-style="western"><surname>Wong</surname><given-names initials="HE">Hannah E.</given-names></name><xref rid="corresp1-10406387261418009" ref-type="corresp">1</xref><aff id="aff1-10406387261418009">Department of Veterinary Medicine, University of Cambridge, Cambridge, UK</aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Boyle</surname><given-names initials="JP">Joseph P.</given-names></name><aff id="aff2-10406387261418009">Department of Veterinary Medicine, University of Cambridge, Cambridge, UK</aff></contrib></contrib-group><author-notes><corresp id="corresp1-10406387261418009"><label>1</label>Hannah E. Wong, Department of Veterinary Medicine, University of Cambridge, Madingley Road, Cambridge CB3 0ES, UK. <email>hew28@cam.ac.uk</email></corresp></author-notes><pub-date pub-type="epub"><day>4</day><month>3</month><year>2026</year></pub-date><issue-id pub-id-type="pmc-issue-id">474965</issue-id><elocation-id>10406387261418009</elocation-id><pub-history><event event-type="pmc-release"><date><day>04</day><month>03</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>07</day><month>03</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-07-23 00:25:18.290"><day>23</day><month>07</month><year>2026</year></date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">12962997</article-id><article-id pub-id-type="doi">10.1177/10406387261418009</article-id><article-version>1</article-version><pub-date><day>04</day><month>03</month><year>2026</year></pub-date></event><event event-type="pmc-version" specific-use="not-live"><article-id pub-id-type="pmcaiid">13389132</article-id><article-id pub-id-type="doi">10.1177/10406387261418009</article-id><article-version>2</article-version><pub-date><day>04</day><month>03</month><year>2026</year></pub-date><date date-type="pmc-release"><day>04</day><month>03</month><year>2027</year></date></event></pub-history><permissions><copyright-statement>© 2026 The Author(s)</copyright-statement><copyright-year>2026</copyright-year><copyright-holder content-type="sage">American Association of Veterinary Laboratory Diagnosticians</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This article is distributed under the terms of the Creative Commons Attribution 4.0 License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>) which permits any use, reproduction and distribution of the work without further permission provided the original work is attributed as specified on the SAGE and Open Access pages (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://us.sagepub.com/en-us/nam/open-access-at-sage">https://us.sagepub.com/en-us/nam/open-access-at-sage</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="10.1177_10406387261418009.pdf"/><abstract><p>Diffuse alveolar damage (DAD)—one histologic manifestation of severe acute interstitial lung injury—includes a subset of cases with the clinical diagnosis of acute respiratory distress syndrome (ARDS). ARDS and DAD both involve acute damage to endothelial and alveolar epithelial cells, resulting in pulmonary edema. DAD has well-defined histologic stages, including cell exudation and hyaline membranes, followed by type II pneumocyte hyperplasia. More severe lesions progress to chronic interstitial fibrosis. ARDS and DAD have diverse causes in humans and animals, yet historically were viewed as universal pathways of tissue dysfunction irrespective of cause. Molecular data have suggested that ARDS has heterogeneous signatures in epithelial, endothelial, and inflammatory cells that can characterize the specific pathogenesis of individual cases and therefore support targeted treatment. The signatures are grouped into endotypes classified according to the mechanism of primary damage. The proposed ARDS endotypes are epithelial injury, endothelial injury, angiopathy, systemic inflammatory response, and local inflammatory response. We present the pathogeneses that form the foundation of the ARDS endotypes, including evidence from dogs and cats. Specific canine and feline causes of ARDS can be assigned to an ARDS endotype. For some etiologies, multiple endotypes are applicable, highlighting the need for increased resolution of the underpinning evidence to best support the accurate application of ARDS endotypes to clinical cases.</p></abstract><kwd-group><kwd>alveoli</kwd><kwd>endotype</kwd><kwd>histology</kwd><kwd>hyaline membrane</kwd><kwd>lung injury</kwd><kwd>pathogenesis</kwd><kwd>septicemia</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>edited-state</meta-name><meta-value>corrected-proof</meta-value></custom-meta><custom-meta><meta-name>typesetter</meta-name><meta-value>ts1</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p>The lung is composed of airways, alveolar airspaces, the interstitium, and the pleura. The interstitium incorporates pneumocytes and other cells of the alveolar walls, blood vessels, and supporting stroma, including interlobular septa where present in relevant species.<sup>
+<xref rid="bibr27-10406387261418009" ref-type="bibr">27</xref>
+</sup> Inflammation targeting the lung interstitium is classified as interstitial pneumonia.<sup>
+<xref rid="bibr27-10406387261418009" ref-type="bibr">27</xref>
+</sup> Diffuse alveolar damage (<bold>DAD</bold>) is a histologic pattern that describes a specific acute interstitial pneumonia, affecting humans and animals (<bold>
+<xref rid="table1-10406387261418009" ref-type="table">Table 1</xref>
+</bold>). Contrary to the name, DAD may be patchy in distribution.<sup>
+<xref rid="bibr131-10406387261418009" ref-type="bibr">131</xref>
+</sup> The histologic appearance of DAD is similar between humans and veterinary species, and includes alveolar edema, neutrophilic infiltrates, hyaline membranes, and type II pneumocyte hyperplasia.<sup><xref rid="bibr8-10406387261418009" ref-type="bibr">8</xref>,<xref rid="bibr83-10406387261418009" ref-type="bibr">83</xref>,<xref rid="bibr157-10406387261418009" ref-type="bibr">157</xref></sup> Acute respiratory distress syndrome (<bold>ARDS</bold>) and veterinary ARDS (<bold>vetARDS</bold>) are clinical syndromes describing human and animal patients in acute hypoxemic respiratory failure with specific clinical features (<xref rid="table1-10406387261418009" ref-type="table">Table 1</xref>). DAD and ARDS/vetARDS are not synonymous because the modalities of detection are independent; ARDS requires clinical parameters, and DAD requires lung histology.<sup>
+<xref rid="bibr26-10406387261418009" ref-type="bibr">26</xref>
+</sup> Furthermore, ARDS may occur without DAD,<sup><xref rid="bibr26-10406387261418009" ref-type="bibr">26</xref>,<xref rid="bibr82-10406387261418009" ref-type="bibr">82</xref></sup> and DAD may occur without ARDS.<sup>
+<xref rid="bibr26-10406387261418009" ref-type="bibr">26</xref>
+</sup></p><table-wrap position="float" id="table1-10406387261418009" orientation="portrait"><label>Table 1.</label><caption><p>Definitions relating to acute lung injury.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_10406387261418009-table1.jpg"/><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Name</th><th align="center" rowspan="1" colspan="1">Definition</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Diffuse alveolar damage (DAD)</td><td rowspan="1" colspan="1">The histologic pattern of endothelial and alveolar lining cell injury that leads to fluid and cellular exudation and (in some cases) progresses to extensive interstitial fibrosis.<sup>
+<xref rid="bibr83-10406387261418009" ref-type="bibr">83</xref>
+</sup></td></tr><tr><td rowspan="1" colspan="1">Acute respiratory distress syndrome (ARDS)</td><td rowspan="1" colspan="1">A clinically defined hypoxemic respiratory failure with severe impairment in gas exchange and lung mechanics, a high case fatality rate (specific parameters defined and refined elsewhere).<sup><xref rid="bibr57-10406387261418009" ref-type="bibr">57</xref>,<xref rid="bibr62-10406387261418009" ref-type="bibr">62</xref>,<xref rid="bibr125-10406387261418009" ref-type="bibr">125</xref></sup></td></tr><tr><td rowspan="1" colspan="1">Veterinary acute respiratory distress syndrome (vetARDS)/veterinary acute lung injury (vetALI)<xref rid="table-fn1-10406387261418009" ref-type="table-fn">*</xref></td><td rowspan="1" colspan="1">Clinically defined as an animal patient exhibiting at least 4, and ideally 5, of the following parameters:<sup>
+<xref rid="bibr161-10406387261418009" ref-type="bibr">161</xref>
+</sup>
+<break/> • Acute onset &lt;72 h of tachypnea and dyspnea<break/> • Identifiable risk factors present<break/> • Evidence of leakage from lung capillaries with no evidence of increased lung capillary pressure<break/> • Evidence of ineffectual gas exchange<break/> • Evidence of diffuse lung inflammation (BALF cytology or biomarkers, or on molecular imaging PET).</td></tr><tr><td rowspan="1" colspan="1">Acute lung injury (ALI)</td><td rowspan="1" colspan="1">A clinically defined set of parameters similar to ARDS, but with less severe effects on blood oxygenation.<sup>
+<xref rid="bibr13-10406387261418009" ref-type="bibr">13</xref>
+</sup></td></tr><tr><td rowspan="1" colspan="1">Experimental ALI in animals</td><td rowspan="1" colspan="1">A combination of histologic and physiologic parameters. The presence of 3 of the 4 parameters, histologic evidence of tissue injury, non-cardiogenic pulmonary edema, inflammation, and physiologic dysfunction.<sup>
+<xref rid="bibr106-10406387261418009" ref-type="bibr">106</xref>
+</sup></td></tr><tr><td rowspan="1" colspan="1">Systemic inflammatory response syndrome (SIRS)</td><td rowspan="1" colspan="1">A clinical syndrome associated with a systemic inflammatory response that may have an infectious or non-infectious cause.<sup>
+<xref rid="bibr96-10406387261418009" ref-type="bibr">96</xref>
+</sup></td></tr><tr><td rowspan="1" colspan="1">Sepsis</td><td rowspan="1" colspan="1">Life-threatening organ dysfunction caused by a dysregulated host response to infection.<sup>
+<xref rid="bibr138-10406387261418009" ref-type="bibr">138</xref>
+</sup></td></tr><tr><td rowspan="1" colspan="1">Non-cardiogenic pulmonary edema (NCPE)</td><td rowspan="1" colspan="1">The abnormal fluid accumulation in the lung interstitium or alveolar spaces that is not caused by cardiogenic causes or fluid overload.<sup>
+<xref rid="bibr152-10406387261418009" ref-type="bibr">152</xref>
+</sup></td></tr></tbody></table></alternatives><table-wrap-foot><fn id="table-fn1-10406387261418009"><label>*</label><p>This definition does not differentiate between vetALI and vetARDS. Revised vetARDS and related definitions are expected to be published in 2026.</p></fn></table-wrap-foot></table-wrap><p>ARDS may develop from progression of other clinical syndromes, such as sepsis, acute lung injury (<bold>ALI</bold>) or veterinary ALI, systemic inflammatory response syndrome (<bold>SIRS</bold>), or non-cardiogenic pulmonary edema (<bold>NCPE</bold>; <xref rid="table1-10406387261418009" ref-type="table">Table 1</xref>). SIRS, aspiration pneumonia, and sepsis were the most common causes of vetALI/vetARDS in dogs and cats presented to a U.S. Intensive Care Unit (ICU).<sup>
+<xref rid="bibr8-10406387261418009" ref-type="bibr">8</xref>
+</sup> Pneumonia and sepsis were the 2 leading causes of ARDS in human ICU patients.<sup>
+<xref rid="bibr127-10406387261418009" ref-type="bibr">127</xref>
+</sup> Experimental large mammal models of ARDS, predominantly canine and ovine, are used for human translational clinical research.<sup><xref rid="bibr54-10406387261418009" ref-type="bibr">54</xref>,<xref rid="bibr124-10406387261418009" ref-type="bibr">124</xref>,<xref rid="bibr146-10406387261418009" ref-type="bibr">146</xref></sup></p><p>Historically, ARDS and DAD were thought to be universal pathways of tissue dysfunction independent of the initiating cause. Experimental models have identified therapeutic targets that reduce the severity of ARDS; however, those potential therapies have often failed in clinical trials. In human cases of ARDS, reduced ventilator tidal volume, plateau pressure, and driving pressure have improved outcomes<sup><xref rid="bibr1-10406387261418009" ref-type="bibr">1</xref>,<xref rid="bibr3-10406387261418009" ref-type="bibr">3</xref></sup>; however, supportive treatment has been the mainstay.<sup>
+<xref rid="bibr23-10406387261418009" ref-type="bibr">23</xref>
+</sup> The lack of translational relevance of pre-clinical ARDS models to the clinics has re-focused research on clinical cases of ARDS and DAD. In humans, post hoc analysis of 6 cohorts of randomly controlled clinical trials separated ARDS cases into 2 <italic toggle="yes">subphenotypes</italic>—a P1 hypoinflammatory phenotype and a P2 hyperinflammatory phenotype.<sup><xref rid="bibr17-10406387261418009" ref-type="bibr">17</xref>,<xref rid="bibr24-10406387261418009" ref-type="bibr">24</xref>,<xref rid="bibr25-10406387261418009" ref-type="bibr">25</xref>,<xref rid="bibr43-10406387261418009" ref-type="bibr">43</xref>,<xref rid="bibr55-10406387261418009" ref-type="bibr">55</xref>,<xref rid="bibr132-10406387261418009" ref-type="bibr">132</xref>,<xref rid="bibr140-10406387261418009" ref-type="bibr">140</xref></sup> P2 human patients have higher levels of IL6, IL8, and sTNFR1 and experience a clinically more severe state of shock. These subphenotypes have also been recreated on analysis of bronchoalveolar lavage fluid.<sup>
+<xref rid="bibr129-10406387261418009" ref-type="bibr">129</xref>
+</sup> On the basis of a meta-analysis of clinical trials, an expert panel recommended specific treatments for patients with a hyperinflammatory subphenotype. These patients benefited most from anti-inflammatory simvastatin treatment, which has endothelial-stabilizing properties, higher positive end-expiratory pressure, and a liberal fluid strategy, compared with hypoinflammatory ARDS patients.<sup>
+<xref rid="bibr69-10406387261418009" ref-type="bibr">69</xref>
+</sup> These treatment recommendations underscore the importance of subphenotype-targeted therapy and the potential for precision medicine approaches to improve outcomes.</p><p>For veterinary species, ARDS subphenotypes have been re-created in a pre-clinical ovine experimental model with broadly similar features of hyperinflammatory and hypoinflammatory phenotypes.<sup><xref rid="bibr112-10406387261418009" ref-type="bibr">112</xref>,<xref rid="bibr160-10406387261418009" ref-type="bibr">160</xref></sup> Subphenotypes of ARDS in dogs and cats have not been defined.</p><p>Variation in ARDS is now thought to occur on etiologic, physiologic, and biological levels.<sup><xref rid="bibr18-10406387261418009" ref-type="bibr">18</xref>,<xref rid="bibr127-10406387261418009" ref-type="bibr">127</xref></sup> Although the classifications have an arbitrary basis, they link to clinical test and therapeutic outcomes, highlighting potentially treatable traits that may be modeled experimentally.<sup>
+<xref rid="bibr18-10406387261418009" ref-type="bibr">18</xref>
+</sup> Mining clinical information for pre-clinical biomarkers has been successful in sepsis research; specific biomarkers related to sepsis mortality in children were predictive of mortality in mice challenged with experimental sepsis.<sup>
+<xref rid="bibr166-10406387261418009" ref-type="bibr">166</xref>
+</sup> Understanding subphenotypes of heterogeneous conditions may improve the analysis of pre-clinical models and, ultimately, the development of new therapeutic strategies. With that aim, the European Respiratory Society chose a research target to further divide ARDS subphenotypes into <italic toggle="yes">endotypes</italic>, producing discriminating groups based on multidimensional clinically measurable traits with a distinct pathophysiology.<sup>
+<xref rid="bibr69-10406387261418009" ref-type="bibr">69</xref>
+</sup></p><p>The pursuit of ARDS endotypes is facilitated by advances in molecular techniques, such as single-cell multi-omics and spatial transcriptomics. These tools have revealed that, even with similar clinical manifestations, different causes of ARDS induce heterogeneous cellular and molecular signatures in epithelial, endothelial, and inflammatory cells.<sup>
+<xref rid="bibr103-10406387261418009" ref-type="bibr">103</xref>
+</sup> Endotypes classified by mechanism of primary damage have been proposed, grouped into epithelial injury, endothelial injury, angiopathy, systemic host response, and local host response.<sup>
+<xref rid="bibr18-10406387261418009" ref-type="bibr">18</xref>
+</sup></p><p>For veterinary patients, the aim of subclassification of ARDS cases into endotypes is to lay the groundwork for developing targeted treatment trials and point-of-care testing. Veterinary diagnosticians working in pathology or interfacing fields can contribute to the creation and analysis of these data. Developing our understanding of the lesions initiated by ARDS endotypes will contribute to that goal. After reading this review, readers should be able to:</p><list list-type="bullet" id="list1-10406387261418009"><list-item><p>Describe the histologic features of the classical phases of DAD.</p></list-item><list-item><p>Differentiate the subphenotypes and endotypes of ARDS.</p></list-item><list-item><p>Describe the classification of ARDS endotypes using examples from canine and feline pathology.</p></list-item></list><sec id="section1-10406387261418009"><title>The histologic features of the phases of DAD</title><p>The phases of DAD occur within a defined sequence (<bold>
+<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1</xref>
+</bold>; <bold>
+<xref rid="table2-10406387261418009" ref-type="table">Table 2</xref>
+</bold>).<sup>
+<xref rid="bibr27-10406387261418009" ref-type="bibr">27</xref>
+</sup> The initial injury initiates an exudative phase (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1A–D</xref>), which may last 0–7 d; followed by a proliferative phase of repair (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1E</xref>, <xref rid="fig1-10406387261418009" ref-type="fig">1F</xref>), commencing 3–7 d after the injury.<sup>
+<xref rid="bibr83-10406387261418009" ref-type="bibr">83</xref>
+</sup> Depending on the severity of the injury, the lesion may resolve after the proliferative phase; or, if more extensive or severe, it will progress to the fibrosing stage, with fibrosis becoming extensive at 14 d post injury (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1G</xref>, <xref rid="fig1-10406387261418009" ref-type="fig">1H</xref>).<sup>
+<xref rid="bibr83-10406387261418009" ref-type="bibr">83</xref>
+</sup></p><fig position="float" id="fig1-10406387261418009" orientation="portrait"><label>Figure 1.</label><caption><p>Classical histologic features of diffuse alveolar damage in dogs and cats. H&amp;E. <bold>A.</bold> Hyaline membranes (arrows) in alveolar spaces, secondary to pulmonary hypertension associated with a congenital heart defect in a dog. <bold>B.</bold> Edema of alveolar septa, secondary to pulmonary thrombosis associated with renal amyloidosis in a dog. <bold>C.</bold> Neutrophil infiltrates in alveolar septa and alveolar spaces, acute interstitial pneumonia with concurrent abdominal necrotizing lymphadenitis, suspected to be caused by feline infectious peritonitis in a cat. <bold>D.</bold> Pulmonary thrombus with concurrent intestinal lymphoma in a dog. <bold>E.</bold> Interstitial (long arrow) and airway (short arrow) fibroblast proliferation; inhaled foreign body in a dog. <bold>F.</bold> Type II pneumocyte hyperplasia (arrows); inhaled foreign body in a dog. <bold>G.</bold> Chronic interstitial fibrosis with loss of air space and infiltration of mixed inflammatory cells; chronic pulmonary hypertension in a dog. <bold>H.</bold> Vascular remodeling as a result of chronic pulmonary hypertension in a dog.</p></caption><alt-text>The images show various histological features of lung tissue in dogs and cats, with each panel labeled with a D or a letter indicating different conditions. Panels A-F depict characteristic features of various lung conditions.</alt-text><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_10406387261418009-fig1.jpg"/></fig><table-wrap position="float" id="table2-10406387261418009" orientation="portrait"><label>Table 2.</label><caption><p>Stages and key histologic features of diffuse alveolar damage.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_10406387261418009-table2.jpg"/><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Stage</th><th align="center" rowspan="1" colspan="1">Key histologic features</th></tr></thead><tbody><tr><td rowspan="4" colspan="1">Exudative (acute)</td><td rowspan="1" colspan="1">Hyaline membranes along alveolar septa (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1A</xref>)</td></tr><tr><td rowspan="1" colspan="1">Damage to alveolar septa, observed as interstitial and intra-alveolar edema ± hemorrhage (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1B</xref>)</td></tr><tr><td rowspan="1" colspan="1">± Neutrophilic infiltrates (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1C</xref>)</td></tr><tr><td rowspan="1" colspan="1">± Thrombosis of pulmonary vessels (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1D</xref>)</td></tr><tr><td rowspan="4" colspan="1">Proliferative/organizing (subacute)</td><td rowspan="1" colspan="1">Type II pneumocytes undergo hyperplasia (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1F</xref>)</td></tr><tr><td rowspan="1" colspan="1">Type II pneumocytes secrete new basement membrane, if required</td></tr><tr><td rowspan="1" colspan="1">Mononuclear cells infiltrate in the interstitium</td></tr><tr><td rowspan="1" colspan="1">Fibroblasts and myofibroblasts proliferate in the interstitium, with rare focal involvement of airspaces (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1E</xref>)</td></tr><tr><td rowspan="4" colspan="1">Fibrosing (chronic)</td><td rowspan="1" colspan="1">Extensive fibrosis of alveolar septa or intra-alveolar spaces with proliferation of fibroblasts and myofibroblasts (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1G</xref>)</td></tr><tr><td rowspan="1" colspan="1">Persistence of type II pneumocytes</td></tr><tr><td rowspan="1" colspan="1">± Squamous metaplasia of airway or alveolar epithelia</td></tr><tr><td rowspan="1" colspan="1">Vascular remodeling in areas of thrombosis (<xref rid="fig1-10406387261418009" ref-type="fig">Fig. 1H</xref>)</td></tr></tbody></table></alternatives></table-wrap><sec id="section2-10406387261418009"><title>Exudative (acute) stage</title><p>Hyaline membranes are an essential feature of DAD.<sup><xref rid="bibr26-10406387261418009" ref-type="bibr">26</xref>,<xref rid="bibr27-10406387261418009" ref-type="bibr">27</xref></sup> However, if the damage is &lt;24 h old, histologic changes may be minimal. Furthermore, regardless of time post injury, hyaline membranes in experimental animal models of acute lung damage are variable; therefore, diagnosing experimental acute lung injury in the absence of hyaline membranes is possible but requires supporting physiologic data (<xref rid="table1-10406387261418009" ref-type="table">Table 1</xref>).<sup>
+<xref rid="bibr106-10406387261418009" ref-type="bibr">106</xref>
+</sup> In veterinary diagnostic cases, histology suggesting acute lung damage—particularly in the absence of hyaline membranes—requires integration with the clinical context to achieve a diagnosis. This multidisciplinary approach is essential because of the nonspecific nature of the component histologic features.</p></sec><sec id="section3-10406387261418009"><title>Proliferative or organizing (subacute) stage</title><p>Type II pneumocyte hyperplasia is an increase in cell number with concurrent hypertrophy. The hyperplastic type II pneumocytes may also demonstrate cellular atypia,<sup>
+<xref rid="bibr27-10406387261418009" ref-type="bibr">27</xref>
+</sup> including cytomegaly, karyomegaly, pleomorphism, and multinucleation.<sup>
+<xref rid="bibr165-10406387261418009" ref-type="bibr">165</xref>
+</sup> Type II pneumocyte hyperplasia occurs initially at 2–3 d post insult, becoming extensive at 7 d post insult.<sup>
+<xref rid="bibr83-10406387261418009" ref-type="bibr">83</xref>
+</sup> Individualized hypertrophied type II pneumocytes mimic reactive macrophages and may only be distinguishable by cytokeratin immunohistochemistry (IHC).<sup>
+<xref rid="bibr29-10406387261418009" ref-type="bibr">29</xref>
+</sup> TGFβ produced by injured type II pneumocytes and macrophages initiates myofibroblast and fibroblast activation and collagen deposition.<sup>
+<xref rid="bibr58-10406387261418009" ref-type="bibr">58</xref>
+</sup></p></sec><sec id="section4-10406387261418009"><title>Fibrosing (chronic) stage</title><p>Fibroblasts and myofibroblasts proliferate within alveolar septa and infiltrate intra-alveolar fibrin, thereby generating extensive granulation tissue and contributing to fibrotic lung disease.<sup>
+<xref rid="bibr27-10406387261418009" ref-type="bibr">27</xref>
+</sup> The fibrosed alveolar exudates eventually get epithelialized and remodeled into the interstitium. Paracrine signaling from interstitial fibroblasts and alveolar macrophages can prevent type II pneumocytes from differentiating into type I pneumocytes.<sup>
+<xref rid="bibr156-10406387261418009" ref-type="bibr">156</xref>
+</sup> The production of TGFβ from alveolar macrophages and tissue factor from injured endothelial cells induces the recruitment of fibroblasts to the alveolar space, followed by deposition of collagen.<sup><xref rid="bibr58-10406387261418009" ref-type="bibr">58</xref>,<xref rid="bibr153-10406387261418009" ref-type="bibr">153</xref></sup> Depending on the extent of damage and whether injury is ongoing, collagen deposition may contribute to repair of the alveolar barrier or may lead to extensive fibrosis, resulting in a permanent decrease in lung function.</p></sec></sec><sec id="section5-10406387261418009"><title>Pathophysiology of ARDS endotypes</title><p>The aim for both human and veterinary medicine is to use the ARDS endotypes to improve diagnostic and therapeutic precision in the treatment of ARDS. The premise of the ARDS endotypes is that original injury confers a retained molecular signature to the ARDS process that can be differentiated from other types of primary injury. Based on the foundation of the ARDS subphenotypes in people, ARDS etiologies were classified into 5 prospective endotypes (<bold>
+<xref rid="fig2-10406387261418009" ref-type="fig">Fig. 2</xref>
+</bold>),<sup>
+<xref rid="bibr18-10406387261418009" ref-type="bibr">18</xref>
+</sup> noted below, but the molecular signatures of these endotypes remain a current area of research.</p><list list-type="order" id="list2-10406387261418009"><list-item><p>Epithelial—alveolar epithelial cells are injured, impairing fluid clearance.</p></list-item><list-item><p>Endothelial—vascular barrier disruption.</p></list-item><list-item><p>Local inflammatory response—focal airway or interstitial lung damage propagate to diffuse alveolar injury.</p></list-item><list-item><p>Angiopathy—multi-organ or systemic pro-thrombotic endothelial phenotype leads to microvascular injury.</p></list-item><list-item><p>Systemic inflammatory response—ARDS develops secondary to systemic vascular dysregulation induced by systemic insults, such as sepsis or pancreatitis.</p></list-item></list><fig position="float" id="fig2-10406387261418009" orientation="portrait"><label>Figure 2.</label><caption><p>Hallmark aspects of distinct acute respiratory distress syndrome endotypes. <bold>Epithelial endotype: 1.</bold> Physiologically, tight junctions between epithelial cells restrict fluid movement, and alveolar fluid is removed by water channels on pneumocytes. Pneumocyte damage decreases water removal from the alveolar space and reduces expression of junctional proteins. <bold>2.</bold> Pneumocyte death leads to incomplete barrier function at the alveolar epithelium. <bold>3.</bold> Alveolar edema accumulates. <bold>4.</bold> Alveolar macrophages are activated by damaged pneumocytes releasing MCP1 and IL8. The activated macrophages then release TNF-related apoptosis-inducing ligand (TRAIL). <bold>5.</bold> Type II pneumocytes undergo hyperplasia to repair the epithelial barrier. <bold>Endothelial endotype: 6.</bold> Damaged and dying endothelial cells expose the basement membrane, initiating coagulation. <bold>7.</bold> Depending on species and previous damage, pulmonary intravascular macrophages (PIMs) may become active. <bold>8.</bold> Expression of adhesion molecules and release of chemokines results in neutrophil sequestration. <bold>9.</bold> Prothrombotic factors promote platelet activation. <bold>Local inflammatory response endotype: (1–9)</bold> features both epithelial and endothelial endotypes. <bold>10.</bold> Damage to the epithelial and endothelial layers exacerbates both inflammation and tissue dysfunction. <bold>11.</bold> Activated macrophages and neutrophils accumulate in the alveolus, contributing to tissue damage through reactive oxygen species (ROS) generation and neutrophil NETosis. <bold>12.</bold> Activated leukocytes infiltrate the interstitium further disrupting gas exchange. <bold>Systemic inflammatory response endotype: 13.</bold> Circulatory inflammatory mediators and immunostimulatory molecules (PAMPS/DAMPS/cytokines and activated complement) arrive from remote inflammation and can cause endothelial cell apoptosis. <bold>14.</bold> Extensive regions of the endothelium are in a pro-thrombotic state. Induction of coagulation leads to clotting and potential dead space generation. <bold>15.</bold> When damaged epithelial cells are not replaced efficiently, fibroblasts are recruited and fibrosis occurs. <bold>16.</bold> Efferocytosis of neutrophils by alveolar macrophages is suppressed, leading to bystander tissue damage. <bold>Angiopathy endotype: 17.</bold> Vasoconstriction reduces blood flow and increases blood pressure. <bold>18.</bold> Platelets, RBCs, and other insoluble blood components are deposited on endothelial cells, forming microthrombi. <bold>19.</bold> SARS-CoV-2 induces the angiopathy endotype. <bold>20.</bold> Further endothelial damage is induced by cytokines released by damaged endothelial cells.</p></caption><alt-text>Localized and systemic acute respiratory distress syndromes. Epithelial endotype: 1-5. Endothelial endotype: 6-9. Local inflammatory response endotype: 10-12. Systemic inflammatory response endotype: 13-16. Angiopathy endotype: 17-20.</alt-text><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_10406387261418009-fig2.jpg"/></fig><p>Determining the unique features of different endotypes is challenging because of the close spatial and functional relationships between the lung epithelial and endothelial cells, which are closely opposed on either side of a fused basement membrane to optimize gas exchange.<sup>
+<xref rid="bibr79-10406387261418009" ref-type="bibr">79</xref>
+</sup> Alveolar edema can be initiated through endothelial or epithelial changes. Endothelial activation and damage increases vascular permeability.<sup>
+<xref rid="bibr114-10406387261418009" ref-type="bibr">114</xref>
+</sup> Alveolar epithelial damage decreases alveolar fluid clearance through a loss of ion transporters and disruption to impermeable tight junctions.<sup><xref rid="bibr105-10406387261418009" ref-type="bibr">105</xref>,<xref rid="bibr107-10406387261418009" ref-type="bibr">107</xref></sup> To further complicate the distinction between endotypes, primary damage in one compartment can induce inflammation in another compartment by releasing danger-associated molecular patterns (<bold>DAMPs</bold>), secreting cytokines sensed by other cell types, or causing off-target immune-induced lesions.<sup>
+<xref rid="bibr77-10406387261418009" ref-type="bibr">77</xref>
+</sup> An example includes early-phase COVID pneumonia in people, in which COVID-19–infected alveolar epithelial cells produce the transcription factor STAT3 that induces hyperexpression of indoleamine-2,3-dioxygenase 1 (IDO) by endothelial cells. This results in pulmonary vessel dilation, diffusion-perfusion mismatch, and local tissue hypoxia.<sup>
+<xref rid="bibr32-10406387261418009" ref-type="bibr">32</xref>
+</sup> Another example is the expression of E-selectin by activated lung endothelial cells. This facilitates neutrophil infiltration into the pulmonary interstitium,<sup>
+<xref rid="bibr151-10406387261418009" ref-type="bibr">151</xref>
+</sup> contributing to secondary necrosis of alveolar epithelial cells.<sup>
+<xref rid="bibr99-10406387261418009" ref-type="bibr">99</xref>
+</sup> Multi-layered cross-talk also explains why DAD, caused by heterogeneous processes, quickly progresses to morphologic homogeneity. For each ARDS endotype, we explore the potential mechanisms contributing to the early injury responsible for initiating the ARDS process. We then discuss veterinary conditions that may result in ARDS and explore how the ARDS endotypes may be applied to those examples (<bold>
+<xref rid="table3-10406387261418009" ref-type="table">Table 3</xref>
+</bold>; <xref rid="fig2-10406387261418009" ref-type="fig">Fig. 2</xref>).</p><table-wrap position="float" id="table3-10406387261418009" orientation="portrait"><label>Table 3.</label><caption><p>Acute respiratory distress syndrome (ARDS) endotypes with clinical examples from cats and dogs.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_10406387261418009-table3.jpg"/><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">ARDS endotype</th><th align="center" rowspan="1" colspan="1">Pathophysiology</th><th align="center" rowspan="1" colspan="1">Example</th><th align="center" rowspan="1" colspan="1">Features in DAD</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Epithelial</td><td rowspan="1" colspan="1">Primary injury targets alveolar epithelial cells</td><td rowspan="1" colspan="1">Feline calicivirus<break/>Canine influenza<break/>Ventilator injury<break/>Surfactant issues</td><td rowspan="1" colspan="1">Pneumocyte necrosis<break/>Alveolar edema<break/>URT and airway epithelial may be affected</td></tr><tr><td rowspan="1" colspan="1">Endothelial</td><td rowspan="1" colspan="1">Primary injury targets lung endothelial cells</td><td rowspan="1" colspan="1">Uremic pneumonitis</td><td rowspan="1" colspan="1">Reactive endothelial cells<break/>Interstitial and alveolar edema<break/>Neutrophil sequestration in vessels<break/>Thrombosis</td></tr><tr><td rowspan="1" colspan="1">Local inflammatory response</td><td rowspan="1" colspan="1">The inflammatory focus is within the lung and includes nonspecific damage to multiple cell types</td><td rowspan="1" colspan="1">Extension of bronchopneumonia<xref rid="table-fn3-10406387261418009" ref-type="table-fn">*</xref></td><td rowspan="1" colspan="1">Indiscriminate cell damage, affecting multiple anatomic compartments</td></tr><tr><td rowspan="1" colspan="1">Angiopathy</td><td rowspan="1" colspan="1">Vascular dysregulation or lesions result in lung microthrombi in the absence of primary extravascular inflammation</td><td rowspan="1" colspan="1">Not applicable, see text for discussion</td><td rowspan="1" colspan="1">Microthrombi<break/>Vessel fibrinoid necrosis</td></tr><tr><td rowspan="1" colspan="1">Systemic inflammatory response</td><td rowspan="1" colspan="1">An extra-pulmonary inflammatory focus caused systemic activation of inflammation</td><td rowspan="1" colspan="1">Sepsis<break/>Pancreatitis</td><td rowspan="1" colspan="1">Pulmonary edema<break/>Sequestration of neutrophils in lung<break/>Lack of airway involvement</td></tr></tbody></table></alternatives><table-wrap-foot><fn id="table-fn2-10406387261418009"><p>DAD = diffuse alveolar damage.</p></fn><fn id="table-fn3-10406387261418009"><label>*</label><p>As discussed in the text, bronchopneumonia may also cause a systemic inflammatory response ARDS endotype by inducing sepsis.</p></fn></table-wrap-foot></table-wrap><sec id="section6-10406387261418009"><title>Epithelial endotype</title><p>In the epithelial endotype, the primary insult damages alveolar epithelial cells. Both type I and type II pneumocytes play roles in the removal of alveolar fluid, via expression of ion transporters and water channels.<sup>
+<xref rid="bibr128-10406387261418009" ref-type="bibr">128</xref>
+</sup> Paracrine signaling—for example, by catecholamines—can increase alveolar fluid clearance. Cell injury results in down-regulation or loss of transporters and decreased expression of tight and adherens junctional proteins, resulting in alveolar edema.<sup><xref rid="bibr65-10406387261418009" ref-type="bibr">65</xref>,<xref rid="bibr107-10406387261418009" ref-type="bibr">107</xref></sup> Type I pneumocytes are very sensitive to injury, including biomechanical factors such as alveolar stretch.<sup>
+<xref rid="bibr108-10406387261418009" ref-type="bibr">108</xref>
+</sup> Activation of alveolar macrophages induces release of TNF-related apoptosis-inducing ligand (TRAIL), which results in the paracrine-initiated apoptosis of alveolar epithelial cells, further potentiating the primary damage.<sup>
+<xref rid="bibr73-10406387261418009" ref-type="bibr">73</xref>
+</sup> Damaged alveolar epithelial cells release cellular proteins that, alongside surfactant and plasma proteins, contribute to hyaline membrane formation.<sup>
+<xref rid="bibr147-10406387261418009" ref-type="bibr">147</xref>
+</sup> Activated alveolar epithelial cells also recruit leukocytes independently of alveolar macrophage signaling through the release of the chemokine monocyte chemoattractant protein 1 (MCP1) and IL8.<sup>
+<xref rid="bibr150-10406387261418009" ref-type="bibr">150</xref>
+</sup></p></sec><sec id="section7-10406387261418009"><title>Endothelial endotype</title><p>In the endothelial endotype, processes cause primary damage to lung vascular endothelial cells, resulting in dysregulation of lung function that ultimately progresses to ARDS. Endothelial cells have multiple key functions in lung homeostasis that may be dysregulated in ARDS and DAD. These functions include water transport out of vessels and production of inflammatory and vasoactive compounds.<sup><xref rid="bibr101-10406387261418009" ref-type="bibr">101</xref>,<xref rid="bibr111-10406387261418009" ref-type="bibr">111</xref></sup> Endothelial cells respond to injury and inflammation by transforming from an anti-adhesive, low-permeability barrier to an adhesive, high-permeability layer. This transformation is achieved through expression of adhesion molecules and pro-thrombotic activators, and response to (and paracrine production of) vascular and inflammatory mediators, such as TNF, IL8, and angiotensin II. Heterogeneity in the responses from spatially distinct areas in the lung is influenced by the local microenvironment,<sup>
+<xref rid="bibr101-10406387261418009" ref-type="bibr">101</xref>
+</sup> potentially contributing to the multifocal distribution of tissue injury in DAD.</p><p>Endothelial damage exposes the basement membrane and initiates coagulation, facilitating the development of ARDS and DAD, because activated platelets are effective activators of neutrophils.<sup>
+<xref rid="bibr21-10406387261418009" ref-type="bibr">21</xref>
+</sup> Inhibition of platelet-derived neutrophil activation in an experimental mouse model of acute lung injury reduced neutrophil recruitment, lung permeability, and improved survival.<sup>
+<xref rid="bibr170-10406387261418009" ref-type="bibr">170</xref>
+</sup> Mechanical factors also increase the sequestration of activated neutrophils in alveolar capillaries. Activated neutrophils undergo cytoskeletal re-arrangements that make them more resistant to deformation when traveling through alveolar capillaries that are narrower than a single neutrophil.<sup><xref rid="bibr22-10406387261418009" ref-type="bibr">22</xref>,<xref rid="bibr47-10406387261418009" ref-type="bibr">47</xref></sup> The loss of elasticity—combined with changes in expression of endothelial adhesion molecules—facilitates cross-talk between endothelial cells and neutrophils, priming neutrophils to emigrate into the lung tissue.<sup>
+<xref rid="bibr22-10406387261418009" ref-type="bibr">22</xref>
+</sup></p></sec><sec id="section8-10406387261418009"><title>Local inflammatory response endotype</title><p>Lung inflammation that extends locally may damage the pulmonary interstitium; and if severe, it may induce ARDS and/or DAD. Induction of ARDS and DAD in this way is predominantly secondary to airway inflammation. Inflammation in airspaces may directly or indirectly damage epithelial cells—for example, when neutrophilic exudates release reactive oxygen species (ROSs) or activate alveolar macrophages. Alveolar macrophages are central modulators of alveolar inflammation by controlling immune responses and epithelial barrier permeability, and by influencing apoptosis or necrosis of alveolar epithelial cells.<sup>
+<xref rid="bibr119-10406387261418009" ref-type="bibr">119</xref>
+</sup></p></sec><sec id="section9-10406387261418009"><title>Angiopathy ARDS endotype</title><p>In the angiopathy endotype, endothelial dysfunction results in vasoconstriction and a procoagulant state, potentially inducing microthrombi and causing organ ischemia. The ARDS angiopathy subgroup primarily reflects the angiopathy diagnosed by imaging in human patients with COVID-19.<sup><xref rid="bibr30-10406387261418009" ref-type="bibr">30</xref>,<xref rid="bibr118-10406387261418009" ref-type="bibr">118</xref></sup> In these patients, SARS-CoV-2–infected endothelial cells result in lung angiopathy and microthrombosis.<sup>
+<xref rid="bibr154-10406387261418009" ref-type="bibr">154</xref>
+</sup> Interactions between complement and tissue factor–enriched neutrophil extracellular traps (<bold>NETs</bold>) is one mechanism by which SARS-CoV-2 induces thrombotic microangiopathy.<sup>
+<xref rid="bibr141-10406387261418009" ref-type="bibr">141</xref>
+</sup> The Syrian golden hamster model of SARS-CoV-2 infection recapitulates the microangiopathy with primary endothelial damage, subsequent platelet aggregation, and perivascular and subendothelial macrophage infiltration.<sup>
+<xref rid="bibr9-10406387261418009" ref-type="bibr">9</xref>
+</sup> Felids are susceptible to natural and experimental infection with SARS-CoV-2, whereas dogs are relatively resistant.<sup>
+<xref rid="bibr134-10406387261418009" ref-type="bibr">134</xref>
+</sup> SARS-CoV-2 naturally infected domestic cats or nondomestic felids did not have pulmonary microthrombotic changes at postmortem examination.<sup><xref rid="bibr53-10406387261418009" ref-type="bibr">53</xref>,<xref rid="bibr117-10406387261418009" ref-type="bibr">117</xref></sup></p><p>Outside of SARS-CoV-2 models, angiopathies as a primary cause of vetARDS are less well-recognized, partly because most primary veterinary vasculopathies could be classified as an endothelial endotype. Potentially relevant angiopathies for this endotype could include disseminated intravascular coagulation, progressing to ARDS not associated with sepsis or pneumonia.<sup><xref rid="bibr42-10406387261418009" ref-type="bibr">42</xref>,<xref rid="bibr45-10406387261418009" ref-type="bibr">45</xref></sup> Severe cases of babesiosis occasionally result in ARDS,<sup><xref rid="bibr37-10406387261418009" ref-type="bibr">37</xref>,<xref rid="bibr45-10406387261418009" ref-type="bibr">45</xref>,<xref rid="bibr95-10406387261418009" ref-type="bibr">95</xref></sup> and some causes of NCPE that progress to ARDS may be relevant to this endotype.<sup>
+<xref rid="bibr165-10406387261418009" ref-type="bibr">165</xref>
+</sup> Cases of canine cutaneous and renal glomerular vasculopathy have not been associated with substantial lung involvement.<sup>
+<xref rid="bibr74-10406387261418009" ref-type="bibr">74</xref>
+</sup> Considering the low incidence of angiopathies not otherwise attributed to primary endothelial injury in veterinary medicine, we suggest it may be more appropriate to consider the angiopathy vetARDS endotype as a subset of the endothelial endotype, rather than a distinct group.</p><p>Clotting dysfunction is a known component of ARDS. Consistent differences in coagulation parameters are present between the P1 hypoinflammatory and P2 hyperinflammatory ARDS subphenotypes in humans, with P2 patients having elevated procoagulant and antifibrinolytic markers.<sup>
+<xref rid="bibr98-10406387261418009" ref-type="bibr">98</xref>
+</sup> However, in ARDS, complement activation exacerbates inflammation induced by other primary triggers—rather than complement dysfunction being the primary disease.<sup>
+<xref rid="bibr7-10406387261418009" ref-type="bibr">7</xref>
+</sup> In veterinary medicine, this is corroborated by the finding that primary coagulopathies are not considered a risk factor for canine vetARDS.<sup>
+<xref rid="bibr42-10406387261418009" ref-type="bibr">42</xref>
+</sup></p></sec><sec id="section10-10406387261418009"><title>Systemic inflammatory response endotype</title><p>In ARDS developing from sepsis or SIRS, a pre-existing systemic inflammatory response and endothelial activation are present. The pathogenesis of the endothelial endotype also applies here and because of widespread endothelial activation, septic-ARDS cases are at high risk of systemic circulatory dysfunction. Sepsis and SIRS also amplify inflammation through the neuroendocrine-immune network, supporting further widespread homeostatic dysfunction and inflammation. Septic-ARDS and SIRS-ARDS include endothelial injury, pulmonary edema, cell death, oxidative stress, pulmonary microcirculation dysfunction, cytokine release, inflammatory signaling pathways, complement activation, and coagulation.<sup><xref rid="bibr109-10406387261418009" ref-type="bibr">109</xref>,<xref rid="bibr169-10406387261418009" ref-type="bibr">169</xref></sup> Some of these factors are explored in more detail in Part 2, where we describe the subsequent cellular processes that follow the primary damage.<sup>
+<xref rid="bibr165-10406387261418009" ref-type="bibr">165</xref>
+</sup></p></sec><sec id="section11-10406387261418009"><title>Endothelial injury and pulmonary edema</title><p>The key feature in the progression of sepsis to septic ARDS is the sustained increase in pulmonary vascular permeability.<sup>
+<xref rid="bibr169-10406387261418009" ref-type="bibr">169</xref>
+</sup> Single-cell RNA sequencing of peripheral blood macrophages from human sepsis patients with and without ARDS had different expression patterns. ARDS patients had significantly upregulated genes related to endothelial barrier disruption, interferon responses, and fibrosis and genes that block neutrophil clearance.<sup>
+<xref rid="bibr80-10406387261418009" ref-type="bibr">80</xref>
+</sup> Sheep exposed to bacterial pneumonia–induced sepsis progressed to ARDS with pulmonary vascular hyperpermeability caused by vascular endothelial growth factor (<bold>VEGF</bold>) overexpression.<sup>
+<xref rid="bibr93-10406387261418009" ref-type="bibr">93</xref>
+</sup> In a mouse model of ALI-sepsis, expression of angiogenic genes <italic toggle="yes">Ang1</italic>, <italic toggle="yes">Tie2</italic>, and <italic toggle="yes">Vegfr2</italic> was reduced in the lung, kidney, and liver, which was associated with increasing capillary permeability and systemic dysregulation of vascular endothelial integrity.<sup>
+<xref rid="bibr15-10406387261418009" ref-type="bibr">15</xref>
+</sup></p></sec><sec id="section12-10406387261418009"><title>Cell death and oxidative stress</title><p>Cell-death pathways are activated during sepsis and SIRS. In a mouse model of sepsis-induced lung injury, caspase-dependent apoptosis and pyroptosis of pulmonary microvascular endothelial cells contributed to tissue injury.<sup><xref rid="bibr31-10406387261418009" ref-type="bibr">31</xref>,<xref rid="bibr67-10406387261418009" ref-type="bibr">67</xref></sup> Conversely, sepsis extends the lifespan of neutrophils through suppression of neutrophil cell death and debris clearance pathways. Human cases of septic shock and sepsis-ARDS have significantly lower rates of neutrophil apoptosis compared with uncomplicated sepsis, non-septic ventilated patients (including ARDS patients), and healthy controls.<sup>
+<xref rid="bibr59-10406387261418009" ref-type="bibr">59</xref>
+</sup> The finding has been recapitulated in ARDS patients, where genes that block neutrophil clearance were upregulated.<sup>
+<xref rid="bibr80-10406387261418009" ref-type="bibr">80</xref>
+</sup></p><p>During sepsis and SIRS, redox homeostasis is disrupted, resulting in oxidative stress. ROSs produced by NADPH oxidase complexes in neutrophils are a major contributor to the disruption.<sup><xref rid="bibr33-10406387261418009" ref-type="bibr">33</xref>,<xref rid="bibr121-10406387261418009" ref-type="bibr">121</xref></sup> Oxidative stress induces a prothrombotic state in lung endothelial cells, while simultaneously impairing vasodilation, increasing capillary permeability, and increasing leukocyte and platelet endothelial adhesion.<sup>
+<xref rid="bibr81-10406387261418009" ref-type="bibr">81</xref>
+</sup> These factors increase the likelihood of lung capillary endothelial injury.</p></sec><sec id="section13-10406387261418009"><title>Microvascular dysfunction</title><p>Lung microvascular abnormalities occur during sepsis and are caused by a range of processes, including endothelial dysfunction, glycocalyx alterations, WBC and platelet adhesion, and changes to RBC deformity.<sup>
+<xref rid="bibr39-10406387261418009" ref-type="bibr">39</xref>
+</sup> The mechanical influences on activated neutrophils already described in the endothelial endotype section also apply to the angiopathy endotype. Together, these changes support the aggregation of neutrophils<sup>
+<xref rid="bibr116-10406387261418009" ref-type="bibr">116</xref>
+</sup> and RBCs<sup>
+<xref rid="bibr120-10406387261418009" ref-type="bibr">120</xref>
+</sup> in the pulmonary circulation, contributing to vascular inflammation, thrombosis, and dead-space generation. Dead space further potentiates microvascular dysfunction because hypoxic environments cause neutrophil degranulation and increase neutrophil-mediated injury in the lung.<sup>
+<xref rid="bibr71-10406387261418009" ref-type="bibr">71</xref>
+</sup></p></sec><sec id="section14-10406387261418009"><title>Inflammation and cytokine release</title><p>Activation of classical proinflammatory innate immune signaling pathways, such as NF-κB, JAK2/STAT3, MAPK, mTOR, and Notch, in pulmonary-resident or infiltrating cell populations support the transition of sepsis into sepsis-associated ARDS.<sup>
+<xref rid="bibr97-10406387261418009" ref-type="bibr">97</xref>
+</sup> Many cytokines have roles in septic-ARDS, including IL1β, IL18, IL6, IL12, IL17, and TNF.<sup>
+<xref rid="bibr169-10406387261418009" ref-type="bibr">169</xref>
+</sup> Levels of IL1β, IL6, IL8, IL12, IFNγ, GMCSF, and TNF were higher in human non-survivors of sepsis compared with survivors, with IL8 levels predictive of a fatal outcome in multivariate analysis.<sup>
+<xref rid="bibr110-10406387261418009" ref-type="bibr">110</xref>
+</sup> The association between IL18 elevation and clinical severity is evidenced by higher IL18 levels in human sepsis cases compared with SIRS; levels also are significantly higher in septic-ARDS than in sepsis alone.<sup>
+<xref rid="bibr48-10406387261418009" ref-type="bibr">48</xref>
+</sup> In a randomized controlled clinical trial in human medicine, elevated IL18 levels were associated with mortality in sepsis-induced ARDS.<sup>
+<xref rid="bibr126-10406387261418009" ref-type="bibr">126</xref>
+</sup> Circulating proinflammatory cytokines impact lung permeability by directly influencing transcription of genes that help control endothelial permeability (e.g., IL1β can suppress transcription of VE-cadherin in lung endothelial cells, contributing to sepsis-induced lung injury).<sup>
+<xref rid="bibr168-10406387261418009" ref-type="bibr">168</xref>
+</sup></p></sec><sec id="section15-10406387261418009"><title>Pulmonary intravascular macrophages, complement and coagulation</title><p>Pulmonary intravascular macrophages (<bold>PIMs</bold>) contributed to neutrophil aggregation in the lungs of calves challenged with an intravascular pathogen.<sup>
+<xref rid="bibr139-10406387261418009" ref-type="bibr">139</xref>
+</sup> PIM-mediated neutrophil aggregation in response to intravascular pathogens also has been suggested to occur in other species in which constitutive PIMs (such as the cat<sup>
+<xref rid="bibr20-10406387261418009" ref-type="bibr">20</xref>
+</sup>) or induced PIMs (such as the dog<sup>
+<xref rid="bibr155-10406387261418009" ref-type="bibr">155</xref>
+</sup>) are present.<sup>
+<xref rid="bibr130-10406387261418009" ref-type="bibr">130</xref>
+</sup> We discuss PIMs in more detail in part 2 of our review.<sup>
+<xref rid="bibr165-10406387261418009" ref-type="bibr">165</xref>
+</sup></p><p>Innate immune responses in sepsis also activate complement that results in thromboinflammation.<sup>
+<xref rid="bibr102-10406387261418009" ref-type="bibr">102</xref>
+</sup> A cohort of human sepsis cases had increased levels of circulating cleaved complement protein C3a and higher C3a/C3 ratios, compared with both healthy controls and cases of SIRS without an identified inflammatory focus.<sup>
+<xref rid="bibr145-10406387261418009" ref-type="bibr">145</xref>
+</sup> ARDS does not appear to induce levels of complement activation beyond that induced by sepsis, given that C3a levels and the C3a/C3 ratio did not differ between sepsis cases who developed ARDS and those who did not.<sup>
+<xref rid="bibr145-10406387261418009" ref-type="bibr">145</xref>
+</sup> Vascular-related biomarkers (generated from canine patient data) for canine sepsis and SIRS have been proposed; higher levels of angiopoietin-2 at hospital admission was correlated with a negative outcome in both SIRS and sepsis, and VEGF was elevated in dogs with sepsis compared with healthy dogs.<sup>
+<xref rid="bibr89-10406387261418009" ref-type="bibr">89</xref>
+</sup></p></sec><sec id="section16-10406387261418009"><title>Immune dysregulation</title><p>SIRS and sepsis are processes of immune dysregulation, given that hyperinflammation occurs contemporaneously with a compensatory anti-inflammatory response syndrome (<bold>CARS</bold>).<sup>
+<xref rid="bibr138-10406387261418009" ref-type="bibr">138</xref>
+</sup> The balance between the 2 responses can result in periods of hyperinflammation or immune paralysis, ultimately modifying the clinical features of individual cases. This multi-directional immune dysregulation is captured in the overarching term—persistent inflammation, immunosuppression, and catabolism syndrome (<bold>PICS</bold>).<sup>
+<xref rid="bibr64-10406387261418009" ref-type="bibr">64</xref>
+</sup> In a cohort study of human pneumonia-induced sepsis, in which 583 patients developed severe sepsis and 149 died, the greatest risk of death was associated with high levels of both proinflammatory IL6 and anti-inflammatory IL10.<sup>
+<xref rid="bibr84-10406387261418009" ref-type="bibr">84</xref>
+</sup> On a cellular level, immune paralysis manifests as activation of regulatory immune cells, lymphocyte exhaustion, and abnormal immune cell death.<sup>
+<xref rid="bibr115-10406387261418009" ref-type="bibr">115</xref>
+</sup> Lung tissue from human patients dying of sepsis contained expanded populations of immunosuppressive cells, and lung epithelial cells had increased expression of the inhibitory receptor ligand PD-L1.<sup>
+<xref rid="bibr16-10406387261418009" ref-type="bibr">16</xref>
+</sup></p></sec></sec><sec id="section17-10406387261418009"><title>Specific examples of causes of vetARDS in dogs and cats classified by ARDS endotype</title><sec id="section18-10406387261418009"><title>Cytolytic respiratory viruses—epithelial ARDS endotype</title><p>Influenza A virus preferentially infects respiratory epithelia in dogs<sup><xref rid="bibr28-10406387261418009" ref-type="bibr">28</xref>,<xref rid="bibr35-10406387261418009" ref-type="bibr">35</xref></sup> and contributes to the canine infectious disease complex.<sup>
+<xref rid="bibr38-10406387261418009" ref-type="bibr">38</xref>
+</sup> Infection in the cat is often subclinical.<sup>
+<xref rid="bibr135-10406387261418009" ref-type="bibr">135</xref>
+</sup> For both dogs and cats, influenza can progress to clinical signs consistent with ARDS,<sup><xref rid="bibr35-10406387261418009" ref-type="bibr">35</xref>,<xref rid="bibr143-10406387261418009" ref-type="bibr">143</xref></sup> but this requires specific strains and relatively high exposure doses. In dogs, highly pathogenic influenza A(H5N1) virus induces clinical signs consistent with ARDS and acute neutrophilic interstitial pneumonia with fibrin exudation<sup><xref rid="bibr35-10406387261418009" ref-type="bibr">35</xref>,<xref rid="bibr143-10406387261418009" ref-type="bibr">143</xref></sup>; in cats, it causes confirmed DAD with clinical signs consistent with ARDS.<sup>
+<xref rid="bibr86-10406387261418009" ref-type="bibr">86</xref>
+</sup> In these cases, virus was detected using IHC within alveolar epithelial cells and luminal leukocytes, suggesting that viral-induced epithelial damage was a factor in the lung damage.</p><p>Feline calicivirus—an RNA virus that is part of the feline respiratory disease complex—causes rhinitis, pneumonia, and oral ulcers, with high morbidity and low mortality in immunocompetent cats. Feline calicivirus can induce fatal acute pneumonia with pneumocyte necrosis, marked fibrin exudation, alveolar infiltrates of macrophages and neutrophils.<sup>
+<xref rid="bibr142-10406387261418009" ref-type="bibr">142</xref>
+</sup> These cases are speculated to have developed ARDS based on the fatal severity and acute nature of the histologic changes. Hyaline membranes were not described; hence, DAD was not confirmed. Viral antigen, detected by IHC, was present within pneumocytes and macrophages within alveolar spaces, supporting an ARDS epithelial endotype.</p></sec><sec id="section19-10406387261418009"><title>Ventilator-induced lung injury and surfactant disorders—epithelial ARDS endotype</title><p>Ventilator injury and surfactant disorders are both classified as inducing epithelial endotype ARDS, ultimately through mechanical damage to pneumocytes. Ventilator injury can cause ARDS<sup>
+<xref rid="bibr158-10406387261418009" ref-type="bibr">158</xref>
+</sup> by overstretching of alveoli,<sup>
+<xref rid="bibr136-10406387261418009" ref-type="bibr">136</xref>
+</sup> or through sheer forces induced by repetitive collapse and re-expansion,<sup>
+<xref rid="bibr50-10406387261418009" ref-type="bibr">50</xref>
+</sup> both of which result in pneumocyte damage. Mechanical ventilation also induces surfactant dysfunction, similar to that caused by congenital surfactant disorders, which increases surface tension on pneumocytes and further increases sheer forces generated through breathing cycles.<sup>
+<xref rid="bibr2-10406387261418009" ref-type="bibr">2</xref>
+</sup> Presumed ARDS with confirmed DAD caused by a congenital surfactant disorder was identified in a family of Airedale Terriers.<sup>
+<xref rid="bibr46-10406387261418009" ref-type="bibr">46</xref>
+</sup></p></sec><sec id="section20-10406387261418009"><title>Inhaled toxic gases and metabolized hematogenous agents—epithelial ARDS endotype</title><p>Inhalation of toxic gases and hematogenous agents, which are metabolized to forms that are toxic to pneumocytes, are reported causes of ARDS in veterinary species.<sup>
+<xref rid="bibr27-10406387261418009" ref-type="bibr">27</xref>
+</sup> The primary target is lung epithelial cells; thus, this process is classified as an epithelial ARDS endotype. For dogs and cats, toxic gases include 100% oxygen,<sup>
+<xref rid="bibr6-10406387261418009" ref-type="bibr">6</xref>
+</sup> nitrogen dioxide<sup>
+<xref rid="bibr70-10406387261418009" ref-type="bibr">70</xref>
+</sup> and chlorine.<sup>
+<xref rid="bibr72-10406387261418009" ref-type="bibr">72</xref>
+</sup> Paraquat exposure in dogs is an example of a hematogenous toxin metabolized by pneumocytes.<sup><xref rid="bibr36-10406387261418009" ref-type="bibr">36</xref>,<xref rid="bibr162-10406387261418009" ref-type="bibr">162</xref></sup></p><p>For domestic animals, the source of many toxic gases is smoke inhalation,<sup><xref rid="bibr60-10406387261418009" ref-type="bibr">60</xref>,<xref rid="bibr144-10406387261418009" ref-type="bibr">144</xref></sup> which is a documented cause of suspected ARDS in cats<sup>
+<xref rid="bibr51-10406387261418009" ref-type="bibr">51</xref>
+</sup> and dogs.<sup>
+<xref rid="bibr52-10406387261418009" ref-type="bibr">52</xref>
+</sup> Smoke inhalation may also cause thermal inhalation trauma to respiratory epithelia, although because of rapid cooling of air and smoke once in the upper respiratory tract, thermal burns are more often seen in cases of steam inhalation.<sup>
+<xref rid="bibr164-10406387261418009" ref-type="bibr">164</xref>
+</sup></p></sec><sec id="section21-10406387261418009"><title>Aspiration pneumonia—epithelial and local inflammatory response ARDS endotype</title><p><italic toggle="yes">Aspiration pneumonitis</italic> in human medicine is acute lung injury after the inhalation of regurgitated gastric contents, whereas <italic toggle="yes">aspiration pneumonia</italic> is the aspiration of colonized oropharyngeal material.<sup><xref rid="bibr104-10406387261418009" ref-type="bibr">104</xref>,<xref rid="bibr137-10406387261418009" ref-type="bibr">137</xref></sup> In veterinary medicine, a strict distinction of those terms does not exist, and aspiration pneumonia can refer to both aspiration of sterile gastric contents and colonized oropharyngeal/gastric material.<sup>
+<xref rid="bibr133-10406387261418009" ref-type="bibr">133</xref>
+</sup> In a study of 46 client-owned dogs admitted to a US veterinary hospital, aspiration pneumonia was the most common risk factor (42%) for developing vetARDS or an autopsy diagnosis of DAD.<sup>
+<xref rid="bibr14-10406387261418009" ref-type="bibr">14</xref>
+</sup> Here, we describe the pathogenesis of sterile-acid aspiration and colonized material aspiration as 2 separate but related processes.</p></sec><sec id="section22-10406387261418009"><title>Acid aspiration</title><p>Gastric acid aspiration results in damage to epithelium, followed by neutrophilic inflammation, loss of pulmonary microvascular integrity, and pulmonary edema.<sup>
+<xref rid="bibr122-10406387261418009" ref-type="bibr">122</xref>
+</sup> The volume of the aspirate contributes to the severity of the lesion.<sup>
+<xref rid="bibr123-10406387261418009" ref-type="bibr">123</xref>
+</sup> At very low volumes, when microinjected directly into rodent alveoli, acid causes pore formation in epithelial cells and hydrogen peroxide release, subsequently increasing ROSs in the perialveolar microvascular endothelium.<sup>
+<xref rid="bibr159-10406387261418009" ref-type="bibr">159</xref>
+</sup> A second study demonstrated primary acid-induced epithelial injury—without endothelial injury—using live confocal microscopy in an experimental mouse model of acid alveolar microinjection; however, it similarly found that epithelium-derived hydrogen peroxide induced endothelial cell retraction and barrier failure, resulting in pulmonary edema.<sup>
+<xref rid="bibr75-10406387261418009" ref-type="bibr">75</xref>
+</sup> In an experimental rat model, the pH and the volume of aspirated content influenced mortality. Low pH fluid caused mortality even at relatively low volumes, whereas higher pH content was tolerated in larger volumes before mortality was induced.<sup>
+<xref rid="bibr78-10406387261418009" ref-type="bibr">78</xref>
+</sup> Acid inhalation studies in rats indicated a 2-stage injury process. Damage occurring within the first hour was attributed to a direct chemical effect on the epithelium; damage ~4 h post-inhalation that coincided with infiltration of the interstitium and alveolar spaces by neutrophils.<sup>
+<xref rid="bibr85-10406387261418009" ref-type="bibr">85</xref>
+</sup> In an experimental rabbit model of acid inhalation and acid-induced lung injury,<sup>
+<xref rid="bibr61-10406387261418009" ref-type="bibr">61</xref>
+</sup> IL8 was a key chemotactic factor that mediated neutrophil recruitment to the lungs; IL8 neutralizing antibodies protected against clinical signs, mortality, and airspace neutrophil accumulations. These findings support the interpretation that neutrophil influx and interstitial inflammation contribute most of the damage in some experimental models.<sup>
+<xref rid="bibr61-10406387261418009" ref-type="bibr">61</xref>
+</sup></p><p>Primary acid injury may also facilitate colonization of lung tissue by opportunistic bacteria present in the lower respiratory tract,<sup>
+<xref rid="bibr113-10406387261418009" ref-type="bibr">113</xref>
+</sup> complicating the primary sterile event with a secondary bacterial infection. We suggest that the initial acid-related damage is an epithelial ARDS endotype, more likely to induce ARDS when large volumes of very-low pH content are aspirated. In a canine acid-inhalation model, aspiration of a moderate volume of a low pH acid (1 mg/kg, pH 1.8) caused compromise of gas exchange (measured by fractional intrapulmonary physiologic shunt) within 10 min and remained significantly elevated compared with the control for 3 h post injury.<sup>
+<xref rid="bibr66-10406387261418009" ref-type="bibr">66</xref>
+</sup> We suggest that damage caused by neutrophil influxes constitutes a local inflammatory ARDS endotype through neutrophil-induced immunopathology on the interstitium.</p></sec><sec id="section23-10406387261418009"><title>Aspiration of bacteria</title><p>Aspiration of colonized oropharyngeal or gastric content can result in acute and severe pneumonia. Acute aspiration pneumonia in racing sled dogs (<italic toggle="yes">n</italic> = 8) included ingesta in airways, alveolar edema, fibrin, hemorrhage, neutrophil and macrophage infiltration, and septal necrosis.<sup>
+<xref rid="bibr44-10406387261418009" ref-type="bibr">44</xref>
+</sup> Only a proportion of those cases also had bacteria present on histology. A study was designed to determine the prevalence of bacterial involvement in canine aspiration pneumonia; however, the lack of routine bronchoalveolar lavage fluid (<bold>BALF</bold>) collection for cytology and bacterial culture (performed in only 50 of 429 [12%] cases) hampered calculation of the true incidence.<sup>
+<xref rid="bibr76-10406387261418009" ref-type="bibr">76</xref>
+</sup> In that study, 19 of the 24 cases meeting the inclusion criteria had bacterial aspiration pneumonia, and 5 had aspiration pneumonia with no bacterial involvement.<sup>
+<xref rid="bibr76-10406387261418009" ref-type="bibr">76</xref>
+</sup> A second study had 47 cases of canine aspiration pneumonia that had bacterial culture performed on BALF, and 36 of 47 were positive for bacterial growth.<sup>
+<xref rid="bibr148-10406387261418009" ref-type="bibr">148</xref>
+</sup> The species recovered most commonly were <italic toggle="yes">E. coli</italic>, spp., <italic toggle="yes">Pasteurella</italic> spp., and <italic toggle="yes">Staphylococcus</italic> spp.<sup>
+<xref rid="bibr148-10406387261418009" ref-type="bibr">148</xref>
+</sup> In 88 cases of canine aspiration pneumonia, survival was not influenced by primary cause, radiographic severity of disease, or length of hospitalization.<sup>
+<xref rid="bibr88-10406387261418009" ref-type="bibr">88</xref>
+</sup> This suggests that augmentation of injury by the local inflammatory response is more important in ARDS than the size of the primary injury.</p><p>Feline aspiration pneumonia causes acute-onset tachypnea and an alveolar pattern on imaging, with bacterial involvement detected in some cases; however, a lack of routine testing limits the assessment of the true incidence.<sup>
+<xref rid="bibr41-10406387261418009" ref-type="bibr">41</xref>
+</sup></p></sec><sec id="section24-10406387261418009"><title>Uremia—endothelial ARDS endotype</title><p>In humans, acute kidney injury (<bold>AKI</bold>) has classical pulmonary consequences of volume overload and acidosis; however, uremia also contributes to pulmonary edema through effects on lung endothelial cells.<sup><xref rid="bibr10-10406387261418009" ref-type="bibr">10</xref>,<xref rid="bibr149-10406387261418009" ref-type="bibr">149</xref></sup> The circulating urea and ammonia causes endothelial apoptosis and lung inflammation.<sup>
+<xref rid="bibr56-10406387261418009" ref-type="bibr">56</xref>
+</sup> In a mouse model of AKI, uremia caused increased oxidative stress, ATP depletion, and neutrophil activation in the lungs.<sup>
+<xref rid="bibr5-10406387261418009" ref-type="bibr">5</xref>
+</sup> In another mouse model, capillary leak, lung neutrophil infiltrates, and myeloperoxidase activity were increased 4 h after induction of AKI, and the changes were dependent on increased serum IL6.<sup>
+<xref rid="bibr87-10406387261418009" ref-type="bibr">87</xref>
+</sup></p><p>In humans, lung injury caused by renal failure may progress to ARDS.<sup>
+<xref rid="bibr100-10406387261418009" ref-type="bibr">100</xref>
+</sup> In veterinary medicine, uremia is considered a potential cause of ARDS in dogs and cats,<sup>
+<xref rid="bibr34-10406387261418009" ref-type="bibr">34</xref>
+</sup> albeit uncommon, especially because cats appear to be relatively resistant to systemic manifestations of uremia.<sup>
+<xref rid="bibr4-10406387261418009" ref-type="bibr">4</xref>
+</sup> Based on human and experimental data, uremia is considered an endothelial ARDS endotype, given the effect of circulating factors on the lung endothelium. Lung abnormalities comparable to human uremic pneumonitis were present in 104 dogs with renal azotemia of both acute and chronic causes.<sup>
+<xref rid="bibr94-10406387261418009" ref-type="bibr">94</xref>
+</sup> Six of the 104 dogs had respiratory distress or dyspnea, including those with sudden onset of signs; however, clinical detail is not sufficient to retrospectively confirm ARDS. The histologic appearance of uremic lung damage in dogs includes alveolar edema and mineralization of alveolar septa with necrosis of both epithelial and endothelial cells.<sup>
+<xref rid="bibr94-10406387261418009" ref-type="bibr">94</xref>
+</sup> In a survey of 78 cats with non-renal lesions of uremia, the most common finding was pulmonary edema (40 of 78 cats). Five of those 40 cats also had uremic pneumopathy with mineralization of alveolar septa, neutrophilic infiltrates, and fibrin deposition. The cats were not in respiratory distress; the most frequent clinical signs were anorexia and apathy. Hyaline membranes were not reported in either the canine or feline study, and therefore these cases did not have concurrent DAD.<sup><xref rid="bibr4-10406387261418009" ref-type="bibr">4</xref>,<xref rid="bibr94-10406387261418009" ref-type="bibr">94</xref></sup></p></sec><sec id="section25-10406387261418009"><title>Bacterial bronchopneumonia—local inflammatory response ARDS endotype and systemic inflammation ARDS endotype</title><p>Bacterial pneumonia is a common cause of ARDS. Hypoxemia and clinical features supportive of vetARDS were common findings in 64 confirmed cases of canine bacterial pneumonia presented to a veterinary teaching hospital.<sup>
+<xref rid="bibr163-10406387261418009" ref-type="bibr">163</xref>
+</sup> In dogs and cats, bacterial pneumonia is often precipitated by an event that compromises barrier function, such as an aspiration event, viral infections, inhaled foreign bodies, nosocomial or states of immune dysfunction, or immunosuppression.<sup>
+<xref rid="bibr40-10406387261418009" ref-type="bibr">40</xref>
+</sup> From an ARDS endotype perspective, 2 endotypes are potentially applicable: the local inflammatory response endotype, in which local extension of inflammation results in ARDS, and the systemic inflammatory response endotype, in which the primary pneumonia results in sepsis that progresses to sepsis-related ARDS.<sup><xref rid="bibr11-10406387261418009" ref-type="bibr">11</xref>,<xref rid="bibr12-10406387261418009" ref-type="bibr">12</xref></sup></p><p>An understanding of the mechanism by which bacterial bronchopneumonia transitions to ARDS from different primary etiologies is hampered by a lack of prospective controlled studies.<sup>
+<xref rid="bibr11-10406387261418009" ref-type="bibr">11</xref>
+</sup></p><p>Local inflammation in bacterial bronchopneumonia can be intense and contribute to clinical signs. In single-cell profiling of BALF samples from human patients with bacterial pneumonia, patients with severe bacterial pneumonia, including suspected ARDS cases, experienced a cytokine storm that was not present in patients with mild bacterial pneumonia or healthy controls.<sup>
+<xref rid="bibr167-10406387261418009" ref-type="bibr">167</xref>
+</sup> In a mouse model of acute gram-positive pneumonia, lungs had acute severe interstitial pneumonia with extensive neutrophilic infiltrates induced higher levels of IL6, IFNγ, and TNF than those with mild subclinical bacterial bronchopneumonia.<sup>
+<xref rid="bibr166-10406387261418009" ref-type="bibr">166</xref>
+</sup> In humans, comparison of cytokine levels between BALF and serum offer evidence of cytokine compartmentalization, indicating that local inflammatory responses in pneumonia could cause ARDS in the absence of sepsis.<sup>
+<xref rid="bibr12-10406387261418009" ref-type="bibr">12</xref>
+</sup> For individual veterinary clinical cases, adopting a multidisciplinary approach could help provide evidence to support a specific endotype.</p></sec><sec id="section26-10406387261418009"><title>Pancreatitis—systemic inflammatory response ARDS endotype</title><p>Pancreatitis causes respiratory signs that may progress to vetARDS, 33 of 109 client-owned dogs with acute pancreatitis had respiratory signs, including 3 cases of vetARDS<sup>
+<xref rid="bibr92-10406387261418009" ref-type="bibr">92</xref>
+</sup>; 9 of 26 client-owned dogs with pancreatitis had vetALI.<sup>
+<xref rid="bibr68-10406387261418009" ref-type="bibr">68</xref>
+</sup> The American College of Veterinary Internal Medicine consensus statement on feline pancreatitis states that breathing difficulties are common in pancreatitis cases and can be associated with ALI or ARDS.<sup>
+<xref rid="bibr63-10406387261418009" ref-type="bibr">63</xref>
+</sup> Clinical cases of canine acute pancreatitis had reduced antithrombin, and elevated TNF, IL6, and C-reactive protein in blood samples, compared with normal controls.<sup>
+<xref rid="bibr91-10406387261418009" ref-type="bibr">91</xref>
+</sup> Human cases of pancreatitis also have respiratory complications. In a retrospective study of 359 cases of acute pancreatitis, 31 of 359 (9%) patients developed respiratory failure.<sup>
+<xref rid="bibr49-10406387261418009" ref-type="bibr">49</xref>
+</sup> ARDS usually developed 2–7 d after the onset of human pancreatitis and was a major contributor to deaths from acute pancreatitis occurring before hospital admission.<sup>
+<xref rid="bibr90-10406387261418009" ref-type="bibr">90</xref>
+</sup></p></sec></sec><sec id="section27-10406387261418009"><title>Conclusion</title><p>Causes of ARDS can be conceptually classified by the relative involvement of alveolar, vascular, pulmonary, and systemic inflammation in the primary injury.<sup>
+<xref rid="bibr19-10406387261418009" ref-type="bibr">19</xref>
+</sup> The 5 endotypes—epithelial, endothelial, local inflammatory response, angiopathy, and systemic inflammatory response—offer clinically relevant combinations of these attributes. The core premise of ARDS endotypes is that the original injury confers a persistent molecular signature to the ARDS process that differs from those associated with other primary injuries, thereby facilitating precision testing and therapeutics.</p><p>In exploring clinical examples of ARDS endotypes applicable to dogs and cats, we highlight that assigning an endotype can be complicated by the multiple potential endotypes and knowledge gaps. We recognize that our designations will be modified in response to future published work, and advances in ARDS understanding and treatment will be iterative. We also believe that work toward defining ARDS endotypes will improve our understanding of the histology of ALI outside of classical DAD, further refining diagnostic accuracy.</p><p>We encourage readers to access part 2<sup>
+<xref rid="bibr165-10406387261418009" ref-type="bibr">165</xref>
+</sup> of this series, which explores beyond ARDS and DAD to look at other types and causes of NCPE, including the diagnostic challenges presented by pulmonary edema. We also describe downstream immune and cell-death processes involved in ARDS that amplify the primary insult across cellular systems and anatomical locations. In addition, we review the current understanding of comparative immunology of humans, mice, cats, and dogs.<sup>
+<xref rid="bibr165-10406387261418009" ref-type="bibr">165</xref>
+</sup></p></sec></body><back><ack><p><xref rid="fig2-10406387261418009" ref-type="fig">Figure 2</xref> was created in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://Biorender.com" ext-link-type="uri">Biorender.com</ext-link>. Boyle, J. (2025), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://BioRender.com/oxrf8n9" ext-link-type="uri">https://BioRender.com/oxrf8n9</ext-link>. The histology images are from diagnostic cases from the Diagnostic Anatomic Pathology Service, Department of Veterinary Medicine, University of Cambridge, UK, where written consent was obtained for use of case material in teaching and research. We thank Andrea Starling, Emma Ward, Yvonne Pratt, Hugh Balmer, Mathew Rhodes, and Logan Marsh for technical assistance and expertise in the histology laboratory and the postmortem room.</p></ack><fn-group><fn fn-type="COI-statement"><p>The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.</p></fn><fn fn-type="financial-disclosure"><p><bold>Funding:</bold> The authors received no financial support for the research, authorship, and/or publication of this article.</p></fn><fn fn-type="other"><p><bold>ORCID iD:</bold> Hannah E. Wong <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="10.1177_10406387261418009-img1.jpg"/>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://orcid.org/0000-0002-9530-7106" ext-link-type="uri">https://orcid.org/0000-0002-9530-7106</ext-link></p></fn></fn-group><ref-list><title>References</title><ref id="bibr1-10406387261418009"><label>1</label><mixed-citation publication-type="journal">
+<collab>Acute Respiratory Distress Syndrome Network</collab>, <etal>et al</etal>. <article-title>Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome</article-title>. <source>N Engl J Med</source>
+<year>2000</year>;<volume>342</volume>:<fpage>1301</fpage>–<lpage>1308</lpage>.<pub-id pub-id-type="pmid">10793162</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJM200005043421801</pub-id></mixed-citation></ref><ref id="bibr2-10406387261418009"><label>2</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Albert</surname><given-names>RK.</given-names></name>
+</person-group>
+<article-title>The role of ventilation-induced surfactant dysfunction and atelectasis in causing acute respiratory distress syndrome</article-title>. <source>Am J Respir Crit Care Med</source>
+<year>2012</year>;<volume>185</volume>:<fpage>702</fpage>–<lpage>708</lpage>.<pub-id pub-id-type="pmid">22227381</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201109-1667PP</pub-id></mixed-citation></ref><ref id="bibr3-10406387261418009"><label>3</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Amato</surname><given-names>MB</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Driving pressure and survival in the acute respiratory distress syndrome</article-title>. <source>N Engl J Med</source>
+<year>2015</year>;<volume>372</volume>:<fpage>747</fpage>–<lpage>755</lpage>.<pub-id pub-id-type="pmid">25693014</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMsa1410639</pub-id></mixed-citation></ref><ref id="bibr4-10406387261418009"><label>4</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ambrosio</surname><given-names>MB</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Non-renal lesions of uraemia in domestic cats</article-title>. <source>J Comp Pathol</source>
+<year>2020</year>;<volume>180</volume>:<fpage>105</fpage>–<lpage>114</lpage>.<pub-id pub-id-type="pmid">33222867</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2020.09.004</pub-id></mixed-citation></ref><ref id="bibr5-10406387261418009"><label>5</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ambruso</surname><given-names>SL</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Lung metabolomics after ischemic acute kidney injury reveals increased oxidative stress, altered energy production, and ATP depletion</article-title>. <source>Am J Physiol Lung Cell Mol Physiol</source>
+<year>2021</year>;<volume>321</volume>:L50–L64.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00042.2020</pub-id><pub-id pub-id-type="pmcid">PMC8321856</pub-id><pub-id pub-id-type="pmid">33949208</pub-id></mixed-citation></ref><ref id="bibr6-10406387261418009"><label>6</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ashbaugh</surname><given-names>DG.</given-names></name>
+</person-group>
+<article-title>Oxygen toxicity in normal and hypoxemic dogs</article-title>. <source>J Appl Physiol</source>
+<year>1971</year>;<volume>31</volume>:<fpage>664</fpage>–<lpage>668</lpage>.<pub-id pub-id-type="pmid">5286806</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jappl.1971.31.5.664</pub-id></mixed-citation></ref><ref id="bibr7-10406387261418009"><label>7</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Azoulay</surname><given-names>E</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Complement system activation: bridging physiology, pathophysiology, and therapy</article-title>. <source>Intensive Care Med</source>
+<year>2024</year>;<volume>50</volume>:<fpage>1791</fpage>–<lpage>1803</lpage>.<pub-id pub-id-type="pmid">39254734</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-024-07611-4</pub-id></mixed-citation></ref><ref id="bibr8-10406387261418009"><label>8</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Balakrishnan</surname><given-names>A</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Retrospective evaluation of the prevalence, risk factors, management, outcome, and necropsy findings of acute lung injury and acute respiratory distress syndrome in dogs and cats: 29 cases (2011–2013)</article-title>. <source>J Vet Emerg Crit Care (San Antonio)</source>
+<year>2017</year>;<volume>27</volume>:<fpage>662</fpage>–<lpage>673</lpage>.<pub-id pub-id-type="pmid">28873275</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.12648</pub-id></mixed-citation></ref><ref id="bibr9-10406387261418009"><label>9</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ball</surname><given-names>EE</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Severe acute respiratory syndrome coronavirus 2 vasculopathy in a Syrian Golden hamster model</article-title>. <source>Am J Pathol</source>
+<year>2023</year>;<volume>193</volume>:<fpage>690</fpage>–<lpage>701</lpage>.<pub-id pub-id-type="pmid">36906263</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajpath.2023.02.013</pub-id><pub-id pub-id-type="pmcid">PMC9998130</pub-id></mixed-citation></ref><ref id="bibr10-10406387261418009"><label>10</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Basu</surname><given-names>RK</given-names></name>
+<name name-style="western"><surname>Wheeler</surname><given-names>D.</given-names></name>
+</person-group>
+<article-title>Effects of ischemic acute kidney injury on lung water balance: nephrogenic pulmonary edema?</article-title>
+<source>Pulm Med</source>
+<year>2011</year>;<volume>2011</volume>:<fpage>414253</fpage>.<pub-id pub-id-type="pmid">21660235</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2011/414253</pub-id><pub-id pub-id-type="pmcid">PMC3109407</pub-id></mixed-citation></ref><ref id="bibr11-10406387261418009"><label>11</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bauer</surname><given-names>TT</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome and pneumonia: a comprehensive review of clinical data</article-title>. <source>Clin Infect Dis</source>
+<year>2006</year>;<volume>43</volume>:<fpage>748</fpage>–<lpage>756</lpage>.<pub-id pub-id-type="pmid">16912951</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/506430</pub-id><pub-id pub-id-type="pmcid">PMC7107989</pub-id></mixed-citation></ref><ref id="bibr12-10406387261418009"><label>12</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bendib</surname><given-names>I</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Alveolar compartmentalization of inflammatory and immune cell biomarkers in pneumonia-related ARDS</article-title>. <source>Crit Care</source>
+<year>2021</year>;<volume>25</volume>:<fpage>23</fpage>.<pub-id pub-id-type="pmid">33422148</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13054-020-03427-y</pub-id><pub-id pub-id-type="pmcid">PMC7794625</pub-id></mixed-citation></ref><ref id="bibr13-10406387261418009"><label>13</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bernard</surname><given-names>GR</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Report of the American-European Consensus Conference on Acute Respiratory Distress Syndrome: definitions, mechanisms, relevant outcomes, and clinical trial coordination</article-title>. <source>J Crit Care</source>
+<year>1994</year>;<volume>9</volume>:<fpage>72</fpage>–<lpage>81</lpage>.<pub-id pub-id-type="pmid">8199655</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0883-9441(94)90033-7</pub-id></mixed-citation></ref><ref id="bibr14-10406387261418009"><label>14</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Boiron</surname><given-names>L</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Risk factors, characteristics, and outcomes of acute respiratory distress syndrome in dogs and cats: 54 cases</article-title>. <source>J Vet Emerg Crit Care (San Antonio)</source>
+<year>2019</year>;<volume>29</volume>:<fpage>173</fpage>–<lpage>179</lpage>.<pub-id pub-id-type="pmid">30861281</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.12819</pub-id></mixed-citation></ref><ref id="bibr15-10406387261418009"><label>15</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bomsztyk</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Experimental acute lung injury induces multi-organ epigenetic modifications in key angiogenic genes implicated in sepsis-associated endothelial dysfunction</article-title>. <source>Crit Care</source>
+<year>2015</year>;<volume>19</volume>:<fpage>225</fpage>.<pub-id pub-id-type="pmid">25959381</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13054-015-0943-4</pub-id><pub-id pub-id-type="pmcid">PMC4449602</pub-id></mixed-citation></ref><ref id="bibr16-10406387261418009"><label>16</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Boomer</surname><given-names>JS</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Immunosuppression in patients who die of sepsis and multiple organ failure</article-title>. <source>J Am Med Assoc</source>
+<year>2011</year>;<volume>306</volume>:<fpage>2594</fpage>–<lpage>2605</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jama.2011.1829</pub-id><pub-id pub-id-type="pmcid">PMC3361243</pub-id><pub-id pub-id-type="pmid">22187279</pub-id></mixed-citation></ref><ref id="bibr17-10406387261418009"><label>17</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bos</surname><given-names>LD</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Identification and validation of distinct biological phenotypes in patients with acute respiratory distress syndrome by cluster analysis</article-title>. <source>Thorax</source>
+<year>2017</year>;<volume>72</volume>:<fpage>876</fpage>–<lpage>883</lpage>.<pub-id pub-id-type="pmid">28450529</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2016-209719</pub-id><pub-id pub-id-type="pmcid">PMC5964254</pub-id></mixed-citation></ref><ref id="bibr18-10406387261418009"><label>18</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bos</surname><given-names>LDJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Precision medicine in acute respiratory distress syndrome: workshop report and recommendations for future research</article-title>. <source>Eur Respir Rev</source>
+<year>2021</year>;<volume>30</volume>:<fpage>200317</fpage>.<pub-id pub-id-type="pmid">33536264</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/16000617.0317-2020</pub-id><pub-id pub-id-type="pmcid">PMC8522998</pub-id></mixed-citation></ref><ref id="bibr19-10406387261418009"><label>19</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bos</surname><given-names>LDJ</given-names></name>
+<name name-style="western"><surname>Ware</surname><given-names>LB.</given-names></name>
+</person-group>
+<article-title>Acute respiratory distress syndrome: causes, pathophysiology, and phenotypes</article-title>. <source>Lancet</source>
+<year>2022</year>;<volume>400</volume>:<fpage>1145</fpage>–<lpage>1156</lpage>.<pub-id pub-id-type="pmid">36070787</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(22)01485-4</pub-id></mixed-citation></ref><ref id="bibr20-10406387261418009"><label>20</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Brain</surname><given-names>JD</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary intravascular macrophages: their contribution to the mononuclear phagocyte system in 13 species</article-title>. <source>Am J Physiol</source>
+<year>1999</year>;<volume>276</volume>:L146–L154.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.1999.276.1.L146</pub-id><pub-id pub-id-type="pmid">9887067</pub-id></mixed-citation></ref><ref id="bibr21-10406387261418009"><label>21</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Brandt</surname><given-names>E</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The beta-thromboglobulins and platelet factor 4: blood platelet-derived CXC chemokines with divergent roles in early neutrophil regulation</article-title>. <source>J Leukoc Biol</source>
+<year>2000</year>;<volume>67</volume>:<fpage>471</fpage>–<lpage>478</lpage>.<pub-id pub-id-type="pmid">10770278</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jlb.67.4.471</pub-id></mixed-citation></ref><ref id="bibr22-10406387261418009"><label>22</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Burns</surname><given-names>AR</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Unique structural features that influence neutrophil emigration into the lung</article-title>. <source>Physiol Rev</source>
+<year>2003</year>;<volume>83</volume>:<fpage>309</fpage>–<lpage>336</lpage>.<pub-id pub-id-type="pmid">12663861</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.00023.2002</pub-id></mixed-citation></ref><ref id="bibr23-10406387261418009"><label>23</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Butt</surname><given-names>Y</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute lung injury: a clinical and molecular review</article-title>. <source>Arch Pathol Lab Med</source>
+<year>2016</year>;<volume>140</volume>:<fpage>345</fpage>–<lpage>350</lpage>.<pub-id pub-id-type="pmid">27028393</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5858/arpa.2015-0519-RA</pub-id></mixed-citation></ref><ref id="bibr24-10406387261418009"><label>24</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Calfee</surname><given-names>CS</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Subphenotypes in acute respiratory distress syndrome: latent class analysis of data from two randomised controlled trials</article-title>. <source>Lancet Respir Med</source>
+<year>2014</year>;<volume>2</volume>:<fpage>611</fpage>–<lpage>620</lpage>.<pub-id pub-id-type="pmid">24853585</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(14)70097-9</pub-id><pub-id pub-id-type="pmcid">PMC4154544</pub-id></mixed-citation></ref><ref id="bibr25-10406387261418009"><label>25</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Calfee</surname><given-names>CS</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome subphenotypes and differential response to simvastatin: secondary analysis of a randomised controlled trial</article-title>. <source>Lancet Respir Med</source>
+<year>2018</year>;<volume>6</volume>:<fpage>691</fpage>–<lpage>698</lpage>.<pub-id pub-id-type="pmid">30078618</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(18)30177-2</pub-id><pub-id pub-id-type="pmcid">PMC6201750</pub-id></mixed-citation></ref><ref id="bibr26-10406387261418009"><label>26</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Cardinal-Fernandez</surname><given-names>P</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome and diffuse alveolar damage. New insights on a complex relationship</article-title>. <source>Ann Am Thoracic Soc</source>
+<year>2017</year>;<volume>14</volume>:<fpage>844</fpage>–<lpage>850</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/AnnalsATS.201609-728PS</pub-id><pub-id pub-id-type="pmid">28570160</pub-id></mixed-citation></ref><ref id="bibr27-10406387261418009"><label>27</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Carvallo</surname><given-names>FR</given-names></name>
+<name name-style="western"><surname>Stevenson</surname><given-names>VB.</given-names></name>
+</person-group>
+<article-title>Interstitial pneumonia and diffuse alveolar damage in domestic animals</article-title>. <source>Vet Pathol</source>
+<year>2022</year>;<volume>59</volume>:<fpage>586</fpage>–<lpage>601</lpage>.<pub-id pub-id-type="pmid">35253541</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/03009858221082228</pub-id></mixed-citation></ref><ref id="bibr28-10406387261418009"><label>28</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Castleman</surname><given-names>WL</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Canine H3N8 influenza virus infection in dogs and mice</article-title>. <source>Vet Pathol</source>
+<year>2010</year>;<volume>47</volume>:<fpage>507</fpage>–<lpage>517</lpage>.<pub-id pub-id-type="pmid">20351357</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985810363718</pub-id></mixed-citation></ref><ref id="bibr29-10406387261418009"><label>29</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Caswell</surname><given-names>JL</given-names></name>
+<name name-style="western"><surname>Williams</surname><given-names>KJ</given-names></name>
+</person-group>. <part-title>Respiratory system</part-title>. In: <person-group person-group-type="editor">
+<name name-style="western"><surname>Maxie</surname><given-names>MG</given-names></name>
+</person-group>, ed. <source>Jubb, Kennedy, and Palmer’s Pathology of Domestic Animals</source>. <edition>6th ed.</edition>
+<volume>Vol. 2</volume>. <publisher-name>Elsevier</publisher-name>, <volume>2016</volume>:<fpage>465</fpage>–<lpage>592</lpage>.</mixed-citation></ref><ref id="bibr30-10406387261418009"><label>30</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Chang</surname><given-names>JC.</given-names></name>
+</person-group>
+<article-title>Acute respiratory distress syndrome as an organ phenotype of vascular microthrombotic disease: based on hemostatic theory and endothelial molecular pathogenesis</article-title>. <source>Clin Appl Thromb Hemost</source>
+<year>2019</year>;<volume>25</volume>:1076029619887437.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1076029619887437</pub-id><pub-id pub-id-type="pmcid">PMC7019416</pub-id><pub-id pub-id-type="pmid">31775524</pub-id></mixed-citation></ref><ref id="bibr31-10406387261418009"><label>31</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Cheng</surname><given-names>KT</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Caspase-11-mediated endothelial pyroptosis underlies endotoxemia-induced lung injury</article-title>. <source>J Clin Invest</source>
+<year>2017</year>;<volume>127</volume>:<fpage>4124</fpage>–<lpage>4135</lpage>.<pub-id pub-id-type="pmid">28990935</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI94495</pub-id><pub-id pub-id-type="pmcid">PMC5663346</pub-id></mixed-citation></ref><ref id="bibr32-10406387261418009"><label>32</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Chilosi</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The pathogenic role of epithelial and endothelial cells in early-phase COVID-19 pneumonia: victims and partners in crime</article-title>. <source>Mod Pathol</source>
+<year>2021</year>;<volume>34</volume>:<fpage>1444</fpage>–<lpage>1455</lpage>.<pub-id pub-id-type="pmid">33883694</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41379-021-00808-8</pub-id><pub-id pub-id-type="pmcid">PMC8058579</pub-id></mixed-citation></ref><ref id="bibr33-10406387261418009"><label>33</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Chow</surname><given-names>CW</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Oxidative stress and acute lung injury</article-title>. <source>Am J Respir Cell Mol Biol</source>
+<year>2003</year>;<volume>29</volume>:<fpage>427</fpage>–<lpage>431</lpage>.<pub-id pub-id-type="pmid">14500253</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1165/rcmb.F278</pub-id></mixed-citation></ref><ref id="bibr34-10406387261418009"><label>34</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Cohn</surname><given-names>LA</given-names></name>
+</person-group>. <part-title>Diseases of pulmonary parenchyma</part-title>. In: <person-group person-group-type="editor">
+<name name-style="western"><surname>Ettinger</surname><given-names>SL</given-names></name>
+</person-group>, <etal>et al</etal>, eds. <source>Textbook of Veterinary Internal Medicine</source>. <edition>8th ed.</edition>
+<volume>Vol. 2</volume>. <publisher-name>Elsevier</publisher-name>, <volume>2017</volume>:<fpage>1108</fpage>–<lpage>1131</lpage>.</mixed-citation></ref><ref id="bibr35-10406387261418009"><label>35</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Crawford</surname><given-names>PC</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Transmission of equine influenza virus to dogs</article-title>. <source>Science</source>
+<year>2005</year>;<volume>310</volume>:<fpage>482</fpage>–<lpage>485</lpage>.<pub-id pub-id-type="pmid">16186182</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1117950</pub-id></mixed-citation></ref><ref id="bibr36-10406387261418009"><label>36</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Darke</surname><given-names>PG</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress in the dog associated with paraquat poisoning</article-title>. <source>Vet Rec</source>
+<year>1977</year>;<volume>100</volume>:<fpage>275</fpage>–<lpage>277</lpage>.<pub-id pub-id-type="pmid">860382</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.100.14.275</pub-id></mixed-citation></ref><ref id="bibr37-10406387261418009"><label>37</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Daste</surname><given-names>T</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Cerebral babesiosis and acute respiratory distress syndrome in a dog</article-title>. <source>J Vet Emerg Crit Care (San Antonio)</source>
+<year>2013</year>;<volume>23</volume>:<fpage>615</fpage>–<lpage>623</lpage>.<pub-id pub-id-type="pmid">24238090</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.12114</pub-id></mixed-citation></ref><ref id="bibr38-10406387261418009"><label>38</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Day</surname><given-names>MJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Aetiology of canine infectious respiratory disease complex and prevalence of its pathogens in Europe</article-title>. <source>J Comp Pathol</source>
+<year>2020</year>;<volume>176</volume>:<fpage>86</fpage>–<lpage>108</lpage>.<pub-id pub-id-type="pmid">32359641</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2020.02.005</pub-id><pub-id pub-id-type="pmcid">PMC7103302</pub-id></mixed-citation></ref><ref id="bibr39-10406387261418009"><label>39</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>De Backer</surname><given-names>D</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pathophysiology of microcirculatory dysfunction and the pathogenesis of septic shock</article-title>. <source>Virulence</source>
+<year>2014</year>;<volume>5</volume>:<fpage>73</fpage>–<lpage>79</lpage>.<pub-id pub-id-type="pmid">24067428</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4161/viru.26482</pub-id><pub-id pub-id-type="pmcid">PMC3916386</pub-id></mixed-citation></ref><ref id="bibr40-10406387261418009"><label>40</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dear</surname><given-names>JD.</given-names></name>
+</person-group>
+<article-title>Bacterial pneumonia in dogs and cats: an update</article-title>. <source>Vet Clin North Am Small Anim Pract</source>
+<year>2020</year>;<volume>50</volume>:<fpage>447</fpage>–<lpage>465</lpage>.<pub-id pub-id-type="pmid">31813555</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2019.10.007</pub-id><pub-id pub-id-type="pmcid">PMC7114575</pub-id></mixed-citation></ref><ref id="bibr41-10406387261418009"><label>41</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dear</surname><given-names>JD</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Clinicopathologic and radiographic features in 33 cats with aspiration and 26 cats with bronchopneumonia (2007–2017)</article-title>. <source>J Vet Intern Med</source>
+<year>2021</year>;<volume>35</volume>:<fpage>480</fpage>–<lpage>489</lpage>.<pub-id pub-id-type="pmid">33315286</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16005</pub-id><pub-id pub-id-type="pmcid">PMC7848386</pub-id></mixed-citation></ref><ref id="bibr42-10406387261418009"><label>42</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>DeClue</surname><given-names>AE</given-names></name>
+<name name-style="western"><surname>Cohn</surname><given-names>LA.</given-names></name>
+</person-group>
+<article-title>Acute respiratory distress syndrome in dogs and cats: a review of clinical findings and pathophysiology</article-title>. <source>J Vet Emerg Crit Care</source>
+<year>2007</year>;<volume>17</volume>:<fpage>340</fpage>–<lpage>347</lpage>.</mixed-citation></ref><ref id="bibr43-10406387261418009"><label>43</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Delucchi</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Stability of ARDS subphenotypes over time in two randomised controlled trials</article-title>. <source>Thorax</source>
+<year>2018</year>;<volume>73</volume>:<fpage>439</fpage>–<lpage>445</lpage>.<pub-id pub-id-type="pmid">29477989</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2017-211090</pub-id><pub-id pub-id-type="pmcid">PMC6497167</pub-id></mixed-citation></ref><ref id="bibr44-10406387261418009"><label>44</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dennis</surname><given-names>MM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Assessment of necropsy findings in sled dogs that died during Iditarod Trail sled dog races: 23 cases (1994–2006)</article-title>. <source>J Am Vet Med Assoc</source>
+<year>2008</year>;<volume>232</volume>:<fpage>564</fpage>–<lpage>573</lpage>.<pub-id pub-id-type="pmid">18279094</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.232.4.564</pub-id></mixed-citation></ref><ref id="bibr45-10406387261418009"><label>45</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>DeStefano</surname><given-names>IM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Successful treatment of suspect <italic toggle="yes">Babesia</italic>-induced ARDS in a dog using lung-protective positive-pressure ventilation and neuromuscular blockade</article-title>. <source>Clin Case Rep</source>
+<year>2022</year>;<volume>10</volume>:e6234.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ccr3.6234</pub-id><pub-id pub-id-type="pmcid">PMC9361806</pub-id><pub-id pub-id-type="pmid">35957771</pub-id></mixed-citation></ref><ref id="bibr46-10406387261418009"><label>46</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dillard</surname><given-names>KJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Recessive missense LAMP3 variant associated with defect in lamellar body biogenesis and fatal neonatal interstitial lung disease in dogs</article-title>. <source>PLoS Genet</source>
+<year>2020</year>;<volume>16</volume>:e1008651.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1008651</pub-id><pub-id pub-id-type="pmcid">PMC7082050</pub-id><pub-id pub-id-type="pmid">32150563</pub-id></mixed-citation></ref><ref id="bibr47-10406387261418009"><label>47</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Doerschuk</surname><given-names>CM.</given-names></name>
+</person-group>
+<article-title>Leukocyte trafficking in alveoli and airway passages</article-title>. <source>Respir Res</source>
+<year>2000</year>;<volume>1</volume>:<fpage>136</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="pmid">11667977</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/rr24</pub-id><pub-id pub-id-type="pmcid">PMC59559</pub-id></mixed-citation></ref><ref id="bibr48-10406387261418009"><label>48</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dolinay</surname><given-names>T</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Inflammasome-regulated cytokines are critical mediators of acute lung injury</article-title>. <source>Am J Respir Crit Care Med</source>
+<year>2012</year>;<volume>185</volume>:<fpage>1225</fpage>–<lpage>1234</lpage>.<pub-id pub-id-type="pmid">22461369</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201201-0003OC</pub-id><pub-id pub-id-type="pmcid">PMC3373064</pub-id></mixed-citation></ref><ref id="bibr49-10406387261418009"><label>49</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dombernowsky</surname><given-names>T</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Risk factors for and impact of respiratory failure on mortality in the early phase of acute pancreatitis</article-title>. <source>Pancreatology</source>
+<year>2016</year>;<volume>16</volume>:<fpage>756</fpage>–<lpage>760</lpage>.<pub-id pub-id-type="pmid">27424478</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pan.2016.06.664</pub-id></mixed-citation></ref><ref id="bibr50-10406387261418009"><label>50</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dos Santos</surname><given-names>CC</given-names></name>
+<name name-style="western"><surname>Slutsky</surname><given-names>AS.</given-names></name>
+</person-group>
+<article-title>Invited review: mechanisms of ventilator-induced lung injury: a perspective</article-title>. <source>J Appl Physiol (1985)</source>
+<year>2000</year>;<volume>89</volume>:<fpage>1645</fpage>–<lpage>1655</lpage>.<pub-id pub-id-type="pmid">11007607</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jappl.2000.89.4.1645</pub-id></mixed-citation></ref><ref id="bibr51-10406387261418009"><label>51</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Drobatz</surname><given-names>KJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Smoke exposure in dogs: 27 cases (1988–1997)</article-title>. <source>J Am Vet Med Assoc</source>
+<year>1999</year>;<volume>215</volume>:<fpage>1306</fpage>–<lpage>1311</lpage>.<pub-id pub-id-type="pmid">10553443</pub-id>
+</mixed-citation></ref><ref id="bibr52-10406387261418009"><label>52</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Drobatz</surname><given-names>KJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Smoke exposure in cats: 22 cases (1986–1997)</article-title>. <source>J Am Vet Med Assoc</source>
+<year>1999</year>;<volume>215</volume>:<fpage>1312</fpage>–<lpage>1316</lpage>.<pub-id pub-id-type="pmid">10553444</pub-id>
+</mixed-citation></ref><ref id="bibr53-10406387261418009"><label>53</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Drozd</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Mortality associated with SARS-CoV-2 in nondomestic felids</article-title>. <source>Vet Pathol</source>
+<year>2024</year>;<volume>61</volume>:<fpage>609</fpage>–<lpage>620</lpage>.<pub-id pub-id-type="pmid">38323378</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/03009858231225500</pub-id></mixed-citation></ref><ref id="bibr54-10406387261418009"><label>54</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Engel</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>A comparison of four different models of acute respiratory distress syndrome in sheep</article-title>. <source>Respir Res</source>
+<year>2020</year>;<volume>21</volume>:<fpage>209</fpage>.<pub-id pub-id-type="pmid">32771010</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12931-020-01475-0</pub-id><pub-id pub-id-type="pmcid">PMC7414721</pub-id></mixed-citation></ref><ref id="bibr55-10406387261418009"><label>55</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Famous</surname><given-names>KR</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome subphenotypes respond differently to randomized fluid management strategy</article-title>. <source>Am J Respir Crit Care Med</source>
+<year>2017</year>;<volume>195</volume>:<fpage>331</fpage>–<lpage>338</lpage>.<pub-id pub-id-type="pmid">27513822</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201603-0645OC</pub-id><pub-id pub-id-type="pmcid">PMC5328179</pub-id></mixed-citation></ref><ref id="bibr56-10406387261418009"><label>56</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Faubel</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Edelstein</surname><given-names>CL.</given-names></name>
+</person-group>
+<article-title>Mechanisms and mediators of lung injury after acute kidney injury</article-title>. <source>Nat Rev Nephrol</source>
+<year>2016</year>;<volume>12</volume>:<fpage>48</fpage>–<lpage>60</lpage>.<pub-id pub-id-type="pmid">26434402</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrneph.2015.158</pub-id></mixed-citation></ref><ref id="bibr57-10406387261418009"><label>57</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ferguson</surname><given-names>ND</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The Berlin definition of ARDS: an expanded rationale, justification, and supplementary material</article-title>. <source>Intensive Care Med</source>
+<year>2012</year>;<volume>38</volume>:<fpage>1573</fpage>–<lpage>1582</lpage>.<pub-id pub-id-type="pmid">22926653</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-012-2682-1</pub-id></mixed-citation></ref><ref id="bibr58-10406387261418009"><label>58</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Fernandez</surname><given-names>IE</given-names></name>
+<name name-style="western"><surname>Eickelberg</surname><given-names>O.</given-names></name>
+</person-group>
+<article-title>The impact of TGF-beta on lung fibrosis: from targeting to biomarkers</article-title>. <source>Proc Am Thorac Soc</source>
+<year>2012</year>;<volume>9</volume>:<fpage>111</fpage>–<lpage>116</lpage>.<pub-id pub-id-type="pmid">22802283</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1513/pats.201203-023AW</pub-id></mixed-citation></ref><ref id="bibr59-10406387261418009"><label>59</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Fialkow</surname><given-names>L</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Neutrophil apoptosis: a marker of disease severity in sepsis and sepsis-induced acute respiratory distress syndrome</article-title>. <source>Crit Care</source>
+<year>2006</year>;<volume>10</volume>:R155.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/cc5090</pub-id><pub-id pub-id-type="pmcid">PMC1794458</pub-id><pub-id pub-id-type="pmid">17092345</pub-id></mixed-citation></ref><ref id="bibr60-10406387261418009"><label>60</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Fitzgerald</surname><given-names>KT</given-names></name>
+<name name-style="western"><surname>Flood</surname><given-names>AA.</given-names></name>
+</person-group>
+<article-title>Smoke inhalation</article-title>. <source>Clin Tech Small Anim Pract</source>
+<year>2006</year>;<volume>21</volume>:<fpage>205</fpage>–<lpage>214</lpage>.<pub-id pub-id-type="pmid">17265906</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.ctsap.2006.10.009</pub-id></mixed-citation></ref><ref id="bibr61-10406387261418009"><label>61</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Folkesson</surname><given-names>HG</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acid aspiration-induced lung injury in rabbits is mediated by interleukin-8-dependent mechanisms</article-title>. <source>J Clin Invest</source>
+<year>1995</year>;<volume>96</volume>:<fpage>107</fpage>–<lpage>116</lpage>.<pub-id pub-id-type="pmid">7615779</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI118009</pub-id><pub-id pub-id-type="pmcid">PMC185178</pub-id></mixed-citation></ref><ref id="bibr62-10406387261418009"><label>62</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Force</surname><given-names>ADT</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome: the Berlin definition</article-title>. <source>J Am Med Assoc</source>
+<year>2012</year>;<volume>307</volume>:<fpage>2526</fpage>–<lpage>2533</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jama.2012.5669</pub-id><pub-id pub-id-type="pmid">22797452</pub-id></mixed-citation></ref><ref id="bibr63-10406387261418009"><label>63</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Forman</surname><given-names>MA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>ACVIM consensus statement on pancreatitis in cats</article-title>. <source>J Vet Intern Med</source>
+<year>2021</year>;<volume>35</volume>:<fpage>703</fpage>–<lpage>723</lpage>.<pub-id pub-id-type="pmid">33587762</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16053</pub-id><pub-id pub-id-type="pmcid">PMC7995362</pub-id></mixed-citation></ref><ref id="bibr64-10406387261418009"><label>64</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Gentile</surname><given-names>LF</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Persistent inflammation and immunosuppression: a common syndrome and new horizon for surgical intensive care</article-title>. <source>J Trauma Acute Care Surg</source>
+<year>2012</year>;<volume>72</volume>:<fpage>1491</fpage>–<lpage>1501</lpage>.<pub-id pub-id-type="pmid">22695412</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/TA.0b013e318256e000</pub-id><pub-id pub-id-type="pmcid">PMC3705923</pub-id></mixed-citation></ref><ref id="bibr65-10406387261418009"><label>65</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Gerard</surname><given-names>L</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Airway epithelium damage in acute respiratory distress syndrome</article-title>. <source>Crit Care</source>
+<year>2024</year>;<volume>28</volume>:<fpage>350</fpage>.<pub-id pub-id-type="pmid">39478566</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13054-024-05127-3</pub-id><pub-id pub-id-type="pmcid">PMC11523598</pub-id></mixed-citation></ref><ref id="bibr66-10406387261418009"><label>66</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Gibbs</surname><given-names>CP</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Antacid pulmonary aspiration in the dog</article-title>. <source>Anesthesiology</source>
+<year>1979</year>;<volume>51</volume>:<fpage>380</fpage>–<lpage>385</lpage>.<pub-id pub-id-type="pmid">496051</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00000542-197911000-00003</pub-id></mixed-citation></ref><ref id="bibr67-10406387261418009"><label>67</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Gill</surname><given-names>SE</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Role of pulmonary microvascular endothelial cell apoptosis in murine sepsis-induced lung injury in vivo</article-title>. <source>Respir Res</source>
+<year>2015</year>;<volume>16</volume>:<fpage>109</fpage>.<pub-id pub-id-type="pmid">26376777</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12931-015-0266-7</pub-id><pub-id pub-id-type="pmcid">PMC4574190</pub-id></mixed-citation></ref><ref id="bibr68-10406387261418009"><label>68</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Gori</surname><given-names>E</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary complications in dogs with acute presentation of pancreatitis</article-title>. <source>BMC Vet Res</source>
+<year>2020</year>;<volume>16</volume>:<fpage>209</fpage>.<pub-id pub-id-type="pmid">32571307</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-020-02427-y</pub-id><pub-id pub-id-type="pmcid">PMC7310026</pub-id></mixed-citation></ref><ref id="bibr69-10406387261418009"><label>69</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Grasselli</surname><given-names>G</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies</article-title>. <source>Intensive Care Med</source>
+<year>2023</year>;<volume>49</volume>:<fpage>727</fpage>–<lpage>759</lpage>.<pub-id pub-id-type="pmid">37326646</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-023-07050-7</pub-id><pub-id pub-id-type="pmcid">PMC10354163</pub-id></mixed-citation></ref><ref id="bibr70-10406387261418009"><label>70</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Greenbaum</surname><given-names>R</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Effects of higher oxides of nitrogen on the anaesthetized dog</article-title>. <source>Br J Anaesth</source>
+<year>1967</year>;<volume>39</volume>:<fpage>393</fpage>–<lpage>404</lpage>.<pub-id pub-id-type="pmid">6026454</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bja/39.5.393</pub-id></mixed-citation></ref><ref id="bibr71-10406387261418009"><label>71</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Hoenderdos</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Hypoxia upregulates neutrophil degranulation and potential for tissue injury</article-title>. <source>Thorax</source>
+<year>2016</year>;<volume>71</volume>:<fpage>1030</fpage>–<lpage>1038</lpage>.<pub-id pub-id-type="pmid">27581620</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2015-207604</pub-id><pub-id pub-id-type="pmcid">PMC5099189</pub-id></mixed-citation></ref><ref id="bibr72-10406387261418009"><label>72</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Hofmeister</surname><given-names>AS</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Toxicosis associated with ingestion of quick-dissolve granulated chlorine in a dog</article-title>. <source>J Am Vet Med Assoc</source>
+<year>2006</year>;<volume>229</volume>:<fpage>1266</fpage>–<lpage>1269</lpage>.<pub-id pub-id-type="pmid">17042728</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.229.8.1266</pub-id></mixed-citation></ref><ref id="bibr73-10406387261418009"><label>73</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Hogner</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Macrophage-expressed IFN-beta contributes to apoptotic alveolar epithelial cell injury in severe influenza virus pneumonia</article-title>. <source>PLoS Pathog</source>
+<year>2013</year>;<volume>9</volume>:e1003188.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.ppat.1003188</pub-id><pub-id pub-id-type="pmcid">PMC3585175</pub-id><pub-id pub-id-type="pmid">23468627</pub-id></mixed-citation></ref><ref id="bibr74-10406387261418009"><label>74</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Holm</surname><given-names>LP</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Cutaneous and renal glomerular vasculopathy as a cause of acute kidney injury in dogs in the UK</article-title>. <source>Vet Rec</source>
+<year>2015</year>;<volume>176</volume>:<fpage>384</fpage>.<pub-id pub-id-type="pmid">25802439</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.102892</pub-id><pub-id pub-id-type="pmcid">PMC4413843</pub-id></mixed-citation></ref><ref id="bibr75-10406387261418009"><label>75</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Hough</surname><given-names>RF</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Endothelial mitochondria determine rapid barrier failure in chemical lung injury</article-title>. <source>JCI Insight</source>
+<year>2019</year>;<volume>4</volume>:e124329.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/jci.insight.124329</pub-id><pub-id pub-id-type="pmcid">PMC6413830</pub-id><pub-id pub-id-type="pmid">30728333</pub-id></mixed-citation></ref><ref id="bibr76-10406387261418009"><label>76</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Howard</surname><given-names>J</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Bacterial infection in dogs with aspiration pneumonia at 2 tertiary referral practices</article-title>. <source>J Vet Intern Med</source>
+<year>2021</year>;<volume>35</volume>:<fpage>2763</fpage>–<lpage>2771</lpage>.<pub-id pub-id-type="pmid">34751462</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16310</pub-id><pub-id pub-id-type="pmcid">PMC8692172</pub-id></mixed-citation></ref><ref id="bibr77-10406387261418009"><label>77</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Iliakis</surname><given-names>CS</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The interplay between innate immunity and nonimmune cells in lung damage, inflammation, and repair</article-title>. <source>Annu Rev Immunol</source>
+<year>2025</year>;<volume>43</volume>:<fpage>395</fpage>–<lpage>422</lpage>.<pub-id pub-id-type="pmid">40036704</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-immunol-082323-031852</pub-id></mixed-citation></ref><ref id="bibr78-10406387261418009"><label>78</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>James</surname><given-names>CF</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary aspiration—effects of volume and pH in the rat</article-title>. <source>Anesth Analg</source>
+<year>1984</year>;<volume>63</volume>:<fpage>665</fpage>–<lpage>668</lpage>.<pub-id pub-id-type="pmid">6731893</pub-id>
+</mixed-citation></ref><ref id="bibr79-10406387261418009"><label>79</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Jandl</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The basement membrane in the cross-roads between the lung and kidney</article-title>. <source>Matrix Biol</source>
+<year>2022</year>;<volume>105</volume>:<fpage>31</fpage>–<lpage>52</lpage>.<pub-id pub-id-type="pmid">34839001</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.matbio.2021.11.003</pub-id></mixed-citation></ref><ref id="bibr80-10406387261418009"><label>80</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Jiang</surname><given-names>Y</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Single cell RNA sequencing identifies an early monocyte gene signature in acute respiratory distress syndrome</article-title>. <source>JCI Insight</source>
+<year>2020</year>;<volume>5</volume>:e135678.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/jci.insight.135678</pub-id><pub-id pub-id-type="pmcid">PMC7406263</pub-id><pub-id pub-id-type="pmid">32554932</pub-id></mixed-citation></ref><ref id="bibr81-10406387261418009"><label>81</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Joffre</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Hellman</surname><given-names>J.</given-names></name>
+</person-group>
+<article-title>Oxidative stress and endothelial dysfunction in sepsis and acute inflammation</article-title>. <source>Antioxid Redox Signal</source>
+<year>2021</year>;<volume>35</volume>:<fpage>1291</fpage>–<lpage>1307</lpage>.<pub-id pub-id-type="pmid">33637016</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/ars.2021.0027</pub-id></mixed-citation></ref><ref id="bibr82-10406387261418009"><label>82</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kao</surname><given-names>KC</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Open lung biopsy in early-stage acute respiratory distress syndrome</article-title>. <source>Crit Care</source>
+<year>2006</year>;<volume>10</volume>:R106.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/cc4981</pub-id><pub-id pub-id-type="pmcid">PMC1751007</pub-id><pub-id pub-id-type="pmid">16859510</pub-id></mixed-citation></ref><ref id="bibr83-10406387261418009"><label>83</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Katzenstein</surname><given-names>AL</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Diffuse alveolar damage—the role of oxygen, shock and related factors</article-title>. <source>Am J Pathol</source>
+<year>1976</year>;<volume>85</volume>:<fpage>209</fpage>–<lpage>228</lpage>.<pub-id pub-id-type="pmid">788524</pub-id>
+<pub-id pub-id-type="pmcid">PMC2032554</pub-id></mixed-citation></ref><ref id="bibr84-10406387261418009"><label>84</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kellum</surname><given-names>JA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Understanding the inflammatory cytokine response in pneumonia and sepsis: results of the Genetic and Inflammatory Markers of Sepsis (GenIMS) Study</article-title>. <source>Arch Intern Med</source>
+<year>2007</year>;<volume>167</volume>:<fpage>1655</fpage>–<lpage>1663</lpage>.<pub-id pub-id-type="pmid">17698689</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archinte.167.15.1655</pub-id><pub-id pub-id-type="pmcid">PMC4495652</pub-id></mixed-citation></ref><ref id="bibr85-10406387261418009"><label>85</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kennedy</surname><given-names>TP</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute acid aspiration lung injury in the rat: biphasic pathogenesis</article-title>. <source>Anesth Analg</source>
+<year>1989</year>;<volume>69</volume>:<fpage>87</fpage>–<lpage>92</lpage>.<pub-id pub-id-type="pmid">2742173</pub-id>
+</mixed-citation></ref><ref id="bibr86-10406387261418009"><label>86</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kiuken</surname><given-names>T</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Avian H5N1 influenza in cats</article-title>. <source>Science</source>
+<year>2004</year>;<volume>306</volume>:<fpage>241</fpage>.<pub-id pub-id-type="pmid">15345779</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1102287</pub-id></mixed-citation></ref><ref id="bibr87-10406387261418009"><label>87</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Klein</surname><given-names>CL</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Interleukin-6 mediates lung injury following ischemic acute kidney injury or bilateral nephrectomy</article-title>. <source>Kidney Int</source>
+<year>2008</year>;<volume>74</volume>:<fpage>901</fpage>–<lpage>909</lpage>.<pub-id pub-id-type="pmid">18596724</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ki.2008.314</pub-id></mixed-citation></ref><ref id="bibr88-10406387261418009"><label>88</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kogan</surname><given-names>DA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Etiology and clinical outcome in dogs with aspiration pneumonia: 88 cases (2004–2006)</article-title>. <source>J Am Vet Med Assoc</source>
+<year>2008</year>;<volume>233</volume>:<fpage>1748</fpage>–<lpage>1755</lpage>.<pub-id pub-id-type="pmid">19046034</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.233.11.1748</pub-id></mixed-citation></ref><ref id="bibr89-10406387261418009"><label>89</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>König</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Evaluation of plasma angiopoietin-2 and vascular endothelial growth factor in healthy dogs and dogs with systemic inflammatory response syndrome or sepsis</article-title>. <source>J Vet Intern Med</source>
+<year>2019</year>;<volume>33</volume>:<fpage>569</fpage>–<lpage>577</lpage>.<pub-id pub-id-type="pmid">30575998</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15369</pub-id><pub-id pub-id-type="pmcid">PMC6430886</pub-id></mixed-citation></ref><ref id="bibr90-10406387261418009"><label>90</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kumar</surname><given-names>P</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Thoracic complications of pancreatitis</article-title>. <source>JGH Open</source>
+<year>2019</year>;<volume>3</volume>:<fpage>71</fpage>–<lpage>79</lpage>.<pub-id pub-id-type="pmid">30834344</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jgh3.12099</pub-id><pub-id pub-id-type="pmcid">PMC6386740</pub-id></mixed-citation></ref><ref id="bibr91-10406387261418009"><label>91</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kuzi</surname><given-names>S</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Protease inhibitors, inflammatory markers, and their association with outcome in dogs with naturally occurring acute pancreatitis</article-title>. <source>J Vet Intern Med</source>
+<year>2020</year>;<volume>34</volume>:<fpage>1801</fpage>–<lpage>1812</lpage>.<pub-id pub-id-type="pmid">32893923</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15895</pub-id><pub-id pub-id-type="pmcid">PMC7517856</pub-id></mixed-citation></ref><ref id="bibr92-10406387261418009"><label>92</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kuzi</surname><given-names>S</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Prognostic markers and assessment of a previously published clinical severity index in 109 hospitalised dogs with acute presentation of pancreatitis</article-title>. <source>Vet Rec</source>
+<year>2020</year>;<volume>187</volume>:e13.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.105364</pub-id><pub-id pub-id-type="pmid">31662578</pub-id></mixed-citation></ref><ref id="bibr93-10406387261418009"><label>93</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Lange</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Assessment of vascular permeability in an ovine model of acute lung injury and pneumonia-induced <italic toggle="yes">Pseudomonas aeruginosa</italic> sepsis</article-title>. <source>Crit Care Med</source>
+<year>2008</year>;<volume>36</volume>:<fpage>1284</fpage>–<lpage>1289</lpage>.<pub-id pub-id-type="pmid">18379256</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/CCM.0b013e318169ef74</pub-id></mixed-citation></ref><ref id="bibr94-10406387261418009"><label>94</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Le Boedec</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary abnormalities in dogs with renal azotemia</article-title>. <source>J Vet Intern Med</source>
+<year>2012</year>;<volume>26</volume>:<fpage>1099</fpage>–<lpage>1106</lpage>.<pub-id pub-id-type="pmid">22748163</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2012.00964.x</pub-id></mixed-citation></ref><ref id="bibr95-10406387261418009"><label>95</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Leisewitz</surname><given-names>AL</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The diverse pathogenicity of various <italic toggle="yes">Babesia</italic> parasite species that infect dogs</article-title>. <source>Pathogens</source>
+<year>2023</year>;<volume>12</volume>,<fpage>1437</fpage>.<pub-id pub-id-type="pmid">38133320</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/pathogens12121437</pub-id><pub-id pub-id-type="pmcid">PMC10746086</pub-id></mixed-citation></ref><ref id="bibr96-10406387261418009"><label>96</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Levy</surname><given-names>MM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>2001 SCCM/ESICM/ACCP/ATS/SIS international sepsis definitions conference</article-title>. <source>Crit Care Med</source>
+<year>2003</year>;<volume>31</volume>:<fpage>1250</fpage>–<lpage>1256</lpage>.<pub-id pub-id-type="pmid">12682500</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.CCM.0000050454.01978.3B</pub-id></mixed-citation></ref><ref id="bibr97-10406387261418009"><label>97</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Li</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>M.</given-names></name>
+</person-group>
+<article-title>Pattern recognition receptors in health and diseases</article-title>. <source>Signal Transduct Target Ther</source>
+<year>2021</year>;<volume>6</volume>:<fpage>291</fpage>.<pub-id pub-id-type="pmid">34344870</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41392-021-00687-0</pub-id><pub-id pub-id-type="pmcid">PMC8333067</pub-id></mixed-citation></ref><ref id="bibr98-10406387261418009"><label>98</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Livingstone</surname><given-names>SA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Coagulation dysfunction in acute respiratory distress syndrome and its potential impact in inflammatory subphenotypes</article-title>. <source>Front Med (Lausanne)</source>
+<year>2021</year>;<volume>8</volume>:<fpage>723217</fpage>.<pub-id pub-id-type="pmid">34490308</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmed.2021.723217</pub-id><pub-id pub-id-type="pmcid">PMC8417599</pub-id></mixed-citation></ref><ref id="bibr99-10406387261418009"><label>99</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Mahida</surname><given-names>RY</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome is associated with impaired alveolar macrophage efferocytosis</article-title>. <source>Eur Respir J</source>
+<year>2021</year>;<volume>58</volume>:2100829.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00829-2021</pub-id><pub-id pub-id-type="pmcid">PMC8754102</pub-id><pub-id pub-id-type="pmid">34112730</pub-id></mixed-citation></ref><ref id="bibr100-10406387261418009"><label>100</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Malek</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Nephrogenic acute respiratory distress syndrome: a narrative review on pathophysiology and treatment</article-title>. <source>Chin J Traumatol</source>
+<year>2018</year>;<volume>21</volume>:<fpage>4</fpage>–<lpage>10</lpage>.<pub-id pub-id-type="pmid">29398292</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cjtee.2017.07.004</pub-id><pub-id pub-id-type="pmcid">PMC5835491</pub-id></mixed-citation></ref><ref id="bibr101-10406387261418009"><label>101</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Maniatis</surname><given-names>NA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Endothelial pathomechanisms in acute lung injury</article-title>. <source>Vascul Pharmacol</source>
+<year>2008</year>;<volume>49</volume>:<fpage>119</fpage>–<lpage>133</lpage>.<pub-id pub-id-type="pmid">18722553</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vph.2008.06.009</pub-id><pub-id pub-id-type="pmcid">PMC7110599</pub-id></mixed-citation></ref><ref id="bibr102-10406387261418009"><label>102</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Mannes</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Complement as driver of systemic inflammation and organ failure in trauma, burn, and sepsis</article-title>. <source>Semin Immunopathol</source>
+<year>2021</year>;<volume>43</volume>:<fpage>773</fpage>–<lpage>788</lpage>.<pub-id pub-id-type="pmid">34191093</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00281-021-00872-x</pub-id><pub-id pub-id-type="pmcid">PMC8243057</pub-id></mixed-citation></ref><ref id="bibr103-10406387261418009"><label>103</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Margaroli</surname><given-names>C</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Spatial mapping of SARS-CoV-2 and H1N1 lung injury identifies differential transcriptional signatures</article-title>. <source>Cell Rep Med</source>
+<year>2021</year>;<volume>2</volume>:<fpage>100242</fpage>.<pub-id pub-id-type="pmid">33778787</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.xcrm.2021.100242</pub-id><pub-id pub-id-type="pmcid">PMC7985929</pub-id></mixed-citation></ref><ref id="bibr104-10406387261418009"><label>104</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Marik</surname><given-names>PE.</given-names></name>
+</person-group>
+<article-title>Aspiration pneumonitis and aspiration pneumonia</article-title>. <source>N Engl J Med</source>
+<year>2001</year>;<volume>344</volume>:<fpage>665</fpage>–<lpage>671</lpage>.<pub-id pub-id-type="pmid">11228282</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJM200103013440908</pub-id></mixed-citation></ref><ref id="bibr105-10406387261418009"><label>105</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Matthay</surname><given-names>MA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome</article-title>. <source>Nat Rev Dis Primers</source>
+<year>2019</year>;<volume>5</volume>:<fpage>18</fpage>.<pub-id pub-id-type="pmid">30872586</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41572-019-0069-0</pub-id><pub-id pub-id-type="pmcid">PMC6709677</pub-id></mixed-citation></ref><ref id="bibr106-10406387261418009"><label>106</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Matute-Bello</surname><given-names>G</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>An official American Thoracic Society workshop report: features and measurements of experimental acute lung injury in animals</article-title>. <source>Am J Respir Cell Mol Biol</source>
+<year>2011</year>;<volume>44</volume>:<fpage>725</fpage>–<lpage>738</lpage>.<pub-id pub-id-type="pmid">21531958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1165/rcmb.2009-0210ST</pub-id><pub-id pub-id-type="pmcid">PMC7328339</pub-id></mixed-citation></ref><ref id="bibr107-10406387261418009"><label>107</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>McAuley</surname><given-names>DF</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Clinically relevant concentrations of beta2-adrenergic agonists stimulate maximal cyclic adenosine monophosphate-dependent airspace fluid clearance and decrease pulmonary edema in experimental acid-induced lung injury</article-title>. <source>Crit Care Med</source>
+<year>2004</year>;<volume>32</volume>:<fpage>1470</fpage>–<lpage>1476</lpage>.<pub-id pub-id-type="pmid">15241090</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.ccm.0000129489.34416.0e</pub-id></mixed-citation></ref><ref id="bibr108-10406387261418009"><label>108</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>McElroy</surname><given-names>MC</given-names></name>
+<name name-style="western"><surname>Kasper</surname><given-names>M.</given-names></name>
+</person-group>
+<article-title>The use of alveolar epithelial type I cell-selective markers to investigate lung injury and repair</article-title>. <source>Eur Respir J</source>
+<year>2004</year>;<volume>24</volume>:<fpage>664</fpage>–<lpage>673</lpage>.<pub-id pub-id-type="pmid">15459148</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.04.00096003</pub-id></mixed-citation></ref><ref id="bibr109-10406387261418009"><label>109</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Meeran</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Messent</surname><given-names>M.</given-names></name>
+</person-group>
+<article-title>The systemic inflammatory response syndrome</article-title>. <source>Trauma</source>
+<year>2001</year>;<volume>3</volume>:<fpage>89</fpage>–<lpage>100</lpage>.</mixed-citation></ref><ref id="bibr110-10406387261418009"><label>110</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Mera</surname><given-names>S</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Multiplex cytokine profiling in patients with sepsis</article-title>. <source>APMIS</source>
+<year>2011</year>;<volume>119</volume>:<fpage>155</fpage>–<lpage>163</lpage>.<pub-id pub-id-type="pmid">21208283</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1600-0463.2010.02705.x</pub-id></mixed-citation></ref><ref id="bibr111-10406387261418009"><label>111</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Millar</surname><given-names>FR</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The pulmonary endothelium in acute respiratory distress syndrome: insights and therapeutic opportunities</article-title>. <source>Thorax</source>
+<year>2016</year>;<volume>71</volume>:<fpage>462</fpage>–<lpage>473</lpage>.<pub-id pub-id-type="pmid">26968969</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2015-207461</pub-id></mixed-citation></ref><ref id="bibr112-10406387261418009"><label>112</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Millar</surname><given-names>JE</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Characterizing preclinical sub-phenotypic models of acute respiratory distress syndrome: an experimental ovine study</article-title>. <source>Physiol Rep</source>
+<year>2021</year>;<volume>9</volume>:e15048.<pub-id pub-id-type="doi" assigning-authority="pmc">10.14814/phy2.15048</pub-id><pub-id pub-id-type="pmcid">PMC8495778</pub-id><pub-id pub-id-type="pmid">34617676</pub-id></mixed-citation></ref><ref id="bibr113-10406387261418009"><label>113</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Mitsushima</surname><given-names>H</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acid aspiration induces bacterial pneumonia by enhanced bacterial adherence in mice</article-title>. <source>Microb Pathog</source>
+<year>2002</year>;<volume>33</volume>:<fpage>203</fpage>–<lpage>210</lpage>.<pub-id pub-id-type="pmid">12473435</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/mpat.2002.0529</pub-id></mixed-citation></ref><ref id="bibr114-10406387261418009"><label>114</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Morty</surname><given-names>RE</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Alveolar fluid clearance in acute lung injury: what have we learned from animal models and clinical studies?</article-title>
+<source>Intensive Care Med</source>
+<year>2007</year>;<volume>33</volume>:<fpage>1229</fpage>–<lpage>1240</lpage>.<pub-id pub-id-type="pmid">17525842</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-007-0662-7</pub-id><pub-id pub-id-type="pmcid">PMC7095514</pub-id></mixed-citation></ref><ref id="bibr115-10406387261418009"><label>115</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Nakamori</surname><given-names>Y</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Immune deregulation in sepsis and septic shock: reversing immune paralysis by targeting PD-1/PD-L1 pathway</article-title>. <source>Front Immunol</source>
+<year>2020</year>;<volume>11</volume>:<fpage>624279</fpage>.<pub-id pub-id-type="pmid">33679715</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2020.624279</pub-id><pub-id pub-id-type="pmcid">PMC7925640</pub-id></mixed-citation></ref><ref id="bibr116-10406387261418009"><label>116</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Park</surname><given-names>I</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Neutrophils disturb pulmonary microcirculation in sepsis-induced acute lung injury</article-title>. <source>Eur Respir J</source>
+<year>2019</year>;<volume>53</volume>:1800786.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.00786-2018</pub-id><pub-id pub-id-type="pmcid">PMC6437604</pub-id><pub-id pub-id-type="pmid">30635296</pub-id></mixed-citation></ref><ref id="bibr117-10406387261418009"><label>117</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Patania</surname><given-names>OM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary lesions induced by SARS-CoV-2 infection in domestic cats</article-title>. <source>Vet Pathol</source>
+<year>2022</year>;<volume>59</volume>:<fpage>696</fpage>–<lpage>706</lpage>.<pub-id pub-id-type="pmid">34963403</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/03009858211066840</pub-id><pub-id pub-id-type="pmcid">PMC9208068</pub-id></mixed-citation></ref><ref id="bibr118-10406387261418009"><label>118</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Patel</surname><given-names>BV</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary angiopathy in severe COVID-19: physiologic, imaging, and hematologic observations</article-title>. <source>Am J Respir Crit Care Med</source>
+<year>2020</year>;<volume>202</volume>:<fpage>690</fpage>–<lpage>699</lpage>.<pub-id pub-id-type="pmid">32667207</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.202004-1412OC</pub-id><pub-id pub-id-type="pmcid">PMC7462405</pub-id></mixed-citation></ref><ref id="bibr119-10406387261418009"><label>119</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Pervizaj-Oruqaj</surname><given-names>L</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The guardians of pulmonary harmony: alveolar macrophages orchestrating the symphony of lung inflammation and tissue homeostasis</article-title>. <source>Eur Respir Rev</source>
+<year>2024</year>;<volume>33</volume>:<fpage>230263</fpage>.<pub-id pub-id-type="pmid">38811033</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/16000617.0263-2023</pub-id><pub-id pub-id-type="pmcid">PMC11134199</pub-id></mixed-citation></ref><ref id="bibr120-10406387261418009"><label>120</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Piagnerelli</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Red blood cell rheology in sepsis</article-title>. <source>Intensive Care Med</source>
+<year>2003</year>;<volume>29</volume>:<fpage>1052</fpage>–<lpage>1061</lpage>.<pub-id pub-id-type="pmid">12802488</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-003-1783-2</pub-id></mixed-citation></ref><ref id="bibr121-10406387261418009"><label>121</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Potey</surname><given-names>PM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Neutrophils in the initiation and resolution of acute pulmonary inflammation: understanding biological function and therapeutic potential</article-title>. <source>J Pathol</source>
+<year>2019</year>;<volume>247</volume>:<fpage>672</fpage>–<lpage>685</lpage>.<pub-id pub-id-type="pmid">30570146</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/path.5221</pub-id><pub-id pub-id-type="pmcid">PMC6492013</pub-id></mixed-citation></ref><ref id="bibr122-10406387261418009"><label>122</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Raghavendran</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Aspiration-induced lung injury</article-title>. <source>Crit Care Med</source>
+<year>2011</year>;<volume>39</volume>:<fpage>818</fpage>–<lpage>826</lpage>.<pub-id pub-id-type="pmid">21263315</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/CCM.0b013e31820a856b</pub-id><pub-id pub-id-type="pmcid">PMC3102154</pub-id></mixed-citation></ref><ref id="bibr123-10406387261418009"><label>123</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Raidoo</surname><given-names>DM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Critical volume for pulmonary acid aspiration: reappraisal in a primate model</article-title>. <source>Br J Anaesth</source>
+<year>1990</year>;<volume>65</volume>:<fpage>248</fpage>–<lpage>250</lpage>.<pub-id pub-id-type="pmid">2223347</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bja/65.2.248</pub-id></mixed-citation></ref><ref id="bibr124-10406387261418009"><label>124</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Richter</surname><given-names>T</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Effect of prone position on regional shunt, aeration, and perfusion in experimental acute lung injury</article-title>. <source>Am J Respir Crit Care Med</source>
+<year>2005</year>;<volume>172</volume>:<fpage>480</fpage>–<lpage>487</lpage>.<pub-id pub-id-type="pmid">15901611</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.200501-004OC</pub-id><pub-id pub-id-type="pmcid">PMC2718529</pub-id></mixed-citation></ref><ref id="bibr125-10406387261418009"><label>125</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Riviello</surname><given-names>ED</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Hospital incidence and outcomes of the acute respiratory distress syndrome using the Kigali modification of the Berlin definition</article-title>. <source>Am J Respir Crit Care Med</source>
+<year>2016</year>;<volume>193</volume>:<fpage>52</fpage>–<lpage>59</lpage>.<pub-id pub-id-type="pmid">26352116</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.201503-0584OC</pub-id></mixed-citation></ref><ref id="bibr126-10406387261418009"><label>126</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Rogers</surname><given-names>AJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Association of elevated plasma interleukin-18 level with increased mortality in a clinical trial of statin treatment for acute respiratory distress syndrome</article-title>. <source>Crit Care Med</source>
+<year>2019</year>;<volume>47</volume>:<fpage>1089</fpage>–<lpage>1096</lpage>.<pub-id pub-id-type="pmid">31206358</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/CCM.0000000000003816</pub-id><pub-id pub-id-type="pmcid">PMC6629502</pub-id></mixed-citation></ref><ref id="bibr127-10406387261418009"><label>127</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ruan</surname><given-names>SY</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Etiology-associated heterogeneity in acute respiratory distress syndrome: a retrospective cohort study</article-title>. <source>BMC Pulm Med</source>
+<year>2021</year>;<volume>21</volume>:<fpage>183</fpage>.<pub-id pub-id-type="pmid">34059024</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12890-021-01557-9</pub-id><pub-id pub-id-type="pmcid">PMC8168042</pub-id></mixed-citation></ref><ref id="bibr128-10406387261418009"><label>128</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sartori</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Matthay</surname><given-names>MA.</given-names></name>
+</person-group>
+<article-title>Alveolar epithelial fluid transport in acute lung injury: new insights</article-title>. <source>Eur Respir J</source>
+<year>2002</year>;<volume>20</volume>:<fpage>1299</fpage>–<lpage>1313</lpage>.<pub-id pub-id-type="pmid">12449188</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.02.00401602</pub-id></mixed-citation></ref><ref id="bibr129-10406387261418009"><label>129</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sathe</surname><given-names>NA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Alveolar biomarker profiles in subphenotypes of the acute respiratory distress syndrome</article-title>. <source>Crit Care Med</source>
+<year>2023</year>;<volume>51</volume>:e13–e18.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/CCM.0000000000005704</pub-id><pub-id pub-id-type="pmcid">PMC9764239</pub-id><pub-id pub-id-type="pmid">36519995</pub-id></mixed-citation></ref><ref id="bibr130-10406387261418009"><label>130</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Schneberger</surname><given-names>D</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary intravascular macrophages and lung health: what are we missing?</article-title>
+<source>Am J Physiol Lung Cell Mol Physiol</source>
+<year>2012</year>;<volume>302</volume>:L498–L503.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00322.2011</pub-id><pub-id pub-id-type="pmid">22227203</pub-id></mixed-citation></ref><ref id="bibr131-10406387261418009"><label>131</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sevitt</surname><given-names>S.</given-names></name>
+</person-group>
+<article-title>Diffuse and focal oxygen pneumonitis. A preliminary report on the threshold of pulmonary oxygen toxicity in man</article-title>. <source>J Clin Pathol</source>
+<year>1974</year>;<volume>27</volume>:<fpage>21</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="pmid">4406279</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jcp.27.1.21</pub-id><pub-id pub-id-type="pmcid">PMC477980</pub-id></mixed-citation></ref><ref id="bibr132-10406387261418009"><label>132</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Shankar-Hari</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome (ARDS) phenotyping</article-title>. <source>Intensive Care Med</source>
+<year>2019</year>;<volume>45</volume>:<fpage>516</fpage>–<lpage>519</lpage>.<pub-id pub-id-type="pmid">30519902</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-018-5480-6</pub-id></mixed-citation></ref><ref id="bibr133-10406387261418009"><label>133</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sherman</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Karagiannis</surname><given-names>M.</given-names></name>
+</person-group>
+<article-title>Aspiration pneumonia in the dog: a review</article-title>. <source>Top Companion Anim Med</source>
+<year>2017</year>;<volume>32</volume>:<fpage>1</fpage>–<lpage>7</lpage>.<pub-id pub-id-type="pmid">28750782</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.tcam.2017.05.003</pub-id></mixed-citation></ref><ref id="bibr134-10406387261418009"><label>134</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Shi</surname><given-names>J</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Susceptibility of ferrets, cats, dogs, and other domesticated animals to SARS-coronavirus 2</article-title>. <source>Science</source>
+<year>2020</year>;<volume>368</volume>:<fpage>1016</fpage>–<lpage>1020</lpage>.<pub-id pub-id-type="pmid">32269068</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.abb7015</pub-id><pub-id pub-id-type="pmcid">PMC7164390</pub-id></mixed-citation></ref><ref id="bibr135-10406387261418009"><label>135</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Shinya</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Emerging and reemerging influenza virus infections</article-title>. <source>Vet Pathol</source>
+<year>2010</year>;<volume>47</volume>:<fpage>53</fpage>–<lpage>57</lpage>.<pub-id pub-id-type="pmid">20080485</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985809354464</pub-id></mixed-citation></ref><ref id="bibr136-10406387261418009"><label>136</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Silva</surname><given-names>PL</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Understanding the mechanisms of ventilator-induced lung injury using animal models</article-title>. <source>Intensive Care Med Exp</source>
+<year>2023</year>;<volume>11</volume>:<fpage>82</fpage>.<pub-id pub-id-type="pmid">38010595</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40635-023-00569-5</pub-id><pub-id pub-id-type="pmcid">PMC10682329</pub-id></mixed-citation></ref><ref id="bibr137-10406387261418009"><label>137</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Simpson</surname><given-names>AJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>BTS clinical statement on aspiration pneumonia</article-title>. <source>Thorax</source>
+<year>2023</year>;<volume>78</volume>:s3–s21.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thorax-2022-219699</pub-id><pub-id pub-id-type="pmid">36863772</pub-id></mixed-citation></ref><ref id="bibr138-10406387261418009"><label>138</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Singer</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)</article-title>. <source>J Am Med Assoc</source>
+<year>2016</year>;<volume>315</volume>:<fpage>801</fpage>–<lpage>810</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jama.2016.0287</pub-id><pub-id pub-id-type="pmcid">PMC4968574</pub-id><pub-id pub-id-type="pmid">26903338</pub-id></mixed-citation></ref><ref id="bibr139-10406387261418009"><label>139</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Singh</surname><given-names>B</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Depletion of pulmonary intravascular macrophages inhibits acute lung inflammation</article-title>. <source>Am J Physiol Lung Cell Mol Physiol</source>
+<year>2004</year>;<volume>286</volume>:L363–372.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00003.2003</pub-id><pub-id pub-id-type="pmid">14565942</pub-id></mixed-citation></ref><ref id="bibr140-10406387261418009"><label>140</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sinha</surname><given-names>P</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Latent class analysis of ARDS subphenotypes: a secondary analysis of the statins for acutely injured lungs from sepsis (SAILS) study</article-title>. <source>Intensive Care Med</source>
+<year>2018</year>;<volume>44</volume>:<fpage>1859</fpage>–<lpage>1869</lpage>.<pub-id pub-id-type="pmid">30291376</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00134-018-5378-3</pub-id><pub-id pub-id-type="pmcid">PMC6317524</pub-id></mixed-citation></ref><ref id="bibr141-10406387261418009"><label>141</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Skendros</surname><given-names>P</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Complement and tissue factor-enriched neutrophil extracellular traps are key drivers in COVID-19 immunothrombosis</article-title>. <source>J Clin Invest</source>
+<year>2020</year>;<volume>130</volume>:<fpage>6151</fpage>–<lpage>6157</lpage>.<pub-id pub-id-type="pmid">32759504</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI141374</pub-id><pub-id pub-id-type="pmcid">PMC7598040</pub-id></mixed-citation></ref><ref id="bibr142-10406387261418009"><label>142</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Slaviero</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Causes and lesions of fatal pneumonia in domestic cats</article-title>. <source>J Comp Pathol</source>
+<year>2021</year>;<volume>189</volume>:<fpage>59</fpage>–<lpage>71</lpage>.<pub-id pub-id-type="pmid">34886987</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2021.09.005</pub-id></mixed-citation></ref><ref id="bibr143-10406387261418009"><label>143</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Songserm</surname><given-names>T</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Fatal avian influenza A H5N1 in a dog</article-title>. <source>Emerg Infect Dis</source>
+<year>2006</year>;<volume>12</volume>:<fpage>1744</fpage>–<lpage>1747</lpage>.<pub-id pub-id-type="pmid">17283627</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3201/eid1211.060542</pub-id><pub-id pub-id-type="pmcid">PMC3372347</pub-id></mixed-citation></ref><ref id="bibr144-10406387261418009"><label>144</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Stern</surname><given-names>AW</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Toxic smoke inhalation in fire victim dogs</article-title>. <source>Vet Pathol</source>
+<year>2014</year>;<volume>51</volume>:<fpage>1165</fpage>–<lpage>1167</lpage>.<pub-id pub-id-type="pmid">24442575</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985813519134</pub-id></mixed-citation></ref><ref id="bibr145-10406387261418009"><label>145</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Stöve</surname><given-names>S</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Circulating complement proteins in patients with sepsis or systemic inflammatory response syndrome</article-title>. <source>Clin Diagn Lab Immunol</source>
+<year>1996</year>;<volume>3</volume>:<fpage>175</fpage>–<lpage>183</lpage>.<pub-id pub-id-type="pmid">8991632</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/cdli.3.2.175-183.1996</pub-id><pub-id pub-id-type="pmcid">PMC170271</pub-id></mixed-citation></ref><ref id="bibr146-10406387261418009"><label>146</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Suga</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Perfusion characteristics of oleic acid-injured canine lung on Gd-DTPA-enhanced dynamic magnetic resonance imaging</article-title>. <source>Invest Radiol</source>
+<year>2001</year>;<volume>36</volume>:<fpage>386</fpage>–<lpage>400</lpage>.<pub-id pub-id-type="pmid">11496094</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00004424-200107000-00005</pub-id></mixed-citation></ref><ref id="bibr147-10406387261418009"><label>147</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Sun</surname><given-names>AP</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Immunohistochemical characterisation of pulmonary hyaline membrane in various types of interstitial pneumonia</article-title>. <source>Pathology</source>
+<year>2003</year>;<volume>35</volume>:<fpage>120</fpage>–<lpage>124</lpage>.<pub-id pub-id-type="pmid">12745458</pub-id>
+</mixed-citation></ref><ref id="bibr148-10406387261418009"><label>148</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Tart</surname><given-names>KM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Potential risks, prognostic indicators, and diagnostic and treatment modalities affecting survival in dogs with presumptive aspiration pneumonia: 125 cases (2005–2008)</article-title>. <source>J Vet Emerg Crit Care (San Antonio)</source>
+<year>2010</year>;<volume>20</volume>:<fpage>319</fpage>–<lpage>329</lpage>.<pub-id pub-id-type="pmid">20636985</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-4431.2010.00542.x</pub-id></mixed-citation></ref><ref id="bibr149-10406387261418009"><label>149</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Teixeira</surname><given-names>JP</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Pulmonary consequences of acute kidney injury</article-title>. <source>Semin Nephrol</source>
+<year>2019</year>;<volume>39</volume>:<fpage>3</fpage>–<lpage>16</lpage>.<pub-id pub-id-type="pmid">30606405</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.semnephrol.2018.10.001</pub-id></mixed-citation></ref><ref id="bibr150-10406387261418009"><label>150</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Thorley</surname><given-names>AJ</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Differential regulation of cytokine release and leukocyte migration by lipopolysaccharide-stimulated primary human lung alveolar type II epithelial cells and macrophages</article-title>. <source>J Immunol</source>
+<year>2007</year>;<volume>178</volume>:<fpage>463</fpage>–<lpage>473</lpage>.<pub-id pub-id-type="pmid">17182585</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4049/jimmunol.178.1.463</pub-id></mixed-citation></ref><ref id="bibr151-10406387261418009"><label>151</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Tsokos</surname><given-names>M.</given-names></name>
+</person-group>
+<article-title>Immunohistochemical detection of sepsis-induced lung injury in human autopsy material</article-title>. <source>Leg Med (Tokyo)</source>
+<year>2003</year>;<volume>5</volume>:<fpage>73</fpage>–<lpage>86</lpage>.<pub-id pub-id-type="pmid">12935535</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1344-6223(03)00010-5</pub-id></mixed-citation></ref><ref id="bibr152-10406387261418009"><label>152</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Unger</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Martin</surname><given-names>LG.</given-names></name>
+</person-group>
+<article-title>Noncardiogenic pulmonary edema in small animals</article-title>. <source>J Vet Emerg Crit Care (San Antonio)</source>
+<year>2023</year>;<volume>33</volume>:<fpage>156</fpage>–<lpage>172</lpage>.<pub-id pub-id-type="pmid">36815753</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.13278</pub-id></mixed-citation></ref><ref id="bibr153-10406387261418009"><label>153</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>van der Poll</surname><given-names>T</given-names></name>
+</person-group>. <article-title>Tissue factor as an initiator of coagulation and inflammation in the lung</article-title>. <source>Crit Care</source>
+<year>2008</year>;<volume>12</volume>(<issue>Suppl 6</issue>):S3.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/cc7026</pub-id><pub-id pub-id-type="pmcid">PMC2607113</pub-id><pub-id pub-id-type="pmid">19105796</pub-id></mixed-citation></ref><ref id="bibr154-10406387261418009"><label>154</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Varga</surname><given-names>Z</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Endothelial cell infection and endotheliitis in COVID-19</article-title>. <source>Lancet</source>
+<year>2020</year>;<volume>395</volume>:<fpage>1417</fpage>–<lpage>1418</lpage>.<pub-id pub-id-type="pmid">32325026</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(20)30937-5</pub-id><pub-id pub-id-type="pmcid">PMC7172722</pub-id></mixed-citation></ref><ref id="bibr155-10406387261418009"><label>155</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Vrolyk</surname><given-names>V</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Lung inflammation associated with clinical acute necrotizing pancreatitis in dogs</article-title>. <source>Vet Pathol</source>
+<year>2017</year>;<volume>54</volume>:<fpage>129</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="pmid">27169882</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985816646432</pub-id></mixed-citation></ref><ref id="bibr156-10406387261418009"><label>156</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>F</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Regulation of epithelial transitional states in murine and human pulmonary fibrosis</article-title>. <source>J Clin Invest</source>
+<year>2023</year>;<volume>133</volume>:e165612.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI165612</pub-id><pub-id pub-id-type="pmcid">PMC10645382</pub-id><pub-id pub-id-type="pmid">37768734</pub-id></mixed-citation></ref><ref id="bibr157-10406387261418009"><label>157</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>HM</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Overview of the pathology of three widely used animal models of acute lung injury</article-title>. <source>Eur Surg Res</source>
+<year>2008</year>;<volume>40</volume>:<fpage>305</fpage>–<lpage>316</lpage>.<pub-id pub-id-type="pmid">18349543</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1159/000121471</pub-id></mixed-citation></ref><ref id="bibr158-10406387261418009"><label>158</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>J</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Innate immune response of human alveolar macrophages during influenza A infection</article-title>. <source>PLoS One</source>
+<year>2012</year>;<volume>7</volume>:e29879.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0029879</pub-id><pub-id pub-id-type="pmcid">PMC3292548</pub-id><pub-id pub-id-type="pmid">22396727</pub-id></mixed-citation></ref><ref id="bibr159-10406387261418009"><label>159</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Westphalen</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acid contact in the rodent pulmonary alveolus causes proinflammatory signaling by membrane pore formation</article-title>. <source>Am J Physiol Lung Cell Mol Physiol</source>
+<year>2012</year>;<volume>303</volume>:L107–L116.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00206.2011</pub-id><pub-id pub-id-type="pmcid">PMC3404630</pub-id><pub-id pub-id-type="pmid">22561462</pub-id></mixed-citation></ref><ref id="bibr160-10406387261418009"><label>160</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wildi</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Differential protein expression among two different ovine ARDS phenotypes—a preclinical randomized study</article-title>. <source>Metabolites</source>
+<year>2022</year>;<volume>12</volume>:<fpage>655</fpage>.<pub-id pub-id-type="pmid">35888779</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/metabo12070655</pub-id><pub-id pub-id-type="pmcid">PMC9319228</pub-id></mixed-citation></ref><ref id="bibr161-10406387261418009"><label>161</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wilkins</surname><given-names>PA</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute lung injury and acute respiratory distress syndromes in veterinary medicine: consensus definitions: The Dorothy Russell Havemeyer Working Group on ALI and ARDS in Veterinary Medicine</article-title>. <source>J Vet Emerg Crit Care</source>
+<year>2007</year>;<volume>17</volume>:<fpage>333</fpage>–<lpage>339</lpage>.</mixed-citation></ref><ref id="bibr162-10406387261418009"><label>162</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Williams</surname><given-names>JH</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Paraquat intoxication and associated pathological findings in three dogs in South Africa</article-title>. <source>J S Afr Vet Assoc</source>
+<year>2016</year>;<volume>87</volume>:e1–e9.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4102/jsava.v87i1.1352</pub-id><pub-id pub-id-type="pmcid">PMC6138077</pub-id><pub-id pub-id-type="pmid">28155296</pub-id></mixed-citation></ref><ref id="bibr163-10406387261418009"><label>163</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wingfield</surname><given-names>WE</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Arterial blood gases in dogs with bacterial pneumonia</article-title>. <source>J Vet Emerg Crit Care</source>
+<year>1997</year>;<volume>7</volume>:<fpage>75</fpage>–<lpage>78</lpage>.</mixed-citation></ref><ref id="bibr164-10406387261418009"><label>164</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wohlsein</surname><given-names>P</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Thermal injuries in veterinary forensic pathology</article-title>. <source>Vet Pathol</source>
+<year>2016</year>;<volume>53</volume>:<fpage>1001</fpage>–<lpage>1017</lpage>.<pub-id pub-id-type="pmid">27106739</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985816643368</pub-id></mixed-citation></ref><ref id="bibr165-10406387261418009"><label>165</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wong</surname><given-names>HE</given-names></name>
+<name name-style="western"><surname>Boyle</surname><given-names>JP</given-names></name>
+</person-group>. <article-title>Diffuse alveolar damage, acute respiratory distress syndrome (ARDS), and non-cardiogenic pulmonary edema (NCPE). Part 2: NCPE apart from ARDS, molecular and cellular consequences of primary injury to the lung interstitium, with comparative immunology of the dog and cat</article-title>. <source>J Vet Diagn Invest</source>
+<year>2026</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/10406387261418009</pub-id><pub-id pub-id-type="pmcid">PMC12962997</pub-id><pub-id pub-id-type="pmid">41782298</pub-id></mixed-citation></ref><ref id="bibr166-10406387261418009"><label>166</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wong</surname><given-names>HE</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Naturally-occurring serotype 3 <italic toggle="yes">Streptococcus pneumoniae</italic> strains that lack functional pneumolysin and autolysin have attenuated virulence but induce localized protective immune responses</article-title>. <source>PLoS One</source>
+<year>2023</year>;<volume>18</volume>:e0282843.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0282843</pub-id><pub-id pub-id-type="pmcid">PMC10004606</pub-id><pub-id pub-id-type="pmid">36897919</pub-id></mixed-citation></ref><ref id="bibr167-10406387261418009"><label>167</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Xiao</surname><given-names>K</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>A pan-immune panorama of bacterial pneumonia revealed by a large-scale single-cell transcriptome atlas</article-title>. <source>Signal Transduct Target Ther</source>
+<year>2025</year>;<volume>10</volume>:<fpage>5</fpage>.<pub-id pub-id-type="pmid">39757231</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41392-024-02093-8</pub-id><pub-id pub-id-type="pmcid">PMC11701081</pub-id></mixed-citation></ref><ref id="bibr168-10406387261418009"><label>168</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Xiong</surname><given-names>S</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>IL-1beta suppression of VE-cadherin transcription underlies sepsis-induced inflammatory lung injury</article-title>. <source>J Clin Invest</source>
+<year>2020</year>;<volume>130</volume>:<fpage>3684</fpage>–<lpage>3698</lpage>.<pub-id pub-id-type="pmid">32298238</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI136908</pub-id><pub-id pub-id-type="pmcid">PMC7324198</pub-id></mixed-citation></ref><ref id="bibr169-10406387261418009"><label>169</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Xu</surname><given-names>H</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Acute respiratory distress syndrome heterogeneity and the septic ARDS subgroup</article-title>. <source>Front Immunol</source>
+<year>2023</year>;<volume>14</volume>:1277161.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2023.1277161</pub-id><pub-id pub-id-type="pmcid">PMC10682474</pub-id><pub-id pub-id-type="pmid">38035100</pub-id></mixed-citation></ref><ref id="bibr170-10406387261418009"><label>170</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Zarbock</surname><given-names>A</given-names></name>
+</person-group>, <etal>et al</etal>
+<article-title>Complete reversal of acid-induced acute lung injury by blocking of platelet-neutrophil aggregation</article-title>. <source>J Clin Invest</source>
+<year>2006</year>;<volume>116</volume>:<fpage>3211</fpage>–<lpage>3219</lpage>.<pub-id pub-id-type="pmid">17143330</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI29499</pub-id><pub-id pub-id-type="pmcid">PMC1679711</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

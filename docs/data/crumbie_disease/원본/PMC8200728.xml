@@ -1,0 +1,1354 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">J Am Heart Assoc</journal-id><journal-id journal-id-type="iso-abbrev">J Am Heart Assoc</journal-id><journal-id journal-id-type="pmc-domain-id">1888</journal-id><journal-id journal-id-type="pmc-domain">jaha</journal-id><journal-id journal-id-type="nlm-id">101580524</journal-id><journal-id journal-id-type="publisher-id">JAH3</journal-id><journal-title-group><journal-title>Journal of the American Heart Association: Cardiovascular and Cerebrovascular Disease</journal-title></journal-title-group><issn pub-type="epub">2047-9980</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8200728</article-id><article-id pub-id-type="pmcid-ver">PMC8200728.1</article-id><article-id pub-id-type="pmcaid">8200728</article-id><article-id pub-id-type="pmcaiid">8200728</article-id><article-id pub-id-type="pmid">33890477</article-id><article-id pub-id-type="doi">10.1161/JAHA.120.018923</article-id><article-id pub-id-type="publisher-id">JAH35931</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject><subj-group subj-group-type="heading"><subject>Molecular Cardiology</subject></subj-group></subj-group></article-categories><title-group><article-title>Metabolomics Analysis Reveals Deranged Energy Metabolism and Amino Acid Metabolic Reprogramming in Dogs With Myxomatous Mitral Valve Disease</article-title><alt-title alt-title-type="right-running-head">Metabolomics in Canine Mitral Valve Disease</alt-title><alt-title alt-title-type="left-running-head">Li et al</alt-title></title-group><contrib-group><contrib id="jah35931-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Li</surname><given-names initials="Q">Qinghong</given-names></name><degrees>PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2584-6024</contrib-id><xref ref-type="aff" rid="jah35931-aff-0001">
+<sup>1</sup>
+</xref><address><email>qinghong.li@rd.nestle.com</email></address></contrib><contrib id="jah35931-cr-0002" contrib-type="author"><name name-style="western"><surname>Larouche‐Lebel</surname><given-names initials="É">Éva</given-names></name><degrees>DVM</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9654-8374</contrib-id><xref ref-type="aff" rid="jah35931-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="jah35931-cr-0003" contrib-type="author"><name name-style="western"><surname>Loughran</surname><given-names initials="KA">Kerry A.</given-names></name><degrees>DVM</degrees><xref ref-type="aff" rid="jah35931-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="jah35931-cr-0004" contrib-type="author"><name name-style="western"><surname>Huh</surname><given-names initials="TP">Terry P.</given-names></name><degrees>DVM</degrees><xref ref-type="aff" rid="jah35931-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="jah35931-cr-0005" contrib-type="author"><name name-style="western"><surname>Suchodolski</surname><given-names initials="JS">Jan S.</given-names></name><degrees>PhD, DrVetMed</degrees><xref ref-type="aff" rid="jah35931-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="jah35931-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Oyama</surname><given-names initials="MA">Mark A.</given-names></name><degrees>DVM, MSCE</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5218-9226</contrib-id><xref ref-type="aff" rid="jah35931-aff-0002">
+<sup>2</sup>
+</xref><address><email>maoyama@vet.upenn.edu</email></address></contrib></contrib-group><aff id="jah35931-aff-0001">
+<label><sup>1</sup></label>
+<institution>Nestlé Purina Research</institution>
+<city>St. Louis</city>
+<named-content content-type="country-part">MO</named-content>
+</aff><aff id="jah35931-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Department of Clinical Sciences and Advanced Medicine</named-content>
+<named-content content-type="organisation-division">School of Veterinary Medicine</named-content>
+<institution>University of Pennsylvania</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">PA</named-content>
+</aff><aff id="jah35931-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Gastrointestinal Laboratory</named-content>
+<named-content content-type="organisation-division">Department of Small Animal Clinical Sciences</named-content>
+<named-content content-type="organisation-division">College of Veterinary Medicine and Biomedical Sciences</named-content>
+<institution>Texas A&amp;M University</institution>
+<city>College Station</city>
+<named-content content-type="country-part">TX</named-content>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label>
+Correspondence to: Qinghong Li, PhD, Nestlé Purina Research, Checkerboard Square 2S, Saint Louis, MO 63164. E‐mail: <email>qinghong.li@rd.nestle.com</email><break/>
+and<break/>
+Mark A. Oyama, DVM, MSCE, Department of Clinical Sciences and Advanced Medicine, University of Pennsylvania, 3900 Delancey Street, Philadelphia, PA 19104. E‐mail: <email>maoyama@vet.upenn.edu</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>23</day><month>4</month><year>2021</year></pub-date><pub-date pub-type="collection"><day>04</day><month>5</month><year>2021</year></pub-date><volume>10</volume><issue>9</issue><issue-id pub-id-type="pmc-issue-id">383716</issue-id><issue-id pub-id-type="doi">10.1002/jah3.v10.9</issue-id><elocation-id>e018923</elocation-id><history><date date-type="received"><day>11</day><month>8</month><year>2020</year></date><date date-type="accepted"><day>21</day><month>12</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>05</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>15</day><month>06</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2021-06-16 00:16:32.380"><day>16</day><month>06</month><year>2021</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. Published on behalf of the American Heart Association, Inc., by Wiley.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JAH3-10-e018923.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JAH3-10-e018923.pdf"/><related-article xmlns:xlink="http://www.w3.org/1999/xlink" related-article-type="commentary" xml:lang="en" xlink:title="editorial" journal-id="J Am Heart Assoc" journal-id-type="nlm-ta" ext-link-type="pmc" xlink:href="PMC8200764"><article-title>Mining Metabolomics in Mitral Valve Disease</article-title><volume>10</volume><issue>9</issue><date><day>23</day><month>4</month><year>2021</year></date><elocation-id>e020726</elocation-id><source>Journal of the American Heart Association: Cardiovascular and Cerebrovascular Disease</source><pub-id pub-id-type="doi">10.1161/JAHA.121.020726</pub-id><pub-id pub-id-type="pmcid">PMC8200764</pub-id><pub-id pub-id-type="pmid">33890481</pub-id></related-article><abstract id="jah35931-abs-0001"><sec id="jah35931-sec-0001"><title>Background</title><p>Myxomatous mitral valve disease (MMVD), a naturally occurring heart disease, affects 10% to 15% of the canine population. Canine MMVD shares many similarities with human MMVD. Untargeted metabolomics was performed to identify changes in metabolic pathways and biomarkers with potential clinical utilities.</p></sec><sec id="jah35931-sec-0002"><title>Methods and Results</title><p>Serum samples from 27 healthy, 22 stage B1, 18 stage B2 preclinical MMVD dogs, and 17 MMVD dogs with a history of congestive heart failure (CHF) were analyzed. Linear regression analysis identified 173 known metabolites whose concentrations were different among the 4 groups (adjusted <italic toggle="yes">P</italic>&lt;0.05), of which 40% belonged to amino acid super pathways, while 30% were lipids. More than 50% of significant metabolites were correlated with left atrial diameter but not left ventricular dimension. Acylcarnitines, tricarboxylic acid cycle intermediates, and creatine accumulated in proportion to MMVD severity. α‐Ketobutyrate and ketone bodies were increased as MMVD advanced. Nicotinamide, a key substrate of the main nicotinamide adenine dinucleotide (NAD<sup>+</sup>) salvage pathway, was decreased, while quinolinate of the de novo NAD<sup>+</sup> biosynthesis was increased in CHF dogs versus healthy dogs. 3‐Methylhistidine, marker for myofibrillar protein degradation, was higher in CHF dogs than non‐CHF dogs. Trimethylamine N‐oxide (TMAO) and TMAO–producing precursors, including carnitine, phosphatidylcholine, betaine, and trimethyllysine, were increased in CHF dogs versus non‐CHF dogs. Elevated levels of uremic toxins, including guanidino compounds, TMAO, and urea, were observed in CHF dogs. Pathway analysis highlighted the importance of bioenergetics and amino acid metabolism in canine MMVD.</p></sec><sec id="jah35931-sec-0003"><title>Conclusions</title><p>Our study revealed altered energy metabolism, amino acid metabolic programming, and reduced renal function in the development of MMVD and CHF. Complex interplays along the heart‐kidney‐gut axis were implicated.</p></sec></abstract><kwd-group><kwd id="jah35931-kwd-0001">amino acids</kwd><kwd id="jah35931-kwd-0002">canine</kwd><kwd id="jah35931-kwd-0003">congestive heart failure</kwd><kwd id="jah35931-kwd-0004">dog</kwd><kwd id="jah35931-kwd-0005">energy metabolism</kwd><kwd id="jah35931-kwd-0006">heart failure</kwd><kwd id="jah35931-kwd-0007">metabolomics</kwd><kwd id="jah35931-kwd-0008">mitral valve</kwd><kwd id="jah35931-kwd-0009">mitral valve regurgitation</kwd><kwd id="jah35931-kwd-0010">uremic toxin</kwd></kwd-group><kwd-group kwd-group-type="subject-categories"><title>Subject Categories</title><kwd>Metabolism</kwd><kwd>Basic Science Research</kwd><kwd>Heart Failure</kwd><kwd>Valvular Heart Disease</kwd><kwd>Biomarkers</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Nestlé Purina PetCare Company</funding-source></award-group></funding-group><counts><fig-count count="7"/><table-count count="1"/><page-count count="14"/><word-count count="8446"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 4, 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.0.2 mode:remove_FC converted:19.05.2021</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jah35931-cit-1001">(<source xml:lang="en">J Am Heart Assoc</source>. <year>2021</year>;<volume>10</volume>:<elocation-id>e018923</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1161/JAHA.120.018923</pub-id>.)<pub-id pub-id-type="pmid">33890477</pub-id><pub-id pub-id-type="pmcid">PMC8200728</pub-id></mixed-citation>
+</p><fn-group id="jah35931-ntgp-0001"><fn id="jah35931-note-0001"><p>Supplementary Material for this article is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.ahajournals.org/doi/suppl/10.1161/JAHA.120.018923">https://www.ahajournals.org/doi/suppl/10.1161/JAHA.120.018923</ext-link>
+</p></fn><fn id="jah35931-note-0002"><p>For Sources of Funding and Disclosures, see page 12.</p></fn><fn id="jah35931-note-0003"><p>See Editorial by Scheibe and Grueter</p></fn></fn-group></notes></front><body id="jah35931-body-0001"><def-list list-content="abbreviations" id="jah35931-lp-0001"><title>Nonstandard Abbreviations and Acronyms</title><def-item><term>3‐MH</term><def><p>3‐methylhistidine</p></def></def-item><def-item><term>BCS</term><def><p>body condition score</p></def></def-item><def-item><term>BHBA</term><def><p>3‐hydroxybutyrate/β‐hydroxybutyrate</p></def></def-item><def-item><term>FC</term><def><p>fold‐change</p></def></def-item><def-item><term>FDR</term><def><p>false discovery rate</p></def></def-item><def-item><term>KEGG</term><def><p>Kyoto Encyclopedia of Genes and Genomes</p></def></def-item><def-item><term>MetPA</term><def><p>Metabolomics pathway analysis</p></def></def-item><def-item><term>MMVD</term><def><p>myxomatous mitral valve disease</p></def></def-item><def-item><term>NAD<sup>+</sup></term><def><p>nicotinamide adenine dinucleotide</p></def></def-item><def-item><term>nLAD</term><def><p>normalized left atrial diameter</p></def></def-item><def-item><term>PC</term><def><p>principal component</p></def></def-item><def-item><term>PCA</term><def><p>principal component analysis</p></def></def-item><def-item><term>qMSEA</term><def><p>quantitative metabolite set enrichment analysis</p></def></def-item><def-item><term>TCA</term><def><p>tricarboxylic acid</p></def></def-item><def-item><term>TMAO</term><def><p>trimethylamine N‐oxide</p></def></def-item><def-item><term>TMAP</term><def><p>N,N,N‐trimethyl‐L‐alanyl‐L‐proline betaine</p></def></def-item><def-item><term>TMAVA</term><def><p>N,N,N‐trimethyl‐5‐aminovalerate</p></def></def-item></def-list><p>
+<boxed-text position="anchor" content-type="box" id="jah35931-blkfxd-0001" orientation="portrait"><sec id="jah35931-sec-0005"><title>Clinical Perspective</title><sec id="jah35931-sec-0006"><title>What Is New?</title><p>
+<list list-type="bullet" id="jah35931-list-0001"><list-item><p>We reported the first untargeted serum metabolomic analysis comparing all stages of naturally occurring myxomatous mitral valve disease in dogs.</p></list-item></list>
+</p></sec><sec id="jah35931-sec-0007"><title>What Are the Clinical Implications?</title><p>
+<list list-type="bullet" id="jah35931-list-0002"><list-item><p>Eighty‐two differential metabolites were identified between healthy dogs and dogs with preclinical stage B1 myxomatous mitral valve disease, while 12 were identified between B1 and B2 stages, and the results may offer novel insights into early transition, development of volume overload, and diagnostic potentials.</p></list-item><list-item><p>Canine myxomatous mitral valve disease is considered a model for human myxomatous mitral valve disease, and information gained in this study may have clinical relevance for human patients.</p></list-item></list>
+</p></sec></sec></boxed-text>
+</p><sec sec-type="opening-section" id="jah35931-sec-0008"><p>Myxomatous mitral valve disease (MMVD), the most common naturally occurring heart disease in dogs, is characterized by progressive valvular degeneration that can cause mitral regurgitation and lead to congestive heart failure (CHF).<xref rid="jah35931-bib-0001" ref-type="ref">
+<sup>1</sup>
+</xref> MMVD affects 10% to 15% of the canine population, with a greater frequency in small‐ and medium‐breed geriatric dogs.<xref rid="jah35931-bib-0002" ref-type="ref">
+<sup>2</sup>
+</xref> A staging scheme for classifying canine MMVD has been adopted by the consensus committee established by the American College of Veterinary Internal Medicine.<xref rid="jah35931-bib-0003" ref-type="ref">
+<sup>3</sup>
+</xref> Dogs at risk for developing MMVD but otherwise healthy are considered stage A; dogs with a heart murmur caused by mitral regurgitation but no clinical signs of CHF are classified as stage B; dogs with MMVD and overt clinical signs of CHF are classified as stage C; and MMVD dogs with CHF refractory to treatment are classified as stage D. Stage B dogs are further classified into B1 or B2 based on the absence or presence of cardiac remodeling, respectively. In general, MMVD dogs have a lengthy preclinical stage B. Once progressed to late stage B2 and stage C, the disease advances more rapidly, with a mean survival time of &lt;12 months in dogs with CHF.<xref rid="jah35931-bib-0004" ref-type="ref">
+<sup>4</sup>
+</xref>
+</p><p>Metabolomics has been increasingly used to interrogate molecular and metabolic changes in cardiovascular diseases and is regarded as one of the signposts on the path to clinical utility.<xref rid="jah35931-bib-0005" ref-type="ref">
+<sup>5</sup>
+</xref>, <xref rid="jah35931-bib-0006" ref-type="ref">
+<sup>6</sup>
+</xref>, <xref rid="jah35931-bib-0007" ref-type="ref">
+<sup>7</sup>
+</xref> Metabolomic analysis combined with other systems approaches provides an opportunity to investigate the mechanism of disease development and progression.<xref rid="jah35931-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref> The metabolic machinery of cardiac energy metabolism includes 3 interconnected components: substrate utilization, oxidative phosphorylation, and energy transfer to and utilization by myofibrils.<xref rid="jah35931-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref> A wealth of evidence supports a link between energy substrate metabolism and cardiac functions.<xref rid="jah35931-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref>, <xref rid="jah35931-bib-0010" ref-type="ref">
+<sup>10</sup>
+</xref> In healthy heart, the main energy substrate used by myocardial cells is fatty acids (FAs). The failing heart experiences reduced capacity of mitochondrial FA oxidation as the main energy source and increases its reliance on alternative energy substrates such as ketone bodies and glucose.<xref rid="jah35931-bib-0011" ref-type="ref">
+<sup>11</sup>
+</xref>, <xref rid="jah35931-bib-0012" ref-type="ref">
+<sup>12</sup>
+</xref>, <xref rid="jah35931-bib-0013" ref-type="ref">
+<sup>13</sup>
+</xref>, <xref rid="jah35931-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="jah35931-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref> In recent years, other gut microbe–related pathways have been associated with pathogenesis of cardiovascular diseases including heart failure (HF) in humans.<xref rid="jah35931-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="jah35931-bib-0017" ref-type="ref">
+<sup>17</sup>
+</xref> For instance, circulating levels of trimethylamine N‐oxide (TMAO), a gut microbial metabolite, were linked to increased risks of major adverse cardiovascular events in humans and MMVD in dogs.<xref rid="jah35931-bib-0018" ref-type="ref">
+<sup>18</sup>
+</xref>, <xref rid="jah35931-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref>, <xref rid="jah35931-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref>
+</p><p>To date, there are only 2 metabolomic profiling studies on canine MMVD. One study compared serum samples between 18 healthy dogs and 11 age‐ and sex‐matched dogs with preclinical MMVD, while the other reported changes in serum metabolome in response to diet intervention in dogs with preclinical MMVD.<xref rid="jah35931-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref>, <xref rid="jah35931-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref> Direct comparisons in metabolome between various stages of MMVD are lacking. Metabolomic study of human MMVD is also scarce, with only 1 published investigation, which reported differential metabolites in affected versus healthy patients.<xref rid="jah35931-bib-0023" ref-type="ref">
+<sup>23</sup>
+</xref> Canine MMVD is considered a model for human MMVD in that they share many similarities at the molecular and pathophysiological levels,<xref rid="jah35931-bib-0023" ref-type="ref">
+<sup>23</sup>
+</xref>, <xref rid="jah35931-bib-0024" ref-type="ref">
+<sup>24</sup>
+</xref>, <xref rid="jah35931-bib-0025" ref-type="ref">
+<sup>25</sup>
+</xref>, <xref rid="jah35931-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref>, <xref rid="jah35931-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="jah35931-bib-0028" ref-type="ref">
+<sup>28</sup>
+</xref> and information gained from canine studies may therefore have relevance in human patients. Our hypothesis was that serum metabolomics changes reflect adaptations of energy substrates and interruptions of energy metabolic machinery during MMVD progression, and that gut microbial mediators and uremic toxins are associated with stage B2 or C/D MMVD. Our goal was to further our understanding of MMVD pathogenesis at the molecular and systemic levels, to identify future therapeutic targets and new biomarkers with diagnostic and prognostic potential through cross‐sectional comparisons.</p></sec><sec sec-type="materials-and-methods" id="jah35931-sec-0009"><title>Materials and Methods</title><p>The authors declare that all of the supporting data are available as Data S1 and S2.</p><sec id="jah35931-sec-0010"><title>Animals and Study Approval</title><p>The study protocol was reviewed and approved by the University of Pennsylvania Institutional Animal Care and Use Committee, and informed owner consent was obtained. Clinically healthy dogs without a heart murmur and without concurrent systemic disease were prospectively enrolled as controls (group A). This group of dogs primarily consisted of systemically healthy dogs owned by students and staff of the hospital. A cohort of dogs with a left apical systolic murmur, echocardiographic diagnosis of thickened and prolapsing mitral valve leaflet(s), and mitral regurgitation, as well as clinical history and physical examination consistent with stage B1, B2, C, or D MMVD were considered for group B1, group B2, and group C/D, respectively.<xref rid="jah35931-bib-0003" ref-type="ref">
+<sup>3</sup>
+</xref> Any dog with severe concurrent systemic disease including diabetes mellitus, cancer, or renal failure, or those with any congenital heart disease, were excluded.</p></sec><sec id="jah35931-sec-0011"><title>Serum Sample Collection</title><p>Venous blood samples of 2 to 3 mL were collected in plain red‐topped tubes. The blood was allowed to clot and centrifuged at 1600<italic toggle="yes">g</italic> for 5 minutes to yield serum samples, which were stored at −80°C until use.</p></sec><sec id="jah35931-sec-0012"><title>Echocardiography</title><p>Echocardiographic studies (iE33, Philips Healthcare) were performed without sedation. Left ventricular internal dimensions in end‐diastole and left ventricular internal dimensions in end‐systole, normalized left atrial diameter (nLAD), and normalized aortic root diameter were measured from right parasternal short‐axis 2‐dimensional images and normalized to body weight.<xref rid="jah35931-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref> The ratio of the left atrial diameter to the aortic root diameter was calculated.</p></sec><sec id="jah35931-sec-0013"><title>Metabolomics Assay</title><p>Untargeted metabolomics assays were performed at a commercial laboratory (Metabolon, Inc.). Sample preparation and extraction, liquid chromatography, and mass spectrometry followed Metabolon standard protocols as previously described (<xref rid="jah35931-sup-0001" ref-type="supplementary-material">Supplemental Methods</xref>).<xref rid="jah35931-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref>, <xref rid="jah35931-bib-0030" ref-type="ref">
+<sup>30</sup>
+</xref> Compound detection and identification were performed using Metabolon proprietary software and database. A total of 1033 metabolites were identified, including 912 known and 121 unknown (Data <xref rid="jah35931-sup-0002" ref-type="supplementary-material">S1</xref>).</p></sec><sec id="jah35931-sec-0014"><title>Data Processing</title><p>The raw data were generated based on the area‐under‐the‐curve formula using ion counts that provide relative quantification (Data <xref rid="jah35931-sup-0002" ref-type="supplementary-material">S2</xref>). Metabolites with missing values in &gt;80% of samples were removed. The remaining missing data were imputed with a value equal to half of the minimal value in the raw data under the assumption that missing data were those below the detection limit. Metabolites that comprised the bottom 25th percentile in the interquartile range represented near‐constant values and were removed. The data were further transformed using the logarithm to the base 2, and autoscaled to achieve a zero mean and unit variance for all metabolites.</p></sec><sec id="jah35931-sec-0015"><title>Statistical Analysis</title><p>Principal component (PC) analysis (PCA) for high‐dimensional multivariate data was performed using the R function “prcomp” and PCs were calculated. The first 2 PCs, PC1 and PC2, which capture more data variations than other PCs, were examined for their ability to separate the 4 groups. A multiple linear regression using PC1 or PC2 as the dependent variable and group as the independent variable, adjusted for age, body condition score (BCS), and body weight was performed. Tukey's post hoc test was performed to compare the means between groups and <italic toggle="yes">P</italic> values were adjusted for multiple testing error.</p><p>To identify differential metabolites, a multiple linear regression, adjusted for age, BCS, and body weight was performed. <italic toggle="yes">P</italic> values were adjusted to control the false discovery rate (FDR) using the Benjamini‐Hochberg method. Significant metabolites were subjected to pairwise comparisons using the R function “pairwise.t.test” with pooled SD and Benjamini‐Hochberg adjustment for multiple testing. FDR ≤0.05 was considered significant.</p><p>To compare the means of continuous variables, ANOVA and Tukey's post hoc tests were performed. To test the null hypothesis that the 2 categorical variables were independent, chi‐square test was performed if all expected numbers were &gt;5. Otherwise, a Fisher's exact test was used instead. Fold‐change (FC) was defined as the ratio of the mean of group 2 (g2) over that of group 1 (g1): <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1"><mml:msup><mml:mrow><mml:mi mathvariant="normal">FC</mml:mi><mml:mo>=</mml:mo><mml:mn>2</mml:mn></mml:mrow><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:msub><mml:mi mathvariant="normal">log</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi mathvariant="normal">g</mml:mi><mml:mn>2</mml:mn><mml:mo>‐</mml:mo><mml:msub><mml:mi mathvariant="normal">log</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi mathvariant="normal">g</mml:mi><mml:mn>1</mml:mn><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:msup></mml:math>.</p><p>Pearson's correlation coefficients between echocardiographic variables and significant metabolites were calculated. The 8 dogs without echocardiographic measurements from group A were excluded from the analysis. <italic toggle="yes">P</italic> values were adjusted for multiple testing errors using the Benjamini‐Hochberg method. Adjusted <italic toggle="yes">P</italic>≤0.05 was considered significant. Pairwise Pearson's correlation analysis among significant metabolites was also performed.</p></sec><sec id="jah35931-sec-0016"><title>Analysis of Confounding Effects</title><p>To account for any potential confounding effect from age or body weight, 500 iterations of bootstrap resampling without replacement were performed where 10 samples from each group were randomly selected. Those bootstrapped subsamples with no difference in age or body weight were selected for further analysis. PCA and multiple linear regression were performed on each subsample set using PC1 or PC2 as the dependent variable and group as the explanatory variable, adjusted for age, BCS, and sex. <italic toggle="yes">P</italic> value distributions were analyzed.</p><p>Potential confounding effect from cardiac medications was also evaluated using data from groups B1 and B2 dogs. Dogs taking ≥1 of 4 commonly used cardiac medications, pimobendan, furosemide, angiotensin‐converting enzyme inhibitors, and spironolactone, for at least 2 weeks before the time of sampling were considered for group Y, while the rest of the dogs were considered for group N. PCA and Student <italic toggle="yes">t</italic> test were performed to test the null hypothesis that the means of PC1 or PC2 between group Y and group N were not different.</p></sec><sec id="jah35931-sec-0017"><title>Metabolomics Pathway Analysis and Quantitative Metabolite Set Enrichment Analysis</title><p>Metabolomics pathway analysis (MetPA) was performed using the Human Metabolome Database IDs of the significant metabolites.<xref rid="jah35931-bib-0031" ref-type="ref">
+<sup>31</sup>
+</xref> The Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway library for <italic toggle="yes">homo sapiens</italic> was searched and pathway overrepresentation analysis was performed using hypergeometric test. The pathway impact was calculated as the sum of the importance measures of the matched metabolites normalized by the sum of the importance measures of all metabolites in each pathway. Quantitative metabolite set enrichment analysis (qMSEA) was performed to identify enriched metabolite sets between group C/D and group A using the PubChem IDs and the concentration data of all metabolites.<xref rid="jah35931-bib-0032" ref-type="ref">
+<sup>32</sup>
+</xref> Metabolite sets with at least 2 compounds in the Small Molecule Pathway Database (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.smpdb.ca">www.smpdb.ca</ext-link>) was searched. Pathways with <italic toggle="yes">P</italic>≤0.05 were considered significant.</p><p>Data processing and statistical analysis were performed in the statistical computing software R (version 3.5.0). Partial least square discriminant analysis, MetPA and qMSEA were performed in MetaboAnalyst 4.0.<xref rid="jah35931-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref>
+</p></sec></sec><sec sec-type="results" id="jah35931-sec-0018"><title>Results</title><p>Eighty‐four client‐owned dogs, including 27 group A, 22 group B1, 18 group B2, and 17 group C/D dogs, were enrolled in the study (<xref rid="jah35931-tbl-0001" ref-type="table">Table</xref>). Significant differences in age and body weight were found (both <italic toggle="yes">P</italic>
+<sub>ANOVA</sub>&lt;0.001). Dogs in group A were significantly younger than dogs in any other group, and had a greater mean body weight than those in groups B2 and C/D (adjusted <italic toggle="yes">P</italic>&lt;0.05 in all comparisons, Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S1</xref>). No difference was found in sex or BCS.</p><p>There were significant differences in left ventricular internal dimensions in end‐diastole, nLAD, and ratio of the left atrial diameter to the aortic root diameter (<italic toggle="yes">P</italic>
+<sub>ANOVA</sub>&lt;0.0001, <xref rid="jah35931-tbl-0001" ref-type="table">Table</xref>), where differences were found in all pairwise group comparisons (adjusted <italic toggle="yes">P</italic>&lt;0.05) except between groups A and B1 (Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S1</xref>). No difference was observed in left ventricular internal dimensions in end‐systole or normalized aortic root diameter.</p><sec id="jah35931-sec-0019"><title>Global Metabolome Changes</title><p>PCA showed clear separation of the 4 groups along PC1 (<italic toggle="yes">P</italic>=1.93×10<sup>−11</sup>; Figure <xref rid="jah35931-fig-0001" ref-type="fig">1A</xref>, top panel), but not along PC2 (<italic toggle="yes">P</italic>=0.18). Differences were found in all pairwise group comparisons (adjusted <italic toggle="yes">P</italic>&lt;0.01; Figure <xref rid="jah35931-fig-0001" ref-type="fig">1A</xref>, lower panel) except between groups B1 and B2. In partial least square discriminant analysis, separations were evidenced along component 1 and component 2 (<italic toggle="yes">P</italic>=3.2×10<sup>−16</sup> and 1.1×10<sup>−5</sup> respectively, Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S2</xref>).</p><fig fig-type="Figure" xml:lang="en" id="jah35931-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><title>Principal component analysis (PCA) and differential metabolites.</title><p>The PCA plot (<bold>A</bold>, top panel) and boxplots along the first principal component (PC1) (<bold>A</bold>, bottom panel). The percentages of data variation explained by PC1 and PC2 are indicated on the x and y axes, respectively. Tukey tests were performed to compare between groups. <italic toggle="yes">P</italic> values were adjusted for multiple testing. **<italic toggle="yes">P</italic>&lt;0.01; ***<italic toggle="yes">P</italic>&lt;0.001; ****<italic toggle="yes">P</italic>&lt;0.0001. <bold>B</bold>, The pie chart shows percentages of classes of the 173 known metabolites. F indicates female; and M, male.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-1" position="float" orientation="portrait" xlink:href="JAH3-10-e018923-g006.jpg"/></fig><p>Multiple linear regression analysis identified 201 significant metabolites, of those 173 of 201 (86.1%) were known (Table <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S1</xref>). Sixty‐nine metabolites (69/173) belonged to amino acid super pathways, while 52 of 173 (30.1%) were lipids (Figure <xref rid="jah35931-fig-0001" ref-type="fig">1B</xref>).</p></sec><sec id="jah35931-sec-0020"><title>Analysis of Confounding Effects</title><p>In 1 computational simulation, 500 bootstrap experiments generated 177 subsamples with no difference in age or body weight (<italic toggle="yes">P</italic>&gt;0.05 in both cases, Table <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S2</xref>). Among those, 17 (17/177) had a significant difference in BCS but none (0/177) had a sex effect. The minimum, median, and maximum of the <italic toggle="yes">P</italic> values for PC1 were 1.7×10<sup>−7</sup>, 2.5×10<sup>−4</sup>, and 0.02, respectively (Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S3A</xref>).</p><p>Forty dogs from group B1 and B2 were analyzed for potential effects of cardiac medications. No difference in PC1 or PC2 was found between group Y and group N (<italic toggle="yes">P</italic>=0.38, 0.69 respectively; Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S3B</xref>).</p></sec><sec id="jah35931-sec-0021"><title>Energy Metabolism</title><p>Metabolites in all 3 components of the energy metabolic machinery, including energy substrate transfer, oxidative phosphorylation, and high‐energy phosphate bond transfer and utilization, were examined. Significant changes were found in 22 acylcarnitines, all of which showed &gt;1.8‐fold increases in group C/D compared with group A, while 11of 22 (50%) and 8 of 22 (36.4%) of the acylcarnitines showed &gt;1.5‐fold increases in group C/D versus group B1 or B2, respectively (FDR&lt;0.05 in all cases; Figure <xref rid="jah35931-fig-0002" ref-type="fig">2</xref>, Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S4</xref>). Carnitine concentration was increased by &gt;2‐fold in group C/D versus any other group (Figure <xref rid="jah35931-fig-0003" ref-type="fig">3A</xref>).</p><fig fig-type="Figure" xml:lang="en" id="jah35931-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><title>Heat map of 22 significant acylcarnitines.</title><p>Hierarchical clustering on the features was performed using the Euclidean distances calculated from the group means. The color scale corresponds to concentrations in log scale from low (deep blue) to high (maroon).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-3" position="float" orientation="portrait" xlink:href="JAH3-10-e018923-g007.jpg"/></fig><fig fig-type="Figure" xml:lang="en" id="jah35931-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><title>Metabolites in energy metabolism.</title><p>
+<bold>A</bold> through <bold>F</bold>, Carnitine, citrate, aconitate, α‐ketobutyrate, phosphate, and creatine; (<bold>G</bold> and <bold>H</bold>) 3‐hydroxybutyrate/β‐hydroxybutyrate (BHBA) and acetoacetate; and (<bold>I</bold> and <bold>J</bold>) nicotinamide and quinolinate. Horizontal lines denote medians. The metabolites were identified by linear regression analyses and subject to post hoc comparisons with corrections for multiple testing. Adjusted <italic toggle="yes">P</italic> values: *<italic toggle="yes">P</italic>&lt;0.05; **<italic toggle="yes">P</italic>&lt;0.01; ***<italic toggle="yes">P</italic>&lt;0.001; ****<italic toggle="yes">P</italic>&lt;0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-5" position="float" orientation="portrait" xlink:href="JAH3-10-e018923-g001.jpg"/></fig><p>Citrate and aconitate, 2 intermediates of the tricarboxylic acid (TCA) cycle, were increased in groups B1, B2, and C/D versus group A, and in group C/D versus group B1 (FC&gt;1.5 in all cases, Figure <xref rid="jah35931-fig-0003" ref-type="fig">3B and 3C</xref>). The level of α‐ketobutyrate, a precursor of succinyl‐coenzyme A, was higher in groups B2 and C/D than that of group A (FC&gt;1.9 in all cases, Figure <xref rid="jah35931-fig-0003" ref-type="fig">3D</xref>). Inorganic phosphate, which is taken up by ADP to form ATP in the TCA cycle, was increased in group C/D compared with group A or B1 (FC&gt;1.8 in both cases, Figure <xref rid="jah35931-fig-0003" ref-type="fig">3E</xref>). The level of creatine, a principal component of the creatine kinase energy shuttle system, was also elevated with MMVD progression (FC&gt;1.5 in all cases, Figure <xref rid="jah35931-fig-0003" ref-type="fig">3F</xref>).</p><p>Significant changes in ketone bodies were observed: 3‐hydroxybutyrate/β‐hydroxybutyrate (BHBA) and acetoacetate were increased in both group B2 and group C/D compared with group A (FC≥2 in all cases, Figure <xref rid="jah35931-fig-0003" ref-type="fig">3G and 3H</xref>). Acetoacetate level was also higher in group B1 than that of group A (FC=1.7). An increase in BHBA was observed in group B1 versus group A, but it did not reach statistical significance after adjusting for multiple testing (FC=1.5, FDR=0.06).</p><p>Nicotinamide, the precursor for nicotinamide adenine dinucleotides (NAD<sup>+</sup>) salvage pathway, was decreased in group B1 and group C/D compared with group A (FC=1.6 in both cases, Figure <xref rid="jah35931-fig-0003" ref-type="fig">3I</xref>). The concentration of quinolinate, a key intermediate in the NAD<sup>+</sup> de novo biosynthesis pathway from L‐tryptophan, was higher in group C/D than that of any other group (FC &gt;2.0 in all cases, Figure <xref rid="jah35931-fig-0003" ref-type="fig">3J</xref>).</p></sec><sec id="jah35931-sec-0022"><title>Amino Acid Metabolism</title><p>The concentrations of methionine, proline, glycine, and glutamine were decreased as MMVD progressed (FC &gt;1.5 in all cases, Figure <xref rid="jah35931-fig-0004" ref-type="fig">4A through 4D</xref>), while the levels of 1‐methylhistidine and 3‐methylhistidine (3‐MH) were increased in group C/D compared with other groups (FC &gt;2.0 in all cases, Figure <xref rid="jah35931-fig-0004" ref-type="fig">4E and 4F</xref>). Several compounds in the lysine degradation pathway were also changed. Pipecolate and 2‐aminoadipate, key intermediates of lysine degradation, were increased in groups B1 and B2 when compared with group A (FC &gt;1.8 in all cases, Figure <xref rid="jah35931-fig-0004" ref-type="fig">4G and 4H</xref>). The level of 2‐aminoadipate was also higher in group C/D versus group A (FC=2.1, FDR=0.001).</p><fig fig-type="Figure" xml:lang="en" id="jah35931-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><title>Amino acids, their derivatives, and uremic toxins.</title><p>
+<bold>A</bold> through <bold>D</bold>, Methionine, proline, glycine, and glutamine; (<bold>E</bold> through <bold>H</bold>) 1‐methylhistidine (1‐MH), 3‐methylhistidine (3‐MH), pipecolate, and 2‐aminoadipate; and (<bold>I</bold> through <bold>N</bold>) argininate, 4‐guanidinobutanoate, 2‐oxoarginine, asymmetric and symmetric dimethylarginine (ADMA+SDMA), urea, and urate. Horizontal lines denote medians. The metabolites were identified by linear regression analyses and subject to post hoc comparisons with corrections for multiple testing. Adjusted <italic toggle="yes">P</italic> values: *<italic toggle="yes">P</italic>&lt;0.05; **<italic toggle="yes">P</italic>&lt;0.01; ***<italic toggle="yes">P</italic>&lt;0.001; ****<italic toggle="yes">P</italic>&lt;0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-7" position="float" orientation="portrait" xlink:href="JAH3-10-e018923-g004.jpg"/></fig><p>The concentrations of several uremic toxins including TMAO were changed. The circulating levels of 3 guanidino compounds, including argininate, 2‐oxoarginate, and 4‐guanidinobutanoate, were higher in MMVD dogs compared with healthy dogs (Figure <xref rid="jah35931-fig-0004" ref-type="fig">4I through 4K</xref>). The level of asymmetric dimethylarginine, an endogenous inhibitor of nitric oxide synthase, was also higher in group C/D than that of other groups (Figure <xref rid="jah35931-fig-0004" ref-type="fig">4L</xref>). In addition, 2 nitrogenous waste products, urea and urate, were increased in MMVD dogs versus healthy dogs (Figure <xref rid="jah35931-fig-0004" ref-type="fig">4M and 4N</xref>).</p></sec><sec id="jah35931-sec-0023"><title>TMAO and Its Precursors</title><p>The concentration of TMAO was higher in group C/D versus all other groups, and in group B2 versus group A (FC&gt;1.5 in all cases, Figure <xref rid="jah35931-fig-0005" ref-type="fig">5A</xref>). Several TMAO‐producing nutrient precursors, including carnitine, trimethyllysine, phosphatidylcholines, and betaines, were also increased in MMVD dogs versus healthy dogs (Figures <xref rid="jah35931-fig-0003" ref-type="fig">3A</xref> and <xref rid="jah35931-fig-0005" ref-type="fig">5B through 5D</xref>). N,N,N‐trimethyl‐5‐aminovalerate (TMAVA, also known as 5‐aminovaleric acid betaine), another metabolite of intestinal microbes, was higher in groups B2 and C/D versus group A (Figure <xref rid="jah35931-fig-0005" ref-type="fig">5E</xref>). In addition, the concentration of N,N,N‐trimethyl‐L‐alanyl‐L‐proline betaine (TMAP), a novel marker for kidney function, was higher in group C/D than those of the other groups (FC&gt;1.9 in all cases, Figure <xref rid="jah35931-fig-0005" ref-type="fig">5F</xref>).</p><fig fig-type="Figure" xml:lang="en" id="jah35931-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><title>Trimethylamine N‐oxide (TMAO) and TMAO‐producing precursors.</title><p>
+<bold>A</bold>, TMAO, (<bold>B</bold>) trimethyllysine, (<bold>C</bold> and <bold>D</bold>) 1‐palmitoyl‐arachidonoyl‐GPC and 1‐stearoyl‐2‐arachidonoyl‐GPC, and (<bold>E</bold> and <bold>F</bold>) N,N,N‐trimethyl‐5‐aminovalerate (also known as 5‐aminovaleric acid betaine) (TMAVA) or N,N,N‐trimethyl‐L‐alanyl‐L‐proline betaine (TMAP). <bold>G</bold>, Carnitine, choline, phosphatidylcholine, and betaine can be converted to trimethylamine by certain gut bacteria. Trimethylamine is released into circulation and converted to TMAO in the liver. Trimethyllysine is another precursor for microbial TMAO synthesis, as well as the substrate for γ‐butyrobetaine (γBB) and TMAVA synthesis. Horizontal lines denote medians. The metabolites were identified by linear regression analyses and subject to post hoc comparisons with corrections for multiple testing. Adjusted <italic toggle="yes">P</italic> values: *<italic toggle="yes">P</italic>&lt;0.05; **<italic toggle="yes">P</italic>&lt;0.01; ***<italic toggle="yes">P</italic>&lt;0.001; ****<italic toggle="yes">P</italic>&lt;0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-9" position="float" orientation="portrait" xlink:href="JAH3-10-e018923-g005.jpg"/></fig></sec><sec id="jah35931-sec-0024"><title>Correlation Analysis</title><p>Among 173 known metabolites, 96 of 173 (55.5%) and 103 of 173 (59.5%) were significantly correlated with nLAD and ratio of the left atrial diameter to the aortic root diameter, respectively (FDR&lt;0.05, Table <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S3</xref>). Of them, 88 of 173 (50.9%) were in common. In contrast, only 3 of 173 (1.7%) metabolites were correlated with left ventricular internal dimensions in end‐diastole. Correlations between nLAD and key metabolites from energy metabolism, and amino acid metabolisms are shown in Figure <xref rid="jah35931-fig-0006" ref-type="fig">6</xref>.</p><fig fig-type="Figure" xml:lang="en" id="jah35931-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><title>Pearson's correlations between normalized left atrial diameter (nLAD) and metabolites.</title><p>
+<bold>A</bold> and <bold>B</bold>, Oleoylcarnitine and arachidoylcarnitine; (<bold>C</bold> through <bold>J</bold>) carnitine, citrate, aconitate, phosphate, creatine, 3‐hydroxybutyrate/β‐hydroxybutyrate (BHBA), quinolinate, and methionine, (<bold>K</bold> through <bold>M</bold>) urea, 4‐guanidinobutanoate, and 2‐oxoarginine, (<bold>N</bold> and <bold>O</bold>) 1‐methylhistidine (1‐MH) and 3‐methylhistidine (3‐MH). A fitted linear regression line, correlation coefficient (r), and adjusted <italic toggle="yes">P</italic> value (FDR) were included in each graph.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-11" position="float" orientation="portrait" xlink:href="JAH3-10-e018923-g003.jpg"/></fig><p>Aconitate and citrate of the TCA cycle had a near‐perfect correlation with each other (<italic toggle="yes">r</italic>=0.93, Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S5A</xref>). Aconitate was also positively correlated with numerous metabolites including quinolinate, urea, BHBA, TMAO, 3‐MH, and carnosine (Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S5B</xref> through <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S5G</xref>). A strong positive correlation was also found between urea and 3‐MH (Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S5H</xref>), and between 2‐oxoarginine and 4‐guanidinobutanoate (Figure <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S5I</xref>).</p><p>The majority of significant acylcarnitines (18/22) and carnitine were correlated with nLAD (FDR&lt;0.05, Table <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S4</xref>). Carnitine and acylcarnitines were correlated with one another.</p></sec><sec id="jah35931-sec-0025"><title>Metabolic Pathways</title><p>Five KEGG pathways, including arginine biosynthesis, synthesis, and degradation of ketone bodies, nicotinate and nicotinamide metabolism, histidine metabolism, and branched chain amino acid biosynthesis, were overrepresented (<italic toggle="yes">P</italic>&lt;0.05, Figure <xref rid="jah35931-fig-0007" ref-type="fig">7A</xref> and Table <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S5</xref>). In addition, qMSEA identified 33 metabolic pathways enriched in group C/D over group A (Figure <xref rid="jah35931-fig-0007" ref-type="fig">7B</xref> and Table <xref rid="jah35931-sup-0001" ref-type="supplementary-material">S6</xref>). The overrepresented KEGG pathways except branched chain amino acid biosynthesis pathway were captured by both MetPA and qMSEA. Methionine metabolism, betaine metabolism, and homocysteine degradation pathways were associated with sulfur amino acid metabolism and methylation. Methylhistidine and histidine pathways were overrepresented in dogs with CHF. Many of the enriched pathways, including transfer of acetyl groups into mitochondria, citric acid cycle, lactose synthesis and degradation, ketone body metabolism, oxidation of branched chain FAs, butyrate metabolism, pantothenate (vitamin B5) and coenzyme A biosynthesis, nicotinate and nicotinamide metabolism, lysine degradation, threonine, and 2‐oxobutyric acid degradation were associated with or led to energy productions. Tryptophan metabolism and bile acid biosynthesis pathways were also overrepresented in group C/D.</p><fig fig-type="Figure" xml:lang="en" id="jah35931-fig-0007" orientation="portrait" position="float"><label>Figure 7</label><caption><title>Metabolomic pathway analysis (A) and quantitative metabolite set enrichment analysis (B).</title><p>
+<bold>A</bold>, The <italic toggle="yes">y</italic> axis represents the negative of natural logarithm of the <italic toggle="yes">P</italic> values. The significance of each pathway is represented by moving upwards on the <italic toggle="yes">y</italic> axis and by the color scale from white (low significance) to red (high significance). The impact of each pathway is represented by moving rightward on the <italic toggle="yes">x</italic> axis and by the diameter of each circle. The 5 pathways with <italic toggle="yes">P</italic>&lt;0.05 are: (1) synthesis and degradation of ketone bodies; (2) nicotinate and nicotinamide metabolism; (3) histidine metabolism; (4) valine, leucine, and isoleucine biosynthesis; and (5) arginine biosynthesis. <bold>B</bold>, The significance of each enriched metabolite set is represented by the color scale from white (low significance) to red (high significance) as shown in the key. Fold of enrichment is indicated in the <italic toggle="yes">x</italic> axis.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-13" position="float" orientation="portrait" xlink:href="JAH3-10-e018923-g002.jpg"/></fig></sec></sec><sec sec-type="discussion" id="jah35931-sec-0026"><title>Discussion</title><p>Our analysis demonstrated robust changes in the metabolome of dogs with different stages of MMVD that affected several key metabolic pathways. Although the majority of these changes occurred at the stage of CHF, 41% of the significant metabolites had changes at the very early B1 stage, providing an opportunity to understand this early transition during the disease progression. In addition, a small number of metabolites had changes that occurred in the absence of overt congestion or any evidence of volume overload. Could they be early compensatory responses? Derangements in cardiac bioenergetics contribute to the pathogenesis of CHF in humans and animal models.<xref rid="jah35931-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="jah35931-bib-0034" ref-type="ref">
+<sup>34</sup>
+</xref>, <xref rid="jah35931-bib-0035" ref-type="ref">
+<sup>35</sup>
+</xref> Previous transcriptomics analysis of mitral valve and left ventricular tissues, as well as metabolomics analysis of serum samples, have suggested compromised long‐chain FA oxidation and increased reliance on glycolysis in dogs with preclinical MMVD compared with healthy dogs.<xref rid="jah35931-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref>, <xref rid="jah35931-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref> Recent studies demonstrated increased ketone body utilization in well‐defined mouse models of HF and in the failing human heart.<xref rid="jah35931-bib-0011" ref-type="ref">
+<sup>11</sup>
+</xref>, <xref rid="jah35931-bib-0012" ref-type="ref">
+<sup>12</sup>
+</xref> A higher ketone body uptake was reported by canine failing hearts in vivo.<xref rid="jah35931-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref> Therapeutic ketosis holds significant promise in HF.<xref rid="jah35931-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> Supplement of ketogenic medium‐chain triglycerides in diets ameliorated cardiac remodeling in spontaneously hypertensive rats and reduced left atrial enlargements in dogs with early‐stage MMVD.<xref rid="jah35931-bib-0038" ref-type="ref">
+<sup>38</sup>
+</xref>, <xref rid="jah35931-bib-0039" ref-type="ref">
+<sup>39</sup>
+</xref> In this study, the concentrations of both BHBA and acetoacetate, which account for &gt;90% of ketone bodies in man, were increased in B1, B2, and C/D MMVD dogs compared with healthy dogs. Our result was consistent with the observation that blood ketone bodies were elevated in human patients with CHF as compared with those free of CHF, and were in proportion to the severity of cardiac dysfunction.<xref rid="jah35931-bib-0040" ref-type="ref">
+<sup>40</sup>
+</xref>, <xref rid="jah35931-bib-0041" ref-type="ref">
+<sup>41</sup>
+</xref>
+</p><p>Catabolism of threonine, serine, and methionine converges to α‐ketobutyrate, which enters mitochondrial matrix to produce succinyl‐coenzyme A via the propionate catabolic pathway. Accumulations of α‐ketobutyrate, TCA cycle intermediates, and inorganic phosphate signified perturbations in oxidative phosphorylation. In sarcolemma, creatine, which is produced in the liver and kidneys, is taken up by a membrane creatine transporter from the bloodstream.<xref rid="jah35931-bib-0042" ref-type="ref">
+<sup>42</sup>
+</xref> Creatine kinase catalyzes the transfer of high‐energy phosphate bond in ATP to creatine to form phosphocreatine, a small molecule that rapidly diffuses from mitochondria to myofibrils.<xref rid="jah35931-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref> Increased level of circulating creatine may suggest impaired creatine transporter or uncoupling of energy production and transfer. Acylcarnitines are key intermediates of long‐chain FA transport and oxidation. Circulating acylcarnitines accumulate as a result of incomplete or inefficient FA oxidation and have been used as diagnostic markers for disorders in peroxisomal or mitochondrial oxidation processes.<xref rid="jah35931-bib-0043" ref-type="ref">
+<sup>43</sup>
+</xref>, <xref rid="jah35931-bib-0044" ref-type="ref">
+<sup>44</sup>
+</xref>, <xref rid="jah35931-bib-0045" ref-type="ref">
+<sup>45</sup>
+</xref> Elevated plasma long‐chain acylcarnitines were documented in human patients with HF compared with normal controls.<xref rid="jah35931-bib-0046" ref-type="ref">
+<sup>46</sup>
+</xref>, <xref rid="jah35931-bib-0047" ref-type="ref">
+<sup>47</sup>
+</xref> Accumulation of long‐chain acylcarnitines may contribute to the HF by stimulating reactive oxygen species production and releasing circulating inflammatory mediators.<xref rid="jah35931-bib-0047" ref-type="ref">
+<sup>47</sup>
+</xref> Twenty‐two acylcarnitines were associated with increased MMVD severity in dogs. Some of these acylcarnitines were decreased in response to a diet intervention with demonstrated clinical benefits in MMVD dogs.<xref rid="jah35931-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref> Taken together, our data suggest perturbed energy metabolic machinery in dogs with MMVD.</p><p>Carnitine level was also significantly increased in dogs with CHF. Carnitine plays a key role in the transport of long‐chain FAs into mitochondrial matrix for oxidation, and its deficiency was associated with dilated cardiomyopathy in dogs and humans.<xref rid="jah35931-bib-0048" ref-type="ref">
+<sup>48</sup>
+</xref>, <xref rid="jah35931-bib-0049" ref-type="ref">
+<sup>49</sup>
+</xref> However, elevations in circulating carnitine concentration have also been reported in human patients with dilated cardiomyopathy and CHF.<xref rid="jah35931-bib-0050" ref-type="ref">
+<sup>50</sup>
+</xref>, <xref rid="jah35931-bib-0051" ref-type="ref">
+<sup>51</sup>
+</xref> It is possible that the increase of carnitine concentration in circulation was caused by reduced capacity of FA oxidation in dogs with CHF or signifies a compensatory effort for the failing heart to increase FA oxidation. It is also possible that the elevated level of circulating carnitine contributed to the TMAO production.</p><p>In mammalian cells, NAD<sup>+</sup> is an essential cofactor for mitochondrial bioenergetics and important for TCA cycle, glycolysis, and FA oxidation. It is synthesized by 3 pathways, the main salvage pathway that recycles nicotinamide or nicotinamide riboside, the de novo biosynthesis through the kynurenine pathway from L‐tryptophan, and the Preiss‐Handler pathway from nicotinic acid.<xref rid="jah35931-bib-0052" ref-type="ref">
+<sup>52</sup>
+</xref> The concentration of nicotinamide was reduced in groups B1, B2, and C/D, compared with group A. In contrast, quinolinate, a key intermediate of the kynurenine pathway, was increased in dogs with CHF compared with dogs in other groups. Higher circulating level of quinolinate was reported in human patients with CHF versus healthy patients and was associated with a higher mortality rate.<xref rid="jah35931-bib-0053" ref-type="ref">
+<sup>53</sup>
+</xref> Thus, it is possible that the predominant salvage pathway is compromised in MMVD dogs, and the de novo NAD<sup>+</sup> biosynthesis is activated.</p><p>The “gut hypothesis” in cardiovascular disease and HF has gained considerable attention in recent years.<xref rid="jah35931-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="jah35931-bib-0017" ref-type="ref">
+<sup>17</sup>
+</xref> Evidence for the causal association has begun to emerge.<xref rid="jah35931-bib-0054" ref-type="ref">
+<sup>54</sup>
+</xref> Several notable gut microbiota‐mediated metabolic pathways and metabolites, including short‐chain FAs, bile acids, and TMA/TMAO, were associated with cardiovascular disease and HF.<xref rid="jah35931-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref> Gut microbiota metabolize dietary nutrients such as L‐carnitine, phosphatidylcholine, choline, and betaine to produce trimethylamine, which is oxidized to TMAO in the liver and released into circulation (Figure <xref rid="jah35931-fig-0005" ref-type="fig">5G</xref>). Although less efficient than trimethylamine, trimethyllysine is another source of TMAO, and can also serve as the substrate for the synthesis of γ‐butyrobetaine and TMAVA.<xref rid="jah35931-bib-0055" ref-type="ref">
+<sup>55</sup>
+</xref> Circulating TMAO levels were higher in patients with HF versus healthy humans and dogs.<xref rid="jah35931-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref>, <xref rid="jah35931-bib-0056" ref-type="ref">
+<sup>56</sup>
+</xref> Both B2 preclinical dogs and CHF dogs had higher TMAO levels than healthy dogs, suggesting that the change began before the onset of CHF. However, the causal relationship between the TMAO‐mediated microbial pathway and canine MMVD has yet to be established. Integrational analysis with microbiome changes from these dogs may provide additional insights.</p><p>Several uremic toxins were identified in this study. Deficiency in arginase, the enzyme that catalyzes the conversion from arginine to urea in the urea cycle, results in accumulations of guanidino compounds. The levels of 3 guanidino compounds, argininate, 2‐oxoarginine, and 4‐guanidinobutanoate, were elevated in groups B1, B2, and C/D versus group A. TMAP, a novel marker for kidney function, was also increased in CHF dogs versus non‐CHF dogs. The changes in blood uremic toxins, including TMAO, guanidino compounds, and urea and uric acid, as well as TMAP, provide yet another example of the complex interplay along the cardiorenal axis.<xref rid="jah35931-bib-0057" ref-type="ref">
+<sup>57</sup>
+</xref> It will be interesting to sort out which of these uremic toxins are relevant to mitral regurgitation or MMVD, and those that are associated with CHF. Nonetheless, pharmaceutical or nutritional therapies to reduce these circulating uremic toxins and to improve renal functions may provide clinical benefits to patients with MMVD or CHF.</p><p>A majority of the significant metabolites were correlated with both nLAD and ratio of the left atrial diameter to the aortic root diameter, but not left ventricular internal dimensions in end‐diastole. Left atrial enlargement was considered to be the most reliable independent indicator for increased risk of progression of MMVD in dogs.<xref rid="jah35931-bib-0058" ref-type="ref">
+<sup>58</sup>
+</xref> This may provide opportunities to explore potential markers for progression or risk prediction. The significance of this, if any, remains to be determined.</p><p>The MetPA approach depends on a list of significant metabolites that meet the stringent threshold to discern telltale biological clues, while the qMSEA approach uses predefined pathways based on prior biological knowledge to determine whether and how many members of a metabolic pathway act in concert to exert cellular functions. Degradations of homocysteine, methionine, or threonine lead to the production of α‐ketobutyrate, and lysine catabolism generates acetyl‐coenzyme A in the mitochondria. In our study, &gt;30% of metabolic pathways identified by qMSEA were associated with or led to energy productions. Perturbations in arginine and proline metabolism, ammonia recycling, and urea cycle were evidenced with changes in several uremic toxins in the blood. The 3‐MH is the methylation product of histidine residues on the main myofibrillar proteins actin and myosin. Muscle atrophy or cachexia is common in dogs with CHF.<xref rid="jah35931-bib-0059" ref-type="ref">
+<sup>59</sup>
+</xref>, <xref rid="jah35931-bib-0060" ref-type="ref">
+<sup>60</sup>
+</xref> Myofibrillar protein overdegradation was reported in human patients with clinically stable CHF, resulting in a higher circulating level of 3‐MH when compared with healthy patients.<xref rid="jah35931-bib-0061" ref-type="ref">
+<sup>61</sup>
+</xref> The level of 1‐methylhistidine, which derives from dietary anserine (β‐alanyl‐3‐methyl‐L‐histidine), was inversely associated with left ventricular diastolic function in humans.<xref rid="jah35931-bib-0062" ref-type="ref">
+<sup>62</sup>
+</xref>, <xref rid="jah35931-bib-0063" ref-type="ref">
+<sup>63</sup>
+</xref> Finally, tryptophan serves as a substrate for the generation of several important compounds, such as conversion to serotonin and degradation through kynurenine pathway leading to the de novo NAD<sup>+</sup> biosynthesis.<xref rid="jah35931-bib-0064" ref-type="ref">
+<sup>64</sup>
+</xref> In summary, our data revealed amino acid metabolic reprogramming and renal insufficiency in the pathogenesis of canine MMVD. Changes in numerous circulating metabolites raised the opportunity for new therapeutic targets and biomarkers that could be used for diagnosis, prognosis, or interventional studies.</p><p>Our study underscored the challenge of matching age and body weight between healthy dogs and dogs with MMVD. MMVD is prevalent in small‐breed geriatric dogs, and dogs with CHF generally experience body weight loss attributable to cachexia.<xref rid="jah35931-bib-0060" ref-type="ref">
+<sup>60</sup>
+</xref> Several attempts were made to reduce age and body weight differences without success. The bootstrap resampling experiment supported the hypothesis that the observed difference was independent of age or body weight. Despite this effort, we cannot completely rule out the possibility of small confounding effects from age or body weight. Our analysis also showed no difference between dogs in stable cardiac medications and those that were not. This study is one of our initial efforts towards the understanding of canine MMVD progression and pathogenesis. A targeted metabolomics study on a different cohort of dogs can be used to confirm the findings. A multilayered approach that integrates metabolomics and other “omics” data will allow us to delve further into the mechanisms<xref rid="jah35931-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref> Last, many pet dogs are often given treats and human food in addition to their base dog food diets, making it difficult to accurately assess diet effects. In addition, we were unable to rule out potential confounding effects from breed or fasting state in this study. A study with research colony dogs may address these limitations. However, the challenge would be to enroll a large number of research dogs with naturally occurring MMVD of different stages.</p></sec><sec id="jah35931-sec-0028"><title>Sources of Funding</title><p>The study was funded by the Nestlé Purina PetCare Company.</p></sec><sec sec-type="COI-statement" id="jah35931-sec-0029"><title>Disclosures</title><p>Li is a current employee of the Nestlé Purina PetCare Company. The remaining authors have no disclosures to report.</p></sec><sec id="jah35931-sec-0030"><table-wrap id="jah35931-tbl-0001" xml:lang="en" content-type="Table" orientation="portrait" position="float"><label>Table 1</label><caption><p>Physical Characteristics, Echocardiography, and Common Cardiac Medications of the Dogs</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">ACVIM Stage</th><th align="center" valign="top" rowspan="1" colspan="1">A</th><th align="center" valign="top" rowspan="1" colspan="1">B1</th><th align="center" valign="top" rowspan="1" colspan="1">B2</th><th align="center" valign="top" rowspan="1" colspan="1">C/D</th><th align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic> Value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Sample size</td><td align="left" rowspan="1" colspan="1">27</td><td align="left" rowspan="1" colspan="1">22</td><td align="left" rowspan="1" colspan="1">18</td><td align="left" rowspan="1" colspan="1">17</td><td align="char" char="." rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Male/female</td><td align="left" rowspan="1" colspan="1">14/13</td><td align="left" rowspan="1" colspan="1">12/10</td><td align="left" rowspan="1" colspan="1">11/7</td><td align="left" rowspan="1" colspan="1">10/7</td><td align="char" char="." rowspan="1" colspan="1">0.93</td></tr><tr><td align="left" rowspan="1" colspan="1">Age, y</td><td align="left" rowspan="1" colspan="1">8.3±0.6</td><td align="left" rowspan="1" colspan="1">10.2±0.5</td><td align="left" rowspan="1" colspan="1">10.4±0.6</td><td align="left" rowspan="1" colspan="1">12.4±0.5</td><td align="char" char="." rowspan="1" colspan="1">&lt;0.0001</td></tr><tr><td align="left" rowspan="1" colspan="1">Body weight, kg</td><td align="left" rowspan="1" colspan="1">14.9±1.6</td><td align="left" rowspan="1" colspan="1">10.5±1.1</td><td align="left" rowspan="1" colspan="1">8.1±0.9</td><td align="left" rowspan="1" colspan="1">7.8±1.0</td><td align="char" char="." rowspan="1" colspan="1">0.0004</td></tr><tr><td align="left" rowspan="1" colspan="1">BCS (1–9)</td><td align="left" rowspan="1" colspan="1">5.1±0.2</td><td align="left" rowspan="1" colspan="1">5.6±0.2</td><td align="left" rowspan="1" colspan="1">5.2±0.3</td><td align="left" rowspan="1" colspan="1">4.8±0.3</td><td align="char" char="." rowspan="1" colspan="1">0.14</td></tr><tr><td align="left" colspan="6" rowspan="1">Cardiac medications</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Pimobendan</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">15</td><td align="char" char="." rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Lasix</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">15</td><td align="char" char="." rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">ACEI</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">10</td><td align="char" char="." rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Spironolactone</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">8</td><td align="char" char="." rowspan="1" colspan="1"/></tr><tr><td align="left" colspan="6" rowspan="1">Echocardiography<xref ref-type="fn" rid="jah35931-note-0005">*</xref>
+</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">nLVIDd, cm</td><td align="left" rowspan="1" colspan="1">1.47±0.04</td><td align="left" rowspan="1" colspan="1">1.47±0.04</td><td align="left" rowspan="1" colspan="1">1.80±0.05</td><td align="left" rowspan="1" colspan="1">2.03±0.09</td><td align="char" char="." rowspan="1" colspan="1">&lt;0.0001</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">nLVIDs, cm</td><td align="left" rowspan="1" colspan="1">0.98±0.04</td><td align="left" rowspan="1" colspan="1">0.88±0.04</td><td align="left" rowspan="1" colspan="1">0.89±0.05</td><td align="left" rowspan="1" colspan="1">1.00±0.07</td><td align="char" char="." rowspan="1" colspan="1">0.18</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">nLAD, cm</td><td align="left" rowspan="1" colspan="1">0.97±0.03</td><td align="left" rowspan="1" colspan="1">1.04±0.03</td><td align="left" rowspan="1" colspan="1">1.30±0.06</td><td align="left" rowspan="1" colspan="1">1.51±0.08</td><td align="char" char="." rowspan="1" colspan="1">&lt;0.0001</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">nAoD, cm</td><td align="left" rowspan="1" colspan="1">0.76±0.02</td><td align="left" rowspan="1" colspan="1">0.76±0.02</td><td align="left" rowspan="1" colspan="1">0.80±0.04</td><td align="left" rowspan="1" colspan="1">0.72±0.03</td><td align="char" char="." rowspan="1" colspan="1">0.23</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">LA/Ao</td><td align="left" rowspan="1" colspan="1">1.30±0.05</td><td align="left" rowspan="1" colspan="1">1.40±0.05</td><td align="left" rowspan="1" colspan="1">1.70±0.10</td><td align="left" rowspan="1" colspan="1">2.17±0.12</td><td align="char" char="." rowspan="1" colspan="1">&lt;0.0001</td></tr></tbody></table><table-wrap-foot id="jah35931-ntgp-0002"><fn id="jah35931-note-0004"><p>Continuous variables are reported as mean±standard error. ACEI indicates angiotensin‐converting enzyme inhibitor; ACVIM, American College of Veterinary Internal Medicine; BCS, body condition score; LA/Ao, left atrial to aortic root diameter ratio; nAoD, normalized aortic root diameter; nLAD, normalized left atrial diameter; nLVIDd, normalized left ventricular internal diameter end‐diastole; and nLVIDs, normalized left ventricular internal diameter end‐systole.</p></fn><fn id="jah35931-note-0005"><label>*</label><p>Eight group A dogs had no echocardiography.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" id="jah35931-sup-0001" position="float" orientation="portrait"><caption><p>
+Supplementary Methods
+</p><p>
+Tables S1–S6
+</p><p>
+Figures S1–S5
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JAH3-10-e018923-s003.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="jah35931-sup-0002" position="float" orientation="portrait"><caption><p>
+DataS1
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JAH3-10-e018923-s002.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="jah35931-sup-0003" position="float" orientation="portrait"><caption><p>
+DataS2
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JAH3-10-e018923-s001.xlsx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="jah35931-sec-0027"><title>Acknowledgments</title><p>The authors would like to thank Heather Brown and Cindy Steeby for their laboratory assistance.</p></ack><ref-list content-type="cited-references" id="jah35931-bibl-0001"><title>References</title><ref id="jah35931-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jah35931-cit-0001">
+<string-name name-style="western">
+<surname>Borgarelli</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchanan</surname>
+<given-names>JW</given-names>
+</string-name>. <article-title>Historical review, epidemiology and natural history of degenerative mitral valve disease</article-title>. <source xml:lang="en">J Vet Cardiol</source>. <year>2012</year>;<volume>14</volume>:<fpage>93</fpage>–<lpage>101</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.jvc.2012.01.011</pub-id>.<pub-id pub-id-type="pmid">22386588</pub-id></mixed-citation></ref><ref id="jah35931-bib-0002"><label>2</label><mixed-citation publication-type="book" id="jah35931-cit-0002">
+<string-name name-style="western">
+<surname>Buchanan</surname>
+<given-names>J</given-names>
+</string-name>. <chapter-title>Prevalence of cardiovascular disorders</chapter-title>. In: <person-group person-group-type="editor"><string-name name-style="western">
+<surname>Fox</surname>
+<given-names>PR</given-names>
+</string-name></person-group>, <person-group person-group-type="editor"><string-name name-style="western">
+<surname>Sisson</surname>
+<given-names>D</given-names>
+</string-name></person-group>, <person-group person-group-type="editor"><string-name name-style="western">
+<surname>Moise</surname>
+<given-names>NS</given-names>
+</string-name></person-group>, eds. <source xml:lang="en">Textbook of Canine and Feline Cardiology</source>. <publisher-loc>Philadelphia, PA</publisher-loc>: <publisher-name>Saunders</publisher-name>; <year>1999</year>:<fpage>457</fpage>–<lpage>470</lpage>.</mixed-citation></ref><ref id="jah35931-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jah35931-cit-0003">
+<string-name name-style="western">
+<surname>Keene</surname>
+<given-names>BW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atkins</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonagura</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haggstrom</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuentes</surname>
+<given-names>VL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oyama</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rush</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stepien</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uechi</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2019</year>;<volume>33</volume>:<fpage>1127</fpage>–<lpage>1140</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/jvim.15488</pub-id>.<pub-id pub-id-type="pmid">30974015</pub-id><pub-id pub-id-type="pmcid">PMC6524084</pub-id></mixed-citation></ref><ref id="jah35931-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jah35931-cit-0004">
+<string-name name-style="western">
+<surname>Häggström</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boswood</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Grady</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jöns</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swift</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borgarelli</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gavaghan</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kresken</surname>
+<given-names>J‐G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patteson</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Effect of pimobendan or benazepril hydrochloride on survival times in dogs with congestive heart failure caused by naturally occurring myxomatous mitral valve disease: the QUEST study</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2008</year>;<volume>22</volume>:<fpage>1124</fpage>–<lpage>1135</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/j.1939-1676.2008.0150.x</pub-id>.<pub-id pub-id-type="pmid">18638016</pub-id></mixed-citation></ref><ref id="jah35931-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jah35931-cit-0005">
+<string-name name-style="western">
+<surname>McGarrah</surname>
+<given-names>RW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crown</surname>
+<given-names>SB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>GF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shah</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Newgard</surname>
+<given-names>CB</given-names>
+</string-name>. <article-title>Cardiovascular metabolomics</article-title>. <source xml:lang="en">Circ Res</source>. <year>2018</year>;<volume>122</volume>:<fpage>1238</fpage>–<lpage>1258</lpage>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCRESAHA.117.311002</pub-id>.<pub-id pub-id-type="pmid">29700070</pub-id><pub-id pub-id-type="pmcid">PMC6029726</pub-id></mixed-citation></ref><ref id="jah35931-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jah35931-cit-0006">
+<string-name name-style="western">
+<surname>Carlos</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dos Santos</surname>
+<given-names>FP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Froehlich</surname>
+<given-names>PE</given-names>
+</string-name>. <article-title>Canine metabolomics advances</article-title>. <source xml:lang="en">Metabolomics</source>. <year>2020</year>;<volume>16</volume>:<fpage>16</fpage>. DOI: <pub-id pub-id-type="doi">10.1007/s11306-020-1638-7</pub-id>.<pub-id pub-id-type="pmid">31955274</pub-id></mixed-citation></ref><ref id="jah35931-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jah35931-cit-0007">
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hunter</surname>
+<given-names>WG</given-names>
+</string-name>. <article-title>Realizing the potential of metabolomics in heart failure: signposts on the path to clinical utility</article-title>. <source xml:lang="en">JACC Heart Fail</source>. <year>2017</year>;<volume>5</volume>:<fpage>833</fpage>–<lpage>836</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.jchf.2017.08.025</pub-id>.<pub-id pub-id-type="pmid">29096793</pub-id></mixed-citation></ref><ref id="jah35931-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jah35931-cit-0008">
+<string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ivanisevic</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siuzdak</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Metabolomics: beyond biomarkers and towards mechanisms</article-title>. <source xml:lang="en">Nat Rev Mol Cell Biol</source>. <year>2016</year>;<volume>17</volume>:<fpage>451</fpage>–<lpage>459</lpage>. DOI: <pub-id pub-id-type="doi">10.1038/nrm.2016.25</pub-id>.<pub-id pub-id-type="pmid">26979502</pub-id><pub-id pub-id-type="pmcid">PMC5729912</pub-id></mixed-citation></ref><ref id="jah35931-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jah35931-cit-0009">
+<string-name name-style="western">
+<surname>Neubauer</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>The failing heart—an engine out of fuel</article-title>. <source xml:lang="en">N Engl J Med</source>. <year>2007</year>;<volume>356</volume>:<fpage>1140</fpage>–<lpage>1151</lpage>. DOI: <pub-id pub-id-type="doi">10.1056/NEJMra063052</pub-id>.<pub-id pub-id-type="pmid">17360992</pub-id></mixed-citation></ref><ref id="jah35931-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jah35931-cit-0010">
+<string-name name-style="western">
+<surname>Taegtmeyer</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Metabolism–the lost child of cardiology</article-title>. <source xml:lang="en">J Am Coll Cardiol</source>. <year>2000</year>;<volume>36</volume>:<fpage>1386</fpage>–<lpage>1388</lpage>.<pub-id pub-id-type="pmid">11028499</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0735-1097(00)00870-6</pub-id></mixed-citation></ref><ref id="jah35931-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jah35931-cit-0011">
+<string-name name-style="western">
+<surname>Aubert</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>OJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horton</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lai</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vega</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leone</surname>
+<given-names>TC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koves</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gardell</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krüger</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoppel</surname>
+<given-names>CL</given-names>
+</string-name>, et al. <article-title>The failing heart relies on ketone bodies as a fuel</article-title>. <source xml:lang="en">Circulation</source>. <year>2016</year>;<volume>133</volume>:<fpage>698</fpage>–<lpage>705</lpage>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCULATIONAHA.115.017355</pub-id>.<pub-id pub-id-type="pmid">26819376</pub-id><pub-id pub-id-type="pmcid">PMC4766035</pub-id></mixed-citation></ref><ref id="jah35931-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jah35931-cit-0012">
+<string-name name-style="western">
+<surname>Bedi</surname>
+<given-names>KC</given-names>
+<suffix>Jr</suffix>
+</string-name>, <string-name name-style="western">
+<surname>Snyder</surname>
+<given-names>NW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandimarto</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aziz</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mesaros</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Worth</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Javaheri</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blair</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Margulies</surname>
+<given-names>KB</given-names>
+</string-name>, et al. <article-title>Evidence for intramyocardial disruption of lipid metabolism and increased myocardial ketone utilization in advanced human heart failure</article-title>. <source xml:lang="en">Circulation</source>. <year>2016</year>;<volume>133</volume>:<fpage>706</fpage>–<lpage>716</lpage>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCULATIONAHA.115.017545</pub-id>
+<pub-id pub-id-type="pmid">26819374</pub-id><pub-id pub-id-type="pmcid">PMC4779339</pub-id></mixed-citation></ref><ref id="jah35931-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jah35931-cit-0013">
+<string-name name-style="western">
+<surname>Lopaschuk</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belke</surname>
+<given-names>DD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gamble</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Itoi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schonekess</surname>
+<given-names>BO</given-names>
+</string-name>. <article-title>Regulation of fatty acid oxidation in the mammalian heart in health and disease</article-title>. <source xml:lang="en">Biochim Biophys Acta</source>. <year>1994</year>;<volume>1213</volume>:<fpage>263</fpage>–<lpage>276</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/0005-2760(94)00082-4</pub-id>.<pub-id pub-id-type="pmid">8049240</pub-id></mixed-citation></ref><ref id="jah35931-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jah35931-cit-0014">
+<string-name name-style="western">
+<surname>Lopaschuk</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ussher</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Folmes</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jaswal</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stanley</surname>
+<given-names>WC</given-names>
+</string-name>. <article-title>Myocardial fatty acid metabolism in health and disease</article-title>. <source xml:lang="en">Physiol Rev</source>. <year>2010</year>;<volume>90</volume>:<fpage>207</fpage>–<lpage>258</lpage>. DOI: <pub-id pub-id-type="doi">10.1152/physrev.00015.2009</pub-id>.<pub-id pub-id-type="pmid">20086077</pub-id></mixed-citation></ref><ref id="jah35931-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jah35931-cit-0015">
+<string-name name-style="western">
+<surname>Stanley</surname>
+<given-names>WC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Recchia</surname>
+<given-names>FA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopaschuk</surname>
+<given-names>GD</given-names>
+</string-name>. <article-title>Myocardial substrate metabolism in the normal and failing heart</article-title>. <source xml:lang="en">Physiol Rev</source>. <year>2005</year>;<volume>85</volume>:<fpage>1093</fpage>–<lpage>1129</lpage>. DOI: <pub-id pub-id-type="doi">10.1152/physrev.00006.2004</pub-id>.<pub-id pub-id-type="pmid">15987803</pub-id></mixed-citation></ref><ref id="jah35931-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jah35931-cit-0016">
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>WH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>DY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazen</surname>
+<given-names>SL</given-names>
+</string-name>. <article-title>Dietary metabolism, the gut microbiome, and heart failure</article-title>. <source xml:lang="en">Nat Rev Cardiol</source>. <year>2019</year>;<volume>16</volume>:<fpage>137</fpage>–<lpage>154</lpage>. DOI: <pub-id pub-id-type="doi">10.1038/s41569-018-0108-7</pub-id>.<pub-id pub-id-type="pmid">30410105</pub-id><pub-id pub-id-type="pmcid">PMC6377322</pub-id></mixed-citation></ref><ref id="jah35931-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jah35931-cit-0017">
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>WH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitai</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazen</surname>
+<given-names>SL</given-names>
+</string-name>. <article-title>Gut microbiota in cardiovascular health and disease</article-title>. <source xml:lang="en">Circ Res</source>. <year>2017</year>;<volume>120</volume>:<fpage>1183</fpage>–<lpage>1196</lpage>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCRESAHA.117.309715</pub-id>.<pub-id pub-id-type="pmid">28360349</pub-id><pub-id pub-id-type="pmcid">PMC5390330</pub-id></mixed-citation></ref><ref id="jah35931-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jah35931-cit-0018">
+<string-name name-style="western">
+<surname>Heianza</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manson</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rexrode</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qi</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Gut microbiota metabolites and risk of major adverse cardiovascular disease events and death: a systematic review and meta‐analysis of prospective studies</article-title>. <source xml:lang="en">J Am Heart Assoc</source>. <year>2017</year>;<volume>6</volume>:<elocation-id>e004947</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1161/JAHA.116.004947</pub-id>.<pub-id pub-id-type="pmid">28663251</pub-id><pub-id pub-id-type="pmcid">PMC5586261</pub-id></mixed-citation></ref><ref id="jah35931-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jah35931-cit-0019">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klipfell</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bennett</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koeth</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levison</surname>
+<given-names>BS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DuGar</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feldstein</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Britt</surname>
+<given-names>EB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>
+<given-names>Y‐M</given-names>
+</string-name>, et al. <article-title>Gut flora metabolism of phosphatidylcholine promotes cardiovascular disease</article-title>. <source xml:lang="en">Nature</source>. <year>2011</year>;<volume>472</volume>:<fpage>57</fpage>–<lpage>63</lpage>. DOI: <pub-id pub-id-type="doi">10.1038/nature09922</pub-id>.<pub-id pub-id-type="pmid">21475195</pub-id><pub-id pub-id-type="pmcid">PMC3086762</pub-id></mixed-citation></ref><ref id="jah35931-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jah35931-cit-0020">
+<string-name name-style="western">
+<surname>Karlin</surname>
+<given-names>ET</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rush</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freeman</surname>
+<given-names>LM</given-names>
+</string-name>. <article-title>A pilot study investigating circulating trimethylamine N‐oxide and its precursors in dogs with degenerative mitral valve disease with or without congestive heart failure</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2019</year>;<volume>33</volume>:<fpage>46</fpage>–<lpage>53</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/jvim.15347</pub-id>.<pub-id pub-id-type="pmid">30511765</pub-id><pub-id pub-id-type="pmcid">PMC6335534</pub-id></mixed-citation></ref><ref id="jah35931-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jah35931-cit-0021">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freeman</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rush</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huggins</surname>
+<given-names>GS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Labuda</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laflamme</surname>
+<given-names>DP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hannah</surname>
+<given-names>SS</given-names>
+</string-name>. <article-title>Veterinary medicine and multi‐omics research for future nutrition targets: metabolomics and transcriptomics of the common degenerative mitral valve disease in dogs</article-title>. <source xml:lang="en">OMICS</source>. <year>2015</year>;<volume>19</volume>:<fpage>461</fpage>–<lpage>470</lpage>. DOI: <pub-id pub-id-type="doi">10.1089/omi.2015.0057</pub-id>.<pub-id pub-id-type="pmid">26154239</pub-id></mixed-citation></ref><ref id="jah35931-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jah35931-cit-0022">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laflamme</surname>
+<given-names>DP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bauer</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>Serum untargeted metabolomic changes in response to diet intervention in dogs with preclinical myxomatous mitral valve disease</article-title>. <source xml:lang="en">PLoS One</source>. <year>2020</year>;<volume>15</volume>:<elocation-id>e0234404</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1371/journal.pone.0234404</pub-id>.<pub-id pub-id-type="pmid">32555688</pub-id><pub-id pub-id-type="pmcid">PMC7302913</pub-id></mixed-citation></ref><ref id="jah35931-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jah35931-cit-0023">
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fang</surname>
+<given-names>ZM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>XH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yi</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lan</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wei</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>DS</given-names>
+</string-name>. <article-title>Disturbed energy and amino acid metabolism with their diagnostic potential in mitral valve disease revealed by untargeted plasma metabolic profiling</article-title>. <source xml:lang="en">Metabolomics</source>. <year>2019</year>;<volume>15</volume>:<fpage>57</fpage>. DOI: <pub-id pub-id-type="doi">10.1007/s11306-019-1518-1</pub-id>.<pub-id pub-id-type="pmid">30937548</pub-id></mixed-citation></ref><ref id="jah35931-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jah35931-cit-0024">
+<string-name name-style="western">
+<surname>Greenhouse</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murphy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mignatti</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zavadil</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galloway</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balsam</surname>
+<given-names>LB</given-names>
+</string-name>. <article-title>Mitral valve prolapse is associated with altered extracellular matrix gene expression patterns</article-title>. <source xml:lang="en">Gene</source>. <year>2016</year>;<volume>586</volume>:<fpage>56</fpage>–<lpage>61</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.gene.2016.04.004</pub-id>.<pub-id pub-id-type="pmid">27063507</pub-id></mixed-citation></ref><ref id="jah35931-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jah35931-cit-0025">
+<string-name name-style="western">
+<surname>Thalji</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hagler</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casaclang‐Verzosa</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nair</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suri</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>JD</given-names>
+</string-name>. <article-title>Nonbiased molecular screening identifies novel molecular regulators of fibrogenic and proliferative signaling in myxomatous mitral valve disease</article-title>. <source xml:lang="en">Circ Cardiovasc Genet</source>. <year>2015</year>;<volume>8</volume>:<fpage>516</fpage>–<lpage>528</lpage>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCGENETICS.114.000921</pub-id>.<pub-id pub-id-type="pmid">25814644</pub-id><pub-id pub-id-type="pmcid">PMC4640679</pub-id></mixed-citation></ref><ref id="jah35931-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jah35931-cit-0026">
+<string-name name-style="western">
+<surname>Markby</surname>
+<given-names>GR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Summers</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacRae</surname>
+<given-names>VE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corcoran</surname>
+<given-names>BM</given-names>
+</string-name>. <article-title>Comparative transcriptomic profiling and gene expression for myxomatous mitral valve disease in the dog and human</article-title>. <source xml:lang="en">Vet Sci</source>. <year>2017</year>;<volume>4</volume>:<fpage>34</fpage>. DOI: <pub-id pub-id-type="doi">10.3390/vetsci4030034</pub-id>.<pub-id pub-id-type="pmcid">PMC5644653</pub-id><pub-id pub-id-type="pmid">29056693</pub-id></mixed-citation></ref><ref id="jah35931-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jah35931-cit-0027">
+<string-name name-style="western">
+<surname>Oyama</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elliott</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loughran</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kossar</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castillero</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levy</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrari</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Comparative pathology of human and canine myxomatous mitral valve degeneration: 5HT and TGF‐beta mechanisms</article-title>. <source xml:lang="en">Cardiovasc Pathol</source>. <year>2020</year>;<volume>46</volume>:<fpage>107196</fpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.carpath.2019.107196</pub-id>.<pub-id pub-id-type="pmid">32006823</pub-id><pub-id pub-id-type="pmcid">PMC7078050</pub-id></mixed-citation></ref><ref id="jah35931-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jah35931-cit-0028">
+<string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>HD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haggstrom</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Mitral valve prolapse in the dog: a model of mitral valve prolapse in man</article-title>. <source xml:lang="en">Cardiovasc Res</source>. <year>2000</year>;<volume>47</volume>:<fpage>234</fpage>–<lpage>243</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/S0008-6363(00)00113-9</pub-id>.<pub-id pub-id-type="pmid">10946060</pub-id></mixed-citation></ref><ref id="jah35931-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jah35931-cit-0029">
+<string-name name-style="western">
+<surname>Cornell</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kittleson</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Della Torre</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haggstrom</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lombard</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>HD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vollmar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wey</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Allometric scaling of m‐mode cardiac measurements in normal adult dogs</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2004</year>;<volume>18</volume>:<fpage>311</fpage>–<lpage>321</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/j.1939-1676.2004.tb02551.x</pub-id>.<pub-id pub-id-type="pmid">15188817</pub-id></mixed-citation></ref><ref id="jah35931-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jah35931-cit-0030">
+<string-name name-style="western">
+<surname>Ford</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goodman</surname>
+<given-names>KD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pappan</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wulff</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiggs</surname>
+<given-names>BR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lennon</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarah</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Precision of a clinical metabolomics profiling platform for use in the identification of inborn errors of metabolism</article-title>. <source xml:lang="en">J Appl Lab Med</source>. <year>2020</year>;<volume>5</volume>:<fpage>342</fpage>–<lpage>356</lpage>. DOI: <pub-id pub-id-type="doi">10.1093/jalm/jfz026</pub-id>.<pub-id pub-id-type="pmid">32445384</pub-id></mixed-citation></ref><ref id="jah35931-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jah35931-cit-0031">
+<string-name name-style="western">
+<surname>Xia</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wishart</surname>
+<given-names>DS</given-names>
+</string-name>. <article-title>MetPA: a web‐based metabolomics tool for pathway analysis and visualization</article-title>. <source xml:lang="en">Bioinformatics</source>. <year>2010</year>;<volume>26</volume>:<fpage>2342</fpage>–<lpage>2344</lpage>. DOI: <pub-id pub-id-type="doi">10.1093/bioinformatics/btq418</pub-id>.<pub-id pub-id-type="pmid">20628077</pub-id></mixed-citation></ref><ref id="jah35931-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jah35931-cit-0032">
+<string-name name-style="western">
+<surname>Xia</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wishart</surname>
+<given-names>DS</given-names>
+</string-name>. <article-title>MSEA: a web‐based tool to identify biologically meaningful patterns in quantitative metabolomic data</article-title>. <source xml:lang="en">Nucleic Acids Res</source>. <year>2010</year>;<volume>38</volume>:<fpage>W71</fpage>–<lpage>W77</lpage>. DOI: <pub-id pub-id-type="doi">10.1093/nar/gkq329</pub-id>.<pub-id pub-id-type="pmid">20457745</pub-id><pub-id pub-id-type="pmcid">PMC2896187</pub-id></mixed-citation></ref><ref id="jah35931-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jah35931-cit-0033">
+<string-name name-style="western">
+<surname>Chong</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soufan</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caraus</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bourque</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wishart</surname>
+<given-names>DS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xia</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>MetaboAnalyst 4.0: towards more transparent and integrative metabolomics analysis</article-title>. <source xml:lang="en">Nucleic Acids Res</source>. <year>2018</year>;<volume>46</volume>:<fpage>W486</fpage>–<lpage>W494</lpage>. DOI: <pub-id pub-id-type="doi">10.1093/nar/gky310</pub-id>.<pub-id pub-id-type="pmid">29762782</pub-id><pub-id pub-id-type="pmcid">PMC6030889</pub-id></mixed-citation></ref><ref id="jah35931-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jah35931-cit-0034">
+<string-name name-style="western">
+<surname>Sack</surname>
+<given-names>MN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rader</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bastin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCune</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>DP</given-names>
+</string-name>. <article-title>Fatty acid oxidation enzyme gene expression is downregulated in the failing heart</article-title>. <source xml:lang="en">Circulation</source>. <year>1996</year>;<volume>94</volume>:<fpage>2837</fpage>–<lpage>2842</lpage>. DOI: <pub-id pub-id-type="doi">10.1161/01.CIR.94.11.2837</pub-id>.<pub-id pub-id-type="pmid">8941110</pub-id></mixed-citation></ref><ref id="jah35931-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jah35931-cit-0035">
+<string-name name-style="western">
+<surname>Dorn</surname>
+<given-names>GW</given-names>
+<suffix>II</suffix>
+</string-name>, <string-name name-style="western">
+<surname>Vega</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>DP</given-names>
+</string-name>. <article-title>Mitochondrial biogenesis and dynamics in the developing and diseased heart</article-title>. <source xml:lang="en">Genes Dev</source>. <year>2015</year>;<volume>29</volume>:<fpage>1981</fpage>–<lpage>1991</lpage>. DOI: <pub-id pub-id-type="doi">10.1101/gad.269894.115</pub-id>.<pub-id pub-id-type="pmid">26443844</pub-id><pub-id pub-id-type="pmcid">PMC4604339</pub-id></mixed-citation></ref><ref id="jah35931-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jah35931-cit-0036">
+<string-name name-style="western">
+<surname>Seki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Powers</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maruyama</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zuriaga</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurishima</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poidomani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Acute and chronic increases of circulating FSTL1 normalize energy substrate metabolism in pacing‐induced heart failure</article-title>. <source xml:lang="en">Circ Heart Fail</source>. <year>2018</year>;<volume>11</volume>:<elocation-id>e004486</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCHEARTFAILURE.117.004486</pub-id>.<pub-id pub-id-type="pmid">29317401</pub-id><pub-id pub-id-type="pmcid">PMC5765881</pub-id></mixed-citation></ref><ref id="jah35931-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jah35931-cit-0037">
+<string-name name-style="western">
+<surname>Selvaraj</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>DP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Margulies</surname>
+<given-names>KB</given-names>
+</string-name>. <article-title>Implications of altered ketone metabolism and therapeutic ketosis in heart failure</article-title>. <source xml:lang="en">Circulation</source>. <year>2020</year>;<volume>141</volume>:<fpage>1800</fpage>–<lpage>1812</lpage>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCULATIONAHA.119.045033</pub-id>.<pub-id pub-id-type="pmid">32479196</pub-id><pub-id pub-id-type="pmcid">PMC7304522</pub-id></mixed-citation></ref><ref id="jah35931-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jah35931-cit-0038">
+<string-name name-style="western">
+<surname>Saifudeen</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Subhadra</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Konnottil</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nair</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>Metabolic modulation by medium‐chain triglycerides reduces oxidative stress and ameliorates CD36‐mediated cardiac remodeling in spontaneously hypertensive rat in the initial and established stages of hypertrophy</article-title>. <source xml:lang="en">J Card Fail</source>. <year>2017</year>;<volume>23</volume>:<fpage>240</fpage>–<lpage>251</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.cardfail.2016.08.001</pub-id>.<pub-id pub-id-type="pmid">27530817</pub-id></mixed-citation></ref><ref id="jah35931-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jah35931-cit-0039">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heaney</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langenfeld‐McCoy</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boler</surname>
+<given-names>BV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laflamme</surname>
+<given-names>DP</given-names>
+</string-name>. <article-title>Dietary intervention reduces left atrial enlargement in dogs with early preclinical myxomatous mitral valve disease: a blinded randomized controlled study in 36 dogs</article-title>. <source xml:lang="en">BMC Vet Res</source>. <year>2019</year>;<volume>15</volume>:<fpage>425</fpage>. DOI: <pub-id pub-id-type="doi">10.1186/s12917-019-2169-1</pub-id>.<pub-id pub-id-type="pmid">31775756</pub-id><pub-id pub-id-type="pmcid">PMC6882217</pub-id></mixed-citation></ref><ref id="jah35931-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jah35931-cit-0040">
+<string-name name-style="western">
+<surname>Lommi</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kupari</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koskinen</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naveri</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leinonen</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pulkki</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harkonen</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Blood ketone bodies in congestive heart failure</article-title>. <source xml:lang="en">J Am Coll Cardiol</source>. <year>1996</year>;<volume>28</volume>:<fpage>665</fpage>–<lpage>672</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/S0735-1097(96)00214-8</pub-id>.<pub-id pub-id-type="pmid">8772754</pub-id></mixed-citation></ref><ref id="jah35931-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jah35931-cit-0041">
+<string-name name-style="western">
+<surname>Lommi</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koskinen</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naveri</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harkonen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kupari</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Heart failure ketosis</article-title>. <source xml:lang="en">J Intern Med</source>. <year>1997</year>;<volume>242</volume>:<fpage>231</fpage>–<lpage>238</lpage>. DOI: <pub-id pub-id-type="doi">10.1046/j.1365-2796.1997.00187.x</pub-id>.<pub-id pub-id-type="pmid">9350168</pub-id></mixed-citation></ref><ref id="jah35931-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jah35931-cit-0042">
+<string-name name-style="western">
+<surname>Guimbal</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kilimann</surname>
+<given-names>MW</given-names>
+</string-name>. <article-title>A Na(+)‐dependent creatine transporter in rabbit brain, muscle, heart, and kidney. cDNA cloning and functional expression</article-title>. <source xml:lang="en">J Biol Chem</source>. <year>1993</year>;<volume>268</volume>:<fpage>8418</fpage>–<lpage>8421</lpage>.<pub-id pub-id-type="pmid">8473283</pub-id></mixed-citation></ref><ref id="jah35931-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jah35931-cit-0043">
+<string-name name-style="western">
+<surname>Adams</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoppel</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lok</surname>
+<given-names>KH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>SW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minkler</surname>
+<given-names>PE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hwang</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Newman</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garvey</surname>
+<given-names>WT</given-names>
+</string-name>. <article-title>Plasma acylcarnitine profiles suggest incomplete long‐chain fatty acid beta‐oxidation and altered tricarboxylic acid cycle activity in type 2 diabetic African‐American women</article-title>. <source xml:lang="en">J Nutr</source>. <year>2009</year>;<volume>139</volume>:<fpage>1073</fpage>–<lpage>1081</lpage>. DOI: <pub-id pub-id-type="doi">10.3945/jn.108.103754</pub-id>.<pub-id pub-id-type="pmid">19369366</pub-id><pub-id pub-id-type="pmcid">PMC2714383</pub-id></mixed-citation></ref><ref id="jah35931-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="jah35931-cit-0044">
+<string-name name-style="western">
+<surname>Spiekerkoetter</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zytkovicz</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wanders</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strauss</surname>
+<given-names>AW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wendel</surname>
+<given-names>U</given-names>
+</string-name>. <article-title>MS/MS‐based newborn and family screening detects asymptomatic patients with very‐long‐chain acyl‐CoA dehydrogenase deficiency</article-title>. <source xml:lang="en">J Pediatr</source>. <year>2003</year>;<volume>143</volume>:<fpage>335</fpage>–<lpage>342</lpage>. DOI: <pub-id pub-id-type="doi">10.1067/S0022-3476(03)00292-0</pub-id>.<pub-id pub-id-type="pmid">14517516</pub-id></mixed-citation></ref><ref id="jah35931-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="jah35931-cit-0045">
+<string-name name-style="western">
+<surname>Shekhawat</surname>
+<given-names>PS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matern</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strauss</surname>
+<given-names>AW</given-names>
+</string-name>. <article-title>Fetal fatty acid oxidation disorders, their effect on maternal health and neonatal outcome: impact of expanded newborn screening on their diagnosis and management</article-title>. <source xml:lang="en">Pediatr Res</source>. <year>2005</year>;<volume>57</volume>:<fpage>78R</fpage>–<lpage>86R</lpage>. DOI: <pub-id pub-id-type="doi">10.1203/01.PDR.0000159631.63843.3E</pub-id>.<pub-id pub-id-type="pmcid">PMC3582391</pub-id><pub-id pub-id-type="pmid">15817498</pub-id></mixed-citation></ref><ref id="jah35931-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="jah35931-cit-0046">
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shiao</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>YY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>CY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ho</surname>
+<given-names>HY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>NI</given-names>
+</string-name>. <article-title>Metabolic disturbances identified in plasma are associated with outcomes in patients with heart failure: diagnostic and prognostic value of metabolomics</article-title>. <source xml:lang="en">J Am Coll Cardiol</source>. <year>2015</year>;<volume>65</volume>:<fpage>1509</fpage>–<lpage>1520</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.jacc.2015.02.018</pub-id>.<pub-id pub-id-type="pmid">25881932</pub-id></mixed-citation></ref><ref id="jah35931-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="jah35931-cit-0047">
+<string-name name-style="western">
+<surname>Hunter</surname>
+<given-names>WG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGarrah</surname>
+<given-names>RW</given-names>
+<suffix>III</suffix>
+</string-name>, <string-name name-style="western">
+<surname>Khouri</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Craig</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haynes</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ilkayeva</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stevens</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bain</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muehlbauer</surname>
+<given-names>MJ</given-names>
+</string-name>, et al. <article-title>Metabolomic profiling identifies novel circulating biomarkers of mitochondrial dysfunction differentially elevated in heart failure with preserved versus reduced ejection fraction: evidence for shared metabolic impairments in clinical heart failure</article-title>. <source xml:lang="en">J Am Heart Assoc</source>. <year>2016</year>;<volume>5</volume>:<elocation-id>e003190</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1161/JAHA.115.003190</pub-id>.<pub-id pub-id-type="pmid">27473038</pub-id><pub-id pub-id-type="pmcid">PMC5015273</pub-id></mixed-citation></ref><ref id="jah35931-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="jah35931-cit-0048">
+<string-name name-style="western">
+<surname>Keene</surname>
+<given-names>BW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panciera</surname>
+<given-names>DP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atkins</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Regitz</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shug</surname>
+<given-names>AL</given-names>
+</string-name>. <article-title>Myocardial L‐carnitine deficiency in a family of dogs with dilated cardiomyopathy</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>1991</year>;<volume>198</volume>:<fpage>647</fpage>–<lpage>650</lpage>.<pub-id pub-id-type="pmid">2019534</pub-id></mixed-citation></ref><ref id="jah35931-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="jah35931-cit-0049">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>ZY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>YY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>GH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>HB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>
+<given-names>CY</given-names>
+</string-name>. <article-title>L‐carnitine and heart disease</article-title>. <source xml:lang="en">Life Sci</source>. <year>2018</year>;<volume>194</volume>:<fpage>88</fpage>–<lpage>97</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.lfs.2017.12.015</pub-id>.<pub-id pub-id-type="pmid">29241711</pub-id></mixed-citation></ref><ref id="jah35931-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="jah35931-cit-0050">
+<string-name name-style="western">
+<surname>Conte</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hess</surname>
+<given-names>OM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maire</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gautschi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brogli</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knaus</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krayenbuhl</surname>
+<given-names>HP</given-names>
+</string-name>. [<article-title>Clinical significance of serum carnitine in the course and prognosis of dilated cardiomyopathy</article-title>]. <source xml:lang="en">Z Kardiol</source>. <year>1987</year>;<volume>76</volume>:<fpage>15</fpage>–<lpage>24</lpage>.<pub-id pub-id-type="pmid">3564613</pub-id></mixed-citation></ref><ref id="jah35931-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="jah35931-cit-0051">
+<string-name name-style="western">
+<surname>El‐Aroussy</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rizk</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mayhoub</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aleem</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>El‐Tobgy</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mokhtar</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Plasma carnitine levels as a marker of impaired left ventricular functions</article-title>. <source xml:lang="en">Mol Cell Biochem</source>. <year>2000</year>;<volume>213</volume>:<fpage>37</fpage>–<lpage>41</lpage>.<pub-id pub-id-type="pmid">11129956</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1023/a:1007142919941</pub-id></mixed-citation></ref><ref id="jah35931-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="jah35931-cit-0052">
+<string-name name-style="western">
+<surname>Magni</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amici</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Emanuelli</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raffaelli</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruggieri</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Enzymology of NAD+ synthesis</article-title>. <source xml:lang="en">Adv Enzymol Relat Areas Mol Biol</source>. <year>1999</year>;<volume>73</volume>:<fpage>135</fpage>–<lpage>182</lpage>, xi.<pub-id pub-id-type="pmid">10218108</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/9780470123195.ch5</pub-id></mixed-citation></ref><ref id="jah35931-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="jah35931-cit-0053">
+<string-name name-style="western">
+<surname>Lund</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nordrehaug</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slettom</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solvang</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>EK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Midttun</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ulvik</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ueland</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nygard</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giil</surname>
+<given-names>LM</given-names>
+</string-name>. <article-title>Plasma kynurenines and prognosis in patients with heart failure</article-title>. <source xml:lang="en">PLoS One</source>. <year>2020</year>;<volume>15</volume>:<elocation-id>e0227365</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1371/journal.pone.0227365</pub-id>.<pub-id pub-id-type="pmid">31923223</pub-id><pub-id pub-id-type="pmcid">PMC6953806</pub-id></mixed-citation></ref><ref id="jah35931-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="jah35931-cit-0054">
+<string-name name-style="western">
+<surname>Witkowski</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weeks</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazen</surname>
+<given-names>SL</given-names>
+</string-name>. <article-title>Gut microbiota and cardiovascular disease</article-title>. <source xml:lang="en">Circ Res</source>. <year>2020</year>;<volume>127</volume>:<fpage>18</fpage>. DOI: <pub-id pub-id-type="doi">10.1161/CIRCRESAHA.120.316242</pub-id>.<pub-id pub-id-type="pmcid">PMC7416843</pub-id><pub-id pub-id-type="pmid">32762536</pub-id></mixed-citation></ref><ref id="jah35931-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="jah35931-cit-0055">
+<string-name name-style="western">
+<surname>von Eckardstein</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Trimethyllysine and trimethylamine‐N‐oxide—pathogenic factors or surrogate markers of increased cardiovascular disease risk?</article-title>
+<source xml:lang="en">J Intern Med</source>. <year>2020</year>;<volume>288</volume>:<fpage>484</fpage>–<lpage>486</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/joim.13086</pub-id>.<pub-id pub-id-type="pmid">32424985</pub-id></mixed-citation></ref><ref id="jah35931-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="jah35931-cit-0056">
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>WH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fan</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levison</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazen</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Donahue</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazen</surname>
+<given-names>SL</given-names>
+</string-name>. <article-title>Prognostic value of elevated levels of intestinal microbe‐generated metabolite trimethylamine‐N‐oxide in patients with heart failure: refining the gut hypothesis</article-title>. <source xml:lang="en">J Am Coll Cardiol</source>. <year>2014</year>;<volume>64</volume>:<fpage>1908</fpage>–<lpage>1914</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.jacc.2014.02.617</pub-id>.<pub-id pub-id-type="pmid">25444145</pub-id><pub-id pub-id-type="pmcid">PMC4254529</pub-id></mixed-citation></ref><ref id="jah35931-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="jah35931-cit-0057">
+<string-name name-style="western">
+<surname>Pouchelon</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atkins</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bussadori</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oyama</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vaden</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonagura</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chetboul</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cowgill</surname>
+<given-names>LD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elliot</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Francey</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Cardiovascular‐renal axis disorders in the domestic dog and cat: a veterinary consensus statement</article-title>. <source xml:lang="en">J Small Anim Pract</source>. <year>2015</year>;<volume>56</volume>:<fpage>537</fpage>–<lpage>552</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/jsap.12387</pub-id>.<pub-id pub-id-type="pmid">26331869</pub-id><pub-id pub-id-type="pmcid">PMC4584495</pub-id></mixed-citation></ref><ref id="jah35931-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="jah35931-cit-0058">
+<string-name name-style="western">
+<surname>Borgarelli</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haggstrom</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Canine degenerative myxomatous mitral valve disease: natural history, clinical presentation and therapy</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2010</year>;<volume>40</volume>:<fpage>651</fpage>–<lpage>663</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.cvsm.2010.03.008</pub-id>.<pub-id pub-id-type="pmid">20610017</pub-id></mixed-citation></ref><ref id="jah35931-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="jah35931-cit-0059">
+<string-name name-style="western">
+<surname>Ineson</surname>
+<given-names>DL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freeman</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rush</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>Clinical and laboratory findings and survival time associated with cardiac cachexia in dogs with congestive heart failure</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2019</year>;<volume>33</volume>:<fpage>1902</fpage>–<lpage>1908</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/jvim.15566</pub-id>.<pub-id pub-id-type="pmid">31317600</pub-id><pub-id pub-id-type="pmcid">PMC6766489</pub-id></mixed-citation></ref><ref id="jah35931-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="jah35931-cit-0060">
+<string-name name-style="western">
+<surname>Freeman</surname>
+<given-names>LM</given-names>
+</string-name>. <article-title>Cachexia and sarcopenia: emerging syndromes of importance in dogs and cats</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2012</year>;<volume>26</volume>:<fpage>3</fpage>–<lpage>17</lpage>. DOI: <pub-id pub-id-type="doi">10.1111/j.1939-1676.2011.00838.x</pub-id>.<pub-id pub-id-type="pmid">22111652</pub-id></mixed-citation></ref><ref id="jah35931-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="jah35931-cit-0061">
+<string-name name-style="western">
+<surname>Aquilani</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>La Rovere</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baiardi</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Febo</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boschi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Condino</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pastoris</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iadarola</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Viglio</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pasini</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Myofibrillar protein overdegradation in overweight patients with chronic heart failure: the relationship to serum potassium levels</article-title>. <source xml:lang="en">Nutrition</source>. <year>2014</year>;<volume>30</volume>:<fpage>436</fpage>–<lpage>439</lpage>. DOI: <pub-id pub-id-type="doi">10.1016/j.nut.2013.09.010</pub-id>.<pub-id pub-id-type="pmid">24332527</pub-id></mixed-citation></ref><ref id="jah35931-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="jah35931-cit-0062">
+<string-name name-style="western">
+<surname>Razavi</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bazzano</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernandez</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whelton</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krousel‐Wood</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nierenberg</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Novel findings from a metabolomics study of left ventricular diastolic function: the Bogalusa Heart Study</article-title>. <source xml:lang="en">J Am Heart Assoc</source>. <year>2020</year>;<volume>9</volume>:<elocation-id>e015118</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1161/JAHA.119.015118</pub-id>.<pub-id pub-id-type="pmid">31992159</pub-id><pub-id pub-id-type="pmcid">PMC7033875</pub-id></mixed-citation></ref><ref id="jah35931-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="jah35931-cit-0063">
+<string-name name-style="western">
+<surname>Hakuno</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamba</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Toya</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adachi</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Plasma amino acid profiling identifies specific amino acid associations with cardiovascular function in patients with systolic heart failure</article-title>. <source xml:lang="en">PLoS One</source>. <year>2015</year>;<volume>10</volume>:<elocation-id>e0117325</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1371/journal.pone.0117325</pub-id>.<pub-id pub-id-type="pmid">25658112</pub-id><pub-id pub-id-type="pmcid">PMC4319965</pub-id></mixed-citation></ref><ref id="jah35931-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="jah35931-cit-0064">
+<string-name name-style="western">
+<surname>Cervenka</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agudelo</surname>
+<given-names>LZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruas</surname>
+<given-names>JL</given-names>
+</string-name>. <article-title>Kynurenines: tryptophan's metabolites in exercise, inflammation, and mental health</article-title>. <source xml:lang="en">Science</source>. <year>2017</year>;<volume>357</volume>:<elocation-id>eaaf9794</elocation-id>. DOI: <pub-id pub-id-type="doi">10.1126/science.aaf9794</pub-id>.<pub-id pub-id-type="pmid">28751584</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

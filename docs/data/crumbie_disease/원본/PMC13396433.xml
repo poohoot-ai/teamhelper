@@ -1,0 +1,423 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="ijod4652796" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Int J Dent</journal-id><journal-id journal-id-type="iso-abbrev">Int J Dent</journal-id><journal-id journal-id-type="pmc-domain-id">1197</journal-id><journal-id journal-id-type="pmc-domain">ijd</journal-id><journal-id journal-id-type="nlm-id">101524183</journal-id><journal-id journal-id-type="publisher-id">IJOD</journal-id><journal-title-group><journal-title>International Journal of Dentistry</journal-title></journal-title-group><issn pub-type="ppub">1687-8728</issn><issn pub-type="epub">1687-8736</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13396433</article-id><article-id pub-id-type="pmcid-ver">PMC13396433.1</article-id><article-id pub-id-type="pmcaid">13396433</article-id><article-id pub-id-type="pmcaiid">13396433</article-id><article-id pub-id-type="pmid">42499406</article-id><article-id pub-id-type="doi">10.1155/ijod/4652796</article-id><article-id pub-id-type="publisher-id">IJOD4652796</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Inflammatory and Oxidative Stress Biomarkers in Gingival Crevicular Fluid (GCF) and Serum of Dogs With Gingivitis and Periodontitis</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Turgut</surname><given-names initials="D">Doğu</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Kurtdede</surname><given-names initials="E">Efe</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8436-3332</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>efekurtdede@gmail.com</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0003" contrib-type="editor"><name name-style="western"><surname>Wesley</surname><given-names initials="H">Hannah</given-names></name><address><email>hwesley@wiley.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Institute of Health Sciences</institution>, <named-content content-type="organisation-division">Veteriner Biyokimya Anabilim Dalı</named-content>, <institution>Ankara University</institution>, Dışkapı, <city>Ankara</city>, <country>Türkiye</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ankara.edu.tr" ext-link-type="uri">ankara.edu.tr</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>, <named-content content-type="organisation-division">Department of Biochemistry</named-content>, <institution>Ankara University</institution>, Dışkapı, <city>Ankara</city>, <country>Türkiye</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://ankara.edu.tr" ext-link-type="uri">ankara.edu.tr</ext-link>
+</aff><pub-date pub-type="epub"><day>23</day><month>7</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503718</issue-id><elocation-id>4652796</elocation-id><history><date date-type="rev-recd"><day>05</day><month>6</month><year>2026</year></date><date date-type="received"><day>29</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>10</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>23</day><month>07</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>25</day><month>07</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-26 01:09:33.080"><day>26</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Doğu Turgut and Efe Kurtdede. International Journal of Dentistry published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="IJOD-2026-4652796.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:IJOD-2026-4652796.pdf"/><abstract><sec id="sec-0001"><title>Introduction/Objectives</title><p>Periodontal disease is one of the most common oral disorders in dogs and is characterized by inflammation and destruction of periodontal tissues. This study aimed to compare local and systemic inflammatory and oxidative stress biomarkers in dogs with gingivitis and periodontitis and to evaluate neopterin as a potential biomarker of periodontal inflammation.</p></sec><sec id="sec-0002"><title>Materials and Methods</title><p>A total of 52 dogs were included, comprising 26 dogs with gingivitis and 26 dogs with periodontitis. Gingival crevicular fluid (GCF), blood, and serum samples were collected. Total oxidant status (TOS), total antioxidant status (TAS), caveolin‐1, monocyte chemoattractant protein‐1 (MCP‐1), interleukin (IL)‐1β, IL‐6, neopterin, and selected hematological variables were measured. Biomarker concentrations and correlations between serum and GCF were evaluated.</p></sec><sec id="sec-0003"><title>Results</title><p>Dogs with periodontitis exhibited significantly higher serum TOS, TAS, and IL‐6 concentrations than dogs with gingivitis (<italic toggle="yes">p</italic>  &lt; 0.001). In contrast, serum and GCF concentrations of IL‐1β, MCP‐1, caveolin‐1, and neopterin were significantly higher in dogs with gingivitis (<italic toggle="yes">p</italic>  &lt; 0.001). Neutrophil and monocyte counts were also higher in the gingivitis group. Significant correlations were identified between serum and GCF biomarker concentrations.</p></sec><sec id="sec-0004"><title>Conclusions</title><p>Periodontal disease in dogs was associated with distinct stage‐dependent inflammatory and oxidative stress profiles. Gingivitis was characterized by increased levels of several inflammatory mediators, whereas periodontitis was associated with increased oxidative stress and IL‐6 concentrations. These findings suggest that local and systemic biomarker responses vary according to periodontal disease stage and warrant further investigation of GCF biomarkers for monitoring periodontal inflammation.</p></sec></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">canine gingivitis</kwd><kwd id="kwd-0002">canine periodontitis</kwd><kwd id="kwd-0003">gingival crevicular fluid</kwd><kwd id="kwd-0004">neopterin</kwd><kwd id="kwd-0005">oxidative stress</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Scientific Research Projects Coordinator of Ankara University</institution></institution-wrap>
+</funding-source><award-id>TDK-2025-3996</award-id></award-group></funding-group><counts><fig-count count="0"/><table-count count="4"/><ref-count count="26"/><page-count count="6"/><word-count count="3103"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.4 mode:remove_FC converted:24.07.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ijod4652796-cit-2001">
+<string-name name-style="western">
+<surname>Turgut</surname>, <given-names>Doğu</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kurtdede</surname>, <given-names>Efe</given-names>
+</string-name>, 
+<article-title>Inflammatory and Oxidative Stress Biomarkers in Gingival Crevicular Fluid (GCF) and Serum of Dogs With Gingivitis and Periodontitis</article-title>, 
+<source>International Journal of Dentistry</source>, <volume>2026</volume>, <elocation-id>4652796</elocation-id>, 6 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/ijod/4652796</pub-id>
+<pub-id pub-id-type="pmcid">PMC13396433</pub-id><pub-id pub-id-type="pmid">42499406</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Hannah Wesley</p></fn></fn-group></notes></front><body><sec id="sec-0005"><title>1. Introduction</title><p>Periodontal disease is among the most prevalent oral inflammatory conditions in dogs. The disease is initiated by the accumulation of a bacterial dental plaque biofilm within the gingival sulcus, where it comes into direct contact with host tissues and triggers a host‐mediated inflammatory response. Importantly, supragingival plaque located on intact enamel surfaces, particularly on cusp tips, does not directly induce periodontal tissue inflammation unless it extends into the gingival sulcus [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0003" ref-type="bibr">3</xref>].</p><p>Gingivitis is the earliest clinically detectable stage of periodontal disease and represents a reversible inflammatory condition confined to the gingival tissues without the loss of periodontal attachment. Clinically, gingivitis may present in varying degrees of severity, ranging from mild gingival erythema to moderate or severe inflammation characterized by edema, bleeding on probing, and increased gingival sensitivity. In all stages, however, the defining feature of gingivitis is the absence of attachment loss and alveolar bone destruction. If untreated, gingivitis may progress to periodontitis, an irreversible condition characterized by periodontal attachment loss, periodontal pocket formation, and alveolar bone resorption [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0003" ref-type="bibr">3</xref>].</p><p>The progression from gingivitis to periodontitis is not solely dependent on the bacterial load but is strongly influenced by the host immune‐inflammatory response [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0005" ref-type="bibr">5</xref>]. Dysregulated activation of innate and adaptive immunity leads to excessive production of cytokines, chemokines, and reactive oxygen species (ROS), contributing to connective tissue breakdown and bone resorption [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>].</p><p>Importantly, periodontal inflammation is not confined to the oral cavity. Locally produced inflammatory mediators may enter the systemic circulation, resulting in measurable systemic inflammatory and oxidative stress responses. This has led to increasing interest in periodontal disease as a potential contributor to the systemic inflammatory burden in dogs [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>].</p><p>Gingival crevicular fluid (GCF) reflects the local inflammatory microenvironment of periodontal tissues, while serum biomarkers reflect systemic involvement. Among these, neopterin is a marker of macrophage activation and cellular immune response, while interleukin (IL)‐1β and IL‐6 are key proinflammatory cytokines involved in periodontal tissue destruction [<xref rid="bib-0008" ref-type="bibr">8</xref>–<xref rid="bib-0010" ref-type="bibr">10</xref>].</p><p>Despite the growing interest, most available studies evaluate either local or systemic biomarkers separately. The simultaneous assessment of both compartments remains limited, particularly in veterinary dentistry, where disease staging may influence biomarker expression patterns. Moreover, periodontal inflammation is increasingly recognized as a dynamic process in which biomarker expression may vary across disease stages rather than increasing in a strictly linear fashion. Therefore, comparative evaluation between gingivitis and periodontitis may provide additional insights into stage‐specific immune responses.</p></sec><sec id="sec-0006"><title>2. Materials and Methods</title><sec id="sec-0007"><title>2.1. Ethical Approval</title><p>This study was approved by the Ankara University Local Ethics Committee on Animal Experiments (Decision Number 2024‐28‐154).</p></sec><sec id="sec-0008"><title>2.2. Animal Material and Study Groups</title><p>A total of 52 client‐owned dogs aged ≥3 years were included in the study. The study population consisted predominantly of small‐ and toy‐breed dogs, including chihuahua, pekingese, pomeranian, toy or miniature poodle, and yorkshire terrier.</p><p>Dogs were eligible for inclusion if they exhibited clinical signs of periodontal disease, had undergone a complete periodontal examination and intraoral radiographic evaluation, and had not received periodontal treatment within the previous 6 months. Dogs with systemic inflammatory disease, endocrine disorders, neoplasia, renal or hepatic insufficiency, pregnancy, or a history of antimicrobial, corticosteroid, or non‐steroidal anti‐inflammatory drug use within 4 weeks prior to sampling were excluded.</p><p>Information regarding diet and oral hygiene practices was obtained from the owners. All dogs were reportedly fed commercially prepared dry food, whereas oral hygiene measures were inconsistently applied.</p></sec><sec id="sec-0009"><title>2.3. Group Classification</title><p>Dogs were classified into two groups based on full‐mouth periodontal examination under general anesthesia, including standardized periodontal probing and intraoral radiography. Periodontal probing depth measurements were obtained from multiple sites around each tooth, and full‐mouth dental radiographs were acquired to assess the periodontal attachment and alveolar bone status.</p><p>Gingivitis was defined as the presence of gingival inflammation (erythema, edema, and/or bleeding on probing) without clinical attachment loss or radiographic evidence of alveolar bone loss, with periodontal probing depths ≤3 mm. Gingivitis severity was not further subclassified because the objective was to compare biomarker profiles between disease stages rather than among severity categories within a single stage.</p><p>Periodontitis was defined as the presence of clinical attachment loss, periodontal pocketing (&gt;3 mm), gingival recession, and radiographic evidence of alveolar bone loss.</p><p>Although periodontitis severity may be further subclassified according to attachment loss and radiographic findings, severity staging was not performed in the present study because the primary objective was to compare inflammatory and oxidative biomarkers between gingivitis and periodontitis groups.</p></sec><sec id="sec-0010"><title>2.4. Blood and Serum Collection</title><p>Blood samples were collected from the cephalic vein into EDTA and plain collection tubes. Hematological analyses were performed using an automated hematology analyzer within 1 h after the collection. Serum samples were separated by centrifugation and stored at −80°C until the analysis.</p></sec><sec id="sec-0011"><title>2.5. GCF Sampling</title><p>GCF samples were collected from the distobuccal aspect of the maxillary fourth premolar tooth (tooth 108/208), selected due to its high susceptibility to periodontal disease in dogs and its suitability for standardized sampling across individuals.</p><p>In each dog, the sampled tooth met the diagnostic criteria for the assigned periodontal group. In the gingivitis group, the tooth exhibited gingival inflammation without attachment loss or radiographic bone loss. In the periodontitis group, the tooth showed clinical attachment loss and radiographic evidence of alveolar bone loss.</p><p>All samples were immediately diluted with cold phosphate‐buffered saline (PBS) and centrifuged at 13,000 × <italic toggle="yes">g</italic> for 20 min at 4°C, and the supernatants were stored at −80°C until analysis.</p><p>PBS lavage was used to obtain a sufficient sample volume for multiplex biomarker analysis. Although this method may dilute absolute biomarker concentrations, all samples were processed using identical protocols across both groups. Therefore, internal comparisons between groups were considered appropriate. However, absolute biomarker concentrations and comparisons with studies using absorbent paper strip sampling methods should be interpreted with caution. Despite this limitation, PBS lavage has previously been used in veterinary periodontal biomarker studies when larger sample volumes are required.</p></sec><sec id="sec-0012"><title>2.6. Biochemical and Immunological Analyses</title><p>Oxidative stress status was evaluated by measuring total oxidant status (TOS) and total antioxidant status (TAS) using commercial spectrophotometric kits (Rel Assay Diagnostics, Gaziantep, Türkiye; TOS: Cat. No. RL0024, TAS: Cat. No. RL0017).</p><p>Serum and GCF levels of caveolin‐1, monocyte chemoattractant protein‐1 (MCP‐1), IL‐1β, IL‐6, and neopterin were measured using commercial canine ELISA kits according to the manufacturers’ instructions: neopterin (BT LAB, Shanghai, China; Cat No. E0205Ca) and MCP‐1 (BT LAB, Shanghai, China; Cat No. E0135Ca), IL‐1β (BT LAB, Shanghai, China; Cat. No. E0002Ca), IL‐6 (BT LAB, Shanghai, China; Cat No. E0004Ca) and caveolin‐1 (BT LAB, Shanghai, China; Cat No. E0012Ca).</p><p>Serum biochemical analyses were performed using a Mindray BS120 Biochemistry Analyzer (Mindray Bio‐Medical Electronics Co., China). Hematological parameters were analyzed in EDTA blood samples using a Mindray BC‐5000 hematology analyzer (Mindray Bio‐Medical Electronics Co., China).</p></sec><sec id="sec-0013"><title>2.7. Statistical Analysis</title><p>Statistical analyses were performed using Stata 12/MP4 software. The normality of data distribution was assessed using the Shapiro–Wilk test. Homogeneity of variances was evaluated using Levene’s test. Data are presented as the mean ± standard deviation (SD).</p><p>Comparisons between groups were performed using the independent sample <italic toggle="yes">t</italic>‐test for normally distributed variables and the Mann–Whitney <italic toggle="yes">U</italic> test for nonnormally distributed variables. Correlations between serum and GCF biomarkers were analyzed using Spearman’s correlation analysis. <italic toggle="yes">p</italic>‐Values &lt;0.05 were considered statistically significant.</p></sec></sec><sec id="sec-0014"><title>3. Results</title><p>Dogs with periodontitis were characterized by gingival recession, dental calculus accumulation, halitosis, bleeding on probing, periodontal pocket formation, and radiographic evidence of alveolar bone loss.</p><p>Serum biochemical and immunological findings are presented in Table <xref rid="tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Levels of biochemical and immunological serum variables in dogs with gingivitis and periodontitis.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">Gingivitis (mean ± SD)</th><th align="center" rowspan="1" colspan="1">Periodontitis (mean ± SD)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Total oxidant status (TOS, μmol/L)</td><td align="center" rowspan="1" colspan="1">2.34 ± 0.40</td><td align="center" rowspan="1" colspan="1">3.95 ± 0.89</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Total antioxidant status (TAS, mmol/L)</td><td align="center" rowspan="1" colspan="1">17.54 ± 1.11</td><td align="center" rowspan="1" colspan="1">21.49 ± 0.89</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Caveolin‐1 (pg/mL)</td><td align="center" rowspan="1" colspan="1">1524.04 ± 148.86</td><td align="center" rowspan="1" colspan="1">704.81 ± 101.18</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Monocyte chemoattractant protein‐1 (MCP‐1, pg/mL)</td><td align="center" rowspan="1" colspan="1">285.69 ± 15.92</td><td align="center" rowspan="1" colspan="1">88.98 ± 18.94</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Interleukin‐1β (IL‐1β, pg/mL)</td><td align="center" rowspan="1" colspan="1">15.24 ± 4.07</td><td align="center" rowspan="1" colspan="1">2.74 ± 0.58</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Neopterin (nmol/L)</td><td align="center" rowspan="1" colspan="1">6.31 ± 1.97</td><td align="center" rowspan="1" colspan="1">1.77 ± 0.51</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Interleukin‐6 (IL‐6, pg/mL)</td><td align="center" rowspan="1" colspan="1">2.46 ± 0.50</td><td align="center" rowspan="1" colspan="1">3.95 ± 0.89</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Aspartate aminotransferase (AST, U/L)</td><td align="center" rowspan="1" colspan="1">39.23 ± 6.03</td><td align="center" rowspan="1" colspan="1">40.66 ± 6.17</td><td align="center" rowspan="1" colspan="1">0.402</td></tr><tr><td align="left" rowspan="1" colspan="1">Alanine aminotransferase (ALT, U/L)</td><td align="center" rowspan="1" colspan="1">57.75 ± 11.81</td><td align="center" rowspan="1" colspan="1">56.11 ± 11.56</td><td align="center" rowspan="1" colspan="1">0.615</td></tr><tr><td align="left" rowspan="1" colspan="1">Total protein (TP, g/dL)</td><td align="center" rowspan="1" colspan="1">9.83 ± 1.25</td><td align="center" rowspan="1" colspan="1">9.81 ± 1.43</td><td align="center" rowspan="1" colspan="1">0.971</td></tr><tr><td align="left" rowspan="1" colspan="1">Albumin (ALB, g/dL)</td><td align="center" rowspan="1" colspan="1">4.81 ± 0.44</td><td align="center" rowspan="1" colspan="1">4.62 ± 0.41</td><td align="center" rowspan="1" colspan="1">0.111</td></tr><tr><td align="left" rowspan="1" colspan="1">C‐reactive protein (CRP, mg/L)</td><td align="center" rowspan="1" colspan="1">11.52 ± 2.59</td><td align="center" rowspan="1" colspan="1">11.58 ± 2.60</td><td align="center" rowspan="1" colspan="1">0.855</td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>
+<italic toggle="yes">Note</italic>: Data are presented as mean ± standard deviation (SD). Statistical significance was set at <italic toggle="yes">p</italic> &lt; 0.05. Significant differences were identified between groups in TOS, TAS, caveolin‐1, MCP‐1, IL‐1β, neopterin, and IL‐6 (<italic toggle="yes">p</italic>  &lt; 0.001). Biomarker profiles showed distinct stage‐dependent patterns, with higher IL‐6 and oxidative stress markers (TOS and TAS) in periodontitis, whereas IL‐1β, MCP‐1, caveolin‐1, and neopterin were increased in gingivitis. No significant differences were detected for AST, ALT, total protein, albumin, or CRP.</p></fn></table-wrap-foot></table-wrap><p>Hematological findings are shown in Table <xref rid="tbl-0002" ref-type="table">2</xref>.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Hematological parameters in dogs with gingivitis and periodontitis.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">Gingivitis (mean ± SD)</th><th align="center" rowspan="1" colspan="1">Periodontitis (mean ± SD)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">White blood cells (WBC, × 10<sup>3</sup>/μL)</td><td align="center" rowspan="1" colspan="1">9.24 ± 1.53</td><td align="center" rowspan="1" colspan="1">9.41 ± 0.73</td><td align="center" rowspan="1" colspan="1">0.615</td></tr><tr><td align="left" rowspan="1" colspan="1">Neutrophils (× 10<sup>3</sup>/μL)</td><td align="center" rowspan="1" colspan="1">6.97 ± 0.83</td><td align="center" rowspan="1" colspan="1">5.94 ± 0.92</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Lymphocytes (× 10<sup>3</sup>/μL)</td><td align="center" rowspan="1" colspan="1">3.65 ± 0.72</td><td align="center" rowspan="1" colspan="1">3.54 ± 0.67</td><td align="center" rowspan="1" colspan="1">0.577</td></tr><tr><td align="left" rowspan="1" colspan="1">Monocytes (× 10<sup>3</sup>/μL)</td><td align="center" rowspan="1" colspan="1">2.44 ± 0.18</td><td align="center" rowspan="1" colspan="1">2.32 ± 0.21</td><td align="center" rowspan="1" colspan="1">0.002</td></tr></tbody></table><table-wrap-foot><fn id="note-0003"><p>
+<italic toggle="yes">Note</italic>: Values are presented as mean ± standard deviation (SD), and <italic toggle="yes">p</italic>‐values were calculated using appropriate statistical tests. <italic toggle="yes">p</italic> &lt; 0.05 was considered statistically significant. Neutrophil and monocyte counts were significantly higher in the gingivitis group, while no differences were observed for total leukocyte or lymphocyte counts.</p></fn></table-wrap-foot></table-wrap><p>GCF findings are presented in Table <xref rid="tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Levels of GCF variables in dogs with gingivitis and periodontitis.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">GCF variable</th><th align="center" rowspan="1" colspan="1">Gingivitis (mean ± SD)</th><th align="center" rowspan="1" colspan="1">Periodontitis (mean ± SD)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Caveolin‐1 (pg/mL)</td><td align="center" rowspan="1" colspan="1">410.93 ± 67.37</td><td align="center" rowspan="1" colspan="1">172.63 ± 27.54</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">MCP‐1 (pg/mL)</td><td align="center" rowspan="1" colspan="1">2.52 ± 0.50</td><td align="center" rowspan="1" colspan="1">1.58 ± 0.23</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐1β (pg/mL)</td><td align="center" rowspan="1" colspan="1">5.04 ± 0.87</td><td align="center" rowspan="1" colspan="1">2.00 ± 0.37</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Neopterin (nmol/L)</td><td align="center" rowspan="1" colspan="1">5.00 ± 1.19</td><td align="center" rowspan="1" colspan="1">1.62 ± 0.45</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐6 (pg/mL)</td><td align="center" rowspan="1" colspan="1">1.65 ± 0.23</td><td align="center" rowspan="1" colspan="1">3.25 ± 0.39</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr></tbody></table><table-wrap-foot><fn id="note-0004"><p>
+<italic toggle="yes">Note</italic>: Data are presented as mean ± standard deviation (SD). Caveolin‐1, MCP‐1, IL‐1β, and neopterin levels were higher in the gingivitis group, whereas IL‐6 levels were higher in the periodontitis group (<italic toggle="yes">p</italic> &lt; 0.001).</p></fn><fn id="note-0005"><p>Abbreviation: GCF, gingival crevicular fluid.</p></fn></table-wrap-foot></table-wrap><p>The correlation analysis results are shown in Table <xref rid="tbl-0004" ref-type="table">4</xref>.</p><table-wrap position="float" id="tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Correlation between serum and GCF levels of study variables.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Serum variable</th><th align="center" rowspan="1" colspan="1">GCF variable</th><th align="center" rowspan="1" colspan="1">Spearman’s correlation coefficient (<italic toggle="yes">r</italic>
+<sub>
+<italic toggle="yes">s</italic>
+</sub>)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐Value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Caveolin‐1</td><td align="center" rowspan="1" colspan="1">Caveolin‐1</td><td align="center" rowspan="1" colspan="1">−0.65</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">MCP‐1</td><td align="center" rowspan="1" colspan="1">MCP‐1</td><td align="center" rowspan="1" colspan="1">−0.68</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐1β</td><td align="center" rowspan="1" colspan="1">IL‐1β</td><td align="center" rowspan="1" colspan="1">0.83</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Neopterin</td><td align="center" rowspan="1" colspan="1">Neopterin</td><td align="center" rowspan="1" colspan="1">0.82</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">IL‐6</td><td align="center" rowspan="1" colspan="1">IL‐6</td><td align="center" rowspan="1" colspan="1">0.87</td><td align="center" rowspan="1" colspan="1">&lt;0.001</td></tr></tbody></table><table-wrap-foot><fn id="note-0006"><p>
+<italic toggle="yes">Note</italic>: Significant correlations were observed between serum and corresponding GCF levels of all evaluated biomarkers. <italic toggle="yes">r</italic>
+<sub>
+<italic toggle="yes">s</italic>
+</sub>, Spearman’s correlation coefficient.</p></fn><fn id="note-0007"><p>Abbreviation: GCF, gingival crevicular fluid.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0015"><title>4. Discussion</title><p>The present findings highlight a stage‐dependent variation in inflammatory and oxidative stress responses in canine periodontal disease, suggesting a nonlinear disease‐associated biomarker profile. Notably, biomarker patterns did not show a uniform increase with disease severity, suggesting a nonlinear, stage‐dependent immune response consistent with previously described episodic progression models of periodontal disease [<xref rid="bib-0011" ref-type="bibr">11</xref>–<xref rid="bib-0013" ref-type="bibr">13</xref>].</p><p>Gingivitis represents a reversible inflammatory process limited to gingival tissues, whereas periodontitis is characterized by irreversible destruction of the periodontal supporting structures [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0003" ref-type="bibr">3</xref>].</p><p>In veterinary dentistry, diagnosis primarily relies on clinical examination, periodontal probing, and radiographic assessment. However, these methods largely reflect structural changes rather than the underlying inflammatory activity. Therefore, evaluation of biomarkers in GCF and serum may provide additional information regarding disease activity [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0002" ref-type="bibr">2</xref>]. Gingivitis and periodontitis are increasingly recognized as distinct inflammatory states. Although periodontitis may develop from unresolved gingival inflammation in susceptible individuals, disease progression does not necessarily follow a strictly linear continuum [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>]. Periodontal disease progression is characterized by episodic bursts of inflammatory activity interspersed with periods of quiescence rather than continuous linear deterioration [<xref rid="bib-0012" ref-type="bibr">12</xref>, <xref rid="bib-0013" ref-type="bibr">13</xref>]. Consequently, host immune‐inflammatory and biomarker responses may show stage‐dependent patterns that are not always proportional to clinical severity, indicating a complex nonlinear disease process [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>]. Instead of a uniform increase in biomarkers with disease severity, distinct stage‐dependent patterns were observed, supporting the concept that gingivitis and periodontitis represent biologically distinct inflammatory states rather than a simple linear continuum. Overall, these findings support the concept that periodontal disease is a host‐mediated condition characterized by dynamic immune‐inflammatory regulation rather than a uniform increase in inflammatory mediators with disease severity [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0005" ref-type="bibr">5</xref>].</p><p>The present study further demonstrates that canine periodontal disease is associated with distinct stage‐dependent alterations in local (GCF) and systemic (serum) inflammatory and oxidative stress biomarkers. IL‐6 and TOS were significantly higher in dogs with periodontitis, suggesting sustained systemic inflammation and increased oxidative stress in advanced diseases. IL‐6 is a key cytokine involved in chronic inflammatory amplification and systemic immune modulation in periodontal disease [<xref rid="bib-0014" ref-type="bibr">14</xref>], supporting its role in persistent and systemic disease activity. In contrast, IL‐1β, MCP‐1, neopterin, and caveolin‐1 were higher in the gingivitis group, which may reflect early‐stage immune activation or stage‐dependent differences in inflammatory dynamics. This pattern may reflect differences in immune response dynamics between disease stages [<xref rid="bib-0015" ref-type="bibr">15</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>].</p><p>Gingivitis is generally associated with an early inflammatory response characterized by active leukocyte recruitment, whereas periodontitis is more closely associated with chronic inflammation and progressive tissue destruction, although overlap between stages may occur [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>]. IL‐1β is a key inflammatory mediator reflecting host immune activation, although it has also been associated with periodontal disease severity in previous studies [<xref rid="bib-0004" ref-type="bibr">4</xref>]. Similarly, MCP‐1, neopterin, and caveolin‐1 may participate in early immune cell signaling and localized inflammatory processes, although their stage‐specific roles in canine periodontal disease remain unclear. In chronic periodontal disease, persistent inflammation may shift toward tissue remodeling and oxidative stress‐related pathways, potentially contributing to altered circulating levels of these mediators in advanced stages [<xref rid="bib-0015" ref-type="bibr">15</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>]. Higher neutrophil and monocyte counts observed in the gingivitis group are consistent with early systemic immune activation and active leukocyte mobilization. In contrast, chronic periodontitis may involve altered leukocyte trafficking and redistribution between peripheral circulation and periodontal tissues, potentially explaining differences in circulating immune cell counts [<xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0020" ref-type="bibr">20</xref>].</p><p>The increased TAS observed in periodontitis may represent a compensatory response to sustained oxidative stress, although antioxidant responses in chronic inflammatory conditions are often variable. Chronic inflammatory conditions may induce adaptive upregulation of endogenous antioxidant defenses in response to the prolonged oxidative stress burden [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0008" ref-type="bibr">8</xref>].</p><p>Significant correlations were observed between serum and GCF levels of all evaluated biomarkers, including MCP‐1, neopterin, caveolin‐1, IL‐1β, and IL‐6, suggesting a link between local periodontal inflammation and systemic inflammatory status [<xref rid="bib-0021" ref-type="bibr">21</xref>–<xref rid="bib-0026" ref-type="bibr">26</xref>]. These findings are consistent with previous reports indicating that periodontal inflammation may be reflected systemically through circulating mediators. The observed correlations (<italic toggle="yes">r</italic>
+<sub>
+<italic toggle="yes">s</italic>
+</sub> = 0.65–0.87) indicate moderate‐to‐strong associations between local and systemic inflammatory activity. However, these associations likely reflect shared inflammatory pathways rather than direct causality.</p><p>A major limitation of this study is the absence of a healthy control group; therefore, results should be interpreted as interstage differences rather than deviations from physiological baseline values [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0003" ref-type="bibr">3</xref>]. Additionally, GCF was collected using PBS lavage, which may dilute absolute biomarker concentrations and limits direct comparison with studies using absorbent strip methods. However, identical processing across all samples minimizes potential internal bias.</p><p>Another limitation is the lack of severity stratification within the periodontitis group, which may mask the biomarker variability associated with disease progression. Given the heterogeneity of periodontitis, biomarker expression may vary according to the degree of tissue destruction and disease progression [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0003" ref-type="bibr">3</xref>].</p><p>Despite these limitations, the present findings indicate that canine periodontal disease is characterized by stage‐dependent immune‐inflammatory and oxidative stress profiles. Gingivitis is predominantly associated with acute inflammatory activation, whereas periodontitis is more closely linked to systemic oxidative stress and IL‐6‐associated chronic inflammatory activity.</p><p>From a systems biology perspective, periodontal disease should be considered an integrated host–microbe–immune interaction network rather than isolated biomarker changes. The observed serum–GCF correlations support the potential utility of minimally invasive sampling for monitoring periodontal disease activity in veterinary patients.</p></sec><sec id="sec-0016"><title>5. Conclusion</title><p>Canine gingivitis and periodontitis exhibit distinct inflammatory and oxidative stress profiles rather than a uniform increase in all biomarkers across the disease stages. Gingivitis is characterized by early immune activation and local inflammatory mediator release, whereas periodontitis is associated with systemic inflammatory and oxidative stress‐related changes, particularly elevated IL‐6 and TOS levels.</p><p>The observed serum–GCF associations suggest that local periodontal inflammation is reflected systemically, supporting biomarker profiling as an adjunct to conventional clinical assessment.</p><p>Further studies with larger cohorts and longitudinal designs are required to validate these findings and clarify the mechanisms underlying periodontal disease progression.</p></sec><sec id="sec-0017"><title>Funding</title><p>This study was supported with the Project Number TDK‐2025‐3996 within the framework of the Graduate Thesis Project (Doctorate) program of the Scientific Research Projects Coordinator of Ankara University.</p></sec><sec sec-type="COI-statement" id="sec-0018"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="sec-0020"><title>Data Availability Statement</title><p>The data that support the findings of this study are available upon request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Niemiec</surname>
+<given-names>B. A.</given-names>
+</string-name>, <article-title>Periodontal Disease</article-title>, <source>Topics in Companion Animal Medicine</source>. (<year>2008</year>) <volume>23</volume>, no. 2, <fpage>72</fpage>–<lpage>80</lpage>, <pub-id pub-id-type="doi">10.1053/j.tcam.2008.02.003</pub-id>.<pub-id pub-id-type="pmid">18482707</pub-id>
+</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Niemiec</surname>
+<given-names>B. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gawor</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nemec</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>World Small Animal Veterinary Association Global Dental Guidelines</article-title>, <source>Journal of Small Animal Practice</source>. (<year>2020</year>) <volume>61</volume>, no. 7, <pub-id pub-id-type="doi">10.1111/jsap.13132</pub-id>.<pub-id pub-id-type="pmid">32715500</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Harvey</surname>
+<given-names>C. E.</given-names>
+</string-name>, <article-title>Periodontal Disease in Dogs</article-title>, <source>Veterinary Clinics of North America: Small Animal Practice</source>. (<year>1998</year>) <volume>28</volume>, no. 5, <fpage>1111</fpage>–<lpage>1128</lpage>, <pub-id pub-id-type="doi">10.1016/S0195-5616(98)50105-2</pub-id>.<pub-id pub-id-type="pmid">9779543</pub-id>
+</mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Kinane</surname>
+<given-names>D. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stathopoulou</surname>
+<given-names>P. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Papapanou</surname>
+<given-names>P. N.</given-names>
+</string-name>, <article-title>Periodontal Diseases</article-title>, <source>Nature Reviews Disease Primers</source>. (<year>2017</year>) <volume>3</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/nrdp.2017.38</pub-id>, <elocation-id>17038</elocation-id>.<pub-id pub-id-type="pmid">28805207</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Page</surname>
+<given-names>R. C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Schroeder</surname>
+<given-names>H. E.</given-names>
+</string-name>, <article-title>Pathogenesis of Inflammatory Periodontal Disease: A Summary of Current Work</article-title>, <source>Laboratory Investigation</source>. (<year>1976</year>) <volume>34</volume>, no. 3, <fpage>235</fpage>–<lpage>249</lpage>.<pub-id pub-id-type="pmid">765622</pub-id>
+</mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Hajishengallis</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Periodontitis: From Microbial Immune Subversion to Systemic Inflammation</article-title>, <source>Nature Reviews Immunology</source>. (<year>2015</year>) <volume>15</volume>, no. 1, <fpage>30</fpage>–<lpage>44</lpage>, <pub-id pub-id-type="doi">10.1038/nri3785</pub-id>.<pub-id pub-id-type="pmcid">PMC4276050</pub-id><pub-id pub-id-type="pmid">25534621</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Halliwell</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Oxidative Stress and Cancer: Have We Moved Forward?</article-title>, <source>Biochemical Journal</source>. (<year>2007</year>) <volume>401</volume>, no. 1, <fpage>1</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.1042/BJ20061131</pub-id>.<pub-id pub-id-type="pmid">17150040</pub-id>
+</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Baltacıoğlu</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuva</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Aydın</surname>
+<given-names>G.</given-names>
+</string-name>, et al.<article-title>Lipid Peroxidation Levels and Total Oxidant/Antioxidant Status in Serum and Saliva From Patients With Chronic and Aggressive Periodontitis</article-title>, <source>Journal of Periodontology</source>. (<year>2014</year>) <volume>85</volume>, no. 10, <fpage>1432</fpage>–<lpage>1441</lpage>, <pub-id pub-id-type="doi">10.1902/jop.2014.130654</pub-id>.<pub-id pub-id-type="pmid">24635543</pub-id>
+</mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Lamster</surname>
+<given-names>I. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kaufman</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Grbic</surname>
+<given-names>J. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Winston</surname>
+<given-names>L. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Singer</surname>
+<given-names>R. E.</given-names>
+</string-name>, <article-title>β-Glucuronidase Activity in Saliva: Relationship to Clinical Periodontal Parameters</article-title>, <source>Journal of Periodontology</source>. (<year>2003</year>) <volume>74</volume>, no. 3, <fpage>353</fpage>–<lpage>359</lpage>, <pub-id pub-id-type="doi">10.1902/jop.2003.74.3.353</pub-id>.<pub-id pub-id-type="pmid">12710755</pub-id>
+</mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>C. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ku</surname>
+<given-names>C. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ho</surname>
+<given-names>Y. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ho</surname>
+<given-names>K. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hung</surname>
+<given-names>C. C.</given-names>
+</string-name>, <article-title>Changes in Gingival Crevicular Fluid Interleukin-4 and Interferon-Gamma in Patients With Chronic Periodontitis Before and After Periodontal Initial Therapy</article-title>, <source>Kaohsiung Journal of Medical Sciences</source>. (<year>2007</year>) <volume>23</volume>, no. 1, <fpage>1</fpage>–<lpage>7</lpage>, <pub-id pub-id-type="doi">10.1016/S1607-551X(09)70367-5</pub-id>.<pub-id pub-id-type="pmid">17282979</pub-id>
+<pub-id pub-id-type="pmcid">PMC11917921</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Papapanou</surname>
+<given-names>P. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sanz</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Buduneli</surname>
+<given-names>N.</given-names>
+</string-name>, et al.<article-title>Periodontitis: Consensus Report of Workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions</article-title>, <source>Journal of Clinical Periodontology</source>. (<year>2018</year>) <volume>45</volume>, no. S20, <fpage>S162</fpage>–<lpage>S170</lpage>, <pub-id pub-id-type="doi">10.1111/jcpe.12946</pub-id>.<pub-id pub-id-type="pmid">29926490</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Socransky</surname>
+<given-names>S. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haffajee</surname>
+<given-names>A. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cugini</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kent</surname>
+<given-names>R. L.</given-names>Jr</string-name>, <article-title>Microbial Complexes in Subgingival Plaque</article-title>, <source>Journal of Clinical Periodontology</source>. (<year>1998</year>) <volume>25</volume>, no. 2, <fpage>134</fpage>–<lpage>144</lpage>, <pub-id pub-id-type="doi">10.1111/j.1600-051X.1998.tb02419.x</pub-id>.<pub-id pub-id-type="pmid">9495612</pub-id>
+</mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Goodson</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tanner</surname>
+<given-names>A. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haffajee</surname>
+<given-names>A. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sornberger</surname>
+<given-names>G. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Socransky</surname>
+<given-names>S. S.</given-names>
+</string-name>, <article-title>Patterns of Progression and Regression of Advanced Destructive Periodontal Disease</article-title>, <source>Journal of Clinical Periodontology</source>. (<year>1982</year>) <volume>9</volume>, no. 6, <fpage>472</fpage>–<lpage>481</lpage>, <pub-id pub-id-type="doi">10.1111/j.1600-051X.1982.tb02108.x</pub-id>.<pub-id pub-id-type="pmid">6960023</pub-id>
+</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Mazurek-Mochol</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bonsmann</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mochol</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Poniewierska-Baran</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pawlik</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>The Role of Interleukin 6 in Periodontitis and Its Complications</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2024</year>) <volume>25</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/ijms25042146</pub-id>, <elocation-id>2146</elocation-id>.<pub-id pub-id-type="pmid">38396821</pub-id>
+<pub-id pub-id-type="pmcid">PMC10889213</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Gieseg</surname>
+<given-names>S. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baxter-Parker</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lindsay</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Inflammation, and Oxidative Stress: What Could We Be Missing?</article-title>, <source>Antioxidants</source>. (<year>2018</year>) <volume>7</volume>, no. 7, <pub-id pub-id-type="doi">10.3390/antiox7070080</pub-id>, <elocation-id>80</elocation-id>.<pub-id pub-id-type="pmid">29949851</pub-id>
+<pub-id pub-id-type="pmcid">PMC6071275</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Mangoni</surname>
+<given-names>A. A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Zinellu</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>A Systematic Review and Meta-Analysis of Neopterin in Rheumatic Diseases</article-title>, <source>Frontiers in Immunology</source>. (<year>2023</year>) <volume>14</volume>, <pub-id pub-id-type="doi">10.3389/fimmu.2023.1271383</pub-id>, <elocation-id>1271383</elocation-id>.<pub-id pub-id-type="pmid">37799718</pub-id>
+<pub-id pub-id-type="pmcid">PMC10548830</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Raja</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Deng</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Prestwich</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ryan</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>SAGE: Novel Therapy to Reduce Inflammation in a Naturally Occurring-Dog Model of Periodontal Disease</article-title>, <source>Journal of Experimental Pharmacology</source>. (<year>2022</year>) <volume>14</volume>, <fpage>117</fpage>–<lpage>129</lpage>, <pub-id pub-id-type="doi">10.2147/JEP.S353757</pub-id>.<pub-id pub-id-type="pmid">35386747</pub-id>
+<pub-id pub-id-type="pmcid">PMC8977225</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>I. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>A. W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Creese</surname>
+<given-names>A. J.</given-names>
+</string-name>, et al.<article-title>Longitudinal Quantification of the Gingival Crevicular Fluid Proteome During Progression From Gingivitis to Periodontitis in a Canine Model</article-title>, <source>Journal of Clinical Periodontology</source>. (<year>2016</year>) <volume>43</volume>, no. 7, <fpage>584</fpage>–<lpage>594</lpage>, <pub-id pub-id-type="doi">10.1111/jcpe.12548</pub-id>.<pub-id pub-id-type="pmid">26990150</pub-id>
+<pub-id pub-id-type="pmcid">PMC5089638</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Kouki</surname>
+<given-names>M. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Papadimitriou</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kazakos</surname>
+<given-names>G. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Savas</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bitchava</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Periodontal Disease as a Potential Factor for Systemic Inflammatory Response in the Dog</article-title>, <source>Journal of Veterinary Dentistry</source>. (<year>2013</year>) <volume>30</volume>, no. 1, <fpage>26</fpage>–<lpage>29</lpage>, <pub-id pub-id-type="doi">10.1177/089875641303000103</pub-id>.<pub-id pub-id-type="pmid">23757822</pub-id>
+</mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Silva</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abrantes</surname>
+<given-names>A. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fontes</surname>
+<given-names>A. C.</given-names>
+</string-name>, et al.<article-title>Evaluation of Haematological Ratios at: Different Stages of Canine Periodontal Disease</article-title>, <source>Veterinary Sciences</source>. (<year>2024</year>) <volume>11</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/vetsci11110581</pub-id>, <elocation-id>581</elocation-id>.<pub-id pub-id-type="pmid">39591355</pub-id>
+<pub-id pub-id-type="pmcid">PMC11599070</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Kurtis</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tüter</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Serdar</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Gingival Crevicular Fluid Levels of Monocyte Chemoattractant Protein-1 and Tumor Necrosis Factor-Alpha in Patients With Chronic and Aggressive Periodontitis</article-title>, <source>Journal of Periodontology</source>. (<year>2005</year>) <volume>76</volume>, no. 11, <fpage>1849</fpage>–<lpage>1855</lpage>, <pub-id pub-id-type="doi">10.1902/jop.2005.76.11.1849</pub-id>.<pub-id pub-id-type="pmid">16274303</pub-id>
+</mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Heneberk</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vernerova</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Krčmová</surname>
+<given-names>L. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wurfelova</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Radochova</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Neopterin Levels in Periodontitis and After Nonsurgical Periodontal Therapy: Evaluation of Gingival Crevicular Fluid, Oral Fluid, Serum and Urinary Samples—a Case-Control Study</article-title>, <source>Biomedicines</source>. (<year>2022</year>) <volume>10</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/biomedicines10123200</pub-id>, <elocation-id>3200</elocation-id>.<pub-id pub-id-type="pmid">36551955</pub-id>
+<pub-id pub-id-type="pmcid">PMC9776342</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Pradeep</surname>
+<given-names>A. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ramachandraprasad</surname>
+<given-names>M. V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shikha</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Gingival Crevicular Fluid Levels of Neopterin in Healthy Subjects and in Patients With Different Periodontal Diseases</article-title>, <source>Journal of Periodontology</source>. (<year>2007</year>) <volume>78</volume>, no. 10, <fpage>1962</fpage>–<lpage>1967</lpage>, <pub-id pub-id-type="doi">10.1902/jop.2007.070096</pub-id>.<pub-id pub-id-type="pmid">18062118</pub-id>
+</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Bodur</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baydar</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Özmeriç</surname>
+<given-names>N.</given-names>
+</string-name>, et al.<article-title>Neopterin Profile to Evaluate the Effectiveness of Treatment in Aggressive Periodontitis</article-title>, <source>Pteridines</source>. (<year>2003</year>) <volume>14</volume>, no. 3, <fpage>77</fpage>–<lpage>81</lpage>, <pub-id pub-id-type="doi">10.1515/pteridines.2003.14.3.77</pub-id>.</mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Takizawa</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sawada</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chosa</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ishisaki</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Naruishi</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Secreted Caveolin-1 Enhances Periodontal Inflammation by Targeting Gingival Fibroblasts</article-title>, <source>Biomedical Research</source>. (<year>2013</year>) <volume>34</volume>, no. 1, <fpage>1</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.2220/biomedres.34.1</pub-id>.<pub-id pub-id-type="pmid">23428975</pub-id>
+</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Kurzchalia</surname>
+<given-names>T. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dupree</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Monier</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>VIP21-Caveolin, a Protein of the Trans-Golgi Network</article-title>, <source>Cell</source>. (<year>1992</year>) <volume>68</volume>, no. 2, <fpage>331</fpage>–<lpage>342</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0014-5793(94)00466-8</pub-id><pub-id pub-id-type="pmid">8206165</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>
