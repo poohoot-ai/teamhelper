@@ -10,11 +10,11 @@
 | --- | --- |
 | 프로젝트 | 크럼비(Crumbie) — AI 기반 반려동물 성장·건강 기록 관리 서비스 |
 | 팀 | AIO 2기 2팀 · 팀 헬퍼 |
-| 버전 | v1.5 · 4차 교정. v1.4.1의 앨범 즉시 내려받기와 실시간 음성 인식 변경을 유지하고 물리 관계와 삭제 책임을 보완 |
+| 버전 | v1.5 · 5차 교정. v1.4.1의 앨범 즉시 내려받기와 실시간 음성 인식 변경을 유지하고 물리 관계와 삭제 책임을 보완 |
 | DBMS | PostgreSQL 16 + pgvector |
 | 기준 문서 | [프로젝트 기획서 v3.0.6](../planning/크럼비_팀헬퍼_프로젝트기획서_요구사항포함.md), [알림 및 일정 관리 정책 v3.0.6](../planning/알림%20및%20일정%20관리%20정책.md). 정책이 다르면 기획서를 따른다 |
 | 설계 범위 | P0·P1 전체, P2는 컬럼과 테이블만 미리 준비, P3은 확장 방법만 기술 |
-| 테이블 수 | 33개 (P0 29, P1 2, P2 준비 2) |
+| 테이블 수 | 32개 (P0 28, P1 2, P2 준비 2) |
 
 **함께 보는 문서**
 
@@ -23,9 +23,11 @@
 | [테이블 정의서(스프레드시트)](크럼비_테이블_정의서.xlsx) | 테이블 목록, 컬럼, 제약·인덱스, 관계, JSONB 구조, 요구사항 추적 |
 | [API 설계서](크럼비_API_설계서_v1.4.md) | 설계한 API 81개의 등록 현황과 호출 흐름 |
 | [시스템 아키텍처](시스템_아키텍처.md) | 서버 구성, 배포, 자동 복구 |
-| [설계 SQL](crumbie_schema_v1.5.sql) · [마이그레이션 0002](../../backend/migrations/versions/0002_db_design_v1_5.py) | 설계 v1.5의 최종 구조를 정의한다. [초기 스키마](../../backend/migrations/versions/0001_initial_schema.sql)에 0002를 적용한 결과와 대조한다 |
+| [설계 SQL](crumbie_schema_v1.5.sql) · [마이그레이션 0002](../../backend/migrations/versions/0002_db_design_v1_5.py) | 설계 v1.5의 최종 구조를 정의한다. [초기 스키마](../../backend/migrations/versions/0001_initial_schema.sql)에 0002를 적용한 결과에서 아래 ‘DB 반영 예정’ 항목만 다르다 |
 
-**대조 기준** · 2026.12.21 `25d3716`의 설계 SQL 기준으로 테이블 33개, 컬럼 349개, 외래 키 58개를 정리했다. 배포 DB의 적용 여부는 별도 확인이 필요하다. 기획서 11장의 P0·P1 기능 71개는 테이블 정의서 ‘요구사항 추적’에서 FR 번호로 찾고, 데이터 보호와 중복 방지 등의 NFR은 8~11장에서 확인한다. [API 명세서](크럼비_API_명세서.xlsx)의 ‘비기능 검증 기준’은 NFR 44개를 API·DB 및 화면·운영 검토 위치와 연결한다.
+**대조 기준** · 2026.12.28 수정한 설계 SQL 기준으로 테이블 32개, 컬럼 338개, 외래 키 54개를 정리했다. 배포 DB의 적용 여부는 별도 확인이 필요하다. 기획서 11장의 P0·P1 기능 71개는 테이블 정의서 ‘요구사항 추적’에서 FR 번호로 찾고, 데이터 보호와 중복 방지 등의 NFR은 8~11장에서 확인한다. [API 명세서](크럼비_API_명세서.xlsx)의 ‘비기능 검증 기준’은 NFR 44개를 API·DB 및 화면·운영 검토 위치와 연결한다.
+
+**DB 반영 예정** · `guidance_events` 테이블과 `weight_measurements`의 `source_message_id`, `raw_text`는 설계에서 먼저 삭제했다. 마이그레이션 0002까지 적용한 DB와 현재 코드에는 남아 있으며, 2027.01.07(WBS 2.10)에 별도 마이그레이션으로 삭제한다.
 
 ## 2. 한눈에 보기
 
@@ -61,7 +63,7 @@ flowchart TD
 
 | 저장 위치 | 저장 대상 | 접근 방식 |
 | --- | --- | --- |
-| `public` · 31개 | 계정, 개인 기록, 작업 상태 | 서버 계정으로 조회·변경 |
+| `public` · 30개 | 계정, 개인 기록, 작업 상태 | 서버 계정으로 조회·변경 |
 | `knowledge` · 2개 | RAG 자료와 pgvector 임베딩 | 서버는 조회만 가능. 전용 계정으로 적재 |
 | 파일 저장소 | 사진·썸네일, 임시 앨범 PDF와 진료 이미지 | API 서버와 작업자가 접근. 로컬 볼륨 사용, 운영 S3 예정 |
 
@@ -78,13 +80,13 @@ flowchart TD
 | 진료 문서 | 가림·동의 후 API-052 → 위험 해소 후 추출 → API-055 승인 | `temp_documents`에서 `medical_visits`로 확정. 같은 방문은 기존 활동에 연결 |
 | 진료 직접 입력 | 처음부터 또는 전송 보류 후 API-095로 저장. 추가 외부 전송 없음 | `medical_visits`, `activities`. 같은 방문은 한 번만 집계 |
 | 반복 일정 | API-025로 반복 규칙을 회차로 변환 | `schedules`, `schedule_occurrences`. 알림은 `notifications`, `outbound_emails` |
-| 음식·질병 질문 | API-025와 RAG로 동일 종의 검수 자료만 검색 | `knowledge_chunks` 조회, `guidance_events`에 안내 이력 저장 |
+| 음식·질병 질문 | API-025와 RAG로 동일 종의 검수 자료만 검색 | `knowledge_chunks` 조회. 답변과 출처는 `messages.result`에 저장 |
 
 사진 수·문서 업로드·일정 완료는 활동 횟수를 늘리지 않는다. 캘린더는 `schedule_occurrences`에서, 활동 통계는 `activities`에서 읽는다. 호출 순서는 API 설계서 7장에 있다.
 
 ## 5. 영역 구성
 
-테이블 33개를 아래 7개 영역으로 나눴다. 영역 번호는 부록 A와 같다. 반려동물별 기록은 `pets`에 연결하고, 인증·알림 설정 등은 회원 단위로 관리한다.
+테이블 32개를 아래 7개 영역으로 나눴다. 영역 번호는 부록 A와 같다. 반려동물별 기록은 `pets`에 연결하고, 인증·알림 설정 등은 회원 단위로 관리한다.
 
 | 부록 · 영역 | 테이블명 |
 | --- | --- |
@@ -94,7 +96,7 @@ flowchart TD
 | A.4 · 건강관리 | `health_profiles` · `weight_measurements` · `health_notes` · `medical_visits` · `temp_documents` |
 | A.5 · 앨범(P1) | `albums` |
 | A.6 · 일정·알림 | `schedules` · `schedule_occurrences` · `notifications` · `outbound_emails` |
-| A.7 · 지식(RAG)·운영 | `knowledge_documents` · `knowledge_chunks` · `guidance_events` · `jobs` · `ai_usage_logs` |
+| A.7 · 지식(RAG)·운영 | `knowledge_documents` · `knowledge_chunks` · `jobs` · `ai_usage_logs` |
 
 | 영역 | 테이블 | 핵심 관계 |
 | --- | --- | --- |
@@ -104,7 +106,7 @@ flowchart TD
 | 건강관리 | 5개 | 승인한 진료 기록(`medical_visits`)은 같은 방문의 병원 활동에 연결된다 |
 | 일정·알림 | 4개 | 일정은 회차로 펼쳐지고, 완료한 회차는 활동에 연결만 하며 횟수를 늘리지 않는다 |
 | 앨범(P1) | 1개 | 저장된 게시물로 쪽을 구성하고, 확정하면 PDF를 바로 내려받게 한 뒤 지운다 |
-| 지식(RAG)·운영 | 5개 | 지식 문서·조각은 `knowledge` 스키마, 안내 이력·작업·AI 사용 기록은 `public` |
+| 지식(RAG)·운영 | 4개 | 지식 문서·조각은 `knowledge` 스키마, 작업·AI 사용 기록은 `public` |
 
 ### 5.1 주요 관계
 
@@ -120,7 +122,7 @@ erDiagram
     activities |o--o{ medical_visits : "병원 방문"
 ```
 
-부록 A에서 영역별 그림과 58개 외래 키의 연결 컬럼을 확인할 수 있다. `jobs`와 `ai_usage_logs`는 외래 키가 없다.
+부록 A에서 영역별 그림과 54개 외래 키의 연결 컬럼을 확인할 수 있다. `jobs`와 `ai_usage_logs`는 외래 키가 없다.
 
 - 게시물 1건에는 사진 **0~10장**이 연결된다. 글만 있는 게시물도 가능하고, 검수 중인 사진은 아직 게시물이 없다. 최대 장수는 8장의 순번 제약으로 보장한다.
 - 임시 문서 1건은 진료 기록을 최대 1건 참조한다. `temp_documents.medical_visit_id`가 NULL을 허용하고 UNIQUE 제약은 없으므로 진료 기록에서 보면 임시 문서 0~여러 건을 허용한다. 한 번의 승인으로 한 건만 만드는 동작은 서버에서 제어한다.
@@ -196,7 +198,7 @@ erDiagram
 | 알림 | 같은 알림·메일 중복 금지 | DB + 서버 | 서버가 중복 판단 값을 정하고 `uq_notifications_dedupe`, `uq_outbound_emails_bundle`로 중복을 막는다 | NFR-025 |
 | 알림 | 메일 재시도 1회 | DB + 서버 | `ck_outbound_emails_attempts`는 횟수를 0~2로 제한한다. 최초 발송·재시도 간격·최종 실패 통보는 작업자가 처리하고 `operator_notified_at`으로 확인한다 | FR-070, NFR-025 |
 | 알림 | 산책 일정은 알림을 보내지 않음 | 서버 | `schedule_type`이 walk이면 `remind_at`을 비움 | 알림 정책 1장 |
-| RAG | 같은 섭취 사건의 경고는 1번 | DB + 서버 | 서버가 사건을 구분하고 `uq_guidance_events_dedupe`로 중복을 제한한다 | NFR-024 |
+| RAG | 섭취를 말할 때마다 경고하고, 같은 요청의 재전송은 1번만 처리 | DB + 서버 | 메시지마다 전체 경고를 보낸다. 재전송은 `idempotency_keys`가 최초 응답을 돌려주어 경고가 늘지 않는다 | FR-074, NFR-024 |
 | RAG | 검수된 자료만 답변에 사용 | DB + 서버 | `ck_knowledge_documents_review`, 검색할 때 `reviewed`와 종 조건 적용 | NFR-021 |
 | RAG | 지식 검색 실패가 기록 저장을 막지 않음 | 서버 | 기록 저장과 RAG 검색을 별도 트랜잭션으로 처리하는 설계다. 명확한 기록과 섭취 위험 안내를 유지한다 | NFR-023, NFR-024 |
 
@@ -212,9 +214,9 @@ erDiagram
 | 삭제하는 것 | 함께 삭제 | 연결만 해제 |
 | --- | --- | --- |
 | 회원 탈퇴(직접 FK) | `auth_identities`, `auth_sessions`, `notification_settings`, `email_verifications`, `pets`, `pet_members`, `idempotency_keys`, `notifications`, `outbound_emails` | 작성자(`created_by`)만 해제하는 대상은 `conversations`, `activities`, `feed_posts`, `weight_measurements`, `health_notes`, `medical_visits`, `schedules` |
-| 반려동물 삭제 | `pet_members`, `pet_invitations`, `conversations`, `activities`, `feed_posts`, `upload_batches`, `photos`, `health_profiles`, `weight_measurements`, `health_notes`, `medical_visits`, `temp_documents`, `albums`, `schedules`, `notifications`, `guidance_events` | 없음 |
+| 반려동물 삭제 | `pet_members`, `pet_invitations`, `conversations`, `activities`, `feed_posts`, `upload_batches`, `photos`, `health_profiles`, `weight_measurements`, `health_notes`, `medical_visits`, `temp_documents`, `albums`, `schedules`, `notifications` | 없음 |
 | 대화 삭제 | `messages`, `photo_search_states` | 없음 |
-| 메시지 삭제(대화 삭제에 따름) | `message_attachments` | `activities`, `feed_posts`, `upload_batches`, `weight_measurements`, `health_notes`, `schedules`, `guidance_events` |
+| 메시지 삭제(대화 삭제에 따름) | `message_attachments` | `activities`, `feed_posts`, `upload_batches`, `health_notes`, `schedules` |
 | 활동 삭제 | 없음 | `feed_posts`, `medical_visits`, `schedule_occurrences` |
 | 피드 게시물 삭제 | `photos`, `feed_post_tags` | 없음 |
 | 업로드 묶음 정리 | 없음 | `photos` |
@@ -224,7 +226,7 @@ erDiagram
 | 일정 삭제 | `schedule_occurrences` | 없음 |
 | 회차 삭제(일정 삭제에 따름) | 없음 | `notifications` |
 | 이메일 발송 기록 정리 | 없음 | `notifications` |
-| 지식 자료 교체 | `knowledge_chunks` | `guidance_events` |
+| 지식 자료 교체 | `knowledge_chunks` | 없음 |
 
 - 병원 활동과 연결된 진료 기록은 한쪽을 지워도 다른 쪽이 남는다. 진료 기록을 지울 때 활동도 지울지는 서버가 보호자에게 확인한다(FR-034).
 - 피드 게시물을 지울 때도 연결된 활동을 지울지 확인한다.
@@ -312,7 +314,7 @@ DB 행을 지워도 파일 저장소의 파일은 남으므로 따로 지운다.
 | 로그인 정보 | `auth_identities.provider_user_id`, `auth_identities.email` | 비밀번호와 소셜 제공자 토큰은 저장하지 않음. 응답에는 본인 이메일만 |
 | 연락처 | `notification_settings.email`, `email_verifications.email` | 로그에 남기지 않음. 발송 내역에는 주소를 저장하지 않음 |
 | 토큰 | `auth_sessions`, `email_verifications`, `pet_invitations`의 `*_hash` | 원문 없이 SHA-256 해시만 저장 |
-| 대화·기록 원문 | `messages.content`, `feed_posts.content`, `albums.pages`, `activities.raw_text`, `weight_measurements.raw_text`, `health_notes.content` | 본인만 조회. 로그와 AI 사용 기록에 남기지 않음 |
+| 대화·기록 원문 | `messages.content`, `feed_posts.content`, `albums.pages`, `activities.raw_text`, `health_notes.content` | 본인만 조회. 로그와 AI 사용 기록에 남기지 않음 |
 | 진료 정보 | `medical_visits`, `temp_documents.draft`, `health_profiles` | 동의와 검사를 거친 가린 이미지로만 추출. 원본과 가린 이미지는 폐기 |
 | 사진 | `photos.storage_key`, `photos.analysis`, `albums.storage_key` | 비공개 저장. 위치·기기 정보 제거. 분류 요약은 저장하면 삭제 |
 | 저장 응답 사본 | `idempotency_keys.response_body` | API-055·095의 진료 기록 등 원기록과 같은 보호 기준을 적용하고 로그에 남기지 않는다 |
@@ -337,11 +339,16 @@ P2에 대비해 기존 기록의 식별자와 소유 관계를 유지하면서 �
 | 반려동물 상태 관리(P2, FR-011\~012) | `pets.status`, `status_changed_on` | 상태 변경 API. living이 아니면 예정 회차의 `remind_at`을 비움 |
 | 반려동물 영구 삭제(P2, FR-013) | CASCADE 삭제 규칙, `users.pet_registered_at` | 삭제 API. 파일은 `jobs`로 삭제 |
 | 가족 공동 관리(P2, FR-079\~081) | `pet_members`, `pet_invitations`, `created_by` | 권한 검사를 '소유자 또는 `pet_members` 회원'으로 변경, `created_by` 인덱스 추가 |
-| 생애주기 안내(P2, FR-076) | `knowledge_documents.life_stages`, `guidance_events`의 life\_stage\_card | 생애주기 구분 기준 확정, 자료 적재 |
+| 생애주기 안내(P2, FR-076) | `knowledge_documents.life_stages` | 생애주기 구분 기준 확정, 자료 적재, 같은 카드의 반복 노출을 막을 방법 결정 |
 | 추억 회고·통계 리포트(P2, FR-072) | `notifications`의 유형 값, `target_date` | 알림 생성 작업 추가 |
 | 다중 반려동물(P3, FR-014\~016) | 모든 기록의 `pet_id` | `uq_pets_user_id` 제거, 여러 마리가 함께한 기록은 연결 테이블 추가 |
 
 기획서 범위 밖이라 넣지 않은 기능: 외부 캘린더 연동(`calendar_connections` 추가), 텔레그램 알림(`notification_channels` 추가, `outbound_emails`를 채널 공용으로 확장). 반영돼도 기존 컬럼은 바꾸지 않는다.
+
+### 12.2 현행 유지 항목
+
+- **P2용 테이블과 컬럼** · 12.1절의 P2 기능에 쓰려고 유지한다. 지금 지우면 P2에서 다시 추가해야 한다.
+- **`knowledge_documents`와 `knowledge_chunks`의 분리** · 문서 1개를 검색용 조각 여러 개로 나누므로, 출처와 검수 정보는 문서에 한 번만 저장하고 조각에는 본문과 임베딩만 둔다.
 
 ## 부록 A. 영역별 ERD와 컬럼
 
@@ -891,7 +898,7 @@ erDiagram
 ```
 
 <details>
-<summary>상세 ERD · 외래 키 14개</summary>
+<summary>상세 ERD · 외래 키 13개</summary>
 
 **건강 프로필**
 
@@ -906,7 +913,6 @@ erDiagram
 erDiagram
     pets ||--o{ weight_measurements : "pet_id, user_id"
     medical_visits |o--o{ weight_measurements : "medical_visit_id"
-    messages |o--o{ weight_measurements : "source_message_id"
     users |o--o{ weight_measurements : "created_by"
 ```
 
@@ -940,14 +946,13 @@ erDiagram
 </details>
 
 <details>
-<summary>관계 유형·필수 여부·삭제 동작 14건</summary>
+<summary>관계 유형·필수 여부·삭제 동작 13건</summary>
 
 | 자식 | 부모 | 부모당 자식 | 부모 참조 | 자식 → 부모 컬럼 | ON DELETE |
 | --- | --- | --- | --- | --- | --- |
 | `health_profiles` | `pets` | 1:1 | 필수 | (pet_id, user_id) → (id, user_id) | CASCADE |
 | `weight_measurements` | `pets` | 1:N | 필수 | (pet_id, user_id) → (id, user_id) | CASCADE |
 | `weight_measurements` | `medical_visits` | 1:N | 선택 | medical_visit_id → id | SET NULL |
-| `weight_measurements` | `messages` | 1:N | 선택 | source_message_id → id | SET NULL |
 | `weight_measurements` | `users` | 1:N | 선택 | created_by → id | SET NULL |
 | `health_notes` | `pets` | 1:N | 필수 | (pet_id, user_id) → (id, user_id) | CASCADE |
 | `health_notes` | `medical_visits` | 1:N | 선택 | medical_visit_id → id | SET NULL |
@@ -979,7 +984,7 @@ erDiagram
 </details>
 
 <details>
-<summary>몸무게 측정 · weight_measurements (12개 컬럼)</summary>
+<summary>몸무게 측정 · weight_measurements (10개 컬럼)</summary>
 
 | 컬럼 | 논리명 | 타입 | NULL 허용 | 키 |
 | --- | --- | --- | --- | --- |
@@ -990,9 +995,7 @@ erDiagram
 | `measured_on` | 측정일 | `date` | N | UK |
 | `weight_kg` | 몸무게(kg) | `numeric(5,2)` | N | — |
 | `source` | 입력 출처 | `varchar(10)` | N | — |
-| `raw_text` | 원래 표현 | `varchar(200)` | Y | — |
 | `medical_visit_id` | 진료 기록 ID | `uuid` | Y | FK |
-| `source_message_id` | 출처 메시지 ID | `uuid` | Y | FK |
 | `created_at` | 생성 일시 | `timestamptz` | N | — |
 | `updated_at` | 수정 일시 | `timestamptz` | N | — |
 
@@ -1269,17 +1272,15 @@ erDiagram
 
 ### A.7 지식(RAG)·운영
 
-검색 조각은 지식 문서에 속한다. 안내 이력은 근거 문서와 메시지를 참조할 수 있다.
+검색 조각은 지식 문서에 속한다.
 
 ```mermaid
 erDiagram
     knowledge_documents ||--o{ knowledge_chunks : "조각으로 나뉜다"
-    knowledge_documents |o--o{ guidance_events : "근거가 된다"
-    messages |o--o{ guidance_events : "안내를 일으킨다"
 ```
 
 <details>
-<summary>상세 ERD · 외래 키 4개</summary>
+<summary>상세 ERD · 외래 키 1개</summary>
 
 **지식 조각**
 
@@ -1288,26 +1289,14 @@ erDiagram
     knowledge_documents ||--o{ knowledge_chunks : "document_id"
 ```
 
-**정보 안내 이력**
-
-```mermaid
-erDiagram
-    pets ||--o{ guidance_events : "pet_id, user_id"
-    messages |o--o{ guidance_events : "message_id"
-    knowledge_documents |o--o{ guidance_events : "knowledge_document_id"
-```
-
 </details>
 
 <details>
-<summary>관계 유형·필수 여부·삭제 동작 4건</summary>
+<summary>관계 유형·필수 여부·삭제 동작 1건</summary>
 
 | 자식 | 부모 | 부모당 자식 | 부모 참조 | 자식 → 부모 컬럼 | ON DELETE |
 | --- | --- | --- | --- | --- | --- |
 | `knowledge_chunks` | `knowledge_documents` | 1:N | 필수 | document_id → id | CASCADE |
-| `guidance_events` | `pets` | 1:N | 필수 | (pet_id, user_id) → (id, user_id) | CASCADE |
-| `guidance_events` | `messages` | 1:N | 선택 | message_id → id | SET NULL |
-| `guidance_events` | `knowledge_documents` | 1:N | 선택 | knowledge_document_id → id | SET NULL |
 
 </details>
 
@@ -1347,23 +1336,6 @@ erDiagram
 | `content` | 조각 내용 | `text` | N | — |
 | `embedding` | 임베딩 | `vector(1536)` | N | — |
 | `embedding_model` | 임베딩 모델 | `varchar(100)` | N | — |
-| `created_at` | 생성 일시 | `timestamptz` | N | — |
-
-</details>
-
-<details>
-<summary>정보 안내 이력 · guidance_events (9개 컬럼)</summary>
-
-| 컬럼 | 논리명 | 타입 | NULL 허용 | 키 |
-| --- | --- | --- | --- | --- |
-| `id` | ID | `uuid` | N | PK |
-| `user_id` | 회원 ID | `uuid` | N | FK |
-| `pet_id` | 반려동물 ID | `uuid` | N | FK, UK |
-| `event_type` | 안내 종류 | `varchar(20)` | N | — |
-| `evidence_status` | 근거 상태 | `varchar(10)` | N | — |
-| `message_id` | 관련 메시지 ID | `uuid` | Y | FK |
-| `knowledge_document_id` | 근거 문서 ID | `uuid` | Y | FK |
-| `dedupe_key` | 중복 방지 키 | `varchar(200)` | Y | UK |
 | `created_at` | 생성 일시 | `timestamptz` | N | — |
 
 </details>
@@ -1411,6 +1383,7 @@ erDiagram
 
 | 버전 | 날짜 | 변경 내용 |
 | --- | --- | --- |
+| v1.5 · 5차 교정 | 2026.12.28 | `guidance_events` 테이블과 `weight_measurements`의 `source_message_id`, `raw_text`를 설계에서 삭제하고, P2 항목과 지식 테이블 분리를 유지하는 이유를 추가했다(12.2절). DB와 코드는 2027.01.07(WBS 2.10)에 반영 예정 |
 | v1.5 · 4차 교정 | 2026.12.22 | 상세 ERD 58개 관계에 외래 키 컬럼, 연결 수와 필수 여부 표시. SQL 본문 변경 없음 |
 | v1.5 · 3차 교정 | 2026.12.22 | 데이터 접근 경로와 영역별 ERD 재구성, 만료와 삭제 구분. 스키마 변경 없음 |
 | v1.5 · 2차 교정 | 2026.12.21 | 명확한 단일 그룹의 자동 저장 조건 명시. 스키마 변경 없음 |
