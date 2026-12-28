@@ -1,0 +1,721 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms370968" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13240338</article-id><article-id pub-id-type="pmcid-ver">PMC13240338.1</article-id><article-id pub-id-type="pmcaid">13240338</article-id><article-id pub-id-type="pmcaiid">13240338</article-id><article-id pub-id-type="pmid">42157750</article-id><article-id pub-id-type="doi">10.1002/vms3.70968</article-id><article-id pub-id-type="publisher-id">VMS370968</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Cats</subject></subj-group></subj-group></article-categories><title-group><article-title>Serum and Urine Nerve Growth Factor and Glycosaminoglycan Levels in Obstructive and Non‐Obstructive Feline Urolithiasis and Interstitial Cystitis</article-title></title-group><contrib-group><contrib id="vms370968-cr-0001" contrib-type="author"><name name-style="western"><surname>Maden</surname><given-names initials="M">Mehmet</given-names></name><xref rid="vms370968-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370968-cr-0002" contrib-type="author"><name name-style="western"><surname>Sarıkaya</surname><given-names initials="A">Ahmet</given-names></name><xref rid="vms370968-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370968-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Gülersoy</surname><given-names initials="E">Erdem</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8511-0150</contrib-id><xref rid="vms370968-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>egulersoy@harran.edu.tr</email></address></contrib><contrib id="vms370968-cr-0004" contrib-type="author"><name name-style="western"><surname>Marangoz</surname><given-names initials="H">Hacer</given-names></name><xref rid="vms370968-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vms370968-cr-0005" contrib-type="author"><name name-style="western"><surname>Sayın</surname><given-names initials="Z">Zafer</given-names></name><xref rid="vms370968-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib></contrib-group><aff id="vms370968-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Internal Medicine</named-content>
+<named-content content-type="organisation-division">Veterinary Faculty</named-content>
+<institution>Selçuk University</institution>
+<city>Konya</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="vms370968-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Internal Medicine</named-content>
+<named-content content-type="organisation-division">Veterinary Faculty</named-content>
+<institution>Harran University</institution>
+<city>Şanlıurfa</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="vms370968-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Microbiology</named-content>
+<named-content content-type="organisation-division">Veterinary Faculty</named-content>
+<institution>Selçuk University</institution>
+<city>Konya</city>
+<country country="TR">Türkiye</country>
+</aff><pub-date pub-type="epub"><day>20</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2026</year></pub-date><volume>12</volume><issue seq="1000">3</issue><issue-id pub-id-type="pmc-issue-id">510736</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.3</issue-id><elocation-id>e70968</elocation-id><history><date date-type="rev-recd"><day>26</day><month>2</month><year>2026</year></date><date date-type="received"><day>03</day><month>3</month><year>2025</year></date><date date-type="accepted"><day>09</day><month>4</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>20</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>06</day><month>06</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-21 09:04:06.847"><day>21</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e70968.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e70968.pdf"/><abstract><title>ABSTRACT</title><sec id="vms370968-sec-0010"><title>Background</title><p>Feline interstitial cystitis (FIC) results from complex interactions between the urinary bladder, nervous system, adrenal glands and the cat's living environment. Following FIC, urolithiasis is the second most common cause of feline lower urinary tract disease (FLUTD), often producing clinical signs that mimic those of obstructive FIC.</p></sec><sec id="vms370968-sec-0020"><title>Objectives</title><p>This study aimed to assess the diagnostic utility of serum and urine concentrations of nerve growth factor (NGF) and glycosaminoglycans (GAGs) in cats with urolithiasis or interstitial cystitis, under both obstructive and non‐obstructive conditions.</p></sec><sec id="vms370968-sec-0030"><title>Methods</title><p>The study included 90 cats, comprising 80 cats with clinical signs of FLUTD and 10 healthy controls. Group classification was based on clinical, laboratory and ultrasonographic examinations, as well as multimodal environmental modification (MEMO) evaluation criteria. Cats diagnosed with urolithiasis or FIC were further categorised into obstructive (urolithiasis/obstructive [URO/Ob], FIC/Ob) and non‐obstructive (urolithiasis/non‐obstructive [URO/Non‐Ob], FIC/Non‐Ob) subgroups.</p></sec><sec id="vms370968-sec-0040"><title>Results</title><p>Mild changes were noted in CBC and serum biochemistry. Serum and urine NGF levels were elevated in URO/Ob, FIC/Ob and FIC/Non‐Ob groups but not in URO/Non‐Ob. Serum and urine GAG levels were reduced in all groups except URO/Ob. In obstructive cases, serum (AUC = 0.693) and urine GAG (AUC = 0.629) showed moderate/acceptable diagnostic performance in distinguishing URO/Ob from FIC/Ob. In non‐obstructive cases, serum (AUC = 0.622) and urine NGF (AUC = 0.612) demonstrated limited to moderate ability to differentiate FIC/Non‐Ob from URO/Non‐Ob.</p></sec><sec id="vms370968-sec-0050"><title>Conclusions</title><p>Elevated serum and urine NGF concentrations in cats with FIC have been associated with increased severity of bladder inflammation and tissue injury. In contrast, reduced urine GAG concentrations, observed in all groups except the URO/Ob group, may facilitate bladder inflammation by increasing urothelial permeability. Accordingly, serum and urine GAG levels in obstructive cases and serum and urine NGF levels in non‐obstructive cases may provide clinically relevant insights into both the pathophysiology and diagnostic evaluation of FLUTD.</p></sec></abstract><abstract id="vms370968-abs-0001" abstract-type="graphical"><p>Elevated NGF levels in serum and urine are associated with increased bladder inflammation and tissue damage in FIC cases. In contrast, reduced urinary GAG levels except in obstructive urolithiasis may contribute to bladder inflammation by enhancing urothelial permeability. Serum and urine GAG levels are more informative in obstructive FLUTD, whereas NGF levels provide better diagnostic insight in non‐obstructive forms, offering valuable biomarkers for differentiating FLUTD subtypes.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e70968-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms370968-kwd-0001">biomarker</kwd><kwd id="vms370968-kwd-0002">cystitis</kwd><kwd id="vms370968-kwd-0003">feline lower urinary tract disease</kwd><kwd id="vms370968-kwd-0004">interstitial</kwd><kwd id="vms370968-kwd-0005">obstruction</kwd><kwd id="vms370968-kwd-0006">uroliths</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>All the authors acknowledge and thank their respective institutes and universities.</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Scientific Research Projects Coordinatorship of Selçuk University (SUBAPK, BAP)</institution></institution-wrap>
+</funding-source><award-id>23202030</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="5"/><page-count count="12"/><word-count count="8824"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.4 mode:remove_FC converted:09.07.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms370968-sec-0060"><label>1</label><title>Introduction</title><p>Feline lower urinary tract disease (FLUTD), a term encompassing various lower urinary tract disorders in cats, is among the most common feline diseases, affecting approximately 1.5%–4.6% of cats presented to veterinary clinics (Forrester and Roudebush <xref rid="vms370968-bib-0013" ref-type="bibr">2007</xref>; Lund et al. <xref rid="vms370968-bib-0028" ref-type="bibr">2016</xref>; Westropp et al. <xref rid="vms370968-bib-0041" ref-type="bibr">2019</xref>). In FLUTD cases, the reported distribution is approximately 55%–60% interstitial cystitis (IC), 12%–22% urolithiasis, 1.5%–20% bacterial urinary tract infections, 0.3%–3.6% bladder neoplasms and 0.2%–3% neurological disorders (Chew and Buffington <xref rid="vms370968-bib-0008" ref-type="bibr">2013</xref>; Kim et al. <xref rid="vms370968-bib-0025" ref-type="bibr">2018</xref>; Kaul et al. <xref rid="vms370968-bib-0024" ref-type="bibr">2020</xref>).</p><p>Feline interstitial cystitis (FIC) is the most common and diagnostically challenging cause of FLUTD (Forrester and Towell <xref rid="vms370968-bib-0014" ref-type="bibr">2015</xref>). Studies over the past two decades suggest that FIC arises from complex interactions among the urinary bladder, nervous system, adrenal glands and environmental factors (Mayer and Bushnell <xref rid="vms370968-bib-0030" ref-type="bibr">2009</xref>; Forrester and Towell <xref rid="vms370968-bib-0014" ref-type="bibr">2015</xref>). Urolithiasis, defined as the presence of urinary stones anywhere in the urinary tract (Gomes et al. <xref rid="vms370968-bib-0015" ref-type="bibr">2018</xref>), is the most common cause of FLUTD after FIC, accounting for approximately 18% of cases, compared to 57.7% for FIC (Piyarungsri et al. <xref rid="vms370968-bib-0036" ref-type="bibr">2020</xref>). Factors such as breed, gender, age, diet, obesity, home environment, climate and castration are considered important risk factors for the development of urolithiasis (Picavet et al. 2019; Lulich and Osborne <xref rid="vms370968-bib-0027" ref-type="bibr">2009</xref>; Hesse et al. <xref rid="vms370968-bib-0020" ref-type="bibr">2012</xref>). Urinalysis is a crucial component of the diagnostic evaluation for urolithiasis. Although crystalluria is an important finding, it is not a definitive indicator of urolith presence (Osborne et al. <xref rid="vms370968-bib-0033" ref-type="bibr">2009</xref>). Urine specific gravity (Sg) and urine pH affect urolith formation and can provide information about the type of urolith (Bartges <xref rid="vms370968-bib-0005" ref-type="bibr">2011</xref>). In cats diagnosed with FIC, common clinical signs include dysuria (77%), stranguria and periuria (70%), pollakiuria (78%) and macroscopic haematuria (71%; Defauw et al. <xref rid="vms370968-bib-0010" ref-type="bibr">2011</xref>). However, these are non‐specific findings of FLUTD, and no test or clinical marker is currently specific for diagnosing FIC (Westropp et al. <xref rid="vms370968-bib-0041" ref-type="bibr">2019</xref>; Gülersoy and Maden 2022). While imaging is crucial for detecting uroliths, serum biochemistry, especially electrolyte, mineral, creatinine (CRE) and blood urea nitrogen (BUN) levels, can provide valuable insights into the underlying causes and potential complications of urolithiasis (Savary et al. <xref rid="vms370968-bib-0038" ref-type="bibr">2000</xref>). Due to the overlap in clinical signs among different FLUTD etiologies, the diagnostic process remains challenging and highlights the need for more specific diagnostic tests.</p><p>Given the time‐consuming nature of urine cultures, the limitations of urine test strips, and the inability of physical examinations to distinguish between FLUTD etiologies, recent studies have focused on elucidating the underlying pathogenesis and identifying potential diagnostic biomarkers (Dorsch et al. <xref rid="vms370968-bib-0012" ref-type="bibr">2014</xref>; Mattoo and Spencer <xref rid="vms370968-bib-0029" ref-type="bibr">2024</xref>). Altered concentrations of urinary and serum metabolites, including tryptophan, dopamine and kynurenine, have been reported in cats with FIC compared with healthy controls (Rubio‐Diaz et al. <xref rid="vms370968-bib-0037" ref-type="bibr">2009</xref>; Gulersoy et al. <xref rid="vms370968-bib-0017" ref-type="bibr">2022b</xref>). In addition, changes in circulating inflammatory and structural markers such as serum IL‐12 p40, CXCL12, IL‐18, Flt3 ligand (Parys et al. <xref rid="vms370968-bib-0034" ref-type="bibr">2018</xref>), nerve growth factor (NGF) and glycosaminoglycans (GAGs; Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>, <xref rid="vms370968-bib-0017" ref-type="bibr">2022b</xref>) have also been documented. NGF, produced by urothelial and smooth muscle cells, is a neurotrophin involved in sensory neuron development and modulation of bladder reflexes. In human IC/bladder pain syndrome (IC/BPS), increased NGF expression has been associated with altered pain perception and disease pathogenesis. Similarly, the GAG layer of the bladder urothelium functions as a protective barrier, and its disruption increases bladder permeability and promotes urothelial dysfunction in IC/BPS. Due to similarities with human IC/BPS, these mechanisms may also underlie FIC.</p><p>Given the high incidence of urolithiasis and its overlapping clinical signs with FIC, the primary aim of this study was to assess the diagnostic utility of serum and urine concentrations of NGF and GAGs in cats with these conditions, under both obstructive and non‐obstructive presentations. It was hypothesised that NGF and GAG concentrations would differ significantly between cats with urolithiasis and those with FIC in both clinical presentations and that ROC‐derived thresholds would provide reliable diagnostic discrimination between these groups.</p></sec><sec id="vms370968-sec-0070"><label>2</label><title>Materials and Methods</title><sec id="vms370968-sec-0080"><label>2.1</label><title>Study Population</title><p>Between January 2023 and March 2024, 140 cats presenting with clinical signs suggestive of FLUTD were evaluated at Selçuk University Small Animal Hospital and affiliated private veterinary clinics in accordance with the study's inclusion and exclusion criteria. Based on an a priori sample size calculation performed using G*Power software (α = 0.05, power = 80%), a total of 90 cats (80 with FLUTD and 10 healthy controls) were ultimately enrolled to ensure adequate statistical power to detect significant differences in serum and urine biomarker concentrations among groups. All cats underwent anamnesis, physical examination, laboratory analyses (including urinalysis, urine culture, complete blood count [CBC] and serum biochemistry) and abdominal ultrasonography.</p></sec><sec id="vms370968-sec-0090"><label>2.2</label><title>Inclusion/Exclusion Criteria</title><p>Cats that presented with lower urinary tract disease symptoms (dysuria, stranguria, haematuria, pollakiuria, periuria) were included in the FLUTD group of the study. Case selection was based on clinical evaluation, laboratory findings, abdominal ultrasonographic examination and multimodal environmental modification (MEMO) assessment criteria.</p><p>Cats with diseases detected in addition to or unrelated to FLUTD were excluded from the study. Exclusion criteria included evidence of renal or other systemic diseases based on clinical evaluation and serum biochemistry and urinalysis; ultrasonographic findings such as organomegaly, altered parenchymal echogenicity, abnormal masses or free abdominal fluid; and the presence of abnormal formations (e.g., tumours) within the urinary bladder. Additionally, cats with positive bacterial cultures from urine samples obtained by cystocentesis were excluded. Cases with comorbid conditions including endocrinopathies (e.g., hyperthyroidism), pyelonephritis, chronic kidney disease, urolithiasis or those receiving medications that could influence urinary or inflammatory parameters (such as antibiotics, antihistamines, corticosteroids, nonsteroidal anti‐inflammatory drugs, anticholinergics, antidepressants, urinary acidifiers, GAGs, diuretics or other treatments commonly used for FIC) were also excluded.</p></sec><sec id="vms370968-sec-0100"><label>2.3</label><title>Clinical Evaluation and MEMO Scoring</title><p>All clinical examinations were performed in a dedicated feline examination room by the same evaluator, using minimal restraint to minimise stress and avoid potential influence on the study outcomes. The clinical examination included measurements of rectal body temperature, respiratory and heart rates, as well as lung and heart auscultation. Palpation of the mandibular, prescapular, superficial inguinal and popliteal lymph nodes was also performed. Physical examination parameters were evaluated solely for inclusion or exclusion purposes in this study.</p><p>Following physical examination and confirmation of eligibility, cats whose owners consented to participation were enrolled in the MEMO study. Informed consent for participation in the MEMO study was obtained from the owners of cats that met the inclusion criteria. An interview with the client was conducted either in person or by telephone to obtain a review of systems and environmental history (Westropp and Buffington <xref rid="vms370968-bib-0042" ref-type="bibr">2004</xref>). The history included a standardised questionnaire that each client completed in its entirety. MEMO scoring was performed by a single evaluator who was blinded to the clinical diagnosis and group allocation of the cats. Questions were asked about FLUTD and a variety of clinical signs pertaining to various other organ systems, and about the cat's current environment. The MEMO score was determined between 0 and 5, according to the responses (0 = never, 1 = once ever, 2 = once a year, 3 = once a month, 4 = once a week, 5 = everyday; Buffington et al. <xref rid="vms370968-bib-0007" ref-type="bibr">2006</xref>). MEMO scores, assessed at admission, were compared between groups using the Kruskal–Wallis test followed by Dunn's post hoc test. The MEMO score was used solely as an inclusion criterion to document exposure to stress‐related factors and to ensure comparable clinical context among cats. As no validated cut‐off value exists for the MEMO score, inclusion was based on the identification of stressors through this assessment rather than on a predefined numerical threshold. Therefore, correlation analyses between MEMO scores and biomarker concentrations were not performed, as this was beyond the scope of the study objectives.</p></sec><sec id="vms370968-sec-0110"><label>2.4</label><title>Forming Subgroups</title><p>Based on the MEMO evaluation (Buffington et al. <xref rid="vms370968-bib-0007" ref-type="bibr">2006</xref>), clinical and laboratory examinations, urine bacterial culture results and the presence of uroliths, the cats with FLUTD were divided into two groups: URO (<italic toggle="yes">n</italic> = 54, including 19 intact males, 27 neutered males; three intact females, five neutered females) and FIC (<italic toggle="yes">n</italic> = 26, including five intact males, 11 neutered males; four intact females, six neutered females). FLUTD cases were further categorised into obstructive urolithiasis (URO/Ob), non‐obstructive urolithiasis (URO/Non‐Ob), obstructive FIC (FIC/Ob) and non‐obstructive FIC (FIC/Non‐Ob). Cats with normal findings on physical examination, laboratory testing and ultrasonographic evaluation were included in the control group.</p></sec><sec id="vms370968-sec-0120"><label>2.5</label><title>Sample Collection and Laboratory Examination</title><p>Venous blood samples (collected in K<sub>3</sub>EDTA tubes for anticoagulation and gel serum tubes without anticoagulant) and urine samples were obtained from all cats by trained veterinary staff using appropriate, stress‐minimising methods as previously described (Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>, <xref rid="vms370968-bib-0017" ref-type="bibr">2022b</xref>). After centrifugation of blood and urine samples (10 min at 5000 rpm), the supernatant was transferred to Eppendorf tubes within approximately 60 min and stored at −20°C. Samples were aliquoted at the time of initial processing, and each aliquot underwent only a single freeze–thaw cycle prior to ELISA measurement to prevent degradation of NGF and GAGs. All analyses were performed within four months of collection (Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>). Venous blood samples collected in K<sub>3</sub>EDTA tubes were analysed immediately after collection in the hospital's central laboratory for CBC parameters; therefore, no storage or freeze–thaw cycles were involved. The CBC profile included leukocyte (WBC), haemoglobin (Hb), haematocrit (Ht), erythrocyte (RBC), platelet count (PLT), mean corpuscular volume (MCV), mean corpuscular Hb (MCH), mean corpuscular Hb concentration (MCHC), lymphocytes, monocytes and granulocytes. Serum samples obtained from plain tubes were likewise processed and analysed immediately in the same laboratory for biochemistry profiling, including BUN, CRE, glucose (GLU), total protein (TP), albumin (ALB), alanine aminotransferase (ALT), alkaline phosphatase (ALP), cholesterol (TCHO), triglycerides (TG), calcium (Ca) and phosphorus (P), with no storage or freeze–thaw cycles applied.</p></sec><sec id="vms370968-sec-0130"><label>2.6</label><title>Ultrasound Protocol and Urinalysis</title><p>All ultrasonographic examinations were performed by a single experienced operator who was blinded to the cats’ group allocations and clinical data. During abdominal palpation before ultrasonographic examination, some cats with URO or FIC showed no bladder distension. To avoid dilution or alteration of biomarker concentrations, urine samples were collected prior to intravesical saline administration (4 mL/kg) used to standardise bladder ultrasonography, as previously recommended (Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>). This procedure achieved moderate bladder distension in all cats. Ultrasonographic examination was performed in ventrodorsal recumbency using a 5–7.5 MHz convex probe (Mindray Z60, China) by an expert operator blinded to the clinical status. Urine dipstick and sediment examinations were conducted within 30 min of collecting urine samples via cytocentesis. For the sediment examination, 4–5 mL of urine was centrifuged at 1500 rpm for 5 min. The supernatant was discarded, and the remaining urine sediment was resuspended and examined by light microscopy at ×100 magnification (Olympus CX21, Japan).</p><p>The presence of RBC, WBC, bacteria, crystals and epithelial cells in the urine sediment was evaluated. Haematuria was defined as RBC &gt;10 per microscopic field (HPF), and pyuria was defined as WBC &gt; 5 per field. The density of crystals and cells was graded as mild (+), moderate (++) or severe (+++) based on their quantity. Urine density was measured using a refractometer. Dipstick analyses assessed pH, protein, RBC, WBC and the presence of crystals (Gulersoy et al. <xref rid="vms370968-bib-0017" ref-type="bibr">2022b</xref>).</p><p>For urine culture, urine samples were diluted 10‐fold to a final concentration of 1 × 10<sup>−</sup>
+<sup>8</sup> using physiological saline. A 0.1 mL aliquot of the diluted samples was inoculated onto blood agar with 5% sheep blood (Oxoid), MacConkey agar (Oxoid) and Columbia CNA agar (Oxoid) plates. The plates were incubated anaerobically at 37°C and examined at 18, 24 and 48 h. Significant bacteriuria was defined as bacterial counts &gt;10<sup>5</sup> colony‐forming units (CFUs) per milliliter (Bartges <xref rid="vms370968-bib-0004" ref-type="bibr">2004</xref>).</p></sec><sec id="vms370968-sec-0140"><label>2.7</label><title>Biomarker Analysis</title><p>Serum and urine samples used for ELISA were coded numerically, and the laboratory personnel conducting the assays were blinded to the clinical data and diagnoses until all analyses were completed. Inflammatory and damage biomarkers; NGF (detection range: 6.25–200 ng/mL, sensitivity: 1.0 ng/mL, Assay Type: Quantitative Sandwich, Catalogue No.: MBS093622) and GAG (detection range: 0.5–200 ng/mL, sensitivity: 0.31 ng/mL, Assay Type: Quantitative Sandwich, Catalogue No.: MBS1608261), were measured in serum and urine supernatant using feline‐specific quantitative colorimetric sandwich ELISA kits, according to the manufacturer's instructions (Bioassay Technology Laboratory, Zhejiang, China).</p></sec><sec id="vms370968-sec-0150"><label>2.8</label><title>Statistical Methods</title><p>The Shapiro–Wilk test was used to assess the normality of the data. Parametric data were analysed using the Student's <italic toggle="yes">t</italic>‐test and are presented as mean ± standard deviation (SD). A post hoc power analysis indicated that the study had &gt; 80% power to detect moderate‐to‐large effect sizes (Cohen's <italic toggle="yes">d</italic> &gt; 0.7) in biomarker levels between groups, supporting the validity of the main comparisons. Data from serum and urine samples of healthy and FLUTD‐affected cats were analysed using one‐way ANOVA for multiple independent groups, with post hoc Tukey's test for pairwise comparisons. Receiver operating characteristic (ROC) curve analysis was used to determine diagnostic cut‐off values for evaluating the clinical efficacy of NGF and GAG in serum and urine. The analysis also assessed their ability to differentiate between URO and FIC based on the condition (obstructive or non‐obstructive). The clinical performance of biomarkers is evaluated with parameters, including the area under the curve (AUC &gt; 0.600), <italic toggle="yes">p</italic>‐value (&lt; 0.05), sensitivity and specificity (&gt; 70%). To assess the test's ability to discriminate between URO and FIC, or between obstructive and non‐obstructive conditions, threshold values for ROC parameters were interpreted as follows: an AUC of 0.5 indicates no discrimination, 0.6–0.8 is considered moderate/acceptable, 0.8–0.9 excellent and &gt; 0.9 outstanding (Hosmer and Lemeshow <xref rid="vms370968-bib-0021" ref-type="bibr">2000</xref>). However, in the present study, these statistical classifications do not necessarily translate into clinical utility; therefore, the diagnostic performance of the biomarkers was interpreted cautiously in a clinical context. Statistical significance was considered as <italic toggle="yes">p</italic> &lt; 0.05. All analyses were performed using SPSS 27.00 statistical software program.</p></sec></sec><sec id="vms370968-sec-0160"><label>3</label><title>Results</title><sec id="vms370968-sec-0170"><label>3.1</label><title>Study Population</title><p>All cats were between 1 and 7 years of age and represented various breeds and both sexes. In the FLUTD group, there were 24 intact males, 38 castrated males, seven intact females and 11 spayed females, whereas the control group comprised three intact males, four castrated males and three intact females. All cats were indoor‐only pets, fed commercial dry diets, housed without other pets and received routine vaccinations and regular deworming.</p></sec><sec id="vms370968-sec-0180"><label>3.2</label><title>Clinical Evaluation Findings</title><p>Clinical signs such as haematuria, stranguria, dysuria and urinary retention were most frequently observed in the URO/Ob group. Haematuria, stranguria, dysuria, periuria, pollakiuria, pyuria and urinary retention were identified based on anamnesis and physical examination findings as illustrated in Figure <xref rid="vms370968-fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="FIGURE" id="vms370968-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Distribution of clinical examination findings of the affected cats.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e70968-g002.jpg"/></fig><p>Ultrasonographic examination revealed an anechoic urinary bladder, urethral dilatation, focal hyperechoic structures with acoustic shadowing and sedimented echogenic material consistent with blood clots as illustrated in Figure <xref rid="vms370968-fig-0002" ref-type="fig">2</xref>. Additionally, ultrasonographic examination revealed significant bladder wall thickening (&gt; 0.2 cm) in cats with FLUTD, consistent with previous studies (Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>; Gülersoy and Maden <xref rid="vms370968-bib-0018" ref-type="bibr">2022</xref>). Mean bladder wall thickness measurements were as follows: URO/Ob: 0.25 ± 0.05 cm, URO/Non‐Ob: 0.23 ± 0.02 cm, FIC/Ob: 0.24 ± 0.03 cm and FIC/Non‐Ob: 0.25 ± 0.05 cm. In contrast, the control group exhibited a mean thickness of 0.14 cm. However, no statistically significant difference was observed between the FLUTD groups (<italic toggle="yes">p</italic> &gt; 0.840).</p><fig position="float" fig-type="FIGURE" id="vms370968-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Distribution of USG examination findings of the affected cats.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-12-e70968-g005.jpg"/></fig></sec><sec id="vms370968-sec-0190"><label>3.3</label><title>Laboratory Examination Findings</title><sec id="vms370968-sec-0200"><label>3.3.1</label><title>CBC and Serum Biochemistry</title><p>Mild changes were observed in CBC and serum biochemistry analyses. Hb concentrations in the URO/Non‐Ob group (<italic toggle="yes">p</italic> &lt; 0.02), as well as ALB (<italic toggle="yes">p</italic> &lt; 0.036) and total cholesterol (<italic toggle="yes">p</italic> &lt; 0.048) concentrations, were higher than in the control group. All remaining parameters were within the reference intervals. CBC findings were presented in Table <xref rid="vms370968-tbl-0001" ref-type="table">1</xref>, and serum biochemistry profiling was presented in Table <xref rid="vms370968-tbl-0002" ref-type="table">2</xref>.</p><table-wrap position="float" id="vms370968-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>CBC findings.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameters</th><th align="center" rowspan="1" colspan="1">URO/Ob (<italic toggle="yes">n</italic>: 47) mean ± SD</th><th align="center" rowspan="1" colspan="1">URO/Non‐Ob (<italic toggle="yes">n</italic>: 7) mean ± SD</th><th align="center" rowspan="1" colspan="1">FIC/Ob (<italic toggle="yes">n</italic>: 12) mean ± SD</th><th align="center" rowspan="1" colspan="1">FIC/Non‐Ob (<italic toggle="yes">n</italic>: 14) mean ± SD</th><th align="center" rowspan="1" colspan="1">Control (<italic toggle="yes">n</italic>: 10) mean ± SD</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">WBC (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">12.45 ± 0.79</td><td align="center" rowspan="1" colspan="1">10.35 ± 1.99</td><td align="center" rowspan="1" colspan="1">15.35 ± 2.29</td><td align="center" rowspan="1" colspan="1">11.78 ± 1.37</td><td align="center" rowspan="1" colspan="1">9.80 ± 1.10</td><td align="center" rowspan="1" colspan="1">0.175</td></tr><tr><td align="left" rowspan="1" colspan="1">NEU (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">8.41 ± 0.73</td><td align="center" rowspan="1" colspan="1">7.07 ± 1.44</td><td align="center" rowspan="1" colspan="1">10.85 ± 2.35</td><td align="center" rowspan="1" colspan="1">8.34 ± 1.10</td><td align="center" rowspan="1" colspan="1">5.92 ± 0.91</td><td align="center" rowspan="1" colspan="1">0.25</td></tr><tr><td align="left" rowspan="1" colspan="1">LYM (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">2.86 ± 0.24</td><td align="center" rowspan="1" colspan="1">2.77 ± 0.86</td><td align="center" rowspan="1" colspan="1">3.64 ± 0.52</td><td align="center" rowspan="1" colspan="1">2.86 ± 0.55</td><td align="center" rowspan="1" colspan="1">3.21 ± 0.43</td><td align="center" rowspan="1" colspan="1">0.70</td></tr><tr><td align="left" rowspan="1" colspan="1">MON (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">0.16 ± 0.02</td><td align="center" rowspan="1" colspan="1">0.18 ± 0.12</td><td align="center" rowspan="1" colspan="1">0.27 ± 0.05</td><td align="center" rowspan="1" colspan="1">0.18 ± 0.03</td><td align="center" rowspan="1" colspan="1">0.11 ± 0.01</td><td align="center" rowspan="1" colspan="1">0.29</td></tr><tr><td align="left" rowspan="1" colspan="1">EOS (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">0.42 ± 0.04</td><td align="center" rowspan="1" colspan="1">0.29 ± 0.12</td><td align="center" rowspan="1" colspan="1">0.58 ± 0.08</td><td align="center" rowspan="1" colspan="1">0.38 ± 0.08</td><td align="center" rowspan="1" colspan="1">0.54 ± 0.09</td><td align="center" rowspan="1" colspan="1">0.17</td></tr><tr><td align="left" rowspan="1" colspan="1">BAS (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">0.00 ± 0.00</td><td align="center" rowspan="1" colspan="1">0.00 ± 0.00</td><td align="center" rowspan="1" colspan="1">0.00 ± 0.00</td><td align="center" rowspan="1" colspan="1">0.00 ± 0.00</td><td align="center" rowspan="1" colspan="1">0.00 ± 0.00</td><td align="center" rowspan="1" colspan="1">0.95</td></tr><tr><td align="left" rowspan="1" colspan="1">RBC (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">8.71 ± 0.24</td><td align="center" rowspan="1" colspan="1">8.06 ± 0.75</td><td align="center" rowspan="1" colspan="1">16.05 ± 7.91</td><td align="center" rowspan="1" colspan="1">8.65 ± 0.41</td><td align="center" rowspan="1" colspan="1">8.75 ± 0.33</td><td align="center" rowspan="1" colspan="1">0.23</td></tr><tr><td align="left" rowspan="1" colspan="1">HB (g/dL)</td><td align="center" rowspan="1" colspan="1">
+<bold>12.82 ± 0.23<sup>a</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>21.82 ± 9.56<sup>b</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>11.38 ± 0.69<sup>a</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>12.14 ± 0.53<sup>a</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>12.49 ± 0.41<sup>a</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">HCT (%)</td><td align="center" rowspan="1" colspan="1">35.67 ± 0.65</td><td align="center" rowspan="1" colspan="1">32.40 ± 2.88</td><td align="center" rowspan="1" colspan="1">31.40 ± 1.75</td><td align="center" rowspan="1" colspan="1">34.00 ± 1.44</td><td align="center" rowspan="1" colspan="1">35.00 ± 0.87</td><td align="center" rowspan="1" colspan="1">0.08</td></tr><tr><td align="left" rowspan="1" colspan="1">MCV (fL)</td><td align="center" rowspan="1" colspan="1">39.36 ± 0.89</td><td align="center" rowspan="1" colspan="1">40.35 ± 1.03</td><td align="center" rowspan="1" colspan="1">37.81 ± 0.72</td><td align="center" rowspan="1" colspan="1">39.48 ± 0.74</td><td align="center" rowspan="1" colspan="1">40.36 ± 1.40</td><td align="center" rowspan="1" colspan="1">0.76</td></tr><tr><td align="left" rowspan="1" colspan="1">MCHC (g/dL)</td><td align="center" rowspan="1" colspan="1">357.87 ± 2.00</td><td align="center" rowspan="1" colspan="1">360.14 ± 5.32</td><td align="center" rowspan="1" colspan="1">362.66 ± 3.16</td><td align="center" rowspan="1" colspan="1">357.57 ± 2.84</td><td align="center" rowspan="1" colspan="1">356.80 ± 8.22</td><td align="center" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" rowspan="1" colspan="1">RDW‐CV (%)</td><td align="center" rowspan="1" colspan="1">
+<bold>18.04 ± 0.25<sup>ab</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>18.25 ± 1.09<sup>ab</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>19.79 ± 0.54<sup>a</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>17.78 ± 0.38<sup>c</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>19.57 ± 0.54<sup>a</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.008</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">RDW‐SD (fL)</td><td align="center" rowspan="1" colspan="1">30.12 ± 0.60</td><td align="center" rowspan="1" colspan="1">30.85 ± 2.70</td><td align="center" rowspan="1" colspan="1">31.34 ± 1.08</td><td align="center" rowspan="1" colspan="1">29.44 ± 0.81</td><td align="center" rowspan="1" colspan="1">33.17 ± 1.95</td><td align="center" rowspan="1" colspan="1">0.29</td></tr><tr><td align="left" rowspan="1" colspan="1">PLT (m/mm<sup>3</sup>)</td><td align="center" rowspan="1" colspan="1">220.17 ± 16.77</td><td align="center" rowspan="1" colspan="1">216.71 ± 32.91</td><td align="center" rowspan="1" colspan="1">232.41 ± 39.85</td><td align="center" rowspan="1" colspan="1">223.50 ± 20.17</td><td align="center" rowspan="1" colspan="1">191.60 ± 30.31</td><td align="center" rowspan="1" colspan="1">0.93</td></tr><tr><td align="left" rowspan="1" colspan="1">MPV (fL)</td><td align="center" rowspan="1" colspan="1">12.42 ± 0.20</td><td align="center" rowspan="1" colspan="1">11.31 ± 0.25</td><td align="center" rowspan="1" colspan="1">11.57 ± 0.42</td><td align="center" rowspan="1" colspan="1">12.50 ± 0.27</td><td align="center" rowspan="1" colspan="1">12.66 ± 0.32</td><td align="center" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="1" colspan="1">PCT (mL/L)</td><td align="center" rowspan="1" colspan="1">2.67 ± 0.19</td><td align="center" rowspan="1" colspan="1">2.43 ± 0.34</td><td align="center" rowspan="1" colspan="1">2.88 ± 0.38</td><td align="center" rowspan="1" colspan="1">2.77 ± 0.23</td><td align="center" rowspan="1" colspan="1">2.40 ± 0.37</td><td align="center" rowspan="1" colspan="1">0.87</td></tr></tbody></table><table-wrap-foot><fn id="vms370968-tbl1-note-0001"><p>Abbreviations: BAS, basophil; EOS, eosinophil; Hb, haemoglobin; HCT, haematocrit; LYM, lymphocyte; MCHC, mean corpuscular haemoglobin concentration; MCV, mean corpuscular volume; MON, monocyte; MPV; mean platelet volume; NEU, neutrophil; PLT, platelet; RBC, erythrocyte; RDW, reticulocyte distribution width; WBC, leukocyte. Bold values indicate statistically significant differences between groups (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms370968-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Serum biochemistry profiling findings.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameters</th><th align="center" rowspan="1" colspan="1">URO/Ob (<italic toggle="yes">n</italic>: 47) mean ± SD</th><th align="center" rowspan="1" colspan="1">URO/Non‐Ob (<italic toggle="yes">n</italic>: 7) mean ± SD</th><th align="center" rowspan="1" colspan="1">FIC/Ob (<italic toggle="yes">n</italic>: 12) mean ± SD</th><th align="center" rowspan="1" colspan="1">FIC/Non‐Ob (<italic toggle="yes">n</italic>: 14) mean ± SD</th><th align="center" rowspan="1" colspan="1">Control (<italic toggle="yes">n</italic>: 10) mean ± SD</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">TP (g/dL)</td><td align="center" rowspan="1" colspan="1">8.05 ± 1.47</td><td align="center" rowspan="1" colspan="1">6.78 ± 0.18</td><td align="center" rowspan="1" colspan="1">11.85 ± 4.96</td><td align="center" rowspan="1" colspan="1">6.62 ± 0.18</td><td align="center" rowspan="1" colspan="1">6.58 ± 0.19</td><td align="center" rowspan="1" colspan="1">0.648</td></tr><tr><td align="left" rowspan="1" colspan="1">ALB (g/dL)</td><td align="center" rowspan="1" colspan="1">
+<bold>3.07 ± 0.07<sup>ab</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>3.17 ± 0.19<sup>ab</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>3.56 ± 0.13<sup>b</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>3.29 ± 0.13<sup>ab</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>2.97 ± 0.17<sup>a</sup>
+</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.036</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">ALP (U/L)</td><td align="center" rowspan="1" colspan="1">32.74 ± 1.69</td><td align="center" rowspan="1" colspan="1">26.57 ± 3.10</td><td align="center" rowspan="1" colspan="1">34.00 ± 2.39</td><td align="center" rowspan="1" colspan="1">32.57 ± 2.10</td><td align="center" rowspan="1" colspan="1">29.40 ± 3.46</td><td align="center" rowspan="1" colspan="1">0.521</td></tr><tr><td align="left" rowspan="1" colspan="1">GLU (mg/dL)</td><td align="center" rowspan="1" colspan="1">115.04 ± 3.54</td><td align="center" rowspan="1" colspan="1">107.57 ± 5.30</td><td align="center" rowspan="1" colspan="1">111.00 ± 2.67</td><td align="center" rowspan="1" colspan="1">116.64 ± 10.16</td><td align="center" rowspan="1" colspan="1">115.30 ± 5.88</td><td align="center" rowspan="1" colspan="1">0.920</td></tr><tr><td align="left" rowspan="1" colspan="1">TBIL (mg/dL)</td><td align="center" rowspan="1" colspan="1">0.28 ± 0.01</td><td align="center" rowspan="1" colspan="1">0.27 ± 0.03</td><td align="center" rowspan="1" colspan="1">0.26 ± 0.02</td><td align="center" rowspan="1" colspan="1">0.27 ± 0.02</td><td align="center" rowspan="1" colspan="1">0.27 ± 0.03</td><td align="center" rowspan="1" colspan="1">0.937</td></tr><tr><td align="left" rowspan="1" colspan="1">IP (mg/dL)</td><td align="center" rowspan="1" colspan="1">4.47 ± 0.09</td><td align="center" rowspan="1" colspan="1">4.50 ± 0.24</td><td align="center" rowspan="1" colspan="1">4.35 ± 0.21</td><td align="center" rowspan="1" colspan="1">4.40 ± 0.16</td><td align="center" rowspan="1" colspan="1">3.93 ± 0.37</td><td align="center" rowspan="1" colspan="1">0.333</td></tr><tr><td align="left" rowspan="1" colspan="1">TCHO (mg/dL)</td><td align="center" rowspan="1" colspan="1">
+<bold>156.72 ± 3.26</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>143.57 ± 7.13</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>147.08 ± 6.58</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>155.85 ± 5.49</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>136.50 ± 3.94</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.048</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">GPT (U/L)</td><td align="center" rowspan="1" colspan="1">63.97 ± 2.32</td><td align="center" rowspan="1" colspan="1">59.60 ± 5.5</td><td align="center" rowspan="1" colspan="1">62.75 ± 2.83</td><td align="center" rowspan="1" colspan="1">66.92 ± 5.37</td><td align="center" rowspan="1" colspan="1">56.70 ± 4.06</td><td align="center" rowspan="1" colspan="1">0.602</td></tr><tr><td align="left" rowspan="1" colspan="1">Ca (mg/dL)</td><td align="center" rowspan="1" colspan="1">10.00 ± 0.11</td><td align="center" rowspan="1" colspan="1">9.92 ± 0.34</td><td align="center" rowspan="1" colspan="1">9.61 ± 0.29</td><td align="center" rowspan="1" colspan="1">10.00 ± 0.19</td><td align="center" rowspan="1" colspan="1">9.63 ± 0.26</td><td align="center" rowspan="1" colspan="1">0.499</td></tr><tr><td align="left" rowspan="1" colspan="1">CRE (mg/dL)</td><td align="center" rowspan="1" colspan="1">1.18 ± 0.03</td><td align="center" rowspan="1" colspan="1">1.18 ± 0.07</td><td align="center" rowspan="1" colspan="1">1.20 ± 0.05</td><td align="center" rowspan="1" colspan="1">1.19 ± 0.05</td><td align="center" rowspan="1" colspan="1">1.23 ± 0.08</td><td align="center" rowspan="1" colspan="1">0.983</td></tr><tr><td align="left" rowspan="1" colspan="1">BUN (mg/dL)</td><td align="center" rowspan="1" colspan="1">27.08 ± 0.92</td><td align="center" rowspan="1" colspan="1">25.92 ± 2.83</td><td align="center" rowspan="1" colspan="1">23.52 ± 1.81</td><td align="center" rowspan="1" colspan="1">26.48 ± 1.79</td><td align="center" rowspan="1" colspan="1">24.57 ± 0.64</td><td align="center" rowspan="1" colspan="1">0.419</td></tr></tbody></table><table-wrap-foot><fn id="vms370968-tbl2-note-0001"><p>Abbreviations: ALB, albumin; ALP, alkaline phosphatase; BUN, blood urea nitrogen; Ca, calcium; CRE, creatine; GLU, glucose; GPT, glutamic pyruvic transaminase; IP, phosphorous; TBIL, total bilirubin; TCHO, total cholesterol; TP, total protein. Bold values indicate statistically significant differences between groups (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms370968-sec-0210"><label>3.4</label><title>Urinalysis, Sediment Examination and Urine Culture Findings</title><p>In cats with URO and FIC, urine WBC counts were significantly higher in the URO/Non‐Ob group, compared with the control and other groups (<italic toggle="yes">p</italic> &lt; 0.001). In contrast, urine RBC counts were significantly increased in the URO/Ob and FIC/Ob groups, compared with the control and non‐obstructive groups (<italic toggle="yes">p</italic> &lt; 0.001). There was no significant difference in urine Sg, pH and protein levels between the groups. Crystalluria was observed at mild (12/47), moderate (10/47) and severe (25/47) levels in the URO/Ob group; at mild (3/7) and moderate (4/7) levels in the URO/Non‐Ob group; and at mild levels (3/12) in the FIC/Ob group. No bacterial growth was detected in urine cultures from cats in the URO, FIC and control groups.</p></sec><sec id="vms370968-sec-0220"><label>3.5</label><title>MEMO Scoring Findings</title><p>The prevalence of MEMO findings was analysed using monthly (Score 3), weekly (Score 4) and daily (Score 5) frequency scores across the URO/Ob, URO/Non‐Ob, FIC/Ob, FIC/Non‐Ob and control groups. Reported findings were categorised into lower urinary tract signs, behavioural signs and non‐specific clinical signs.</p><p>Non‐specific clinical signs—such as loss of appetite, reduced food and water intake, decreased general activity and vomiting—along with lower urinary tract signs, including stranguria and haematuria, were more frequently observed in obstructive cases (URO/Ob and FIC/Ob; see Figure <xref rid="vms370968-supinfo-0001" ref-type="">S3</xref>). Periuria was more commonly reported in the FIC groups, whereas pollakiuria was more prevalent in the non‐obstructive groups (URO/Non‐Ob and FIC/Non‐Ob). Behavioural signs, including fear, anxiety, tension, aggression, excessive grooming or licking and reduced play and social interaction, were more pronounced in the URO/Ob, FIC/Ob and FIC/Non‐Ob groups. Urine spraying was significantly more common in the FIC/Non‐Ob group, compared to the others. Total MEMO scores were markedly higher in all FLUTD groups, with median scores of 28.27 (range: 8–54) in URO and 27.46 (range: 15–52) in FIC, compared to 2.6 (range: 1–4) in the control group.</p></sec><sec id="vms370968-sec-0230"><label>3.6</label><title>Biomarker Analysis Findings</title><p>In comparing serum and urine NGF and GAG concentrations between healthy cats and those with FLUTD, the following results were observed. Serum NGF (<italic toggle="yes">p</italic> &lt; 0.000) and urine NGF (<italic toggle="yes">p</italic> &lt; 0.002) concentrations were higher in the URO/Ob (61.82 ± 18.36 and 57.71 ± 18.55, respectively), FIC/Ob (60.46 ± 19.13 and 55.86 ± 17.31, respectively), and FIC/Non‐Ob (67.92 ± 16.45 and 63.79 ± 15.68, respectively) groups but not in the URO/Non‐Ob group (59.19 ± 21.46 and 54.02 ± 21.37, respectively). Serum GAG (<italic toggle="yes">p</italic> &lt; 0.005) and urine GAG (<italic toggle="yes">p</italic> &lt; 0.005) concentrations were lower in all groups except the URO/Ob group (61.69 ± 20.40 and 56.01 ± 20.92, respectively). A summary of biomarker concentrations is provided in Table <xref rid="vms370968-tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="vms370968-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Biomarker analysis results.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Parameters</th><th align="center" rowspan="1" colspan="1">URO/Ob (<italic toggle="yes">n</italic>: 47) mean ± SD</th><th align="center" rowspan="1" colspan="1">URO/Non‐Ob (<italic toggle="yes">n</italic>: 7) mean ± SD</th><th align="center" rowspan="1" colspan="1">FIC/Ob (<italic toggle="yes">n</italic>: 12) mean ± SD</th><th align="center" rowspan="1" colspan="1">FIC/Non‐Ob (<italic toggle="yes">n</italic>: 14) mean ± SD</th><th align="center" rowspan="1" colspan="1">Control (<italic toggle="yes">n</italic>: 10) mean ± SD</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">NGF (urine) (ng/mL)</td><td align="center" rowspan="1" colspan="1">57.71 ± 18.55<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">54.02 ± 21.37<sup>AB</sup>
+</td><td align="center" rowspan="1" colspan="1">55.86 ± 17.31<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">63.79 ± 15.68<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">34.52 ± 0.74<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">0.002</td></tr><tr><td align="left" rowspan="1" colspan="1">NGF (serum) (ng/mL)</td><td align="center" rowspan="1" colspan="1">61.82 ± 18.36<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">59.19 ± 21.46<sup>AB</sup>
+</td><td align="center" rowspan="1" colspan="1">60.46 ± 19.13<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">67.92 ± 16.45<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">40.44 ± 0.87<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">0.0001</td></tr><tr><td align="left" rowspan="1" colspan="1">GAG (urine) (ng/L)</td><td align="center" rowspan="1" colspan="1">56.01 ± 20.92<sup>AB</sup>
+</td><td align="center" rowspan="1" colspan="1">42.18 ± 18.64<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">47.55 ± 16.66<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">41.17 ± 20.69<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">76.72 ± 12.05<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">0.005</td></tr><tr><td align="left" rowspan="1" colspan="1">GAG (serum) (ng/mL)</td><td align="center" rowspan="1" colspan="1">61.69 ± 20.40<sup>AB</sup>
+</td><td align="center" rowspan="1" colspan="1">44.60 ± 20.70<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">48.03 ± 17.54<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">50.05 ± 17.08<sup>B</sup>
+</td><td align="center" rowspan="1" colspan="1">79.33 ± 13.11<sup>A</sup>
+</td><td align="center" rowspan="1" colspan="1">0.0001</td></tr></tbody></table><table-wrap-foot><fn id="vms370968-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: A, B: AB test was used to explore the relationship between two datasets. Statistical difference was observed between A and B but no difference between A and AB and B and AB (<italic toggle="yes">p</italic> &lt; 0.05; Kruskal–Wallis test).</p></fn><fn id="vms370968-tbl3-note-0002"><p>Abbreviations: FIC, feline interstitial cystitis; GAG, glycosaminoglycan; NGF, nerve growth factor; Non‐Ob, non‐obstructive; Ob: obstructive, URO, urolithiasis.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms370968-sec-0240"><label>3.7</label><title>Evaluation of ROC Curves for Serum and Urine Biomarkers</title><p>In obstructive conditions, serum GAG (AUC = 0.693; optimal cut‐off = 42.18, with 83% sensitivity and 41.7% specificity) and urine GAG (AUC = 0.629; optimal cut‐off = 42.67, with 76.6% sensitivity and 50% specificity) demonstrated better clinical performance than NGF in distinguishing URO/Ob from FIC/Ob cases (Table <xref rid="vms370968-tbl-0002" ref-type="table">2</xref>). Conversely, in non‐obstructive conditions, serum NGF (AUC = 0.622; optimal cut‐off = 66.54, with 64.3% sensitivity and 71.4% specificity) and urine NGF (AUC = 0.612; optimal cut‐off = 62.73, with 64.3% sensitivity and 71.4% specificity) were more effective than GAG in differentiating FIC/Non‐Ob from URO/Non‐Ob cases. ROC analysis results are presented in Tables <xref rid="vms370968-tbl-0004" ref-type="table">4</xref> and <xref rid="vms370968-tbl-0005" ref-type="table">5</xref>, with ROC curves shown in Figures <xref rid="vms370968-fig-0003" ref-type="fig">3</xref> and <xref rid="vms370968-fig-0004" ref-type="fig">4</xref>.</p><table-wrap position="float" id="vms370968-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>ROC analysis results of obstructive cases (URO/Ob vs. FIC/Ob).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Parameters</th><th rowspan="2" align="center" colspan="1">AUC</th><th rowspan="2" align="center" colspan="1">
+<p>Std. er.</p>
+</th><th rowspan="2" align="center" colspan="1">
+<italic toggle="yes">p</italic>‐value</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Asymp. %95 CI</th><th rowspan="2" align="center" colspan="1">Cut‐off</th><th rowspan="2" align="center" colspan="1">Sensitivity</th><th rowspan="2" align="center" colspan="1">Specifity</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">Lower bound</th><th align="center" rowspan="1" colspan="1">Upper bound</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">NGF urine (ng/mL)</td><td align="center" rowspan="1" colspan="1">0.532</td><td align="center" rowspan="1" colspan="1">0.099</td><td align="center" rowspan="1" colspan="1">0.735</td><td align="center" rowspan="1" colspan="1">0.338</td><td align="center" rowspan="1" colspan="1">0.726</td><td align="center" rowspan="1" colspan="1">43.45</td><td align="center" rowspan="1" colspan="1">83%</td><td align="center" rowspan="1" colspan="1">41.7%</td></tr><tr><td align="left" rowspan="1" colspan="1">GAG urine (ng/mL)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.629</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.082</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.169</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.469</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.790</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>42.67</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>76.6%</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>50%</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">NGF serum (ng/mL)</td><td align="center" rowspan="1" colspan="1">0.520</td><td align="center" rowspan="1" colspan="1">0.103</td><td align="center" rowspan="1" colspan="1">0.836</td><td align="center" rowspan="1" colspan="1">0.318</td><td align="center" rowspan="1" colspan="1">0.721</td><td align="center" rowspan="1" colspan="1">47.86</td><td align="center" rowspan="1" colspan="1">80.9%</td><td align="center" rowspan="1" colspan="1">41.7%</td></tr><tr><td align="left" rowspan="1" colspan="1">GAG serum (ng/mL)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.693</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.078</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.040</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.540</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.847</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>42.18</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>83%</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>41.7%</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms370968-tbl4-note-0001"><p>Abbreviations: AUC, area under curve; CI, confidence interval; GAG, glycosaminoglycan; NGF, nerve growth factor; Std. er, standard error. Bold values indicate statistically significant differences between groups (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vms370968-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>ROC analysis results of non‐obstruction cases (FIC/Non‐Ob vs. URO/Non‐Ob).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Parameters</th><th rowspan="2" align="center" colspan="1">AUC</th><th rowspan="2" align="center" colspan="1">
+<p>Std. er.</p>
+</th><th rowspan="2" align="center" colspan="1">
+<italic toggle="yes">p</italic>‐value</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Asymp. %95 CI</th><th rowspan="2" align="center" colspan="1">Cut‐off</th><th rowspan="2" align="center" colspan="1">Sensitivity</th><th rowspan="2" align="center" colspan="1">Specifity</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">Lower bound</th><th align="center" rowspan="1" colspan="1">Upper bound</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">NGF urine (ng/mL)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.612</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.134</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.412</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.350</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.875</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>62.73</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>64.3%</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>71.4%</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">GAG urine (ng/mL)</td><td align="center" rowspan="1" colspan="1">0.449</td><td align="center" rowspan="1" colspan="1">0.130</td><td align="center" rowspan="1" colspan="1">0.709</td><td align="center" rowspan="1" colspan="1">0.194</td><td align="center" rowspan="1" colspan="1">0.704</td><td align="center" rowspan="1" colspan="1">40.60</td><td align="center" rowspan="1" colspan="1">50%</td><td align="center" rowspan="1" colspan="1">57.1%</td></tr><tr><td align="left" rowspan="1" colspan="1">NGF serum (ng/mL)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.622</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.131</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.371</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.366</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.879</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>66.54</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>64.3%</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>71.4%</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">GAG serum (ng/mL)</td><td align="center" rowspan="1" colspan="1">0.592</td><td align="center" rowspan="1" colspan="1">0.141</td><td align="center" rowspan="1" colspan="1">0.502</td><td align="center" rowspan="1" colspan="1">0.316</td><td align="center" rowspan="1" colspan="1">0.868</td><td align="center" rowspan="1" colspan="1">42.13</td><td align="center" rowspan="1" colspan="1">64.3%</td><td align="center" rowspan="1" colspan="1">57.1%</td></tr></tbody></table><table-wrap-foot><fn id="vms370968-tbl5-note-0001"><p>Abbreviations: AUC, area under curve; CI, confidence interval; GAG, glycosaminoglycan; NGF, nerve growth factor; Std. er, standard error. Bold values indicate statistically significant differences between groups (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vms370968-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>ROC curve analysis of serum and urine NGF and GAG concentrations for differentiating URO/Ob and FIC/Ob groups. The AUC values were 0.520 (serum NGF), 0.532 (urine NGF), 0.693 (serum GAG) and 0.629 (urine GAG), indicating moderate diagnostic performance. Bold values indicate statistically significant differences between groups (<italic toggle="yes">p</italic> &lt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-12-e70968-g004.jpg"/></fig><fig position="float" fig-type="FIGURE" id="vms370968-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>ROC curve analysis of serum and urine NGF and GAG concentrations for differentiating FIC/Non‐Ob versus URO/Non‐Ob groups. The AUC values were 0.622 (serum NGF), 0.612 (urine NGF), 0.592 (serum GAG) and 0.449 (urine GAG), indicating limited to moderate diagnostic performance. Bold values indicate statistically significant differences between groups (<italic toggle="yes">p</italic> &lt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VMS3-12-e70968-g001.jpg"/></fig></sec></sec><sec id="vms370968-sec-0250"><label>4</label><title>Discussion</title><p>This study investigated the impact of urinary tract obstruction on bladder inflammation and tissue damage in cats with FIC or urolithiasis. Serum and urine concentrations of NGF and GAG were assessed, and their diagnostic sensitivity and specificity were evaluated. Comparative analyses revealed significant differences in serum and urine NGF and GAG concentrations among most groups, except for serum NGF in the URO/Non‐Ob group and urinary GAG in the URO/Ob group. These findings suggest that both biomarkers reflect bladder inflammation and tissue injury, largely independent of obstruction status. ROC analyses demonstrated that, in obstructive cases, urine GAG concentrations had greater diagnostic value than NGF in differentiating URO/Ob from FIC/Ob cases, highlighting GAG's clinical relevance as an indicator of urothelial barrier integrity and mucosal damage, features that are important for prognosis and therapeutic decision‐making in obstructive disease. Conversely, in non‐obstructive cases, serum and urine NGF concentrations outperformed GAG in distinguishing FIC/Non‐Ob from URO/Non‐Ob cases, supporting a stronger association between FIC and neurogenic bladder inflammation. Overall, serum and urine NGF may serve as useful markers of bladder inflammation and aid in differentiating FIC from urolithiasis in non‐obstructive presentations. Clinically, these findings suggest that incorporating NGF and GAG measurements into routine evaluation may improve diagnostic stratification and support more targeted management of cats presenting with FLUTD.</p><p>FLUTD is commonly associated with clinical signs such as stranguria, pollakiuria, haematuria and periuria (Forrester and Towell <xref rid="vms370968-bib-0014" ref-type="bibr">2015</xref>). In cats with FIC, these manifestations may be accompanied by stress‐related behavioural changes, including anxiety, aggression, fear and increased sensitivity to environmental stimuli (Stella et al. <xref rid="vms370968-bib-0039" ref-type="bibr">2011</xref>). In a previous study of 185 cats with FLUTD, stranguria (45.3%) and pollakiuria (11.9%) were the most frequently reported signs (Nururrozi et al. <xref rid="vms370968-bib-0032" ref-type="bibr">2020</xref>). In the present study, dysuria (73.75%), haematuria (68.75%), stranguria (66.25%), periuria (27.5%) and pollakiuria (17.5%) were the most commonly observed clinical findings among 80 cats with FLUTD, with these signs occurring predominantly in obstructive cases, particularly within the URO/Ob and FIC/Ob groups. Specifically, stranguria was common in both obstructive and non‐obstructive FIC cases, while dysuria was more prevalent in obstructive URO and FIC groups. Pyuria occurred more frequently in URO/Ob cats. The severity and distribution of these clinical findings are likely influenced by the degree and duration of obstruction, as well as the extent of urinary tract inflammation (Jones et al. <xref rid="vms370968-bib-0023" ref-type="bibr">2021</xref>). In the present study, these pathophysiological processes were also reflected in altered GAG and NGF concentrations as discussed below. In contrast to obstructive cases, periuria was more frequently reported in the FIC groups, possibly reflecting stress‐related behavioural disturbances such as urine marking, altered elimination patterns and increased attachment to owners (Barcelos et al. <xref rid="vms370968-bib-0003" ref-type="bibr">2018</xref>; Jones et al. <xref rid="vms370968-bib-0023" ref-type="bibr">2021</xref>). Pollakiuria was more commonly observed in non‐obstructive presentations. Collectively, these findings suggest that the severity and pattern of clinical signs in FLUTD are closely associated with the degree of underlying bladder inflammation and tissue damage (Dinler Ay et al. <xref rid="vms370968-bib-0011" ref-type="bibr">2021</xref>).</p><p>The pathophysiology of FIC is thought to involve dysregulation of the neuroendocrine axis, often triggered by environmental stressors. To address this, MEMO strategies have been recommended to help reduce stress‐related neuroendocrine activation and improve clinical outcomes in affected cats (Buffington et al. <xref rid="vms370968-bib-0007" ref-type="bibr">2006</xref>). In the present study, behavioural signs suggestive of stress including fear, anxiety, aggression, increased grooming or licking, reduced play and social interaction and urine spraying were observed more frequently in all FIC groups, compared to the URO group. These findings support the hypothesis that stress plays a central role in the development and clinical manifestation of FIC (Jones et al. <xref rid="vms370968-bib-0023" ref-type="bibr">2021</xref>). Behavioural complaints such as vocalisation, whining, crying, hiding and withdrawal observed across all groups were considered potentially indicative of pain (He et al. <xref rid="vms370968-bib-0019" ref-type="bibr">2022</xref>). The clinical presentation of cats with urolithiasis may vary depending on the location, number and composition of uroliths (Lulich and Osborne <xref rid="vms370968-bib-0027" ref-type="bibr">2009</xref>). In particular, non‐specific signs such as vomiting and anorexia, or even an absence of overt clinical signs, may be observed when calculi are located in the upper urinary tract (Osborne et al. <xref rid="vms370968-bib-0033" ref-type="bibr">2009</xref>). In this study, higher MEMO systemic sign scores observed in obstructed cats were likely associated with irritation and tissue damage caused by uroliths. Moreover, cats with urolithiasis exhibited higher overall MEMO scores than those with FIC, regardless of obstruction status, suggesting a greater stress‐related burden associated with the presence of uroliths. Living in multi‐cat households has previously been identified as a significant risk factor for the development of FLUTD (Lund et al. <xref rid="vms370968-bib-0028" ref-type="bibr">2016</xref>; Kim et al. <xref rid="vms370968-bib-0025" ref-type="bibr">2018</xref>). Consistent with these findings, the introduction of a new cat into the household was associated with an increase in FLUTD‐related clinical signs in approximately half of the cats in the present study (41/80, 51.25%). Based on MEMO scoring and anamnestic evaluation, these cats had previously been housed as single pets, suggesting that household change and increased competition may have contributed to stress‐related disease exacerbation. Collectively, these findings support the view that multi‐cat environments and household changes represent important risk factors for the development and exacerbation of FLUTD (Defauw et al. <xref rid="vms370968-bib-0010" ref-type="bibr">2011</xref>; Lund et al. <xref rid="vms370968-bib-0028" ref-type="bibr">2016</xref>; Kim et al. <xref rid="vms370968-bib-0025" ref-type="bibr">2018</xref>).</p><p>In cases of FLUTD, haematology and serum biochemistry analyses are crucial for excluding concurrent diseases and other conditions that may cause FLUTD symptoms. Typically, routine haematology and serum biochemistry results in cats with FIC are normal (He et al. <xref rid="vms370968-bib-0019" ref-type="bibr">2022</xref>). Diagnostic tests, including haematology and imaging, are also valuable in cases of urolithiasis. Additionally, in cases with obstruction, it is important to monitor changes such as azotemia, hyperphosphatemia, hypo‐ or hypercalcemia and hyperkalaemia (Culp et al. <xref rid="vms370968-bib-0009" ref-type="bibr">2016</xref>). In the present study, differences in Hb, RDW and ALB levels were observed among the CBC and serum biochemistry parameters. These mild increases in Hb, RDW and ALB observed in the URO/Non‐Ob, FIC/Non‐Ob and FIC/Ob groups, compared with the control group, may be associated with chronic inflammation or stress‐related physiological responses (He et al. <xref rid="vms370968-bib-0019" ref-type="bibr">2022</xref>); however, their clinical relevance appears limited. Non‐specific clinical signs, including anorexia, reduced food and water intake, decreased general activity and vomiting, were frequently noted in the URO/Ob and FIC/Ob groups. These signs are likely attributable to bladder distension secondary to obstruction, associated pain and the consequent anorexia and dehydration (Astuty et al. <xref rid="vms370968-bib-0001" ref-type="bibr">2020</xref>).</p><p>Ultrasonographic examination is a valuable diagnostic tool for identifying uroliths and/or obstructions in the urinary bladder and for differentiating the various causes of FLUTD (Vörös et al. <xref rid="vms370968-bib-0040" ref-type="bibr">1997</xref>). Frequently observed ultrasonographic findings in cats with urethral obstruction include sediment formation in the urinary bladder, thickening of the bladder wall, hyperechoic pericystic fat and pericystic effusions (Nevins et al. <xref rid="vms370968-bib-0031" ref-type="bibr">2015</xref>). Additionally, common ultrasonographic findings in non‐obstructive FLUTD include sediment accumulation in the urinary bladder and bladder wall thickening greater than 0.2 cm (Vörös et al. <xref rid="vms370968-bib-0040" ref-type="bibr">1997</xref>; Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>; Gülersoy and Maden <xref rid="vms370968-bib-0018" ref-type="bibr">2022</xref>). In the present study, ultrasonographic examination revealed acoustic shadowing and hyperechoic particles within the urinary bladder of cats in the URO/Ob and URO/Non‐Ob groups, whereas no significant ultrasonographic abnormalities were detected in the FIC/Ob group. Although the mean bladder wall thickness was greater in all FLUTD groups, compared with controls (0.14 cm), no statistically significant differences were identified among groups (<italic toggle="yes">p</italic> = 0.840). These findings are consistent with previous reports and highlight the limited ability of ultrasonography alone to distinguish between FLUTD subtypes with overlapping imaging features (Forrester and Towell <xref rid="vms370968-bib-0014" ref-type="bibr">2015</xref>; Buffington and Chew <xref rid="vms370968-bib-0006" ref-type="bibr">2017</xref>). Consequently, there is a clear need for adjunctive, non‐invasive biomarkers that reflect underlying bladder inflammation and tissue damage, thereby improving diagnostic discrimination, an objective addressed by the biomarker analyses presented below.</p><p>Neurotrophic growth factor (NGF) regulates the development and function of sensory neurons that transmit pain and also modulates the bladder reflex. NGF is produced by the smooth muscle and urothelial cells of the urinary bladder and can be detected in the urothelium, urine and serum (Westropp et al. <xref rid="vms370968-bib-0043" ref-type="bibr">2003</xref>). NGF has been shown to play a key role in pain modulation and the pathogenesis of IC/BPS through its neuromodulatory effects. Accordingly, NGF has been proposed as a potential contributor to urinary bladder diseases, including IC/BPS in humans and FIC in cats (Lucon et al. <xref rid="vms370968-bib-0026" ref-type="bibr">2010</xref>; Jayson and Seth 2013). A recent study further suggested that elevated serum NGF concentrations in cats with FIC may serve as a candidate biomarker for neurogenic inflammation and aid in the diagnosis of FIC. Moreover, NGF levels have been reported to be useful in the differential diagnosis of FIC and bacterial cystitis (BC) (Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>). As previously reported, decreased urinary NGF levels are associated with greater pain relief and favourable treatment outcomes. Additionally, loss of GAGs, linked to disruption of the bladder mucosal surface, contributes to the pathophysiology of IC/BPS in humans and FIC in cats. Notably, NGF concentrations were not elevated in the URO/Non‐Ob group in the present study. This finding suggests that NGF upregulation may be more specifically associated with FIC‐related neurogenic inflammation rather than with urolithiasis alone, thereby supporting its potential role in differentiating these conditions (Forrester and Towell <xref rid="vms370968-bib-0014" ref-type="bibr">2015</xref>; Jones et al. <xref rid="vms370968-bib-0023" ref-type="bibr">2021</xref>). Collectively, these observations contribute to a better understanding of the underlying mechanisms and may aid in the clinical monitoring of IC cases (Rubio‐Diaz et al. <xref rid="vms370968-bib-0037" ref-type="bibr">2009</xref>; Jones et al. <xref rid="vms370968-bib-0023" ref-type="bibr">2021</xref>; Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>). The GAG layer serves as a barrier that is crucial for preventing bacterial adhesion and providing physical protection to the urothelium. The decrease in the urothelial GAG layer results in increased bladder wall permeability (Buffington and Chew <xref rid="vms370968-bib-0006" ref-type="bibr">2017</xref>). Chronic FIC cases are reported to be characterised by decreased urinary GAG secretion. This reduction in GAG concentrations facilitates deeper urine penetration into the bladder urothelium, which can initiate the inflammatory process. Damage to the GAG layer in the urinary bladder of cats is considered both a causative and consequential factor in the development of FIC (Lucon et al. <xref rid="vms370968-bib-0026" ref-type="bibr">2010</xref>). A recent study (Gülersoy and Maden 2022) reported that urinary concentrations of GAG, IL‐12, NGF and tissue inhibitors of metalloproteinases‐2 (TIMP‐2) were higher in cats with FIC and BC, compared to healthy cats. In the present study, both serum and urine NGF levels were significantly elevated in the FIC/Ob, FIC/Non‐Ob and URO/Ob groups, compared to controls (<italic toggle="yes">p</italic> &lt; 0.002 for urine; <italic toggle="yes">p</italic> &lt; 0.0001 for serum). In contrast, GAG concentrations in both serum and urine were significantly reduced in the URO/Non‐Ob, FIC/Ob and FIC/Non‐Ob groups (<italic toggle="yes">p</italic> &lt; 0.005 for urine; <italic toggle="yes">p</italic> &lt; 0.0001 for serum). ROC analysis of the selected biomarkers indicated that NGF had limited utility for detecting obstruction in both serum and urine (AUC &lt; 0.600), whereas GAG demonstrated acceptable diagnostic performance in obstructive cases (AUC &gt; 0.600). In non‐obstructive cases, GAG was not a reliable marker (AUC &lt; 0.600), whereas NGF provided valuable diagnostic information (AUC &gt; 0.600; Tables <xref rid="vms370968-tbl-0004" ref-type="table">4</xref> and <xref rid="vms370968-tbl-0005" ref-type="table">5</xref>). Overall, these findings suggest that NGF may be useful for diagnosing non‐obstructive conditions, while GAG is more informative in obstructive cases. However, no statistically significant difference was detected in serum and urine NGF levels for the differential diagnosis of FIC and URO cases. Although these results support the use of serum NGF concentration as a potential biomarker for diagnosing FIC cases (Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>), they also suggest that neurogenic inflammation may develop in cases of urolithiasis, likely due to urothelial damage caused by irritation from the uroliths. This finding is further supported by the comparative ROC analysis in the present study. Moreover, based on ROC analysis (Table <xref rid="vms370968-tbl-0004" ref-type="table">4</xref>; urine and serum GAG AUC &gt; 0.600), urothelial damage appears to occur in obstructive cases regardless of aetiology (FIC or urolithiasis). These findings suggest that assessing GAG levels may be more valuable for monitoring treatment response or predicting prognosis than for initial diagnosis. Clinically, measuring serum and urine GAG concentrations could help evaluate the severity of urothelial injury and guide management decisions, even when the underlying cause of obstruction differs. In contrast, urine and serum NGF levels demonstrated acceptable diagnostic value in non‐obstructive cases (Table <xref rid="vms370968-tbl-0005" ref-type="table">5</xref>; AUC &gt; 0.600), indicating that NGF warrants further investigation as a potential marker for elucidating the pathophysiology of cystitis (Bartges <xref rid="vms370968-bib-0004" ref-type="bibr">2004</xref>; Culp et al. <xref rid="vms370968-bib-0009" ref-type="bibr">2016</xref>; Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>). Accordingly, the elevated serum and urine NGF concentrations observed in the FIC and URO/Ob groups, compared to the healthy control group, are likely associated with the severity of neuroinflammation in the urinary bladder. (Gülersoy and Maden 2022). Although statistically significant differences were observed (Tables <xref rid="vms370968-tbl-0004" ref-type="table">4</xref> and <xref rid="vms370968-tbl-0005" ref-type="table">5</xref>), the sensitivity and specificity values were modest, indicating limited diagnostic accuracy. Therefore, these biomarkers should not be considered standalone diagnostic tools but rather potential adjunctive markers that may support clinical evaluation.</p><p>A previous study reported serum and urine NGF cut‐off values of 7.74 and 7.31 ng/mL, respectively, which are lower than those observed in the present study. Because the earlier study used healthy cats as the comparison group, the higher cut‐off values here may reflect neuroinflammatory damage induced by uroliths, supporting the potential of NGF as a diagnostic and prognostic biomarker (Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>). Serum and urine GAG concentrations were decreased in all FIC groups, compared to healthy controls, suggesting increased urothelial permeability and confirming prior observations in chronic FIC cases (Buffington and Chew <xref rid="vms370968-bib-0006" ref-type="bibr">2017</xref>). In contrast, GAG levels in the URO/Ob group were comparable to controls, suggesting that acute mechanical obstruction alone may not immediately disrupt the urothelial GAG layer. Unlike FIC, which is characterised by chronic inflammation and epithelial dysfunction, obstructive urolithiasis may primarily involve luminal blockage rather than direct or sustained mucosal damage. Therefore, GAG depletion may be more closely associated with chronic inflammatory or epithelial injury rather than obstruction per se. The reduced GAG levels observed in the FIC/Non‐Ob, FIC/Ob and URO/Non‐Ob groups may indicate underlying urothelial barrier dysfunction, increased permeability, and a predisposition to further epithelial injury (Lucon et al. <xref rid="vms370968-bib-0026" ref-type="bibr">2010</xref>; Gülersoy and Maden 2022; Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>). Clinically, these findings suggest that measuring NGF and GAG levels could help identify and monitor urothelial damage, guide prognosis and inform management decisions in both FIC and urolith cases, regardless of obstruction (Lucon et al. <xref rid="vms370968-bib-0026" ref-type="bibr">2010</xref>; Buffington and Chew <xref rid="vms370968-bib-0006" ref-type="bibr">2017</xref>; Gulersoy et al. <xref rid="vms370968-bib-0016" ref-type="bibr">2022a</xref>).</p><p>Limitations of this study include the absence of histopathological and cystoscopic assessments to directly evaluate the extent of bladder damage and inflammation, which could have provided more definitive pathological confirmation. Additionally, although the MEMO evaluation was used as an indicator of stress, objective biochemical markers of stress—such as serum or urinary cortisol—were not measured, which may have strengthened the assessment of stress responses. Another consideration is the relatively high cost and limited clinical availability of NGF and GAG assays, which may currently restrict their routine diagnostic application despite their potential utility. Future studies incorporating histopathology, stress hormone evaluation and cost‐effectiveness analyses will help provide a more comprehensive understanding of the diagnostic and clinical value of these biomarkers in FLUTD.</p></sec><sec id="vms370968-sec-0260"><label>5</label><title>Conclusion</title><p>FLUTD cases commonly present with clinical signs such as dysuria, haematuria, stranguria, periuria and pollakiuria, with obstructive cases showing distinct symptom patterns, compared to FIC and non‐obstructive presentations. The present study demonstrates that serum and urine NGF concentrations are significantly elevated in FIC and provide moderate diagnostic accuracy in differentiating FIC from obstructive urolithiasis as supported by ROC analysis. Elevated NGF likely reflects bladder inflammation and neurogenic activity, consistent with its localisation in the bladder epithelium. Conversely, decreased urinary GAG concentrations, observed mainly in obstructive cases, correlate with urothelial damage and increased permeability. Together, NGF and GAG may serve as minimally invasive, adjunctive biomarkers that could aid in the differentiation of FLUTD subtypes when interpreted alongside clinical findings. Although the diagnostic performance of these biomarkers is modest, NGF and GAG may serve as supportive, minimally invasive markers that could complement conventional diagnostic approaches. Further studies with larger sample sizes are warranted to better define their clinical utility in differentiating FLUTD subtypes.</p></sec><sec id="vms370968-sec-0270"><title>Author Contributions</title><p>
+<bold>Mehmet Maden, Ahmet Sarıkaya</bold>: writing – original draft, writing – review and editing, investigation, data curation, software, formal analysis, conceptualisation, resources, project administration. <bold>Mehmet Maden, Erdem Gülersoy</bold>: writing – review and editing, validation, software, formal analysis, investigation, data curation. <bold>Hacer Marangoz, Zafer Sayın</bold>: writing – original draft, visualisation. <bold>Mehmet Maden, Erdem Gülersoy, Ahmet Sarıkaya</bold>: writing – original draft, visualisation. <bold>Mehmet Maden, Hacer Marangoz, Zafer Sayın</bold>: writing – review and editing, visualisation, resources.</p></sec><sec id="vms370968-sec-0290"><title>Funding</title><p>This study was supported by the Scientific Research Projects Coordinatorship of Selçuk University (SUBAPK, BAP, 23202030).</p></sec><sec id="vms370968-sec-0300"><title>Ethics Statement</title><p>This study was approved by the Selçuk University Animal Experiments Local Ethics Committee (Approval number: 2023/081). Also, all cat owners gave their consent before the commencement of the study. No experimental practices that will or can harm the animals or put their welfare at risk were done.</p><p>The study protocol was approved by the Faculty of Veterinary Medicine, Selçuk University Local Ethics Committee (Approval number: 2023/081). Informed consent was obtained from the owners of all cats enrolled in the study, and permissions were granted.</p></sec><sec sec-type="COI-statement" id="vms370968-sec-0310"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vms370968-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vms370968-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting File 1: vms370968‐sup‐0001‐figureS3.png</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e70968-s001.png" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vms370968-sec-0280"><title>Acknowledgements</title><p>All the authors acknowledge and thank their respective institutes and universities.</p></ack><sec sec-type="data-availability" id="vms370968-sec-0330"><title>Data Availability Statement</title><p>The data that support the study findings are available from the authors upon request.</p></sec><ref-list id="vms370968-bibl-0001"><title>References</title><ref id="vms370968-bib-0001"><mixed-citation publication-type="journal" id="vms370968-cite-0001">
+<string-name name-style="western">
+<surname>Astuty</surname>, <given-names>A. T. J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Tjahajati</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Nugroho</surname>
+</string-name>. <year>2020</year>. “<article-title>Detection of Feline Idiopathic Cystitis as the Cause of Feline Lower Urinary Tract Disease in Sleman Regency, Indonesia</article-title>.” <source>Veterinary World</source>
+<volume>13</volume>, no. <issue>6</issue>: <fpage>1108</fpage>–<lpage>1112</lpage>.<pub-id pub-id-type="pmid">32801561</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.14202/vetworld.2020.1108-1112</pub-id><pub-id pub-id-type="pmcid">PMC7396328</pub-id></mixed-citation></ref><ref id="vms370968-bib-0003"><mixed-citation publication-type="journal" id="vms370968-cite-0003">
+<string-name name-style="western">
+<surname>Barcelos</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>McPeake</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Affenzeller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Mills</surname>
+</string-name>. <year>2018</year>. “<article-title>Common Risk Factors for Urinary House Soiling (Periuria) in Cats and Its Differentiation: The Sensitivity and Specificity of Common Diagnostic Signs</article-title>.” <source>Frontiers in Veterinary Science</source>
+<volume>5</volume>: <fpage>108</fpage>.<pub-id pub-id-type="pmid">29892606</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2018.00108</pub-id><pub-id pub-id-type="pmcid">PMC5985598</pub-id></mixed-citation></ref><ref id="vms370968-bib-0004"><mixed-citation publication-type="journal" id="vms370968-cite-0004">
+<string-name name-style="western">
+<surname>Bartges</surname>, <given-names>J. W.</given-names>
+</string-name>
+<year>2004</year>. “<article-title>Diagnosis of Urinary Tract Infections</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>34</volume>, no. <issue>4</issue>: <fpage>923</fpage>–<lpage>933</lpage>.<pub-id pub-id-type="pmid">15223209</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2004.03.001</pub-id></mixed-citation></ref><ref id="vms370968-bib-0005"><mixed-citation publication-type="book" id="vms370968-cite-0005">
+<string-name name-style="western">
+<surname>Bartges</surname>, <given-names>J. W.</given-names>
+</string-name>
+<year>2011</year>. “<part-title>Urinary Saturation Testing</part-title>.” In <source>Nephrology and Urology of Small Animals</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bartges</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Polzin</surname>
+</string-name>
+</person-group>, <fpage>75</fpage>–<lpage>85</lpage>. <publisher-name>Wiley‐Blackwell</publisher-name>.</mixed-citation></ref><ref id="vms370968-bib-0006"><mixed-citation publication-type="book" id="vms370968-cite-0006">
+<string-name name-style="western">
+<surname>Buffington</surname>, <given-names>C. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Chew</surname>
+</string-name>. <year>2017</year>. “<part-title>Management of Non‐Obstructive Idiopathic/Interstitial Cystitis in Cats</part-title>.” In <source>BSAVA manual of Canine and Feline Nephrology and Urology</source>, <edition>3rd ed</edition>., edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Elliott</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G. F.</given-names>
+<surname>Grauer</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Westropp</surname>
+</string-name>
+</person-group>, <fpage>317</fpage>–<lpage>327</lpage>
+<publisher-name>BSAVA Library</publisher-name>.</mixed-citation></ref><ref id="vms370968-bib-0007"><mixed-citation publication-type="journal" id="vms370968-cite-0007">
+<string-name name-style="western">
+<surname>Buffington</surname>, <given-names>C. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Westropp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Chew</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. R.</given-names>
+<surname>Bolus</surname>
+</string-name>. <year>2006</year>. “<article-title>Clinical Evaluation of Multimodal Environmental Modification (MEMO) in the Management of Cats With Idiopathic Cystitis</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>8</volume>, no. <issue>4</issue>: <fpage>261</fpage>–<lpage>268</lpage>.<pub-id pub-id-type="pmid">16616567</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2006.02.002</pub-id><pub-id pub-id-type="pmcid">PMC10822542</pub-id></mixed-citation></ref><ref id="vms370968-bib-0008"><mixed-citation publication-type="book" id="vms370968-cite-0008">
+<string-name name-style="western">
+<surname>Chew</surname>, <given-names>D. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A. T.</given-names>
+<surname>Buffington</surname>
+</string-name>. <year>2013</year>. “<part-title>Pandora Syndrome: It's More Than Just the bladder</part-title>.” <source>American Association of Feline Practitioners Conference</source>. <publisher-name>Dallas, Texas</publisher-name>, <volume>September</volume>, no. <issue>26</issue>: <fpage>75</fpage>–<lpage>83</lpage>.</mixed-citation></ref><ref id="vms370968-bib-0009"><mixed-citation publication-type="journal" id="vms370968-cite-0009">
+<string-name name-style="western">
+<surname>Culp</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Palm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hsueh</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Outcome in Cats With Benign Ureteral Obstructions Treated by Means of Ureteral Stenting Versus Ureterotomy</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>249</volume>: <fpage>1292</fpage>–<lpage>1300</lpage>.<pub-id pub-id-type="pmid">27875083</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.249.11.1292</pub-id></mixed-citation></ref><ref id="vms370968-bib-0010"><mixed-citation publication-type="journal" id="vms370968-cite-0010">
+<string-name name-style="western">
+<surname>Defauw</surname>, <given-names>P. A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Van de Maele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Duchateau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. E.</given-names>
+<surname>Polis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Saunders</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Daminet</surname>
+</string-name>. <year>2011</year>. “<article-title>Risk Factors and Clinical Presentation of Cats With Feline Idiopathic Cystitis</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>13</volume>: <fpage>967</fpage>–<lpage>975</lpage>.<pub-id pub-id-type="pmid">22075439</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2011.08.001</pub-id><pub-id pub-id-type="pmcid">PMC10832981</pub-id></mixed-citation></ref><ref id="vms370968-bib-0011"><mixed-citation publication-type="journal" id="vms370968-cite-0011">
+<string-name name-style="western">
+<surname>Dinler Ay</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Tuna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ulutaş</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Voyvoda</surname>
+</string-name>. <year>2021</year>. “<article-title>Clinicopathological Characteristics of Cats With Obstructive Lower Urinary Tract Disease in the Aydın Province (Turkey)</article-title>.” <source>Kocatepe Veterinary Journal</source>
+<volume>14</volume>, no. <issue>4</issue>: <fpage>474</fpage>–<lpage>481</lpage>.</mixed-citation></ref><ref id="vms370968-bib-0012"><mixed-citation publication-type="journal" id="vms370968-cite-0012">
+<string-name name-style="western">
+<surname>Dorsch</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Remer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sauter‐Louis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hartmann</surname>
+</string-name>. <year>2014</year>. “<article-title>Feline Lower Urinary Tract Disease in a German Cat Population: A Retrospective Analysis of Demographic Data, Causes and Clinical Signs</article-title>.” <source>Tierarztl Prax Ausg K Kleintiere Heimtiere</source>
+<volume>42</volume>, no. <issue>4</issue>: <fpage>231</fpage>–<lpage>239</lpage>.<pub-id pub-id-type="pmid">25119631</pub-id>
+</mixed-citation></ref><ref id="vms370968-bib-0013"><mixed-citation publication-type="journal" id="vms370968-cite-0013">
+<string-name name-style="western">
+<surname>Forrester</surname>, <given-names>S. D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Roudebush</surname>
+</string-name>. <year>2007</year>. “<article-title>Evidence‐Based Management of Feline Lower Urinary Tract Disease</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>37</volume>: <fpage>533</fpage>–<lpage>558</lpage>.<pub-id pub-id-type="pmid">17466755</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2007.01.009</pub-id></mixed-citation></ref><ref id="vms370968-bib-0014"><mixed-citation publication-type="journal" id="vms370968-cite-0014">
+<string-name name-style="western">
+<surname>Forrester</surname>, <given-names>S. D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T. L.</given-names>
+<surname>Towell</surname>
+</string-name>. <year>2015</year>. “<article-title>Feline Idiopathic Cystitis</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>45</volume>, no. <issue>4</issue>: <fpage>783</fpage>–<lpage>806</lpage>.<pub-id pub-id-type="pmid">25813400</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2015.02.007</pub-id></mixed-citation></ref><ref id="vms370968-bib-0015"><mixed-citation publication-type="journal" id="vms370968-cite-0015">
+<string-name name-style="western">
+<surname>Gomes</surname>, <given-names>V. D. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Ariza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Borges</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>Schulz</surname>
+<suffix>Jr.</suffix>
+</string-name>, and <string-name name-style="western">
+<given-names>M. C. S.</given-names>
+<surname>Fioravanti</surname>
+</string-name>. <year>2018</year>. “<article-title>Risk Factors Associated With Feline Urolithiasis</article-title>.” <source>Veterinary Research Communications</source>
+<volume>42</volume>, no. <issue>1</issue>: <fpage>87</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">29340849</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11259-018-9710-8</pub-id></mixed-citation></ref><ref id="vms370968-bib-0016"><mixed-citation publication-type="journal" id="vms370968-cite-0016">
+<string-name name-style="western">
+<surname>Gulersoy</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Parlak</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Sayin</surname>
+</string-name>. <year>2022a</year>. “<article-title>Comparative Evaluation of Selected Serum and Urine Biomarkers in Cats With Interstitial and Bacterial Cystitis</article-title>.” <source>Veterinary Clinical Pathology</source>
+<volume>52</volume>, no. <issue>1</issue>: <fpage>79</fpage>–<lpage>87</lpage>.<pub-id pub-id-type="pmid">36345051</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.13174</pub-id></mixed-citation></ref><ref id="vms370968-bib-0017"><mixed-citation publication-type="journal" id="vms370968-cite-0017">
+<string-name name-style="western">
+<surname>Gulersoy</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Parlak</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Sayin</surname>
+</string-name>. <year>2022b</year>. “<article-title>Diagnostic Effectiveness of Stress Biomarkers in Cats With Feline Interstitial and Bacterial Cystitis</article-title>.” <source>Veterinary Clinical Pathology</source>
+<volume>52</volume>, no. <issue>1</issue>: <fpage>88</fpage>–<lpage>96</lpage>.<pub-id pub-id-type="pmid">36436835</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.13173</pub-id></mixed-citation></ref><ref id="vms370968-bib-0018"><mixed-citation publication-type="journal" id="vms370968-cite-0018">
+<string-name name-style="western">
+<surname>Gülersoy</surname>, <given-names>E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maden</surname>
+</string-name>. <year>2022</year>. “<article-title>Feline Intersitiel Cystitis—Pandora Syndrome /Kedilerin İntersitisyel Sistitisi‐Pandora Sendromu</article-title>.” <source>Turkiye Klinikleri Journal of Veterinary Sciences</source>
+<volume>13</volume>, no. <issue>1</issue>: <fpage>20</fpage>–<lpage>29</lpage>. <pub-id pub-id-type="doi">10.5336/vetsci.2021-83003</pub-id>.</mixed-citation></ref><ref id="vms370968-bib-0019"><mixed-citation publication-type="journal" id="vms370968-cite-0019">
+<string-name name-style="western">
+<surname>He</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Hao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wang</surname>
+</string-name>. <year>2022</year>. “<article-title>Prevalence, Risk Factors, Pathophysiology, Potential Biomarkers and Management of Feline Idiopathic Cystitis: An Update Review</article-title>.” <source>Frontiers in Veterinary Science</source>
+<volume>9</volume>: <elocation-id>900847</elocation-id>.<pub-id pub-id-type="pmid">35812890</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2022.900847</pub-id><pub-id pub-id-type="pmcid">PMC9257190</pub-id></mixed-citation></ref><ref id="vms370968-bib-0020"><mixed-citation publication-type="journal" id="vms370968-cite-0020">
+<string-name name-style="western">
+<surname>Hesse</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Orzekowsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Frenk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Neiger</surname>
+</string-name>. <year>2012</year>. “<article-title>Epidemiological Data of Urinary Stones in Cats Between 1981 and 2008</article-title>.” <source>Tierarztl Prax Ausg K Kleintiere Heimtiere</source>
+<volume>40</volume>, no. <issue>2</issue>: <fpage>95</fpage>–<lpage>101</lpage>.<pub-id pub-id-type="pmid">22526813</pub-id>
+</mixed-citation></ref><ref id="vms370968-bib-0021"><mixed-citation publication-type="book" id="vms370968-cite-0021">
+<string-name name-style="western">
+<surname>Hosmer</surname>, <given-names>D. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lemeshow</surname>
+</string-name>. <year>2000</year>. <source>Applied Logistic Regression</source>. <edition>2nd ed.</edition>
+<publisher-name>John Wiley &amp; Sons</publisher-name>, <fpage>160</fpage>–<lpage>164</lpage>.</mixed-citation></ref><ref id="vms370968-bib-0022"><mixed-citation publication-type="journal" id="vms370968-cite-0022">
+<string-name name-style="western">
+<surname>Jayson</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Seth</surname>
+</string-name>. <year>2013</year>. “<article-title>Feline Idiopathic Cystitis Management</article-title>.” <source>Vet Times</source>
+<volume>43</volume>: <fpage>1</fpage>–<lpage>18</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.vettimes.co.uk" ext-link-type="uri">https://www.vettimes.co.uk</ext-link>.</mixed-citation></ref><ref id="vms370968-bib-0023"><mixed-citation publication-type="journal" id="vms370968-cite-0023">
+<string-name name-style="western">
+<surname>Jones</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Palmieri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Jackson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Allavena</surname>
+</string-name>. <year>2021</year>. “<article-title>Feline Idiopathic Cystitis: Pathogenesis, Histopathology and Comparative Potential</article-title>.” <source>Journal of Comparative Pathology</source>
+<volume>185</volume>: <fpage>18</fpage>–<lpage>29</lpage>.<pub-id pub-id-type="pmid">34119228</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2021.03.006</pub-id></mixed-citation></ref><ref id="vms370968-bib-0024"><mixed-citation publication-type="journal" id="vms370968-cite-0024">
+<string-name name-style="western">
+<surname>Kaul</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hartmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Reese</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dorsch</surname>
+</string-name>. <year>2020</year>. “<article-title>Recurrence Rate and Long‐Term Course of Cats With Feline Lower Urinary Tract Disease</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>22</volume>, no. <issue>6</issue>: <fpage>544</fpage>–<lpage>556</lpage>.<pub-id pub-id-type="pmid">31322040</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X19862887</pub-id><pub-id pub-id-type="pmcid">PMC7252222</pub-id></mixed-citation></ref><ref id="vms370968-bib-0025"><mixed-citation publication-type="journal" id="vms370968-cite-0025">
+<string-name name-style="western">
+<surname>Kim</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Pfeiffer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Brodbelt</surname>
+</string-name>. <year>2018</year>. “<article-title>Epidemiological Study of Feline Idiopathic Cystitis in Seoul, South Korea</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>20</volume>, no. <issue>10</issue>: <fpage>913</fpage>–<lpage>921</lpage>.<pub-id pub-id-type="pmid">28967795</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X17734067</pub-id><pub-id pub-id-type="pmcid">PMC11129250</pub-id></mixed-citation></ref><ref id="vms370968-bib-0026"><mixed-citation publication-type="journal" id="vms370968-cite-0026">
+<string-name name-style="western">
+<surname>Lucon</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dreyfuss</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Silva</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Glycosaminoglycans in Bladder Biopsies and in Urine as Possible Biomarkers for Interstitial Cystitis/Bladder Pain Syndrome</article-title>.” <source>Urology</source>
+<volume>76</volume>: <fpage>S98</fpage>.</mixed-citation></ref><ref id="vms370968-bib-0027"><mixed-citation publication-type="journal" id="vms370968-cite-0027">
+<string-name name-style="western">
+<surname>Lulich</surname>, <given-names>J. P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Osborne</surname>
+</string-name>. <year>2009</year>. “<article-title>Changing Paradigms in the Diagnosis of Urolithiasis</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>39</volume>, no. <issue>1</issue>: <fpage>127</fpage>–<lpage>141</lpage>.<pub-id pub-id-type="pmid">19038652</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2008.10.005</pub-id></mixed-citation></ref><ref id="vms370968-bib-0028"><mixed-citation publication-type="journal" id="vms370968-cite-0028">
+<string-name name-style="western">
+<surname>Lund</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Saevik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. F.</given-names>
+<surname>Qystein</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Risk Factors for Idiopathic Cystitis in Norwegian Cats: A Matched Case‐Control Study</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>18</volume>: <fpage>483</fpage>–<lpage>491</lpage>.<pub-id pub-id-type="pmid">26018550</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X15587955</pub-id><pub-id pub-id-type="pmcid">PMC11185226</pub-id></mixed-citation></ref><ref id="vms370968-bib-0029"><mixed-citation publication-type="journal" id="vms370968-cite-0029">
+<string-name name-style="western">
+<surname>Mattoo</surname>, <given-names>T. K.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Spencer</surname>
+</string-name>. <year>2024</year>. “<article-title>Biomarkers for Urinary Tract Infection: Present and Future Perspectives</article-title>.” <source>Pediatric Nephrology</source>
+<volume>39</volume>, no. <issue>10</issue>: <fpage>2833</fpage>–<lpage>2844</lpage>.<pub-id pub-id-type="pmid">38483594</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00467-024-06321-9</pub-id></mixed-citation></ref><ref id="vms370968-bib-0030"><mixed-citation publication-type="book" id="vms370968-cite-0030">
+<string-name name-style="western">
+<surname>Mayer</surname>, <given-names>E. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Bushnell</surname>
+</string-name>. <year>2009</year>. “<part-title>Functional Pain Disorders: Time for a Paradigm Shift</part-title>.” In <source>Functional Pain Syndromes: Presentation and Pathophysiology</source>, 531–566. <publisher-name>IASP Press</publisher-name>.</mixed-citation></ref><ref id="vms370968-bib-0031"><mixed-citation publication-type="journal" id="vms370968-cite-0031">
+<string-name name-style="western">
+<surname>Nevins</surname>, <given-names>R.</given-names>, <suffix>Jr.</suffix>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Mai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Thomas</surname>
+</string-name>. <year>2015</year>. “<article-title>Associations Between Ultrasound and Clinical Findings in 87 Cats With Urethral Obstruction</article-title>.” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>56</volume>, no. <issue>4</issue>: <fpage>439</fpage>–<lpage>447</lpage>. <pub-id pub-id-type="doi">10.1111/Vru.12259</pub-id>.<pub-id pub-id-type="pmid">25850697</pub-id>
+</mixed-citation></ref><ref id="vms370968-bib-0032"><mixed-citation publication-type="journal" id="vms370968-cite-0032">
+<string-name name-style="western">
+<surname>Nururrozi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yanuartono</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sivananthan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Indarjulianto</surname>
+</string-name>. <year>2020</year>. “<article-title>Evaluation of Lower Urinary Tract Disease in the Yogyakarta Cat Population Indonesia</article-title>.” <source>Veterinary World</source>
+<volume>13</volume>, no. <issue>6</issue>: <fpage>1182</fpage>–<lpage>1186</lpage>.<pub-id pub-id-type="pmid">32801571</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.14202/vetworld.2020.1182-1186</pub-id><pub-id pub-id-type="pmcid">PMC7396331</pub-id></mixed-citation></ref><ref id="vms370968-bib-0033"><mixed-citation publication-type="journal" id="vms370968-cite-0033">
+<string-name name-style="western">
+<surname>Osborne</surname>, <given-names>C. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Lulich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Kruger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. K.</given-names>
+<surname>Ulrich</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Koehler</surname>
+</string-name>. <year>2009</year>. “<article-title>Analysis of 451,891 Canine Uroliths, Feline Uroliths, and Feline Urethral Plugs From 1981 to 2007: Perspectives From the Minnesota Urolith Center</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>39</volume>, no. <issue>1</issue>: <fpage>183</fpage>–<lpage>197</lpage>.<pub-id pub-id-type="pmid">19038658</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2008.09.011</pub-id></mixed-citation></ref><ref id="vms370968-bib-0034"><mixed-citation publication-type="journal" id="vms370968-cite-0034">
+<string-name name-style="western">
+<surname>Parys</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Yuzbasiyan‐Gurkan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Kruger</surname>
+</string-name>. <year>2018</year>. “<article-title>Serum Cytokine Profiling in Cats With Acute Idiopathic Cystitis</article-title>.” <source>Journal of Veterinary Internal Medicine</source>
+<volume>32</volume>: <fpage>274</fpage>–<lpage>279</lpage>.<pub-id pub-id-type="pmid">29356123</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15032</pub-id><pub-id pub-id-type="pmcid">PMC5787166</pub-id></mixed-citation></ref><ref id="vms370968-bib-0035"><mixed-citation publication-type="journal" id="vms370968-cite-0035">
+<string-name name-style="western">
+<surname>Picavet</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Vasseur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Vasseur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ponchon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Strubel</surname>
+</string-name>. <year>2019</year>. “<article-title>Urinary Tract Infection in Cats: Is This a Primary Problem?</article-title>” <source>Compendium: Continuing Education for Veterinarians</source>
+<volume>41</volume>, no. <issue>7</issue>: <fpage>1</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="vms370968-bib-0036"><mixed-citation publication-type="journal" id="vms370968-cite-0036">
+<string-name name-style="western">
+<surname>Piyarungsri</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tangtrongsup</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Thitaram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lekklar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kittinuntasilp</surname>
+</string-name>. <year>2020</year>. “<article-title>Prevalence and Risk Factors of Feline Lower Urinary Tract Disease in Chiang Mai, Thailand</article-title>.” <source>Scientific Reports</source>
+<volume>10</volume>: <fpage>1</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="pmid">31932653</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-019-56968-w</pub-id><pub-id pub-id-type="pmcid">PMC6957472</pub-id></mixed-citation></ref><ref id="vms370968-bib-0037"><mixed-citation publication-type="journal" id="vms370968-cite-0037">
+<string-name name-style="western">
+<surname>Rubio‐Diaz</surname>, <given-names>D. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Pozza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dimitrakov</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>A Candidate Serum Biomarker for Bladder Pain Syndrome/Interstitial Cystitis</article-title>.” <source>Analyst</source>
+<volume>134</volume>, no. <issue>6</issue>: <fpage>1133</fpage>–<lpage>1137</lpage>.<pub-id pub-id-type="pmid">19475139</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/b901736d</pub-id><pub-id pub-id-type="pmcid">PMC3852842</pub-id></mixed-citation></ref><ref id="vms370968-bib-0038"><mixed-citation publication-type="journal" id="vms370968-cite-0038">
+<string-name name-style="western">
+<surname>Savary</surname>, <given-names>K. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Price</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Vaden</surname>
+</string-name>. <year>2000</year>. “<article-title>Hypercalcemia in Cats: A Retrospective Study of 71 Cases (1991‐1997)</article-title>.” <source>Journal of Veterinary Internal Medicine</source>
+<volume>14</volume>: <fpage>184</fpage>–<lpage>189</lpage>.<pub-id pub-id-type="pmid">10772491</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2000)014&lt;0184:hicars&gt;2.3.co;2</pub-id></mixed-citation></ref><ref id="vms370968-bib-0039"><mixed-citation publication-type="journal" id="vms370968-cite-0039">
+<string-name name-style="western">
+<surname>Stella</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. K.</given-names>
+<surname>Lord</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Buffington</surname>
+</string-name>. <year>2011</year>. “<article-title>Sickness Behaviors in Response to Unusual External Events in Healthy Cats and Cats With Feline Interstitial Cystitis</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>238</volume>, no. <issue>1</issue>: <fpage>67</fpage>–<lpage>73</lpage>.<pub-id pub-id-type="pmid">21194324</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.238.1.67</pub-id><pub-id pub-id-type="pmcid">PMC3852887</pub-id></mixed-citation></ref><ref id="vms370968-bib-0040"><mixed-citation publication-type="journal" id="vms370968-cite-0040">
+<string-name name-style="western">
+<surname>Vörös</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wladár</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Marsi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Vrabély</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Fenyves</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Németh</surname>
+</string-name>. <year>1997</year>. “<article-title>Ultrasonographic Study of Feline Lower Urinary Tract Diseases: 32 Cases</article-title>.” <source>Acta Veterinaria Hungarica</source>
+<volume>45</volume>: <fpage>387</fpage>–<lpage>395</lpage>.<pub-id pub-id-type="pmid">9557316</pub-id>
+</mixed-citation></ref><ref id="vms370968-bib-0041"><mixed-citation publication-type="journal" id="vms370968-cite-0041">
+<string-name name-style="western">
+<surname>Westropp</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Delgado</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A. T.</given-names>
+<surname>Buffington</surname>
+</string-name>. <year>2019</year>. “<article-title>Chronic Lower Urinary Tract Signs in Cats: Current Understanding of Pathophysiology and Management</article-title>.” <source>The Veterinary Clinics of North America Small Animal Practice</source>
+<volume>49</volume>, no. <issue>2</issue>: <fpage>187</fpage>–<lpage>209</lpage>.<pub-id pub-id-type="pmid">30736893</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2018.11.001</pub-id></mixed-citation></ref><ref id="vms370968-bib-0042"><mixed-citation publication-type="journal" id="vms370968-cite-0042">
+<string-name name-style="western">
+<surname>Westropp</surname>, <given-names>J. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A. T.</given-names>
+<surname>Buffington</surname>
+</string-name>. <year>2004</year>. “<article-title>Feline Idiopathic Cystitis: Current Understanding of Pathophysiology and Management</article-title>.” <source>Veterinary Clinics of North America Small Animal Practice</source>
+<volume>34</volume>, no. <issue>4</issue>: <fpage>1043</fpage>–<lpage>1055</lpage>.<pub-id pub-id-type="pmid">15223215</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2004.03.002</pub-id></mixed-citation></ref><ref id="vms370968-bib-0043"><mixed-citation publication-type="journal" id="vms370968-cite-0043">
+<string-name name-style="western">
+<surname>Westropp</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Welk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Buffington</surname>
+</string-name>. <year>2003</year>. “<article-title>Small Adrenal Glands in Cats with Feline Interstitial Cystitis</article-title>.” <source>Urology Journal</source>
+<volume>170</volume>, no. <issue>6</issue>: <fpage>2494</fpage>–<lpage>2497</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.ju.0000095566.63870.66</pub-id><pub-id pub-id-type="pmid">14634458</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

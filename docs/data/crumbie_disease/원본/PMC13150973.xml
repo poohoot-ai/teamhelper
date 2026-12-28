@@ -1,0 +1,898 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="crve9572640" xml:lang="en" article-type="case-study" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Case Rep Vet Med</journal-id><journal-id journal-id-type="iso-abbrev">Case Rep Vet Med</journal-id><journal-id journal-id-type="pmc-domain-id">3461</journal-id><journal-id journal-id-type="pmc-domain">crvm</journal-id><journal-id journal-id-type="nlm-id">101586276</journal-id><journal-id journal-id-type="publisher-id">CRVE</journal-id><journal-title-group><journal-title>Case Reports in Veterinary Medicine</journal-title></journal-title-group><issn pub-type="ppub">2090-7001</issn><issn pub-type="epub">2090-701X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13150973</article-id><article-id pub-id-type="pmcid-ver">PMC13150973.1</article-id><article-id pub-id-type="pmcaid">13150973</article-id><article-id pub-id-type="pmcaiid">13150973</article-id><article-id pub-id-type="pmid">42110576</article-id><article-id pub-id-type="doi">10.1155/crve/9572640</article-id><article-id pub-id-type="publisher-id">CRVE9572640</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Dilated Cardiomyopathy Phenotype With Global (Four‐Chamber) Involvement in a Cat: Echocardiographic, Pathological, Histopathological, and Immunohistochemical Findings</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Romito</surname><given-names initials="G">Giovanni</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3927-1601</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>giovanni.romito2@unibo.it</email></address></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Costa</surname><given-names initials="A">Alessandra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-2689-8230</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Morini</surname><given-names initials="M">Maria</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5803-4487</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><contrib-group><contrib id="cr-0004" contrib-type="editor"><name name-style="western"><surname>Ramos</surname><given-names initials="DGDS">Dirceu Guilherme de Souza</given-names></name><address><email>dguilherme@ufj.edu.br</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Medical Sciences</named-content>, <institution>Alma Mater Studiorum–University of Bologna</institution>, <city>Ozzano dell′Emilia</city>, <country>Italy</country>
+</aff><pub-date pub-type="epub"><day>07</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">504377</issue-id><elocation-id>9572640</elocation-id><history><date date-type="rev-recd"><day>29</day><month>3</month><year>2026</year></date><date date-type="received"><day>03</day><month>3</month><year>2026</year></date><date date-type="accepted"><day>28</day><month>4</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 10:22:40.457"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Giovanni Romito et al. Case Reports in Veterinary Medicine published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CRVE-2026-9572640.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CRVE-2026-9572640.pdf"/><abstract><p>An 8‐year‐old castrated male Exotic Shorthair cat was referred due to the onset of abdominal effusion. Echocardiography revealed a dilated cardiomyopathy phenotype affecting both ventricles, associated with biatrial dilatation, left atrial dysfunction with spontaneous echocontrast, and right‐sided congestive heart failure. Additional diagnostic tests (thoracic radiographs, complete blood cell count, serum biochemistry, assessment of thyroid status, cardiac troponin I and plasma taurine concentrations, and urinalysis) ruled out secondary conditions able to cause a similar echocardiographic phenotype. Despite prompt initiation of cardiac therapy (furosemide, pimobendan, clopidogrel, and rivaroxaban) and subsequent hospitalization for further medical support, the cat′s clinical condition deteriorated, ultimately leading to euthanasia. Postmortem examination revealed extensive areas of myofiber thinning with a wavy appearance in both ventricles, closely resembling the attenuated wavy fiber pattern described in dogs affected by dilated cardiomyopathy. Additionally, multifocal replacement of myofibers by adipose tissue was found in both atria. Immunohistochemical analysis showed abnormal expression patterns of desmin, vimentin, and connexin 43, similar to those previously reported in humans and dogs with dilated cardiomyopathy. Given the thorough antemortem and postmortem investigations and the associated findings, a rare case of feline dilated cardiomyopathy with biventricular and biatrial involvement was diagnosed.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">cardiac histopathology</kwd><kwd id="kwd-0002">congestive heart failure</kwd><kwd id="kwd-0003">echocardiography</kwd><kwd id="kwd-0004">feline</kwd><kwd id="kwd-0005">myocardial failure</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Universita di Bologna</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>CRUI-CARE agreement</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="1"/><ref-count count="36"/><page-count count="9"/><word-count count="4001"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.6 mode:remove_FC converted:07.05.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="crve9572640-cit-2001">
+<string-name name-style="western">
+<surname>Romito</surname>, <given-names>Giovanni</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Costa</surname>, <given-names>Alessandra</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morini</surname>, <given-names>Maria</given-names>
+</string-name>, 
+<article-title>Dilated Cardiomyopathy Phenotype With Global (Four‐Chamber) Involvement in a Cat: Echocardiographic, Pathological, Histopathological, and Immunohistochemical Findings</article-title>, 
+<source>Case Reports in Veterinary Medicine</source>, <volume>2026</volume>, <elocation-id>9572640</elocation-id>, 9 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/crve/9572640</pub-id>
+<pub-id pub-id-type="pmcid">PMC13150973</pub-id><pub-id pub-id-type="pmid">42110576</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Dirceu Guilherme de Souza Ramos</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>In human and veterinary medicine, the dilated cardiomyopathy (DCM) phenotype is primarily characterized echocardiographically by left ventricular (LV) systolic dysfunction, with LV wall thickness often remaining within normal limits, typically progressing to LV and left atrial (LA) dilation [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0003" ref-type="bibr">3</xref>]. In dogs, this phenotype is relatively common and may be primary or secondary to various conditions, including metabolic (hypothyroidism; hypoadrenocorticism), nutritional (taurine deficiency; grain‐free diets), toxic (doxorubicin‐induced cardiotoxicity), inflammatory (myocarditis), or tachycardia‐induced (namely, tachycardiomyopathy) [<xref rid="bib-0003" ref-type="bibr">3</xref>–<xref rid="bib-0005" ref-type="bibr">5</xref>]. In this species, the primary form has been associated with several genetic abnormalities (e.g., mutation involving the pyruvate dehydrogenase kinase 4 gene and striatin gene in Doberman Pinschers and Boxers, respectively) and exhibits two main histopathological patterns: the attenuated wavy fiber type and the fatty infiltration–degenerative type [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>].</p><p>In contrast, diagnosis of a DCM phenotype in cats is uncommon [<xref rid="bib-0008" ref-type="bibr">8</xref>]. Specifically, the only form well documented in this species is that secondary to dietary taurine deficiency—first described in 1987 and now extremely rare due to taurine supplementation in commercial feline diets [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>]—whereas the description of other secondary forms (e.g., those due to myocarditis, sustained tachyarrhythmias leading to tachycardiomyopathy, or metabolic disorders) is mainly limited to sparse case reports [<xref rid="bib-0008" ref-type="bibr">8</xref>–<xref rid="bib-0014" ref-type="bibr">14</xref>]. Data on primary DCM in cats are even rarer, as the cases reported previously are predominantly based on a presumptive clinical diagnosis, often relying only on echocardiographic findings [<xref rid="bib-0015" ref-type="bibr">15</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>]. As a matter of fact, to date, cases of nondiet‐related DCM in which the clinical suspicion has been confirmed by a comprehensive postmortem examination are limited to a case report in a 10‐week‐old kitten [<xref rid="bib-0017" ref-type="bibr">17</xref>].</p><p>Therefore, this report is aimed at providing additional information on this still underdescribed but clinically relevant topic, by presenting for the first time in veterinary medicine a comprehensive set of clinical, cardiological, laboratory, pathological, histological, and immunohistological findings in an adult cat exhibiting a DCM phenotype of suspected primary origin.</p></sec><sec id="sec-0002"><title>2. Case Presentation</title><p>An 8‐year‐old castrated male Exotic Shorthair cat with a history of diet‐managed inflammatory bowel disease was referred for cardiologic evaluation due to the onset of an apparently unexplained abdominal effusion. This finding was identified via abdominal ultrasound performed by the referring veterinarian during routine monitoring of the extracardiac disorder. The patient was an indoor cat that was being fed a high‐quality, balanced, grain‐inclusive, gastrointestinal commercial diet<sup>1</sup> and was up to date with vaccinations. Apart from the chronic intestinal disorder, no other problems were present in the past medical history.</p><p>On referral, physical examination revealed a body condition score of 3/9, primarily attributed to the chronic intestinal disease, with a stable body weight of 2.5 kg compared with previous evaluations. Cardiac auscultation revealed an irregular rhythm due to the presence of some premature beats, with a mean heart rate of 200 beats/min. The remaining clinical parameters were unremarkable. Complete transthoracic echocardiography was subsequently performed according to standard techniques [<xref rid="bib-0018" ref-type="bibr">18</xref>], with the cat gently restrained in right and left recumbency without the need for sedation. The examination was performed by a board‐certified cardiologist, using an ultrasound unit equipped with phased‐array transducers of various frequencies and continuous electrocardiographic monitoring.<sup>2</sup> Echocardiography documented a DCM phenotype involving both ventricles, associated with mild, centrally directed mitral and tricuspid regurgitation of suspected functional origin (given the ventricular enlargement and absence of evident structural valvular abnormalities), biatrial dilation, LA dysfunction with spontaneous echocontrast, and ultrasonographic evidence of right‐sided congestive heart failure (caudal vena cava and hepatic vein congestion with mild abdominal effusion) (Table <xref rid="tbl-0001" ref-type="table">1</xref>; Figure <xref rid="fig-0001" ref-type="fig">1</xref>; Video <xref rid="sec-0010" ref-type="sec">S1</xref>–<xref rid="sec-0010" ref-type="sec">S2</xref>). Isolated ventricular premature complexes were documented electrocardiographically.<sup>3</sup> Additional tests included thoracic radiographs, a complete blood cell count, serum biochemistry, assessment of thyroid status and concentration of serum cardiac troponin I and plasma taurine, and urinalysis. Thoracic radiographs revealed only an increased cardiac silhouette size (Vertebral Heart Scale: 9.5) [<xref rid="bib-0019" ref-type="bibr">19</xref>]. Complete blood count, serum biochemistry, concentration of thyroid hormone, cardiac troponin I and plasma taurine, and urinalysis were overall unremarkable. Cardiac treatment was prescribed, including oral furosemide (1 mg/kg q12h), pimobendan (0.25 mg/kg q12h), clopidogrel (18.75 mg/cat q24h), and rivaroxaban (2.5 mg/cat q24h) [<xref rid="bib-0020" ref-type="bibr">20</xref>]. Daily monitoring of resting respiratory rate and scheduled rechecks were recommended to the owners, with the first follow‐up planned within 1 week.</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Selected echocardiographic findings.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Selected echocardiographic Parameters</th><th align="center" rowspan="1" colspan="1">Values<sup>#</sup>
+</th><th align="center" rowspan="1" colspan="1">Reference limits</th><th align="center" rowspan="1" colspan="1">References</th></tr></thead><tbody><tr><td colspan="4" align="left" rowspan="1">Left‐sided cardiac chambers</td></tr><tr><td align="left" rowspan="1" colspan="1">IVSd (mm)</td><td align="center" rowspan="1" colspan="1">3.5</td><td align="center" rowspan="1" colspan="1">2.6–4.5∗</td><td align="center" rowspan="1" colspan="1">a</td></tr><tr><td align="left" rowspan="1" colspan="1">LVFWd (mm)</td><td align="center" rowspan="1" colspan="1">3.4</td><td align="center" rowspan="1" colspan="1">2.5–4.4∗</td><td align="center" rowspan="1" colspan="1">a</td></tr><tr><td align="left" rowspan="1" colspan="1">LVDd (mm)</td><td align="center" rowspan="1" colspan="1">19.5</td><td align="center" rowspan="1" colspan="1">10.9–17.0∗</td><td align="center" rowspan="1" colspan="1">a</td></tr><tr><td align="left" rowspan="1" colspan="1">LVDs (mm)</td><td align="center" rowspan="1" colspan="1">17.5</td><td align="center" rowspan="1" colspan="1">4.8–11.2∗</td><td align="center" rowspan="1" colspan="1">a</td></tr><tr><td align="left" rowspan="1" colspan="1">LVFS (%)</td><td align="center" rowspan="1" colspan="1">10%</td><td align="center" rowspan="1" colspan="1">28–62∗</td><td align="center" rowspan="1" colspan="1">a</td></tr><tr><td align="left" rowspan="1" colspan="1">EPSS (mm)</td><td align="center" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">1.2 ± 0.5</td><td align="center" rowspan="1" colspan="1">b</td></tr><tr><td align="left" rowspan="1" colspan="1">LA/Ao</td><td align="center" rowspan="1" colspan="1">1.8</td><td align="center" rowspan="1" colspan="1">0.86–1.41∗</td><td align="center" rowspan="1" colspan="1">a</td></tr><tr><td align="left" rowspan="1" colspan="1">LAD (mm)</td><td align="center" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">&lt; 16</td><td align="center" rowspan="1" colspan="1">c</td></tr><tr><td align="left" rowspan="1" colspan="1">LAFS (%)</td><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">&gt; 25</td><td align="center" rowspan="1" colspan="1">c</td></tr><tr><td align="left" rowspan="1" colspan="1">Vmax‐Lau (cm/s)</td><td align="center" rowspan="1" colspan="1">16</td><td align="center" rowspan="1" colspan="1">&gt; 25</td><td align="center" rowspan="1" colspan="1">d</td></tr><tr><td colspan="4" align="left" rowspan="1">Right‐sided cardiac chambers</td></tr><tr><td align="left" rowspan="1" colspan="1">RAD (mm)</td><td align="center" rowspan="1" colspan="1">18.5</td><td align="center" rowspan="1" colspan="1">10.1–12.3</td><td align="center" rowspan="1" colspan="1">e</td></tr><tr><td align="left" rowspan="1" colspan="1">RVDd (mm)</td><td align="center" rowspan="1" colspan="1">13.5</td><td align="center" rowspan="1" colspan="1">6.7 ± 1.4</td><td align="center" rowspan="1" colspan="1">e</td></tr><tr><td align="left" rowspan="1" colspan="1">RVDs (mm)</td><td align="center" rowspan="1" colspan="1">9.5</td><td align="center" rowspan="1" colspan="1">3.4 ± 1.1</td><td align="center" rowspan="1" colspan="1">e</td></tr><tr><td align="left" rowspan="1" colspan="1">TAPSE (mm)</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">9.1 ± 1.4</td><td align="center" rowspan="1" colspan="1">e</td></tr><tr><td align="left" rowspan="1" colspan="1">Vmax‐RV S′ (cm/s)</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>
+<italic toggle="yes">Note:</italic> Number sign (<sup>#</sup>) denotes that the values reported in the table are the result of the mean of measurements performed over three consecutive cardiac cycles during phases of sinus rhythm. Asterisk (∗) denotes body weight–based reference limits (2.5 kg cats).</p></fn><fn id="note-0003"><p>Abbreviations: EPSS, mitral valve E‐point‐to‐septal separation; IVSds, end‐diastolic interventricular septum thickness; LA:Ao ratio, left atrium to aortic root ratio; LAD, left atrial anteroposterior diameter; LAFS, left atrial fractional shortening; LVDd, left ventricular end‐diastolic diameter; LVDs, left ventricular end‐systolic diameter; LVFS, left ventricular fractional shortening; LVFWd, end‐diastolic left ventricular wall thickness; RAD, right atrial anteroposterior diameter; RVDd, right ventricular end‐diastolic diameter; RVDs, right ventricular end‐systolic diameter; TAPSE, tricuspid annular plane systolic excursion; Vmax‐Lau, peak velocity of the left atrial auricle blood flow; Vmax‐RV S′, tissue Doppler imaging‐derived peak of the systolic longitudinal myocardial motion velocity recorded at the lateral tricuspid annulus.</p></fn><fn id="note-0004"><p>
+<sup>a</sup>J. Häggström, Å. O. Andersson, T. Falk, et al., “Effect of Body Weight on Echocardiographic Measurements in 19,866 Pure‐Bred Cats With or Without Heart Disease”, Journal of Veterinary Internal Medicine, 30 (2016), 1601–1611, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1111/jvim.14569" ext-link-type="uri">10.1111/jvim.14569</ext-link>.</p></fn><fn id="note-0005"><p>
+<sup>b</sup>A. Brahmwar, P. Hase, R. Gaikwad, et al., “M‐Mode Echocardiographic Studies in Healthy Cats”, Indian Journal of Veterinary Sciences and Biotechnology, 20 (2024), 120–123, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.48165/ijvsbt.20.3.24" ext-link-type="uri">10.48165/ijvsbt.20.3.24</ext-link>.</p></fn><fn id="note-0006"><p>
+<sup>c</sup>A. Machado, C. Partington, J. Silva, et al., “Left Atrial Fractional Shortening in Cats: A Comparison Between Two Echocardiographic Views”, Journal of Veterinary Cardiology 55 (2024), 38–47, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1016/j.jvc.2024.08.002" ext-link-type="uri">10.1016/j.jvc.2024.08.002</ext-link>.</p></fn><fn id="note-0007"><p>
+<sup>d</sup>K. E. Schober, I. Maerz, “Doppler Echocardiographic Assessment of Left Atrial Appendage Flow Velocities in Normal Cats”, Journal of Veterinary Cardiology, 7 (2005), 15–25, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1016/j.jvc.2004.11.001" ext-link-type="uri">10.1016/j.jvc.2004.11.001</ext-link>.</p></fn><fn id="note-0008"><p>
+<sup>e</sup>L. C. Visser, C. Q. Sloan, J. A. Stern, “Echocardiographic Assessment of Right Ventricular Size and Function in Cats With Hypertrophic Cardiomyopathy”, Journal of Veterinary Internal Medicine 31 (2017), 668–677, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1111/jvim.14688" ext-link-type="uri">10.1111/jvim.14688</ext-link>
+</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>(A) Two‐dimensional right parasternal long‐axis view optimized for visualization of both atria. Note the biatrial dilation. (B, C) M‐mode echocardiographic images obtained from a right parasternal short‐axis view at the levels of the papillary muscles and mitral valve, respectively. Note the biventricular dilation and hypokinesia, more evident in the left ventricle, as demonstrated by the significantly reduced excursion of the left ventricular walls during systole and an increased mitral valve E‐point‐to‐septal separation. (D) Two‐dimensional right parasternal short‐axis view at the level of the aortic root. Note the increased left atrium to aortic root ratio. (E) M‐mode echocardiographic findings obtained from a right parasternal short‐axis view at the aortic root level. Note the reduced left atrial fractional shortening. (F) Two‐dimensional left parasternal view optimized for visualization of the left auricle. Note the dilation of this chamber (highlighted by white dotted lines) and the presence of spontaneous echocontrast. (G) Two‐dimensional left parasternal five‐chamber view optimized to visualize mild, centrally directed functional mitral regurgitation. (H) M‐mode echocardiographic findings obtained from a left parasternal view optimized for visualization of the right heart. Note the reduced tricuspid annular plane systolic excursion.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CRVE-2026-9572640-g003.jpg"/></fig><p>Regrettably, over the following days, the cat′s clinical condition progressively deteriorated at home, with decreased appetite and the onset of tachypnea. Consequently, 4 days after the initiation of cardiac therapy, the cat was returned to the hospital. On presentation, physical and diagnostic findings were consistent with bilateral congestive heart failure (abdominal effusion and diffuse pulmonary B‐lines) and cardiogenic shock (systolic arterial blood pressure measured using a high‐definition oscillometric device:<sup>4</sup> 86 mmHg; heart rate: 140 beats/min; rectal temperature: 32°C). The cat was hospitalized in the intensive care unit under continuous electrocardiographic monitoring, which demonstrated sinus rhythm intermittently interrupted by rare, isolated ventricular premature complexes. Intravenous furosemide (1 mg/kg at arrival, followed by five additional boluses at the same dose over the first day) and dobutamine (constant rate infusion 5 <italic toggle="yes">μ</italic>g/kg/min) were promptly administered. Additionally, a nasal cannula for oxygen supplementation was placed. Moreover, pimobendan, clopidogrel, and rivaroxaban were continued at the same dosages. Despite intensive care, the cat′s condition continued to worsen. The owner elected euthanasia on the second day of hospitalization.</p><p>A complete necropsy was performed. Moderate serous pleural and peritoneal effusions, consistent with transudate, were observed. Within the thoracic cavity, opening of the pericardium revealed a globoid, diffusely dilated heart. The lungs were enlarged and had a dark red parenchyma. Upon sectioning, a large amount of frothy fluid exuded from the parenchyma and lower airways. No macroscopically significant lesions were present in any of the other organs. The entire heart, along with representative samples from the lung, liver, kidney, pancreas, small and large intestine, and mesenteric lymph node, was immediately fixed in 10% buffered formalin. Following 48 h of formalin fixation, the heart was removed for further macroscopic examination and trimming. A base‐to‐apex–oriented cross‐section of the heart revealed moderate to marked biatrial dilatation with a rounded profile and thinning of the walls of both ventricles. Multiple myocardial tissue specimens were collected from both atria, the ventricular free walls of both ventricles, and the interventricular septum, then routinely processed for histology and stained with hematoxylin and eosin. Additional histochemical stains, including Masson′s trichrome and phosphotungstic acid hematoxylin, were performed to highlight connective tissue, as well as cross‐striations and intercalated discs of myocardial fibers, respectively. Immunohistochemical analyses (desmin [DES], vimentin, and connexin 43 [Cx43]<sup>5, 6, 7, 8</sup>), using the avidin–biotin–peroxidase method, were also performed on representative samples of the heart.</p><p>Histological examination of the heart revealed multifocal areas of myofiber thinning (&lt; 6 <italic toggle="yes">μ</italic>m in diameter) with a wavy appearance in the free walls of both ventricles and the interventricular septum, involving approximately half of the myocardial thickness overall. Moreover, multifocal clusters of contracted, hypereosinophilic myofibers displaying loss of striations, hyalinised sarcoplasm, and pyknotic nuclei—consistent with myofiber degeneration—were also observed in the LV myocardium. Focal replacement of myofibers by adipose tissue was noted in both atria (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). Additional findings included a slight increase in interstitial fibrous tissue, characterized by thin connective tissue septa that stained blue with Masson′s trichrome (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B).</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Histological findings. (A) Section of the right atrial myocardium. Multifocal fatty infiltration (asterisks) of the atrial wall surrounded by hypotrophic cardiomyocytes. Hematoxylin and eosin stain. Bar: 500 <italic toggle="yes">μ</italic>m. (B, C) Left and right ventricular myocardium, respectively. Myofibers are thin with a wavy appearance. Hematoxylin and eosin stain. Bar: 400 and 300 <italic toggle="yes">μ</italic>m, respectively. (D) Left ventricle. Note that the myofibers are thinner than normal and show a wavy arrangement (arrows). Hematoxylin and eosin stain. Bar: 300 <italic toggle="yes">μ</italic>m. (E) Right ventricle. Note the atrophied myofibers, which appear separated by clear spaces indicative of edematous fluid (asterisks). Hematoxylin and eosin stain. Bar: 350 <italic toggle="yes">μ</italic>m. (F, G) Signs of cardiomyocyte degeneration observed in the intraventricular septum. Note the histomorphologic changes in cardiomyocytes, including cytoplasmic vacuolization, fragmentation, and altered staining (arrowheads), along with scattered abnormal cell nuclei (arrows). Hematoxylin and eosin stain. Bars: 350 <italic toggle="yes">μ</italic>m. IVS, interventricular ventricular septum; RA, right atrium; LV, left ventricle; RV, right ventricle.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CRVE-2026-9572640-g002.jpg"/></fig><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Special histochemical and immunohistochemical stains from samples of the left and right ventricular myocardium. (A) Histochemical stain with hematoxylin–phosphotungstic acid highlights the disorganization and thinning of myofibers, as well as their wavy appearance. Inset: higher magnification detail. Bar: 500 and 50 <italic toggle="yes">μ</italic>m, respectively. (B) Cords of collagen (blue staining) are evident. Masson′s trichrome stain. Bar: 500 <italic toggle="yes">μ</italic>m. (C–E) Cytoplasmic expression of desmin in cardiomyocytes (brown staining). The cardiomyocytes are swollen and show irregular and weak desmin expression (C, arrows) or are free of desmin (D and E, arrows), with no visible cross‐striation. Overcolored aggregates of desmin are also visible (D, arrowheads). Hematoxylin counterstain. Bar: 300 (C, D) and 100 <italic toggle="yes">μ</italic>m (E). (F, G) Connexin 43 expression in control myocardial tissue from a healthy cat and the cat from the present report, respectively. In the affected cat, connexin 43 shows alterations in positivity (solid bands in contact zones), presented as granules in the cytoplasm and accumulation in the outer membrane periphery of the cardiomyocytes (lateralization). Hematoxylin counterstain. Bar: 300 <italic toggle="yes">μ</italic>m. (H) Note the abundant vimentin‐positive cells between cardiomyocytes, which is evidenced by the cytoplasmic expression (brown staining) in interstitial tissue. Hematoxylin counterstain. Bar: 500 <italic toggle="yes">μ</italic>m.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="CRVE-2026-9572640-g001.jpg"/></fig><p>Immunohistochemical analysis showed unusual expression patterns for both DES and Cx43, including areas with absent or reduced DES expression, occasional granular staining (DES and Cx43), and lateralization of Cx43 immunoreactivity (Figure <xref rid="fig-0003" ref-type="fig">3</xref>C–G). Vimentin disclosed a high number of immunoreactive cells between cardiomyocytes (Figure <xref rid="fig-0003" ref-type="fig">3</xref>H). No inflammatory infiltrates or other myocardial or valvular alterations were observed. Extracardiac findings included severe pulmonary capillary congestion associated with diffuse, pale eosinophilic alveolar transudate and a moderate number of hemosiderin‐laden macrophages. Additionally, there was mild, chronic lymphoplasmacytic enteritis.</p></sec><sec id="sec-0003"><title>3. Discussion</title><p>In cats, DCM is among the rarest acquired heart diseases, accounting for less than 5% of cases of feline cardiomyopathies [<xref rid="bib-0008" ref-type="bibr">8</xref>]. In addition to primary DCM, differential diagnoses for a DCM phenotype in this species currently include taurine deficiency, atypical presentation of other cardiomyopathies (end‐stage hypertrophic cardiomyopathy; arrhythmogenic cardiomyopathy with biventricular involvement), myocarditis, sustained tachyarrhythmias leading to tachycardiomyopathy, metabolic disorders (advanced hyperthyroidism; severe hypocalcemia), and rare genetic/familial disorders (endocardial fibroelastosis) [<xref rid="bib-0008" ref-type="bibr">8</xref>–<xref rid="bib-0014" ref-type="bibr">14</xref>]. Although the list of differential diagnoses reported above might suggest that the scientific literature on echocardiographic DCM phenotypes in cats is extensive, it is important to consider that, apart from the nutritional form, the description of other secondary forms is largely based on sporadic case reports [<xref rid="bib-0008" ref-type="bibr">8</xref>–<xref rid="bib-0014" ref-type="bibr">14</xref>]. Moreover, the data available to date on primary DCM in cats are mostly limited to publications in which the clinical suspicion was based solely on echocardiographic findings [<xref rid="bib-0015" ref-type="bibr">15</xref>, <xref rid="bib-0016" ref-type="bibr">16</xref>].</p><p>Accordingly, the present case appears to differ from previous feline literature, as a multimodal investigation was conducted both antemortem and postmortem, as performed in human [<xref rid="bib-0021" ref-type="bibr">21</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>] and canine cardiology when managing myocardial diseases [<xref rid="bib-0023" ref-type="bibr">23</xref>]. Thanks to this systematic approach, the findings obtained allowed the exclusion of the aforementioned differential diagnoses, supporting the hypothesis of a primary form of DCM. Specifically, the unremarkable findings on laboratory tests (complete blood count, serum biochemistry, and assessment of the concentration of thyroid hormone, cardiac troponin I, and plasma taurine) ruled out metabolic conditions capable of impairing LV systolic function. Moreover, the cardiological evaluation allowed the exclusion of sustained tachyarrhythmias, making tachycardiomyopathy unlikely. Additionally, postmortem examination revealed no signs indicative of hypertrophic or arrhythmogenic cardiomyopathy or myocarditis, making it unlikely that LV systolic dysfunction was the result of an atypical presentation of any of these conditions. Finally, a histological picture of endocardial fibroelastosis was ruled out [<xref rid="bib-0008" ref-type="bibr">8</xref>–<xref rid="bib-0014" ref-type="bibr">14</xref>].</p><p>Unlike in humans and dogs—two species in which various genetic abnormalities have been shown to contribute to the pathogenesis of primary DCM [<xref rid="bib-0024" ref-type="bibr">24</xref>]—causative mutations have not yet been identified in feline DCM (although a genetic contribution has been suggested in cats as well [<xref rid="bib-0025" ref-type="bibr">25</xref>]). Accordingly, in contrast to humans and dogs [<xref rid="bib-0006" ref-type="bibr">6</xref>], the clinical suspicion of a primary DCM phenotype in cats cannot currently be supported antemortem by genetic testing and may only be further confirmed through postmortem evaluation [<xref rid="bib-0008" ref-type="bibr">8</xref>], as done in the present report.</p><p>As previously stated, a thorough postmortem evaluation of the present case identified several findings critical for diagnostic characterization. However, it should be considered that, due to the paucity of data on pathological alterations in feline DCM, the interpretation of our findings—particularly the histopathological and immunohistochemical ones—relied in part on comparison with previously documented observations in human and canine DCM. In the cat from this report, the predominant LV histomorphologic features were consistent with those described in many dogs with primary DCM, specifically the attenuated wavy fiber type [<xref rid="bib-0007" ref-type="bibr">7</xref>]. This pathological pattern represents the main explanation of the LV systolic dysfunction observed echocardiographically. Interestingly, in the case here reported, the same pattern was documented not only in the LV free wall and interventricular septum but also in the right ventricle, explaining the concomitant right ventricular (RV) systolic dysfunction of our cat. In humans, primary DCM does not exclusively affect the left ventricle. Indeed, RV dysfunction can occur in 20%–65% of cases, not only as a result of left‐sided heart disease (e.g., type 2 pulmonary hypertension or RV hypoperfusion caused by LV failure), but also due to a primary process affecting the RV cardiomyocytes [<xref rid="bib-0026" ref-type="bibr">26</xref>, <xref rid="bib-0027" ref-type="bibr">27</xref>]. In contrast, the right ventricle has been largely overlooked in feline primary DCM, with only one prior report documenting its echocardiographic and pathological involvement in a kitten with a DCM phenotype of unknown origin [<xref rid="bib-0017" ref-type="bibr">17</xref>]. Beyond RV abnormalities, this report also highlights concomitant LA and right atrial involvement, with evidence of areas of adipose myofiber replacement. These findings likely explain the LA dysfunction identified on echocardiography. Pathological changes affecting both atria have been documented in human DCM [<xref rid="bib-0026" ref-type="bibr">26</xref>, <xref rid="bib-0028" ref-type="bibr">28</xref>]. Moreover, LA structural abnormalities have been described in dogs with DCM, including fatty infiltration [<xref rid="bib-0029" ref-type="bibr">29</xref>], as documented in the present case. Conversely, atrial pathology in feline DCM remains poorly documented to date. Therefore, our histological findings appear to be novel and add to the limited body of literature on this topic, indicating that feline DCM may involve not only the left ventricle but also other cardiac chambers, as reported in humans and dogs.</p><p>A final consideration concerns the immunohistochemical findings related to DES (an intermediate filament protein involved in cytoskeletal organization and maintenance of cardiomyocyte structural integrity), Cx43 (a gap junction protein expressed in the heart, involved in electrical conduction and coordinated contraction), and vimentin (an intermediate filament protein primarily produced by fibroblasts, endothelial cells, and smooth muscle cells, involved in cellular migration, adhesion, and division), proteins which play an essential structural, mechanical, and regulatory role in cardiac integrity [<xref rid="bib-0030" ref-type="bibr">30</xref>–<xref rid="bib-0034" ref-type="bibr">34</xref>]. Although comparison of our data with findings from other studies on feline DCM is limited by the lack of prior investigations on immunohistochemistry in cats with this cardiomyopathy, it is noteworthy that our results closely align with those reported in humans and dogs. Indeed, in these species, it has been demonstrated that DCM can be associated with decreased expression of DES and Cx43, along with an increased number of interstitial vimentin‐positive cells—abnormalities that may serve as a substrate predisposing affected subjects to ventricular dysfunction and arrhythmias [<xref rid="bib-0030" ref-type="bibr">30</xref>–<xref rid="bib-0034" ref-type="bibr">34</xref>]. Therefore, our findings may be useful to provide additional data to further deepen the comparison among human, canine, and feline DCM.</p><p>Data from the present case report should be interpreted in light of possible limitations, such as the lack of speckle‐tracking echocardiography to provide a more detailed assessment of LV and LA function [<xref rid="bib-0035" ref-type="bibr">35</xref>, <xref rid="bib-0036" ref-type="bibr">36</xref>], and immunohistochemical analyses limited to the investigation of DES, vimentin, and Cx43.</p></sec><sec id="sec-0005"><title>Funding</title><p>Open access publishing was facilitated by Universita di Bologna, as part of the Wiley–CRUI‐CARE agreement.</p></sec><sec sec-type="COI-statement" id="sec-0006"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="sec-0009"><title>Endnotes</title><p>
+<sup>1</sup>Gastrointestinal Biome, Hill′S Pet Nutrition Italia S.R.L., Roma, Italy.</p><p>
+<sup>2</sup>iE33 ultrasound system, Philips Healthcare, Monza, Italy.</p><p>
+<sup>3</sup>Cube ECG, Cardioline S.p.A., Caverano, Italy.</p><p>
+<sup>4</sup>petMAP graphic, Ramsey Medical Inc., Tampa, United States.</p><p>
+<sup>5</sup>Desmin (RD301), 1:250, Santa Cruz Biotechnology, Texas, United States.</p><p>
+<sup>6</sup>Vimentin (V9), 1:600, Santa Cruz Biotechnology, Texas, United States.</p><p>
+<sup>7</sup> Connexin 43 (F‐7), 1:250, Santa Cruz Biotechnology, Texas, United States.</p><p>
+<sup>8</sup> Vectastain, Vector Laboratories, Burlingame, United States.</p></sec><sec id="sec-0010"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 1</bold> Video S1: Transthoracic echocardiographic video clip obtained from a right parasternal long‐axis four‐chamber view. The video speed has been purposefully reduced to allow accurate observation of the global (four‐chamber) dilation and dysfunction. Of note, the hyperechoic area identifiable at the level of the parietal leaflet of the tricuspid valve is not attributable to an anatomical abnormality but is primarily the result of a setting‐related artifact.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CRVE-2026-9572640-s002.avi" mimetype="video" mime-subtype="x-msvideo" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="link-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information 2</bold> Video S2: Transthoracic echocardiographic video clip obtained from a right parasternal short‐axis view at the level of papillary muscles. Also in this case, the video speed has been purposefully reduced to allow accurate observation of the biventricular dilation and dysfunction.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CRVE-2026-9572640-s001.avi" mimetype="video" mime-subtype="x-msvideo" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0004"><title>Acknowledgments</title><p>The authors have nothing to report.</p></ack><sec sec-type="data-availability" id="sec-0008"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Pinto</surname>
+<given-names>Y. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Elliott</surname>
+<given-names>P. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arbustini</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adler</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Anastasakis</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Böhm</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Duboc</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gimeno</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Groote</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Imazio</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Heymans</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Klingel</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Komajda</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Limongelli</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Linhart</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mogensen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moon</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pieper</surname>
+<given-names>P. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Seferovic</surname>
+<given-names>P. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schueler</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zamorano</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Caforio</surname>
+<given-names>A. L. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Charron</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Proposal for a Revised Definition of Dilated Cardiomyopathy, Hypokinetic Non-Dilated Cardiomyopathy, and Its Implications for Clinical Practice: A Position Statement of the ESC Working Group on Myocardial and Pericardial Diseases</article-title>, <source>European Heart Journal</source>. (<year>2016</year>) <volume>37</volume>, no. 23, <fpage>1850</fpage>–<lpage>1858</lpage>, <pub-id pub-id-type="doi">10.1093/eurheartj/ehv727</pub-id>, 2-s2.0-84966475529, 26792875.<pub-id pub-id-type="pmid">26792875</pub-id>
+</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Echocardiography Group of Ultrasound Medicine Branch in Chinese Medical Association, Echocardiography Committee of Cardiovascular Branch in Chinese Medical Association</surname>
+</string-name>, <article-title>Guidelines for Echocardiographic Diagnosis of Cardiomyopathy: Recommendations From Echocardiography Group of Ultrasound Medicine Branch in Chinese Medical Association, Echocardiography Committee of Cardiovascular Branch in Chinese Medical Association</article-title>, <source>Advanced Ultrasound in Diagnosis and Therapy</source>. (<year>2022</year>) <volume>6</volume>, no. 2, <fpage>72</fpage>–<lpage>094</lpage>, <pub-id pub-id-type="doi">10.37015/AUDT.2022.210021</pub-id>.</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Wess</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Screening for Dilated Cardiomyopathy in Dogs</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2022</year>) <volume>40</volume>, <fpage>51</fpage>–<lpage>68</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2021.09.004</pub-id>.<pub-id pub-id-type="pmid">34732313</pub-id>
+</mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Gunasekaran</surname>
+<given-names>T.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sanders</surname>
+<given-names>R. A.</given-names>
+</string-name>, <article-title>Ventricular Systolic Dysfunction in Dogs Diagnosed With Hypoadrenocorticism</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2022</year>) <volume>41</volume>, <fpage>231</fpage>–<lpage>235</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2022.04.002</pub-id>, 35597068.<pub-id pub-id-type="pmid">35597068</pub-id>
+</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Romito</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Palatini</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sabetti</surname>
+<given-names>M. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cipone</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Myocardial Injury in Dogs: A Retrospective Analysis on Etiological, Echocardiographic, Electrocardiographic, Therapeutic, and Outcome Findings in 102 Cases</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2024</year>) <volume>53</volume>, <fpage>36</fpage>–<lpage>51</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2024.03.004</pub-id>, 38640640.<pub-id pub-id-type="pmid">38640640</pub-id>
+</mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Gaar-Humphreys</surname>
+<given-names>K. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Balducci</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pol</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dutton</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Genetic Basis of Dilated Cardiomyopathy in Dogs and Its Potential as a Bidirectional Model</article-title>, <source>Animals (Basel)</source>. (<year>2022</year>) <volume>12</volume>, no. 13.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani12131679</pub-id><pub-id pub-id-type="pmcid">PMC9265105</pub-id><pub-id pub-id-type="pmid">35804579</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Tidholm</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Häggström</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Borgarelli</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tarducci</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Canine Idiopathic Dilated Cardiomyopathy. Part I: Aetiology, Clinical Characteristics, Epidemiology and Pathology</article-title>, <source>Veterinary Journal</source>. (<year>2001</year>) <volume>162</volume>, no. 2, <fpage>92</fpage>–<lpage>107</lpage>, <pub-id pub-id-type="doi">10.1053/tvjl.2001.0571</pub-id>, 2-s2.0-85031480414, 11531394.<pub-id pub-id-type="pmid">11531394</pub-id>
+</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Kittleson</surname>
+<given-names>M. D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Côté</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>The Feline Cardiomyopathies: 3. Cardiomyopathies Other Than HCM</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2021</year>) <volume>23</volume>, no. 11, <fpage>1053</fpage>–<lpage>1067</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X211030218</pub-id>, 34693805.<pub-id pub-id-type="pmid">34693805</pub-id>
+<pub-id pub-id-type="pmcid">PMC8723175</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Pion</surname>
+<given-names>P. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kittleson</surname>
+<given-names>M. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rogers</surname>
+<given-names>Q. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Morris</surname>
+<given-names>J. G.</given-names>
+</string-name>, <article-title>Myocardial Failure in Cats Associated With Low Plasma Taurine: A Reversible Cardiomyopathy</article-title>, <source>Science</source>. (<year>1987</year>) <volume>237</volume>, no. 4816, <fpage>764</fpage>–<lpage>768</lpage>, <pub-id pub-id-type="doi">10.1126/science.3616607</pub-id>, 2-s2.0-0023224703, 3616607.<pub-id pub-id-type="pmid">3616607</pub-id>
+</mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Jacobs</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hutson</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dougherty</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kirmayer</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Congestive Heart Failure Associated With Hyperthyroidism in Cats</article-title>, <source>Journal of the American Veterinary Medical Association</source>. (<year>1986</year>) <volume>188</volume>, no. 1, <fpage>52</fpage>–<lpage>53</lpage>, <pub-id pub-id-type="doi">10.2460/javma.1986.188.01.52</pub-id>, 3944009.<pub-id pub-id-type="pmid">3944009</pub-id>
+</mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Ciaramella</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Basso</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Di Loria</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Piantedosi</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Arrhythmogenic Right Ventricular Cardiomyopathy Associated With Severe Left Ventricular Involvement in a Cat</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2009</year>) <volume>11</volume>, no. 1, <fpage>41</fpage>–<lpage>45</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2009.02.007</pub-id>, 2-s2.0-67649407285, 19473902.<pub-id pub-id-type="pmid">19473902</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Lie</surname>
+<given-names>A. R.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>MacDonald</surname>
+<given-names>K. A.</given-names>
+</string-name>, <article-title>Reversible Myocardial Failure in a Cat With Primary Hypoparathyroidism</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2013</year>) <volume>15</volume>, no. 10, <fpage>932</fpage>–<lpage>940</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X13480982</pub-id>, 2-s2.0-84884470271, 23492352.<pub-id pub-id-type="pmid">23492352</pub-id>
+<pub-id pub-id-type="pmcid">PMC11383159</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Yoshida</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chieh-Jen</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mandour</surname>
+<given-names>A. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hendawy</surname>
+<given-names>H. A. M. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Machida</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uemura</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tanaka</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Clinical and Necropsy Evaluation of Endocardial Fibroelastosis in a Mixed-Breed Cat With Left Side Heart Failure</article-title>, <source>Veterinární medicína</source>. (<year>2022</year>) <volume>67</volume>, no. 4, <fpage>212</fpage>–<lpage>217</lpage>, <pub-id pub-id-type="doi">10.17221/52/2021-VETMED</pub-id>, 39170803.<pub-id pub-id-type="pmid">39170803</pub-id>
+<pub-id pub-id-type="pmcid">PMC11334439</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Novo Matos</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sargent</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Silva</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Seo</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Spalla</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Borgeat</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Loureiro</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Simcock</surname>
+<given-names>I. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hutchinson</surname>
+<given-names>J. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arthurs</surname>
+<given-names>O. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Luis Fuentes</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Thin and Hypokinetic Myocardial Segments in Cats With Cardiomyopathy</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2023</year>) <volume>46</volume>, <fpage>5</fpage>–<lpage>17</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2023.02.002</pub-id>, 36893525.<pub-id pub-id-type="pmid">36893525</pub-id>
+</mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Ferasin</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sturgess</surname>
+<given-names>C. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cannon</surname>
+<given-names>M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Caney</surname>
+<given-names>S. M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gruffydd-Jones</surname>
+<given-names>T. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wotton</surname>
+<given-names>P. R.</given-names>
+</string-name>, <article-title>Feline Idiopathic Cardiomyopathy: A Retrospective Study of 106 Cats (1994-2001)</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2003</year>) <volume>5</volume>, no. 3, <fpage>151</fpage>–<lpage>159</lpage>, <pub-id pub-id-type="doi">10.1016/S1098-612X(02)00133-X</pub-id>, 2-s2.0-0038541704, 12765625.<pub-id pub-id-type="pmid">12765625</pub-id>
+<pub-id pub-id-type="pmcid">PMC10822492</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Brahmwar</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hase</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gaikwad</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Galdhar</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ingole</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Patil</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Dilated Cardiomyopathy in a Cat: Case Report</article-title>, <source>International Journal of Veterinary Sciences and Animal Husbandry</source>. (<year>2024</year>) <volume>9</volume>, <fpage>322</fpage>–<lpage>326</lpage>, <pub-id pub-id-type="doi">10.22271/veterinary.2024.v9.i1e.939</pub-id>.</mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Meijer</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aupperle-Lellbach</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Willems</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dirven</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Dilated Cardiomyopathy Phenotype in a 10-week-Old Oriental Shorthair Kitten</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2025</year>) <volume>59</volume>, <fpage>126</fpage>–<lpage>132</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2025.04.001</pub-id>, 40305901.<pub-id pub-id-type="pmid">40305901</pub-id>
+</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>W. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gaber</surname>
+<given-names>C. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jacobs</surname>
+<given-names>G. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kaplan</surname>
+<given-names>P. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lombard</surname>
+<given-names>C. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vet</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moise</surname>
+<given-names>N. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Moses</surname>
+<given-names>B. L.</given-names>
+</string-name>, <article-title>Recommendations for Standards in Transthoracic Two-Dimensional Echocardiography in the Dog and Cat. Echocardiography Committee of the Specialty of Cardiology, American College of Veterinary Internal Medicine</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>1993</year>) <volume>7</volume>, <fpage>247</fpage>–<lpage>252</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-1676.1993.tb01015.x</pub-id>, 2-s2.0-0027637997.<pub-id pub-id-type="pmid">8246215</pub-id>
+</mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Guglielmini</surname>
+<given-names>C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Diana</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Thoracic Radiography in the Cat: Identification of Cardiomegaly and Congestive Heart Failure</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2015</year>) <volume>17</volume>, <fpage>S87</fpage>–<lpage>S101</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2015.03.005</pub-id>, 2-s2.0-84954445855, 26776597.<pub-id pub-id-type="pmid">26776597</pub-id>
+</mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Lo</surname>
+<given-names>S. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Walker</surname>
+<given-names>A. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Georges</surname>
+<given-names>C. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>R. H. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Stern</surname>
+<given-names>J. A.</given-names>
+</string-name>, <article-title>Dual Therapy With Clopidogrel and Rivaroxaban in Cats With Thromboembolic Disease</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2022</year>) <volume>24</volume>, no. 4, <fpage>277</fpage>–<lpage>283</lpage>, <pub-id pub-id-type="doi">10.1177/1098612X211013736</pub-id>, 33966532.<pub-id pub-id-type="pmid">33966532</pub-id>
+<pub-id pub-id-type="pmcid">PMC8830184</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Grassi</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Campuzano</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Coll</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cazzato</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sarquella-Brugada</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rossi</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arena</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brugada</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brugada</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Oliva</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Update on the Diagnostic Pitfalls of Autopsy and Post-Mortem Genetic Testing in Cardiomyopathies</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2021</year>) <volume>22</volume>, no. 8, <pub-id pub-id-type="doi">10.3390/ijms22084124</pub-id>, 33923560.<pub-id pub-id-type="pmcid">PMC8074148</pub-id><pub-id pub-id-type="pmid">33923560</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Sorella</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Galanti</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iezzi</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gallina</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mohammed</surname>
+<given-names>S. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sekhri</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Akhtar</surname>
+<given-names>M. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Prasad</surname>
+<given-names>S. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chahal</surname>
+<given-names>C. A. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ricci</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Khanji</surname>
+<given-names>M. Y.</given-names>
+</string-name>, <article-title>Diagnosis and Management of Dilated Cardiomyopathy: A Systematic Review of Clinical Practice Guidelines and recommendations</article-title>, <source>Quality of Care &amp; Clinical Outcomes</source>. (<year>2025</year>) <volume>11</volume>, no. 2, <fpage>206</fpage>–<lpage>222</lpage>, <pub-id pub-id-type="doi">10.1093/ehjqcco/qcae109</pub-id>, 39674807.<pub-id pub-id-type="pmcid">PMC11879293</pub-id><pub-id pub-id-type="pmid">39674807</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Novo Matos</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Silva</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Regada</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rizzo</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Serena Beato</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Basso</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Hypertrophic Cardiomyopathy in a Dog: A Systematic Diagnostic Approach</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2024</year>) <volume>51</volume>, <fpage>1</fpage>–<lpage>8</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2023.10.002</pub-id>, 37967487.<pub-id pub-id-type="pmid">37967487</pub-id>
+</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Simpson</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Edwards</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ferguson-Mignan</surname>
+<given-names>T. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cobb</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mongan</surname>
+<given-names>N. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rutland</surname>
+<given-names>C. S.</given-names>
+</string-name>, <article-title>Genetics of Human and Canine Dilated Cardiomyopathy</article-title>, <source>International Journal of Genomics</source>. (<year>2015</year>) <volume>2015</volume>, <elocation-id>204823</elocation-id>, <pub-id pub-id-type="doi">10.1155/2015/204823</pub-id>, 2-s2.0-84938651723, 26266250.<pub-id pub-id-type="pmid">26266250</pub-id>
+<pub-id pub-id-type="pmcid">PMC4525455</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Lawler</surname>
+<given-names>D. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Templeton</surname>
+<given-names>A. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Monti</surname>
+<given-names>K. L.</given-names>
+</string-name>, <article-title>Evidence for Genetic Involvement in Feline Dilated Cardiomyopathy</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>1993</year>) <volume>7</volume>, no. 6, <fpage>383</fpage>–<lpage>387</lpage>, <pub-id pub-id-type="doi">10.1111/j.1939-1676.1993.tb01035.x</pub-id>, 2-s2.0-0027691094, 8114036.<pub-id pub-id-type="pmid">8114036</pub-id>
+</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Fitchett</surname>
+<given-names>D. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sugrue</surname>
+<given-names>D. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>MacArthur</surname>
+<given-names>C. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Oakley</surname>
+<given-names>C. M.</given-names>
+</string-name>, <article-title>Right Ventricular Dilated Cardiomyopathy</article-title>, <source>British Heart Journal</source>. (<year>1984</year>) <volume>51</volume>, no. 1, <fpage>25</fpage>–<lpage>29</lpage>, <pub-id pub-id-type="doi">10.1136/hrt.51.1.25</pub-id>, 6689917.<pub-id pub-id-type="pmid">6689917</pub-id>
+<pub-id pub-id-type="pmcid">PMC482305</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Manca</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nuzzi</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cannatà</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Castrichini</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bromage</surname>
+<given-names>D. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Luca</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stolfo</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schulz</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Merlo</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sinagra</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>The Right Ventricular Involvement in Dilated Cardiomyopathy: Prevalence and Prognostic Implications of the Often-Neglected Child</article-title>, <source>Heart Failure Reviews</source>. (<year>2022</year>) <volume>27</volume>, no. 5, <fpage>1795</fpage>–<lpage>1805</lpage>, <pub-id pub-id-type="doi">10.1007/s10741-022-10229-7</pub-id>, 35315505.<pub-id pub-id-type="pmid">35315505</pub-id>
+<pub-id pub-id-type="pmcid">PMC9388461</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Ohtani</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yutani</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nagata</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Koretsune</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hori</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kamada</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>High Prevalence of Atrial Fibrosis in Patients With Dilated Cardiomyopathy</article-title>, <source>Journal of the American College of Cardiology</source>. (<year>1995</year>) <volume>25</volume>, no. 5, <fpage>1162</fpage>–<lpage>1169</lpage>, <pub-id pub-id-type="doi">10.1016/0735-1097(94)00529-y</pub-id>, 2-s2.0-0028944187.<pub-id pub-id-type="pmid">7897130</pub-id>
+</mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Janus</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Noszczyk-Nowak</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nowak</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ciaputa</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kandefer-Gola</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pasławska</surname>
+<given-names>U.</given-names>
+</string-name>, <article-title>A Comparison of the Histopathologic Pattern of the Left Atrium in Canine Dilated Cardiomyopathy and Chronic Mitral Valve Disease</article-title>, <source>BMC Veterinary Research</source>. (<year>2016</year>) <volume>12</volume>, <pub-id pub-id-type="doi">10.1186/s12917-015-0626-z</pub-id>, 2-s2.0-84952769482.<pub-id pub-id-type="pmcid">PMC4700601</pub-id><pub-id pub-id-type="pmid">26728624</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Schaper</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Froede</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hein</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Buck</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hashizume</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Speiser</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Friedl</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bleese</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Impairment of the Myocardial Ultrastructure and Changes of the Cytoskeleton in Dilated Cardiomyopathy</article-title>, <source>Circulation</source>. (<year>1991</year>) <volume>83</volume>, no. 2, <fpage>504</fpage>–<lpage>514</lpage>, <pub-id pub-id-type="doi">10.1161/01.cir.83.2.504</pub-id>, 2-s2.0-0026099413, 1991369.<pub-id pub-id-type="pmid">1991369</pub-id>
+</mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Myocardial Cx43 Expression in the Cases of Sudden Death Due to Dilated Cardiomyopathy</article-title>, <source>Forensic Science International</source>. (<year>2006</year>) <volume>162</volume>, no. 1–3, <fpage>170</fpage>–<lpage>173</lpage>, <pub-id pub-id-type="doi">10.1016/j.forsciint.2006.06.044</pub-id>, 2-s2.0-33748574527, 16887310.<pub-id pub-id-type="pmid">16887310</pub-id>
+</mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Fontes</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>van Veen</surname>
+<given-names>T. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Bakker</surname>
+<given-names>J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>van Rijen</surname>
+<given-names>H. V. M.</given-names>
+</string-name>, <article-title>Functional Consequences of Abnormal Cx43 Expression in the Heart</article-title>, <source>Biochimica et Biophysica Acta (BBA) - Biomembranes</source>. (<year>2012</year>) <volume>1818</volume>, no. 8, <fpage>2020</fpage>–<lpage>2029</lpage>, <pub-id pub-id-type="doi">10.1016/j.bbamem.2011.07.039</pub-id>, 2-s2.0-84861583863, 21839722.<pub-id pub-id-type="pmid">21839722</pub-id>
+</mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Pawlak</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gil</surname>
+<given-names>R. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kulawik</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pronicki</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Karkucińska-Więckowska</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Szymańska-Dębińska</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gil</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lagwinski</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Czarnowska</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Type of Desmin Expression in Cardiomyocytes—A Good Marker of Heart Failure Development in Idiopathic Dilated Cardiomyopathy</article-title>, <source>Journal of Internal Medicine</source>. (<year>2012</year>) <volume>272</volume>, no. 3, <fpage>287</fpage>–<lpage>297</lpage>, <pub-id pub-id-type="doi">10.1111/j.1365-2796.2012.02524.x</pub-id>, 2-s2.0-84865530600, 22292457.<pub-id pub-id-type="pmid">22292457</pub-id>
+</mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Janus</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kandefer-Gola</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ciaputa</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Noszczyk-Nowak</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pasławska</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tursi</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nowak</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>The Immunohistochemical Evaluation of Selected Markers in the Left Atrium of Dogs With End-Stage Dilated Cardiomyopathy and Myxomatous Mitral Valve Disease—A Preliminary Study</article-title>, <source>Irish Veterinary Journal</source>. (<year>2016</year>) <volume>69</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13620-016-0077-2</pub-id>, 2-s2.0-85000365366, 27980728.<pub-id pub-id-type="pmcid">PMC5134068</pub-id><pub-id pub-id-type="pmid">27980728</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Schoebel</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Friederich</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Eberhard</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feldhuetter</surname>
+<given-names>E. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wess</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Reference Intervals of Two-Dimensional Speckle Tracking-Derived Endocardial Global Longitudinal Strain Analysis in 132 Healthy Cats</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2025</year>) <volume>57</volume>, <fpage>39</fpage>–<lpage>46</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2024.11.001</pub-id>.<pub-id pub-id-type="pmid">39626372</pub-id>
+</mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Tohthong</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tosuwan</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Surachetpong</surname>
+<given-names>S. D.</given-names>
+</string-name>, <article-title>Left Atrial Stiffness as a Novel Echocardiographic Parameter of Atrial Dysfunction in Cats With Hypertrophic Cardiomyopathy: A Two-Dimensional Speckle-Tracking Study</article-title>, <source>Veterinary World</source>. (<year>2025</year>) <volume>18</volume>, no. 12, <fpage>4046</fpage>–<lpage>4055</lpage>, <pub-id pub-id-type="doi">10.14202/vetworld.2025.4046-4055</pub-id>, 41716159.<pub-id pub-id-type="pmid">41716159</pub-id>
+<pub-id pub-id-type="pmcid">PMC12913819</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

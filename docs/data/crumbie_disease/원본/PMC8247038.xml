@@ -1,0 +1,909 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Comp Oncol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Comp Oncol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101185242</journal-id><journal-id journal-id-type="publisher-id">VCO</journal-id><journal-title-group><journal-title>Veterinary and Comparative Oncology</journal-title></journal-title-group><issn pub-type="ppub">1476-5810</issn><issn pub-type="epub">1476-5829</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8247038</article-id><article-id pub-id-type="pmcid-ver">PMC8247038.1</article-id><article-id pub-id-type="pmcaid">8247038</article-id><article-id pub-id-type="pmcaiid">8247038</article-id><article-id pub-id-type="pmid">33211388</article-id><article-id pub-id-type="doi">10.1111/vco.12665</article-id><article-id pub-id-type="publisher-id">VCO12665</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Prevalence and potentially prognostic value of C‐circles associated with alternative lengthening of telomeres in canine appendicular osteosarcoma</article-title><alt-title alt-title-type="left-running-head">Bicanova et al.</alt-title></title-group><contrib-group><contrib id="vco12665-cr-0001" contrib-type="author"><name name-style="western"><surname>Bicanova</surname><given-names initials="L">Ludmila</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5262-489X</contrib-id><xref ref-type="aff" rid="vco12665-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="vco12665-cr-0002" contrib-type="author"><name name-style="western"><surname>Kreilmeier‐Berger</surname><given-names initials="T">Theresa</given-names></name><xref ref-type="aff" rid="vco12665-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="vco12665-cr-0003" contrib-type="author"><name name-style="western"><surname>Reifinger</surname><given-names initials="M">Martin</given-names></name><xref ref-type="aff" rid="vco12665-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="vco12665-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Holzmann</surname><given-names initials="K">Klaus</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4077-3377</contrib-id><xref ref-type="aff" rid="vco12665-aff-0003">
+<sup>3</sup>
+</xref><address><email>klaus.holzmann@meduniwien.ac.at</email></address></contrib><contrib id="vco12665-cr-0005" contrib-type="author"><name name-style="western"><surname>Kleiter</surname><given-names initials="M">Miriam</given-names></name><xref ref-type="aff" rid="vco12665-aff-0001">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vco12665-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Department for Companion Animals and Horses</named-content>
+<institution>University of Veterinary Medicine</institution>
+<city>Vienna</city>
+<country country="AT">Austria</country>
+</aff><aff id="vco12665-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Department of Pathobiology</named-content>
+<institution>University of Veterinary Medicine</institution>
+<city>Vienna</city>
+<country country="AT">Austria</country>
+</aff><aff id="vco12665-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Department of Medicine I, Division: Institute of Cancer Research, Comprehensive Cancer Center</named-content>
+<institution>Medical University of Vienna</institution>
+<city>Vienna</city>
+<country country="AT">Austria</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Klaus Holzmann, Department of Medicine I, Division: Institute of Cancer Research, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria.<break/>
+Email: <email>klaus.holzmann@meduniwien.ac.at</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>08</day><month>12</month><year>2020</year></pub-date><pub-date pub-type="ppub"><month>6</month><year>2021</year></pub-date><volume>19</volume><issue>2</issue><issue-id pub-id-type="pmc-issue-id">384871</issue-id><issue-id pub-id-type="doi">10.1111/vco.v19.2</issue-id><fpage>222</fpage><lpage>231</lpage><history><date date-type="rev-recd"><day>16</day><month>11</month><year>2020</year></date><date date-type="received"><day>11</day><month>9</month><year>2020</year></date><date date-type="accepted"><day>17</day><month>11</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>07</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>02</day><month>07</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-06 00:25:13.570"><day>06</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2020 The Authors. <italic toggle="yes">Veterinary and Comparative Oncology</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCO-19-222.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCO-19-222.pdf"/><abstract><title>Abstract</title><p>Alternative lengthening of telomeres (ALT) is a telomerase‐independent telomere maintenance mechanism (TMM) with high prevalence in human osteosarcomas but remains unknown in canine osteosarcomas. The aim of this study was to evaluate the prevalence of ALT by detection of extra‐chromosomal circles of telomeric DNA and to assess clinical outcome in canine patients with spontaneous occurring appendicular osteosarcoma. Fifty dogs with histopathological confirmed osteosarcomas were included into this study. Medical records were retrospectively analysed for patient characteristics, oncologic therapy and survival. DNA was isolated from archived FFPE tumour tissue specimens and applied for C‐ and G‐circle assay (CCA and GCA) and for telomeric content (TC) measurement with radiolabeled probes. ALT activity was detected for 10 of 50 (20%) cases by CCA. Four CCA positive cases were detected even with input DNA below 1 ng and demonstrated the high sensitivity of CCA for canine tumours. G‐circles and TC were not suitable to distinguish CCA positive and negative cases. CCA‐status showed an association with male gender and Rottweiler breed. Dogs with CCA positive osteosarcomas had shorter overall survival times than patients with CCA‐tumours and CCA‐status was a significant prognostic factor besides treatment in the Cox proportional hazard model. These findings make canine osteosarcomas an interesting model for comparative TMM research, but future studies are warranted to investigate if CCA‐status can serve as novel prognostic marker.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vco12665-kwd-0001">C‐circle assay</kwd><kwd id="vco12665-kwd-0002">comparative oncology</kwd><kwd id="vco12665-kwd-0003">human and dog</kwd><kwd id="vco12665-kwd-0004">osteosarcoma</kwd><kwd id="vco12665-kwd-0005">prognosis</kwd><kwd id="vco12665-kwd-0006">telomere maintenance mechanism</kwd></kwd-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="10"/><word-count count="8151"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>June 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.0.2 mode:remove_FC converted:01.07.2021</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vco12665-cit-9001">
+<string-name name-style="western">
+<surname>Bicanova</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kreilmeier‐Berger</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reifinger</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holzmann</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kleiter</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Prevalence and potentially prognostic value of C‐circles associated with alternative lengthening of telomeres in canine appendicular osteosarcoma</article-title>. <source xml:lang="en">Vet Comp Oncol</source>. <year>2021</year>;<volume>19</volume>:<fpage>222</fpage>–<lpage>231</lpage>. <pub-id pub-id-type="doi">10.1111/vco.12665</pub-id>
+<pub-id pub-id-type="pmid">33211388</pub-id><pub-id pub-id-type="pmcid">PMC8247038</pub-id></mixed-citation>
+</p><fn-group id="vco12665-ntgp-0001"><fn id="vco12665-note-0001"><p>Klaus Holzmann and Miriam Kleiter shared last authorship.</p></fn></fn-group></notes></front><body id="vco12665-body-0001"><sec id="vco12665-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Telomeres are conserved nucleoprotein complexes that cap both ends of each chromosome to protect the cell from DNA damage response.<xref rid="vco12665-bib-0001" ref-type="ref">
+<sup>1</sup>
+</xref> Mammals, including humans and dogs, use telomere sequences of tandem DNA hexanucleotide repeats (TTAGGG)n in a multiplicity length.<xref rid="vco12665-bib-0002" ref-type="ref">
+<sup>2</sup>
+</xref>, <xref rid="vco12665-bib-0003" ref-type="ref">
+<sup>3</sup>
+</xref> During the life span of normal somatic cells, telomeres shorten progressively and lead to replicative senescence or apoptotic cell death.<xref rid="vco12665-bib-0001" ref-type="ref">
+<sup>1</sup>
+</xref> In cancer cells, activation of a telomere maintenance mechanism (TMM) is an essential step for immortalization.<xref rid="vco12665-bib-0004" ref-type="ref">
+<sup>4</sup>
+</xref> In cancer, there are two known TMMs, telomerase activity (TA) and alternative lengthening of telomeres (ALT). The majority of human and canine cancer types activate the enzyme telomerase, as TMM,<xref rid="vco12665-bib-0003" ref-type="ref">
+<sup>3</sup>
+</xref>, <xref rid="vco12665-bib-0005" ref-type="ref">
+<sup>5</sup>
+</xref> whereas 4% to 11% of human tumours use the ALT‐pathway.<xref rid="vco12665-bib-0006" ref-type="ref">
+<sup>6</sup>
+</xref> In a recent large‐scale study across 31 human cancer types telomerase was activated in 73%, ALT in 5% and no TMM activation was observed in 22%.<xref rid="vco12665-bib-0007" ref-type="ref">
+<sup>7</sup>
+</xref>, <xref rid="vco12665-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="vco12665-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref> Comparable to humans, several studies reported that more than 90% of canine tumours utilize telomerase as TMM.<xref rid="vco12665-bib-0010" ref-type="ref">
+<sup>10</sup>
+</xref>, <xref rid="vco12665-bib-0011" ref-type="ref">
+<sup>11</sup>
+</xref>, <xref rid="vco12665-bib-0012" ref-type="ref">
+<sup>12</sup>
+</xref>, <xref rid="vco12665-bib-0013" ref-type="ref">
+<sup>13</sup>
+</xref> In contrast, information about ALT in canine tumours is currently limited.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>
+</p><p>ALT is a telomerase‐independent TMM based on homologous recombination with potential as a quantifiable clinical marker and as a target for cancer therapy.<xref rid="vco12665-bib-0006" ref-type="ref">
+<sup>6</sup>
+</xref>, <xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref> For the detection of ALT certain characteristics have been used in humans including long and heterogeneous telomere length, colocalization of telomeres with ALT‐associated PML bodies, mutation/loss of ATRX/DAXX or presence of C‐circles.<xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="vco12665-bib-0017" ref-type="ref">
+<sup>17</sup>
+</xref>, <xref rid="vco12665-bib-0018" ref-type="ref">
+<sup>18</sup>
+</xref>, <xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> In dogs, ALT‐associated characteristics, such as long heterogeneous telomeres, overexpression of p53, colocalization of DAXX with telomeres and presence of C‐circles, have been described.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>
+</p><p>C‐circles are extra‐chromosomal circles of telomeric DNA that are specific for ALT activity.<xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref> The detection of C‐circles has developed to a front‐line assay for identification of ALT activity.<xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref>, <xref rid="vco12665-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref> The C‐circle assay (CCA) involves extraction of DNA, amplification of self‐primed C‐circles with rolling circle amplification (RCA) and detection of the amplification products by native telomeric dot blot or telomeric qPCR.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> Besides C‐circles, G‐circles are ALT specific and have the ability to self‐prime RCA of telomeric G‐strand templates, but they are about 100‐fold less abundant.<xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref> The CCA is the first ALT assay that has a quantitative correlation with ALT activity levels and can be used for liquid biopsies as well as in FFPE archived human and canine tissue.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12665-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref>
+</p><p>Certain tumour types seem to utilize ALT more frequently. Especially, in tumours originating from mesenchymal tissues, such as sarcomas, the ALT phenotype is overrepresented.<xref rid="vco12665-bib-0007" ref-type="ref">
+<sup>7</sup>
+</xref>, <xref rid="vco12665-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="vco12665-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref> Sarcomas are a heterogeneous cancer group and ALT status has been demonstrated as negative prognostic factor in some sarcoma subtypes.<xref rid="vco12665-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref>, <xref rid="vco12665-bib-0023" ref-type="ref">
+<sup>23</sup>
+</xref>, <xref rid="vco12665-bib-0024" ref-type="ref">
+<sup>24</sup>
+</xref>, <xref rid="vco12665-bib-0025" ref-type="ref">
+<sup>25</sup>
+</xref> In dogs, the ALT mechanism has been identified in various sarcoma subtypes and as in humans different sarcoma subtypes seem to have a heterogeneous ALT prevalence.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref> In human osteosarcomas, high ALT prevalence rates from 47% to 80% are observed.<xref rid="vco12665-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref>, <xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="vco12665-bib-0028" ref-type="ref">
+<sup>28</sup>
+</xref>, <xref rid="vco12665-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref> Osteosarcoma (OSA) is a highly malignant bone tumour in humans and dogs, characterized by a high metastatic rate and low overall survival rates. In both species, it represents the most common primary malignant skeletal neoplasia.<xref rid="vco12665-bib-0004" ref-type="ref">
+<sup>4</sup>
+</xref>, <xref rid="vco12665-bib-0030" ref-type="ref">
+<sup>30</sup>
+</xref>, <xref rid="vco12665-bib-0031" ref-type="ref">
+<sup>31</sup>
+</xref>, <xref rid="vco12665-bib-0032" ref-type="ref">
+<sup>32</sup>
+</xref> The annual incidence in people is reported with approximately one to five cases per million population. In comparison to humans, OSA incidence rates in dogs are about 27 times higher.<xref rid="vco12665-bib-0032" ref-type="ref">
+<sup>32</sup>
+</xref>, <xref rid="vco12665-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref>, <xref rid="vco12665-bib-0034" ref-type="ref">
+<sup>34</sup>
+</xref> This high incidence rate would make canine osteosarcomas an interesting model for comparative TMM research. However, the clinical relevance of ALT in canine osteosarcomas is currently unknown. Our previous study in various sarcomas included four osteosarcomas and one showed ALT activity.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>
+</p><p>Thus, the aim of this study was to evaluate the prevalence of ALT in a larger cohort of canine appendicular osteosarcomas together with clinical outcome.</p></sec><sec id="vco12665-sec-0002"><label>2</label><title>MATERIALS AND METHODS</title><sec id="vco12665-sec-0003"><label>2.1</label><title>Patient cohort and clinical data</title><p>Dogs with available archived formalin‐fixed and paraffin embedded (FFPE) appendicular osteosarcoma samples that had been collected during routine diagnostic work‐up and therapy at our institution between 2003 and 2016 were included into this study. Medical records were analysed for the following information: Patient signalment, tumour location and tumour subtype, disease stage, pretreatment alkaline phosphatase (ALP) level, therapy and outcome. Routine staging procedures included radiographs of the primary lesion, three‐view thoracic radiographs, CBC and biochemistry profile. In patients with hind limb lesions an abdominal ultrasound was performed. Additional staging procedures were only obtained if clinical findings or routine staging results required further diagnostic work‐up. Dogs were assigned to the age categories “young” (&lt;5 years), “middle‐aged (5‐10 years) and “old (&gt;10 years). Further, patients were assigned to the three size categories “small‐medium” (&lt; 30 kg), “large” (30‐60 kg) and “giant” (&gt; 60 kg). Median overall survival time (OST) was defined as the time from diagnosis until death.</p></sec><sec id="vco12665-sec-0004"><label>2.2</label><title>Spontaneous OSA tissue samples and controls</title><p>Fifty archived FFPE tumour tissue samples from spontaneous occurring therapy naïve appendicular OSAs were analysed for the presence of ALT activity. Additionally, five already known canine sarcoma tissue samples with ALT activity as well as human ALT cell lines U2OS from osteosarcoma and YT‐BO from astrocytoma served as positive controls.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="vco12665-bib-0035" ref-type="ref">
+<sup>35</sup>
+</xref> Two human cell lines with telomerase activity served as negative controls. These cell lines included SW480 derived from a colon adenocarcinoma and the cell line T98G (CRL‐1690) derived from a glioblastoma multiforme. Origin and handling of these cell lines was recently described.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>
+</p><p>Cell line validation statement: All cell lines except YT‐BO are validated ATCC cell lines. Additionally, in all cell lines except U2OS cell line authentication testing was performed.</p></sec><sec id="vco12665-sec-0005"><label>2.3</label><title>
+<styled-content style="fixed-case" toggle="no">DNA</styled-content> extraction and quantification</title><p>DNA from five to ten 10 μm thick sections of FFPE archived tumour tissue samples was extracted using nexttec 1‐Step DNA Isolation Kit for Tissue and Cells (nexttec Biotechnology GmbH, Hilgertshausen‐Tandern, Germany). After dewaxing with xylene and cell lysis overnight, DNA was extracted.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref> DNA isolation from human control cell lines was performed with Quick C‐Circle Preparation (QCP) protocol.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref>
+</p><p>A volume of 2 μL corresponding to 1/50 of nexttec and 1/25 of QCP extracted DNA were quantified with Qubit fluorometer (Invitrogen, Carlsbad, CA) using iQuant BR and HS dsDNA Quantification Kits (GeneCopoeia, Rockville, MD, USA) for detection of dsDNA between 0.2 and 1000 ng. Therefore, a minimum of 5 ng or 0.1 ng/μL extracted DNA could be measured. DNA samples were stored at −80°C.</p></sec><sec id="vco12665-sec-0006"><label>2.4</label><title>Radiolabel C‐ and G‐circle assay and telomeric content</title><p>The presence of ALT activity was assessed using the radiolabel CCA method.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> In detail, in a first step, extracted DNA was diluted to 32 ng/μL (dilution 1). For this, 2 μL of pure DNA extract were diluted in an appropriated amount of 10 mM Tris HCl pH 7.6 buffer for FFPE tissue samples or QCP buffer for human control cell lines. QCP sample dilution 1 was performed with QCP buffer to standardize total amount of QCP buffer used in the CCA reaction for all samples. This process is necessary to minimize inhibitory effects of QCP lysis buffer.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> Then 2.5 μL of dilution 1 was further diluted 1:1 with 2.5 μL Tris buffer (dilution 2). A volume of 2 μL of dilution 2 were finally mixed with 8 μL Tris buffer to a total volume of 10 μL (dilution 3). If the DNA quantity was below 32 ng/μl, dilutions 1 and 2 were skipped over and up to 4 μL of pure DNA extract were mixed with Tris buffer to a total volume of 10 μL to reach DNA quantities closest to 32 ng input DNA. For QCP isolated DNA dilutions 1 and 2 could always be performed. Then 10 μL of dilution 3 was mixed with 10 μL Master Mix including 7.5 units phi29 DNA polymerase (New England Biolabs Inc., Ipswich, MA, USA) for phi+ CCA reactions, or with Master mix including same aliquote ddH2O as replacement for the enzyme for phi‐ CCA reactions used as control. Rolling circle amplification (RCA) of C‐circles (CC) was performed at 30°C for 8 hours on a peqSTAR PCR cycler (Peqlab Biotechnologie GmbH, Erlangen, Germany). Polymerase was inactivated at 70°C for 20 minutes and CCA reactions were kept overnight at 4°C and/or frozen at −20°C. For C‐circle (CC) detection, 20 μL CCA products were diluted with 40 μL 2× saline‐sodium citrate (SSC) to a total volume of 60 μL and loaded each into 96‐well positions of a Bio Dot Apparatus (Bio‐Rad Laboratorities Inc., Hercules, CA, USA). DNA was transferred by vacuum on 0.45 μm Biodyne B Membran (cat# P/N 60208, Pall Corporation Life Science, Port Washington, NY, USA). Dried dot blot membranes were irradiated twice with UV light applying 1200μJoule *1000 (UV Stratalinker 1800, Stratagene, San Diego, CA, USA) to crosslink DNA.</p><p>Oligonucleotides were synthesized by Eurofines (Germany). Published sequences were used for ctel and alu oligonucleotides,<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> for gtel oligonucleotide sequence was 5′‐TTAGGGTTAGGGTTAGGG‐3′.<xref rid="vco12665-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref>, <xref rid="vco12665-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> For each labelling reaction 1 μL containing 100 pmol oligonucleotide were mixed with 10 μL ddH<sub>2</sub>O and 2 μL polynucleotide kinase (PNK) buffer and incubated at 65°C for 2 minutes and put on ice. Then 2 μL (10 U/μL) of Ambion cloned T4 PNK (cat# AM2310, InvitrogenThermofisher, MA, USA) and 5 μL (50 μCi) EasyTide ATP‐gamma‐32P with specific activity of 6000 Ci (222TBq)/mmol (cat# NEG502Z250UC, Perkin Elmer, Waltham, MA, USA) were added, mixed and incubated 30 minutes at 37°C. Radiolabeled oligonucleotides were purified by Biosciences ProbeQuant G‐50 Micro Columns (#27‐5335‐01, Amersham Biosciences, Little Chalfont, UK) and incorporation rates were determined using a scintillation counter. Dot blot membranes with dimension 9 × 12cm were used for hybridizations in series, starting with radiolabeled oligonucleotide ctel, followed by alu and gtel. Membranes were mounted in tubes (l × d = 150 × 35mm) and placed in Hybaid Shake 'n' Stack hybridization oven (Thermo Electron, Waltham, MA, USA) with rotation as recommended by the manufacturer. Dot blot membranes were incubated at 37°C for at least 30 minutes with 7 mL PerfectHyb Plus Hybridization Buffer (cat# H7033, Sigma, Kawasaki, Japan) for prehybridization and overnight with 7 mL of fresh Hybridization Buffer including 10% to 20% of radiolabeled oligonucleotides with activity of 0.6‐1 × 10<sup>5</sup> cpm/mL similar as previously published with 5 × 10<sup>5</sup> cpm/mL.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> Afterwards blots were washed three times with 0.5×SSC/0.2% SDS at 37°C. Membranes were dried, mounted on paper and radiolabel signals were measured for ctel and gtel overnight and for alu over weekend using Storage Phosphor Screens (Amersham Biosciences, Little Chalfont, UK) and Typhoon scanner (GE Healthcare, Chicago, IL, USA). Signals were removed from blots by washing three times with 0.1% SDS at 65°C for 10 minutes and validated by background signal detection. Volume signal intensities (VSI) were measured using ImageQuant TL 1D v8.1 (GE Healthcare, Chicago, MA, USA). A standardized template was designed and used for equal dot area measurement of all blotted samples. C and G circle quantity were calculated in arbitrary units (AU) after background correction and normalization to alu‐signal as described.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> All results were divided by 3 500 000 to make VSI numbers easier to handle. Then VSI of global background control obtained from samples with omitted DNA was subtracted. This was followed by correction for sample‐specific background due to non‐polymerase products. In detail, for each DNA sample the global background corrected VSI value from CCA reaction without polymerase (phi‐) was subtracted from the corresponding value of CCA reaction with polymerase (phi+). Finally, correction for the DNA amount per CCA reaction performed was calculated by dividing global background corrected numbers of CCA reaction products by global background corrected numbers of Alu element repeats. CCA levels were given in arbitrary units (AU). Following published recommendations, AU of more than 5‐fold above background (&gt;1.18 AU) indicate ALT activity and AU less than 2‐fold above background are considered as ALT‐negative, because they are indistinguishable from background noise.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> Levels that are between two‐ to 5‐fold the background levels need to be carefully assessed with the appropriate controls.</p><p>Total telomeric content (TC) of all samples was calculated by using the so‐called Telo/Alu method by dot blot analysis with radiolabeled gtel oligonucleotide.<xref rid="vco12665-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref>, <xref rid="vco12665-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> In brief, telomeric dot blot VSI of phi‐ CCA reactions were normalized to corresponding values of Alu element repeats obtained from rehybridization experiment after stripping the membrane and after background correction as described above.</p></sec><sec id="vco12665-sec-0007"><label>2.5</label><title>Statistical analysis</title><p>Statistical analysis was performed using the GraphPadPrism 5 software package (Version 5.02). Correlation was determined by Spearman correlation coefficient and paired <italic toggle="yes">t</italic> test to compare results from CCA. The statistical analysis of clinical data was performed with the statistical software package SPSS v.25 for Windows (IBM SPSS, IBM Corporation, Chicago, USA). ALT status was correlated with the factors sex, breed (Rottweiler against others) and tumour location (tibia against another site) by a two‐tailed Fisher's exact test. The Kaplan–Meier product limit method was used to estimate median OST. For calculation of OST, all deaths were included. Differences between Kaplan‐Meier curves were assessed by the log‐rank test. The potential influence of ALT status and other historical prognostic factors on OST was evaluated by Cox proportional hazard model. As historical prognostic factors young age (&lt; 5 years), location (humerus vs other), metastasis at diagnosis and ALP‐elevation were used.</p></sec></sec><sec id="vco12665-sec-0008"><label>3</label><title>RESULTS</title><sec id="vco12665-sec-0009"><label>3.1</label><title>
+<styled-content style="fixed-case" toggle="no">C‐Circles</styled-content> detected in canine osteosarcomas above <styled-content style="fixed-case" toggle="no">ALT</styled-content> threshold</title><p>Archived FFPE tumour tissue samples from 50 canine osteosarcoma patients were assessed for ALT activity using the radiolabel C‐circle assay (CCA) (Table <xref rid="vco12665-tbl-0001" ref-type="table">1</xref>). The CCA detected elevated CC levels above the published 5‐fold background threshold in 10 (20%) cases (Figure <xref rid="vco12665-fig-0001" ref-type="fig">1</xref>). Cases were grouped as CCA+ or CCA‐ according positive or negative CCA results (Table <xref rid="vco12665-tbl-0001" ref-type="table">1</xref>).</p><table-wrap id="vco12665-tbl-0001" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 1</label><caption><p>Demographic and clinical characteristics of 50 dogs with appendicular osteosarcoma</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Parameter</td><td align="left" valign="top" rowspan="1" colspan="1">Cases with data (%)</td><td align="left" valign="top" rowspan="1" colspan="1">CCA+</td><td align="left" valign="top" rowspan="1" colspan="1">CCA−</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sex</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Male</td><td align="left" valign="top" rowspan="1" colspan="1">22 (44)</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">14</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Female</td><td align="left" valign="top" rowspan="1" colspan="1">28 (56)</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">26</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neuter status</td><td align="left" valign="top" rowspan="1" colspan="1">24</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Male castrated</td><td align="left" valign="top" rowspan="1" colspan="1">9 (18)</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Female spayed</td><td align="left" valign="top" rowspan="1" colspan="1">15 (30)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">14</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age categories</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">&lt;5 years</td><td align="left" valign="top" rowspan="1" colspan="1">4 (8)</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">5–10 years</td><td align="left" valign="top" rowspan="1" colspan="1">37 (74)</td><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="left" valign="top" rowspan="1" colspan="1">28</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">&gt;10 years</td><td align="left" valign="top" rowspan="1" colspan="1">9 (18)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Size categories</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Giant (&gt;60 kg)</td><td align="left" valign="top" rowspan="1" colspan="1">6 (12)</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Large (30‐60 kg)</td><td align="left" valign="top" rowspan="1" colspan="1">31 (62)</td><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">25</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Small/medium (&lt; 30 kg)</td><td align="left" valign="top" rowspan="1" colspan="1">13 (26)</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">11</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Breed</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Purebred</td><td align="left" valign="top" rowspan="1" colspan="1">36 (72)</td><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="left" valign="top" rowspan="1" colspan="1">27</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Mix breed</td><td align="left" valign="top" rowspan="1" colspan="1">14 (28)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">13</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Common Purebred</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Rottweiler</td><td align="left" valign="top" rowspan="1" colspan="1">5 (10)</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Bullmastiff</td><td align="left" valign="top" rowspan="1" colspan="1">3 (6)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Doberman</td><td align="left" valign="top" rowspan="1" colspan="1">3 (6)</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sample collection</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Amputation</td><td align="left" valign="top" rowspan="1" colspan="1">21 (42)</td><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">16</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Core biopsy</td><td align="left" valign="top" rowspan="1" colspan="1">29 (58)</td><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">24</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Common tumour site</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Humerus</td><td align="left" valign="top" rowspan="1" colspan="1">20 (40)</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">18</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Tibia</td><td align="left" valign="top" rowspan="1" colspan="1">11 (22)</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Femur</td><td align="left" valign="top" rowspan="1" colspan="1">7 (14)</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Ulna</td><td align="left" valign="top" rowspan="1" colspan="1">5 (10)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Common tumour subtype</td><td align="left" valign="top" rowspan="1" colspan="1">33</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Osteoblastic</td><td align="left" valign="top" rowspan="1" colspan="1">15 (30)</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">7</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Fibroblastic</td><td align="left" valign="top" rowspan="1" colspan="1">6 (12)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Low differentiated</td><td align="left" valign="top" rowspan="1" colspan="1">3 (6)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Alkaline Phosphatase</td><td align="left" valign="top" rowspan="1" colspan="1">41</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Elevated</td><td align="left" valign="top" rowspan="1" colspan="1">15 (30)</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">13</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Normal</td><td align="left" valign="top" rowspan="1" colspan="1">26 (52)</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">18</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Metastasis at diagnosis</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">No metastasis</td><td align="left" valign="top" rowspan="1" colspan="1">46 (92)</td><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="left" valign="top" rowspan="1" colspan="1">37</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Systemic</td><td align="left" valign="top" rowspan="1" colspan="1">3 (6)</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Local</td><td align="left" valign="top" rowspan="1" colspan="1">1 (2)</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td></tr></tbody></table></table-wrap><fig fig-type="FIGURE" xml:lang="en" id="vco12665-fig-0001" orientation="portrait" position="float"><label>FIGURE 1</label><caption><p>Radiolabel C‐circle assay (CCA) of 50 canine osteosarcoma samples. A, Results of two dot blots (CCA1 and CCA2) including the 10 CCA positive (CCA+), representative CCA negative (CCA−) osteosarcoma samples and the human ALT+ cell line U2OS as positive control hybridized with ctel and alu oligonucleotides are shown. Input DNA per sample is displayed in the row ng/CCA. Samples of CCA1 were analysed in two technical replicates (rep 1 and rep 2). B, ALT activity levels in arbitrary units (AU). The 10 CCA+ osteosarcoma samples, known CCA+ canine FFPE sarcoma (*) samples and human ALT control cell lines (CL) show CC levels above the human 5‐fold positivity threshold (= 1.18 AU) and are marked by full dots. Samples below 2‐fold above background (= 0.48 AU) were considered CCA− (open symbols), including one sample with an AU level of borderline 2‐fold above background (triangle). Samples were analysed according to the detailed method published.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> The dashed lines indicate thresholds of CCA levels 2‐ and 5‐fold above background</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-1" position="float" orientation="portrait" xlink:href="VCO-19-222-g002.jpg"/></fig><p>Input DNA content for the CCA ranged between 1 and 32 ng in 42 samples. In 8 of 50 samples, only low input DNA with less than 1 ng was available for the CCA. Four of the ten CCA+ cases were identified within these eight samples (Figure <xref rid="vco12665-fig-0001" ref-type="fig">1A</xref>). Input DNA content did not correlate with the AU level, ruling out a dependency between these two parameters (Spearman r − 0.041, <italic toggle="yes">P</italic> = .7799). On the other hand, input DNA content and measured numbers of Alu element repeats correlated with each other (Spearman r 0.7723, <italic toggle="yes">P</italic> &lt; .0001). DNA Alu signals of corresponding phi + and phi− dots as well as duplicates showed good agreement, ruling out signal intensity variations due to inaccuracy during the assay execution process.</p><p>CCA+ and CCA− samples could be well separated (Figure <xref rid="vco12665-fig-0001" ref-type="fig">1A, B</xref>). All CCA+ samples showed stronger signals with addition of Phi29 DNA polymerase (phi+) allowing rolling circle amplification of CC than without enzyme addition (phi−). In CCA− samples, signals with polymerase (phi+) were similar to sample‐specific background signals without polymerase (phi−). In the ten CCA+ cases CC signals were all higher than the 5‐fold above background threshold (1.18 AU) and ranged from 1.4 to 12.8 AU (median level = 4.7 AU) (Figure <xref rid="vco12665-fig-0001" ref-type="fig">1B</xref>). The AU levels in CCA− samples ranged from −0.13 to 0.41 AU (median level = −0.01 AU). One sample reached the 2‐fold above background level (0.48 AU) and was classified as CCA−. For 20 (33%) cases the samples from technical replicates were analysed by CCA (Figure <xref rid="vco12665-fig-0001" ref-type="fig">1B</xref>) and AU levels of replicates correlated very well (R = 0.9789; <italic toggle="yes">P</italic> &lt; .0001). ALT activity was confirmed in positive controls from canine sarcoma tumour tissue samples and two human ALT cell lines. In the canine sarcoma controls AU levels ranged from 1.3 to 9.6 AU (median level = 2.65 AU) and the human cell lines had AU levels of 4.4 AU for U2OS and 6.5 AU for YTBO. The three human ALT negative control cell lines with telomerase activity showed AU levels between 0.00 and 0.02 AU (Figure <xref rid="vco12665-fig-0001" ref-type="fig">1B</xref>).</p><p>In summary, ALT activity was detected in 20% of canine appendicular osteosarcoma FFPE tumour tissue samples as well as known canine and human positive controls by radiolabel CCA.</p></sec><sec id="vco12665-sec-0010"><label>3.2</label><title>G‐circles and telomeric content in canine osteosarcomas</title><p>In humans G‐circles (GCs) are considered to be ALT specific although about 100‐fold less abundant compared to CCs.<xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref> Therefore, we also measured GC levels in comparison to CC levels in the canine osteosarcoma samples. GC levels were about 20‐fold lower than CC levels. GC levels of CCA+ cases ranged from −0.25 to 0.01 AU (median level = 0.005 AU) without correlation between CC and GC levels (Spearman r = 0.431, <italic toggle="yes">P</italic> = .218, data not shown). CCA− samples had GC levels between −1.25 and 0.19 (median = 0.004 AU). In canine ALT controls GC levels ranged from −0.01 to 0.47 AU (median = 0 AU). Human ALT control cell lines showed GC levels of 0.6 AU for U2OS and 0.01 AU for YT‐BO. GC levels in human telomerase controls ranged between 0.000 and 0.001 AU.</p><p>Measurements of total telomeric content (TC) by radiolabel Telo/Alu method of canine osteosarcoma samples ranged from −0.02 to 1.16 AU. Median TC level of all samples analysed was 0.06 AU, of CCA− samples 0.08 AU and of CCA+ samples 0.02 AU. Only 3 of the 10 CCA+ cases classified as ALT showed TC values above median (1.06 to 1.16) (Figure <xref rid="vco12665-fig-0002" ref-type="fig">2</xref>).</p><fig fig-type="FIGURE" xml:lang="en" id="vco12665-fig-0002" orientation="portrait" position="float"><label>FIGURE 2</label><caption><p>Waterfall plot of CCA results compared to median radiolabel TC. Bars show CC levels of the 50 canine osteosarcoma samples in arbitrary units (AU) with the classified 10 ALT positive samples above and 40 ALT negative‐samples below the baseline. Baseline indicates the human 5‐fold ALT− positivity threshold (= 1.18 AU). SD of replicate samples (n = 20) are shown. Filled bars indicate samples with a radiolabel gtel TC above median (&gt; 0.06) whereas open bars indicate gtel TC below median</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-3" position="float" orientation="portrait" xlink:href="VCO-19-222-g003.jpg"/></fig><p>No correlation between these two parameters CCA+ and TC were found (Spearman r = 0.114, <italic toggle="yes">P</italic> = .4307). TC of canine sarcoma tumour tissue controls with known ALT activity varied between 0.02 and 1.02 AU. The two human ALT controls had a TC level of 1.04 for U2OS and a low TC of 0.005 AU for YT‐BO. The three human telomerase controls had a low TC ranging between 0.0015 and 0.0036 AU.</p><p>Similar as in human, in canine osteosarcoma the measurements of GC level and TC by telo/alu method are not suitable for detection of ALT activity.</p></sec><sec id="vco12665-sec-0011"><label>3.3</label><title>
+<styled-content style="fixed-case" toggle="no">ALT</styled-content> defined by <styled-content style="fixed-case" toggle="no">CCA</styled-content>‐status and associations with clinical characteristics</title><p>Demographic patient characteristics of the 50 dogs included into the study were grouped as ALT+ and ALT− according the CCA‐status (Table <xref rid="vco12665-tbl-0001" ref-type="table">1</xref>).</p><p>Mean age of all 50 patients at the time of diagnosis was 8 years. There was no difference in mean age at diagnosis between ALT+ and ALT− patients. The majority of dogs were middle‐aged and older dogs (92%) as well as large or giant breed dogs (74%). Male dogs were overrepresented in the group of CCA+ patients with 8/10 dogs and there was a significant association between CCA− status and sex by 2‐tailed Fisher exact test (<italic toggle="yes">P</italic> = .014). In the CCA+ patient group nine of ten patients were purebred dogs and the Rottweiler was the most common breed. There was significant association between CCA− status and breed (Rottweiler vs others) by two‐tailed Fisher exact test (<italic toggle="yes">P</italic> = .048<bold>)</bold>. The only mix breed dog in the CCA+ group was a Rottweiler‐mix. Other breeds diagnosed with an CCA+ OSA were Bullmastiff, Anatolian Shepherd, Landseer, Boxer, Large Munsterlander and Dachshound (each n = 1). In the CCA+ patients, the proximal tibia was the most common site (4/10), but there was no association between CCA‐status and location (tibia against others). Tumour subtype was recorded in 33/50 specimens. The most frequently recorded tumour subtype in the whole cohort (n = 15) as well as the CCA+ subgroup (n = 8) was osteoblastic osteosarcoma. Elevated pretreatment serum ALP level was observed in 15 dogs (30%), including two CCA+ patients. In 46 dogs, no systemic or local metastases were present at the time of diagnosis. In three CCA− dogs beginning lung metastasis and in one CCA+ dog local lymph node metastasis was reported.</p><p>An oncologic treatment was administered in 24 dogs (48%), whereas 26 dogs (52%) received only symptomatic pain medications without any oncologic therapy. Of the 24 treated patients, 15 dogs received a definitive and nine dogs a palliative therapy. Interestingly, all four dogs with metastasis at diagnosis were in the definitive treatment group. Definitive treatments included gold‐standard amputation and adjuvant chemotherapy in 12 dogs. Chemotherapeutic protocols included single agent carboplatin (270‐300 mg/m<sup>2</sup>), doxorubicin (30 mg/m<sup>2</sup> or 1 mg/kg if less than 15 kg) or a combination of alternating both drugs. Three dogs received limb salvage with distal ulnectomy, partial metatarsectomy with digital amputation and limb sparing surgery for distal radius. All three patients were treated with adjuvant chemotherapy and the ulna/metatarsus site was further treated post‐surgery with hypofractionated radiotherapy. Palliative treatments included amputation alone, palliative radiotherapy with or without chemotherapy and chemotherapy alone. Seven patients including 3/4 definitively treated dogs with “metastasis at diagnosis” received some form of rescue therapy after first signs of tumour progression (metastatectomy, rescue chemotherapy or palliative radiotherapy). Three of these seven dogs had a CCA+ tumour and four dogs a CCA− tumour. Thirty‐six dogs died of tumour‐related reasons. Three dogs were euthanized due to others causes and 11 patients were lost for follow‐up. Average time of follow‐ up for all patients was 215 days (range 4‐1382).</p><p>Median OST for all 50 dogs was 168 days (range 4‐1382 days). Median OST in the 26 untreated dogs was 45 days and 346 days in 24 treated dogs (<italic toggle="yes">P</italic> &lt; .001). In the group of treated dogs, patients with CCA+ tumours had a median OST of 156 days in comparison to 364 days in CCA− tumours (<italic toggle="yes">P</italic> = .006) (Figure <xref rid="vco12665-fig-0003" ref-type="fig">3</xref>). In the untreated group median OST was 16 days in CCA+ dogs in comparison to 58 days in CCA− dogs (<italic toggle="yes">P</italic> = .069) (Table <xref rid="vco12665-tbl-0002" ref-type="table">2</xref>). CCA− status remained a significant prognostic factor besides the factor “oncologic therapy” in the Cox proportional hazard model (<italic toggle="yes">P</italic> = .002) (Table <xref rid="vco12665-tbl-0003" ref-type="table">3</xref>). None of the historical prognostic factors including “metastasis at diagnosis” had a significant influence on survival in our study (Table <xref rid="vco12665-tbl-0003" ref-type="table">3</xref>). The latter finding might be explained by the fact that the few dogs with “metastasis at diagnosis” received aggressive treatment including salvage therapy.</p><fig fig-type="FIGURE" xml:lang="en" id="vco12665-fig-0003" orientation="portrait" position="float"><label>FIGURE 3</label><caption><p>Kaplan–Meier curves of median overall survival (OST) in treated dogs with appendicular osteosarcomas depending on CCA− status. CCA+ patients receiving an oncologic therapy show shorter OST than CCA− patients</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="jats-graphic-5" position="float" orientation="portrait" xlink:href="VCO-19-222-g001.jpg"/></fig><table-wrap id="vco12665-tbl-0002" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 2</label><caption><p>Summary of Kaplan–Meier estimates for overall survival (OST) depending on CCA‐status</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Treatment</th><th align="left" valign="bottom" rowspan="1" colspan="1">Cases (n)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Cens. (n)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Median OST (d)</th><th align="left" valign="bottom" rowspan="1" colspan="1">SE</th><th align="left" valign="bottom" rowspan="1" colspan="1">95% CI</th><th align="left" valign="bottom" rowspan="1" colspan="1">Chi‐square</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>‐value</th></tr></thead><tbody valign="top"><tr><td colspan="8" align="left" valign="top" rowspan="1">Untreated</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">CCA+</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">16</td><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="left" valign="top" rowspan="1" colspan="1">0‐39</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">CCA−</td><td align="left" valign="top" rowspan="1" colspan="1">22</td><td align="left" valign="top" rowspan="1" colspan="1">7</td><td align="left" valign="top" rowspan="1" colspan="1">58</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">29‐61</td><td align="left" valign="top" rowspan="1" colspan="1">3.30</td><td align="left" valign="top" rowspan="1" colspan="1">.069</td></tr><tr><td colspan="8" align="left" valign="top" rowspan="1">Treated</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">CCA+</td><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">156</td><td align="left" valign="top" rowspan="1" colspan="1">35</td><td align="left" valign="top" rowspan="1" colspan="1">87‐225</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">CCA−</td><td align="left" valign="top" rowspan="1" colspan="1">18</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">364</td><td align="left" valign="top" rowspan="1" colspan="1">60</td><td align="left" valign="top" rowspan="1" colspan="1">244‐478</td><td align="left" valign="top" rowspan="1" colspan="1">7.57</td><td align="left" valign="top" rowspan="1" colspan="1">.006</td></tr></tbody></table></table-wrap><table-wrap id="vco12665-tbl-0003" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 3</label><caption><p>Cox proportional hazard ratio shows CCA− status as a significant prognostic factor in dogs with appendicular OSA</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" style="border-bottom:solid 1px #000000" rowspan="2" valign="bottom" colspan="1">Factor</th><th align="left" style="border-bottom:solid 1px #000000" rowspan="2" valign="bottom" colspan="1">
+<italic toggle="yes">P</italic>‐value</th><th align="left" style="border-bottom:solid 1px #000000" colspan="2" valign="bottom" rowspan="1">Hazard ratio</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">ExpB‐value</th><th align="left" valign="bottom" rowspan="1" colspan="1">95% CI</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Oncologic therapy</td><td align="char" valign="top" rowspan="1" colspan="1">.001</td><td align="char" valign="top" rowspan="1" colspan="1">0.133</td><td align="char" valign="top" rowspan="1" colspan="1">0.055‐0.326</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CCA− status</td><td align="char" valign="top" rowspan="1" colspan="1">.002</td><td align="char" valign="top" rowspan="1" colspan="1">4.043</td><td align="char" valign="top" rowspan="1" colspan="1">1.642‐9.953</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Young age (&lt; 5 years)</td><td align="char" valign="top" rowspan="1" colspan="1">.849</td><td align="char" valign="top" rowspan="1" colspan="1">1.132</td><td align="char" valign="top" rowspan="1" colspan="1">0.318‐4.026</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Humerus location</td><td align="char" valign="top" rowspan="1" colspan="1">.581</td><td align="char" valign="top" rowspan="1" colspan="1">0.817</td><td align="char" valign="top" rowspan="1" colspan="1">0.400‐1.672</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Metastasis at diagnosis</td><td align="char" valign="top" rowspan="1" colspan="1">.448</td><td align="char" valign="top" rowspan="1" colspan="1">0.629</td><td align="char" valign="top" rowspan="1" colspan="1">0.190‐2.087</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Elevated ALP‐level</td><td align="char" valign="top" rowspan="1" colspan="1">.917</td><td align="char" valign="top" rowspan="1" colspan="1">1.046</td><td align="char" valign="top" rowspan="1" colspan="1">0.447‐2.449</td></tr></tbody></table></table-wrap></sec></sec><sec id="vco12665-sec-0012"><label>4</label><title>DISCUSSION</title><p>In this study we demonstrated by detection of partially single‐stranded telomeric CCs that the telomerase‐independent telomere maintenance mechanism ALT is active in 20% of canine appendicular osteosarcomas.</p><p>The detection of ALT specific CCs by the CCA has developed to a front‐line ALT assay because it is a highly specific and sensitive assay.<xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref>, <xref rid="vco12665-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref> An update of the original radiolabel CCA protocol as recently been published with slight modifications and was used in the present study.<xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> In our previous study of 64 various canine sarcomas we already demonstrated that ALT+ human control samples showed comparable CC levels as canine samples and that the published human ALT thresholds were applicable for canine tumour specimens.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12665-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref> This comparability of ALT activity detection between the species was again confirmed in our present study. Samples with CC levels above the 5‐fold background threshold were scored positive as recommended.<xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="vco12665-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref> We further looked at the 2‐fold background level because this level is described as suspicious for ALT activity.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> From the 40 CCA negative samples one sample closely reached this 2‐fold above background threshold. All other CCA negative samples were clearly below the 2‐fold threshold showing a good and clear separation in AU‐values between ALT+ and ALT‐ cases. In eight of 50 samples (16%), only low amounts of DNA were extracted from FFPE tissue and resulted in input DNA below the cut‐off for DNA measurement of less than 1 ng for the CCA. High proportions of tumour matrix with low cellular density in some osteosarcoma tissue sections might have caused the low DNA extraction. The CCA was able to amplify and detect existing CCs in four of these samples. The linearity of the radiolabel CCA has been shown up to at least 32 ng genomic DNA. Factors that are described to affect linearity are high amounts of genomic DNA (&gt; 64 ng) that competes for the polymerase but not low amounts of DNA.<xref rid="vco12665-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref> False‐negative ALT activity in four other samples with less than 1 ng DNA applied for CCA could be excluded as comparable alu dot blot signals to the four CCA+ cases were detected. Alu signals report the DNA input applied for the CCA. However, as ALT activity differs 10‐fold within a range of 1.31‐12.74 AU between the identified ALT+ cases, tumours with weak ALT activity signals and less DNA applied for CCA might not be detectable as ALT cases.</p><p>G‐circles (GCs) are partially single‐stranded telomeric DNA circles that have as C‐circles the ability to self‐prime RCA of G‐strand templates and are also considered as ALT specific.<xref rid="vco12665-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref> Because GCs are about 100‐fold less abundant than CCs they have hardly been investigated and are not used as a marker for ALT detection in humans.<xref rid="vco12665-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref> In dogs, GCs have not been described yet. Therefore, we evaluated, if GCs were quantifiable in our canine osteosarcoma samples. GC levels were about 20‐fold less abundant than CCs and did not correlate with measured CC levels, probably due to the very low signal intensities of GCs. GC levels were not suitable to separate ALT+ and ALT− canine tumours.</p><p>Long heterogeneous telomeres are another ALT characteristic. Measurement of telomeric content (TC) by qPCR CCA as a substitute for the gold standard TRF analysis can support the detection of an ALT phenotype.<xref rid="vco12665-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref> Recently, an approach to determine TC by radiolabeled dot blot assay has been described, using gtel and alu hybridization signals for TC calculation.<xref rid="vco12665-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref>, <xref rid="vco12665-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> Telo/Alu dot blot signals were proportional to telomere length measured by TRF in human cell lines.<xref rid="vco12665-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> The method was applied to canine FFPE tumour tissue samples in this study. No association between Telo/Alu dot blot signals and presence of CCs was found and this method was not suitable to distinguish canine CCA+ and CCA− cases. This result is in agreement with a human study where the Telo/Alu method missed cases with long telomeres (16/34) and measured an increased Telo/Alu signal despite short telomeres by TRF in 24/91 tumour samples.<xref rid="vco12665-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref> Our finding is also consistent with our previous study in which TC measured by the qPCR CCA method was not a reliable tool to distinguish ALT+ and ALT− tumours.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref> Possible explanations are that the ALT phenotype is known to generate heterogeneous short and long telomeres.<xref rid="vco12665-bib-0038" ref-type="ref">
+<sup>38</sup>
+</xref> However, the measured telomere content (TC) of bulk cells may not show these individual longer telomeres but instead report the mean telomere length of all present cells. Some CCA+ tumours might use telomerase as second TMM as described for human osteosarcomas and this might result in similar TC levels as for CCA− cases.<xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="vco12665-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref> Further, chromosomal instability with chaotic karyotypes and telomere dysfunction described in canine and human osteosarcomas can explain why TC is not a reliable tool to identify ALT.<xref rid="vco12665-bib-0039" ref-type="ref">
+<sup>39</sup>
+</xref>, <xref rid="vco12665-bib-0040" ref-type="ref">
+<sup>40</sup>
+</xref> Further, in dogs telomere length in tumour and normal tissue has more variability than in humans with a strong overlap in telomere length and even identical mean TRF length, making TC less suitable to identify ALT.<xref rid="vco12665-bib-0041" ref-type="ref">
+<sup>41</sup>
+</xref> Our finding is however consistent with the human literature, where telomere length alone is also not suitable for ALT detection.<xref rid="vco12665-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref>, <xref rid="vco12665-bib-0042" ref-type="ref">
+<sup>42</sup>
+</xref>
+</p><p>Patient characteristics of our canine study cohort were consistent with a recent report on demographic characteristics and phylogenetic distribution of 744 dogs with appendicular osteosarcomas and other previous studies.<xref rid="vco12665-bib-0031" ref-type="ref">
+<sup>31</sup>
+</xref>, <xref rid="vco12665-bib-0043" ref-type="ref">
+<sup>43</sup>
+</xref>, <xref rid="vco12665-bib-0044" ref-type="ref">
+<sup>44</sup>
+</xref> In the group of CCA+ patients, male dogs were overrepresented with a significant association between CCA− status and male gender. Several clinical studies in canine osteosarcomas report a slight overrepresentation of male dogs independent from any knowledge about TMM status.<xref rid="vco12665-bib-0030" ref-type="ref">
+<sup>30</sup>
+</xref>, <xref rid="vco12665-bib-0045" ref-type="ref">
+<sup>45</sup>
+</xref> No association of ALT phenotype with male gender has been reported in human osteosarcomas. Our finding needs further investigations in a larger patient cohort. Mean age at diagnosis was not significantly different between CCA+ and CCA− dogs. This is in concordance with some human reports.<xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref> Other human studies observed that ALT+ osteosarcoma patients were younger than ALT− patients and no ALT activity was found in patients older than 45 years.<xref rid="vco12665-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref> In our cohort, no dog with an CCA+ osteosarcoma was older than 11 years. It can be speculated, that ALT phenotype occurs less frequently in senior patients in both species. In canine osteosarcoma, age‐distribution is influenced by phylogenetic breed cluster.<xref rid="vco12665-bib-0031" ref-type="ref">
+<sup>31</sup>
+</xref> This fact together with our observation that 9/10 dogs affected from CCA+ osteosarcomas were purebred dogs, suggests a contribution of genetic and possible inherited epigenetic factors in ALT activation.<xref rid="vco12665-bib-0017" ref-type="ref">
+<sup>17</sup>
+</xref>, <xref rid="vco12665-bib-0035" ref-type="ref">
+<sup>35</sup>
+</xref> Rottweiler was the most common purebred dog in our CCA+ group with a significant association between ALT status and this breed. The only mixbreed dog in the CCA+ group was a Rottweiler‐mix. Further studies are needed to answer, if the Rottweiler has a genetic predisposition for ALT+ osteosarcomas. If certain dog breeds have a higher prevalence for the ALT phenotype, these breeds would be of special interest as model for comparative ALT research in humans.</p><p>The detection of an ALT phenotype in 20% of our study population is consistent with the findings of our initial study in 64 various sarcomas, in which ALT was detected in 25% of four osteosarcoma samples.<xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref> It is also in agreement with an earlier study that investigated telomerase activity (TA) in 67 canine osteosarcomas.<xref rid="vco12665-bib-0010" ref-type="ref">
+<sup>10</sup>
+</xref> TA was detected in 73% and no TA was found in 27% of the dogs. TRF analysis was performed in 10 TA− samples and 9/10 displayed a heterogeneous telomere length suspicious for an ALT phenotype. No specific ALT assay was performed at that early time. The finding that a significant proportion of canine appendicular osteosarcomas use ALT as TMM is relevant for comparative TMM research. Human osteosarcomas utilize ALT as their preferred TMM with a high prevalence rate of approximately 64%.<xref rid="vco12665-bib-0018" ref-type="ref">
+<sup>18</sup>
+</xref>, <xref rid="vco12665-bib-0046" ref-type="ref">
+<sup>46</sup>
+</xref> In 14% to 27% of human osteosarcomas, ALT activity occurs together with telomerase activity,<xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="vco12665-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref> instances not occurring regularly in tumours.<xref rid="vco12665-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref> For ALT+/TA+ tumours, a mosaic of two mixed tumour cell populations using either telomerase or ALT have been described and in vitro studies have further shown that both TMM can coexist within the same cells.<xref rid="vco12665-bib-0047" ref-type="ref">
+<sup>47</sup>
+</xref>, <xref rid="vco12665-bib-0048" ref-type="ref">
+<sup>48</sup>
+</xref> It is currently unknown, if ALT activity in these tumours is not utilized as “true” TMM but is epiphenomenon of transformation. Genetic instability of osteosarcomas may render TMMs moot and it is known that TMM activation is a late event in human osteosarcomas with up to 19% without any detectable TMM.<xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="vco12665-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref> From our study, we cannot answer, if telomerase and ALT may co‐exist within canine osteosarcomas to utilize both TMMs, and this question is interesting for future investigations. The majority of our canine osteosarcomas studied most likely used TA and some might lack both TMMs altogether as described in previous studies.<xref rid="vco12665-bib-0010" ref-type="ref">
+<sup>10</sup>
+</xref>, <xref rid="vco12665-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref> Such tumours with lack of TMMs may represent a distinct class of cancer with a more favourable outcome.<xref rid="vco12665-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref>, <xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref> In some human sarcoma subtypes ALT phenotype is linked to aggressive biologic behaviour and a negative prognosis.<xref rid="vco12665-bib-0023" ref-type="ref">
+<sup>23</sup>
+</xref>, <xref rid="vco12665-bib-0024" ref-type="ref">
+<sup>24</sup>
+</xref>, <xref rid="vco12665-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref> In a recent meta‐analysis in soft tissue sarcomas, the risk of mortality was higher for patients with ALT+ tumours.<xref rid="vco12665-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref>, <xref rid="vco12665-bib-0049" ref-type="ref">
+<sup>49</sup>
+</xref> In contrast, for human osteosarcomas the influence of ALT activity on survival is less clear.<xref rid="vco12665-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref>, <xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="vco12665-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref> The absence of any TMM has been reported as favourable prognostic factor<xref rid="vco12665-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref> and the presence of TA as negative factor.<xref rid="vco12665-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref> In both studies ALT status itself was not analysed as prognostic factor. In the latter study, the TA+ group included only 14 tumours and 43% of them had additional ALT activity. It can be speculated that the ALT activity in nearly half of the TA+ osteosarcomas influenced their inferior outcome. Interestingly, only one human study investigated primarily the ALT status as prognostic factor for patient survival.<xref rid="vco12665-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref> ALT status was associated with a shorter median survival time, but without statistical significance. Looking at the Kaplan‐Meier survival curve of this small patient cohort (n = 39), many patients were censored and this together with patient number could explain that statistical power was too low. In our study, dogs with ALT activity also had a shorter OST in the group of treated dogs (<italic toggle="yes">P</italic> = .006) and in the group of untreated dogs (<italic toggle="yes">P</italic> = .069) indicating that CCA− status might influence patient outcome. Further, CCA− status was a significant predictor for survival in the Cox proportional hazard model in our study cohort. However, due to the retrospective clinical data collection with only overall survival data and the small heterogeneous patient cohort some unintended treatment bias as well as the bias by time point of euthanasia cannot be excluded in these preliminary results. Therefore, prospective clinical studies with standardized staging, treatment and follow‐up procedures and availability of fresh frozen tissue samples are warranted to further evaluate, if ALT activity can serve as novel prognostic factor in canine osteosarcomas.</p><p>In summary, limitations of this study were a small heterogeneous study cohort, the retrospective survival analysis without standardized follow‐ups and missing progression free survival times and the availability of only archived FFPE tissue specimens. Therefore, only gold standard and robust radiolabel CCA was performed for ALT detection. No further ALT characteristics or evaluation of telomerase activity that can only be determined in fresh‐frozen tissue could be analysed.</p></sec><sec id="vco12665-sec-0013"><label>5</label><title>CONCLUSIONS</title><p>Comparable to human osteosarcomas, a significant number of canine OSA use ALT as TMM. This high prevalence supports the notion of canine osteosarcomas as interesting model for comparative TMM research, especially as the dog is already an accepted spontaneous model for human osteosarcomas. In canine, the CCA− status might serve as a prognostic marker, but further research is needed to further test this hypothesis. Furthermore, canine studies may help to foster the assumed role of ALT to become an attractive tool for diagnosis and a target for therapeutic interventions in human cancer.</p></sec><sec sec-type="COI-statement" id="vco12665-sec-0015"><title>CONFLICT OF INTEREST</title><p>The authors declare no potential conflict of interest.</p></sec><sec id="vco12665-sec-0016"><title>AUTHOR CONTRIBUTIONS</title><p>Conceptualization, Klaus Holzmann and Miriam Kleiter; data curation, Ludmila Bicanova; formal analysis, Miriam Kleiter; investigation, Ludmila Bicanova and Theresa Kreilmeier‐Berger; methodology, Theresa Kreilmeier‐Berger and Klaus Holzmann; resources, Martin Reifinger; supervision, Klaus Holzmann and Miriam Kleiter; validation, Theresa Kreilmeier‐Berger, Martin Reifinger and Klaus Holzmann; writing‐original draft, Ludmila Bicanova; writing‐review and editing, Theresa Kreilmeier‐Berger, Martin Reifinger, Klaus Holzmann and Miriam Kleiter. All authors have read and agreed to the published version of the manuscript.</p></sec></body><back><ack id="vco12665-sec-0014"><title>ACKNOWLEDGEMENT</title><p>We thank Doris Mejri for her technical support.</p></ack><sec sec-type="data-availability" id="vco12665-sec-0018"><title>DATA AVAILABILITY STATEMENT</title><p>All data generated or analysed during this study are included in this published article (and its supplementary information files).</p></sec><ref-list id="vco12665-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="vco12665-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vco12665-cit-0001">
+<string-name name-style="western">
+<surname>Harley</surname>
+<given-names>CB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Futcher</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greider</surname>
+<given-names>CW</given-names>
+</string-name>. <article-title>Telomeres shorten during ageing of human fibroblasts</article-title>. <source xml:lang="en">Nature</source>. <year>1990</year>;<volume>345</volume>:<fpage>458</fpage>‐<lpage>460</lpage>.<pub-id pub-id-type="pmid">2342578</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/345458a0</pub-id></mixed-citation></ref><ref id="vco12665-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vco12665-cit-0002">
+<string-name name-style="western">
+<surname>Nasir</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devlin</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKevitt</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Telomere lengths and telomerase activity in dog tissues: a potential model system to study human telomere and telomerase biology</article-title>. <source xml:lang="en">Neoplasia</source>. <year>2001</year>;<volume>3</volume>:<fpage>351</fpage>‐<lpage>359</lpage>.<pub-id pub-id-type="pmid">11571635</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sj.neo.7900173</pub-id><pub-id pub-id-type="pmcid">PMC1505860</pub-id></mixed-citation></ref><ref id="vco12665-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vco12665-cit-0003">
+<string-name name-style="western">
+<surname>Nasir</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Telomeres and telomerase: biological and clinical importance in dogs</article-title>. <source xml:lang="en">Vet J</source>. <year>2008</year>;<volume>175</volume>:<fpage>155</fpage>‐<lpage>163</lpage>.<pub-id pub-id-type="pmid">17398127</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2007.01.024</pub-id></mixed-citation></ref><ref id="vco12665-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vco12665-cit-0004">
+<string-name name-style="western">
+<surname>Hanahan</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weinberg</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>The hallmarks of cancer</article-title>. <source xml:lang="en">Cell</source>. <year>2000</year>;<volume>100</volume>:<fpage>57</fpage>‐<lpage>70</lpage>.<pub-id pub-id-type="pmid">10647931</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0092-8674(00)81683-9</pub-id></mixed-citation></ref><ref id="vco12665-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vco12665-cit-0005">
+<string-name name-style="western">
+<surname>Shay</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bacchetti</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>A survey of telomerase activity in human cancer</article-title>. <source xml:lang="en">Eur J Cancer</source>. <year>1997</year>;<volume>33</volume>:<fpage>787</fpage>‐<lpage>791</lpage>.<pub-id pub-id-type="pmid">9282118</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0959-8049(97)00062-2</pub-id></mixed-citation></ref><ref id="vco12665-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vco12665-cit-0006">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zou</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Alternative lengthening of telomeres: from molecular mechanisms to therapeutic outlooks</article-title>. <source xml:lang="en">Cell Biosci</source>. <year>2020</year>;<volume>10</volume>:<fpage>30</fpage>.<pub-id pub-id-type="pmid">32175073</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13578-020-00391-6</pub-id><pub-id pub-id-type="pmcid">PMC7063710</pub-id></mixed-citation></ref><ref id="vco12665-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vco12665-cit-0007">
+<string-name name-style="western">
+<surname>Barthel</surname>
+<given-names>FP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wei</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tang</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Systematic analysis of telomere length and somatic alterations in 31 cancer types</article-title>. <source xml:lang="en">Nat Genet</source>. <year>2017</year>;<volume>49</volume>:<fpage>349</fpage>‐<lpage>357</lpage>.<pub-id pub-id-type="pmid">28135248</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.3781</pub-id><pub-id pub-id-type="pmcid">PMC5571729</pub-id></mixed-citation></ref><ref id="vco12665-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vco12665-cit-0008">
+<string-name name-style="western">
+<surname>Gaspar</surname>
+<given-names>TB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sa</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopes</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sobrinho‐Simões</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soares</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vinagre</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Telomere maintenance mechanisms in cancer</article-title>. <source xml:lang="en">Genes (Basel)</source>. <year>2018</year>;<volume>9</volume>(<issue>5</issue>):<fpage>241</fpage>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/genes9050241</pub-id><pub-id pub-id-type="pmcid">PMC5977181</pub-id><pub-id pub-id-type="pmid">29751586</pub-id></mixed-citation></ref><ref id="vco12665-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vco12665-cit-0009">
+<string-name name-style="western">
+<surname>Claude</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Decottignies</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Telomere maintenance mechanisms in cancer: telomerase, ALT or lack thereof</article-title>. <source xml:lang="en">Curr Opin Genet Dev</source>. <year>2020</year>;<volume>60</volume>:<fpage>1</fpage>‐<lpage>8</lpage>.<pub-id pub-id-type="pmid">32114293</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.gde.2020.01.002</pub-id></mixed-citation></ref><ref id="vco12665-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vco12665-cit-0010">
+<string-name name-style="western">
+<surname>Kow</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thamm</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Terry</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Impact of telomerase status on canine osteosarcoma patients</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2008</year>;<volume>22</volume>:<fpage>1366</fpage>‐<lpage>1372</lpage>.<pub-id pub-id-type="pmid">18761602</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2008.0175.x</pub-id></mixed-citation></ref><ref id="vco12665-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vco12665-cit-0011">
+<string-name name-style="western">
+<surname>Funakoshi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakayama</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uetsuka</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nishimura</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sasaki</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doi</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Cellular proliferative and telomerase activity in canine mammary gland tumors</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2000</year>;<volume>37</volume>:<fpage>177</fpage>‐<lpage>183</lpage>.<pub-id pub-id-type="pmid">10714647</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1354/vp.37-2-177</pub-id></mixed-citation></ref><ref id="vco12665-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vco12665-cit-0012">
+<string-name name-style="western">
+<surname>Yazawa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okuda</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Setoguchi</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Measurement of telomerase activity in dog tumors</article-title>. <source xml:lang="en">J Vet Med Sci</source>. <year>1999</year>;<volume>61</volume>:<fpage>1125</fpage>‐<lpage>1129</lpage>.<pub-id pub-id-type="pmid">10563290</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.61.1125</pub-id></mixed-citation></ref><ref id="vco12665-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vco12665-cit-0013">
+<string-name name-style="western">
+<surname>Argyle</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nasir</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Telomerase: a potential diagnostic and therapeutic tool in canine oncology</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2003</year>;<volume>40</volume>:<fpage>1</fpage>‐<lpage>7</lpage>.<pub-id pub-id-type="pmid">12627707</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1354/vp.40-1-1</pub-id></mixed-citation></ref><ref id="vco12665-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vco12665-cit-0014">
+<string-name name-style="western">
+<surname>Kreilmeier</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sampl</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deloria</surname>
+<given-names>AJ</given-names>
+</string-name>, et al. <article-title>Alternative lengthening of telomeres does exist in various canine sarcomas</article-title>. <source xml:lang="en">Mol Carcinog</source>. <year>2017</year>;<volume>56</volume>:<fpage>923</fpage>‐<lpage>935</lpage>.<pub-id pub-id-type="pmid">27585244</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/mc.22546</pub-id></mixed-citation></ref><ref id="vco12665-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vco12665-cit-0015">
+<string-name name-style="western">
+<surname>Henson</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huschtscha</surname>
+<given-names>LI</given-names>
+</string-name>, et al. <article-title>DNA C‐circles are specific and quantifiable markers of alternative‐lengthening‐of‐telomeres activity</article-title>. <source xml:lang="en">Nat Biotechnol</source>. <year>2009</year>;<volume>27</volume>:<fpage>1181</fpage>‐<lpage>1185</lpage>.<pub-id pub-id-type="pmid">19935656</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nbt.1587</pub-id></mixed-citation></ref><ref id="vco12665-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vco12665-cit-0016">
+<string-name name-style="western">
+<surname>Henson</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reddel</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>Assaying and investigating alternative lengthening of telomeres activity in human cells and cancers</article-title>. <source xml:lang="en">FEBS Lett</source>. <year>2010</year>;<volume>584</volume>:<fpage>3800</fpage>‐<lpage>3811</lpage>.<pub-id pub-id-type="pmid">20542034</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.febslet.2010.06.009</pub-id></mixed-citation></ref><ref id="vco12665-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vco12665-cit-0017">
+<string-name name-style="western">
+<surname>Heaphy</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Subhawong</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hong</surname>
+<given-names>SM</given-names>
+</string-name>, et al. <article-title>Prevalence of the alternative lengthening of telomeres telomere maintenance mechanism in human cancer subtypes</article-title>. <source xml:lang="en">Am J Pathol</source>. <year>2011</year>;<volume>179</volume>:<fpage>1608</fpage>‐<lpage>1615</lpage>.<pub-id pub-id-type="pmid">21888887</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajpath.2011.06.018</pub-id><pub-id pub-id-type="pmcid">PMC3181356</pub-id></mixed-citation></ref><ref id="vco12665-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vco12665-cit-0018">
+<string-name name-style="western">
+<surname>Amorim</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santos</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vinagre</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soares</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>The role of ATRX in the alternative lengthening of telomeres (ALT) phenotype</article-title>. <source xml:lang="en">Genes (Basel)</source>. <year>2016</year>;<volume>7</volume>(<issue>9</issue>):<fpage>66</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/genes7090066</pub-id><pub-id pub-id-type="pmcid">PMC5042396</pub-id><pub-id pub-id-type="pmid">27657132</pub-id></mixed-citation></ref><ref id="vco12665-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vco12665-cit-0019">
+<string-name name-style="western">
+<surname>Henson</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lau</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koch</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin la Rotta</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dagg</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reddel</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>The C‐circle assay for alternative‐lengthening‐of‐telomeres activity</article-title>. <source xml:lang="en">Methods</source>. <year>2017</year>;<volume>114</volume>:<fpage>74</fpage>‐<lpage>84</lpage>.<pub-id pub-id-type="pmid">27595911</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ymeth.2016.08.016</pub-id></mixed-citation></ref><ref id="vco12665-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vco12665-cit-0020">
+<string-name name-style="western">
+<surname>Lau</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dagg</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henson</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Au</surname>
+<given-names>AYM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Royds</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reddel</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>Detection of alternative lengthening of telomeres by telomere quantitative PCR</article-title>. <source xml:lang="en">Nucleic Acids Res</source>. <year>2013</year>;<volume>41</volume>:<elocation-id>e34</elocation-id>.<pub-id pub-id-type="pmid">22923525</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gks781</pub-id><pub-id pub-id-type="pmcid">PMC3553966</pub-id></mixed-citation></ref><ref id="vco12665-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vco12665-cit-0021">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>YK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>NH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Prognostic value of alternative lengthening of telomeres‐associated biomarkers in uterine sarcoma and uterine carcinosarcoma</article-title>. <source xml:lang="en">Int J Gynecol Cancer</source>. <year>2012</year>;<volume>22</volume>:<fpage>434</fpage>‐<lpage>441</lpage>.<pub-id pub-id-type="pmid">22266933</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/IGC.0b013e31823ca017</pub-id></mixed-citation></ref><ref id="vco12665-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vco12665-cit-0022">
+<string-name name-style="western">
+<surname>Liau</surname>
+<given-names>JY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>CY</given-names>
+</string-name>, et al. <article-title>Alternative lengthening of telomeres phenotype in malignant vascular tumors is highly associated with loss of ATRX expression and is frequently observed in hepatic angiosarcomas</article-title>. <source xml:lang="en">Hum Pathol</source>. <year>2015</year>;<volume>46</volume>:<fpage>1360</fpage>‐<lpage>1366</lpage>.<pub-id pub-id-type="pmid">26190196</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.humpath.2015.05.019</pub-id></mixed-citation></ref><ref id="vco12665-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vco12665-cit-0023">
+<string-name name-style="western">
+<surname>Venturini</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Motta</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gronchi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daidone</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaffaroni</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Prognostic relevance of ALT‐associated markers in liposarcoma: a comparative analysis</article-title>. <source xml:lang="en">BMC Cancer</source>. <year>2010</year>;<volume>10</volume>:<elocation-id>254</elocation-id>.<pub-id pub-id-type="pmid">20525266</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2407-10-254</pub-id><pub-id pub-id-type="pmcid">PMC2894794</pub-id></mixed-citation></ref><ref id="vco12665-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vco12665-cit-0024">
+<string-name name-style="western">
+<surname>Costa</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daidone</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daprai</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Telomere maintenance mechanisms in liposarcomas: association with histologic subtypes and disease progression</article-title>. <source xml:lang="en">Cancer Res</source>. <year>2006</year>;<volume>66</volume>:<fpage>8918</fpage>‐<lpage>8924</lpage>.<pub-id pub-id-type="pmid">16951210</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/0008-5472.CAN-06-0273</pub-id></mixed-citation></ref><ref id="vco12665-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vco12665-cit-0025">
+<string-name name-style="western">
+<surname>Matsuo</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shimose</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kubo</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fujimori</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yasunaga</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ochi</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Alternative lengthening of telomeres as a prognostic factor in malignant fibrous histiocytomas of bone</article-title>. <source xml:lang="en">Anticancer Res</source>. <year>2010</year>;<volume>30</volume>:<fpage>4959</fpage>‐<lpage>4962</lpage>.<pub-id pub-id-type="pmid">21187476</pub-id></mixed-citation></ref><ref id="vco12665-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vco12665-cit-0026">
+<string-name name-style="western">
+<surname>Henson</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hannay</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCarthy</surname>
+<given-names>SW</given-names>
+</string-name>, et al. <article-title>A robust assay for alternative lengthening of telomeres in tumors shows the significance of alternative lengthening of telomeres in sarcomas and astrocytomas</article-title>. <source xml:lang="en">Clin Cancer Res</source>. <year>2005</year>;<volume>11</volume>:<fpage>217</fpage>‐<lpage>225</lpage>.<pub-id pub-id-type="pmid">15671549</pub-id></mixed-citation></ref><ref id="vco12665-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vco12665-cit-0027">
+<string-name name-style="western">
+<surname>Ulaner</surname>
+<given-names>GA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>HY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Otero</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Absence of a telomere maintenance mechanism as a favorable prognostic factor in patients with osteosarcoma</article-title>. <source xml:lang="en">Cancer Res</source>. <year>2003</year>;<volume>63</volume>:<fpage>1759</fpage>‐<lpage>1763</lpage>.<pub-id pub-id-type="pmid">12702558</pub-id></mixed-citation></ref><ref id="vco12665-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vco12665-cit-0028">
+<string-name name-style="western">
+<surname>Ulaner</surname>
+<given-names>GA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoffman</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Otero</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Divergent patterns of telomere maintenance mechanisms among human sarcomas: sharply contrasting prevalence of the alternative lengthening of telomeres mechanism in Ewing's sarcomas and osteosarcomas</article-title>. <source xml:lang="en">Genes Chromosomes Cancer</source>. <year>2004</year>;<volume>41</volume>:<fpage>155</fpage>‐<lpage>162</lpage>.<pub-id pub-id-type="pmid">15287028</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/gcc.20074</pub-id></mixed-citation></ref><ref id="vco12665-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vco12665-cit-0029">
+<string-name name-style="western">
+<surname>Sanders</surname>
+<given-names>RP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drissi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Billups</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daw</surname>
+<given-names>NC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valentine</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dome</surname>
+<given-names>JS</given-names>
+</string-name>. <article-title>Telomerase expression predicts unfavorable outcome in osteosarcoma</article-title>. <source xml:lang="en">J Clin Oncol</source>. <year>2004</year>;<volume>22</volume>:<fpage>3790</fpage>‐<lpage>3797</lpage>.<pub-id pub-id-type="pmid">15365076</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1200/JCO.2004.03.043</pub-id></mixed-citation></ref><ref id="vco12665-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vco12665-cit-0030">
+<string-name name-style="western">
+<surname>Brodey</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riser</surname>
+<given-names>WH</given-names>
+</string-name>. <article-title>Canine osteosarcoma. A clinicopathologic study of 194 cases</article-title>. <source xml:lang="en">Clin Orthop Relat Res</source>. <year>1969</year>;<volume>62</volume>:<fpage>54</fpage>‐<lpage>64</lpage>.<pub-id pub-id-type="pmid">5251443</pub-id></mixed-citation></ref><ref id="vco12665-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vco12665-cit-0031">
+<string-name name-style="western">
+<surname>Tuohy</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaevitz</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garrett</surname>
+<given-names>LD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruple</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Selmic</surname>
+<given-names>LE</given-names>
+</string-name>. <article-title>Demographic characteristics, site and phylogenetic distribution of dogs with appendicular osteosarcoma: 744 dogs (2000‐2015)</article-title>. <source xml:lang="en">PLoS One</source>. <year>2019</year>;<volume>14</volume>:<elocation-id>e0223243</elocation-id>.<pub-id pub-id-type="pmid">31887114</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0223243</pub-id><pub-id pub-id-type="pmcid">PMC6936818</pub-id></mixed-citation></ref><ref id="vco12665-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vco12665-cit-0032">
+<string-name name-style="western">
+<surname>Simpson</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunning</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Brot</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grau‐Roma</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mongan</surname>
+<given-names>NP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutland</surname>
+<given-names>CS</given-names>
+</string-name>. <article-title>Comparative review of human and canine osteosarcoma: morphology, epidemiology, prognosis, treatment and genetics</article-title>. <source xml:lang="en">Acta Vet Scand</source>. <year>2017</year>;<volume>59</volume>:<fpage>71</fpage>.<pub-id pub-id-type="pmid">29065898</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13028-017-0341-9</pub-id><pub-id pub-id-type="pmcid">PMC5655853</pub-id></mixed-citation></ref><ref id="vco12665-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vco12665-cit-0033">
+<string-name name-style="western">
+<surname>Dorn</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>DO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schneider</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hibbard</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klauber</surname>
+<given-names>MR</given-names>
+</string-name>. <article-title>Survey of animal neoplasms in alameda and contra Costa counties, California. II. Cancer morbidity in dogs and cats from Alameda County</article-title>. <source xml:lang="en">J Natl Cancer Inst</source>. <year>1968</year>;<volume>40</volume>:<fpage>307</fpage>‐<lpage>318</lpage>.<pub-id pub-id-type="pmid">5694272</pub-id></mixed-citation></ref><ref id="vco12665-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vco12665-cit-0034">
+<string-name name-style="western">
+<surname>Dobson</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Samuel</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milstein</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rogers</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wood</surname>
+<given-names>JLN</given-names>
+</string-name>. <article-title>Canine neoplasia in the UK: estimates of incidence rates from a population of insured dogs</article-title>. <source xml:lang="en">J Small Anim Pract</source>. <year>2002</year>;<volume>43</volume>:<fpage>240</fpage>‐<lpage>246</lpage>.<pub-id pub-id-type="pmid">12074288</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2002.tb00066.x</pub-id></mixed-citation></ref><ref id="vco12665-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vco12665-cit-0035">
+<string-name name-style="western">
+<surname>Naderlinger</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holzmann</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Epigenetic regulation of telomere maintenance for therapeutic interventions in gliomas</article-title>. <source xml:lang="en">Genes (Basel)</source>. <year>2017</year>;<volume>8</volume>(<issue>5</issue>):<fpage>145</fpage>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/genes8050145</pub-id><pub-id pub-id-type="pmcid">PMC5448019</pub-id><pub-id pub-id-type="pmid">28513547</pub-id></mixed-citation></ref><ref id="vco12665-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vco12665-cit-0036">
+<string-name name-style="western">
+<surname>Balc'h</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grandin</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demattei</surname>
+<given-names>MV</given-names>
+</string-name>, et al. <article-title>Measurement of telomere length in colorectal cancers for improved molecular diagnosis</article-title>. <source xml:lang="en">Int J Mol Sci</source>. <year>2017</year>;<volume>18</volume>(<issue>9</issue>):<fpage>1871</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms18091871</pub-id><pub-id pub-id-type="pmcid">PMC5618520</pub-id><pub-id pub-id-type="pmid">28850092</pub-id></mixed-citation></ref><ref id="vco12665-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vco12665-cit-0037">
+<string-name name-style="western">
+<surname>Fogli</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demattei</surname>
+<given-names>MV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corset</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Detection of the alternative lengthening of telomeres pathway in malignant gliomas for improved molecular diagnosis</article-title>. <source xml:lang="en">J Neurooncol</source>. <year>2017</year>;<volume>135</volume>:<fpage>381</fpage>‐<lpage>390</lpage>.<pub-id pub-id-type="pmid">28755323</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11060-017-2585-7</pub-id></mixed-citation></ref><ref id="vco12665-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vco12665-cit-0038">
+<string-name name-style="western">
+<surname>Neumann</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reddel</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>Telomere maintenance and cancer — look, no telomerase</article-title>. <source xml:lang="en">Nat Rev Cancer</source>. <year>2002</year>;<volume>2</volume>:<fpage>879</fpage>‐<lpage>884</lpage>.<pub-id pub-id-type="pmid">12415258</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrc929</pub-id></mixed-citation></ref><ref id="vco12665-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vco12665-cit-0039">
+<string-name name-style="western">
+<surname>Scheel</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schaefer</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jauch</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Alternative lengthening of telomeres is associated with chromosomal instability in osteosarcomas</article-title>. <source xml:lang="en">Oncogene</source>. <year>2001</year>;<volume>20</volume>:<fpage>3835</fpage>‐<lpage>3844</lpage>.<pub-id pub-id-type="pmid">11439347</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sj.onc.1204493</pub-id></mixed-citation></ref><ref id="vco12665-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vco12665-cit-0040">
+<string-name name-style="western">
+<surname>Maeda</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yurkon</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fujisawa</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Genomic instability and telomere fusion of canine osteosarcoma cells</article-title>. <source xml:lang="en">PLoS One</source>. <year>2012</year>;<volume>7</volume>:<elocation-id>e43355</elocation-id>.<pub-id pub-id-type="pmid">22916246</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0043355</pub-id><pub-id pub-id-type="pmcid">PMC3420908</pub-id></mixed-citation></ref><ref id="vco12665-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vco12665-cit-0041">
+<string-name name-style="western">
+<surname>Cadile</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitchell</surname>
+<given-names>BE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Newman</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biller</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hetler</surname>
+<given-names>ER</given-names>
+</string-name>. <article-title>Telomere length in normal and neoplastic canine tissues</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2007</year>;<volume>68</volume>:<fpage>1386</fpage>‐<lpage>1391</lpage>.<pub-id pub-id-type="pmid">18052745</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.68.12.1386</pub-id></mixed-citation></ref><ref id="vco12665-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vco12665-cit-0042">
+<string-name name-style="western">
+<surname>Cunningham</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Litzelman</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Telomere length varies by DNA extraction method: implications for epidemiologic research</article-title>. <source xml:lang="en">Cancer Epidemiol Biomarkers Prev</source>. <year>2013</year>;<volume>22</volume>:<fpage>2047</fpage>‐<lpage>2054</lpage>.<pub-id pub-id-type="pmid">24019396</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/1055-9965.EPI-13-0409</pub-id><pub-id pub-id-type="pmcid">PMC3827976</pub-id></mixed-citation></ref><ref id="vco12665-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vco12665-cit-0043">
+<string-name name-style="western">
+<surname>Skorupski</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uhl</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szivek</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allstadt Frazier</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rebhun</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodriguez</surname>
+<given-names>CO</given-names>
+<suffix>Jr</suffix>
+</string-name>. <article-title>Carboplatin versus alternating carboplatin and doxorubicin for the adjuvant treatment of canine appendicular osteosarcoma: a randomized, phase III trial</article-title>. <source xml:lang="en">Vet Comp Oncol</source>. <year>2016</year>;<volume>14</volume>:<fpage>81</fpage>‐<lpage>87</lpage>.<pub-id pub-id-type="pmid">24118677</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12069</pub-id><pub-id pub-id-type="pmcid">PMC5012431</pub-id></mixed-citation></ref><ref id="vco12665-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vco12665-cit-0044">
+<string-name name-style="western">
+<surname>Ru</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Terracini</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glickman</surname>
+<given-names>LT</given-names>
+</string-name>. <article-title>Host related risk factors for canine osteosarcoma</article-title>. <source xml:lang="en">Vet J</source>. <year>1998</year>;<volume>156</volume>:<fpage>31</fpage>‐<lpage>39</lpage>.<pub-id pub-id-type="pmid">9691849</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1090-0233(98)80059-2</pub-id></mixed-citation></ref><ref id="vco12665-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vco12665-cit-0045">
+<string-name name-style="western">
+<surname>Brodey</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauer</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Medway</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>CANINE BONE NEOPLASMS</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>1963</year>;<volume>143</volume>:<fpage>471</fpage>‐<lpage>495</lpage>.<pub-id pub-id-type="pmid">14063231</pub-id></mixed-citation></ref><ref id="vco12665-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vco12665-cit-0046">
+<string-name name-style="western">
+<surname>De Vitis</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berardinelli</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sgura</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Telomere length maintenance in cancer: at the crossroad between telomerase and alternative lengthening of telomeres (ALT)</article-title>. <source xml:lang="en">Int J Mol Sci</source>. <year>2018</year>;<volume>19</volume>(<issue>2</issue>):<fpage>606</fpage>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms19020606</pub-id><pub-id pub-id-type="pmcid">PMC5855828</pub-id><pub-id pub-id-type="pmid">29463031</pub-id></mixed-citation></ref><ref id="vco12665-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vco12665-cit-0047">
+<string-name name-style="western">
+<surname>Perrem</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colgin</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neumann</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yeager</surname>
+<given-names>TR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reddel</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>Coexistence of alternative lengthening of telomeres and telomerase in hTERT‐transfected GM847 cells</article-title>. <source xml:lang="en">Mol Cell Biol</source>. <year>2001</year>;<volume>21</volume>:<fpage>3862</fpage>‐<lpage>3875</lpage>.<pub-id pub-id-type="pmid">11359895</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/MCB.21.12.3862-3875.2001</pub-id><pub-id pub-id-type="pmcid">PMC87050</pub-id></mixed-citation></ref><ref id="vco12665-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="vco12665-cit-0048">
+<string-name name-style="western">
+<surname>Gocha</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuovo</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iwenofu</surname>
+<given-names>OH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Groden</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Human sarcomas are mosaic for telomerase‐dependent and telomerase‐independent telomere maintenance mechanisms: implications for telomere‐based therapies</article-title>. <source xml:lang="en">Am J Pathol</source>. <year>2013</year>;<volume>182</volume>:<fpage>41</fpage>‐<lpage>48</lpage>.<pub-id pub-id-type="pmid">23260199</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajpath.2012.10.001</pub-id><pub-id pub-id-type="pmcid">PMC3532709</pub-id></mixed-citation></ref><ref id="vco12665-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="vco12665-cit-0049">
+<string-name name-style="western">
+<surname>Lawlor</surname>
+<given-names>RT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Veronese</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pea</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Alternative lengthening of telomeres (ALT) influences survival in soft tissue sarcomas: a systematic review with meta‐analysis</article-title>. <source xml:lang="en">BMC Cancer</source>. <year>2019</year>;<volume>19</volume>:<fpage>232</fpage>.<pub-id pub-id-type="pmid">30871494</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12885-019-5424-8</pub-id><pub-id pub-id-type="pmcid">PMC6419345</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

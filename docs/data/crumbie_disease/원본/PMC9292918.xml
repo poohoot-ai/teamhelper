@@ -1,0 +1,632 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vop12907" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Ophthalmol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Ophthalmol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">100887377</journal-id><journal-id journal-id-type="publisher-id">VOP</journal-id><journal-title-group><journal-title>Veterinary Ophthalmology</journal-title></journal-title-group><issn pub-type="ppub">1463-5216</issn><issn pub-type="epub">1463-5224</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9292918</article-id><article-id pub-id-type="pmcid-ver">PMC9292918.1</article-id><article-id pub-id-type="pmcaid">9292918</article-id><article-id pub-id-type="pmcaiid">9292918</article-id><article-id pub-id-type="pmid">34085742</article-id><article-id pub-id-type="doi">10.1111/vop.12907</article-id><article-id pub-id-type="publisher-id">VOP12907</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Reports</subject></subj-group></article-categories><title-group><article-title>Surgical treatment of canine and feline descemetoceles, deep and perforated corneal ulcers with autologous buccal mucous membrane grafts</article-title><alt-title alt-title-type="left-running-head">MEZZADRI et al.</alt-title></title-group><contrib-group><contrib id="vop12907-cr-0001" contrib-type="author"><name name-style="western"><surname>Mezzadri</surname><given-names initials="V">Valentina</given-names></name><xref rid="vop12907-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vop12907-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vop12907-cr-0002" contrib-type="author"><name name-style="western"><surname>Crotti</surname><given-names initials="A">Alberto</given-names></name><xref rid="vop12907-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vop12907-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Nardi</surname><given-names initials="S">Samanta</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4394-5082</contrib-id><xref rid="vop12907-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>samanta.nardi@phd.unipi.it</email></address></contrib><contrib id="vop12907-cr-0004" contrib-type="author"><name name-style="western"><surname>Barsotti</surname><given-names initials="G">Giovanni</given-names></name><xref rid="vop12907-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="vop12907-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Oculistica Veterinaria Genova</institution>
+<city>Genova</city>
+<country country="IT">Italy</country>
+</aff><aff id="vop12907-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Science</named-content>
+<institution>University of Pisa</institution>
+<city>Pisa</city>
+<country country="IT">Italy</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Samanta Nardi, Department of Veterinary Science University of Pisa, via Livornese lato monte, 56122, San Piero a Grado, Pisa, Italy.<break/>
+Email: <email>samanta.nardi@phd.unipi.it</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>04</day><month>6</month><year>2021</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2021</year></pub-date><volume>24</volume><issue seq="50">6</issue><issue-id pub-id-type="pmc-issue-id">412625</issue-id><issue-id pub-id-type="doi">10.1111/vop.v24.6</issue-id><fpage>599</fpage><lpage>609</lpage><history><date date-type="rev-recd"><day>03</day><month>3</month><year>2021</year></date><date date-type="received"><day>02</day><month>1</month><year>2021</year></date><date date-type="accepted"><day>15</day><month>5</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>07</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>20</day><month>07</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-04 01:25:18.213"><day>04</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. Veterinary Ophthalmology published by Wiley Periodicals LLC on behalf of American College of Veterinary Ophthalmologists.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VOP-24-599.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VOP-24-599.pdf"/><abstract id="vop12907-abs-0001"><title>Abstract</title><sec id="vop12907-sec-0001"><title>Objectives</title><p>To report the surgical technique and postoperative outcome of corneal repair with autologous buccal mucous membrane grafts in dogs and cats with descemetoceles, deep corneal ulcers, and perforated corneal ulcers with or without iris prolapse.</p></sec><sec id="vop12907-sec-0002"><title>Animal studied</title><p>Twelve cats (13 eyes) and fourteen dogs (14 eyes) were treated.</p></sec><sec id="vop12907-sec-0003"><title>Procedures</title><p>Grafts were harvested from the unpigmented superior labial mucosa using a biopsy punch. The corneal lesion was carefully debrided and cleaned. The graft was secured to the healthy cornea with a combination of simple interrupted and continuous 9–0 polyglycolic acid sutures. In 25/27 treated eyes, an overlying pedicle conjunctival graft was also performed. A temporary nictitating membrane flap was used in all cases. The pedicle conjunctival graft was trimmed about 10–20 days postoperatively. The median follow‐up period was 549.2 days (range 14–2691 days).</p></sec><sec id="vop12907-sec-0004"><title>Results</title><p>No surgical intra‐operative complications were observed. The ulcers healed and the integrity of the globe was restored in 24/27 treated eyes. Different grades of corneal fibrosis and/or vascularization and/or pigmentation were observed in all cases at the long‐term follow‐up. In two cases, enucleation was performed due to postoperative complications and one animal developed phthisis bulbi. A total of 22/27 treated eyes appeared to have regained effective visual function at the last clinical evaluation.</p></sec><sec id="vop12907-sec-0005"><title>Conclusions</title><p>Autologous buccal mucous membrane grafts appear to successfully manage severe corneal ulcers in dogs and cats, providing a useful and economical alternative to other corneal grafts.</p></sec></abstract><kwd-group><kwd id="vop12907-kwd-0001">canine</kwd><kwd id="vop12907-kwd-0002">corneal perforation</kwd><kwd id="vop12907-kwd-0003">corneal ulcer</kwd><kwd id="vop12907-kwd-0004">feline</kwd><kwd id="vop12907-kwd-0005">labial mucosa</kwd><kwd id="vop12907-kwd-0006">surgical treatment</kwd></kwd-group><counts><fig-count count="3"/><table-count count="3"/><page-count count="11"/><word-count count="6491"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.1.7 mode:remove_FC converted:18.07.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vop12907-cit-1001">
+<string-name name-style="western">
+<surname>Mezzadri</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crotti</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nardi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barsotti</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Surgical treatment of canine and feline descemetoceles, deep and perforated corneal ulcers with autologous buccal mucous membrane grafts</article-title>. <source>Vet Ophthalmol</source>. <year>2021</year>;<volume>24</volume>:<fpage>599</fpage>–<lpage>609</lpage>. <pub-id pub-id-type="doi">10.1111/vop.12907</pub-id>
+<pub-id pub-id-type="pmid">34085742</pub-id><pub-id pub-id-type="pmcid">PMC9292918</pub-id></mixed-citation>
+</p></notes></front><body id="vop12907-body-0001"><sec id="vop12907-sec-0006"><label>1</label><title>INTRODUCTION</title><p>In veterinary ophthalmology, ulceration is one of the most common corneal diseases in companion animals.<xref rid="vop12907-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+</p><p>Superficial and uncomplicated ulcers heal rapidly, with minimal scar formation. In most cases, only medical therapy is required, consisting of topical antibiotics, hyaluronic acid, and cycloplegic agents.<xref rid="vop12907-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Ulcerative keratitis that extends more deeply into the corneal stroma usually involves a secondary microbial infection which initiates stromal destruction.<xref rid="vop12907-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Both matrix metalloproteinases and dysregulated endogenous proteinases can lead to the degradation of the corneal stroma, causing corneal melting. In these cases, aggressive medical therapy consisting of topical and systemic antibacterial medication, topical, or systemic matrix metalloproteinase inhibitors, and cycloplegics are indicated, unless the integrity of the globe is at risk.<xref rid="vop12907-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> In a significant number of cases, despite medical treatment, corneal melting leads to progressive ulceration and even perforation.<xref rid="vop12907-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>The successful use of cross‐linking of corneal collagen (CXL) as an adjunctive therapy for corneal melting keratitis was recently described in veterinary medicine.<xref rid="vop12907-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="vop12907-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vop12907-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> This procedure increases the corneal resistance to enzymatic and mechanical constraints by creating new covalent links, and it reduces the microbial burden.<xref rid="vop12907-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vop12907-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>In the management of corneal ulcers, to prevent possible vision loss, surgery is indicated where there is a risk of corneal perforation.<xref rid="vop12907-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Severe ulcerative corneal lesions can be surgically treated using several materials which can be divided in four groups: homologous tissue,<xref rid="vop12907-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vop12907-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vop12907-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vop12907-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vop12907-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="vop12907-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vop12907-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="vop12907-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> heterologous tissue,<xref rid="vop12907-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="vop12907-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vop12907-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vop12907-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vop12907-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vop12907-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="vop12907-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> acellular biomaterial,<xref rid="vop12907-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vop12907-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="vop12907-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vop12907-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="vop12907-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="vop12907-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="vop12907-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> and synthetic material.<xref rid="vop12907-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vop12907-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="vop12907-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> A combination of different techniques has also been described.<xref rid="vop12907-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="vop12907-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="vop12907-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+</p><p>Some of these materials require specialized instrumentation, are expensive, and are difficult to obtain or store. Moreover, some can only be used for small, superficial corneal defects and others prevent corneal evaluation during the follow‐up period.</p><p>The autologous buccal mucosa is an abundant tissue, which is relatively easy to harvest, can be used fresh, and is always available and thus has no need for storage. The buccal mucous membrane has been used in veterinary ophthalmology for eyelid defect reconstruction,<xref rid="vop12907-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="vop12907-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> third eyelid replacement<xref rid="vop12907-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> or reconstruction,<xref rid="vop12907-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> keratoconjunctivitis sicca treatment<xref rid="vop12907-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> and in one case of corneal perforation.<xref rid="vop12907-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> In the case of deep or penetrating corneal lesions, with or without iris prolapse, an autologous buccal mucosa can be used as a tectonic graft.</p><p>The purpose of this retrospective case series study was to evaluate the efficacy, outcomes, and complications of an autologous buccal mucous membrane graft (ABMMGS) applied to the cornea of dogs and cats affected by descemetocele, deep, and perforated corneal ulcers.</p></sec><sec sec-type="materials-and-methods" id="vop12907-sec-0007"><label>2</label><title>MATERIALS AND METHODS</title><p>For this retrospective case series study, the medical records of dogs and cats referred for corneal ulcers and that had undergone surgery during a nine‐year period were reviewed. The criteria for inclusion were as follows: presentation with descemetocele, deep stromal ulcers, or perforated corneal ulcers, with or without iris prolapse; surgical treatment of lesions with ABMMG; and at least two follow‐up visits in the 30 days following surgery.</p><p>Data collected from each animal patient included breed, age, gender, affected eye, depth of the corneal defect, concurrent ocular and/or systemic diseases, type of surgery performed, postoperative treatments, visual function, and fundus oculi evaluation prior to surgery and at the last follow‐up.</p><p>Preoperatively all animal patients underwent ophthalmic examination in the affected eye consisting of neuro‐ophthalmic assessment (palpebral and corneal reflex, menace response, direct and indirect pupillary light reflexes and dazzle reflex), and slit‐lamp biomicroscopy (Kowa SL‐15, Kowa Company). Schirmer tear test I (STT I) (Schirmer tear test, Eickemeyer), applanation (Tono‐pen Vet, Ametek Inc and Reichert Inc) or rebound tonometry (Tono‐vet, Icare) and indirect ophthalmoscopic examination (Omega 500, Heine Optotechnik) were performed, when practicable. A fluorescein test (Ochrex, Dioptrix) was always performed except when evident corneal perforations were observed. In cases of suspected perforation, a Seidel test was performed to detect the leakage of aqueous humor through the cornea. In the fellow eye, a complete ophthalmological examination was always performed.</p><p>Visual impairment was assessed by complete neuro‐ophthalmic examination. On the basis of the results, visual function was classified as absent, uncertain, or present.</p><sec id="vop12907-sec-0008"><label>2.1</label><title>Surgical procedure</title><p>Different premedication drugs were injected intramuscularly (IM) or intravenously (IV) prior to anesthesia induction by IV administration of propofol (Propovet, Zoetis Italia; 2–3 mg/kg) and maintenance with inhaled 2% isoflurane (Isoflo, Zoetis Italia) and 100% oxygen, following endotracheal intubation. In all cases, surgery was performed with the aid of an operating microscope (Shin‐Nippon OP‐2, Rexxam). The corneal surface and conjunctival sac were washed with 1:50 povidone iodine solution and sterile 0.9% saline. In cases of corneal perforation, only sterile saline was used. Any necrotic corneal tissue was resected with corneal scissors, and fibrin protruding through the perforation site was trimmed.</p><p>A viscoelastic solution (D‐Rhexx, Dioptrix) was used to re‐inflate the anterior chamber if it had collapsed or the iris had prolapsed in the perforation site. The diameter of the corneal lesion was measured with a Castroviejo caliper. The buccal graft was harvested by a second operator from the unpigmented labial mucosa using a basic surgical set (Figure <xref rid="vop12907-fig-0001" ref-type="fig">1</xref>B). The area was prepared using a 1:10 solution of iodine povidone, and the graft was taken using a dermal biopsy punch with a 4–10 mm caliber. The labial wound was not sutured and was left to heal by second intention. Using an ophthalmic surgery set, the buccal graft was then applied over the cornea with the epithelial side up (inlay technique) to enable the epithelial cells to migrate over the graft. The graft was then sutured to the healthy tissue with 9–0 polyglycolic acid (Surgicryl, SMI,Belgium; Figure <xref rid="vop12907-fig-0001" ref-type="fig">1</xref>C).</p><fig position="float" fig-type="FIGURE" id="vop12907-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Surgical management and clinical outcome of canine case number 2. (A) Clinical appearance of left eye at presentation: corneal perforation, with iris prolapse, hyphema, and keratomalacia are present. (B) The ABMMG was obtained, using a dermal biopsy punch, from the superior labial mucosa. (C) Intraoperative photograph after suturing the buccal graft over the cornea by a simple interrupted suture with 9–0 polyglycolic acid. (D) ABMMG cover by a conjunctival pedicle graft (E) pedicle graft reshaped 15 days after surgery with topical administration of topical oxybuprocaine (F) Corneal repair after 4 months: diffuse corneal edema and vascularization over the patch were present (G) Clinical appearance after 6 years and 11 months: vascularization still present together with pigmentation of the ABMMG</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VOP-24-599-g001.jpg"/></fig><p>Four cardinal sutures were placed followed by simple interrupted or continuous sutures. In 24/27 treated eyes, an overlying conjunctival pedicle graft was also performed in order to increase and improve the blood supply, using the same suture material (Figure <xref rid="vop12907-fig-0001" ref-type="fig">1</xref>D). In all the animals, a temporary nictitating membrane flap was placed using a 3‐0/5‐0 nylon suture (Daclon, SMI) depending on the animal's size. In the one case presenting bilateral corneal ulcers, the nictitating membrane fixation was performed only in the most affected eye.</p></sec><sec id="vop12907-sec-0009"><label>2.2</label><title>Medical treatments</title><p>Postoperative treatments consisted of 10 mg/kg doxycycline (Ronaxan, Merial Italia) administered orally once daily for 7–14 days, 4 mg/kg carprofen (Rimadyl, Zoetis Italia) orally once daily for 7 days. All animals were discharged wearing an Elizabethan collar. At the moment of third eyelid flap removal, tobramycin ophthalmic drops (Stilbiotic, Trebifarma srl) were administered twice daily to eyes in which there were postoperative complications.</p></sec><sec id="vop12907-sec-0010"><label>2.3</label><title>Follow‐up</title><p>The nictitating membrane flap was removed 1 week after surgery in all cases. The conjunctival pedicle graft, when present, was reshaped 10–20 days after surgery based on the type of initial corneal lesion and the engraftment of the graft of each clinical case (Figure <xref rid="vop12907-fig-0001" ref-type="fig">1</xref>E).</p><p>Follow‐up time ranged from 14 to 2691 days. Follow‐up examination consisted of STT 1, neuro‐ophthalmic evaluation, slit‐lamp biomicroscopy, IOP measurement, and indirect ophthalmoscopy examination.</p><p>As in the preoperative ophthalmological evaluation, visual function was assessed and classified as absent, uncertain, or present.</p><p>In cases with long‐term follow‐up (more than 6 months), a modified clinical score by<xref rid="vop12907-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> was used to classify residual corneal opacities (Table <xref rid="vop12907-tbl-0003" ref-type="table">3</xref>)</p></sec></sec><sec sec-type="results" id="vop12907-sec-0011"><label>3</label><title>RESULTS</title><sec id="vop12907-sec-0012"><label>3.1</label><title>Animal patients</title><p>The study population consisted of 27 eyes from 14 dogs and 12 cats. Twenty‐five animals showed unilateral corneal injuries, while only one cat presented with bilateral lesions. Table <xref rid="vop12907-tbl-0001" ref-type="table">1</xref> for dogs and Table <xref rid="vop12907-tbl-0002" ref-type="table">2</xref> for cats report the signalment, as well as the affected eyes, depth, extension and position of the corneal defect, concurrent ocular, and/or systemic diseases, type of surgery performed, visual impairment, and possibility of fundus oculi evaluation prior to surgery and at the last follow‐up visit.</p><table-wrap position="float" id="vop12907-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Data collected for canine patients</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Case</th><th align="left" valign="top" rowspan="1" colspan="1">Breed</th><th align="left" valign="top" rowspan="1" colspan="1">Gender</th><th align="left" valign="top" rowspan="1" colspan="1">Age (years)</th><th align="left" valign="top" rowspan="1" colspan="1">Eye</th><th align="left" valign="top" rowspan="1" colspan="1">Primary Lesion</th><th align="left" valign="top" rowspan="1" colspan="1">Ulceration position and extension</th><th align="left" valign="top" rowspan="1" colspan="1">Cause</th><th align="left" valign="top" rowspan="1" colspan="1">Concurrent ocular abnormalities</th><th align="left" valign="top" rowspan="1" colspan="1">Systemic diseases</th><th align="left" valign="top" rowspan="1" colspan="1">Surgery</th><th align="left" valign="top" rowspan="1" colspan="1">PO visual function</th><th align="left" valign="top" rowspan="1" colspan="1">PO fundus evaluation</th><th align="left" valign="top" rowspan="1" colspan="1">Follow‐up (days)</th><th align="left" valign="top" rowspan="1" colspan="1">Visual function at last check</th><th align="left" valign="top" rowspan="1" colspan="1">Fundus evaluation at last check</th><th align="left" valign="top" rowspan="1" colspan="1">Long term complications</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">F</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, melting</td><td align="left" rowspan="1" colspan="1">Lateral paracentral &lt;25%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, medial corneal pigmentation, trichiasis, distichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">330</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Lipidic keratopathy, minimal corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, melting</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, trichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">2539</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">Yorkshire Terrier</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Descemetocele</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Trichiasis</td><td align="left" rowspan="1" colspan="1">Heart murmure</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">499</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Partially possible</td><td align="left" rowspan="1" colspan="1">Moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">Pekingese</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation, melting</td><td align="left" rowspan="1" colspan="1">Central &lt;25%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, trichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">65</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">2.5</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Descemetocele, melting, hyphema</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, medial corneal pigmentation, trichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">812</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse</td><td align="left" rowspan="1" colspan="1">Medial paracentral &lt;25%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, trichiasis, distichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">777</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Mild lipidic keratopathy, moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">Beagle</td><td align="left" rowspan="1" colspan="1">F</td><td align="left" rowspan="1" colspan="1">5.5</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Deep stromal ulceration, melting</td><td align="left" rowspan="1" colspan="1">Central &lt;25%</td><td align="left" rowspan="1" colspan="1">Suture notch</td><td align="left" rowspan="1" colspan="1">Bilateral KCS</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">1055</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, melting</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, medial corneal pigmentation, trichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">1730</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Severe corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">English Bulldog</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">6.5</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Bilateral KCS, distichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">199</td><td align="left" rowspan="1" colspan="1">Absent</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">Endophthalmitis, phthisis bulbi, severe corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, melting</td><td align="left" rowspan="1" colspan="1">Central 50%–75%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, medial corneal pigmentation, trichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">668</td><td align="left" rowspan="1" colspan="1">Absent</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">Glaucoma, enucleation</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse</td><td align="left" rowspan="1" colspan="1">Medial paracentral 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, medial corneal pigmentation, trichiasis</td><td align="left" rowspan="1" colspan="1">Chronic dermatitis</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">22</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Partially possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">FS</td><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Euryblepharon, medial corneal pigmentation, trichiasis, distichiasis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">187</td><td align="left" rowspan="1" colspan="1">Absent</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">Graft rejection, endophthalmitis, enucleation</td></tr><tr><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">Shih‐tzu</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation, melting</td><td align="left" rowspan="1" colspan="1">Central 50%–75%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Bilateral KCS, euryblepharon, trichiasis</td><td align="left" rowspan="1" colspan="1">Hearth murmure</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">386</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">English Setter</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, melting</td><td align="left" rowspan="1" colspan="1">Central 50%–75%</td><td align="left" rowspan="1" colspan="1">Foreign body injury</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">116</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr></tbody></table><table-wrap-foot id="vop12907-ntgp-0001"><fn id="vop12907-note-0001"><p>Abbreviations: ABMMG, autologous buccal mucous membrane graft; CPG, conjunctival pedicle graft; F, female; FS, sterilized female; KCS, keratoconjunctivitis sicca; M, male; NA, not applicable; OD, oculus dexter; OS, oculus sinister; PO, pre‐operative; TEF, third eyelid flap.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><table-wrap position="float" id="vop12907-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Data collected for feline patients</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Case</th><th align="left" valign="top" rowspan="1" colspan="1">Breed</th><th align="left" valign="top" rowspan="1" colspan="1">Gender</th><th align="left" valign="top" rowspan="1" colspan="1">Age (years)</th><th align="left" valign="top" rowspan="1" colspan="1">Eye</th><th align="left" valign="top" rowspan="1" colspan="1">Primary Lesion</th><th align="left" valign="top" rowspan="1" colspan="1">Ulceration position and extension</th><th align="left" valign="top" rowspan="1" colspan="1">Cause</th><th align="left" valign="top" rowspan="1" colspan="1">Concurrent ocular abnormalities</th><th align="left" valign="top" rowspan="1" colspan="1">Systemic diseases</th><th align="left" valign="top" rowspan="1" colspan="1">Surgery</th><th align="left" valign="top" rowspan="1" colspan="1">PO visual function</th><th align="left" valign="top" rowspan="1" colspan="1">PO fundus evaluation</th><th align="left" valign="top" rowspan="1" colspan="1">Follow‐up (days)</th><th align="left" valign="top" rowspan="1" colspan="1">Visual function at last check</th><th align="left" valign="top" rowspan="1" colspan="1">Fundus evaluation at last check</th><th align="left" valign="top" rowspan="1" colspan="1">Complication</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">FS</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Herpetic stromal keratitis</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">790</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">Severe corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">FS</td><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation, melting</td><td align="left" rowspan="1" colspan="1">Central 50%–75%</td><td align="left" rowspan="1" colspan="1">Unknown</td><td align="left" rowspan="1" colspan="1">Bilateral entropion</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">23</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">Persian</td><td align="left" rowspan="1" colspan="1">MC</td><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">OU</td><td align="left" rowspan="1" colspan="1">OS bullous keratopathy, perforation. OD bullous keratopathy</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Nigrum spontaneous extrusion</td><td align="left" rowspan="1" colspan="1">Fundus degeneration</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">OS: ABMMG +CPG + TEF OD: ABMMG +CPG</td><td align="left" rowspan="1" colspan="1">Uncertain OU</td><td align="left" rowspan="1" colspan="1">OU impossible</td><td align="left" rowspan="1" colspan="1">309</td><td align="left" rowspan="1" colspan="1">OS Absent; OD Present</td><td align="left" rowspan="1" colspan="1">OU possible</td><td align="left" rowspan="1" colspan="1">OS severe corneal opacity OD moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">Persian</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">0,33</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, hyphema, hypopyon</td><td align="left" rowspan="1" colspan="1">Dorsonasal &lt;25%</td><td align="left" rowspan="1" colspan="1">Cat scratch</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">FS</td><td align="left" rowspan="1" colspan="1">0,46</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation, melting</td><td align="left" rowspan="1" colspan="1">Lateral paracentral &lt;25%</td><td align="left" rowspan="1" colspan="1">Cat scratch</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">225</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Partially possible</td><td align="left" rowspan="1" colspan="1">Graft rejection, moderate corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">MC</td><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation, melting</td><td align="left" rowspan="1" colspan="1">Central &gt;75%</td><td align="left" rowspan="1" colspan="1">Topical corticosteroid</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">Kidney failure</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">56</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Partially possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">FS</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Cat scratch</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">44</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">MC</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, hyphema</td><td align="left" rowspan="1" colspan="1">Dorsotemporal &lt;25%</td><td align="left" rowspan="1" colspan="1">Cat scratch</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">44</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">Persian</td><td align="left" rowspan="1" colspan="1">MC</td><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse</td><td align="left" rowspan="1" colspan="1">Central 50–75%</td><td align="left" rowspan="1" colspan="1">Nigrum spontaneous extrusion</td><td align="left" rowspan="1" colspan="1">Bilateral inferomedial entropion</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">2691</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Partially possible</td><td align="left" rowspan="1" colspan="1">Severe corneal opacity</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">M</td><td align="left" rowspan="1" colspan="1">1,5</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, melting</td><td align="left" rowspan="1" colspan="1">Central 25%–50%</td><td align="left" rowspan="1" colspan="1">Cat scratch, CPG rejected</td><td align="left" rowspan="1" colspan="1">Retinal detachment</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">58</td><td align="left" rowspan="1" colspan="1">Absent</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">MC</td><td align="left" rowspan="1" colspan="1">0,5</td><td align="left" rowspan="1" colspan="1">OD</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse, hyphema</td><td align="left" rowspan="1" colspan="1">Central &lt;25%</td><td align="left" rowspan="1" colspan="1">Cat scratch</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">Impossible</td><td align="left" rowspan="1" colspan="1">37</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">NA</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">FS</td><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">OS</td><td align="left" rowspan="1" colspan="1">Corneal perforation with iris prolapse</td><td align="left" rowspan="1" colspan="1">Central &lt;25%</td><td align="left" rowspan="1" colspan="1">Cat scratch</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">ABMMG +CPG + TEF</td><td align="left" rowspan="1" colspan="1">Uncertain</td><td align="left" rowspan="1" colspan="1">impossible</td><td align="left" rowspan="1" colspan="1">622</td><td align="left" rowspan="1" colspan="1">Present</td><td align="left" rowspan="1" colspan="1">Possible</td><td align="left" rowspan="1" colspan="1">Moderate corneal opacity</td></tr></tbody></table><table-wrap-foot id="vop12907-ntgp-0002"><fn id="vop12907-note-0002"><p>ABMMG, autologous buccal mucous membrane graft; CPG, conjunctival pedicle graft; DSH, Domestic short‐haired cat; F, female; FS, sterilized female; M, male; MC, castrated male; NA, not applicable; OD, oculus dexter; OS, oculus sinister; OU, oculi uterque; PO, pre‐operative; TEF=third eyelid flap.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap></sec><sec id="vop12907-sec-0013"><label>3.2</label><title>Preoperative ophthalmological findings</title><p>Corneal perforation was present in 22 eyes (11 dogs and 11 cats) of which 16 also showed iris prolapse (10 dogs and 6 cats), two dogs showed descemetocele and one a deep stromal wound; concurrent corneal melting was present in 13 eyes (9 dogs and 4 cats). The cat with the bilateral corneal lesions showed bullous keratopathy with perforation of the left eye.</p><p>On the basis of the visual assessment results, only 4 eyes (3 cats and 1 dog) showed the unequivocal presence of visual function prior to surgery. In 23 eyes, visual function was judged to be uncertain because the menace response was negative (21/23 eyes; 91.3%) or uncertain (2/23 eyes; 8.7%), while dazzle reflex in the affected eye and consensual pupillary reflex in the fellow eye were present.</p><p>Indirect ophthalmoscopic examination of the affected eyes was only possible in three cases (two cats and one dog), and no fundus abnormalities were observed.</p></sec><sec id="vop12907-sec-0014"><label>3.3</label><title>Short‐term follow‐up: postoperative clinical findings up to 30 days</title><p>All surgeries were performed without complications. At the first follow‐up visit, 5–7 days after surgery, the third eyelid flap was removed in all animal patients and no complications were observed in any of the subjects.</p><p>The conjunctival pedicle graft, performed in 24/27 eyes (88.9%), was reshaped 10–20 days after surgery, depending on the complexity of the clinical case, with topical anesthesia except for two cats in which an aggressive temperament required sedation.</p><p>One dog, an English Bulldog (case 9), developed a severe endophthalmitis 23 days after surgery which led to secondary phthisis bulbi (Figure 3B). All other animal patients showed no complications at the short‐term follow‐up.</p></sec><sec id="vop12907-sec-0015"><label>3.4</label><title>Long‐term follow‐up: postoperative clinical findings</title><p>Sixteen animals (17 eyes) had follow‐ups for approximately six months post‐surgery, 11 of which (11 eyes) were reassessed after more than 1 year.</p><p>At the last ophthalmic follow‐up visit (ranging from 187 to 2691 days), 11/17 eyes (64.8%) showed visual function, in 3/17 eyes (17.6%) visual function was judged as absent, and in 3/17 eyes (17.6%) visual impairment was considered uncertain. The fundus was completely observable in 10/17 eyes (58.9%), while in 3/17 eyes (17.6%), fundoscopy was only partially possible. Due to the degree of corneal opacity and intraocular post‐surgical sequelae, no part of the fundus was observable via ophthalmoscopy in 4/17 eyes (23.5%). Minimal opacity (grade 1; Figure <xref rid="vop12907-fig-0002" ref-type="fig">2</xref>A) was observed in 1/17 eyes (5.9%), moderate opacity (grade 2; Figure <xref rid="vop12907-fig-0002" ref-type="fig">2</xref>B) in 9/17 eyes (52.9%), and severe opacity (grade 3; Figure <xref rid="vop12907-fig-0002" ref-type="fig">2</xref>C) in 7/17 eyes (41.2%; Table <xref rid="vop12907-tbl-0003" ref-type="table">3</xref>).</p><fig position="float" fig-type="FIGURE" id="vop12907-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Residual corneal opacity classified as: (A) Minimal: clear visualization of the anterior chamber and posterior segment through the graft is possible. (B) Moderate: visualization of the anterior chamber and posterior segment through the graft is possible, but difficult. (C) Severe: anterior chamber and posterior segment cannot be visualized through the graft</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VOP-24-599-g002.jpg"/></fig><table-wrap position="float" id="vop12907-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>grade of residual corneal opacities</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Grade</th><th align="left" valign="top" rowspan="1" colspan="1">Classification</th><th align="left" valign="top" rowspan="1" colspan="1">Description</th><th align="left" valign="top" rowspan="1" colspan="1">Number of dogs</th><th align="left" valign="top" rowspan="1" colspan="1">Number of cats</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Grade 1</td><td align="left" rowspan="1" colspan="1">Minimal</td><td align="left" rowspan="1" colspan="1">Minimal stromal opacity and/or pigmentation and/or vascularization. Clear visualization of the anterior chamber and posterior segment through the graft is possible (Figure <xref rid="vop12907-fig-0002" ref-type="fig">2</xref>A)</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">Grade 2</td><td align="left" rowspan="1" colspan="1">Moderate</td><td align="left" rowspan="1" colspan="1">Moderate stromal opacity and/or pigmentation and/or vascularization. Visualization of the anterior chamber and posterior segment through the graft is possible, but difficult (Figure <xref rid="vop12907-fig-0002" ref-type="fig">2</xref>B)</td><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">3</td></tr><tr><td align="left" rowspan="1" colspan="1">Grade 3</td><td align="left" rowspan="1" colspan="1">Severe</td><td align="left" rowspan="1" colspan="1">Severe stromal opacity and/or pigmentation and/or vascularization. Anterior chamber and posterior segment cannot be visualized through the graft (Figure <xref rid="vop12907-fig-0002" ref-type="fig">2</xref>C)</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">3</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>In two cases, one dog (case 12) and one cat (case 5), graft rejection was observed after 85 days and 70 days post‐surgery, respectively. The cat underwent a second operation, and a pedicle flap was performed with a positive outcome. The dog developed an endophthalmitis which was not controllable with medical drugs, and thus, the eye was enucleated.</p><p>One Shih‐tzu (case 10) developed glaucoma secondary to an extensive anterior synechia 10 months after surgery. The pharmacological control of IOP was impossible, and the eye was thus enucleated.</p><p>Two Shih‐tzus, case 1 (Figure <xref rid="vop12907-fig-0003" ref-type="fig">3</xref>A) and case 6, developed lipidic keratopathy which was evident at days 52 and 118 of the follow‐up examinations, respectively. The lipidic keratopathy was treated with a keratectomy 10 months after graft surgery in the most severe case (case 1).</p><fig position="float" fig-type="FIGURE" id="vop12907-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Long‐term complications (A) Canine case number 1: diffuse lipidic keratopathy (B) Canine case number 9: subconjunctival hemorrhages, endophthalmitis, phthisis bulbi, and severe corneal opacity</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VOP-24-599-g003.jpg"/></fig></sec></sec><sec sec-type="discussion" id="vop12907-sec-0016"><label>4</label><title>DISCUSSION</title><p>Deep corneal ulcers, corneal perforations, and descemetoceles are frequently presented in veterinary ophthalmology practice, and their prompt treatment is required to prevent vision loss and ensure the anatomical preservation of the globe.<xref rid="vop12907-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+</p><p>Brachycephalic breeds are most commonly affected by corneal ulceration, both in cats and dogs, due to various morphological characteristics such as: corneal exposure, increased eyelid fissure, reduction in corneal sensitivity, multiple palpebral abnormalities, and nasal folds.<xref rid="vop12907-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+</p><p>In our study, brachycephalic canine breeds were overrepresented (11/14). In most cases, it was not possible to determine the primary cause of corneal injury, based on medical history or on ophthalmic examination. The only exceptions were the Beagle, which showed a notch suture behind the third eyelid due to a previous pocket surgery, and the English Setter in which a foreign body trauma, which occurred during a hunting incident, was reported by the owner. However, in all the other animals, there were concomitant ocular abnormalities which potentially predisposed them to corneal ulceration.</p><p>In our feline population, domestic shorthair cats were the most represented breed (9/12). In these cases, ulcerations were mostly secondary to traumatic injuries (cat scratch 6/9), while in the three Persian cats, the most common cause of presentation was the spontaneous extrusion of a corneal sequestrum (2/3).</p><p>Many different techniques have been described for deep corneal ulceration, corneal perforation, and descemetocele treatment, both in dogs and cats. These procedures can be classified into four groups of surgical techniques involving:
+<list list-type="alpha-lower" id="vop12907-list-0001"><list-item><p>homologous tissue (conjunctival graft and conjunctival island, corneo‐scleral or corneo‐conjunctival transposition, autologous corneal grafts, lamellar, and penetrating transplants using fresh or frozen corneal tissue);</p></list-item><list-item><p>heterologous tissue (lamellar and penetrating transplants using fresh or frozen corneal tissue, equine amniotic membrane, equine pericardium, porcine amniotic membrane, equine renal capsule, bovine amniotic membrane, and human amniotic membrane);</p></list-item><list-item><p>acellular biomaterial (porcine small intestinal submucosa, porcine urinary bladder, bovine pericardium, human amniotic membrane, and acellular corneal stroma);</p></list-item><list-item><p>synthetic material (expanded polytetrafluoroethylene and cyanoacrylate tissue adhesive).</p></list-item></list>
+</p><p>The conjunctival graft is the most common technique used for the surgical resolution of corneal ulcers. Several modifications of the technique were initially described in 1950,<xref rid="vop12907-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> which differed above all in terms of the location and extension of the ulceration. Conjunctival grafts are easy to perform, the homologous tissue prevents the risk of rejection, provides corneal support, fibrovascular tissue to fill the corneal defects, and a blood supply.<xref rid="vop12907-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> The most common complication in any type of conjunctival grafting procedure is the dehiscence of the graft and different degrees of vision impairment depending on residual corneal fibrosis. In addition, a conjunctival graft does not provide good tectonic support especially in the case of corneal perforation or in extensive descemetocele.<xref rid="vop12907-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vop12907-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vop12907-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+</p><p>The first cases in our series (cat numbers 1 and 10, dog number 12) were treated with a buccal graft alone. Although no complications were observed in the two cats, the dog had a graft rejection. We hypothesized that the dehiscence with the consequent expulsion of the graft in this case was due to the lack of blood supply. In the subsequent cases, we therefore decided to perform an additional conjunctival pedicle graft to enable vascularization of the labial mucosa graft.</p><p>Corneo‐conjunctival transposition involves mild‐to‐deep keratectomy followed by the transposition of a pedicle from a healthy cornea and its attached bulbar conjunctiva into the keratectomy site.<xref rid="vop12907-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="vop12907-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> This technique has several advantages: the use of homologous tissue; it provides immediate vascular supply; the transposition of a clear cornea, and less central or axial corneal scarring compared to conjunctival grafting and good tectonic support.<xref rid="vop12907-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="vop12907-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> The most common limitations are injury of the healthy cornea and the fact that it cannot be performed in extensive lesions.<xref rid="vop12907-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vop12907-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Recently, a bidirectional corneo‐conjunctival transposition for the treatment of an extensive corneal sequestrum in a single cat was described.<xref rid="vop12907-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> Further studies are needed to verify the applicability of this innovative technique in the surgical resolution of large perforations, with or without iris prolapse, especially in the presence of keratomalacia.</p><p>Lamellar and penetrating transplants using fresh or frozen homologous or heterologous corneal tissue are suitable for deep wounds or in very extended lesions. Due to the high level of tectonic support, these techniques are also useful in managing descemetocele or corneal perforation. Fresh cornea is difficult to harvest,<xref rid="vop12907-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="vop12907-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> and when frozen it requires a suitable donor and freezer for storage. The major disadvantage of these techniques is the high graft rejection rate and the inflammatory response of the eye to intraocular surgery.<xref rid="vop12907-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Furthermore, considering long postoperative immunosuppressive therapy, they are not recommended in elderly patients and for melting ulcers.<xref rid="vop12907-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>The amniotic membrane is frequently used in veterinary ophthalmology thanks to its anti‐inflammatory and antimicrobial effects, the inhibition of proteinases and proliferation, and the differentiation of fibroblasts.<xref rid="vop12907-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="vop12907-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vop12907-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Until a few years ago, the technique involved the use of fresh amniotic membranes, which were difficult to find. Today there are commercially available products in cryopreserved or lyophilizate form.<xref rid="vop12907-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> However, these products are very expensive and require the application of multilayers in the case of deep corneal ulcers and descemetoceles, and their use remains contraindicated in the case of perforations.<xref rid="vop12907-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>Various kinds of acellular biomaterials are now on the market which are easy to acquire and store. In addition, their acellularity is associated with a lower immune response and therefore limited graft rejection,<xref rid="vop12907-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vop12907-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> and there is a good final transparency of the cornea.<xref rid="vop12907-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="vop12907-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> However, their use alone is not recommended in the case of a perforation or very deep ulceration,<xref rid="vop12907-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> and some authors suggest that their collagenous nature could be potentially used as a substrate for the action of collagenases.<xref rid="vop12907-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</p><p>In our study, most cases presented severe lesions such as descemetoceles or corneal perforation with or without iris prolapse (25/27 eyes), and concomitant corneal melting was present in 13/27 eyes. These features prevented the use of some of the above‐mentioned techniques and, in other cases, limited finances led to less expensive procedures and with a low risk of rejection to prevent further surgery.</p><p>The advantages of the buccal mucosa are a complete and readily available tissue. It is also easy to obtain and use, and as it is a homologous tissue, it has a poor immune response with low rejection rates. In addition, the labial mucosal graft provides a strong tectonic support and thus worked better in corneal lesions with a bulging ulceration bed as in the majority of our cases presented. Based on our previous experience (unpublished data), the conjunctival pedicle graft performed alone does not work with this kind of corneal ulceration.</p><p>Although 85.1% of eyes showed moderate‐to‐severe corneal scaring, a fundus evaluation was only possible in 14.8% of cases at the final check‐up. Moreover, at the first presentation, an indirect ophthalmoscopy evaluation was not possible in 88.2% of eyes. Only 18.5% of patients showed a negative menace response at the final check‐up against 74.1% at the first presentation.</p><p>The limitations of this study include the retrospective design and the lack of a comparative group. Incomplete data collection especially regarded the long‐term follow‐up which was only available in 16/26 animal patients.</p><p>We believe that ABMMGs represent a possible alternative to other surgical techniques in large ulcerative corneal lesions with perforation, where a strong tectonic support is required. The technique restores the globe and, despite secondary corneal fibrosis, visual function seems to be maintained in most cases. Finally, ABMMGs are cheaper than other techniques and represent the best choice when the owner does not have large financial resources.</p></sec></body><back><ack id="vop12907-sec-0018"><title>ACKNOWLEDGEMENT</title><p>Open Access Funding provided by Universita degli Studi di Pisa within the CRUI‐CARE Agreement. [Correction added on 31 May 2022, after first online publication: CRUI funding statement has been added.]</p></ack><ref-list content-type="cited-references" id="vop12907-bibl-0001"><title>REFERENCES</title><ref id="vop12907-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vop12907-cit-0001">
+<string-name name-style="western">
+<surname>Wilkie</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whittaker</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Surgery of the cornea</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>1997</year>;<volume>27</volume>(<issue>5</issue>):<fpage>1067</fpage>‐<lpage>1107</lpage>.<pub-id pub-id-type="pmid">9326968</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(97)50104-5</pub-id></mixed-citation></ref><ref id="vop12907-bib-0002"><label>2</label><mixed-citation publication-type="book" id="vop12907-cit-0002">
+<string-name name-style="western">
+<surname>Ledbetter</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilger</surname>
+<given-names>B</given-names>
+</string-name>. <part-title>Diseases and surgery of the canine cornea and sclera</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Gelatt</surname>
+<given-names>K</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Gilger</surname>
+<given-names>B</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Kern</surname>
+<given-names>T</given-names>
+</string-name>
+</person-group>, eds. <source>Veterinary Ophthalmology</source>. <edition>5</edition>th ed. <publisher-loc>Chichester, UK</publisher-loc>: <publisher-name>John Wiley &amp; Sons</publisher-name>; <year>2013</year>:<fpage>976</fpage>‐<lpage>1049</lpage>.</mixed-citation></ref><ref id="vop12907-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vop12907-cit-0003">
+<string-name name-style="western">
+<surname>Ollivier</surname>
+<given-names>FJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilger</surname>
+<given-names>BC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrie</surname>
+<given-names>KP</given-names>
+</string-name>, et al. <article-title>Proteinases of the cornea and preocular tear film</article-title>. <source>Vet Ophthalmol</source>. <year>2007</year>;<volume>10</volume>(<issue>4</issue>):<fpage>199</fpage>‐<lpage>206</lpage>.<pub-id pub-id-type="pmid">17565550</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2007.00546.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vop12907-cit-0004">
+<string-name name-style="western">
+<surname>Guyonnet</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Desquilbet</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faure</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Outcome of medical therapy for keratomalacia in dogs</article-title>. <source>J Small Anim Pract</source>. <year>2020</year>;<volume>61</volume>(<issue>4</issue>):<fpage>253</fpage>‐<lpage>258</lpage>.<pub-id pub-id-type="pmid">32065393</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13118</pub-id></mixed-citation></ref><ref id="vop12907-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vop12907-cit-0005">
+<string-name name-style="western">
+<surname>Pot</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gallhöfer</surname>
+<given-names>NS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matheis</surname>
+<given-names>FL</given-names>
+</string-name>, et al. <article-title>Corneal collagen cross‐linking as treatment for infectious and noninfectious corneal melting in cats and dogs: results of a prospective, nonrandomized, controlled trial</article-title>. <source>Vet Ophthalmol</source>. <year>2014</year>;<volume>17</volume>:<fpage>250</fpage>‐<lpage>260</lpage>.<pub-id pub-id-type="pmid">23941330</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12090</pub-id></mixed-citation></ref><ref id="vop12907-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vop12907-cit-0006">
+<string-name name-style="western">
+<surname>Famose</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Evaluation of accelerated collagen cross‐linking for the treatment of melting keratitis in ten cats</article-title>. <source>Vet Ophthalmol</source>. <year>2015</year>;<volume>18</volume>:<fpage>95</fpage>‐<lpage>104</lpage>.<pub-id pub-id-type="pmid">24118846</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12112</pub-id></mixed-citation></ref><ref id="vop12907-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vop12907-cit-0007">
+<string-name name-style="western">
+<surname>Hellander‐Edman</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makdoumi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mortensen</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Corneal cross‐linking in 9 horses with ulcerative keratitis</article-title>. <source>BMC Vet Res</source>. <year>2013</year>;<volume>9</volume>:<fpage>128</fpage>.<pub-id pub-id-type="pmid">23803176</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1746-6148-9-128</pub-id><pub-id pub-id-type="pmcid">PMC3703264</pub-id></mixed-citation></ref><ref id="vop12907-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vop12907-cit-0008">
+<string-name name-style="western">
+<surname>Zamani</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panahi‐Bazaz</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Assadi</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Corneal collagen cross‐linking for treatment of non‐healing corneal ulcers</article-title>. <source>J Ophthalmic Vis Res</source>. <year>2015</year>;<volume>10</volume>:<fpage>16</fpage>‐<lpage>20</lpage>.<pub-id pub-id-type="pmid">26005547</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/2008-322X.156087</pub-id><pub-id pub-id-type="pmcid">PMC4424712</pub-id></mixed-citation></ref><ref id="vop12907-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vop12907-cit-0009">
+<string-name name-style="western">
+<surname>Wollensak</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spoerl</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seiler</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Riboflavin/ultraviolet‐a‐ induced collagen crosslinking for the treatment of keratoconus</article-title>. <source>Am J Ophthalmol</source>. <year>2003</year>;<volume>135</volume>:<fpage>620</fpage>‐<lpage>627</lpage>.<pub-id pub-id-type="pmid">12719068</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0002-9394(02)02220-1</pub-id></mixed-citation></ref><ref id="vop12907-bib-0010"><label>10</label><mixed-citation publication-type="book" id="vop12907-cit-0010">
+<string-name name-style="western">
+<surname>Gelatt</surname>
+<given-names>KN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brooks</surname>
+<given-names>DE</given-names>
+</string-name>. <part-title>Surgery of the cornea and sclera</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Gelatt</surname>
+<given-names>KN</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Gelatt</surname>
+<given-names>JP</given-names>
+</string-name>
+</person-group>, eds. <source>Textbook of Veterinary Ophthalmic Surgery</source>. <publisher-loc>Gainesville, FL</publisher-loc>: <publisher-name>Elsevier</publisher-name>; <year>2011</year>:<fpage>191</fpage>‐<lpage>236</lpage>.</mixed-citation></ref><ref id="vop12907-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vop12907-cit-0011">
+<string-name name-style="western">
+<surname>Kuhns</surname>
+<given-names>EL</given-names>
+</string-name>. <article-title>Conjunctival patch grafts for treatment of corneal lesions in dogs</article-title>. <source>Mod Vet Pract</source>. <year>1979</year>;<volume>60</volume>:<fpage>301</fpage>‐<lpage>304</lpage>.<pub-id pub-id-type="pmid">470912</pub-id></mixed-citation></ref><ref id="vop12907-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vop12907-cit-0012">
+<string-name name-style="western">
+<surname>Hakanson</surname>
+<given-names>NE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merideth</surname>
+<given-names>RE</given-names>
+</string-name>. <article-title>Conjunctival pedicle grafting in the treatment of ulcers in dog and cat</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>1987</year>;<volume>23</volume>(<issue>6</issue>):<fpage>641</fpage>‐<lpage>648</lpage>.</mixed-citation></ref><ref id="vop12907-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vop12907-cit-0013">
+<string-name name-style="western">
+<surname>Pumphrey</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pizzirani</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pirie</surname>
+<given-names>CG</given-names>
+</string-name>. <article-title>360‐degree conjunctival grafting for management of diffuse keratomalacia in a dog</article-title>. <source>Vet Ophthalmol</source>. <year>2011</year>;<volume>14</volume>:<fpage>209</fpage>‐<lpage>213</lpage>.<pub-id pub-id-type="pmid">21521447</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2010.00864.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vop12907-cit-0014">
+<string-name name-style="western">
+<surname>Parshall</surname>
+<given-names>CJ</given-names>
+</string-name>. <article-title>Lamellar corneal‐scleral transposition</article-title>. <source>J Am Anim Hosp Assoc</source>. <year>1973</year>;<volume>9</volume>:<fpage>270</fpage>‐<lpage>277</lpage>.</mixed-citation></ref><ref id="vop12907-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vop12907-cit-0015">
+<string-name name-style="western">
+<surname>Cebrian</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escanilla</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lowe</surname>
+<given-names>RC</given-names>
+</string-name>, et al. <article-title>Corneo‐limbo‐conjunctival transposition to treat deep and perforating corneal ulcers in dogs: a review of 418 eyes and corneal clarity scoring in 111 eyes</article-title>. <source>Vet Ophthalmol</source>. <year>2020</year>;<volume>24</volume>(<issue>4</issue>):<fpage>48</fpage>–<lpage>58</lpage>. Online ahead of print.<pub-id pub-id-type="pmid">33034144</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12833</pub-id></mixed-citation></ref><ref id="vop12907-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vop12907-cit-0016">
+<string-name name-style="western">
+<surname>Gogova</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ortillés</surname>
+<given-names>Á</given-names>
+</string-name>, et al. <article-title>Corneoconjunctival transposition for the treatment of deep stromal to full‐thickness corneal defects in dogs: A multicentric retrospective study of 100 cases (2012–2018)</article-title>. <source>Vet Ophthalmol</source>. <year>2020</year>;<volume>23</volume>:<fpage>450</fpage>‐<lpage>459</lpage>.<pub-id pub-id-type="pmid">31950569</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12740</pub-id></mixed-citation></ref><ref id="vop12907-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vop12907-cit-0017">
+<string-name name-style="western">
+<surname>Laguna</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Costa</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Corneal grafting for the treatment of feline corneal sequestrum: a retrospective study of 18 eyes (13 cats)</article-title>. <source>Vet Ophthalmol</source>. <year>2015</year>;<volume>18</volume>:<fpage>291</fpage>‐<lpage>296</lpage>.<pub-id pub-id-type="pmid">25338923</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12228</pub-id></mixed-citation></ref><ref id="vop12907-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vop12907-cit-0018">
+<string-name name-style="western">
+<surname>Lacerda</surname>
+<given-names>RP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peña Gimenez</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laguna</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Costa</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ríos</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leiva</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Corneal grafting for the treatment of full‐thickness corneal defects in dogs: a review of 50 cases</article-title>. <source>Vet Ophthalmol</source>. <year>2017</year>;<volume>20</volume>(<issue>3</issue>):<fpage>222</fpage>‐<lpage>231</lpage>.<pub-id pub-id-type="pmid">27241238</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12392</pub-id></mixed-citation></ref><ref id="vop12907-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vop12907-cit-0019">
+<string-name name-style="western">
+<surname>Jaksz</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischer</surname>
+<given-names>M‐C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fenollosa‐Romero</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Busse</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Autologous corneal graft for the treatment of deep corneal defects in dogs: 15 cases (2014‐2017)</article-title>. <source>J Small Anim Pract</source>. <year>2020</year> Online ahead of print.<volume>62</volume>(<issue>2</issue>):<fpage>123</fpage>–<lpage>130</lpage>.<pub-id pub-id-type="pmid">33258490</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13262</pub-id></mixed-citation></ref><ref id="vop12907-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vop12907-cit-0020">
+<string-name name-style="western">
+<surname>Barros</surname>
+<given-names>PSM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Safatle</surname>
+<given-names>AMV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malerba</surname>
+<given-names>TA</given-names>
+</string-name>, et al. <article-title>The surgical repair of the cornea of the dog using pericardium as a keratoprosthesis</article-title>. <source>Braz J Vet Res An Sci</source>. <year>1995</year>;<volume>32</volume>:<fpage>251</fpage>‐<lpage>255</lpage>.</mixed-citation></ref><ref id="vop12907-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vop12907-cit-0021">
+<string-name name-style="western">
+<surname>Barachetti</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giudice</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mortellaro</surname>
+<given-names>CM</given-names>
+</string-name>. <article-title>Amniotic membrane transplantation for the treatment of feline corneal sequestrum: pilot study</article-title>. <source>Vet Ophthalmol</source>. <year>2010</year>;<volume>13</volume>:<fpage>326</fpage>‐<lpage>330</lpage>.<pub-id pub-id-type="pmid">20840111</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2010.00821.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vop12907-cit-0022">
+<string-name name-style="western">
+<surname>Costa</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leiva</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanz</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>A multicenter retrospective study on cryopreserved amniotic membrane transplantation for the treatment of complicated corneal ulcers in the dog</article-title>. <source>Vet Ophthalmol</source>. <year>2019</year>;<volume>22</volume>:<fpage>695</fpage>‐<lpage>702</lpage>.<pub-id pub-id-type="pmid">30716187</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12643</pub-id></mixed-citation></ref><ref id="vop12907-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vop12907-cit-0023">
+<string-name name-style="western">
+<surname>Tsuzuki</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamashita</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Izumisawa</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Microstructure and glycosaminoglycan ratio of canine cornea after reconstructive transplantation with glycerin‐preserved porcine amniotic membranes</article-title>. <source>Vet Ophthalmol</source>. <year>2008</year>;<volume>11</volume>:<fpage>222</fpage>‐<lpage>227</lpage>.<pub-id pub-id-type="pmid">18638347</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2008.00629.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vop12907-cit-0024">
+<string-name name-style="western">
+<surname>Andrade</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laus</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Figueiredo</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>The use of preserved equine renal capsule to repair lamellar corneal lesions in normal dogs</article-title>. <source>Vet Ophthalmol</source>. <year>1999</year>;<volume>2</volume>:<fpage>79</fpage>‐<lpage>82</lpage>.<pub-id pub-id-type="pmid">11397246</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1463-5224.1999.00052.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vop12907-cit-0025">
+<string-name name-style="western">
+<surname>Dulaurent</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azoulay</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goulle</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Use of bovine pericardium (Tutopatch®) graft for surgical repair of deep melting corneal ulcers in dogs and corneal sequestra in cats</article-title>. <source>Vet Ophthalmol</source>. <year>2014</year>;<volume>17</volume>:<fpage>91</fpage>‐<lpage>99</lpage>.<pub-id pub-id-type="pmid">23621151</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12047</pub-id></mixed-citation></ref><ref id="vop12907-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vop12907-cit-0026">
+<string-name name-style="western">
+<surname>Balland</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poinsard</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Famose</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Use of a porcine urinary bladder acellular matrix for corneal reconstruction in dogs and cats</article-title>. <source>Vet Ophthalmol</source>. <year>2016</year>;<volume>19</volume>(<issue>6</issue>):<fpage>454</fpage>‐<lpage>463</lpage>.<pub-id pub-id-type="pmid">26559499</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12326</pub-id></mixed-citation></ref><ref id="vop12907-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vop12907-cit-0027">
+<string-name name-style="western">
+<surname>Chow</surname>
+<given-names>DWY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Westermeyer</surname>
+<given-names>HD</given-names>
+</string-name>. <article-title>Retrospective evaluation of corneal reconstruction using ACell Vet™ alone in dogs and cats: 82 cases</article-title>. <source>Vet Ophthalmol</source>. <year>2016</year>;<volume>19</volume>(<issue>5</issue>):<fpage>357</fpage>‐<lpage>366</lpage>.<pub-id pub-id-type="pmid">26096693</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12294</pub-id></mixed-citation></ref><ref id="vop12907-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vop12907-cit-0028">
+<string-name name-style="western">
+<surname>Vanore</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chahory</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Payen</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clerc</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Surgical repair of deep melting ulcers with porcine small intestinal submucosa (SIS) graft in dogs and cats</article-title>. <source>Vet Ophthalmol</source>. <year>2007</year>;<volume>10</volume>(<issue>2</issue>):<fpage>93</fpage>‐<lpage>99</lpage>.<pub-id pub-id-type="pmid">17324164</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2007.00515.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vop12907-cit-0029">
+<string-name name-style="western">
+<surname>Goulle</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Use of porcine small intestinal submucosa for corneal reconstruction in dogs and cats: 106 cases</article-title>. <source>J Small Anim Pract</source>. <year>2012</year>;<volume>53</volume>(<issue>1</issue>):<fpage>34</fpage>‐<lpage>43</lpage>.<pub-id pub-id-type="pmid">22122191</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2011.01149.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vop12907-cit-0030">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>XC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hui</surname>
+<given-names>YN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>YS</given-names>
+</string-name>, et al. <article-title>Lamellar keratoplasty with a graft of lyophilized acellular porcine corneal stroma in the rabbit</article-title>. <source>Vet Ophthalmol</source>. <year>2008</year>;<volume>11</volume>:<fpage>61</fpage>‐<lpage>66</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2008.00601.x</pub-id><pub-id pub-id-type="pmid">18302569</pub-id></mixed-citation></ref><ref id="vop12907-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vop12907-cit-0031">
+<string-name name-style="western">
+<surname>Watté</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elks</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>DL</given-names>
+</string-name>, et al. <article-title>Clinical experience with butyl‐2‐cyanoacrylate adhesive in the management of canine and feline corneal disease</article-title>. <source>Vet Ophthalmol</source>. <year>2004</year>;<volume>7</volume>:<fpage>319</fpage>‐<lpage>326</lpage>.<pub-id pub-id-type="pmid">15310291</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2004.00327.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vop12907-cit-0032">
+<string-name name-style="western">
+<surname>Pumphrey</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Desai</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pizzirani</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Use of cyanoacrylate adhesive in the surgical management of feline corneal sequestrum: 16 cases (2011–2018)</article-title>. <source>Vet Ophthalmol</source>. <year>2019</year>;<volume>22</volume>:<fpage>859</fpage>‐<lpage>863</lpage>.<pub-id pub-id-type="pmid">30869191</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12663</pub-id></mixed-citation></ref><ref id="vop12907-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vop12907-cit-0033">
+<string-name name-style="western">
+<surname>Wilkie</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolf</surname>
+<given-names>ED</given-names>
+</string-name>. <article-title>Treatment of epibulbar melanocytoma in a dog, using full‐thickness eyewall resection and synthetic graft</article-title>. <source>J Am Vet Med Assoc</source>. <year>1991</year>;<volume>198</volume>:<fpage>1019</fpage>‐<lpage>1022</lpage>.<pub-id pub-id-type="pmid">2032905</pub-id></mixed-citation></ref><ref id="vop12907-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vop12907-cit-0034">
+<string-name name-style="western">
+<surname>Featherstone</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sansom</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Feline corneal sequestra: a review of 64 cases (80 eyes) from 1993 to 2000</article-title>. <source>Vet Ophthalmol</source>. <year>2004</year>;<volume>7</volume>:<fpage>213</fpage>‐<lpage>227</lpage>.<pub-id pub-id-type="pmid">15200618</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1463-5224.2004.04028.x</pub-id></mixed-citation></ref><ref id="vop12907-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vop12907-cit-0035">
+<string-name name-style="western">
+<surname>Dorbandt</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myrna</surname>
+<given-names>KE</given-names>
+</string-name>. <article-title>Outcome of conjunctival flap repair for corneal defects with and without an acellular submucosa implant in 73 canine eyes</article-title>. <source>Vet Ophthalmol</source>. <year>2015</year>;<volume>18</volume>(<issue>2</issue>):<fpage>116</fpage>‐<lpage>122</lpage>.<pub-id pub-id-type="pmid">25047064</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12193</pub-id></mixed-citation></ref><ref id="vop12907-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vop12907-cit-0036">
+<string-name name-style="western">
+<surname>Keenan</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boveland</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodriguez Galarza</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Corneoconjunctival transposition with and without Acell for deep corneal ulcer repair in 18 dogs</article-title>. <source>Vet Ophthalmol</source>. <year>2020</year>;<volume>23</volume>:<fpage>884</fpage>‐<lpage>891</lpage>.<pub-id pub-id-type="pmid">32790061</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12815</pub-id></mixed-citation></ref><ref id="vop12907-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vop12907-cit-0037">
+<string-name name-style="western">
+<surname>Peña</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>García</surname>
+<given-names>FA</given-names>
+</string-name>. <article-title>Reconstruction of the eyelids of a dog using grafts of oral mucosa</article-title>. <source>Vet Rec</source>. <year>1999</year>;<volume>144</volume>:<fpage>413</fpage>‐<lpage>415</lpage>.<pub-id pub-id-type="pmid">10331229</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.144.15.413</pub-id></mixed-citation></ref><ref id="vop12907-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vop12907-cit-0038">
+<string-name name-style="western">
+<surname>Warren</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grozdanic</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reinstein</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Use of free oral mucosal graft for treatment of feline eyelid agenesis in seven patients</article-title>. <source>Vet Ophthalmol</source>. <year>2020</year>;<volume>23</volume>:<fpage>659</fpage>‐<lpage>667</lpage>.<pub-id pub-id-type="pmid">32524714</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12768</pub-id></mixed-citation></ref><ref id="vop12907-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vop12907-cit-0039">
+<string-name name-style="western">
+<surname>Kuhns</surname>
+<given-names>EL</given-names>
+</string-name>. <article-title>Replacement of canine membrana nictitans with a lip graft</article-title>. <source>Mod Vet Pract</source>. <year>1981</year>;<volume>62</volume>:<fpage>773</fpage>‐<lpage>776</lpage>.<pub-id pub-id-type="pmid">7341952</pub-id></mixed-citation></ref><ref id="vop12907-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vop12907-cit-0040">
+<string-name name-style="western">
+<surname>Kuhns</surname>
+<given-names>EL</given-names>
+</string-name>. <article-title>Reconstruction of canine membrane nictitans with an autograft</article-title>. <source>Mod Vet Pract</source>. <year>1981</year>;<volume>62</volume>:<fpage>697</fpage>‐<lpage>700</lpage>.<pub-id pub-id-type="pmid">7266456</pub-id></mixed-citation></ref><ref id="vop12907-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vop12907-cit-0041">
+<string-name name-style="western">
+<surname>Cherry</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ben‐Shlomo</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Canine oral mucosa evaluation as a potential autograft tissue for the treatment of unresponsive keratoconjunctivitis sicca</article-title>. <source>Vet Ophthalmol</source>. <year>2018</year>;<volume>21</volume>:<fpage>48</fpage>‐<lpage>51</lpage>.<pub-id pub-id-type="pmid">28470741</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12477</pub-id></mixed-citation></ref><ref id="vop12907-bib-0042"><label>42</label><mixed-citation publication-type="miscellaneous" id="vop12907-cit-0042">
+<string-name name-style="western">
+<surname>Penazzi</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pizzirani</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Utilizzo di un innesto di mucosa orale libera per il trattamento di una perforazione corneale cronica in un cane</article-title>. Cremona, Italy: Proceedings of the Italian Society of Veterinary Ophthalmology; <year>2004</year> November 20 to 21.</mixed-citation></ref><ref id="vop12907-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vop12907-cit-0043">
+<string-name name-style="western">
+<surname>Packer</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hendricks</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burn</surname>
+<given-names>CC</given-names>
+</string-name>. <article-title>Impact of facial conformation on canine health: corneal ulceration</article-title>. <source>PLoS One</source>. <year>2015</year>;<volume>10</volume>:<elocation-id>e0123827</elocation-id>.<pub-id pub-id-type="pmid">25969983</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0123827</pub-id><pub-id pub-id-type="pmcid">PMC4430292</pub-id></mixed-citation></ref><ref id="vop12907-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vop12907-cit-0044">
+<string-name name-style="western">
+<surname>Stern</surname>
+<given-names>AI</given-names>
+</string-name>. <article-title>Conjunctival flap operation</article-title>. <source>J Am Vet Med Assoc</source>. <year>1950</year>;<volume>116</volume>:<fpage>44</fpage>‐<lpage>45</lpage>.<pub-id pub-id-type="pmid">15421932</pub-id></mixed-citation></ref><ref id="vop12907-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vop12907-cit-0045">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>VY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Labelle</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breaux</surname>
+<given-names>CB</given-names>
+</string-name>. <article-title>A bidirectional corneoconjunctival transposition for the treatment of feline corneal sequestrum</article-title>. <source>Vet Ophthalmol</source>. <year>2019</year>;<volume>22</volume>(<issue>2</issue>):<fpage>192</fpage>‐<lpage>195</lpage>.<pub-id pub-id-type="pmid">30211474</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vop.12586</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,732 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jvim16699" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10229369</article-id><article-id pub-id-type="pmcid-ver">PMC10229369.1</article-id><article-id pub-id-type="pmcaid">10229369</article-id><article-id pub-id-type="pmcaiid">10229369</article-id><article-id pub-id-type="pmid">37098692</article-id><article-id pub-id-type="doi">10.1111/jvim.16699</article-id><article-id pub-id-type="publisher-id">JVIM16699</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SMALL ANIMAL</subject><subj-group subj-group-type="heading"><subject>Standard Articles</subject><subj-group subj-group-type="heading"><subject>Respiratory</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>Etiology and effusion characteristics in 29 cats and 60 dogs with pyothorax (2010‐2020)</article-title><alt-title alt-title-type="left-running-head">Johnson et al.</alt-title></title-group><contrib-group><contrib id="jvim16699-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Johnson</surname><given-names initials="LR">Lynelle R.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5331-5626</contrib-id><xref rid="jvim16699-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>lrjohnson@ucdavis.edu</email></address></contrib><contrib id="jvim16699-cr-0002" contrib-type="author"><name name-style="western"><surname>Epstein</surname><given-names initials="SE">Steven E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6126-6695</contrib-id><xref rid="jvim16699-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jvim16699-cr-0003" contrib-type="author"><name name-style="western"><surname>Reagan</surname><given-names initials="KL">Krystle L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3426-6352</contrib-id><xref rid="jvim16699-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jvim16699-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine and Epidemiology</named-content>
+<institution>University of California‐Davis</institution>
+<city>Davis</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="jvim16699-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Surgical and Radiological Sciences</named-content>
+<institution>University of California‐Davis</institution>
+<city>Davis</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Lynelle R. Johnson, 2108 Tupper Hall, Davis, CA 95616, USA.<break/>
+Email: <email>lrjohnson@ucdavis.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>26</day><month>4</month><year>2023</year></pub-date><pub-date pub-type="collection"><season>May-Jun</season><year>2023</year></pub-date><volume>37</volume><issue seq="400">3</issue><issue-id pub-id-type="pmc-issue-id">436952</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v37.3</issue-id><fpage>1155</fpage><lpage>1165</lpage><history><date date-type="received"><day>24</day><month>8</month><year>2022</year></date><date date-type="accepted"><day>24</day><month>3</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>26</day><month>04</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>01</day><month>06</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-08 17:54:00.120"><day>08</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Internal Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-37-1155.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-37-1155.pdf"/><abstract><title>Abstract</title><sec id="jvim16699-sec-0001"><title>Background</title><p>Pyothorax, an accumulation of inflammatory fluid in the pleural space, is often caused by foreign body inhalation in dogs, whereas the etiology in cats can be more difficult to discern.</p></sec><sec id="jvim16699-sec-0002"><title>Objective</title><p>Compare clinical, microbiologic findings, and etiology in cats and dogs with pyothorax.</p></sec><sec id="jvim16699-sec-0003"><title>Animals</title><p>Twenty‐nine cats and 60 dogs.</p></sec><sec id="jvim16699-sec-0004"><title>Methods</title><p>Medical records of cats and dogs diagnosed with pyothorax from 2010 to 2020 were reviewed. Clinical findings, fluid analysis, and microbiologic results were retrieved.</p></sec><sec id="jvim16699-sec-0005"><title>Results</title><p>Antimicrobials had been administered to equal proportions of cats and dogs before fluid sampling (45% and 47%). Groups did not differ in age or total protein concentration or percentage neutrophils in pleural fluid, but effusion cell count was significantly higher in cats than in dogs (<italic toggle="no">P</italic> = .01). Neutrophils containing intracellular bacteria were identified in more cats (27/29, 93%) than dogs (44/60, 73%; <italic toggle="no">P</italic> = .05). Penetrating damage to the thorax was implicated as the cause of pyothorax in equal percentages of cats (76%) and dogs (75%). Etiology could not be determined in 2 cats and 1 dog. Cats had higher numbers of bacterial isolates per patient (median, 3) than dogs (median, 1; <italic toggle="no">P</italic> = .01) and anaerobes were isolated more often in cats (23/29, 73%) than in dogs (27/60, 45%; <italic toggle="no">P</italic> = .003).</p></sec><sec id="jvim16699-sec-0006"><title>Conclusions and Clinical Importance</title><p>Pyothorax had similar etiologies in cats and dogs. Cats had higher fluid cell counts, higher numbers of bacterial isolates identified per patient, and intracellular bacteria detected more commonly than did dogs.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim16699-kwd-0001">culture</kwd><kwd id="jvim16699-kwd-0002">cytology</kwd><kwd id="jvim16699-kwd-0003">empyema</kwd><kwd id="jvim16699-kwd-0004">multidrug resistance</kwd></kwd-group><counts><fig-count count="3"/><table-count count="5"/><page-count count="11"/><word-count count="7900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May/June 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.8 mode:remove_FC converted:30.05.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim16699-cit-9001">
+<string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>LR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reagan</surname>
+<given-names>KL</given-names>
+</string-name>. <article-title>Etiology and effusion characteristics in 29 cats and 60 dogs with pyothorax (2010‐2020)</article-title>. <source>J Vet Intern Med</source>. <year>2023</year>;<volume>37</volume>(<issue>3</issue>):<fpage>1155</fpage>‐<lpage>1165</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.16699</pub-id>
+<pub-id pub-id-type="pmcid">PMC10229369</pub-id><pub-id pub-id-type="pmid">37098692</pub-id></mixed-citation>
+</p></notes></front><body id="jvim16699-body-0001"><def-list list-content="abbreviations" id="jvim16699-lp-0001"><title>Abbreviations</title><def-item><term id="jvim16699-li-0001">FIP</term><def id="jvim16699-li-0002"><p>feline infectious peritonitis</p></def></def-item><def-item><term id="jvim16699-li-0003">MDR</term><def id="jvim16699-li-0004"><p>multidrug resistance</p></def></def-item><def-item><term id="jvim16699-li-0005">TMS</term><def id="jvim16699-li-0006"><p>trimethoprim sulfamethoxazole</p></def></def-item></def-list><sec id="jvim16699-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Pyothorax in cats and dogs is characterized by intrapleural accumulation of proteinaceous fluid with high white blood cell count, large percentage of inflammatory cells, and variable types of bacteria. Most infections in dogs and cats are polymicrobial,<xref rid="jvim16699-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim16699-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> but some studies have found single organism infection.<xref rid="jvim16699-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jvim16699-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Diagnosis of bacterial pyothorax is often readily achieved because of the presence of intracellular bacteria on cytology in 68% of dogs and 91% of cats.<xref rid="jvim16699-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> However, empirical use of antimicrobial agents before sample collection could impact the diagnostic utility of both cytology and culture.</p><p>The underlying cause of pyothorax varies based on geography, environment, and the species involved. Hunting dogs in rural environments are most commonly affected by grass awn migration,<xref rid="jvim16699-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim16699-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="jvim16699-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> which causes pyothorax as well as pneumothorax and often requires surgical intervention.<xref rid="jvim16699-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Cats do not inhale foreign material commonly,<xref rid="jvim16699-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim16699-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> and various studies have indicated poor identification of etiology in cats.<xref rid="jvim16699-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jvim16699-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Bite wounds and other penetrating injuries as a cause for pyothorax are supported by the findings that outdoor access and multi‐cat households are common in affected cats,<xref rid="jvim16699-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jvim16699-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> but parapneumonic spread also has been suggested as a frequent cause of pyothorax.<xref rid="jvim16699-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p><p>Retrospective studies are limited in ability to determine the etiology of disease. Hence, our primary aim was to comprehensively evaluate historical findings and combined cytological and microbiological features of pyothorax in cats compared to dogs and assess the ability to confidently determine a cause for empyema in the 2 species. We hypothesized that penetrating damage to the thorax (e.g., bite wounds, foreign bodies, traumatic injuries) would be the most common causes in both dogs and cats and that evidence for underlying pleuropneumonia would be uncommon. Our secondary aim was to summarize antimicrobial susceptibility data for infecting bacteria.</p></sec><sec sec-type="materials-and-methods" id="jvim16699-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><p>Ours was a retrospective study that collated data from review of medical records. Using the search terms pyothorax, empyema, and pleural infection, the medical record database at the William R. Pritchard Veterinary Medical Teaching Hospital at the University of California‐Davis was searched between 2010 and 2020 for cats and dogs with a clinical diagnosis of pyothorax. Pyothorax was defined as a suppurative exudative pleural effusion with protein concentration ≥2.5 g/dL or cell count ≥5000/μL.<xref rid="jvim16699-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Thoracic fluid was described as septic when bacteria were identified on cytologic assessment by a veterinary clinical pathologist, regardless of microbial culture findings. Inclusion criteria for the study included contemporaneous collection of pleural fluid for cytology and microbiologic culture (aerobic and anaerobic). Animals with specimens collected at disparate times, those with surgically collected swabs, or those with culture results from only tissue specimens were excluded from analysis. Animals with aseptic chylothorax or neoplastic effusions identified on cytology by a board‐certified clinical pathologist were not included in the study. Cats considered likely to have effusion related to feline infectious peritonitis (FIP) based on very high fluid protein concentration (above the exudative range) with cell counts ≤5000/μL or positive immunohistochemistry on pleural fluid also were excluded.</p><p>Fluid specimens were obtained by thoracocentesis or from an indwelling thoracic catheter that had been placed using aseptic technique. Thoracic fluid was placed in both EDTA and nonanticoagulant tubes for transport to the laboratory, and any sample obtained after midnight was stored at 4°C for &lt;8 hours before processing.</p><p>Fluid analysis was performed by staff of the clinical pathology laboratory and cytologic assessment was completed by a board‐certified pathologist. Total nucleated cell count was performed using an automated cell counter (Advia 120, Siemens, Deerfield, IL) and a 100‐cell differential cell count was performed. Slides were prepared using an automated cell stainer (Model 7151 Wescor Aerospray Hematology Pro, ELITech Bio‐Medical Systems, Logan, UT) and Wright‐Giemsa stain. One milliliter of fluid was transferred to a disposable tube and centrifuged for 5 minutes at 2400 rpm. A drop of the supernatant was applied to the refractometer for assessment of total protein concentration. Total protein concentration in pleural fluid (g/dL), total cell count (cells/μL), and differential cytology (%) were recorded for all cases and cytologic reports were reviewed for intracellular bacteria (neutrophils containing phagocytosed bacteria), which was taken as evidence of septic pleural effusion.</p><p>Fluid specimens were submitted for aerobic and anaerobic bacterial cultures in all cases, and selected cases were submitted for isolation of <italic toggle="yes">Mycoplasma</italic> species at the discretion of the attending clinician. One drop of pleural fluid was plated onto 5% defibrinated sheep blood and MacConkey agars (Hardy Diagnostics, Santa Maria, CA) and incubated in the presence of 5% CO<sub>2</sub> at 35°C for isolation of aerobic organisms. Pre‐reduced anaerobic <italic toggle="yes">Brucella</italic> blood agar (Anaerobe Systems, Morgan Hill, CA) was used for anaerobic culture with incubation at 35°C under anaerobic conditions. Pleuropneumonia‐like organism base with thallium acetate and penicillin G (University of California‐Davis Media Laboratory, Davis, CA) was used for <italic toggle="yes">Mycoplasma</italic> species isolation with incubation at 35°C in 5% CO<sub>2</sub>. Standard biochemical methods were used to identify cultured bacteria. The number and species of isolates obtained from each cat and dog were recorded under aerobic and anaerobic conditions. Cases were designated as polymicrobial culture if ≥2 species of bacteria were isolated.</p><p>Bacterial susceptibility testing was performed according to standards established by the Clinical Laboratory Standards Institute using broth microdilution.<xref rid="jvim16699-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Susceptibility interpretations of minimum inhibitory concentration (MIC) testing were based on animal standards when available and, when not available, interpretative criteria established for human medicine were used. Multidrug resistance (MDR) was defined as resistance to at least 1 antimicrobial in ≥3 classes of antimicrobial drugs in which the wild type bacteria could be susceptible to (eg, no intrinsic resistance).</p><p>Interviews with owners, physical examination findings, thoracic imaging studies, and results of surgical, bronchoscopic, or histologic investigations were reviewed. Patient age and information about administration of antimicrobials within 1 week before presentation were collected from the medical record. In cats, FeLV/FIV status was determined from the medical record. All thoracic imaging studies (e.g., radiography, ultrasonography, computed tomography) were interpreted by a board‐certified radiologist, and results were used by the clinician of record in case management. Imaging was retrospectively evaluated by 1 of the authors (Lynelle R. Johnson) as part of record review in determining etiology and to assess the side of the effusion. Contemporaneous notes made by the primary clinician along with the assessment of results were used to assign the probable cause of pyothorax, which was defined as penetrating damage to the thorax (e.g., foreign body inhalation, bite wound, traumatic injury), iatrogenic pyothorax, suspected pneumonic spread of infection, or systemic disease‐ associated pyothorax according to criteria presented in Table <xref rid="jvim16699-tbl-0001" ref-type="table">1</xref>. Animals were placed into specific categories when ≥2 or were met within that category and other causes could be rationally excluded.</p><table-wrap position="float" id="jvim16699-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Probable etiology of pleural effusion in cats and dogs was determined by interrogation of owner history, physical examination findings, and diagnostic imaging as well as interventional procedures.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Bite wound</italic>
+<xref rid="jvim16699-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Known history of fighting</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Multi‐animal household</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Previous abscess</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Thoracic wound</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Foreign body</italic>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Identified surgically or bronchoscopically</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Pyogranulomatous inflammation with foreign material or migrating tracts</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Traumatic injury</italic>
+<xref rid="jvim16699-note-0002" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Focal radiographic infiltrate</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Outdoor/exposure to foxtails</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Isolation of <italic toggle="yes">Actinomyces</italic>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Thoracic wound</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Coincident pneumothorax</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Pulmonary disease</italic>
+<xref rid="jvim16699-note-0003" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Previous history of pneumonia</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Risk factors for aspiration</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Parenchymal infiltrates on radiographs</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Histopathologic evidence of parenchymal inflammation (pneumonia)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Systemic disease</italic>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">No identifiable local cause of empyema in an animal with systemic inflammatory response, an infected surgical implant, or bacteremia</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Iatrogenic</italic>
+</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Esophageal feeding tube placement errors</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Postsurgical infection</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Post‐thoracocentesis infection</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Unknown</italic>
+</td></tr></tbody></table><table-wrap-foot id="jvim16699-ntgp-0001"><fn id="jvim16699-note-0001"><label>
+<sup>a</sup>
+</label><p>Animals with 2 or more criteria were included in this etiologic group.</p></fn><fn id="jvim16699-note-0002"><label>
+<sup>b</sup>
+</label><p>Animals that did not have surgery performed but that had 2 or more features compatible with a penetrating injury were included in this etiologic group.</p></fn><fn id="jvim16699-note-0003"><label>
+<sup>c</sup>
+</label><p>Animals with 2 or more criteria with no known history of fighting were included in this etiologic group.</p></fn></table-wrap-foot></table-wrap><p>Cases were assigned the etiology of foreign body inhalation when foreign material was identified by surgery, bronchoscopy, computed tomography or magnetic resonance imaging, or when histopathology indicated birefringent material, inflammatory tracts, or focal pyogranulomatous inflammation. Bite injuries were documented by evaluation of the clinical history and physical examination findings. In cats, a known history of fighting, outdoor access, living in a multi‐cat household, history of cat bite abscess or thoracic wound in the past 6 months contributed to the probable diagnosis of a bite wound as the cause of pyothorax. Animals with pyothorax were assigned the likely cause of traumatic injury (outside‐in or inside‐out) when no surgical intervention had been performed or histopathology was available and there was no history of an abscess but at least 2 of the following criteria were met: the animal had outdoor access, there was known exposure to plant awns, a thoracic wound was present, focal radiographic infiltrates resolved with treatment, coincident pneumothorax was identified, or <italic toggle="yes">Actinomyces</italic> was isolated from pleural fluid. Animals in this category also had no historical, clinical, or imaging evidence of pneumonia, systemic disease, or iatrogenic causes.</p><p>Pneumonia or pulmonary disease as an underlying cause for pyothorax was assigned to animals lacking airway foreign bodies that had radiographic or computed tomographic evidence of parenchymal infiltrates with air bronchograms and without volume loss, or those with histologic evidence of parenchymal inflammation or pneumonia. Aspiration pneumonia was included in this group and was considered a probable diagnosis if previously identified risk factors including vomiting, recent anesthesia, laryngeal disease or enteral nutrition were reported.<xref rid="jvim16699-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jvim16699-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>Systemic disease was considered the underlying cause of pyothorax in animals with multiorgan infectious disease or systemic inflammatory response syndrome, the loss of localized control of disease resulting in a circulating inflammatory response likely mediated by cytokines.<xref rid="jvim16699-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Evidence of immunosuppression as a contributor to disease was examined in these cases by assessing coincident administration of immunosuppressive medications. Iatrogenic causes were identified in animals with procedural interventions potentially involving the pleural space such as thoracocentesis, thoracotomy, or esophageal feeding tube placement that preceded the onset of pyothorax. Finally, the etiology was considered unknown if a reasonable clinical explanation for pyothorax could not be obtained from information available in the medical record.</p><p>Statistical analysis: Clinical data were assessed for normality using the D'Agostino and Pearson test and are presented as mean ± SD for normally distributed data or median and range for nonparametric data. Age, duration of illness, circulating white blood cell count, pleural fluid cell counts, pleural fluid protein concentration, and fluid percentage of neutrophils were compared between cats and dogs using Student's <italic toggle="yes">t</italic>‐test for normally distributed data or Mann‐Whitney <italic toggle="yes">U</italic> test for nonparametric data. Isolation of anaerobes, presence of sepsis in pleural fluid, and presampling exposure to antimicrobials were compared between cats and dogs using Fisher's exact test. Significance was set at <italic toggle="yes">P</italic> &lt; .05. (GraphPad Prism v 9.5.1, San Diego, CA).</p></sec><sec sec-type="results" id="jvim16699-sec-0009"><label>3</label><title>RESULTS</title><p>Search of the medical record data base yielded 60 cats and 100 dogs with a clinical diagnosis of pyothorax. Pleural fluid culture had not been performed in 30 cats and 40 dogs, and 1 cat was diagnosed with FIP, yielding a total of 29 cats and 60 dogs for further evaluation. Antimicrobials had been administered before fluid sampling in equal proportions of cats (13/29, 45%) and dogs (28/60, 47%; <italic toggle="yes">P</italic> = 1.0; Figure <xref rid="jvim16699-fig-0001" ref-type="fig">1</xref>). In cats, a penicillin‐type drug or enrofloxacin was given most frequently and the combination was provided to 7 cats. Cefovocin had been administered to 3 cats and metronidazole to 1 cat (in combination with a penicillin and fluoroquinolone). In dogs, penicillin‐type drugs (n = 18) and enrofloxacin (n = 12) also were the most commonly administered antimicrobials, with 6 dogs receiving combination treatment. Cats received combination antibiotic treatment before pleural fluid sampling significantly more often than did dogs (<italic toggle="yes">P</italic> = .02). Four dogs were treated with doxycycline, 3 with a cephalosporin, 2 with metronidazole, and 1 with amikacin.</p><fig position="float" fig-type="FIGURE" id="jvim16699-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>A total of 29 cats and 60 dogs had pleural fluid analysis and microbial cultures submitted. Septic pleural fluid was detected more commonly in cats than in dogs although antimicrobials had been administered before fluid sampling in equal proportion of cats and dogs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JVIM-37-1155-g002.jpg"/></fig><p>Groups did not differ in age (cats: median, 8.0; range, 2‐17.5; dogs: median, 5.25; range, 0.3‐13; <italic toggle="yes">P</italic> = .06; Table <xref rid="jvim16699-tbl-0002" ref-type="table">2</xref>). In cats, 18 males were affected (2 intact and 16 neutered) compared to 11 female spayed. In affected dogs, 33 were female (5 intact and 28 spayed) and 27 were male (9 intact and 18 neutered). Median weight of dogs was 26.6 kg (range 1.1‐78 kg) with 7 dogs &lt;10 kg, 11 dogs 10 to 20 kg, 28 dogs 20.1 to 35 kg, and 12 dogs 35.1 to 78 kg. Domestic cats (22/29) and mixed breed dogs (12/60) were affected most commonly. Labrador retrievers (n = 10) and German Shepherds (n = 6) were over‐represented compared to the hospital population. The FeLV/FIV status was assessed in all cats with 1 cat testing positive for FeLV. Groups did not differ in duration of illness or circulating white blood cell count between cats and dogs or across causes of disease (<italic toggle="yes">P</italic> &gt; .05; Table <xref rid="jvim16699-tbl-0002" ref-type="table">2</xref>). Thoracic radiographs available for review in 27/29 cats identified unilateral effusion in 2 cats and bilateral effusion in the remaining cats. In dogs, thoracic radiographs were reviewed for 53 cases and unilateral effusion was identified in 3 dogs.</p><table-wrap position="float" id="jvim16699-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Clinical features in dogs and cats with pyothorax.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1"/><th colspan="5" style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1">Cat</th><th colspan="6" style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1">Dog</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Bite wound</th><th align="left" valign="bottom" rowspan="1" colspan="1">Foreign body</th><th align="left" valign="bottom" rowspan="1" colspan="1">Traumatic injury</th><th align="left" valign="bottom" rowspan="1" colspan="1">Pulmonary</th><th align="left" valign="bottom" rowspan="1" colspan="1">Iatrogenic</th><th align="left" valign="bottom" rowspan="1" colspan="1">Bite wound</th><th align="left" valign="bottom" rowspan="1" colspan="1">Foreign body</th><th align="left" valign="bottom" rowspan="1" colspan="1">Traumatic injury</th><th align="left" valign="bottom" rowspan="1" colspan="1">Pulmonary</th><th align="left" valign="bottom" rowspan="1" colspan="1">Iatrogenic</th><th align="left" valign="bottom" rowspan="1" colspan="1">Systemic</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">n</td><td align="left" valign="top" rowspan="1" colspan="1">10<xref rid="jvim16699-note-0005" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">9<xref rid="jvim16699-note-0006" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">31</td><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">7<xref rid="jvim16699-note-0006" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age years</td><td align="left" valign="top" rowspan="1" colspan="1">6 (2.5‐14)</td><td align="left" valign="top" rowspan="1" colspan="1">6 (4‐13.5)</td><td align="left" valign="top" rowspan="1" colspan="1">8 (2‐12)</td><td align="left" valign="top" rowspan="1" colspan="1">13 (2‐17.5)</td><td align="left" valign="top" rowspan="1" colspan="1">11 (8‐14)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (1‐9)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (1‐12.5)</td><td align="left" valign="top" rowspan="1" colspan="1">4 (1‐9)</td><td align="left" valign="top" rowspan="1" colspan="1">8.25 (6‐12)</td><td align="left" valign="top" rowspan="1" colspan="1">3 (0.3‐8.5)</td><td align="left" valign="top" rowspan="1" colspan="1">5.5 (3‐10)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Duration of illness days</td><td align="left" valign="top" rowspan="1" colspan="1">3.5 (2‐45)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (7‐11)</td><td align="left" valign="top" rowspan="1" colspan="1">4 (2‐31)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (5‐20)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (4‐6)</td><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">7 (1‐30)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (1‐30)</td><td align="left" valign="top" rowspan="1" colspan="1">3.5 (2‐35)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (2‐40)</td><td align="left" valign="top" rowspan="1" colspan="1">6 (1‐21)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Circulating WBC/μL</td><td align="left" valign="top" rowspan="1" colspan="1">18 406 (9620‐26 310)</td><td align="left" valign="top" rowspan="1" colspan="1">29 650 (21 950‐39 080)</td><td align="left" valign="top" rowspan="1" colspan="1">25 750 (4600‐56 110)</td><td align="left" valign="top" rowspan="1" colspan="1">21 790 (15 554‐51 840)</td><td align="left" valign="top" rowspan="1" colspan="1">19 337</td><td align="left" valign="top" rowspan="1" colspan="1">38 005 (9030‐66 980)</td><td align="left" valign="top" rowspan="1" colspan="1">18 080 (4550‐47 010)</td><td align="left" valign="top" rowspan="1" colspan="1">16 455 (11 650‐45 510)</td><td align="left" valign="top" rowspan="1" colspan="1">11 620 (6460‐37 990)</td><td align="left" valign="top" rowspan="1" colspan="1">6475</td><td align="left" valign="top" rowspan="1" colspan="1">23 370 (1100‐35 476)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Effusion protein concentration (g/dL)</td><td align="left" valign="top" rowspan="1" colspan="1">5.4 (3.4‐6)</td><td align="left" valign="top" rowspan="1" colspan="1">3.6 (2.9‐4.2)</td><td align="left" valign="top" rowspan="1" colspan="1">4.5 (3.0‐5.9)</td><td align="left" valign="top" rowspan="1" colspan="1">4.9 (3.4‐5.0)</td><td align="left" valign="top" rowspan="1" colspan="1">3.25 (2.7‐3.8)</td><td align="left" valign="top" rowspan="1" colspan="1">3.3 (2.3‐4.3)</td><td align="left" valign="top" rowspan="1" colspan="1">4.4 (2.9‐6.3)</td><td align="left" valign="top" rowspan="1" colspan="1">4. 6 (3.6‐5.2)</td><td align="left" valign="top" rowspan="1" colspan="1">3.8 (1.8‐4.7)</td><td align="left" valign="top" rowspan="1" colspan="1">2.8 (1.9‐3.0)</td><td align="left" valign="top" rowspan="1" colspan="1">4.2 (1.8‐4.8)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Effusion WBC/μL</td><td align="left" valign="top" rowspan="1" colspan="1">195 720 (53 280‐3 460 000</td><td align="left" valign="top" rowspan="1" colspan="1">409 695 (53 280‐346 000)</td><td align="left" valign="top" rowspan="1" colspan="1">344 000 (295 830‐523 560)</td><td align="left" valign="top" rowspan="1" colspan="1">146 300 (106 000‐677 200)</td><td align="left" valign="top" rowspan="1" colspan="1">19 850 (3700‐36 000)</td><td align="left" valign="top" rowspan="1" colspan="1">102 560</td><td align="left" valign="top" rowspan="1" colspan="1">120 600 (21 300‐530 220)</td><td align="left" valign="top" rowspan="1" colspan="1">186 700 (35 420‐443 700)</td><td align="left" valign="top" rowspan="1" colspan="1">24 800 (8250‐159 420)</td><td align="left" valign="top" rowspan="1" colspan="1">8000 (900‐11 900)</td><td align="left" valign="top" rowspan="1" colspan="1">57 500 (14 180‐141 700)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">% neutrophils</td><td align="left" valign="top" rowspan="1" colspan="1">95 (75‐96)</td><td align="left" valign="top" rowspan="1" colspan="1">80 (1‐94)</td><td align="left" valign="top" rowspan="1" colspan="1">90 (66‐99)</td><td align="left" valign="top" rowspan="1" colspan="1">83 (80‐84)</td><td align="left" valign="top" rowspan="1" colspan="1">86 (75‐97)</td><td align="left" valign="top" rowspan="1" colspan="1">95 (95‐96)</td><td align="left" valign="top" rowspan="1" colspan="1">83 (56‐97)</td><td align="left" valign="top" rowspan="1" colspan="1">85 (70‐92)</td><td align="left" valign="top" rowspan="1" colspan="1">84 (69‐92)</td><td align="left" valign="top" rowspan="1" colspan="1">94 (77‐95)</td><td align="left" valign="top" rowspan="1" colspan="1">86 (62‐95)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Septic pleural fluid</td><td align="left" valign="top" rowspan="1" colspan="1">9/10</td><td align="left" valign="top" rowspan="1" colspan="1">3/3</td><td align="left" valign="top" rowspan="1" colspan="1">9/9</td><td align="left" valign="top" rowspan="1" colspan="1">3/3</td><td align="left" valign="top" rowspan="1" colspan="1">1/2</td><td align="left" valign="top" rowspan="1" colspan="1">1/2</td><td align="left" valign="top" rowspan="1" colspan="1">25/31</td><td align="left" valign="top" rowspan="1" colspan="1">9/12</td><td align="left" valign="top" rowspan="1" colspan="1">2/4</td><td align="left" valign="top" rowspan="1" colspan="1">2/3</td><td align="left" valign="top" rowspan="1" colspan="1">4/7</td></tr></tbody></table><table-wrap-foot id="jvim16699-ntgp-0002"><fn id="jvim16699-note-0004"><p>
+<italic toggle="yes">Note</italic>: Numbers are presented as median with range. In 2 cats and 1 dog, no etiology for pyothorax determined; however, septic pleural fluid was documented.</p></fn><fn id="jvim16699-note-0005"><label>
+<sup>a</sup>
+</label><p>One cat was FeLV positive.</p></fn><fn id="jvim16699-note-0006"><label>
+<sup>b</sup>
+</label><p>One cat and 5 dogs were known to be receiving corticosteroids.</p></fn></table-wrap-foot></table-wrap><p>Groups did not differ in total protein concentration in pleural fluid analysis (cats, 4.5 ± 1.0 g/dL; dogs, 4.3 ± 1.0 g/dL; <italic toggle="yes">P</italic> = .32). The distribution of results among different causes of pleural effusion is presented in Figure <xref rid="jvim16699-fig-0002" ref-type="fig">2</xref>. Groups differed in effusion cell count (cats: median, 195 720/μL; range, 3700‐667 200/μL) vs dogs (median, 115 160/μL; range, 900‐551 520/μL; <italic toggle="yes">P</italic> = .005; Figure <xref rid="jvim16699-fig-0003" ref-type="fig">3</xref>). One dog had a cell count (900/μL), below the recognized cut‐off for an exudate (5000 cells/μL)<xref rid="jvim16699-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> and this dog had iatrogenic pyothorax after thoracotomy. Cats and dogs did not differ in percentage neutrophils for all causes of pyothorax (median, 85% and 84% in the cats and dogs respectively; <italic toggle="yes">P</italic> = .76; Table <xref rid="jvim16699-tbl-0002" ref-type="table">2</xref>).</p><fig position="float" fig-type="FIGURE" id="jvim16699-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Total protein concentration in pleural effusion (g/dL) for assigned causes of pyothorax in cats (blue circles) and dogs (red squares). Horizontal bars represent median values.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JVIM-37-1155-g003.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jvim16699-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Total nucleated cell count (medians illustrated by horizontal bars) in pleural fluid from cats (blue circles) was significantly higher than in fluid from dogs (red squares) with pyothorax, <italic toggle="yes">P</italic> = .01.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JVIM-37-1155-g001.jpg"/></fig><p>Septic pleural fluid was detected significantly more often in cats (27/29, 93%) than in dogs (44/60, 73%; <italic toggle="yes">P</italic> = .05; Table <xref rid="jvim16699-tbl-0002" ref-type="table">2</xref>). Of 13 cats receiving antibiotics at the time of sampling, 12 had septic pleural effusion and 11 had positive microbial growth whereas 22/28 dogs receiving antibiotics had septic effusion and 20 had positive microbial growth (<italic toggle="yes">P</italic> &gt; .05; Figure <xref rid="jvim16699-fig-0001" ref-type="fig">1</xref>). Aerobes were isolated from equal numbers of cats (66%) and dogs (60%), with <italic toggle="yes">Pasteurella</italic> spp. and <italic toggle="yes">Actinomyces</italic> sp. detected most commonly in cats and <italic toggle="yes">Actinomyces</italic> sp. and <italic toggle="yes">Escherichia coli</italic> most commonly in dogs (Table <xref rid="jvim16699-tbl-0003" ref-type="table">3</xref>). Negative aerobic and anaerobic cultures were found in 3/29 (10%) cats and in 13/60 (22%) dogs (<italic toggle="yes">P</italic> = .10). <italic toggle="yes">Mycoplasma</italic> culture was negative in 3/3 cats and 1/1 dog tested. Cats had higher numbers of bacterial species isolated (median, 3) than did dogs (median, 1; <italic toggle="yes">P</italic> = .01), and anaerobes were isolated more often in cats (23/29, 73%) than in dogs (27/60, 45%; <italic toggle="yes">P</italic> = .003; Table <xref rid="jvim16699-tbl-0003" ref-type="table">3</xref>). Polymicrobial infections were more common in cats (22/29, 76%) than in dogs (30/60, 50%; <italic toggle="yes">P</italic> = .02).</p><table-wrap position="float" id="jvim16699-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Organisms involved in pyothorax in cats and dogs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Organism</th><th align="left" valign="bottom" rowspan="1" colspan="1">Cat (n = 29)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Dog (n = 60)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Aerobes</td><td align="left" valign="top" rowspan="1" colspan="1">19/29 (66%)</td><td align="left" valign="top" rowspan="1" colspan="1">36/60 (60%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Pasteurella</italic> spp.</td><td align="left" valign="top" rowspan="1" colspan="1">11</td><td align="left" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Actinomyces</italic> sp.</td><td align="left" valign="top" rowspan="1" colspan="1">7</td><td align="left" valign="top" rowspan="1" colspan="1">13</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus</italic> spp.</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">8 (biotype 3 in 5 cases)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic> spp.</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">7 (<italic toggle="yes">pseudintermedius</italic> in 4, <italic toggle="yes">aureus</italic> in 1)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Escherichia coli</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">9</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Enterobacter</italic> sp.</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Corynebacterium</italic> sp.</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Anaerobes</td><td align="left" valign="top" rowspan="1" colspan="1">23/29 (79%)</td><td align="left" valign="top" rowspan="1" colspan="1">27/60 (45%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Bacteroides/Prevotella</italic> sp.</td><td align="left" valign="top" rowspan="1" colspan="1">14</td><td align="left" valign="top" rowspan="1" colspan="1">15</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Fusobacterium</italic> sp.</td><td align="left" valign="top" rowspan="1" colspan="1">13</td><td align="left" valign="top" rowspan="1" colspan="1">16</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Peptostreptococcus</italic> sp.</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">11</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Porphyromonas</italic> sp.</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mycoplasma</td><td align="left" valign="top" rowspan="1" colspan="1">0/3</td><td align="left" valign="top" rowspan="1" colspan="1">0/1</td></tr></tbody></table></table-wrap><p>Penetrating damage to the thorax (including bite wounds, foreign bodies, suspected penetrating injuries) was the most common probable cause of pleural effusion in both cats (22/29; 76%) and dogs (45/60; 77%; Table <xref rid="jvim16699-tbl-0002" ref-type="table">2</xref>). Foreign bodies were identified surgically or bronchoscopically in 2/3 cats and 15/31 dogs. Pyogranulomatous inflammatory tracts or histologic evidence of foreign material were reported in 1/3 cats and 16/31 dogs. Six dogs had pyothorax in conjunction with pneumothorax.</p><p>Bite wounds were considered the most likely cause of pyothorax in 10 cats and 2 dogs, with external wounds evident in 2 cats and 1 dog. Fighting with neighborhood animals or among household cats was confirmed in 5/29 cats (17%) with pyothorax, 2 of which had external wounds consistent with a history of fighting at the time of diagnosis. Seven cats lived in multi‐animal (between 2 and 7 cats and dogs) households, and in 1 instance, 2 cats from the same household were diagnosed with pyothorax within a calendar year. Five cats had a history of abscess or thoracic wounds. Both dogs were from multi‐pet households and had thoracic wounds evident.</p><p>An additional 9 cats and 12 dogs were presumed to have traumatic injury to the thorax (outside‐in or inside‐out) as the cause for pyothorax. Foreign body migration could not be distinguished from bite wounds in these animals because surgical intervention was not pursued, and no histopathology was available for review. All animals had outdoor access with possible exposure to plant awns, and most were from multi‐animal household. Five cats and 3 dogs had focal radiographic infiltrates that resolved as pyothorax was treated, and concurrent pneumothorax was documented in 1 cat and 2 dogs in this group. One cat and 1 dog had thoracic wounds evident.</p><p>Three cats and 4 dogs had underlying pulmonary disease associated with pyothorax based on previous history of pneumonia (1 cat and 1 dog), risk factors for aspiration (3 cats and 1 dog), imaging findings (2 cats and 4 dogs), and histopathology (1 cat). Seven dogs had pyothorax in conjunction with systemic diseases and lacked identification of any risk factors for penetrating injury or evidence of pneumonia. Pleural fluid was septic in 4/7 dogs and cultures were positive in 5/7 dogs with 1 to 4 organisms isolated (median 1). Anaerobic bacterial cultures were positive in 4 dogs and aerobic cultures were positive in 4 dogs, with <italic toggle="yes">E. coli</italic> in 2 dogs and <italic toggle="yes">Pasteurella</italic> spp., <italic toggle="yes">Staphylococcus</italic> spp., and <italic toggle="yes">Nocardia</italic> sp. in 1 dog each. One dog had an infected orthopedic implant (<italic toggle="yes">Staphylococcus aureus</italic>) in conjunction with staphylococcal pyothorax, and no growth on culture was documented in pleural fluid from 1 case with a uterine stump pyometra. Five of these 7 dogs were receiving corticosteroids for the management of immune‐mediated hemolytic anemia (n = 3), inflammatory brain disease (n = 1), and protein‐losing enteropathy (n = 1).</p><p>Iatrogenic pyothorax was reported in 2 cats and attributed to multiple thoracocenteses in 1 cat and to a misplaced esophageal feeding tube in the second cat. Postoperative iatrogenic pyothorax was identified in 3 dogs. An etiology for pyothorax could not be determined for 2 cats and 1 dog.</p><p>In cats with bite wounds, <italic toggle="yes">Pasteurella</italic> spp. and <italic toggle="yes">Bacteroides/Prevotella</italic> sp. were the most commonly isolated organisms (n = 4) followed by <italic toggle="yes">Actinomyces</italic> sp. (n = 3) and <italic toggle="yes">Porphyromonas</italic> sp., <italic toggle="yes">Peptostreptococcus</italic> sp., or <italic toggle="yes">Fusobacterium</italic> sp. (n = 2; Table <xref rid="jvim16699-tbl-0004" ref-type="table">4</xref>). Cats with bite wounds had 1 to 5 organisms isolated from pleural fluid (median, 2). <italic toggle="yes">Actinomyces</italic> sp. was isolated from 11 dogs and 1 cat with confirmed foreign bodies. In animals with probable penetrating trauma, <italic toggle="yes">Actinomyces</italic> was isolated in 3 cats and 2 dogs. <italic toggle="yes">Pasteurella</italic> spp. were isolated in 2 cats and 3 dogs, and anaerobes were isolated in 8/9 cats and 6/12 dogs. In animals with underlying pulmonary disease, aerobic culture of pleural fluid was positive for <italic toggle="yes">Enterococcus</italic> spp. and <italic toggle="yes">Staphylococcus aureus</italic> in 1 cat, <italic toggle="yes">Pasteurella</italic> sp. in 1 cat, and anaerobic bacteria in all 3 cats. In dogs with pulmonary disease, pleural fluid cultures were negative in 3/4 dogs and positive for an aerobic gram‐positive rod along with anaerobes in 1 dog.</p><table-wrap position="float" id="jvim16699-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Aerobic and anaerobic bacteria isolated from dogs and cats with different causes of pyothorax.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1"/><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1"/><th colspan="7" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">AEROBES</th><th colspan="6" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">ANAEROBES</th><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">No. +</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Pasteurella</italic> spp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Actinomyces</italic> sp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic> spp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus</italic> spp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">E. coli</italic>
+</th><th align="left" valign="bottom" rowspan="1" colspan="1">Other</th><th align="left" valign="bottom" rowspan="1" colspan="1">No. +</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Bacteroides/Prevotella</italic> spp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Fusobacterium</italic> spp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Peptostreptococcus</italic> spp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Porphyrmonas</italic> spp.</th><th align="left" valign="bottom" rowspan="1" colspan="1">Other</th><th align="left" valign="bottom" rowspan="1" colspan="1">Total</th><th align="left" valign="bottom" rowspan="1" colspan="1">Med</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Bite wounds</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cat</td><td align="left" valign="top" rowspan="1" colspan="1">N = 10</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1‐5</td><td align="char" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dog</td><td align="left" valign="top" rowspan="1" colspan="1">N = 2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Foreign body</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cat</td><td align="left" valign="top" rowspan="1" colspan="1">N = 3</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0‐5</td><td align="char" valign="top" rowspan="1" colspan="1">2.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dog</td><td align="left" valign="top" rowspan="1" colspan="1">N = 31</td><td align="char" valign="top" rowspan="1" colspan="1">20</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">11</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">17</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">0‐7</td><td align="char" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Penetrating injury</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cat</td><td align="left" valign="top" rowspan="1" colspan="1">N = 9</td><td align="char" valign="top" rowspan="1" colspan="1">7</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0‐4</td><td align="char" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dog</td><td align="left" valign="top" rowspan="1" colspan="1">N = 12</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">6</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0‐3</td><td align="char" valign="top" rowspan="1" colspan="1">1.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Pulmonary disease</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cat</td><td align="left" valign="top" rowspan="1" colspan="1">N = 3</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">3‐4</td><td align="char" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dog</td><td align="left" valign="top" rowspan="1" colspan="1">N = 4</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0‐4</td><td align="char" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Systemic disease</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dog</td><td align="left" valign="top" rowspan="1" colspan="1">N = 7</td><td align="char" valign="top" rowspan="1" colspan="1">5</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0‐4</td><td align="char" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cat</td><td align="left" valign="top" rowspan="1" colspan="1">N = 2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">4‐4</td><td align="char" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dog</td><td align="left" valign="top" rowspan="1" colspan="1">N = 1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Iatrogenic</td><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cat</td><td align="left" valign="top" rowspan="1" colspan="1">N = 2</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0‐3</td><td align="char" valign="top" rowspan="1" colspan="1">1.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dog</td><td align="left" valign="top" rowspan="1" colspan="1">N = 3</td><td align="char" valign="top" rowspan="1" colspan="1">2</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">1</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">0</td><td align="char" valign="top" rowspan="1" colspan="1">1‐2</td><td align="char" valign="top" rowspan="1" colspan="1">2</td></tr></tbody></table></table-wrap><p>Susceptibility data for bacteria isolated most frequently from cats and dogs with pyothorax are listed in Table <xref rid="jvim16699-tbl-0005" ref-type="table">5</xref>. All organisms showed susceptibility to vancomycin, with 93% susceptible to amikacin and 81% to gentamicin. Antimicrobials other than aminoglycosides that had the most effectiveness against aerobic organisms isolated included chloramphenicol (81%), doxycycline (79%), and trimethoprim‐sulfamethoxazole (79%). Multidrug resistant organisms were isolated from 5 dogs and 1 cat. Two dogs with bite wounds as the etiology for pyothorax had MDR <italic toggle="yes">Staphylococcus pseudintermedius</italic> and <italic toggle="yes">Pseudomonas aerogenes</italic> isolated. Neither had a history of antibiotic usage. One cat with iatrogenic pyothorax also had MDR <italic toggle="yes">Pseudomonas</italic> and <italic toggle="yes">Enterobacter</italic> species in pleural fluid with no history of previous antibiotic usage. Three dogs also had iatrogenic pyothorax, 2 of which had MDR <italic toggle="yes">Staphylococcus pseudintermedius</italic> and 1 of which had MDR <italic toggle="yes">E. coli</italic> and <italic toggle="yes">Enterobacter</italic> isolated. All of these dogs had been treated previously with antibiotics; 2 were on amoxicillin‐clavulanic acid and 1 had been treated with amikacin.</p><table-wrap position="float" id="jvim16699-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Bacteria isolated most often from cats and dogs with pyothorax are listed with percent susceptibility of isolates to specific antimicrobials.</p></caption><table frame="hsides" rules="cols"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">% susceptible</th><th align="left" valign="bottom" rowspan="1" colspan="1">Number</th><th align="left" valign="bottom" rowspan="1" colspan="1">Amikacin</th><th align="left" valign="bottom" rowspan="1" colspan="1">Amoxi/Clav</th><th align="left" valign="bottom" rowspan="1" colspan="1">Ampicillin</th><th align="left" valign="bottom" rowspan="1" colspan="1">Cefazolin</th><th align="left" valign="bottom" rowspan="1" colspan="1">Chloramphen</th><th align="left" valign="bottom" rowspan="1" colspan="1">Clindamycin</th><th align="left" valign="bottom" rowspan="1" colspan="1">Doxycycline</th><th align="left" valign="bottom" rowspan="1" colspan="1">Enroflox</th><th align="left" valign="bottom" rowspan="1" colspan="1">Erythromycin</th><th align="left" valign="bottom" rowspan="1" colspan="1">Gentamicin</th><th align="left" valign="bottom" rowspan="1" colspan="1">Imipenem</th><th align="left" valign="bottom" rowspan="1" colspan="1">Marboflaxacin</th><th align="left" valign="bottom" rowspan="1" colspan="1">Methicillin</th><th align="left" valign="bottom" rowspan="1" colspan="1">TMS</th><th align="left" valign="bottom" rowspan="1" colspan="1">Vancomycin</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Enterobacter</italic> sp.</td><td align="char" valign="top" rowspan="1" colspan="1">8</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">75%</td><td align="char" valign="top" rowspan="1" colspan="1">63%</td><td align="char" valign="top" rowspan="1" colspan="1">63%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">88%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">88%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Pasteurella</italic> spp.</td><td align="char" valign="top" rowspan="1" colspan="1">17</td><td align="char" valign="top" rowspan="1" colspan="1">94%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">94%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">94%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Pseudomonas</italic> spp.</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">33%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">67%</td><td align="char" valign="top" rowspan="1" colspan="1">67%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Staphylococcus</italic> spp.</td><td align="char" valign="top" rowspan="1" colspan="1">9</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">22%</td><td align="char" valign="top" rowspan="1" colspan="1">0%</td><td align="char" valign="top" rowspan="1" colspan="1">22%</td><td align="char" valign="top" rowspan="1" colspan="1">67%</td><td align="char" valign="top" rowspan="1" colspan="1">22%</td><td align="char" valign="top" rowspan="1" colspan="1">56%</td><td align="char" valign="top" rowspan="1" colspan="1">22%</td><td align="char" valign="top" rowspan="1" colspan="1">11%</td><td align="char" valign="top" rowspan="1" colspan="1">56%</td><td align="char" valign="top" rowspan="1" colspan="1">22%</td><td align="char" valign="top" rowspan="1" colspan="1">22%</td><td align="char" valign="top" rowspan="1" colspan="1">22%</td><td align="char" valign="top" rowspan="1" colspan="1">44%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">Streptococcus</italic> spp.</td><td align="char" valign="top" rowspan="1" colspan="1">3</td><td align="char" valign="top" rowspan="1" colspan="1">33%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">67%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">50%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">33%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">67%</td><td style="background-color:#595959" align="char" valign="top" rowspan="1" colspan="1"/><td align="char" valign="top" rowspan="1" colspan="1">100%</td><td align="char" valign="top" rowspan="1" colspan="1">100%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>All bacteria</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>40</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>93%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>71%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>62%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>64%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>81%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>19%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>79%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>73%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>19%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>83%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>81%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>74%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>22%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>79%</bold>
+</td><td align="char" valign="top" rowspan="1" colspan="1">
+<bold>100%</bold>
+</td></tr></tbody></table><table-wrap-foot id="jvim16699-ntgp-0102"><fn id="jvim16699-note-0104"><p>
+<italic toggle="yes">Note</italic>: Shaded boxes reflect lack of interpretable data.</p></fn></table-wrap-foot></table-wrap></sec><sec sec-type="discussion" id="jvim16699-sec-0010"><label>4</label><title>DISCUSSION</title><p>In our study, dogs and cats were of equivalent age and had a similar short (&lt;1 week) duration of recognized clinical signs before presentation. Equal percentages of dogs and cats were treated with antibiotics before sampling of pleural fluid, and cats were more often treated with a combination of antibiotics. Despite this, intracellular bacteria were detected in pleural fluid more commonly in cats than in dogs, emphasizing the importance of contemporaneous cytologic assessment of exudative effusions while fluid cultures are pending. Despite equal circulating white blood cell counts in both species, cats had higher total cell counts in pleural fluid, suggesting more inflammation. Cats also had higher numbers of bacterial species isolated per patient in polymicrobial infections and a higher number of anaerobic species than dogs. Importantly, careful evaluation of the medical records identified an underlying etiology in all but 3/89 animals.</p><p>We confirmed our primary hypothesis that penetrating injury to the thorax would be the most common cause of pyothorax in both dogs and cats. Inhalation of grass awns was the most common cause for pyothorax in dogs, and likely was the reason that twice as many dogs were affected by pyothorax as cats, because cats rarely inhale foreign material.<xref rid="jvim16699-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Depending on environmental conditions and geographic location, airway foreign bodies can be a common<xref rid="jvim16699-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="jvim16699-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> or uncommon<xref rid="jvim16699-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> cause of pyothorax in dogs. Despite foreign material not being obvious in some surgical cases examined here, the presence of inflammatory tracts, as well as coincident pneumothorax, pyogranulomatous pleuritis,<xref rid="jvim16699-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> and isolation of <italic toggle="yes">Actinomyces</italic> sp.<xref rid="jvim16699-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> added to confidence in foreign body migration as the etiology in some cases.</p><p>Bite wounds were more commonly identified as an etiologic diagnosis in cats compared to dogs in our study. Although outdoor status was common in dogs and many were from multi‐animal households in both species, dogs lacked a common history of fighting or bite wounds in comparison to cats. Most cases of pyothorax in cats in our study were from multi‐cat households (61%), which has been reported to result in a 3.8‐fold increase in the risk of pyothorax, compared with cats from single‐cat households.<xref rid="jvim16699-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> In our study, pyothorax was diagnosed in 2 housemates that routinely fought. In a previous study of pyothorax,<xref rid="jvim16699-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> recent history of a bite or other external wound could be documented in only 11/76 cats (14.5%) that had a complete medical history recorded, and findings could be confirmed by external wounds in only 2 cats. However, lack of external wounds is not surprising because bites from dogs failed to leave a detectable wound in 29% of cats that had been bitten in the thorax.<xref rid="jvim16699-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> In another study of pyothorax, 75% of cats came from multi‐cat households, but those cats did not have a history of fighting or bite wounds and the authors could only determine an etiology for pyothorax in 3/55 cases.<xref rid="jvim16699-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Most cats with pyothorax in our study had access to the outdoors (59%), similar to findings in large studies of pyothorax from Europe.<xref rid="jvim16699-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jvim16699-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Several studies have failed to discover an underlying cause for pyothorax in cats,<xref rid="jvim16699-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim16699-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> whereas only 2/29 cats did not have a cause of pyothorax identified in our study.</p><p>Using the methodology described in our study, essentially equal percentages of cats and dogs had pyothorax ascribed to suspected thoracic trauma, defined as inside‐out (e.g., unrecognized foreign body, esophageal penetration) or outside‐in (e.g., thoracic trauma, bite wound) lesions as a probable cause of pyothorax. These etiologies were considered probable rather than definitive given the lack of histopathologic assessment in these cases. Isolation of anaerobes in conjunction with aerobes was common in cats with a penetrating injury as cause of pyothorax. These bacteria also are isolated from cats with pneumonia,<xref rid="jvim16699-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> raising the possibility of unrecognized pneumonia as a cause of pyothorax rather than suspected thoracic trauma. Isolation of <italic toggle="yes">Actinomyces</italic> sp. is often taken as evidence of foreign body‐related disease<xref rid="jvim16699-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> although <italic toggle="yes">Bacteroides</italic>, <italic toggle="yes">Fusobacterium</italic>, and <italic toggle="yes">Actinomyces</italic> spp. are part of the oral flora of the mouth,<xref rid="jvim16699-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="jvim16699-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="jvim16699-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> along with aerobic bacteria. Thus, these findings could indicate a bite wound as the cause of a penetrating injury. <italic toggle="yes">Neisseria</italic> sp., another oral bacterium in cats and dogs, has been isolated from bite wounds in humans,<xref rid="jvim16699-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> and was found in 1 cat in our study.</p><p>Detection of oral flora in cases of pyothorax also has been taken as evidence that pyothorax in cats is related to oropharyngeal aspiration resulting in pleuropneumonia.<xref rid="jvim16699-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="jvim16699-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="jvim16699-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Although aspiration pneumonia is increasingly recognized in cats,<xref rid="jvim16699-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jvim16699-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim16699-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> cats have a well‐developed laryngospastic reflex making it less likely for infected secretions to pass from the upper to lower respiratory tract. Also, most reports of pneumonia in cats do not describe concurrent pleural involvement,<xref rid="jvim16699-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim16699-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="jvim16699-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="jvim16699-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> unless pulmonary abscessation occurs.<xref rid="jvim16699-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jvim16699-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Therefore, although abscessation can occur with any form of pneumonia, a focal, subpleural pulmonary abscess resulting in pyothorax could reflect either a bite wound or foreign body migration rather than pneumonia.</p><p>Pleuropneumonia is relatively common in people and in horses,<xref rid="jvim16699-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="jvim16699-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="jvim16699-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> but we found low percentages of cats and dogs (5%‐10%) that could be assigned pulmonary disease as an underlying cause of pyothorax. Chronic naso‐ocular discharge was reported in 29% of cats in 1 study,<xref rid="jvim16699-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> and some evidence suggests that secondary bacterial infection plays a role in chronic upper respiratory tract disease.<xref rid="jvim16699-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> However, direct extension of nasal infection to the bronchi, lungs, and pleura would need to occur for that disease process to result in pyothorax. Given how common chronic upper respiratory tract disease without pyothorax is in cats, this etiologic mechanism would seem unlikely.</p><p>We identified 7 dogs in which pyothorax was found in conjunction with systemic disease. Microbial cultures of pleural fluid were negative in 2 dogs and monomicrobial infection was detected in 3 dogs, with multiple aerobic and anaerobic species in the remaining 2 dogs. <italic toggle="yes">Staphylococcus</italic> septicemia related to an orthopedic implant was the likely source of infection in 1 dog and use of immunosuppressive drugs may have contributed in 5/7 dogs evaluated here, but development of empyema is unusual in our experience managing septic patients. Also, large scale studies on immune‐mediated disease in dogs managed with corticosteroids failed to report pyothorax as a complication of treatment.<xref rid="jvim16699-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="jvim16699-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> One dog had protein‐losing enteropathy and might have developed empyema in association with bacterial translocation across the gastrointestinal tract, but this possibility was not specifically addressed in the medical record. With the exception of <italic toggle="yes">Nocardia</italic> in 1 dog and <italic toggle="yes">Clostridium perfringens</italic> (found in conjunction with <italic toggle="yes">E. coli</italic>) in a second dog, the bacteria isolated in these dogs (<italic toggle="yes">Pasteurella</italic> spp. and <italic toggle="yes">E. coli</italic>) were typical of infecting organisms found in other causes of pyothorax. Therefore, the precise mechanism for development of pyothorax in these dogs remains unclear.</p><p>Contrary to our secondary hypothesis, septic pleural fluid was found in both cats and dogs despite the common use of antimicrobials befores sampling of fluid for culture, and positive bacterial culture results were obtained in 11/29 cats and 20/60 dogs that had received antimicrobials. This is an important observation clinically because empirical antibiotic treatment is commonly administered when pyothorax is suspected. It was not possible to determine the dose, duration, and timing of antibiotic treatment before thoracocentesis. Some animals in our study did receive effective doses of antimicrobials, given that 6/44 dogs and 2/27 cats had negative growth of bacteria despite having cytology results compatible with sepsis. The viability of intracellular bacteria cannot be assessed cytologically and, theoretically, visualized bacteria might have been killed by previous antimicrobial administration. New methodology for identification of bacteria by next generation sequencing could become an important modality for documenting infecting species in these cases, as well as in cases with idiopathic pleural effusion.<xref rid="jvim16699-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+</p><p>Some studies have reported monomicrobial infection in the majority of both cat<xref rid="jvim16699-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> and dog<xref rid="jvim16699-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> cases of pyothorax; however, the majority of cases here and in other studies<xref rid="jvim16699-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jvim16699-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jvim16699-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> had polymicrobial infection, which emphasizes the need to perform both aerobic and anaerobic cultures. Antimicrobial susceptibility testing is essential to ensure efficacy of treatment against all infecting organisms. In our study, gram‐positive bacteria and <italic toggle="yes">Pseudomonas</italic> species were commonly resistant to enrofloxacin in contrast to a previous study<xref rid="jvim16699-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> that reported 85% susceptibility to enrofloxacin. In our cases, 67% of streptococcal and <italic toggle="yes">Pseudomonas</italic> spp. were susceptible to marbofloxacin, whereas another study found resistance to marbofloxacin in 71% of cases.<xref rid="jvim16699-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> With the exception of <italic toggle="yes">Staphylococcus</italic> spp., most organisms isolated in our study retained susceptibility to a potentiated penicillin drug (e.g., amoxicillin/clavulanate), which refuted our hypothesis that previous antimicrobial treatment would result in increased bacterial resistance. Interestingly, aerobic bacterial isolates found in our study were commonly susceptible to bacteriostatic antimicrobials (chloramphenicol and doxycycline), which also have efficacy against some anaerobic bacteria. Whether these drugs should be used instead of the recommended treatment with a penicillin derivative and fluoroquinolone<xref rid="jvim16699-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> to avoid development of antimicrobial resistance, requires further study.</p><p>Limitations of our study include those common to retrospective studies, which lack a prescribed method of data collection and assessment, particularly because the criteria for inclusion in our study were based on clinical diagnoses. Although our clinical pathology service has specific cut‐off values for protein concentration and cell counts in exudates,<xref rid="jvim16699-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> some animals met only 1 of those criteria. Many cases were excluded from analysis because pleural fluid was not submitted contemporaneously for both culture and cytology, and it is likely that our study was underpowered to determine significant differences between variables for specific etiologies. Although some animals fit well into categories of bite wounds or foreign bodies based on defined criteria, a number of animals had less definitive findings, which resulted in the category of suspected penetrating injury (inside‐out or outside‐in). These issues could be more appropriately addressed in a prospective study. We cannot exclude the possibility that pleuropneumonia developed in some animals with foreign bodies or bite wounds as a cause for pyothorax, although these are not reported as risk factors for aspiration.<xref rid="jvim16699-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="jvim16699-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> The occurrence in some dogs of pyothorax in conjunction with systemic disease remains intriguing. It seems unlikely that immunosuppressive drug treatment led to empyema or predisposed dogs to this condition. Multiorgan dysfunction and translocation of bacteria might have played a role in some dogs, but this possibility could not be discerned in a retrospective study. Finally, cats and dogs were assigned a cause for pyothorax based on evidence in the medical record, which is subject to interpretation. Theoretically, a cat with pyothorax could be assigned an etiology of bite wound based on multi‐pet household and history of fighting only. Although not the case here, the uncertainties of defining an etiology based on retrospective data must be considered when interpreting our results.</p><p>In summary, in our study, pyothorax in dogs was most commonly associated with foreign body inhalation whereas pyothorax in cats was related to bite wounds or traumatic injury to the thorax. Interestingly, we found pyothorax in conjunction with various systemic diseases in some dogs, which represents a unique finding. In many studies, the etiology of pyothorax remains obscure in cats and in dogs.<xref rid="jvim16699-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jvim16699-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="jvim16699-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> However, comprehensive medical record review here yielded confident assessment of the probable cause of pyothorax in all but 3/89 cases, even though almost 25% of all cases were narrowed down to penetrating injury alone. The inability to assign a precise cause represents a limitation of our study, but represents an opportunity for future prospective studies of pyothorax. Improved scrutiny for upper respiratory tract signs and confirmation of lower airway bacterial species that match pleural organisms would provide more confidence in a role for parapneumonic spread as a cause for pyothorax in cats.</p></sec><sec sec-type="COI-statement" id="jvim16699-sec-0012"><title>CONFLICT OF INTEREST DECLARATION</title><p>Authors declare no conflict of interest.</p></sec><sec id="jvim16699-sec-0013"><title>OFF‐LABEL ANTIMICROBIAL DECLARATION</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim16699-sec-0014"><title>INSTITUTIONAL ANIMAL CARE AND USE COMMITTEE (IACUC) OR OTHER APPROVAL DECLARATION</title><p>Authors declare no IACUC or other approval was needed.</p></sec><sec id="jvim16699-sec-0015"><title>HUMAN ETHICS APPROVAL DECLARATION</title><p>Authors declare human ethics approval was not needed for this study.</p></sec></body><back><ack id="jvim16699-sec-0011"><title>ACKNOWLEDGMENT</title><p>No funding was received for this study.</p></ack><ref-list id="jvim16699-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="jvim16699-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim16699-cit-0001">
+<string-name name-style="western">
+<surname>Davies</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forrester</surname>
+<given-names>SD</given-names>
+</string-name>. <article-title>Pleural effusion in cats: 82 cases (1987 to 1995)</article-title>. <source>J Small Anim Pract</source>. <year>1996</year>;<volume>37</volume>(<issue>5</issue>):<fpage>217</fpage>‐<lpage>224</lpage>.<pub-id pub-id-type="pmid">8736226</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.1996.tb01772.x</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim16699-cit-0002">
+<string-name name-style="western">
+<surname>Walker</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jang</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirsh</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Bacteria associated with pyothorax of dogs and cats: 98 cases (1989‐1998)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2000</year>;<volume>216</volume>:<fpage>359</fpage>‐<lpage>363</lpage>.<pub-id pub-id-type="pmid">10668533</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2000.216.359</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim16699-cit-0003">
+<string-name name-style="western">
+<surname>Eiras‐Diaz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>von Hekkel</surname>
+<given-names>AF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hanot</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>CT findings, management and short‐term outcome of dogs with pyothorax: 101 cases (2010 to 2019)</article-title>. <source>J Small Anim Pract</source>. <year>2021</year>;<volume>62</volume>(<issue>11</issue>):<fpage>959</fpage>‐<lpage>966</lpage>.<pub-id pub-id-type="pmid">34254321</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13374</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim16699-cit-0004">
+<string-name name-style="western">
+<surname>Sim</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lau</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omar</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watanabe</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aslam</surname>
+<given-names>MW</given-names>
+</string-name>. <article-title>A retrospective study on bacteriology, clinicopathologic and radiographic features in 28 cats diagnosed with pyothorax (Malaysia)</article-title>. <source>Animals</source>. <year>2021</year>;<volume>11</volume>:<fpage>2286</fpage>. doi:<pub-id pub-id-type="doi">10.3390/ani11082286</pub-id>
+<pub-id pub-id-type="pmid">34438744</pub-id><pub-id pub-id-type="pmcid">PMC8406089</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim16699-cit-0005">
+<string-name name-style="western">
+<surname>Schultz</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zwingenberger</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Radiographic, computed tomographic, and ultrasonographic findings with migrating intrathoracic grass awns in dogs and cats</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2008</year>;<volume>49</volume>:<fpage>249</fpage>‐<lpage>255</lpage>.<pub-id pub-id-type="pmid">18546780</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2008.00360.x</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim16699-cit-0006">
+<string-name name-style="western">
+<surname>Gibson</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balsa</surname>
+<given-names>IM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mayhew</surname>
+<given-names>PD</given-names>
+</string-name>, et al. <article-title>Utility of bronchoscopy combined with surgery in the treatment and outcomes of dogs with intrathoracic disease secondary to plant awn migration</article-title>. <source>Vet Surg</source>. <year>2019</year>;<volume>48</volume>:<fpage>1309</fpage>‐<lpage>1317</lpage>.<pub-id pub-id-type="pmid">31334873</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vsu.13287</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim16699-cit-0007">
+<string-name name-style="western">
+<surname>Philp</surname>
+<given-names>HS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopper</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Clinical and clinicopathological characteristics, treatment, and outcome for dogs and cats with confirmed foxtail foreign body lesions: 791 cases (2009‐2018)</article-title>. <source>J Vet Emerg Crit Care Med</source>. <year>2022</year>;<volume>32</volume>:<fpage>653</fpage>‐<lpage>662</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vec.13209</pub-id>
+<pub-id pub-id-type="pmid">35522424</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim16699-cit-0008">
+<string-name name-style="western">
+<surname>Puerto</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brockman</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lindquist</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Surgical and nonsurgical management of selected risk factors for spontaneous pneumothorax in dogs: 64 cases (1986‐1999)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2002</year>;<volume>220</volume>:<fpage>1670</fpage>‐<lpage>1674</lpage>.<pub-id pub-id-type="pmid">12051508</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2002.220.1670</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim16699-cit-0009">
+<string-name name-style="western">
+<surname>Tenwolde</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>LR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hunt</surname>
+<given-names>GB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vernau</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zwingenberger</surname>
+<given-names>AL</given-names>
+</string-name>. <article-title>The role of bronchoscopy in foreign body removal in dogs and cats: 37 cases (2000‐2008)</article-title>. <source>J Vet Intern Med</source>. <year>2010</year>;<volume>24</volume>(<issue>5</issue>):<fpage>1063</fpage>‐<lpage>1068</lpage>.<pub-id pub-id-type="pmid">20707838</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2010.0580.x</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim16699-cit-0010">
+<string-name name-style="western">
+<surname>Waddell</surname>
+<given-names>LS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brady</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>. <article-title>Risk factors, prognostic indicators, and outcome of pyothorax in cats: 80 cases (1986‐1999)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2002</year>;<volume>221</volume>(<issue>6</issue>):<fpage>819</fpage>‐<lpage>824</lpage>.<pub-id pub-id-type="pmid">12322920</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2002.221.819</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim16699-cit-0011">
+<string-name name-style="western">
+<surname>Krämer</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rainer</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bali</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Short‐ and long‐term outcome in cats diagnosed with pyothorax: 47 cases (2009‐2018)</article-title>. <source>J Small Anim Pract</source>. <year>2021</year>;<volume>62</volume>:<fpage>669</fpage>‐<lpage>676</lpage>.<pub-id pub-id-type="pmid">33739459</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13327</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim16699-cit-0012">
+<string-name name-style="western">
+<surname>Barrs</surname>
+<given-names>VR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allan</surname>
+<given-names>GS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beatty</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malik</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Feline pyothorax: a retrospective study of 27 cases in Australia</article-title>. <source>J Feline Med Surg</source>. <year>2005</year>;<volume>7</volume>:<fpage>211</fpage>‐<lpage>222</lpage>.<pub-id pub-id-type="pmid">16055006</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2004.12.004</pub-id><pub-id pub-id-type="pmcid">PMC10822330</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0013"><label>13</label><mixed-citation publication-type="book" id="jvim16699-cit-0013">
+<string-name name-style="western">
+<surname>Stockham</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scott</surname>
+<given-names>MA</given-names>
+</string-name>. <source>Fundamentals of Veterinary Clinical Pathology</source>. <edition designator="2">2nd ed.</edition>
+<publisher-loc>Hoboken, NJ</publisher-loc>: <publisher-name>Blackwell Publishing</publisher-name>; <year>2008</year>:<fpage>839</fpage>.</mixed-citation></ref><ref id="jvim16699-bib-0014"><label>14</label><mixed-citation publication-type="book" id="jvim16699-cit-0014">
+<collab collab-type="authors">Clinical and Laboratory Standards Institute</collab>
+. <source>Performance Standards for Antimicrobial Disk and Dilution Susceptibility Tests for Bacteria Isolated from Animals: Approved Standard‐Third Edition. CLSI Document M31‐A3</source>. <publisher-loc>Wayne, PA</publisher-loc>: <publisher-name>Clinical and Laboratory Standards Institute</publisher-name>; <year>2008</year>.</mixed-citation></ref><ref id="jvim16699-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim16699-cit-0015">
+<string-name name-style="western">
+<surname>Levy</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ballegeer</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koenigshof</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Clinical and radiographic findings in cats with aspiration pneumonia: retrospective evaluation of 28 cases</article-title>. <source>J Small Anim Pract</source>. <year>2019</year>;<volume>60</volume>(<issue>6</issue>):<fpage>356</fpage>‐<lpage>360</lpage>.<pub-id pub-id-type="pmid">30843218</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.12990</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim16699-cit-0016">
+<string-name name-style="western">
+<surname>Dear</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vernau</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>EG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hulsebosch</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>LR</given-names>
+</string-name>. <article-title>Clinical and radiographic features in 59 cats with aspiration and bronchopneumonia (2007‐2017)</article-title>. <source>J Vet Intern Med</source>. <year>2021</year>;<volume>35</volume>:<fpage>480</fpage>‐<lpage>489</lpage>.<pub-id pub-id-type="pmid">33315286</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16005</pub-id><pub-id pub-id-type="pmcid">PMC7848386</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jvim16699-cit-0017">
+<string-name name-style="western">
+<surname>Davies</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogan</surname>
+<given-names>PO</given-names>
+</string-name>. <article-title>Systemic inflammatory response syndrome</article-title>. <source>Br J Surg</source>. <year>1997</year>;<volume>84</volume>:<fpage>920</fpage>‐<lpage>935</lpage>.<pub-id pub-id-type="pmid">9240130</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/bjs.1800840707</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim16699-cit-0018">
+<string-name name-style="western">
+<surname>Boothe</surname>
+<given-names>HW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Howe</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boothe</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reynolds</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carpenter</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Evaluation of outcomes in dogs treated for pyothorax: 46 cases (1983‐2001)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2010</year>;<volume>236</volume>:<fpage>657</fpage>‐<lpage>663</lpage>.<pub-id pub-id-type="pmid">20225978</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.236.6.657</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim16699-cit-0019">
+<string-name name-style="western">
+<surname>Crawford</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halfacre</surname>
+<given-names>ZJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>KCL</given-names>
+</string-name>, et al. <article-title>Clinical outcome following pneumonectomy for management of chronic pyothorax in four cats</article-title>. <source>J Feline Med Surg</source>. <year>2011</year>;<volume>13</volume>(<issue>10</issue>):<fpage>762</fpage>‐<lpage>767</lpage>.<pub-id pub-id-type="pmid">21889386</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2011.03.004</pub-id><pub-id pub-id-type="pmcid">PMC10832765</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim16699-cit-0020">
+<string-name name-style="western">
+<surname>Brennan</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ihrke</surname>
+<given-names>PJ</given-names>
+</string-name>. <article-title>Grass awn migration in dogs and cats: a retrospective study of 182 cases</article-title>. <source>J Am Vet Med Assoc</source>. <year>1983</year>;<volume>182</volume>:<fpage>1201</fpage>‐<lpage>1204</lpage>.<pub-id pub-id-type="pmid">6345495</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim16699-cit-0021">
+<string-name name-style="western">
+<surname>Frykfors von Hekkel</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halfacre</surname>
+<given-names>ZF</given-names>
+</string-name>. <article-title>Thoracic dog bite wounds in cats: a retrospective study of 22 cases (2005‐2015)</article-title>. <source>J Feline Med Surg</source>. <year>2020</year>;<volume>20</volume>:<fpage>146</fpage>‐<lpage>152</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X19831835</pub-id><pub-id pub-id-type="pmcid">PMC10814566</pub-id><pub-id pub-id-type="pmid">30806527</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim16699-cit-0022">
+<string-name name-style="western">
+<surname>Conrads</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Citron</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mutters</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldstein</surname>
+<given-names>EJC</given-names>
+</string-name>. <article-title>
+<italic toggle="yes">Fusobacterium canifelinum</italic> sp. nov. from the oral cavity of cats and dogs</article-title>. <source>Syst Appl Microbiol</source>. <year>2004</year>;<volume>27</volume>:<fpage>407</fpage>‐<lpage>413</lpage>.<pub-id pub-id-type="pmid">15368845</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1078/0723202041438509</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim16699-cit-0023">
+<string-name name-style="western">
+<surname>Love</surname>
+<given-names>DN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>LVH</given-names>
+</string-name>. <article-title>
+<italic toggle="yes">Bacteroides</italic> species from the oral cavity and oral‐associated diseases of cats</article-title>. <source>Vet Microbiol</source>. <year>1989</year>;<volume>19</volume>:<fpage>275</fpage>‐<lpage>281</lpage>.<pub-id pub-id-type="pmid">2718354</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0378-1135(89)90073-4</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim16699-cit-0024">
+<string-name name-style="western">
+<surname>Love</surname>
+<given-names>DN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vekselstein</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collings</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>The obligate and facultatively anaerobic bacterial flora of the normal feline gingival margin</article-title>. <source>Vet Microbiol</source>. <year>1990</year>;<volume>22</volume>:<fpage>267</fpage>‐<lpage>275</lpage>.<pub-id pub-id-type="pmid">2353448</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0378-1135(90)90114-b</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jvim16699-cit-0025">
+<string-name name-style="western">
+<surname>Heydecke</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersson</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmdahl</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melhus</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Human wound infections caused by <italic toggle="yes">Neisseria animaloris</italic> and <italic toggle="yes">Neisseria zoodegmatis</italic>, former CDC Group EF‐4a and EF‐4b</article-title>. <source>Infect Ecol Epidemiol</source>. <year>2013</year>;<volume>3</volume>(<issue>1</issue>).<pub-id pub-id-type="doi" assigning-authority="pmc">10.3402/iee.v3i0.20312</pub-id><pub-id pub-id-type="pmcid">PMC3733017</pub-id><pub-id pub-id-type="pmid">23919115</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jvim16699-cit-0026">
+<string-name name-style="western">
+<surname>Slaviero</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ehlers</surname>
+<given-names>LP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Argenta</surname>
+<given-names>FF</given-names>
+</string-name>, et al. <article-title>Causes and lesions of fatal pneumonia in domestic cats</article-title>. <source>J Comp Pathol</source>. <year>2021</year>;<volume>189</volume>:<fpage>59</fpage>‐<lpage>71</lpage>.<pub-id pub-id-type="pmid">34886987</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2021.09.005</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jvim16699-cit-0027">
+<string-name name-style="western">
+<surname>Foster</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allan</surname>
+<given-names>GS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrs</surname>
+<given-names>VR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malik</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Lower respiratory tract infections in cats: 21 cases (1995‐2000)</article-title>. <source>J Feline Med Surg</source>. <year>2004</year>;<volume>6</volume>:<fpage>167</fpage>‐<lpage>180</lpage>.<pub-id pub-id-type="pmid">15135354</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2003.11.006</pub-id><pub-id pub-id-type="pmcid">PMC10822348</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jvim16699-cit-0028">
+<string-name name-style="western">
+<surname>Macdonald</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Norris</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berghaus</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffey</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Clinicopathologic and radiographic features and etiologic agents in cats with histologically confirmed infectious pneumonia: 39 cases (1991‐2000)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2003</year>;<volume>223</volume>:<fpage>1142</fpage>‐<lpage>1150</lpage>.<pub-id pub-id-type="pmid">14584744</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2003.223.1142</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jvim16699-cit-0029">
+<string-name name-style="western">
+<surname>Bart</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guscetti</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zurbriggen</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Feline infectious pneumonia: a short literature review and a retrospective immunohistological study on the involvement of <italic toggle="yes">Chlamydia</italic> spp. and distemper virus</article-title>. <source>Vet J</source>. <year>2000</year>;<volume>159</volume>:<fpage>220</fpage>‐<lpage>230</lpage>.<pub-id pub-id-type="pmid">10775466</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/tvjl.1999.0451</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jvim16699-cit-0030">
+<string-name name-style="western">
+<surname>Brady</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Otto</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Winkle</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>
+<given-names>LG</given-names>
+</string-name>. <article-title>Severe sepsis in cats: 29 cases (1986‐1998)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2000</year>;<volume>217</volume>:<fpage>531</fpage>‐<lpage>535</lpage>.<pub-id pub-id-type="pmid">10953718</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2000.217.531</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jvim16699-cit-0031">
+<string-name name-style="western">
+<surname>McCauley</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dean</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Pneumonia and empyema: causal, casual or unknown</article-title>. <source>J Thorac Dis</source>. <year>2015</year>;<volume>7</volume>(<issue>6</issue>):<fpage>992</fpage>‐<lpage>998</lpage>.<pub-id pub-id-type="pmid">26150912</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3978/j.issn.2072-1439.2015.04.36</pub-id><pub-id pub-id-type="pmcid">PMC4466426</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jvim16699-cit-0032">
+<string-name name-style="western">
+<surname>Shiraishi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kryukov</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomomatsu</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Diagnosis of pleural empyema/parapneumonic effusion by next‐generation sequencing</article-title>. <source>Infect Dis</source>. <year>2021</year>;<volume>53</volume>:<fpage>450</fpage>‐<lpage>459</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/23744235.2021.1892178</pub-id><pub-id pub-id-type="pmid">33689538</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jvim16699-cit-0033">
+<string-name name-style="western">
+<surname>Reuss</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giguere</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Update on bacterial pneumonia and pleuropneumonia in the adult horse</article-title>. <source>Vet Clin North Am – Equine Pract</source>. <year>2015</year>;<volume>31</volume>:<fpage>105</fpage>‐<lpage>120</lpage>.<pub-id pub-id-type="pmid">25600453</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cveq.2014.11.002</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jvim16699-cit-0034">
+<string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>LR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foley</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Cock</surname>
+<given-names>HEV</given-names>
+</string-name>, et al. <article-title>Assessment of infectious organisms associated with chronic rhinosinusitis in cats</article-title>. <source>J Am Vet Med Assoc</source>. <year>2005</year>;<volume>227</volume>:<fpage>579</fpage>‐<lpage>585</lpage>.<pub-id pub-id-type="pmid">16117066</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2005.227.579</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jvim16699-cit-0035">
+<string-name name-style="western">
+<surname>Swann</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sladowitz</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Threlfall</surname>
+<given-names>AJ</given-names>
+</string-name>, et al. <article-title>Randomised controlled trial of fractionated and unfractionated prednisolone regimens for dogs with immune‐mediated haemolytic anaemia</article-title>. <source>Vet Rec</source>. <year>2011</year>;<volume>184</volume>(<issue>24</issue>):<fpage>771</fpage>‐<lpage>777</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.105104</pub-id><pub-id pub-id-type="pmid">31048502</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jvim16699-cit-0036">
+<string-name name-style="western">
+<surname>Fukushima</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lappin</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legare</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Veir</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>A retrospective study of adverse effects of mycophenolate mofetil administration to dogs with immune‐mediated disease</article-title>. <source>J Vet Intern Med</source>. <year>2021</year>;<volume>35</volume>:<fpage>2215</fpage>‐<lpage>2221</lpage>.<pub-id pub-id-type="pmid">34231261</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16209</pub-id><pub-id pub-id-type="pmcid">PMC8478029</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jvim16699-cit-0037">
+<string-name name-style="western">
+<surname>Lappin</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blondeau</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boothe</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats: antimicrobial guidelines working group of the International Society for Companion Animal Infectious Diseases</article-title>. <source>J Vet Intern Med</source>. <year>2017</year>;<volume>31</volume>:<fpage>279</fpage>‐<lpage>294</lpage>.<pub-id pub-id-type="pmid">28185306</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.14627</pub-id><pub-id pub-id-type="pmcid">PMC5354050</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jvim16699-cit-0038">
+<string-name name-style="western">
+<surname>Kogan</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>LR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sturges</surname>
+<given-names>BK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jandrey</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pollard</surname>
+<given-names>RE</given-names>
+</string-name>. <article-title>Etiology and clinical outcome in dogs with aspiration pneumonia: 88 cases (2004‐2006)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2008b</year>;<volume>233</volume>:<fpage>1748</fpage>‐<lpage>1755</lpage>.<pub-id pub-id-type="pmid">19046034</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.233.11.1748</pub-id></mixed-citation></ref><ref id="jvim16699-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jvim16699-cit-0039">
+<string-name name-style="western">
+<surname>Tart</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Babski</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>JA</given-names>
+</string-name>. <article-title>Potential risks, prognostic indicators, and diagnostic and treatment modalities affecting survival in dogs with presumptive aspiration pneumonia: 125 cases (2005‐2008)</article-title>. <source>J Vet Emerg Crit Care</source>. <year>2010</year>;<volume>20</volume>(<issue>3</issue>):<fpage>319</fpage>‐<lpage>329</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-4431.2010.00542.x</pub-id><pub-id pub-id-type="pmid">20636985</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

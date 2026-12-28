@@ -1,0 +1,432 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="crve9302458" xml:lang="en" article-type="case-study" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Case Rep Vet Med</journal-id><journal-id journal-id-type="iso-abbrev">Case Rep Vet Med</journal-id><journal-id journal-id-type="pmc-domain-id">3461</journal-id><journal-id journal-id-type="pmc-domain">crvm</journal-id><journal-id journal-id-type="nlm-id">101586276</journal-id><journal-id journal-id-type="publisher-id">CRVE</journal-id><journal-title-group><journal-title>Case Reports in Veterinary Medicine</journal-title></journal-title-group><issn pub-type="ppub">2090-7001</issn><issn pub-type="epub">2090-701X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13559793</article-id><article-id pub-id-type="pmcid-ver">PMC13559793.1</article-id><article-id pub-id-type="pmcaid">13559793</article-id><article-id pub-id-type="pmcaiid">13559793</article-id><article-id pub-id-type="pmid">42725004</article-id><article-id pub-id-type="doi">10.1155/crve/9302458</article-id><article-id pub-id-type="publisher-id">CRVE9302458</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Concurrent Acute Fracture and Dysplasia‐Related Fragmentation of the Medial Coronoid Process of the Ulna in a Dog—A Case Report</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Arruda Bergamaschi</surname><given-names initials="N">Natalie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-2241-3108</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>berga.natalie@gmail.com</email></address></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Schwarz</surname><given-names initials="L">Leslie</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Gondolfe</surname><given-names initials="M">Mikaela</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Brum Rosa</surname><given-names initials="F">Fabio</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-2158-7413</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><contrib-group><contrib id="cr-0005" contrib-type="editor"><name name-style="western"><surname>Caivano</surname><given-names initials="D">Domenico</given-names></name><address><email>domenico.caivano@unipg.it</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Cummings School of Veterinary Medicine</named-content>, <institution>Tufts University</institution>, <city>North Grafton</city>, <named-content content-type="country-part">Massachusetts</named-content>, <country>USA</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://tufts.edu" ext-link-type="uri">tufts.edu</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">BluePearl Pet Hospital</named-content>, <city>Charlestown</city>, <named-content content-type="country-part">Massachusetts</named-content>, <country>USA</country>
+</aff><pub-date pub-type="epub"><day>10</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">504377</issue-id><elocation-id>9302458</elocation-id><history><date date-type="rev-recd"><day>18</day><month>7</month><year>2026</year></date><date date-type="received"><day>01</day><month>4</month><year>2026</year></date><date date-type="accepted"><day>31</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>11</day><month>09</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-12 09:12:41.113"><day>12</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Natalie Arruda Bergamaschi et al. Case Reports in Veterinary Medicine published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CRVE-2026-9302458.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CRVE-2026-9302458.pdf"/><abstract><p>A 4‐year‐old neutered male Labrador retriever presented with acute‐onset nonweight‐bearing lameness of the right forelimb following play activity. Physical examination revealed crepitus and pain on elbow flexion. Radiographic examination showed a linear lucency at the cranial margin of the medial coronoid process of the ulna (MCP), with sclerosis and periosteal new bone formation, consistent with degenerative joint disease secondary to elbow dysplasia (ED). Computed tomography (CT) identified two distinct fragments adjacent to the MCP. Arthroscopic partial coronoidectomy was performed with successful retrieval of both fragments. On histopathological examination, one fragment demonstrated chronic changes, consistent with dysplasia‐related FMCP, whereas the other exhibited features consistent with acute trauma/fracture. The patient recovered well at 6‐week postoperative evaluation. This is the first reported case of concurrent developmental FMCP and traumatic MCP fracture in the same limb in a canine patient, confirmed via multimodal imaging and histopathology. This report highlights the diagnostic role of CT imaging and histopathology in differentiating overlapping pathologies and raises the question whether underlying ED plays a role in secondary traumatic injuries in dogs.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">canine elbow dysplasia</kwd><kwd id="kwd-0002">case report</kwd><kwd id="kwd-0003">fragmented medial coronoid process of the ulna</kwd><kwd id="kwd-0004">traumatic MPC</kwd></kwd-group><counts><fig-count count="4"/><table-count count="0"/><ref-count count="22"/><page-count count="5"/><word-count count="2455"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.7 mode:remove_FC converted:10.09.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="crve9302458-cit-2001">
+<string-name name-style="western">
+<surname>Arruda Bergamaschi</surname>, <given-names>Natalie</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schwarz</surname>, <given-names>Leslie</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gondolfe</surname>, <given-names>Mikaela</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brum Rosa</surname>, <given-names>Fabio</given-names>
+</string-name>, 
+<article-title>Concurrent Acute Fracture and Dysplasia‐Related Fragmentation of the Medial Coronoid Process of the Ulna in a Dog—A Case Report</article-title>, 
+<source>Case Reports in Veterinary Medicine</source>, <volume>2026</volume>, <elocation-id>9302458</elocation-id>, 5 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/crve/9302458</pub-id>
+</mixed-citation>
+</p><fn-group id="crivem9302458-ntgp-0001"><fn id="crivem9302458-note-0001"><p>
+<bold>Academic Editor:</bold> Domenico Caivano</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Elbow dysplasia (ED) represents one of the most prevalent causes of forelimb lameness in dogs [<xref rid="bib-0001" ref-type="bibr">1</xref>], and fragmented medial coronoid process of the ulna (FMCP) is a frequent manifestation of this condition [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0003" ref-type="bibr">3</xref>], with a prevalence of up to 30% [<xref rid="bib-0004" ref-type="bibr">4</xref>–<xref rid="bib-0006" ref-type="bibr">6</xref>]. The pathophysiology of FMCP secondary to ED is well‐established and typically results from developmental incongruity of the elbow joint, leading to abnormal stress distribution and subsequent fragmentation of the medial coronoid process of the ulna (MCP) [<xref rid="bib-0007" ref-type="bibr">7</xref>–<xref rid="bib-0009" ref-type="bibr">9</xref>].</p><p>In contrast, traumatic fracture of the MCP in dogs without underlying ED has been scarcely reported [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0010" ref-type="bibr">10</xref>] and follows a different pathophysiological mechanism. Previous reports have attributed this injury to compressive forces and rotational stress applied to the MCP against the radial head during biceps brachii muscle contraction [<xref rid="bib-0008" ref-type="bibr">8</xref>]. This mechanism suggests an acute traumatic event rather than the chronic developmental process characteristic of FMCP in dysplastic elbows. Although conventional radiography remains the primary modality for the initial assessment of ED in dogs, the inherent complexity of this developmental skeletal disorder and the frequent superimposition of articular structures may necessitate multimodal diagnostic approaches. Normal radiographic findings do not exclude the presence of medial coronoid disease [<xref rid="bib-0011" ref-type="bibr">11</xref>] and are known to underestimate the extent of underlying osseous pathology [<xref rid="bib-0012" ref-type="bibr">12</xref>]. Notably, Tan et al. [<xref rid="bib-0009" ref-type="bibr">9</xref>] reported that all 24 dogs presenting with acute MCP fractures demonstrated unremarkable radiographic findings, further underscoring the limitations of radiography as a sole diagnostic tool. Computed tomography (CT) has become increasingly accessible in veterinary medicine and has demonstrated superiority over conventional radiography in the evaluation of joint disease and comprehensive assessment of the dysplastic elbow [<xref rid="bib-0013" ref-type="bibr">13</xref>–<xref rid="bib-0015" ref-type="bibr">15</xref>].</p><p>Although acute MCP fractures are frequently managed surgically via arthroscopic removal of the fragment [<xref rid="bib-0016" ref-type="bibr">16</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>], the optimal treatment strategy for FMCP associated with ED remains controversial, and surgical intervention is not universally indicated [<xref rid="bib-0018" ref-type="bibr">18</xref>]. A precise diagnosis is therefore critical, as the distinction between an acute traumatic fracture and FMCP secondary to ED directly dictates the treatment pathway and potential prognosis.</p><p>This case report describes a dog diagnosed with concurrent FMCP due to ED and acute, traumatic fracture of the MCP on the same limb. Following diagnosis through conventional radiography and CT, the patient underwent arthroscopic removal of both coronoid pieces and recovered uneventfully. For the purposes of this report, both medial coronoid pieces are collectively referred to as “fragments” prior to histopathological evaluation. In this case report, we aimed at describing the imaging, surgical, and histopathological findings of this uncommon dual pathology, and highlight the importance of advanced imaging and histopathology in the evaluation of elbow disease in dogs.</p></sec><sec id="sec-0002"><title>2. Case Description</title><p>A 4‐year‐old 33 kg, neutered male Labrador retriever was presented to the emergency room for evaluation of acute onset lameness of the right thoracic limb, after playing with another dog the day prior. The patient had no previous pertinent medical conditions, and its familial history was unknown.</p><p>On initial physical examination, the patient showed intermittent, nonweight‐bearing lameness of the right thoracic limb, with crepitus and pain upon flexion of the right elbow. On two‐view radiographs (80 kVp, 3.2 mAs; small focus Del Medical Canon; manufactured in July 2016, North Charleston, South Carolina) of the right elbow (Figure <xref rid="fig-0001" ref-type="fig">1</xref>A), there was a thin linear lucency at the cranial margin of the MCP with associated sclerosis and mild periosteal new bone formation along the margins of the elbow joint. These latter findings were consistent with degenerative joint disease, likely secondary to ED. The linear lucent region at the MCP was suspected to be a fracture or identification of the site of an FMCP because of a tangential X‐ray beam aligning with the fragmentation site. A CT study was pursued for further evaluation of the elbows (Figures <xref rid="fig-0001" ref-type="fig">1</xref>B and <xref rid="fig-0002" ref-type="fig">2</xref>A) prior to arthroscopy. On CT, two isolated fragments were identified adjacent to the MCP of the right elbow. The largest, at the base of the MCP, was well mineralized and had a thin, well‐demarcated transverse line separating it from the intact portion of the MCP. The smaller and less mineralized fragment, at the tip of the MCP, had less well‐defined margins. The left elbow showed no abnormalities on CT.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>(A) Lateral radiograph of the right elbow shows a thin linear lucency at the MCP (white arrow), suspected to be a fracture or identification of the site of an FMCP due to tangential X‐ray beam aligning with the fragmentation site. Associated sclerosis ( <sup>∗</sup>) and mild periosteal new bone formation along the margins of the elbow joint (hollow arrow) are also present. (B) Reconstructed sagittal CT image of the same elbow depicting two isolated fragments (black arrows) cranial to the MCP.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CRVE-2026-9302458-g004.webp"/></fig><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>(A) Reconstructed transverse CT image of the right elbow showing two separate fragments associated with the MCP (arrows). (B) Radiograph of the surgically removed coronoid pieces; Fragment 1 (Marker 1) was suspected to be acute, and Fragment 2 (Marker 2) was suspected to be chronic.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CRVE-2026-9302458-g001.webp"/></fig><p>Surgical intervention was performed via elbow arthroscopy and included partial coronoidectomy, MCP debridement, and retrieval of both coronoid pieces. The fragments were assessed at the time of arthroscopy by the surgeon; Fragment 1 (Marker 1) was thought to be acute and Fragment 2 (Marker 2) thought to be chronic. Following arthroscopic removal, the fragments were radiographed (Figure <xref rid="fig-0002" ref-type="fig">2</xref>B) and identified as Fragments 1 (Marker 1) and 2 (Marker 2).</p><p>Histopathology revealed that Fragment 2 had slightly thicker articular cartilage, which was thought to be an anatomical variation. It also showed a mildly thickened fibrous periosteum with rare perivascular lymphocytes and plasma cells, along with small microfractures and mild bone resorption. Based on this latter feature, Fragment 2 exhibited more signs of chronicity than Fragment 1 (Figures <xref rid="fig-0003" ref-type="fig">3</xref> and <xref rid="fig-0004" ref-type="fig">4</xref>).</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Histopathological findings (H&amp;E stain) of Fragment 2 (chronic). The fibrous periosteum is mildly thickened by fibrous connective tissue ( <sup>∗</sup>). Higher magnification shows perivascular lymphocytes and plasma cells, along with small microfractures and mild bone resorption.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="CRVE-2026-9302458-g002.webp"/></fig><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Histopathological findings (H&amp;E stain) of Fragment 1 (acute). The fibrous periosteum is within normal limits and is markedly thinner than Fragment 2.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="CRVE-2026-9302458-g003.webp"/></fig><p>When assessed together, the imaging (radiographs and CT), surgical, and histopathological findings were in agreement that the larger base fragment, seen radiographically as the lucent linear structure, was the acute traumatic fracture of the MCP, whereas the smaller more superficial medial coronoid structure represented an FMCP.</p><p>The patient had an uneventful recovery postarthroscopy with no lameness at the 6‐week recheck postsurgery. At follow‐up, the owner reported no lameness 21 months after the procedure.</p></sec><sec id="sec-0003"><title>3. Discussion</title><p>This case presents imaging features and surgical management of an unusual orthopedic pathology involving concurrent FMCP secondary to ED and subsequent traumatic fracture of the MCP in the same joint in a canine patient. To the authors′ knowledge, this dual pathology has not been previously reported in the veterinary literature, representing a novel clinical, imaging, and pathological observation.</p><p>The altered biomechanics from ED leading to FMCP are well described [<xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>] and involve elbow joint incongruity leading to uneven force distribution, causing excessive load on the MCP [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Hypothetically, ED could create conditions that increase susceptibility to acute traumatic MCP fracture during routine activities or minor, repetitive trauma. This type of fracture mechanism is analogous to insufficiency fractures in humans [<xref rid="bib-0019" ref-type="bibr">19</xref>–<xref rid="bib-0021" ref-type="bibr">21</xref>], in which bones with compromised mechanical integrity fail under normal physiological loads. More specifically, the subchondral bone underlying the dysplastic elbow undergoes microdamage and remodeling over time [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Consequently, forces that would ordinarily be tolerated during routine weight‐bearing activities may become sufficient to propagate an acute fracture through a now structurally weakened region. The additive effect of routine forces on a remodeled bone region may explain how this fracture occurred during a period of apparently unremarkable activity in the patient presented here. It remains uncertain, however, whether a causal relationship between ED and secondary acute traumatic MCP injury exists. If aberrant elbow biomechanics were a meaningful predisposing factor, a higher prevalence of this dual pathology would be anticipated; to date, this has not been established. Notably, however, bone fragments retrieved during arthroscopy are anecdotally infrequently submitted for histopathological analysis, suggesting that the true prevalence of this dual pathology may be underestimated.</p><p>This case conforms to several features of the established demographic profile for medial compartment elbow disease. Male dogs are twice as likely to develop ED [<xref rid="bib-0011" ref-type="bibr">11</xref>], and Labrador retrievers are among the overrepresented breeds [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0014" ref-type="bibr">14</xref>]. Additionally, although ED commonly affects both elbow joints, unilateral disease, such as in our patient, is well recognized, with reported prevalence up to 51% in dogs with elbow lameness [<xref rid="bib-0014" ref-type="bibr">14</xref>, <xref rid="bib-0015" ref-type="bibr">15</xref>]. Conversely, the most common age of diagnosis for FMCP secondary to ED is younger than 1 year—most commonly between 4 and 7 months [<xref rid="bib-0005" ref-type="bibr">5</xref>]—and typically less than 18 months [<xref rid="bib-0016" ref-type="bibr">16</xref>], reflecting the developmental nature of the condition. The patient in this report was older than this typical window of presentation; however, this does not necessarily preclude an ED‐related etiology, as up to 25% of dogs with ED may exhibit subclinical or subtly compensated lameness [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Additionally, mild or slowly progressive lameness may escape owner detection until a precipitating event produces a marked and sudden deterioration in limb function. It is therefore plausible that underlying lameness‐related ED was present in this patient from a younger age but went unrecognized, with clinical presentation delayed until the acute fracture generated a level of pain and dysfunction that gained the owner′s attention.</p><p>The histopathological differences observed between the two medial coronoid pieces in this case are consistent with previously published findings for fragmentation from traumatic fractures and FMCP associated with ED [<xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>] and provided the objective evidence distinguishing the two processes occurring concurrently in the same limb. Establishing the nature of the pathological process responsible for MCP fragmentation carries direct clinical consequences. Surgical removal of a dysplastic fragment alone is not universally recommended [<xref rid="bib-0001" ref-type="bibr">1</xref>–<xref rid="bib-0004" ref-type="bibr">4</xref>], given that the underlying joint incongruity persists and degenerative joint disease will likely ensue regardless. However, the additional presence of an acute traumatic fragment may alter this calculus and strengthen the indication for a surgical approach. This represents a clinically important scenario for which no established guidelines currently exist. The described case report highlights the need for CT evaluation and histopathological characterization to inform individualized treatment options.</p><p>Several limitations of this report must be acknowledged. Although a nearly 2‐year follow‐up period on our patient was obtained, it is well recognized that ED is associated with the progressive development of osteoarthritis, ongoing cartilage degradation, and potential recurrence of lameness several years following surgical intervention [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>]. Whether the coexistence of a superimposed, acute traumatic fracture modifies the long‐term disease course—either by accelerating joint degeneration through the additional cartilage insult at the time of trauma, or by offering a more favorable prognosis if the acute fracture fragment is identified and removed early before significant chondral damage occurs—remains unknown. Extended follow‐up, potentially with use of force plate analysis [<xref rid="bib-0022" ref-type="bibr">22</xref>], would be required to draw meaningful conclusions regarding the long‐term prognosis specific to this dual presentation. Additionally, as a single case report, generalization of these findings is inherently limited, and studies with larger cohorts would be necessary to establish the true prevalence of concurrent FMCP and traumatic MCP fracture in dogs with ED.</p><p>In conclusion, the diagnostic complexity of this case emphasizes the need for advanced imaging and histopathology protocols that can reliably differentiate between overlapping pathological processes. Traditional radiographic assessment may prove insufficient when developmental and traumatic MCP pathologies coexist. In the case of dysplastic elbows, morphological changes can obscure acute fracture lines or mimic traumatic fragmentation, yielding different treatment recommendations. Multimodal imaging approaches, incorporating high‐resolution CT with multiplanar reconstructions, and histopathology may be essential for accurate characterization of dual pathology.</p></sec><sec id="sec-0004"><title>Funding</title><p>No funding was received for this manuscript.</p></sec><sec id="sec-0005"><title>Consent</title><p>Written informed consent for publication of clinical details and/or clinical images was obtained from the patient′s owner.</p></sec><sec sec-type="COI-statement" id="sec-0006"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="sec-0008"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Bruecker</surname>
+<given-names>K. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Benjamino</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vezzoni</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Walls</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wendelburg</surname>
+<given-names>K. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Follette</surname>
+<given-names>C. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Déjardin</surname>
+<given-names>L. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Guillou</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Canine Elbow Dysplasia</article-title>, <source>Veterinary Clinics of North America: Small Animal Practice</source>. (<year>2021</year>) <volume>51</volume>, no. 2, <fpage>475</fpage>–<lpage>515</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2020.12.008</pub-id>.<pub-id pub-id-type="pmid">33558016</pub-id>
+</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Meyer-Lindenberg</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Langhann</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fehr</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nolte</surname>
+<given-names>I.</given-names>
+</string-name>, <article-title>Prevalence of Fragmented Medial Coronoid Process of the Ulna in Lame Adult Dogs</article-title>, <source>Veterinary Record</source>. (<year>2002</year>) <volume>151</volume>, no. 8, <fpage>230</fpage>–<lpage>234</lpage>, <pub-id pub-id-type="doi">10.1136/vr.151.8.230</pub-id>, 12219900.<pub-id pub-id-type="pmid">12219900</pub-id>
+</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Meyer-Lindenberg</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Langhann</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fehr</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nolte</surname>
+<given-names>I.</given-names>
+</string-name>, <article-title>Arthrotomy Versus Arthroscopy in the Treatment of the Fragmented Medial Coronoid Process of the Ulna (FCP) in 421 Dogs</article-title>, <source>Veterinary and Comparative Orthopaedics and Traumatology</source>. (<year>2003</year>) <volume>16</volume>, no. 4, <fpage>204</fpage>–<lpage>210</lpage>, <pub-id pub-id-type="doi">10.1055/s-0038-1632780</pub-id>.</mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Ubbink</surname>
+<given-names>G. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hazewinkel</surname>
+<given-names>H. A. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Van De Broek</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rothuizen</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Familial Clustering and Risk Analysis for Fragmented Coronoid Process and Elbow Joint Incongruity in Bernese Mountain Dogs in The Netherlands</article-title>, <source>American Journal of Veterinary Research</source>. (<year>1999</year>) <volume>60</volume>, no. 9, <fpage>1082</fpage>–<lpage>1087</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.1999.60.09.1082</pub-id>, 10490075.<pub-id pub-id-type="pmid">10490075</pub-id>
+</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>O’Neill</surname>
+<given-names>D. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brodbelt</surname>
+<given-names>D. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hodge</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Church</surname>
+<given-names>D. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Meeson</surname>
+<given-names>R. L.</given-names>
+</string-name>, <article-title>Epidemiology and Clinical Management of Elbow Joint Disease in Dogs Under Primary Veterinary Care in the UK</article-title>, <source>Canine Medicine and Genetics</source>. (<year>2020</year>) <volume>7</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40575-020-0080-5</pub-id>, 32835227.<pub-id pub-id-type="pmcid">PMC7371807</pub-id><pub-id pub-id-type="pmid">32835227</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Roels</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Genevois</surname>
+<given-names>J. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fostier-Humbert</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Porsmoguer</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Blondel</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chanoit</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fau</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cachon</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Prevalence of Elbow Dysplasia in 13 Dog Breeds in France: A Retrospective Radiographic Study (2002–2022)</article-title>, <source>American Journal of Veterinary Research</source>. (<year>2024</year>) <volume>85</volume>, no. 6, <pub-id pub-id-type="doi">10.2460/ajvr.23.12.0290</pub-id>, 38518402.<pub-id pub-id-type="pmid">38518402</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Yovich</surname>
+<given-names>J. C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Read</surname>
+<given-names>R. A.</given-names>
+</string-name>, <article-title>Traumatic Fracture of the Medial Coronoid Process in Two Dogs</article-title>, <source>Veterinary and Comparative Orthopaedics and Traumatology</source>. (<year>1994</year>) <volume>7</volume>, no. 4, <fpage>173</fpage>–<lpage>176</lpage>, <pub-id pub-id-type="doi">10.1055/s-0038-1633092</pub-id>.</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Hulse</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Young</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beale</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kowaleski</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Vannini</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Relationship of the Biceps-Brachialis Complex to the Medial Coronoid Process of the Canine Ulna</article-title>, <source>Veterinary and Comparative Orthopaedics and Traumatology</source>. (<year>2010</year>) <volume>23</volume>, no. 3, <fpage>173</fpage>–<lpage>176</lpage>, <pub-id pub-id-type="doi">10.3415/VCOT-09-06-0063</pub-id>.<pub-id pub-id-type="pmid">20422120</pub-id>
+</mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Canapp</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Leasure</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dycus</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>O’Donnell</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Traumatic Fracture of the Medial Coronoid Process in 24 Dogs</article-title>, <source>Veterinary and Comparative Orthopaedics and Traumatology</source>. (<year>2016</year>) <volume>29</volume>, no. 4, <fpage>325</fpage>–<lpage>329</lpage>, <pub-id pub-id-type="doi">10.3415/VCOT-15-09-0154</pub-id>, 27102430.<pub-id pub-id-type="pmid">27102430</pub-id>
+</mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Görtz</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Van Ryssen</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Taeymans</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Van Heerden</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gielen</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Risselada</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Traumatic Fracture of the Medial Coronoid Process in a Dog</article-title>, <source>Veterinary and Comparative Orthopaedics and Traumatology</source>. (<year>2004</year>) <volume>17</volume>, no. 3, <fpage>159</fpage>–<lpage>162</lpage>, <pub-id pub-id-type="doi">10.1055/s-0038-1632807</pub-id>.</mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Fitzpatrick</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>T. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Evans</surname>
+<given-names>R. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yeadon</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Radiographic and Arthroscopic Findings in the Elbow Joints of 263 Dogs With Medial Coronoid Disease</article-title>, <source>Veterinary Surgery</source>. (<year>2009</year>) <volume>38</volume>, no. 2, <fpage>213</fpage>–<lpage>223</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2008.00489.x</pub-id>.<pub-id pub-id-type="pmid">19236680</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Goldhammer</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>S. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fitzpatrick</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Clements</surname>
+<given-names>D. N.</given-names>
+</string-name>, <article-title>A Comparison of Radiographic, Arthroscopic and Histological Measures of Articular Pathology in the Canine Elbow Joint</article-title>, <source>Veterinary Journal</source>. (<year>2010</year>) <volume>186</volume>, no. 1, <fpage>96</fpage>–<lpage>103</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2009.07.025</pub-id>, 19716324.<pub-id pub-id-type="pmid">19716324</pub-id>
+</mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Van Ryssen</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Bakker</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beaumlin</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Samoy</surname>
+<given-names>Y. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Van Vynckt</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gielen</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ducatelle</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>van Bree</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Primary Flexor Enthesopathy of the Canine Elbow: Imaging and Arthroscopic Findings in Eight Dogs With Discrete Radiographic Changes</article-title>, <source>Veterinary and Comparative Orthopaedics and Traumatology</source>. (<year>2012</year>) <volume>25</volume>, no. 3, <fpage>239</fpage>–<lpage>245</lpage>, <pub-id pub-id-type="doi">10.3415/VCOT-11-03-0038</pub-id>, 22451088.<pub-id pub-id-type="pmid">22451088</pub-id>
+</mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Vezzoni</surname>
+<given-names>A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Benjamino</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Canine Elbow Dysplasia</article-title>, <source>Veterinary Clinics of North America: Small Animal Practice</source>. (<year>2021</year>) <volume>51</volume>, no. 2, <fpage>439</fpage>–<lpage>474</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2020.12.007</pub-id>.<pub-id pub-id-type="pmid">33558015</pub-id>
+</mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Rohr</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Reese</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zöllner</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Meyer-Lindenberg</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Diagnostic Value of Contrast-Enhanced CT for Elbow Joint Disorders in Dogs</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2025</year>) <volume>12</volume>, <elocation-id>1626472</elocation-id>, <pub-id pub-id-type="doi">10.3389/fvets.2025.1626472</pub-id>, 41180227.<pub-id pub-id-type="pmid">41180227</pub-id>
+<pub-id pub-id-type="pmcid">PMC12571617</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Read</surname>
+<given-names>R. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Armstrong</surname>
+<given-names>S. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>O’Keefe</surname>
+<given-names>J. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Eger</surname>
+<given-names>C. E.</given-names>
+</string-name>, <article-title>Fragmentation of the Medial Coronoid Process of the Ulna in Dogs: A Study of 109 Cases</article-title>, <source>Journal of Small Animal Practice</source>. (<year>1990</year>) <volume>31</volume>, no. 7, <fpage>330</fpage>–<lpage>334</lpage>, <pub-id pub-id-type="doi">10.1111/j.1748-5827.1990.tb00823.x</pub-id>.</mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Ness</surname>
+<given-names>M. G.</given-names>
+</string-name>, <article-title>Treatment of Fragmented Coronoid Process in Young Dogs by Proximal Ulnar Osteotomy</article-title>, <source>Journal of Small Animal Practice</source>. (<year>1998</year>) <volume>39</volume>, no. 1, <fpage>15</fpage>–<lpage>18</lpage>, <pub-id pub-id-type="doi">10.1111/j.1748-5827.1998.tb03663.x</pub-id>, 9494929.<pub-id pub-id-type="pmid">9494929</pub-id>
+</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Kähn</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zablotski</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Meyer-Lindenberg</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Therapeutic Success in Fragmented Coronoid Process Disease and Other Canine Medial Elbow Compartment Pathology: A Systematic Review With Meta-Analyses</article-title>, <source>Frontiers in Veterinary Science</source>. (<year>2023</year>) <volume>10</volume>, <elocation-id>1228497</elocation-id>, <pub-id pub-id-type="doi">10.3389/fvets.2023.1228497</pub-id>, 38026645.<pub-id pub-id-type="pmid">38026645</pub-id>
+<pub-id pub-id-type="pmcid">PMC10666176</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Vaishya</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Agarwal</surname>
+<given-names>A. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Banka</surname>
+<given-names>P. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vijay</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Vaish</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Insufficiency Fractures Are a Subtype of Stress Fractures Commonly Associated With Osteoporosis and Vitamin D Deficiency and a High Index of Suspicion Along With Good Clinical and Radiological Examination Facilitate Diagnosis at Unusual Sites</article-title>, <source>Journal of Orthopaedic Case Reports</source>. (<year>2017</year>) <volume>7</volume>, no. 7, <fpage>76</fpage>–<lpage>79</lpage>, <pub-id pub-id-type="doi">10.13107/jocr.2250-0685.862</pub-id>.<pub-id pub-id-type="pmcid">PMC5702713</pub-id><pub-id pub-id-type="pmid">29181361</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Pentecost</surname>
+<given-names>R. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murray</surname>
+<given-names>R. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Brindley</surname>
+<given-names>H. H.</given-names>
+</string-name>, <article-title>Fatigue, Insufficiency, and Pathologic Fractures</article-title>, <source>Journal of the American Medical Association</source>. (<year>1964</year>) <volume>187</volume>, no. 13, <fpage>1001</fpage>–<lpage>1004</lpage>, <pub-id pub-id-type="doi">10.1001/jama.1964.03060260029006</pub-id>.<pub-id pub-id-type="pmid">14102934</pub-id>
+</mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Tsiridis</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Upadhyay</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Giannoudis</surname>
+<given-names>P. V.</given-names>
+</string-name>, <article-title>Sacral Insufficiency Fractures: Current Concepts of Management</article-title>, <source>Osteoporosis International</source>. (<year>2006</year>) <volume>17</volume>, no. 12, <fpage>1716</fpage>–<lpage>1725</lpage>, <pub-id pub-id-type="doi">10.1007/s00198-006-0175-1</pub-id>, 16855863.<pub-id pub-id-type="pmid">16855863</pub-id>
+</mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Theyse</surname>
+<given-names>L. F. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hazewinkel</surname>
+<given-names>H. A. W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Van Den Brom</surname>
+<given-names>W. E.</given-names>
+</string-name>, <article-title>Force Plate Analyses Before and After Surgical Treatment of Unilateral Fragmented Coronoid Process</article-title>, <source>Veterinary and Comparative Orthopaedics and Traumatology</source>. (<year>2000</year>) <volume>13</volume>, no. 3, <fpage>135</fpage>–<lpage>140</lpage>, <pub-id pub-id-type="doi">10.1055/s-0038-1632648</pub-id>.</mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,464 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vec70042" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Emerg Crit Care (San Antonio)</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Emerg Crit Care (San Antonio)</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101152804</journal-id><journal-id journal-id-type="publisher-id">VEC</journal-id><journal-title-group><journal-title>Journal of Veterinary Emergency and Critical Care</journal-title></journal-title-group><issn pub-type="ppub">1479-3261</issn><issn pub-type="epub">1476-4431</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12779243</article-id><article-id pub-id-type="pmcid-ver">PMC12779243.1</article-id><article-id pub-id-type="pmcaid">12779243</article-id><article-id pub-id-type="pmcaiid">12779243</article-id><article-id pub-id-type="pmid">41178398</article-id><article-id pub-id-type="doi">10.1111/vec.70042</article-id><article-id pub-id-type="publisher-id">VEC70042</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Prospective Study</subject></subj-group><subj-group subj-group-type="heading"><subject>Prospective Study</subject></subj-group></article-categories><title-group><article-title>
+<italic toggle="yes">Mycoplasma cynos</italic>‐Associated Canine Infectious Respiratory Disease Complex Pneumonia in 13 Dogs</article-title></title-group><contrib-group><contrib id="vec70042-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Williams</surname><given-names initials="DM">Danielle M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2760-9396</contrib-id><xref rid="vec70042-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>danielle.williams@vca.com</email></address></contrib></contrib-group><aff id="vec70042-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>VCA Highlands Ranch Animal Specialty and Emergency Center</institution>
+<city>Highlands Ranch</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><pub-date pub-type="epub"><day>03</day><month>11</month><year>2025</year></pub-date><pub-date pub-type="ppub"><season>Nov-Dec</season><year>2025</year></pub-date><volume>35</volume><issue seq="100">6</issue><issue-id pub-id-type="pmc-issue-id">504322</issue-id><issue-id pub-id-type="doi">10.1111/vec.v35.6</issue-id><fpage>696</fpage><lpage>701</lpage><history><date date-type="rev-recd"><day>22</day><month>9</month><year>2024</year></date><date date-type="received"><day>05</day><month>12</month><year>2023</year></date><date date-type="accepted"><day>02</day><month>10</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>01</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>01</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-01-08 16:25:14.733"><day>08</day><month>01</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Journal of Veterinary Emergency and Critical Care</italic> published by Wiley Periodicals LLC on behalf of Veterinary Emergency and Critical Care Society.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VEC-35-696.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VEC-35-696.pdf"/><abstract><title>ABSTRACT</title><sec id="vec70042-sec-0010"><title>Objective</title><p>To report the diagnostic results, treatments, and outcomes in 13 dogs with suspected canine infectious respiratory disease complex (CIRDC)‐associated pneumonia and <italic toggle="yes">Mycoplasma cynos</italic>–positive polymerase chain reaction (PCR).</p></sec><sec id="vec70042-sec-0020"><title>Design</title><p>Retrospective and prospective case series.</p></sec><sec id="vec70042-sec-0030"><title>Setting</title><p>Emergency and referral hospital.</p></sec><sec id="vec70042-sec-0040"><title>Animals</title><p>Thirteen client‐owned dogs with suspected CIRDC‐associated pneumonia and a positive PCR.</p></sec><sec id="vec70042-sec-0050"><title>Interventions</title><p>None.</p></sec><sec id="vec70042-sec-0060"><title>Measurements and Main Results</title><p>All dogs with history, clinical signs, and radiographs consistent with CIRDC‐associated pneumonia and a positive upper respiratory PCR that presented during a cluster from August 15, 2023, to September 9, 2023, were retrospectively and prospectively included in the series. Among the 13 dogs included, <italic toggle="yes">M. cynos</italic> was the sole pathogen detected in the airways of eight dogs, while <italic toggle="yes">M. cynos</italic> and <italic toggle="yes">Bordetella bronchiseptica</italic> were detected in five dogs. No viral etiologies were detected in this sample. Doxycycline, amoxicillin–clavulanic acid, and fluoroquinolones were frequently prescribed for ≥2 weeks. Follow‐up was performed until 1 week after resolution of cough, evidence of radiographic resolution, or death of the dog. Twelve dogs survived, and one was euthanized.</p></sec><sec id="vec70042-sec-0070"><title>Conclusions</title><p>
+<italic toggle="yes">Mycoplasma cynos</italic> was detected as the sole or co‐occurring infection during this 3‐week period, indicating it may be an important agent in some CIRDC clusters.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vec70042-kwd-0001">antimicrobial</kwd><kwd id="vec70042-kwd-0002">dog</kwd><kwd id="vec70042-kwd-0003">infectious disease</kwd><kwd id="vec70042-kwd-0004">noncardiogenic</kwd></kwd-group><counts><fig-count count="0"/><table-count count="0"/><page-count count="6"/><word-count count="5187"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November/December 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.8 mode:remove_FC converted:07.01.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vec70042-cit-0001">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Williams</surname>
+</string-name>, “<article-title>
+<italic toggle="yes">Mycoplasma cynos</italic>‐Associated Canine Infectious Respiratory Disease Complex Pneumonia in 13 Dogs</article-title>.” <source>Journal of Veterinary Emergency and Critical Care</source>
+<volume>35</volume>, no. <issue>6</issue> (<year>2025</year>): <fpage>696</fpage>–<lpage>701</lpage>. <pub-id pub-id-type="doi">10.1111/vec.70042</pub-id>
+<pub-id pub-id-type="pmcid">PMC12779243</pub-id><pub-id pub-id-type="pmid">41178398</pub-id></mixed-citation>
+</p></notes></front><body><def-list list-content="abbreviations" id="vec70042-dl-0001"><title>Abbreviations</title><def-item><term>CAV‐2</term><def><p>canine adenovirus type 2</p></def></def-item><def-item><term>CDV</term><def><p>canine distemper virus</p></def></def-item><def-item><term>CHV</term><def><p>canine herpes virus</p></def></def-item><def-item><term>CIRDC</term><def><p>canine infectious respiratory disease complex</p></def></def-item><def-item><term>CPIV</term><def><p>canine parainfluenza virus</p></def></def-item><def-item><term>CRCoV</term><def><p>canine respiratory coronavirus</p></def></def-item><def-item><term>PCR</term><def><p>polymerase chain reaction</p></def></def-item><def-item><term>TTWF</term><def><p>transtracheal wash fluid</p></def></def-item></def-list><sec id="vec70042-sec-0080"><label>1</label><title>Introduction</title><p>Canine infectious respiratory disease complex (CIRDC), or kennel cough, can be easily spread and can present with a complex etiology. Outbreaks occur when dogs are housed closely together in kennels, shelters, daycare facilities, or other high‐density dog locations. Some pathogens may be spread through fomites such as shared water bowls or toys [<xref rid="vec70042-bib-0001" ref-type="bibr">1</xref>]. Canine hosts may be infected with bacteria or viruses through saliva, urine, or aerosol transmission. Coinfections may also occur. Bacterial organisms associated with CIRDC include <italic toggle="yes">Bordetella bronchiseptica</italic>, <italic toggle="yes">Streptococcus equi</italic> subspecies <italic toggle="yes">zooepidemicus</italic>, and <italic toggle="yes">Mycoplasma cynos</italic>. Associated viral organisms include canine adenovirus type 2 (CAV‐2), canine parainfluenza virus (CPIV), canine influenza virus, canine herpes virus (CHV), canine distemper virus (CDV), canine pneumovirus, and canine respiratory coronavirus (CRCoV). Historically, <italic toggle="yes">B. bronchiseptica</italic> has been identified as the primary bacterial disease pathogen in CIRDC [<xref rid="vec70042-bib-0002" ref-type="bibr">2</xref>, <xref rid="vec70042-bib-0003" ref-type="bibr">3</xref>, <xref rid="vec70042-bib-0004" ref-type="bibr">4</xref>, <xref rid="vec70042-bib-0005" ref-type="bibr">5</xref>, <xref rid="vec70042-bib-0006" ref-type="bibr">6</xref>], while CPIV, CAV‐2, and CHV have been the main reported viral causes [<xref rid="vec70042-bib-0004" ref-type="bibr">4</xref>]. These agents, when coinfected with <italic toggle="yes">M. cynos</italic>, may cause more severe diseases in hosts [<xref rid="vec70042-bib-0007" ref-type="bibr">7</xref>].</p><p>
+<italic toggle="yes">Mycoplasma</italic> species are single‐cell commensal or opportunistic organisms that belong to the phylogenetic class Mollicutes [<xref rid="vec70042-bib-0004" ref-type="bibr">4</xref>]. They are the smallest free‐living organisms [<xref rid="vec70042-bib-0008" ref-type="bibr">8</xref>], lack a rigid cell wall, and can exist without oxygen in their environment or host; however, they may be difficult to culture [<xref rid="vec70042-bib-0009" ref-type="bibr">9</xref>]. Some <italic toggle="yes">Mycoplasma</italic> species are more hardy than others and may survive outside a host for more than 24 h because of their biofilm production [<xref rid="vec70042-bib-0010" ref-type="bibr">10</xref>]. Although <italic toggle="yes">Mycoplasma</italic> species can be difficult to culture, polymerase chain reaction (PCR) can be used to amplify their DNA, helping to identify infections [<xref rid="vec70042-bib-0007" ref-type="bibr">7</xref>, <xref rid="vec70042-bib-0011" ref-type="bibr">11</xref>].</p><p>
+<italic toggle="yes">Mycoplasma</italic> species are present in the upper and lower respiratory tracts of healthy dogs and those with disease, making its role in CIRDC complicated [<xref rid="vec70042-bib-0012" ref-type="bibr">12</xref>]. <italic toggle="yes">Mycoplasma bovigenitalium</italic>, <italic toggle="yes">M. canis</italic>, <italic toggle="yes">M. cynos</italic>, <italic toggle="yes">M. edwardii</italic>, <italic toggle="yes">M. feliminutum</italic>, <italic toggle="yes">M. gateae</italic>, and <italic toggle="yes">M. spumans</italic> have all been detected in dogs with respiratory disease [<xref rid="vec70042-bib-0013" ref-type="bibr">13</xref>, <xref rid="vec70042-bib-0014" ref-type="bibr">14</xref>, <xref rid="vec70042-bib-0015" ref-type="bibr">15</xref>]. Of these, <italic toggle="yes">M. canis</italic>, <italic toggle="yes">M. cynos</italic>, <italic toggle="yes">M. edwardii</italic>, and <italic toggle="yes">M. spumans</italic> were isolated from the lower respiratory tract of dogs with CIRDC and were evaluated in a meta‐analysis by Waites et al. [<xref rid="vec70042-bib-0008" ref-type="bibr">8</xref>]. Of those isolates, only <italic toggle="yes">M. cynos</italic> was found to have a primarily pathogenic role. <italic toggle="yes">Mycoplasma cynos</italic> is thus sometimes a co‐pathogen in the lower respiratory tract of dogs [<xref rid="vec70042-bib-0001" ref-type="bibr">1</xref>, <xref rid="vec70042-bib-0006" ref-type="bibr">6</xref>, <xref rid="vec70042-bib-0014" ref-type="bibr">14</xref>, <xref rid="vec70042-bib-0016" ref-type="bibr">16</xref>, <xref rid="vec70042-bib-0017" ref-type="bibr">17</xref>]. A 2019 study revealed that 24.5% of CIRDC panels identified coinfections including <italic toggle="yes">M. cynos</italic> and that coinfections with CPIV were the most common, followed by <italic toggle="yes">B. bronchiseptica</italic> and CRCoV [<xref rid="vec70042-bib-0018" ref-type="bibr">18</xref>]. Upper respiratory airway sampling has also been studied, and while <italic toggle="yes">Mycoplasma</italic> species (e.g., <italic toggle="yes">M. edwardii</italic>) can be found in healthy dogs, <italic toggle="yes">M. cynos</italic> alone or in combination with other pathogens is commonly associated with severe respiratory disease in dogs [<xref rid="vec70042-bib-0005" ref-type="bibr">5</xref>, <xref rid="vec70042-bib-0017" ref-type="bibr">17</xref>]. <italic toggle="yes">Mycoplasma cynos</italic> is also the only <italic toggle="yes">Mycoplasma</italic> species that can be cultured from the air [<xref rid="vec70042-bib-0011" ref-type="bibr">11</xref>], although it has yet to be determined whether dogs can be infected in vivo.</p><p>The aim of the current study was to report the diagnostic tests, treatments, and outcomes in 13 dogs with suspected CIRDC‐associated pneumonia and <italic toggle="yes">M. cynos</italic>–positive PCR that were presented during a short time period.</p></sec><sec id="vec70042-sec-0090"><label>2</label><title>Materials and Methods</title><sec id="vec70042-sec-0100"><label>2.1</label><title>Case Selection and Review</title><p>Medical records from the emergency department of a referral specialty hospital were actively monitored beginning on August 15, 2023, during an uptick in cases of suspected CIRDC. Monitoring of records ended on September 9, 2023, when the caseload decreased. After three severe cases of suspected CIRDC‐associated pneumonia, including two deaths at the author's hospital, case monitoring was initiated to investigate the situation. Clinicians in the emergency department were asked to flag cases of suspected CIRDC‐associated pneumonia for use in the current report. Dogs were included if the attending clinician suspected CIRDC‐associated pneumonia based on a recent history of boarding, dog parks, grooming, or daycare, in addition to exhibiting consistent clinical signs (e.g., malaise, cough, fever, poor appetite), radiographic evidence of pneumonia, and positive PCR results. If radiographs did not reveal pneumonia in a suspected CIRDC case, if a PCR test was not performed, or if PCR results were negative, dogs were excluded from the study.</p><p>During the same time period the previous year (August 15, 2022, to September 9, 2022), no dogs presented to the hospital meeting the inclusion criteria of the current study, raising concern for a potentially more severe form of CIRDC in 2023. Written consent was obtained from the owners of the dogs for which essential identifying data were published in this report.</p><p>Follow‐up information was obtained through phone calls, email, and in‐person rechecks with dog owners, as well as phone call correspondence with the dogs’ primary care veterinarians and discussions of medical records with each dog's attending clinician. The dogs were followed up until they had clinical or radiographic evidence of resolution of disease, or upon death. No dogs were lost to follow‐up.</p></sec><sec id="vec70042-sec-0110"><label>2.2</label><title>Samples</title><p>Decisions about diagnostic sampling were made by the attending clinician and the client. PCR samples were collected from sterile cultures using plastic‐stemmed swabs. For all dogs, the conjunctiva and the pharynx were swabbed, with care taken to avoid swabbing the oral mucosa. In five dogs, the nares were swabbed as well as the conjunctiva and pharynx. The swabs were then placed in sterile, red‐topped tubes without additives and stored in a refrigerator at approximately 4°C for transport to a commercial laboratory<xref rid="vec70042-note-0001" ref-type="fn">1</xref> within 12 h of sampling. The tested agents included CDV, <italic toggle="yes">B. bronchiseptica</italic>, CAV‐2, CHV type 1, CPIV, CRCoV, H3N2 influenza virus, <italic toggle="yes">M. cynos</italic>, <italic toggle="yes">S. equi</italic> subspecies <italic toggle="yes">zooepidemicus</italic>, and canine pneumovirus.</p><p>Transtracheal aspiration was performed for transtracheal wash fluid (TTWF) sampling in two dogs in addition to conjunctival/nares/pharyngeal PCR testing. Transtracheal washing was performed routinely at the cricothyroid ligament using 1 mL/kg of sterile saline and a commercial transtracheal wash kit<xref rid="vec70042-note-0002" ref-type="fn">2</xref>. Samples were placed separately into sterile cultures and stored in a refrigerator at approximately 4°C for transport to a commercial laboratory<xref rid="vec70042-note-0003" ref-type="fn">3</xref> within 12 h of sampling. Of the two TTFW samples, one was also submitted for <italic toggle="yes">Mycoplasma</italic> culturing at the Animal Health Diagnostic Center<xref rid="vec70042-note-0004" ref-type="fn">4</xref>.</p></sec></sec><sec id="vec70042-sec-0120"><label>3</label><title>Results</title><sec id="vec70042-sec-0130"><label>3.1</label><title>Signalment and Clinical Presentation</title><p>Dogs presented a median of 14 days after the onset of clinical signs (range: 7–56 days). The median age of dogs was 4 years (range: 7 months to 10 years), and the median weight was 25.5 kg (range: 13.6–38.2 kg). Breeds of the 13 dogs included five Labrador Retrievers, two Border Collies, two mixed breeds, one Australian Cattle Dog, one Golden Retriever, one Bloodhound, and one Australian Kelpie.</p><p>All dogs presented with an increased respiratory rate (&gt;30/min) and cough, and 10 of 13 dogs developed fever &gt;39.2°C (reference interval: 37.5°C–39.2°C). One dog was noted to have an increased temperature, but no value was recorded. Normal temperatures were measured in three dogs. Anorexia was noted in six dogs, five dogs were eating well, and two dogs’ eating habits on the day of presentation were unknown.</p><p>Four of 13 dogs were referred by a primary care veterinarian, and of those, four had received antimicrobial treatment (amoxicillin–clavulanic acid<xref rid="vec70042-note-0005" ref-type="fn">5</xref>) the week before presentation. Most dogs (seven of 13) had recently been boarded at various kennels, four dogs had been at various dog daycares, one dog had been at a dog park, and one dog recently had a grooming appointment. All dogs presented with their vaccines up to date, including PO, SC, or intranasal <italic toggle="yes">B. bronchiseptica</italic>. All dogs were previously healthy, although one had been diagnosed with CIRDC 3 years prior, and one had been diagnosed with CDV 8 years prior.</p></sec><sec id="vec70042-sec-0140"><label>3.2</label><title>Diagnostic Results</title><p>All 13 dogs had CBC results available, and 12 dogs had biochemical results available; testing was done with in‐house analyzers<xref rid="vec70042-note-0006" ref-type="fn">6</xref>. The most common CBC abnormality was a leukocytosis (median: 14.7 × 10<sup>9</sup>/L [14,700/µL]; reference interval: 2.9–17.0 × 10<sup>9</sup> [2900–17,000/µL]). The most common biochemical abnormality was hyperglobulinemia (median: 40 g/L [4.0 g/dL]; reference interval: 28–51 g/L [2.8–5.1 g/dL]). Twelve of 13 dogs had thoracic radiographs obtained on the day of presentation; radiographs were obtained the next day in the remaining dog. Variations in the radiologist's findings included pneumonia characterized by an alveolar pattern in all dogs, with eight of 13 having an alveolar pattern in the right middle lobe, six of 13 in the right cranial lobe, and six of 13 in the left cranial lobe. Two dogs had an alveolar pattern in the left caudal lobe only, and one dog had an alveolar pattern in the right caudal lobe only. There was an additional diffuse bronchointerstitial pattern noted in eight of 13 dogs.</p><p>Follow‐up thoracic radiographs were performed within 3 weeks of initial presentation in all but four dogs, for which the client declined consent or the dog was deceased. In all nine dogs, resolution of the alveolar pattern was seen on follow‐up thoracic radiographs. In addition, only three of the follow‐up radiographs showed a persistent bronchointerstitial pattern.</p><p>Thoracic point‐of‐care ultrasound was performed in two dogs. Scant free fluid was seen in one dog in the left hemithorax and was aspirated as serosanguineous fluid, although no further testing was performed. The other dog had multiple B‐lines that were more abundant on the left side than on the right.</p><p>Among the 15 dogs originally enrolled in the study, two were excluded because of negative PCR results. The upper respiratory samples in the 13 included dogs were 100% PCR positive for <italic toggle="yes">M. cynos</italic>. <italic toggle="yes">Mycoplasma cynos</italic> was the sole organism detected in eight of 13 dogs (61.5%), while <italic toggle="yes">M. cynos</italic> was detected along with <italic toggle="yes">B. bronchiseptica</italic> in five of 13 dogs (38.5%). No tested viruses were detected in any of the samples from this population of dogs. Four of the five dogs that tested positive for <italic toggle="yes">B. bronchiseptica</italic> had been vaccinated for <italic toggle="yes">B. bronchiseptica</italic> within the previous 6 months, and one dog had been vaccinated 7 months earlier.</p><p>Transtracheal sampling was performed in two dogs. In both dogs with transtracheal washes, the upper respiratory sample PCR tests were positive for both <italic toggle="yes">M. cynos</italic> and <italic toggle="yes">B. bronchiseptica</italic>. In one dog, TTWF was cultured aerobically and included add‐on sensitivities upon initial presentation. <italic toggle="yes">Bordetella bronchiseptica</italic> was the only organism isolated and showed resistance to amoxicillin–clavulanic acid, amoxicillin, ampicillin, cefadroxil, cefazolin, cefoxitin, cefpodoxime, ceftiofur, cephalexin, and cefovecin but showed susceptibility to enrofloxacin, amikacin, gentamicin, marbofloxacin, potentiated sulfonamides, azithromycin, and doxycycline. In the second dog, the TTWF was not sampled until recurrence of pneumonia, at which time the sample was cultured aerobically and for <italic toggle="yes">Mycoplasma</italic> species using <italic toggle="yes">Mycoplasma</italic>‐specific medium. <italic toggle="yes">Pseudomonas aeruginosa</italic> was the only isolated organism and was resistant to amoxicillin, ampicillin, cefadroxil, cefazolin, cefoxitin, cefpodoxime, ceftiofur, cephalexin, amoxicillin–clavulanic acid, cefovecin, and potentiated sulfonamides but was susceptible to amikacin, enrofloxacin, and marbofloxacin. Due to a delay in transport to the laboratories, determining whether <italic toggle="yes">Mycoplasma</italic> species were present in the TTWF was not possible because of overgrowth of other bacteria.</p></sec><sec id="vec70042-sec-0150"><label>3.3</label><title>Treatments</title><p>Hospital admission was recommended in 11 of 13 cases and was accepted in seven. All hospitalized dogs received maropitant<xref rid="vec70042-note-0007" ref-type="fn">7</xref> (1 mg/kg, IV, q 24 h) to improve appetite and prevent nausea, as well as antimicrobial treatment and IV fluid therapy. Four of the hospitalized dogs received doxycycline<xref rid="vec70042-note-0008" ref-type="fn">8</xref> (5 mg/kg, IV, q 12 h) and ampicillin–sulbactam<xref rid="vec70042-note-0009" ref-type="fn">9</xref> (30–50 mg/kg, IV, q 8 h). Enrofloxacin<xref rid="vec70042-note-0010" ref-type="fn">10</xref> (10 mg/kg, IV, q 24 h) and doxycycline (5 mg/kg, IV, q 12 h) were prescribed for two dogs. Doxycycline alone (5 mg/kg, IV, q 12 h) was prescribed for one dog. Ampicillin–sulbactam alone (35 mg/kg, IV, q 8 h) was prescribed for one dog.</p><p>The four dogs whose owners declined hospitalization were treated on an outpatient basis with the following medications: maropitant (1 mg/kg, SC, once) in case the dog was nauseated, subcutaneous fluids, amoxicillin–clavulanic acid (13.75 mg/kg, PO, q 12 h) for 14 days, doxycycline (5–10 mg/kg, PO, q 12 h) for 14 days, and capromorelin<xref rid="vec70042-note-0011" ref-type="fn">11</xref> (3 mg/kg, PO, q 24 h). A probiotic<xref rid="vec70042-note-0012" ref-type="fn">12</xref> was prescribed for one dog. Outpatient therapy was recommended for two dogs by the attending clinician, with treatment including ampicillin–sulbactam (35 mg/kg, SC, once) in one dog. Both dogs received lactated Ringer's solution<xref rid="vec70042-note-0013" ref-type="fn">13</xref> (SC), maropitant (1 mg/kg, SC, once), amoxicillin–clavulanic acid (13.75 mg/kg, PO, q 12 h) for 14 days, doxycycline (5 mg/kg, PO, q 12 h) for 14 days, and capromorelin (3 mg/kg, PO, q 24 h).</p></sec><sec id="vec70042-sec-0160"><label>3.4</label><title>Clinical Outcomes</title><p>Twelve of 13 dogs had resolution of their pneumonia and survived. Resolution of cough occurred after a median of 9 days (range: 3–73 days), and radiographic resolution was seen after a median of 11 days (range: 8–15 days). One dog received antimicrobials for 2 weeks, seven of 13 dogs for 3 weeks, one dog for 4 weeks, and one dog for 6 weeks. A short course of prednisone was given to one dog for a persistent cough, leading to resolution.</p><p>Among the 13 dogs, an 8‐year‐old neutered male Australian Cattle Dog was euthanized because of a grave prognosis. The dog, previously healthy but diagnosed with CDV 8 years prior, presented to the emergency room after boarding for 2 weeks. The dog had been coughing for 3 days and was tachypneic on presentation without increased effort. The dog's temperature was 38.1°C. The dog was treated as an outpatient, and blood test results were unremarkable with the exception of bands and slight lymphopenia, eosinopenia, and hypochloremia. The owner declined thoracic radiographs on the day of presentation but approved PCR testing of canine upper respiratory samples, which revealed <italic toggle="yes">M. cynos</italic> as the sole organism detected. The dog was discharged with amoxicillin–clavulanic acid and doxycycline; however, the family was unable to administer the medications. Within 24 h, the dog was referred to another hospital due to progressive tachypnea and lethargy. Thoracic radiographs were performed, which revealed a severe alveolar pattern that encompassed ∼80% of the pulmonary parenchyma. Results of blood tests suggested sepsis, characterized by neutropenia, hyperlactatemia, and hypoglycemia. The dog rapidly declined, and humane euthanasia was recommended by the attending clinician. Necropsy was not performed on this dog.</p></sec></sec><sec id="vec70042-sec-0170"><label>4</label><title>Discussion</title><p>This study describes 13 dogs that presented within a short time period, all suspected of having CIRDC‐associated pneumonia and all of which had PCR‐detected <italic toggle="yes">M. cynos</italic>. The rate at which <italic toggle="yes">M. cynos</italic> alone was detected in this report is higher (61.5%) than previous studies of CIRDC‐associated pneumonia (32%, 24.5%, and 49.5%) [<xref rid="vec70042-bib-0016" ref-type="bibr">16</xref>, <xref rid="vec70042-bib-0018" ref-type="bibr">18</xref>, <xref rid="vec70042-bib-0019" ref-type="bibr">19</xref>]. The current study provides evidence that <italic toggle="yes">M. cynos</italic> may be a primary agent in some disease clusters. This study also suggests that in dogs with suspected CIRDC‐associated pneumonia, upper respiratory canine PCR may be a useful diagnostic test for <italic toggle="yes">M. cynos</italic> and <italic toggle="yes">B. bronchiseptica</italic>, though its limitations should be considered. <italic toggle="yes">Mycoplasma cynos</italic> is more frequently isolated in lower respiratory tract samples from sick dogs [<xref rid="vec70042-bib-0009" ref-type="bibr">9</xref>]; therefore, bronchial or tracheal lavage and culture may be superior to upper respiratory swabs for its detection. However, PCR testing of upper respiratory samples was chosen by these clients given the relatively low cost, as well as the test's minimally invasive nature. Of the TTWF cultures evaluated, one grew <italic toggle="yes">B. bronchiseptica</italic> but not <italic toggle="yes">Mycoplasma</italic> species, despite a positive <italic toggle="yes">M. cynos</italic> PCR result for upper respiratory samples. <italic toggle="yes">Mycoplasma</italic> species are fragile; thus, PCR testing is preferred over culture for this organism [<xref rid="vec70042-bib-0008" ref-type="bibr">8</xref>]. A study in people by Reizenstein et al. found that sensitivity for <italic toggle="yes">B. bronchiseptica</italic> was also lower in cultures than on PCR testing [<xref rid="vec70042-bib-0020" ref-type="bibr">20</xref>]. The other TTWF sample was submitted for culture after 3 weeks of antimicrobials and pneumonia recurrence, and revealed <italic toggle="yes">P. aeruginosa</italic>, a highly resistant gram‐negative opportunistic organism that was susceptible only to amikacin, enrofloxacin, and marbofloxacin. <italic toggle="yes">Pseudomonas aeruginosa</italic> is designated by the World Health Organization as a priority organism because of its high levels of antimicrobial resistance [<xref rid="vec70042-bib-0021" ref-type="bibr">21</xref>]. It is typically found in the environment and can colonize hosts that have a breach in the body's defenses, such as immunocompromised dogs. Both <italic toggle="yes">B. bronchiseptica</italic> and <italic toggle="yes">M. cynos</italic> were originally detected in this dog. We now know that some <italic toggle="yes">Mycoplasma</italic> species, including <italic toggle="yes">M. cynos</italic>, have sialidase activity [<xref rid="vec70042-bib-0022" ref-type="bibr">22</xref>], which has a direct toxic effect on host cells and defense mechanisms [<xref rid="vec70042-bib-0023" ref-type="bibr">23</xref>]. <italic toggle="yes">Pseudomonas aeruginosa</italic> is suspected to have colonized the dog's injured lungs secondary to the original infection.</p><p>This report adds to the current literature by revealing that <italic toggle="yes">M. cynos</italic> is a common pathogenic organism in the etiology of CIRDC, perhaps even more so than viruses and <italic toggle="yes">B. bronchiseptica</italic> in certain outbreaks. CIRDC can affect dogs of any age and breed; however, young, large breed dogs appeared overrepresented in the current study and were more severely affected than in previously described clusters. Labrador Retrievers accounted for five of 13 breeds in this report; the high number of larger‐breed dogs may have been related to environmental factors—for instance, possibly more large breed dogs visit dog parks in our area. All dogs were vaccinated according to current American Animal Hospital Association guidelines, and this may have decreased the viral etiology. It should also be noted that PCR tests may not capture the viral shedding window.</p><p>Pneumonia resulting from <italic toggle="yes">Mycoplasma</italic> species has been previously documented [<xref rid="vec70042-bib-0007" ref-type="bibr">7</xref>, <xref rid="vec70042-bib-0019" ref-type="bibr">19</xref>, <xref rid="vec70042-bib-0024" ref-type="bibr">24</xref>, <xref rid="vec70042-bib-0025" ref-type="bibr">25</xref>]. Canine pneumonia has been experimentally reproduced by the endobronchial administration of <italic toggle="yes">M. cynos</italic> [<xref rid="vec70042-bib-0015" ref-type="bibr">15</xref>], but it has not yet been proven to be a naturally occurring primary disease pathogen in CIRDC‐associated pneumonia. Pulmonary thromboembolism and aspiration are among the known predisposing causes for pneumonia, potentially by reducing the bactericidal activity of neutrophils [<xref rid="vec70042-bib-0019" ref-type="bibr">19</xref>]. Although there were some historical diseases in this population, there was no direct evidence that they affected the outcomes.</p><p>The results of the current study suggest that upper respiratory PCR sampling should be considered to help detect potential CIRDC etiologies, especially because common antimicrobials such as amoxicillin–clavulanic acid do not affect <italic toggle="yes">M. cynos</italic>. Considering the organisms present, culturing tracheal or bronchial samples may be beneficial in determining the ideal antimicrobial choice, although <italic toggle="yes">M. cynos</italic> is fastidious and may be difficult to culture. The mechanism of action of penicillin includes the interruption of penicillin‐binding proteins in the cell wall of the infecting organism. <italic toggle="yes">Mycoplasma</italic> species lack a cell wall; therefore, they are inherently resistant. In addition, the species are susceptible to macrolides, azalides, tetracyclines, chloramphenicol, lincosamides, and fluoroquinolones [<xref rid="vec70042-bib-0026" ref-type="bibr">26</xref>]. Amoxicillin–clavulanic acid has a mechanism of action to which <italic toggle="yes">B. bronchiseptica</italic> should be susceptible, but resistance was seen in the TTWF of one of the dogs in the current report [<xref rid="vec70042-bib-0027" ref-type="bibr">27</xref>].</p><p>Based on the inherent resistance of <italic toggle="yes">Mycoplasma</italic> species and clinical resistance of <italic toggle="yes">B. bronchiseptica</italic> to amoxicillin–clavulanic acid, doxycycline is recommended by the International Society for Companion Animal Infectious Diseases respiratory guidelines as the first‐line treatment [<xref rid="vec70042-bib-0028" ref-type="bibr">28</xref>]. Until further evidence is obtained, the author recommends using these guidelines as a basis for the treatment of CIRDC; however, the antimicrobials prescribed for the dogs in the current study did not always adhere to these guidelines.</p><p>There is conflicting evidence regarding the optimal duration of treatment for canine pneumonia. Some studies on uncomplicated pneumonias provide evidence that there is no outcome difference when comparing short‐ and long‐course antimicrobials [<xref rid="vec70042-bib-0029" ref-type="bibr">29</xref>, <xref rid="vec70042-bib-0030" ref-type="bibr">30</xref>]. One study recommends a 10‐day course of therapy for uncomplicated pneumonia and suggests that evidence of radiographic resolution is misleading [<xref rid="vec70042-bib-0031" ref-type="bibr">31</xref>]. However, other studies recommend treatment be continued for 1–2 weeks beyond evidence of radiographic resolution [<xref rid="vec70042-bib-0032" ref-type="bibr">32</xref>, <xref rid="vec70042-bib-0033" ref-type="bibr">33</xref>]. <italic toggle="yes">Mycoplasma cynos</italic> can persist in the lung for up to 3 weeks after infection [<xref rid="vec70042-bib-0010" ref-type="bibr">10</xref>], and some <italic toggle="yes">Mycoplasma</italic> species form a biofilm that may allow them to persist even longer [<xref rid="vec70042-bib-0034" ref-type="bibr">34</xref>]. This may explain why some <italic toggle="yes">Mycoplasma</italic> species cannot be completely removed from the host, even with the use of antimicrobials to which the organisms are susceptible. Given what is known of <italic toggle="yes">M. cynos</italic>, and that 8 of 13 dogs successfully treated in this study were administered antimicrobials for more than 2 weeks, the author recommends further investigation into the duration of antimicrobial use in dogs with CIRDC. C‐reactive protein testing may also be added to help determine the appropriate timing for the withdrawal of antimicrobials. A study of dogs with aspiration pneumonia revealed that this type of pneumonia can also be treated with short‐course antimicrobials, that C‐reactive protein testing should be considered, and that clinical improvement should be considered when deciding the length of antimicrobial treatment [<xref rid="vec70042-bib-0035" ref-type="bibr">35</xref>].</p><p>The current series has some limitations. The animals in this series represent a subpopulation of dogs with suspected CIRDC‐associated pneumonia identified in a specific region and evaluated at one referral hospital; this inherent bias prevents broad application of the findings to the overall population of dogs with CIRDC and general practices. Although all the dogs in this report presented with a cough, it is a nonspecific sign, and comorbidities were not always ruled out. Using PCR to test upper respiratory samples may not reveal agents within the lower airways, even potential causal, consequential, and independent carriers of <italic toggle="yes">M. cynos</italic>. Depending on the organism, dogs may be tested after the shedding period. Another limitation was the small sample size and the inability to culture each sample or to perform PCR testing of upper respiratory samples, due to financial constraints. No cytologic samples were evaluated from the lower airways; other bacterial species could have been present but were therefore undetected. A more robust sample size may yield a different trend in the findings. However, in this cluster of dogs with CIRDC, <italic toggle="yes">M. cynos</italic> was detected more frequently and was associated with more severe disease than previously reported. No viruses specifically tested for in this study were found, and <italic toggle="yes">M. cynos</italic> was more common than <italic toggle="yes">B. bronchiseptica</italic>.</p><p>Current guidelines for the treatment of respiratory diseases in dogs state that most cases of CIRDC are believed to be viral in etiology, and antimicrobial administration is often not indicated [<xref rid="vec70042-bib-0028" ref-type="bibr">28</xref>]. Given the findings in this CIRDC cluster, clinicians should use medications based on findings from local PCR results and based on International Society for Companion Animal Infectious Diseases recommendations. The development of resources to conduct surveillance for community‐based disease outbreaks in veterinary medicine, whether at the private practice, state, or national levels, is encouraged. The results of this study offer insights into the strategies for the diagnosis and treatment of CIRDC. Further research is needed to test for novel viruses and organisms that may be present in CIRDC that are not accounted for by currently available diagnostic tools.</p></sec><sec id="vec70042-sec-0180"><title>Author Contributions</title><p>
+<bold>Danielle M. Williams</bold>: conceptualization, data curation, investigation, methodology, project administration, resources, software, supervision, validation, visualization, writing – original draft, writing – review and editing.</p></sec><sec id="vec70042-sec-0190"><title>Ethics Statement</title><p>The author confirms that the ethical policies of the journal, as noted on the journal's author guidelines page, have been adhered to. No ethical approval was required given the nature of this report, which demonstrates a high standard (best practice) of veterinary care and involves informed client consent.</p></sec><sec sec-type="COI-statement" id="vec70042-sec-0200"><title>Conflicts of Interest</title><p>The author declares no conflicts of interest.</p></sec></body><back><fn-group id="vec70042-ntgp-0001"><title>Endnotes</title><fn id="vec70042-note-0001"><label>1</label><p>IDEXX Laboratories, Inc., Westbrook, ME.</p></fn><fn id="vec70042-note-0002"><label>2</label><p>Mila International Inc., New York, NY.</p></fn><fn id="vec70042-note-0003"><label>3</label><p>ANTECH Diagnostics, Inc., Sheridan, CO.</p></fn><fn id="vec70042-note-0004"><label>4</label><p>Cornell University College of Veterinary Medicine, Ithaca, NY.</p></fn><fn id="vec70042-note-0005"><label>5</label><p>Amoxicillin–clavulanic acid, Zoetis Inc., Kalamazoo, MI.</p></fn><fn id="vec70042-note-0006"><label>6</label><p>ProCyte Hematology Analyzer, Catalyst One Veterinary Blood Chemistry Analyzer; Idexx Laboratories, Inc., Westbrook, ME.</p></fn><fn id="vec70042-note-0007"><label>7</label><p>Maropitant, Zoetis Inc., Kalamazoo, MI.</p></fn><fn id="vec70042-note-0008"><label>8</label><p>Vibramycin, Pfizer Inc., New York, NY.</p></fn><fn id="vec70042-note-0009"><label>9</label><p>Ampicillin–sulbactam, Pfizer Inc., New York, NY.</p></fn><fn id="vec70042-note-0010"><label>10</label><p>Enrofloxacin, Elanco Inc., Greenfield, IN.</p></fn><fn id="vec70042-note-0011"><label>11</label><p>Capromorelin, Elanco Inc., Greenfield, IN.</p></fn><fn id="vec70042-note-0012"><label>12</label><p>Visbiome, Exegi Pharma, LLC., Rockville, MD.</p></fn><fn id="vec70042-note-0013"><label>13</label><p>Lactated Ringer's Solution, ICU Medical Inc., San Clemente, CA.</p></fn></fn-group><ref-list id="vec70042-bibl-0001"><title>References</title><ref id="vec70042-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vec70042-cite-0001">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Boone</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Gerba</surname>
+</string-name>, “<article-title>Significance of Fomites in the Spread of Respiratory and Enteric Viral Disease</article-title>,” <source>Applied and Environmental Microbiology</source>
+<volume>73</volume>, no. <issue>6</issue> (<year>2007</year>): <fpage>1687</fpage>–<lpage>1696</lpage>, <pub-id pub-id-type="doi">10.1128/AEM.02051-06</pub-id>.<pub-id pub-id-type="pmid">17220247</pub-id>
+<pub-id pub-id-type="pmcid">PMC1828811</pub-id></mixed-citation></ref><ref id="vec70042-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vec70042-cite-0002">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bhardwaj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bhoj Raj</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Prasanna</surname>
+</string-name>, “<article-title>
+<italic toggle="yes">Bordetella bronchiseptica</italic> Infection and Kennel Cough in Dogs</article-title>,” <source>Advances in Animal and Veterinary Sciences</source>
+<volume>1</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>1</fpage>–<lpage>4</lpage>.</mixed-citation></ref><ref id="vec70042-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vec70042-cite-0003">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Rycroft</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Tsounakou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Chalker</surname>
+</string-name>, “<article-title>Serological Evidence of <italic toggle="yes">Mycoplasma cynos</italic> Infection in Canine Infectious Respiratory Disease</article-title>,” <source>Veterinary Microbiology</source>
+<volume>120</volume>, no. <issue>3‐4</issue> (<year>2007</year>): <fpage>358</fpage>–<lpage>362</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2006.11.011</pub-id>.<pub-id pub-id-type="pmid">17184934</pub-id>
+<pub-id pub-id-type="pmcid">PMC7127756</pub-id></mixed-citation></ref><ref id="vec70042-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vec70042-cite-0004">
+<string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Priestnall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Mitchell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Walker</surname>
+</string-name>, et al., “<article-title>New and Emerging Pathogens in Canine Infectious Respiratory Disease</article-title>,” <source>Veterinary Pathology</source>
+<volume>51</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>492</fpage>–<lpage>504</lpage>, <pub-id pub-id-type="doi">10.1177/0300985813511130</pub-id>.<pub-id pub-id-type="pmid">24232191</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vec70042-cite-0005">
+<string-name name-style="western">
+<given-names>B. S.</given-names>
+<surname>Schulz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kurz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Weber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Balzer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hartmann</surname>
+</string-name>, “<article-title>Detection of respiratory Viruses and <italic toggle="yes">Bordetella bronchiseptica</italic> in Dogs With Acute Respiratory Tract Infections</article-title>,” <source>Veterinary Journal</source>
+<volume>201</volume>, no. <issue>3</issue> (<year>2014</year>): <fpage>365</fpage>–<lpage>369</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2014.04.019</pub-id>.<pub-id pub-id-type="pmid">24980809</pub-id>
+<pub-id pub-id-type="pmcid">PMC7110455</pub-id></mixed-citation></ref><ref id="vec70042-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vec70042-cite-0006">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Day</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Carey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Clercx</surname>
+</string-name>, et al., “<article-title>Aetiology of Canine Infectious Respiratory Disease Complex and Prevalence of Its Pathogens in Europe</article-title>,” <source>Journal of Comparative Pathology</source>
+<volume>176</volume> (<year>2020</year>): <fpage>86</fpage>–<lpage>108</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcpa.2020.02.005</pub-id>.<pub-id pub-id-type="pmid">32359641</pub-id>
+<pub-id pub-id-type="pmcid">PMC7103302</pub-id></mixed-citation></ref><ref id="vec70042-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vec70042-cite-0007">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Canonne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Billen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Tual</surname>
+</string-name>, et al., “<article-title>Quantitative PCR and Cytology of Bronchoalveolar Lavage Fluid in Dogs With <italic toggle="yes">Bordetella bronchiseptica</italic> Infection</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>30</volume>, no. <issue>4</issue> (<year>2016</year>): <fpage>1204</fpage>–<lpage>1209</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.14366</pub-id>.<pub-id pub-id-type="pmid">27461723</pub-id>
+<pub-id pub-id-type="pmcid">PMC5108481</pub-id></mixed-citation></ref><ref id="vec70042-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vec70042-cite-0008">
+<string-name name-style="western">
+<given-names>K. B.</given-names>
+<surname>Waites</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Katz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Schelonka</surname>
+</string-name>, “<article-title>Mycoplasmas and Ureaplasmas as Neonatal Pathogens</article-title>,” <source>Clinical Microbiology Reviews</source>
+<volume>18</volume>, no. <issue>4</issue> (<year>2005</year>): <fpage>757</fpage>–<lpage>789</lpage>, <pub-id pub-id-type="doi">10.1128/CMR.18.4.757-789.2005</pub-id>.<pub-id pub-id-type="pmid">16223956</pub-id>
+<pub-id pub-id-type="pmcid">PMC1265909</pub-id></mixed-citation></ref><ref id="vec70042-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vec70042-cite-0009">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jambhekar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Robin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Le Boedec</surname>
+</string-name>, “<article-title>A Systematic Review and Meta‐Analyses of the Association Between 4 Mycoplasma Species and Lower Respiratory Tract Disease in Dogs</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>33</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>1880</fpage>–<lpage>1891</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15568</pub-id>.<pub-id pub-id-type="pmid">31297880</pub-id>
+<pub-id pub-id-type="pmcid">PMC6766487</pub-id></mixed-citation></ref><ref id="vec70042-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vec70042-cite-0010">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>McAuliffe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Ellis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Miles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. D.</given-names>
+<surname>Ayling</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. A. J.</given-names>
+<surname>Nicholas</surname>
+</string-name>, “<article-title>Biofilm Formation by Mycoplasma Species and Its Role in Environmental Persistence and Survival</article-title>,” <source>Microbiology</source>
+<volume>152</volume>, no. <issue>4</issue> (<year>2006</year>): <fpage>913</fpage>–<lpage>922</lpage>, <pub-id pub-id-type="doi">10.1099/mic.0.28604-0</pub-id>.<pub-id pub-id-type="pmid">16549656</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vec70042-cite-0011">
+<string-name name-style="western">
+<given-names>V. J.</given-names>
+<surname>Chalker</surname>
+</string-name>, “<article-title>Canine Mycoplasmas</article-title>,” <source>Research in Veterinary Science</source>
+<volume>79</volume>, no. <issue>1</issue> (<year>2005</year>): <fpage>1</fpage>–<lpage>8</lpage>, <pub-id pub-id-type="doi">10.1016/j.rvsc.2004.10.002</pub-id>.<pub-id pub-id-type="pmid">15894017</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vec70042-cite-0012">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Ericsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Personett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Grobman</surname>
+</string-name>, et al., “<article-title>Composition and Predicted Metabolic Capacity of Upper and Lower Airway Microbiota of Healthy Dogs in Relation to the Fecal Microbiota</article-title>,” <source>PLoS ONE</source>
+<volume>11</volume>, no. <issue>5</issue> (<year>2016</year>): <elocation-id>e0154646</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0154646</pub-id>.<pub-id pub-id-type="pmid">27136381</pub-id>
+<pub-id pub-id-type="pmcid">PMC4852910</pub-id></mixed-citation></ref><ref id="vec70042-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vec70042-cite-0013">
+<string-name name-style="western">
+<given-names>V. J.</given-names>
+<surname>Chalker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Owen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Paterson</surname>
+</string-name>, et al., “<article-title>Mycoplasmas Associated With Canine Infectious Respiratory Disease</article-title>,” <source>Microbiology</source>
+<volume>150</volume>, no. <issue>10</issue> (<year>2004</year>): <fpage>3491</fpage>–<lpage>3497</lpage>, <pub-id pub-id-type="doi">10.1099/mic.0.26848-0</pub-id>.<pub-id pub-id-type="pmid">15470126</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vec70042-cite-0014">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Armstrong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Morton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Friedman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Steger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Tully</surname>
+</string-name>, “<article-title>Canine Pneumonia Associated With Mycoplasma Infection</article-title>,” <source>American Journal of Veterinary Research</source>
+<volume>33</volume>, no. <issue>7</issue> (<year>1972</year>): <fpage>1471</fpage>–<lpage>1478</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.1972.33.07.1471</pub-id>.<pub-id pub-id-type="pmid">4625092</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vec70042-cite-0015">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rosendal</surname>
+</string-name>, “<article-title>Canine Mycoplasmas: Pathogenicity of Mycoplasmas Associated With Distemper Pneumonia</article-title>,” <source>Journal of Infectious Diseases</source>
+<volume>138</volume>, no. <issue>2</issue> (<year>1978</year>): <fpage>203</fpage>–<lpage>210</lpage>, <pub-id pub-id-type="doi">10.1093/infdis/138.2.203</pub-id>.<pub-id pub-id-type="pmid">681796</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vec70042-cite-0016">
+<string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Tallmadge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Anderson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. K.</given-names>
+<surname>Mitchell</surname>
+</string-name>, et al., “<article-title>Characterization of a Novel <italic toggle="yes">Mycoplasma cynos</italic> Real‐Time PCR Assay</article-title>,” <source>Journal of Veterinary Diagnostic Investigation</source>
+<volume>32</volume>, no. <issue>6</issue> (<year>2019</year>): <fpage>793</fpage>–<lpage>801</lpage>, <pub-id pub-id-type="doi">10.1177/1040638719890858</pub-id>.<pub-id pub-id-type="pmid">31752630</pub-id>
+<pub-id pub-id-type="pmcid">PMC7206559</pub-id></mixed-citation></ref><ref id="vec70042-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vec70042-cite-0017">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Decaro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Mari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Larocca</surname>
+</string-name>, et al., “<article-title>Molecular Surveillance of Traditional and Emerging Pathogens Associated With Canine Infectious Respiratory Disease</article-title>,” <source>Veterinary Microbiology</source>
+<volume>192</volume> (<year>2016</year>): <fpage>21</fpage>–<lpage>25</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2016.06.009</pub-id>.<pub-id pub-id-type="pmid">27527760</pub-id>
+<pub-id pub-id-type="pmcid">PMC7131703</pub-id></mixed-citation></ref><ref id="vec70042-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vec70042-cite-0018">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Maboni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Seguel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lorton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Berghaus</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sanchez</surname>
+</string-name>, “<article-title>Canine Infectious Respiratory Disease: New Insights Into Etiology and Epidemiology of Associated Pathogens</article-title>,” <source>PLoS ONE</source>
+<volume>14</volume>, no. <issue>4</issue> (<year>2019</year>): <elocation-id>e0215817</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0215817</pub-id>.<pub-id pub-id-type="pmid">31022218</pub-id>
+<pub-id pub-id-type="pmcid">PMC6483346</pub-id></mixed-citation></ref><ref id="vec70042-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vec70042-cite-0019">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chandler</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lappin</surname>
+</string-name>, “<article-title>Mycoplasma Respiratory Infections in Small Animals: 17 Cases (1988‐1999)</article-title>,” <source>Journal of the American Animal Hospital Association</source>
+<volume>38</volume>, no. <issue>2</issue> (<year>2002</year>): <fpage>111</fpage>–<lpage>119</lpage>, <pub-id pub-id-type="doi">10.5326/0380111</pub-id>.<pub-id pub-id-type="pmid">11908828</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vec70042-cite-0020">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Reizenstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Johansson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Abens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Möllby</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. O.</given-names>
+<surname>Hallander</surname>
+</string-name>, “<article-title>Diagnostic Evaluation of Polymerase Chain Reaction Discriminative for <italic toggle="yes">Bordetella pertussis</italic>, <italic toggle="yes">B. parapertussis</italic>, <italic toggle="yes">and B. bronchiseptica</italic>
+</article-title>,” <source>Diagnostic Microbiology and Infectious Disease</source>
+<volume>17</volume>, no. <issue>3</issue> (<year>1993</year>): <fpage>185</fpage>–<lpage>191</lpage>, <pub-id pub-id-type="doi">10.1016/0732-8893(93)90094-N</pub-id>.<pub-id pub-id-type="pmid">8112026</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vec70042-cite-0021">
+<string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Nielsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Bicout</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Calistri</surname>
+</string-name>, et al., “<article-title>Assessment of Listing and Categorisation of Animal Diseases Within the Framework of the Animal Health Law (Regulation (EU) No 2016/429): Antimicrobial‐Resistant <italic toggle="yes">Pseudomonas aeruginosa</italic> in Dogs and Cats</article-title>,” <source>EFSA Journal</source>
+<volume>20</volume>, no. <issue>5</issue> (<year>2022</year>): <elocation-id>e7310</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2903/j.efsa.2022.7310</pub-id><pub-id pub-id-type="pmcid">PMC9063721</pub-id><pub-id pub-id-type="pmid">35515338</pub-id></mixed-citation></ref><ref id="vec70042-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vec70042-cite-0022">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>May</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Brown</surname>
+</string-name>, “<article-title>Secreted Sialidase Activity of Canine Mycoplasmas</article-title>,” <source>Veterinary Microbiology</source>
+<volume>137</volume>, no. <issue>3‐4</issue> (<year>2009</year>): <fpage>380</fpage>–<lpage>383</lpage>, <pub-id pub-id-type="doi">10.1016/j.vetmic.2009.01.009</pub-id>.<pub-id pub-id-type="pmid">19201110</pub-id>
+<pub-id pub-id-type="pmcid">PMC2684937</pub-id></mixed-citation></ref><ref id="vec70042-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vec70042-cite-0023">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Corfield</surname>
+</string-name>, “<article-title>Bacterial Sialidases—Roles in Pathogenicity and Nutrition</article-title>,” <source>Glycobiology</source>
+<volume>2</volume>, no. <issue>6</issue> (<year>1992</year>): <fpage>509</fpage>–<lpage>521</lpage>, <pub-id pub-id-type="doi">10.1093/glycob/2.6.509</pub-id>.<pub-id pub-id-type="pmid">1472757</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vec70042-cite-0024">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rosendal</surname>
+</string-name>, “<article-title>Canine Mycoplasmas I, Cultivation From Conjunctivae, Respiratory and Genital Tracts</article-title>,” <italic toggle="yes">Acta Pathologica et Microbiologica Scandinavica. Section B, Microbiology and Immunology</italic>
+<volume>81</volume>, no. <issue>4</issue> (<year>1973</year>): <fpage>441</fpage>–<lpage>445</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1699-0463.1973.tb02228.x</pub-id><pub-id pub-id-type="pmid">4588018</pub-id></mixed-citation></ref><ref id="vec70042-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vec70042-cite-0025">
+<string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Kirchner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. D.</given-names>
+<surname>Port</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Magoc</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Sidor</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ruben</surname>
+</string-name>, “<article-title>Spontaneous Bronchopneumonia in Laboratory Dogs Infected With Untyped <italic toggle="yes">Mycopasma</italic> spp</article-title>,” <source>Laboratory Animal Science</source>
+<volume>40</volume>, no. <issue>6</issue> (<year>1990</year>): <fpage>625</fpage>–<lpage>628</lpage>.<pub-id pub-id-type="pmid">2172628</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vec70042-cite-0026">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Toshiaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Talase</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ono</surname>
+</string-name>, “<article-title>Sensitivities In Vitro to Antibiotics of Mycoplasma Isolated From Canine Sources</article-title>,” <source>Nihon Juigaku Zasshi</source>
+<volume>34</volume>, no. <issue>4</issue> (<year>1972</year>): <fpage>197</fpage>–<lpage>206</lpage>, <pub-id pub-id-type="doi">10.1292/jvms1939.34.197</pub-id>.<pub-id pub-id-type="pmid">4673846</pub-id>
+</mixed-citation></ref><ref id="vec70042-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vec70042-cite-0027">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Radhakrishnan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Drobatz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. T. N.</given-names>
+<surname>Culp</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>King</surname>
+</string-name>, “<article-title>Community‐Acquired Infectious Pneumonia in Puppies:65 Cases (1993‐2002)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>230</volume>, no. <issue>10</issue> (<year>1497</year>), <fpage>1493</fpage>–<lpage>1497</lpage>, <pub-id pub-id-type="doi">10.2460/javma.230.10.1493</pub-id>.<pub-id pub-id-type="pmid">17504040</pub-id></mixed-citation></ref><ref id="vec70042-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vec70042-cite-0028">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Lappin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Blondeau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Boothe</surname>
+</string-name>, et al., “<article-title>Antimicrobial Use Guidelines for Treatment of Respiratory Tract Disease in Dogs and Cats: Antimicrobial Guidelines Working Group of the International Society for Companion Animal Infectious Diseases</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>31</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>279</fpage>–<lpage>294</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.14627</pub-id>.<pub-id pub-id-type="pmid">28185306</pub-id>
+<pub-id pub-id-type="pmcid">PMC5354050</pub-id></mixed-citation></ref><ref id="vec70042-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vec70042-cite-0029">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wayne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Davis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. B.</given-names>
+<surname>Sinnott</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Bracker</surname>
+</string-name>, “<article-title>Outcomes in Dogs With Uncomplicated, Presumptive Bacterial Pneumonia Treated With Short or Long Course Antibiotics</article-title>,” <source>Canadian Veterinary Journal</source>
+<volume>58</volume>, no. <issue>6</issue> (<year>2017</year>): <fpage>610</fpage>–<lpage>613</lpage>.<pub-id pub-id-type="pmcid">PMC5432153</pub-id><pub-id pub-id-type="pmid">28588336</pub-id></mixed-citation></ref><ref id="vec70042-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vec70042-cite-0030">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rodrigues</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Giraud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bolen</surname>
+</string-name>, et al., “<article-title>Comparison of Lung Ultrasound, Chest Radiographs, C‐Reactive Protein, and Clinical Findings in Dogs Treated for Aspiration Pneumonia</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>36</volume>, no. <issue>2</issue> (<year>2022</year>): <fpage>743</fpage>–<lpage>752</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.16379</pub-id>.<pub-id pub-id-type="pmid">35247005</pub-id>
+<pub-id pub-id-type="pmcid">PMC8965265</pub-id></mixed-citation></ref><ref id="vec70042-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vec70042-cite-0031">
+<string-name name-style="western">
+<given-names>A. I.</given-names>
+<surname>Vientós‐Plotts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Masseau</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Reinero</surname>
+</string-name>, “<article-title>Comparison of Short‐Versus Long‐Course Antimicrobial Therapy of Uncomplicated Bacterial Pneumonia in Dogs: A Double‐Blinded, Placebo‐Controlled Pilot Study</article-title>,” <source>Animals</source>
+<volume>11</volume>, no. <issue>11</issue> (<year>2021</year>): <fpage>3096</fpage>, <pub-id pub-id-type="doi">10.3390/ani11113096</pub-id>.<pub-id pub-id-type="pmid">34827828</pub-id>
+<pub-id pub-id-type="pmcid">PMC8614313</pub-id></mixed-citation></ref><ref id="vec70042-bib-0032"><label>32</label><mixed-citation publication-type="book" id="vec70042-cite-0032">
+<string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Hanel</surname>
+</string-name> and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Hansen</surname>
+</string-name>, “<part-title>Pneumonia</part-title>,” in <source>Kirk's Current Veterinary Therapy XV</source>, ed. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Bonagura</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Twedt</surname>
+</string-name>
+</person-group> (<publisher-name>Elsevier</publisher-name>, <year>2014</year>), <fpage>687</fpage>–<lpage>688</lpage>.</mixed-citation></ref><ref id="vec70042-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vec70042-cite-0033">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Dear</surname>
+</string-name>, “<article-title>Bacterial Pneumonia in Dogs and Cats</article-title>,” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>44</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>143</fpage>–<lpage>159</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2013.09.003</pub-id>.<pub-id pub-id-type="pmid">24268339</pub-id>
+<pub-id pub-id-type="pmcid">PMC7114586</pub-id></mixed-citation></ref><ref id="vec70042-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vec70042-cite-0034">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Nagatomo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Shimizu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Higashiyama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kuroki</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hamana</surname>
+</string-name>, “<article-title>Antibody Response to <italic toggle="yes">Mycoplasma bovis</italic> of Calves Introduced in Farms Contaminated With the Organism</article-title>,” <source>Journal of Veterinary Medical Science</source>
+<volume>58</volume>, no. <issue>9</issue> (<year>1996</year>): <fpage>912</fpage>–<lpage>920</lpage>, <pub-id pub-id-type="doi">10.1292/jvms.58.919</pub-id>.<pub-id pub-id-type="pmid">8898294</pub-id></mixed-citation></ref><ref id="vec70042-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vec70042-cite-0035">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rodrigues</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Giraud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bolen</surname>
+</string-name>, et al., “<article-title>Antimicrobial Discontinuation in Dogs With Acute Aspiration Pneumonia Based on Clinical Improvement and Normalization of C‐Reactive Protein Concentration</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>36</volume>, no. <issue>3</issue> (<year>2022</year>): <fpage>1082</fpage>–<lpage>1088</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.16405</pub-id>.<pub-id pub-id-type="pmid">35348224</pub-id>
+<pub-id pub-id-type="pmcid">PMC9151469</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

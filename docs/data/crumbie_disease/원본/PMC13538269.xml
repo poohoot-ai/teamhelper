@@ -1,0 +1,984 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="rda70281" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Reprod Domest Anim</journal-id><journal-id journal-id-type="iso-abbrev">Reprod Domest Anim</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9015668</journal-id><journal-id journal-id-type="publisher-id">RDA</journal-id><journal-title-group><journal-title>Reproduction in Domestic Animals = Zuchthygiene</journal-title></journal-title-group><issn pub-type="ppub">0936-6768</issn><issn pub-type="epub">1439-0531</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13538269</article-id><article-id pub-id-type="pmcid-ver">PMC13538269.1</article-id><article-id pub-id-type="pmcaid">13538269</article-id><article-id pub-id-type="pmcaiid">13538269</article-id><article-id pub-id-type="pmid">42686673</article-id><article-id pub-id-type="doi">10.1111/rda.70281</article-id><article-id pub-id-type="publisher-id">RDA70281</article-id><article-id pub-id-type="other">6578054</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Uterine Dysfunctions in Non‐Pregnant and Pregnant Small Animals</article-title></title-group><contrib-group><contrib id="rda70281-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Goericke‐Pesch</surname><given-names initials="S">Sandra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4327-9780</contrib-id><xref rid="rda70281-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>sandra.goericke-pesch@tiho-hannover.de</email></address></contrib></contrib-group><aff id="rda70281-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Unit for Reproductive Medicine – Clinic for Small Animals</named-content>
+<institution>University of Veterinary Medicine Hannover, Foundation</institution>
+<city>Hannover</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Sandra Goericke‐Pesch (<email>sandra.goericke-pesch@tiho-hannover.de</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>02</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>9</month><year>2026</year></pub-date><volume>61</volume><issue>Suppl 2</issue><issue-id pub-id-type="pmc-issue-id">520826</issue-id><issue-id pub-id-type="doi">10.1111/rda.v61.s2</issue-id><issue-title content-type="special-issue-title">Special Issue: Proceedings of the Joint 29th Annual European Society for Domestic Animal Reproduction (ESDAR) Conference &amp; 4th European College of Animal Reproduction (ECAR) Symposium, 17–19 September 2026, Olsztyn, Poland</issue-title><elocation-id>e70281</elocation-id><history><date date-type="rev-recd"><day>07</day><month>7</month><year>2026</year></date><date date-type="received"><day>02</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>10</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>09</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-04 09:46:34.267"><day>04</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Reproduction in Domestic Animals</italic> published by Wiley‐VCH GmbH.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="RDA-61-e70281.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:RDA-61-e70281.pdf"/><abstract><title>ABSTRACT</title><p>Various uterine dysfunctions in non‐pregnant and pregnant dogs and cats exist and can have a significant impact on the animal's health and welfare, as well as the offspring in case of pregnant and postpartum animals. This article aims to provide an overview, focusing on pyometra, endometritis, and uterine inertia, mainly in dogs.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="rda70281-kwd-0001">endometritis</kwd><kwd id="rda70281-kwd-0002">pyometra</kwd><kwd id="rda70281-kwd-0003">subinvolution of placental sites</kwd><kwd id="rda70281-kwd-0004">uterine inertia</kwd></kwd-group><counts><fig-count count="0"/><table-count count="0"/><page-count count="6"/><word-count count="5400"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.6 mode:remove_FC converted:02.09.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="rda70281-body-0001"><sec id="rda70281-sec-0001"><label>1</label><title>Introduction</title><p>Various uterine dysfunctions in non‐pregnant and pregnant dogs and cats exist and can have a significant impact on the animal's health and welfare. In pregnant and postpartum animals, they additionally carry a significant risk for the offspring.</p><p>Pyometra is the most common uterine disease in non‐pregnant dogs and cats. Cystic endometrial hyperplasia (CEH), the cystic dilatation of the endometrial glands, is often considered a pre‐stage of pyometra. Nevertheless, CEH can also occur independently. Its frequency increases with increasing age (Moxon et al. <xref rid="rda70281-bib-0053" ref-type="bibr">2016</xref>; Reusche et al. <xref rid="rda70281-bib-0060" ref-type="bibr">2018</xref>), often concomitant with ovarian pathologies, such as follicular cysts or granulosa cell tumours. Because of CEH, but also independently sterile fluid might accumulate in the uterus causing mucometra, hydrometra, or haemometra. These pathologies are often associated with no or mild clinical signs, especially when infection is absent (Fransson et al. <xref rid="rda70281-bib-0022" ref-type="bibr">2004</xref>; Hagman et al. <xref rid="rda70281-bib-0036" ref-type="bibr">2006</xref>). A very specific condition is the pseudoplacentational endometrial hyperplasia (PEH) that is characterized by uterine lesions similar to placentation sites occurring during luteal phase due to unknown aetiology (Gifford et al. <xref rid="rda70281-bib-0028" ref-type="bibr">2014</xref>). During ultrasound examination, this finding can be misinterpreted with pregnancy; however, no embryo is visible (Bracco et al. <xref rid="rda70281-bib-0008" ref-type="bibr">2026</xref>). Endometritis, the inflammation of the uterine mucosa not extending beyond the stratum spongiosum, is another important dysfunction of the non‐pregnant uterus. Subclinical endometritis is likely the most underdiagnosed cause for sub‐ and infertility in dogs and cats (Fontbonne et al. <xref rid="rda70281-bib-0021" ref-type="bibr">2020</xref>). Furthermore, uterine neoplasia is related to uterine dysfunction in non‐pregnant small animals.</p><p>Postpartum metritis (PPM) and subinvolution of placental sites (SIPS) are characteristic postpartum diseases. PPM typically occurs 1 week after parturition (Gonzales <xref rid="rda70281-bib-0029" ref-type="bibr">2018</xref>; Lection et al. <xref rid="rda70281-bib-0045" ref-type="bibr">2021</xref>), is infectious and can be life‐threatening due to septicaemia. SIPS, the prolonged sanguineous vaginal discharge post‐partum due to persisting and invading fetal cells in the placental sites, is usually non‐infectious and spontaneous recovery is common, despite various treatment options have been described: ecbolic drugs (oxytocin, prostaglandin (PG) F2α, ergot alkaloids), antibiotics and progestins (Sontas et al. <xref rid="rda70281-bib-0065" ref-type="bibr">2011</xref>; Voorhorst et al. <xref rid="rda70281-bib-0072" ref-type="bibr">2013</xref>). Beyond clinical findings and vaginal cytology (PPM: neutrophils; SIPS: trophoblast‐like cells), ultrasound is the diagnostic of choice (Bracco et al. <xref rid="rda70281-bib-0008" ref-type="bibr">2026</xref>). Uterine prolapse is common during or right after parturition, especially in cats (Biddle and Macintire <xref rid="rda70281-bib-0007" ref-type="bibr">2000</xref>; Davidson and Barber <xref rid="rda70281-bib-0013" ref-type="bibr">2017</xref>), but has also been described in a non‐pregnant dog and cat (Greiling et al. <xref rid="rda70281-bib-0030" ref-type="bibr">2023</xref>; Valentine et al. <xref rid="rda70281-bib-0071" ref-type="bibr">2016</xref>).</p><p>In the following, pyometra, endometritis, and uterine inertia will be reviewed in more detail, focusing mainly on dogs.</p></sec><sec id="rda70281-sec-0002"><label>2</label><title>Pyometra</title><p>Pyometra is the most common uterine disease in intact non‐pregnant dogs and cats. It is characterized by a pus accumulation in the uterus and can be life‐threatening. As several comprehensive, also recent reviews exist about pyometra (Hagman <xref rid="rda70281-bib-0031" ref-type="bibr">2018</xref>, <xref rid="rda70281-bib-0032" ref-type="bibr">2022</xref>; Xavier et al. <xref rid="rda70281-bib-0076" ref-type="bibr">2023</xref>), this review only aims to summarize the key features.</p><p>Pyometra generally affects middle‐aged to older bitches and queens; however, a higher frequency is observed in bitches compared to cats. Despite pyometra in bitches being detectable at any time during the estrus cycle, progesterone (P4) plays a key role in the pathophysiology of the development of the disease. Clinical signs typically occur 6–10 weeks after heat in bitches and after ovulation and/or mating in queens. P4 stimulates growth and proliferation as well as secretion of the endometrial glands, cervical closure, suppression of myometrial contractions, and leucocyte inhibition (Hagman <xref rid="rda70281-bib-0033" ref-type="bibr">2023</xref>). Besides hormonal factors, bacteria play an important role in the complex pathogenesis of pyometra. Although various bacteria can be involved and uterine dysbiosis was identified in affected bitches, most often <italic toggle="yes">Escherichia (E.) coli</italic> is found (Hagman <xref rid="rda70281-bib-0033" ref-type="bibr">2023</xref>). Further characterization of the “pyometra <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> strains” revealed a higher prevalence of phylogroup B2 in the uterus and gut compared to healthy animals (Mateus et al. <xref rid="rda70281-bib-0050" ref-type="bibr">2013</xref>). Besides, specific virulence factors, e.g., the gene encoding type P fimbriae (papC), have been postulated to be involved in the pathogenesis (Krekeler et al. <xref rid="rda70281-bib-0044" ref-type="bibr">2013</xref>), and the combination of virulence factors may determine the severity of disease (Lopes et al. <xref rid="rda70281-bib-0048" ref-type="bibr">2021</xref>; Xavier et al. <xref rid="rda70281-bib-0075" ref-type="bibr">2022</xref>). Certain strains with specific virulence factors may be more likely to cause canine pyometra by facilitating tissue colonization and even modifying the uterine environment favouring infection (Xavier et al. <xref rid="rda70281-bib-0076" ref-type="bibr">2023</xref>). In cases of concomitant persistent bacteriuria, whole‐genome sequencing studies indicate that the same <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> clone is causative for both. Camozzi et al. (<xref rid="rda70281-bib-0009" ref-type="bibr">2026</xref>) recently confirmed that the intestinal microbiota are a relevant source of infection in affected bitches, as <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> isolates from the intestinal and reproductive tracts are genetically related. Investigating multi‐drug‐resistant <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> derived from these cases confirms that specific international high‐risk clones exist (Sroithongkham et al. <xref rid="rda70281-bib-0066" ref-type="bibr">2024</xref>). The observation that gut microbiota and diet seem to influence colonization by pyometra‐causing <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> deserves further attention. Possibly, modulating the (gut) microbiota might be an additional option to reduce the risk of development (Xavier et al. <xref rid="rda70281-bib-0075" ref-type="bibr">2022</xref>).</p><p>In both, dogs and cats, breed‐predispositions have been described with additional age‐differences in some dog breeds, i.e., specific breeds suffer from pyometra significantly earlier than the average of dogs and/or other breeds, respectively (Arendt et al. <xref rid="rda70281-bib-0001" ref-type="bibr">2021</xref>; Egenvall et al. <xref rid="rda70281-bib-0016" ref-type="bibr">2001</xref>; Hagman et al. <xref rid="rda70281-bib-0035" ref-type="bibr">2009</xref>; Hagman et al. <xref rid="rda70281-bib-0034" ref-type="bibr">2014</xref>; Jitpean et al. <xref rid="rda70281-bib-0040" ref-type="bibr">2012</xref>; Kenney et al. <xref rid="rda70281-bib-0042" ref-type="bibr">1987</xref>; Niskanen and Thrusfield <xref rid="rda70281-bib-0055" ref-type="bibr">1998</xref>). This suggests possibly even breed‐specific genetic risk factors, such as in Golden Retrievers the region on chromosome 22, localized in the <italic toggle="yes">ABCC4</italic> gene, encoding a prostaglandin transporter (Arendt et al. <xref rid="rda70281-bib-0001" ref-type="bibr">2021</xref>). Beyond those factors, concomitant presence of oestrogens and P4, either by exogenous hormone administration or co‐existence of corpora lutea and follicular cysts, is considered to be associated with an increased risk (Hagman et al. <xref rid="rda70281-bib-0037" ref-type="bibr">2011</xref>; Ström Holst et al. <xref rid="rda70281-bib-0068" ref-type="bibr">2001</xref>). CEH can predispose to pyometra, but can also occur independently (Schlafer and Gifford <xref rid="rda70281-bib-0063" ref-type="bibr">2008</xref>).</p><p>Clinical signs are quite variable and only partly depend on the degree of uterine distension related to the disease. Whereas the diagnosis in open‐cervix pyometra is straightforward, it might be more challenging in closed‐cervix pyometra, lacking the characteristic putrid and/or hemorrhagic vaginal discharge. Severe illness and septicemia are more common in case of closed cervix, but the outcome does not differ (Jitpean et al. <xref rid="rda70281-bib-0039" ref-type="bibr">2017</xref>). As all patients can rapidly deteriorate, seeking veterinary advice and intervention rapidly is strongly recommended. Surgical ovariohysterectomy remains the treatment of choice, especially in cases with severely disturbed general condition and/or concomitant disease (e.g., follicular cysts, CEH). Medical options, especially the use of antiprogestins with/without concomitant administration of prostaglandin (PG) F2 <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mi>α</mml:mi></mml:mrow></mml:mrow></mml:math> may be an option in bitches with P4 above 2 ng/mL if intended for breeding. Concomitant treatment with antimicrobials is common, no matter if surgical or medical treatment options are chosen. To avoid antimicrobial resistance development and to ensure selection of the appropriate antimicrobial, bacterial culture is recommended. Bertero et al. (Bertero et al. <xref rid="rda70281-bib-0006" ref-type="bibr">2024</xref>) suggested not to change the antibiotic in uncomplicated cases, even if the first choice was not right according to bacterial susceptibility testing. Ylhäinen et al. (Ylhäinen et al. <xref rid="rda70281-bib-0077" ref-type="bibr">2023</xref>; Ylhäinen et al. <xref rid="rda70281-bib-0078" ref-type="bibr">2025</xref>) even postulated that a single perioperative IV dose of sulfadoxine‐trimethoprim appears to be sufficient for preventing postoperative surgical site infections in uncomplicated pyometra cases as additional 5 days treatment of post operative sulfadiazine‐trimethoprim PO was not superior to a single perioperative treatment. New treatment options might also include biofilm disruptors as relevant <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> strains produce biofilms in vitro and in vivo (Fiamengo et al. <xref rid="rda70281-bib-0019" ref-type="bibr">2020</xref>).</p></sec><sec id="rda70281-sec-0003"><label>3</label><title>Endometritis</title><p>Despite endometritis has been investigated in detail in various species, knowledge in dogs and especially cats is still limited: Similar to other species, acute endometritis is characterized by neutrophils in the endometrium, presence of hyperemia, vascular congestion, and/or stromal edema. In subacute endometritis, edema, polymorphonuclear, and mononuclear cells are found, whereas chronic endometritis reveals lymphocytes, plasma cells, and macrophages in the endometrium as well as interstitial fibrosis (Garcia Mitacek et al. <xref rid="rda70281-bib-0025" ref-type="bibr">2017</xref>; Gifford et al. <xref rid="rda70281-bib-0028" ref-type="bibr">2014</xref>; Praderio et al. <xref rid="rda70281-bib-0056" ref-type="bibr">2019</xref>; Schlafer <xref rid="rda70281-bib-0062" ref-type="bibr">2012</xref>). Endometritis is often hypothesized to be one of the most common causes for sub‐ and infertility in dogs and cats: Evaluating 399 canine uterine biopsies for reproductive health control or because of subfertility, 42.6% of cases suffered from endometritis, with 52.4% of these cases being considered chronic. CEH was the second most common diagnosis (33.3%) (Gifford et al. <xref rid="rda70281-bib-0028" ref-type="bibr">2014</xref>), supporting also its role in canine sub‐ and infertility.</p><p>Exposure to semen and bacterial contamination from the vagina, after e.g., faecal contamination, insemination, parturition or abortion are possibly involved in the aetiology. The immunosuppressive mode of P4 action, reduced leucocyte migration and the absence of bacteria‐neutralizing uterine secretions (Dhaliwal et al. <xref rid="rda70281-bib-0014" ref-type="bibr">2001</xref>) combined with the canine specific sustained P4 exposure after heat independent of mating might explain the relatively high incidences. Prolonged uterine fluid retention after mating visible during ultrasound examination indicates reduced uterine clearance and is a good marker for (subclinical) endometritis (Fontbonne et al. <xref rid="rda70281-bib-0021" ref-type="bibr">2020</xref>; Freeman et al. <xref rid="rda70281-bib-0023" ref-type="bibr">2013</xref>), especially with preexisting uterine conditions as CEH (England et al. <xref rid="rda70281-bib-0018" ref-type="bibr">2021</xref>). The fluid was shown to reduce sperm attachment and fertilization rates. The direct diagnosis requires sampling from the uterus, either transcervically by endoscope (Arioni et al. <xref rid="rda70281-bib-0002" ref-type="bibr">2025</xref>; Fontaine et al. <xref rid="rda70281-bib-0020" ref-type="bibr">2009</xref>; Watts et al. <xref rid="rda70281-bib-0074" ref-type="bibr">1998</xref>; Watts and Wright <xref rid="rda70281-bib-0073" ref-type="bibr">1995</xref>) or by surgery (biopsy) (Mir et al. <xref rid="rda70281-bib-0051" ref-type="bibr">2013</xref>), with the latter being considered golden standard. For identification of clinically “silent” endometritis, gene expression analysis of <italic toggle="yes">leucocyte inhibitory factor, progesterone receptor (PGR</italic>) and <italic toggle="yes">Interleukin‐6</italic> using transcervical lavage‐derived endometrial cells have been proposed as powerful potential molecular markers (Mitacek et al. <xref rid="rda70281-bib-0052" ref-type="bibr">2023</xref>).</p><p>To prevent significant inflammatory changes after mating, prophylactic administration of trimethoprim‐sulfonamides in predisposed CEH bitches was suggested (England et al. <xref rid="rda70281-bib-0017" ref-type="bibr">2012</xref>) similar to prophylactic use of NSAIDS to subdue inflammation (England et al. <xref rid="rda70281-bib-0018" ref-type="bibr">2021</xref>; Roos‐Pichenot and Zakošek Pipan <xref rid="rda70281-bib-0061" ref-type="bibr">2025</xref>). Despite treatment options are not evidence‐based, it seems unquestionable that early identification and suppression of the inflammation are key factors to prevent permanent infertility. Treatment with cyclooxygenase2‐inhibitors should be initiated only after ovulation, as this enzyme is crucial for ovulation in many species (Gaytan et al. <xref rid="rda70281-bib-0027" ref-type="bibr">2006</xref>). A case report in the dog showed a temporary P4 drop following a single meloxicam injection in the periovulatory period, without, however, a long‐term effect on P4 and establishment of pregnancy (Dzieciol et al. <xref rid="rda70281-bib-0015" ref-type="bibr">2022</xref>).</p></sec><sec id="rda70281-sec-0004"><label>4</label><title>Uterine Inertia—A Specific Dysfunction During Parturition</title><p>Disturbances in the complex hormonal regulation of canine parturition can lead to dystocia and uterine inertia (UI), the failure of effective uterine contractions, is with over 70% of cases the most common cause (Darvelid and Linde‐Forsberg <xref rid="rda70281-bib-0011" ref-type="bibr">1994</xref>; Davidson <xref rid="rda70281-bib-0012" ref-type="bibr">2011</xref>). If myometrial contractions are too weak or not triggered at all, expulsion of the puppies fails. Uterine inertia can be further classified as primary or secondary, with differing definitions depending on the author (Davidson <xref rid="rda70281-bib-0012" ref-type="bibr">2011</xref>). Generally, primary uterine inertia (PUI) is defined as the failure or complete absence of sufficient uterine contractions to expel normal sized puppies through a non‐obstructed birth canal. In complete PUI, second stage labor signs are lacking and thus no puppy can be delivered (Linde Forsberg <xref rid="rda70281-bib-0046" ref-type="bibr">2010</xref>). In contrast, in partial or incomplete PUI second stage labor starts normally, but uterine contractions stop before the pup is expelled (Bennett <xref rid="rda70281-bib-0003" ref-type="bibr">1974</xref>). Some authors also extend this definition to the cessation of contractions after the first pups have already been born, but before the entire litter has been expelled (Bennett <xref rid="rda70281-bib-0003" ref-type="bibr">1974</xref>; Darvelid and Linde‐Forsberg <xref rid="rda70281-bib-0011" ref-type="bibr">1994</xref>). Myometrial exhaustion caused by very large litter size is sometimes described as a reason for PUI or secondary uterine inertia (SUI) (Bennett <xref rid="rda70281-bib-0003" ref-type="bibr">1974</xref>; Cornelius et al. <xref rid="rda70281-bib-0010" ref-type="bibr">2019</xref>). SUI occurs when, following a physiological start of parturition, a prolonged phase of uterine contractions causes myometrial fatigue. SUI is usually the consequence of an obstruction of the birth canal (Gaudet <xref rid="rda70281-bib-0026" ref-type="bibr">1985</xref>; Linde Forsberg and Persson <xref rid="rda70281-bib-0047" ref-type="bibr">2007</xref>).</p><p>The underlying aetiology of PUI is considered multifactorial: predispositions of breed (Boxers, Labrador Retrievers, some Terrier breeds (Darvelid and Linde‐Forsberg <xref rid="rda70281-bib-0011" ref-type="bibr">1994</xref>; Linde Forsberg and Persson <xref rid="rda70281-bib-0047" ref-type="bibr">2007</xref>)), increased age and body weight, but also litter size (extremely small or large litters) (Linde Forsberg and Persson <xref rid="rda70281-bib-0047" ref-type="bibr">2007</xref>; Münnich and Küchenmeister <xref rid="rda70281-bib-0054" ref-type="bibr">2009</xref>). Failure of prepartum luteolysis was postulated causative (Bergstrom et al. <xref rid="rda70281-bib-0004" ref-type="bibr">2010</xref>), but was not confirmed by other authors (Davidson <xref rid="rda70281-bib-0012" ref-type="bibr">2011</xref>; Jungmann et al. <xref rid="rda70281-bib-0041" ref-type="bibr">2022</xref>; Tamminen et al. <xref rid="rda70281-bib-0070" ref-type="bibr">2019</xref>). P4 plays, however, without a doubt an important role: <italic toggle="yes">Progesterone receptor</italic> (<italic toggle="yes">PGR</italic>) gene expression was increased in interplacental tissues in PUI compared to obstructive dystocia (OD) (Jungmann et al. <xref rid="rda70281-bib-0041" ref-type="bibr">2022</xref>) possibly pointing towards an increased responsiveness to any remaining P4 and prolonged quiescence state of the myometrium. Additionally, increased <italic toggle="yes">PGR</italic> expression was identified despite unchanged numbers of maternal decidual cells in placentas of PUI bitches compared to placentas of bitches during prepartum luteolysis (Steiner et al. <xref rid="rda70281-bib-0067" ref-type="bibr">2025</xref>) supporting the hypothesis of disrupted P4‐PGR signalling. Besides, no clear relationship between oxytocin, vasopressin, estradiol, cortisol and PGF2α (measured as PGFM) and dystocia as well as UI, respectively, has been established by now (Bergstrom et al. <xref rid="rda70281-bib-0005" ref-type="bibr">2006</xref>; Bergstrom et al. <xref rid="rda70281-bib-0004" ref-type="bibr">2010</xref>; Hollinshead et al. <xref rid="rda70281-bib-0038" ref-type="bibr">2010</xref>; Tamminen et al. <xref rid="rda70281-bib-0070" ref-type="bibr">2019</xref>) and genes related to prostaglandin synthesis and pathways were not altered between PUI and OD (Rempel, Korber, et al. <xref rid="rda70281-bib-0057" ref-type="bibr">2021</xref>; Rempel, Lillevang, et al. <xref rid="rda70281-bib-0058" ref-type="bibr">2021</xref>). The role of the <italic toggle="yes">oxytocin receptor</italic> (<italic toggle="yes">OXTR</italic>) gene expression is controversial (Jungmann et al. <xref rid="rda70281-bib-0041" ref-type="bibr">2022</xref>; Tamminen et al. <xref rid="rda70281-bib-0070" ref-type="bibr">2019</xref>). Other factors possibly involved in the UI aetiology include systemic diseases of the bitch, alterations in calcium metabolism (hypo−/hypercalcemia) and nutritional imbalances (Linde Forsberg and Persson <xref rid="rda70281-bib-0047" ref-type="bibr">2007</xref>; Münnich and Küchenmeister <xref rid="rda70281-bib-0054" ref-type="bibr">2009</xref>). Despite the role of blood calcium concentrations is still unequivocal (Frehner et al. <xref rid="rda70281-bib-0024" ref-type="bibr">2018</xref>; Hollinshead et al. <xref rid="rda70281-bib-0038" ref-type="bibr">2010</xref>; Kraus and Schwab <xref rid="rda70281-bib-0043" ref-type="bibr">1990</xref>), low blood calcium might contribute to the development of UI, especially in small breed dogs (Frehner et al. <xref rid="rda70281-bib-0024" ref-type="bibr">2018</xref>). Defects or rather altered (gene) expressions, e.g., of the <italic toggle="yes">myosin light chain kinase 4 (MLCK4</italic>), the <italic toggle="yes">myosin heavy chain 2</italic> (<italic toggle="yes">MHC2</italic>) and the <italic toggle="yes">protein kinase C (PKC)</italic> have been described (Magnus et al. <xref rid="rda70281-bib-0049" ref-type="bibr">2023</xref>), as well as alterations in cell–cell‐signalling (Rempel et al. <xref rid="rda70281-bib-0059" ref-type="bibr">2022</xref>) – it remains, however, to be clarified, whether this is a cause or a consequence.</p><p>Diagnosis is made by clinical history, and possibly tocodynamometry to monitor uterine activity (Davidson <xref rid="rda70281-bib-0012" ref-type="bibr">2011</xref>; Schröder <xref rid="rda70281-bib-0064" ref-type="bibr">2008</xref>; Tamminen <xref rid="rda70281-bib-0069" ref-type="bibr">2020</xref>). Independent of the dystocia cause, immediate recognition and therapeutical intervention are crucial, as UI presents a severe risk to fetal and maternal health and survival (Darvelid and Linde‐Forsberg <xref rid="rda70281-bib-0011" ref-type="bibr">1994</xref>; Münnich and Küchenmeister <xref rid="rda70281-bib-0054" ref-type="bibr">2009</xref>). As in case of uterine inertia, medical treatment with oxytocin, calcium and/or denaverine hydrochloride often fails; C‐section is often the treatment of choice.</p></sec><sec sec-type="conclusions" id="rda70281-sec-0005"><label>5</label><title>Conclusion</title><p>Uterine dysfunctions in dogs and cats encompass a broad spectrum of disorders that differ in aetiology, clinical presentation, and consequences, yet all have the potential to compromise reproductive performance, maternal health, and offspring survival. While pyometra has been extensively investigated and significant progress has been made in understanding its pathogenesis and optimizing treatment strategies, substantial knowledge gaps remain regarding the pathophysiology, diagnosis, and evidence‐based management of conditions such as endometritis and primary uterine inertia, despite recent advances providing new insights into the mechanisms underlying these disorders and may facilitate the development of improved diagnostic tools and targeted therapeutic approaches. Future studies should focus on elucidating disease mechanisms, establishing standardized diagnostic criteria, and evaluating fertility‐preserving treatment strategies to improve reproductive health and reduce unnecessary antimicrobial use in companion animals.</p></sec><sec id="rda70281-sec-0027"><title>Author Contributions</title><p>Sandra Goericke‐Pesch: writing original draft preparation and finalization.</p></sec><sec sec-type="COI-statement" id="rda70281-sec-0126"><title>Conflicts of Interest</title><p>The author declares no conflicts of interest.</p></sec></body><back><ack id="rda70281-sec-0006"><title>Acknowledgements</title><p>I would like to thank my collaborators, my doctoral and PhD students as well as the master students who contributed to our work on uterine inertia. Besides, I am very grateful to Lea Keul and Beatriz de Melo Justo for their immediate help with the references. Open Access funding enabled and organized by Projekt DEAL.</p></ack><sec sec-type="data-availability" id="rda70281-sec-0008"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="rda70281-bibl-0001"><title>References</title><ref id="rda70281-bib-0001"><mixed-citation publication-type="journal" id="rda70281-cit-0001">
+<string-name name-style="western">
+<surname>Arendt</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ambrosen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fall</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>The ABCC4 Gene Is Associated With Pyometra in Golden Retriever Dogs</article-title>.” <source>Scientific Reports</source>
+<volume>11</volume>, no. <issue>1</issue>: <elocation-id>16647</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-021-95936-1</pub-id>.<pub-id pub-id-type="pmid">34404837</pub-id>
+<pub-id pub-id-type="pmcid">PMC8370986</pub-id></mixed-citation></ref><ref id="rda70281-bib-0002"><mixed-citation publication-type="journal" id="rda70281-cit-0002">
+<string-name name-style="western">
+<surname>Arioni</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Arizmendi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Czernigow</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Diagnostic Value of Endoscopically Guided Transcervical Catheterization for Cytological and Bacteriological Sampling in Canine Endometritis and Normal Uterus</article-title>.” <source>Animal Reproduction Science</source>
+<volume>277</volume>: <elocation-id>107857</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.anireprosci.2025.107857</pub-id>.<pub-id pub-id-type="pmid">40378569</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0003"><mixed-citation publication-type="journal" id="rda70281-cit-0003">
+<string-name name-style="western">
+<surname>Bennett</surname>, <given-names>D.</given-names>
+</string-name>
+<year>1974</year>. “<article-title>Canine Dystocia—a Review of the Literature</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>15</volume>, no. <issue>2</issue>: <fpage>101</fpage>–<lpage>117</lpage>. <pub-id pub-id-type="doi">10.1111/j.1748-5827.1974.tb05667.x</pub-id>.<pub-id pub-id-type="pmid">4615208</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0004"><mixed-citation publication-type="journal" id="rda70281-cit-0004">
+<string-name name-style="western">
+<surname>Bergstrom</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Fransson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Lagerstedt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kindahl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Olsson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Olsson</surname>
+</string-name>. <year>2010</year>. “<article-title>Hormonal Concentrations in Bitches With Primary Uterine Inertia</article-title>.” <source>Theriogenology</source>
+<volume>73</volume>, no. <issue>8</issue>: <fpage>1068</fpage>–<lpage>1075</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2010.01.006</pub-id>.<pub-id pub-id-type="pmid">20172602</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0005"><mixed-citation publication-type="journal" id="rda70281-cit-0005">
+<string-name name-style="western">
+<surname>Bergstrom</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nodtvedt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Lagerstedt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Egenvall</surname>
+</string-name>. <year>2006</year>. “<article-title>Incidence and Breed Predilection for Dystocia and Risk Factors for Cesarean Section in a Swedish Population of Insured Dogs</article-title>.” <source>Veterinary Surgery</source>
+<volume>35</volume>, no. <issue>8</issue>: <fpage>786</fpage>–<lpage>791</lpage>. <pub-id pub-id-type="doi">10.1111/j.1532-950X.2006.00223.x</pub-id>.<pub-id pub-id-type="pmid">17187641</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0006"><mixed-citation publication-type="journal" id="rda70281-cit-0006">
+<string-name name-style="western">
+<surname>Bertero</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Corrò</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Spagnolo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nervo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rota</surname>
+</string-name>. <year>2024</year>. “<article-title>Antimicrobials Administration, Treatment Outcome and Bacterial Susceptibility in Canine Pyometra Cases Subjected to Ovariohysterectomy</article-title>.” <source>Veterinary Journal</source>
+<volume>306</volume>: <elocation-id>106157</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2024.106157</pub-id>.<pub-id pub-id-type="pmid">38866074</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0007"><mixed-citation publication-type="journal" id="rda70281-cit-0007">
+<string-name name-style="western">
+<surname>Biddle</surname>, <given-names>D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>Macintire</surname>
+</string-name>. <year>2000</year>. “<article-title>Obstetrical Emergencies</article-title>.” <source>Clinical Techniques in Small Animal Practice</source>
+<volume>15</volume>, no. <issue>2</issue>: <fpage>88</fpage>–<lpage>93</lpage>. <pub-id pub-id-type="doi">10.1053/svms.2000.6803</pub-id>.<pub-id pub-id-type="pmid">10998821</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0008"><mixed-citation publication-type="journal" id="rda70281-cit-0008">
+<string-name name-style="western">
+<surname>Bracco</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Contri</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Goericke‐Pesch</surname>
+</string-name>. <year>2026</year>. “<article-title>Insights Into Canine Reproductive Health: Ultrasonographic Evaluation of the Uterus‐A Review</article-title>.” <source>Frontiers in Veterinary Science</source>
+<volume>13</volume>: <elocation-id>1717774</elocation-id>. <pub-id pub-id-type="doi">10.3389/fvets.2026.1717774</pub-id>.<pub-id pub-id-type="pmid">41640855</pub-id>
+<pub-id pub-id-type="pmcid">PMC12864133</pub-id></mixed-citation></ref><ref id="rda70281-bib-0009"><mixed-citation publication-type="journal" id="rda70281-cit-0009">
+<string-name name-style="western">
+<surname>Camozzi</surname>, <given-names>M. G. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Waller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. C.</given-names>
+<surname>Castelhano</surname>
+</string-name>, et al. <year>2026</year>. “<article-title>Multidrug Resistance of Bacterial Pathogens in Canine Pyometra</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>67</volume>: <fpage>627</fpage>–<lpage>634</lpage>. <pub-id pub-id-type="doi">10.1111/jsap.70110</pub-id>.<pub-id pub-id-type="pmid">41834532</pub-id>
+<pub-id pub-id-type="pmcid">PMC13327223</pub-id></mixed-citation></ref><ref id="rda70281-bib-0010"><mixed-citation publication-type="journal" id="rda70281-cit-0010">
+<string-name name-style="western">
+<surname>Cornelius</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moxon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Russenberger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Havlena</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Cheong</surname>
+</string-name>. <year>2019</year>. “<article-title>Identifying Risk Factors for Canine Dystocia and Stillbirths</article-title>.” <source>Theriogenology</source>
+<volume>128</volume>: <fpage>201</fpage>–<lpage>206</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2019.02.009</pub-id>.<pub-id pub-id-type="pmid">30784806</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0011"><mixed-citation publication-type="journal" id="rda70281-cit-0011">
+<string-name name-style="western">
+<surname>Darvelid</surname>, <given-names>A. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Linde‐Forsberg</surname>
+</string-name>. <year>1994</year>. “<article-title>Dystocia in the Bitch ‐ a Retrospective Study of 182 Cases</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>35</volume>, no. <issue>8</issue>: <fpage>402</fpage>–<lpage>407</lpage>. <pub-id pub-id-type="doi">10.1111/j.1748-5827.1994.tb03863.x</pub-id>.</mixed-citation></ref><ref id="rda70281-bib-0012"><mixed-citation publication-type="journal" id="rda70281-cit-0012">
+<string-name name-style="western">
+<surname>Davidson</surname>, <given-names>A. P.</given-names>
+</string-name>
+<year>2011</year>. “<article-title>Primary Uterine Inertia in Four Labrador Bitches</article-title>.” <source>Journal of the American Animal Hospital Association</source>
+<volume>47</volume>, no. <issue>2</issue>: <fpage>83</fpage>–<lpage>88</lpage>. <pub-id pub-id-type="doi">10.5326/JAAHA-MS-5122</pub-id>.<pub-id pub-id-type="pmid">21311077</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0013"><mixed-citation publication-type="journal" id="rda70281-cit-0013">
+<string-name name-style="western">
+<surname>Davidson</surname>, <given-names>E. R. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Barber</surname>
+</string-name>. <year>2017</year>. “<article-title>A Gartner Duct Cyst Masquerading as Anterior Vaginal Prolapse</article-title>.” <source>Obstetrics and Gynecology</source>
+<volume>130</volume>, no. <issue>5</issue>: <fpage>1039</fpage>–<lpage>1041</lpage>. <pub-id pub-id-type="doi">10.1097/AOG.0000000000002315</pub-id>.<pub-id pub-id-type="pmid">29016495</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0014"><mixed-citation publication-type="journal" id="rda70281-cit-0014">
+<string-name name-style="western">
+<surname>Dhaliwal</surname>, <given-names>G. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. D.</given-names>
+<surname>Murray</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Woldehiwet</surname>
+</string-name>. <year>2001</year>. “<article-title>Some Aspects of Immunology of the Bovine Uterus Related to Treatments for Endometritis</article-title>.” <source>Animal Reproduction Science</source>
+<volume>67</volume>, no. <issue>3–4</issue>: <fpage>135</fpage>–<lpage>152</lpage>. <pub-id pub-id-type="doi">10.1016/s0378-4320(01)00124-5</pub-id>.<pub-id pub-id-type="pmid">11530260</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0015"><mixed-citation publication-type="journal" id="rda70281-cit-0015">
+<string-name name-style="western">
+<surname>Dzieciol</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Szpaczek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Uchanska</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Nizanski</surname>
+</string-name>. <year>2022</year>. “<article-title>Influence of a Single Dose of Meloxicam Administrated During Canine Estrus on Progesterone Concentration and Fertility‐A Clinical Case Study</article-title>.” <source>Animals (Basel)</source>
+<volume>12</volume>, no. <issue>5</issue>: <elocation-id>655</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani12050655</pub-id>.<pub-id pub-id-type="pmid">35268223</pub-id>
+<pub-id pub-id-type="pmcid">PMC8909687</pub-id></mixed-citation></ref><ref id="rda70281-bib-0016"><mixed-citation publication-type="journal" id="rda70281-cit-0016">
+<string-name name-style="western">
+<surname>Egenvall</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hagman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. N.</given-names>
+<surname>Bonnett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hedhammar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Olson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Lagerstedt</surname>
+</string-name>. <year>2001</year>. “<article-title>Breed Risk of Pyometra in Insured Dogs in Sweden</article-title>.” <source>Journal of Veterinary Internal Medicine</source>
+<volume>15</volume>, no. <issue>6</issue>: <fpage>530</fpage>–<lpage>538</lpage>. <pub-id pub-id-type="doi">10.1892/0891-6640(2001)015&lt;0530:bropii&gt;2.3.co;2</pub-id>.<pub-id pub-id-type="pmid">11817057</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0017"><mixed-citation publication-type="journal" id="rda70281-cit-0017">
+<string-name name-style="western">
+<surname>England</surname>, <given-names>G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moxon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Freeman</surname>
+</string-name>. <year>2012</year>. “<article-title>Delayed Uterine Fluid Clearance and Reduced Uterine Perfusion in Bitches With Endometrial Hyperplasia and Clinical Management With Postmating Antibiotic</article-title>.” <source>Theriogenology</source>
+<volume>78</volume>, no. <issue>7</issue>: <fpage>1611</fpage>–<lpage>1617</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2012.07.009</pub-id>.<pub-id pub-id-type="pmid">22980089</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0018"><mixed-citation publication-type="journal" id="rda70281-cit-0018">
+<string-name name-style="western">
+<surname>England</surname>, <given-names>G. C. W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Rijsselaere</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Campbell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moxon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Freeman</surname>
+</string-name>. <year>2021</year>. “<article-title>Normal and Abnormal Response to Sperm Deposition in Female Dogs: A Review and New Hypotheses for Endometritis</article-title>.” <source>Theriogenology</source>
+<volume>159</volume>: <fpage>176</fpage>–<lpage>183</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2020.10.013</pub-id>.<pub-id pub-id-type="pmid">33160112</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0019"><mixed-citation publication-type="journal" id="rda70281-cit-0019">
+<string-name name-style="western">
+<surname>Fiamengo</surname>, <given-names>T. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. E.</given-names>
+<surname>Runcan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Premanandan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Blawut</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Coutinho da Silva</surname>
+</string-name>. <year>2020</year>. “<article-title>Evaluation of Biofilm Production by <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> Isolated From Clinical Cases of Canine Pyometra</article-title>.” <source>Topics in Companion Animal Medicine</source>
+<volume>39</volume>: <elocation-id>100429</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.tcam.2020.100429</pub-id>.<pub-id pub-id-type="pmid">32482286</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0020"><mixed-citation publication-type="journal" id="rda70281-cit-0020">
+<string-name name-style="western">
+<surname>Fontaine</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Levy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Grellet</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>Diagnosis of Endometritis in the Bitch: A New Approach</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>44</volume>, no. <issue>Suppl 2</issue>: <fpage>196</fpage>–<lpage>199</lpage>. <pub-id pub-id-type="doi">10.1111/j.1439-0531.2009.01376.x</pub-id>.<pub-id pub-id-type="pmid">19754567</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0021"><mixed-citation publication-type="journal" id="rda70281-cit-0021">
+<string-name name-style="western">
+<surname>Fontbonne</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Prochowska</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Niewiadomska</surname>
+</string-name>. <year>2020</year>. “<article-title>Infertility in Purebred Cats ‐ A Review of the Potential Causes</article-title>.” <source>Theriogenology</source>
+<volume>158</volume>: <fpage>339</fpage>–<lpage>345</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2020.09.032</pub-id>.<pub-id pub-id-type="pmid">33038819</pub-id>
+<pub-id pub-id-type="pmcid">PMC7521919</pub-id></mixed-citation></ref><ref id="rda70281-bib-0022"><mixed-citation publication-type="journal" id="rda70281-cit-0022">
+<string-name name-style="western">
+<surname>Fransson</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Karlstam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bergstrom</surname>
+</string-name>, et al. <year>2004</year>. “<article-title>C‐Reactive Protein in the Differentiation of Pyometra From Cystic Endometrial Hyperplasia/Mucometra in Dogs</article-title>.” <source>Journal of the American Animal Hospital Association</source>
+<volume>40</volume>, no. <issue>5</issue>: <fpage>391</fpage>–<lpage>399</lpage>. <pub-id pub-id-type="doi">10.5326/0400391</pub-id>.<pub-id pub-id-type="pmid">15347619</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0023"><mixed-citation publication-type="journal" id="rda70281-cit-0023">
+<string-name name-style="western">
+<surname>Freeman</surname>, <given-names>S. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Green</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. C.</given-names>
+<surname>England</surname>
+</string-name>. <year>2013</year>. “<article-title>Prevalence and Effect of Uterine Luminal Free Fluid on Pregnancy and Litter Size in Bitches</article-title>.” <source>Theriogenology</source>
+<volume>80</volume>, no. <issue>2</issue>: <fpage>73</fpage>–<lpage>76</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2013.03.024</pub-id>.<pub-id pub-id-type="pmid">23622942</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0024"><mixed-citation publication-type="journal" id="rda70281-cit-0024">
+<string-name name-style="western">
+<surname>Frehner</surname>, <given-names>B. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I. M.</given-names>
+<surname>Reichler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Keller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Goericke‐Pesch</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Balogh</surname>
+</string-name>. <year>2018</year>. “<article-title>Blood Calcium, Glucose and Haematology Profiles of Parturient Bitches Diagnosed With Uterine Inertia or Obstructive Dystocia</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>53</volume>, no. <issue>3</issue>: <fpage>680</fpage>–<lpage>687</lpage>. <pub-id pub-id-type="doi">10.1111/rda.13157</pub-id>.<pub-id pub-id-type="pmid">29537114</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0025"><mixed-citation publication-type="journal" id="rda70281-cit-0025">
+<string-name name-style="western">
+<surname>Garcia Mitacek</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Praderio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Stornelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>de la Sota</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Stornelli</surname>
+</string-name>. <year>2017</year>. “<article-title>Prostaglandin Synthesis Enzymes' Gene Transcription in Bitches With Endometritis</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>52</volume>, no. <issue>Suppl 2</issue>: <fpage>298</fpage>–<lpage>302</lpage>. <pub-id pub-id-type="doi">10.1111/rda.12950</pub-id>.<pub-id pub-id-type="pmid">28402056</pub-id></mixed-citation></ref><ref id="rda70281-bib-0026"><mixed-citation publication-type="journal" id="rda70281-cit-0026">
+<string-name name-style="western">
+<surname>Gaudet</surname>, <given-names>D. A.</given-names>
+</string-name>
+<year>1985</year>. “<article-title>Retrospective Study of 128 Cases of Canine Dystocia</article-title>.” <source>Journal of the American Animal Hospital Association</source>
+<volume>21</volume>, no. <issue>6</issue>: <fpage>813</fpage>–<lpage>818</lpage>.</mixed-citation></ref><ref id="rda70281-bib-0027"><mixed-citation publication-type="journal" id="rda70281-cit-0027">
+<string-name name-style="western">
+<surname>Gaytan</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Morales</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bellido</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Sanchez‐Criado</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gaytan</surname>
+</string-name>. <year>2006</year>. “<article-title>Non‐Steroidal Anti‐Inflammatory Drugs (NSAIDs) and Ovulation: Lessons From Morphology</article-title>.” <source>Histology and Histopathology</source>
+<volume>21</volume>, no. <issue>5</issue>: <fpage>541</fpage>–<lpage>556</lpage>. <pub-id pub-id-type="doi">10.14670/HH-21.541</pub-id>.<pub-id pub-id-type="pmid">16493584</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0028"><mixed-citation publication-type="journal" id="rda70281-cit-0028">
+<string-name name-style="western">
+<surname>Gifford</surname>, <given-names>A. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Scarlett</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Schlafer</surname>
+</string-name>. <year>2014</year>. “<article-title>Histopathologic Findings in Uterine Biopsy Samples From Subfertile Bitches: 399 Cases (1990‐2005)</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>244</volume>, no. <issue>2</issue>: <fpage>180</fpage>–<lpage>186</lpage>. <pub-id pub-id-type="doi">10.2460/javma.244.2.180</pub-id>.<pub-id pub-id-type="pmid">24378027</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0029"><mixed-citation publication-type="journal" id="rda70281-cit-0029">
+<string-name name-style="western">
+<surname>Gonzales</surname>, <given-names>K.</given-names>
+</string-name>
+<year>2018</year>. “<article-title>Periparturient Diseases in the Dam</article-title>.” <source>Veterinary Clinics of North America. Small Animal Practice</source>
+<volume>48</volume>, no. <issue>4</issue>: <fpage>663</fpage>–<lpage>681</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2018.02.010</pub-id>.<pub-id pub-id-type="pmid">29685518</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0030"><mixed-citation publication-type="journal" id="rda70281-cit-0030">
+<string-name name-style="western">
+<surname>Greiling</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Packeiser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Gerhauser</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Goericke‐Pesch</surname>
+</string-name>. <year>2023</year>. “<article-title>Uterine Prolapse in a Non‐Pregnant Bitch</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>58</volume>, no. <issue>12</issue>: <fpage>1773</fpage>–<lpage>1776</lpage>. <pub-id pub-id-type="doi">10.1111/rda.14495</pub-id>.<pub-id pub-id-type="pmid">37888850</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0031"><mixed-citation publication-type="journal" id="rda70281-cit-0031">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>
+<year>2018</year>. “<article-title>Pyometra in Small Animals</article-title>.” <source>Veterinary Clinics of North America. Small Animal Practice</source>
+<volume>48</volume>, no. <issue>4</issue>: <fpage>639</fpage>–<lpage>661</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2018.03.001</pub-id>.<pub-id pub-id-type="pmid">29933767</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0032"><mixed-citation publication-type="journal" id="rda70281-cit-0032">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>Pyometra in Small Animals 2.0</article-title>.” <source>Veterinary Clinics of North America. Small Animal Practice</source>
+<volume>52</volume>, no. <issue>3</issue>: <fpage>631</fpage>–<lpage>657</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2022.01.004</pub-id>.<pub-id pub-id-type="pmid">35465903</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0033"><mixed-citation publication-type="journal" id="rda70281-cit-0033">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>
+<year>2023</year>. “<article-title>Pyometra in Small Animals 3.0</article-title>.” <source>Veterinary Clinics of North America. Small Animal Practice</source>
+<volume>53</volume>, no. <issue>5</issue>: <fpage>1223</fpage>–<lpage>1254</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2023.04.009</pub-id>.<pub-id pub-id-type="pmid">37270345</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0034"><mixed-citation publication-type="journal" id="rda70281-cit-0034">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. S.</given-names>
+<surname>Holst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Möller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Egenvall</surname>
+</string-name>. <year>2014</year>. “<article-title>Incidence of Pyometra in Swedish Insured Cats</article-title>.” <source>Theriogenology</source>
+<volume>82</volume>, no. <issue>1</issue>: <fpage>114</fpage>–<lpage>120</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2014.03.007</pub-id>.<pub-id pub-id-type="pmid">24726694</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0035"><mixed-citation publication-type="journal" id="rda70281-cit-0035">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Karlstam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Persson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kindahl</surname>
+</string-name>. <year>2009</year>. “<article-title>Plasma PGF 2 Alpha Metabolite Levels in Cats With Uterine Disease</article-title>.” <source>Theriogenology</source>
+<volume>72</volume>, no. <issue>9</issue>: <fpage>1180</fpage>–<lpage>1187</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2009.06.032</pub-id>.<pub-id pub-id-type="pmid">19748114</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0036"><mixed-citation publication-type="journal" id="rda70281-cit-0036">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kindahl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Fransson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bergström</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. S.</given-names>
+<surname>Holst</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Lagerstedt</surname>
+</string-name>. <year>2006</year>. “<article-title>Differentiation Between Pyometra and Cystic Endometrial Hyperplasia/Mucometra in Bitches by Prostaglandin F2alpha Metabolite Analysis</article-title>.” <source>Theriogenology</source>
+<volume>66</volume>, no. <issue>2</issue>: <fpage>198</fpage>–<lpage>206</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2005.11.002</pub-id>.<pub-id pub-id-type="pmid">16375957</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0037"><mixed-citation publication-type="journal" id="rda70281-cit-0037">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Lagerstedt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Å.</given-names>
+<surname>Hedhammar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Egenvall</surname>
+</string-name>. <year>2011</year>. “<article-title>A Breed‐Matched Case‐Control Study of Potential Risk‐Factors for Canine Pyometra</article-title>.” <source>Theriogenology</source>
+<volume>75</volume>, no. <issue>7</issue>: <fpage>1251</fpage>–<lpage>1257</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2010.11.038</pub-id>.<pub-id pub-id-type="pmid">21196041</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0038"><mixed-citation publication-type="journal" id="rda70281-cit-0038">
+<string-name name-style="western">
+<surname>Hollinshead</surname>, <given-names>F. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Hanlon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. O.</given-names>
+<surname>Gilbert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Verstegen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Krekeler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Volkmann</surname>
+</string-name>. <year>2010</year>. “<article-title>Calcium, Parathyroid Hormone, Oxytocin and pH Profiles in the Whelping Bitch</article-title>.” <source>Theriogenology</source>
+<volume>73</volume>, no. <issue>9</issue>: <fpage>1276</fpage>–<lpage>1283</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2009.12.008</pub-id>.<pub-id pub-id-type="pmid">20171720</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0039"><mixed-citation publication-type="journal" id="rda70281-cit-0039">
+<string-name name-style="western">
+<surname>Jitpean</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ambrosen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Emanuelson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hagman</surname>
+</string-name>. <year>2017</year>. “<article-title>Closed Cervix Is Associated With More Severe Illness in Dogs With Pyometra</article-title>.” <source>BMC Veterinary Research</source>
+<volume>13</volume>, no. <issue>1</issue>: <elocation-id>11</elocation-id>. <pub-id pub-id-type="doi">10.1186/s12917-016-0924-0</pub-id>.<pub-id pub-id-type="pmid">28056957</pub-id>
+<pub-id pub-id-type="pmcid">PMC5217653</pub-id></mixed-citation></ref><ref id="rda70281-bib-0040"><mixed-citation publication-type="journal" id="rda70281-cit-0040">
+<string-name name-style="western">
+<surname>Jitpean</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hagman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Strom Holst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. V.</given-names>
+<surname>Hoglund</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pettersson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Egenvall</surname>
+</string-name>. <year>2012</year>. “<article-title>Breed Variations in the Incidence of Pyometra and Mammary Tumours in Swedish Dogs</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>47</volume>, no. <issue>Suppl 6</issue>: <fpage>347</fpage>–<lpage>350</lpage>. <pub-id pub-id-type="doi">10.1111/rda.12103</pub-id>.<pub-id pub-id-type="pmid">23279535</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0041"><mixed-citation publication-type="journal" id="rda70281-cit-0041">
+<string-name name-style="western">
+<surname>Jungmann</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. G.</given-names>
+<surname>Houghton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. G.</given-names>
+<surname>Nielsen</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Involvement of Oxytocin and Progesterone Receptor Expression in the Etiology of Canine Uterine Inertia</article-title>.” <source>International Journal of Molecular Sciences</source>
+<volume>23</volume>, no. <issue>21</issue>: <elocation-id>13601</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms232113601</pub-id>.<pub-id pub-id-type="pmid">36362391</pub-id>
+<pub-id pub-id-type="pmcid">PMC9653816</pub-id></mixed-citation></ref><ref id="rda70281-bib-0042"><mixed-citation publication-type="journal" id="rda70281-cit-0042">
+<string-name name-style="western">
+<surname>Kenney</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. T.</given-names>
+<surname>Matthiesen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. O.</given-names>
+<surname>Brown</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Bradley</surname>
+</string-name>. <year>1987</year>. “<article-title>Pyometra in Cats: 183 Cases (1979‐1984)</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>191</volume>, no. <issue>9</issue>: <fpage>1130</fpage>–<lpage>1132</lpage>.<pub-id pub-id-type="pmid">3693035</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0043"><mixed-citation publication-type="journal" id="rda70281-cit-0043">
+<string-name name-style="western">
+<surname>Kraus</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schwab</surname>
+</string-name>. <year>1990</year>. “<article-title>The Concentration of Ionized and Total Calcium in the Blood of Female Dogs With Uterine Inertia</article-title>.” <source>Tierärztliche Praxis</source>
+<volume>18</volume>, no. <issue>6</issue>: <fpage>641</fpage>–<lpage>643</lpage> (Original work published Die Konzentration des ionisierten und des Gesamtkalziums im Blut von Hundinnen mit Wehenschwache.).<pub-id pub-id-type="pmid">2080510</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0044"><mixed-citation publication-type="journal" id="rda70281-cit-0044">
+<string-name name-style="western">
+<surname>Krekeler</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Marenda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. F.</given-names>
+<surname>Browning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Holden</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Charles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Wright</surname>
+</string-name>. <year>2013</year>. “<article-title>The Role of Type 1, P and S Fimbriae in Binding of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> to the Canine Endometrium</article-title>.” <source>Veterinary Microbiology</source>
+<volume>164</volume>, no. <issue>3–4</issue>: <fpage>399</fpage>–<lpage>404</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetmic.2013.02.028</pub-id>.<pub-id pub-id-type="pmid">23523172</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0045"><mixed-citation publication-type="journal" id="rda70281-cit-0045">
+<string-name name-style="western">
+<surname>Lection</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Cornelius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moxon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Russenberger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Diel de Amorim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Cheong</surname>
+</string-name>. <year>2021</year>. “<article-title>Incidence and Risk Factors for Canine Mastitis and Metritis in Two Guide Dog Populations</article-title>.” <source>Animal Reproduction Science</source>
+<volume>231</volume>: <elocation-id>106802</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.anireprosci.2021.106802</pub-id>.<pub-id pub-id-type="pmid">34280749</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0046"><mixed-citation publication-type="book" id="rda70281-cit-0046">
+<string-name name-style="western">
+<surname>Linde Forsberg</surname>, <given-names>C.</given-names>
+</string-name>
+<year>2010</year>. “<part-title>Pregnancy Diagnosis, Normal Pregnancy and Parturition in the Bitch</part-title>.” In <source>BSAVA Manual of Canine and Feline Reproduction and Neonatology</source>. <publisher-name>British Small Animal Veterinary Association</publisher-name>. <pub-id pub-id-type="doi">10.22233/9781905319541.10</pub-id>.</mixed-citation></ref><ref id="rda70281-bib-0047"><mixed-citation publication-type="journal" id="rda70281-cit-0047">
+<string-name name-style="western">
+<surname>Linde Forsberg</surname>, <given-names>C.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Persson</surname>
+</string-name>. <year>2007</year>. “<article-title>A Survey of Dystocia in the Boxer Breed</article-title>.” <source>Acta Veterinaria Scandinavica</source>
+<volume>49</volume>, no. <issue>1</issue>: <elocation-id>8</elocation-id>. <pub-id pub-id-type="doi">10.1186/1751-0147-49-8</pub-id>.<pub-id pub-id-type="pmid">17376241</pub-id>
+<pub-id pub-id-type="pmcid">PMC1839103</pub-id></mixed-citation></ref><ref id="rda70281-bib-0048"><mixed-citation publication-type="journal" id="rda70281-cit-0048">
+<string-name name-style="western">
+<surname>Lopes</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Carli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. I.</given-names>
+<surname>Riboldi</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Pet Pyometra: Correlating Bacteria Pathogenicity to Endometrial Histological Changes</article-title>.” <source>Pathogens</source>
+<volume>10</volume>, no. <issue>7</issue>: <elocation-id>833</elocation-id>. <pub-id pub-id-type="doi">10.3390/pathogens10070833</pub-id>.<pub-id pub-id-type="pmid">34357983</pub-id>
+<pub-id pub-id-type="pmcid">PMC8308915</pub-id></mixed-citation></ref><ref id="rda70281-bib-0049"><mixed-citation publication-type="journal" id="rda70281-cit-0049">
+<string-name name-style="western">
+<surname>Magnus</surname>, <given-names>P. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Jayakumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Naicy</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Etiology Behind Canine Uterine Inertia: Role of Uterine Expression of MLCK4, MYH2, and PKC Genes</article-title>.” <source>Animal Reproduction Science</source>
+<volume>256</volume>: <elocation-id>107298</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.anireprosci.2023.107298</pub-id>.<pub-id pub-id-type="pmid">37499285</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0050"><mixed-citation publication-type="journal" id="rda70281-cit-0050">
+<string-name name-style="western">
+<surname>Mateus</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Henriques</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Merino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Pomba</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Lopes da Costa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Silva</surname>
+</string-name>. <year>2013</year>. “<article-title>Virulence Genotypes of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> Canine Isolates From Pyometra, Cystitis and Fecal Origin</article-title>.” <source>Veterinary Microbiology</source>
+<volume>166</volume>, no. <issue>3–4</issue>: <fpage>590</fpage>–<lpage>594</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetmic.2013.07.018</pub-id>.<pub-id pub-id-type="pmid">23953028</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0051"><mixed-citation publication-type="journal" id="rda70281-cit-0051">
+<string-name name-style="western">
+<surname>Mir</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Fontaine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Albaric</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Findings in Uterine Biopsies Obtained by Laparotomy From Bitches With Unexplained Infertility or Pregnancy Loss: An Observational Study</article-title>.” <source>Theriogenology</source>
+<volume>79</volume>, no. <issue>2</issue>: <fpage>312</fpage>–<lpage>322</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2012.09.005</pub-id>.<pub-id pub-id-type="pmid">23178080</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0052"><mixed-citation publication-type="journal" id="rda70281-cit-0052">
+<string-name name-style="western">
+<surname>Mitacek</surname>, <given-names>M. C. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Praderio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Stornelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>de la Sota</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Stornelli</surname>
+</string-name>. <year>2023</year>. “<article-title>Endometrial mRNA Expression of Key Inflammatory Genes and Progesterone Receptor in Uterine Tissue of Bitches With Endometritis</article-title>.” <source>Veterinarski Arhiv</source>
+<volume>93</volume>, no. <issue>6</issue>: <fpage>683</fpage>–<lpage>694</lpage>. <pub-id pub-id-type="doi">10.24099/vet.arhiv.1968</pub-id>.</mixed-citation></ref><ref id="rda70281-bib-0053"><mixed-citation publication-type="journal" id="rda70281-cit-0053">
+<string-name name-style="western">
+<surname>Moxon</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Whiteside</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. C. W.</given-names>
+<surname>England</surname>
+</string-name>. <year>2016</year>. “<article-title>Prevalence of Ultrasound‐Determined Cystic Endometrial Hyperplasia and the Relationship With Age in Dogs</article-title>.” <source>Theriogenology</source>
+<volume>86</volume>, no. <issue>4</issue>: <fpage>976</fpage>–<lpage>980</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2016.03.022</pub-id>.<pub-id pub-id-type="pmid">27087536</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0054"><mixed-citation publication-type="journal" id="rda70281-cit-0054">
+<string-name name-style="western">
+<surname>Münnich</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Küchenmeister</surname>
+</string-name>. <year>2009</year>. “<article-title>Dystocia in Numbers ‐ Evidence‐Based Parameters for Intervention in the Dog: Causes for Dystocia and Treatment Recommendations</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>44</volume>: <fpage>141</fpage>–<lpage>147</lpage>. <pub-id pub-id-type="doi">10.1111/j.1439-0531.2009.01405.x</pub-id>.<pub-id pub-id-type="pmid">19754554</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0055"><mixed-citation publication-type="journal" id="rda70281-cit-0055">
+<string-name name-style="western">
+<surname>Niskanen</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Thrusfield</surname>
+</string-name>. <year>1998</year>. “<article-title>Associations Between Age, Parity, Hormonal Therapy and Breed, and Pyometra in Finnish Dogs</article-title>.” <source>Veterinary Record</source>
+<volume>143</volume>, no. <issue>18</issue>: <fpage>493</fpage>–<lpage>498</lpage>. <pub-id pub-id-type="doi">10.1136/vr.143.18.493</pub-id>.<pub-id pub-id-type="pmid">9836400</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0056"><mixed-citation publication-type="journal" id="rda70281-cit-0056">
+<string-name name-style="western">
+<surname>Praderio</surname>, <given-names>R. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. C. G.</given-names>
+<surname>Mitacek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. N.</given-names>
+<surname>Favre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rearte</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>de la Sota</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Stornelli</surname>
+</string-name>. <year>2019</year>. “<article-title>Uterine Endometrial Cytology, Biopsy, Bacteriology, and Serum C‐Reactive Protein in Clinically Healthy Diestrus Bitches</article-title>.” <source>Theriogenology</source>
+<volume>131</volume>: <fpage>153</fpage>–<lpage>161</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2019.03.039</pub-id>.<pub-id pub-id-type="pmid">30974392</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0057"><mixed-citation publication-type="journal" id="rda70281-cit-0057">
+<string-name name-style="western">
+<surname>Rempel</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Korber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. M.</given-names>
+<surname>Reichler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Balogh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Goericke‐Pesch</surname>
+</string-name>. <year>2021</year>. “<article-title>Investigations on the Potential Role of Prostaglandin E2 in Canine Uterine Inertia</article-title>.” <source>Theriogenology</source>
+<volume>175</volume>: <fpage>134</fpage>–<lpage>147</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2021.09.003</pub-id>.<pub-id pub-id-type="pmid">34544012</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0058"><mixed-citation publication-type="journal" id="rda70281-cit-0058">
+<string-name name-style="western">
+<surname>Rempel</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. T. A.</given-names>
+<surname>Lillevang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Straten</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Do Uterine PTGS2, PGFS, and PTGFR Expression Play a Role in Canine Uterine Inertia?</article-title>” <source>Cell and Tissue Research</source>
+<volume>385</volume>, no. <issue>1</issue>: <fpage>251</fpage>–<lpage>264</lpage>. <pub-id pub-id-type="doi">10.1007/s00441-021-03427-6</pub-id>.<pub-id pub-id-type="pmid">33830296</pub-id>
+<pub-id pub-id-type="pmcid">PMC8270881</pub-id></mixed-citation></ref><ref id="rda70281-bib-0059"><mixed-citation publication-type="journal" id="rda70281-cit-0059">
+<string-name name-style="western">
+<surname>Rempel</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I. M.</given-names>
+<surname>Reichler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Balogh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Goericke‐Pesch</surname>
+</string-name>. <year>2022</year>. “<article-title>Cell‐Cell Interaction in the Parturient Canine Uterus Is Altered in Uterine Inertia Compared to Obstructive Dystocia</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>57</volume>: <fpage>63</fpage>.</mixed-citation></ref><ref id="rda70281-bib-0060"><mixed-citation publication-type="journal" id="rda70281-cit-0060">
+<string-name name-style="western">
+<surname>Reusche</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Beineke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Urhausen</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Proliferative and Apoptotic Changes in the Healthy Canine Endometrium and in Cystic Endometrial Hyperplasia</article-title>.” <source>Theriogenology</source>
+<volume>114</volume>: <fpage>14</fpage>–<lpage>24</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2018.03.018</pub-id>.<pub-id pub-id-type="pmid">29574305</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0061"><mixed-citation publication-type="journal" id="rda70281-cit-0061">
+<string-name name-style="western">
+<surname>Roos‐Pichenot</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zakošek Pipan</surname>
+</string-name>. <year>2025</year>. “<article-title>“My Bitch Is Empty!” An Overview of the Preconceptional Causes of Infertility in Dogs</article-title>.” <source>Veterinary Science</source>
+<volume>12</volume>, no. <issue>7</issue>: <fpage>663</fpage>. <pub-id pub-id-type="doi">10.3390/vetsci12070663</pub-id>.<pub-id pub-id-type="pmcid">PMC12298178</pub-id><pub-id pub-id-type="pmid">40711323</pub-id></mixed-citation></ref><ref id="rda70281-bib-0062"><mixed-citation publication-type="journal" id="rda70281-cit-0062">
+<string-name name-style="western">
+<surname>Schlafer</surname>, <given-names>D. H.</given-names>
+</string-name>
+<year>2012</year>. “<article-title>Diseases of the Canine Uterus</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>47</volume>, no. <issue>Suppl 6</issue>: <fpage>318</fpage>–<lpage>322</lpage>. <pub-id pub-id-type="doi">10.1111/rda.12064</pub-id>.<pub-id pub-id-type="pmid">23279528</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0063"><mixed-citation publication-type="journal" id="rda70281-cit-0063">
+<string-name name-style="western">
+<surname>Schlafer</surname>, <given-names>D. H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Gifford</surname>
+</string-name>. <year>2008</year>. “<article-title>Cystic Endometrial Hyperplasia, Pseudo‐Placentational Endometrial Hyperplasia, and Other Cystic Conditions of the Canine and Feline Uterus</article-title>.” <source>Theriogenology</source>
+<volume>70</volume>, no. <issue>3</issue>: <fpage>349</fpage>–<lpage>358</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2008.04.041</pub-id>.<pub-id pub-id-type="pmid">18550158</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0064"><mixed-citation publication-type="miscellaneous" id="rda70281-cit-0064">
+<string-name name-style="western">
+<surname>Schröder</surname>, <given-names>M.</given-names>
+</string-name>
+<year>2008</year>. <article-title>Die Nichtinvasive Wehenmessung Als Methode Zur Überwachung Physiologischer und Pathologischer Geburtsvorgänge Bei der Hündin und der Welpenvitalität</article-title>.</mixed-citation></ref><ref id="rda70281-bib-0065"><mixed-citation publication-type="journal" id="rda70281-cit-0065">
+<string-name name-style="western">
+<surname>Sontas</surname>, <given-names>H. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Stelletta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Milani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mollo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Romagnoli</surname>
+</string-name>. <year>2011</year>. “<article-title>Full Recovery of Subinvolution of Placental Sites in an American Staffordshire Terrier Bitch</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>52</volume>, no. <issue>1</issue>: <fpage>42</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.1111/j.1748-5827.2010.01015.x</pub-id>.<pub-id pub-id-type="pmid">21175624</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0066"><mixed-citation publication-type="journal" id="rda70281-cit-0066">
+<string-name name-style="western">
+<surname>Sroithongkham</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Nittayasut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yindee</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Multidrug‐Resistant <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> Causing Canine Pyometra and Urinary Tract Infections Are Genetically Related but Distinct From Those Causing Prostatic Abscesses</article-title>.” <source>Scientific Reports</source>
+<volume>14</volume>, no. <issue>1</issue>: <fpage>11848</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-024-62028-9</pub-id>.<pub-id pub-id-type="pmid">38782931</pub-id>
+<pub-id pub-id-type="pmcid">PMC11116460</pub-id></mixed-citation></ref><ref id="rda70281-bib-0067"><mixed-citation publication-type="journal" id="rda70281-cit-0067">
+<string-name name-style="western">
+<surname>Steiner</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Schuler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Frehner</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Primary Uterine Inertia (PUI) in Dogs Is Associated With Impaired Placental Availability of Factors Involved in the Parturition Cascade</article-title>.” <source>Animals (Basel)</source>
+<volume>15</volume>, no. <issue>20</issue>: <elocation-id>3043</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani15203043</pub-id>.<pub-id pub-id-type="pmid">41153970</pub-id>
+<pub-id pub-id-type="pmcid">PMC12561314</pub-id></mixed-citation></ref><ref id="rda70281-bib-0068"><mixed-citation publication-type="journal" id="rda70281-cit-0068">
+<string-name name-style="western">
+<surname>Ström Holst</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Larsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Rodriguez‐Martinez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Lagerstedt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Linde‐Forsberg</surname>
+</string-name>. <year>2001</year>. “<article-title>Prediction of the Oocyte Recovery Rate in the Bitch</article-title>.” <source>Journal of Veterinary Medicine. A, Physiology, Pathology, Clinical Medicine</source>
+<volume>48</volume>, no. <issue>10</issue>: <fpage>587</fpage>–<lpage>592</lpage>. <pub-id pub-id-type="doi">10.1046/j.1439-0442.2001.00388.x</pub-id>.<pub-id pub-id-type="pmid">11848251</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0069"><mixed-citation publication-type="book" id="rda70281-cit-0069">
+<string-name name-style="western">
+<surname>Tamminen</surname>, <given-names>T.</given-names>
+</string-name>
+<year>2020</year>. <source>Canine Dystocia – Oxytocin Receptors, Uterine Inertia, and Cardiotocography</source>. <publisher-name>University of Helsinki, Finland</publisher-name>.</mixed-citation></ref><ref id="rda70281-bib-0070"><mixed-citation publication-type="journal" id="rda70281-cit-0070">
+<string-name name-style="western">
+<surname>Tamminen</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Sahlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Masironi‐Malm</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Expression of Uterine Oxytocin Receptors and Blood Progesterone, 13,14‐Dihydro‐15‐Keto‐Prostaglandin F(2alpha,) and Ionized Calcium Levels in Dystocic Bitches</article-title>.” <source>Theriogenology</source>
+<volume>135</volume>: <fpage>38</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.1016/j.theriogenology.2019.06.007</pub-id>.<pub-id pub-id-type="pmid">31200095</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0071"><mixed-citation publication-type="journal" id="rda70281-cit-0071">
+<string-name name-style="western">
+<surname>Valentine</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Porter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chapwanya</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Callanan</surname>
+</string-name>. <year>2016</year>. “<article-title>Uterine Prolapse With Endometrial Eversion in Association With an Unusual Diffuse, Polypoid, Fibrosing Perimetritis and Parametritis in a Cat</article-title>.” <source>JFMS Open Reports</source>
+<volume>2</volume>, no. <issue>1</issue>: <elocation-id>2055116915626166</elocation-id>. <pub-id pub-id-type="doi">10.1177/2055116915626166</pub-id>.<pub-id pub-id-type="pmid">28491407</pub-id>
+<pub-id pub-id-type="pmcid">PMC5362861</pub-id></mixed-citation></ref><ref id="rda70281-bib-0072"><mixed-citation publication-type="journal" id="rda70281-cit-0072">
+<string-name name-style="western">
+<surname>Voorhorst</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>van Brederode</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Albers‐Wolthers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>de Gier</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Schaefers‐Okkens</surname>
+</string-name>. <year>2013</year>. “<article-title>Successful Treatment for Subinvolution of Placental Sites in the Bitch With Low Oral Doses of Progestagen</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>48</volume>, no. <issue>5</issue>: <fpage>840</fpage>–<lpage>843</lpage>. <pub-id pub-id-type="doi">10.1111/rda.12172</pub-id>.<pub-id pub-id-type="pmid">23565694</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0073"><mixed-citation publication-type="journal" id="rda70281-cit-0073">
+<string-name name-style="western">
+<surname>Watts</surname>, <given-names>J. R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Wright</surname>
+</string-name>. <year>1995</year>. “<article-title>Investigating Uterine Disease in the Bitch: Uterine Cannulation for Cytology, Microbiology and Hysteroscopy</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>36</volume>, no. <issue>5</issue>: <fpage>201</fpage>–<lpage>206</lpage>. <pub-id pub-id-type="doi">10.1111/j.1748-5827.1995.tb02896.x</pub-id>.<pub-id pub-id-type="pmid">7650914</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0074"><mixed-citation publication-type="journal" id="rda70281-cit-0074">
+<string-name name-style="western">
+<surname>Watts</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Wright</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Lee</surname>
+</string-name>. <year>1998</year>. “<article-title>Endometrial Cytology of the Normal Bitch Throughout the Reproductive Cycle</article-title>.” <source>Journal of Small Animal Practice</source>
+<volume>39</volume>, no. <issue>1</issue>: <fpage>2</fpage>–<lpage>9</lpage>. <pub-id pub-id-type="doi">10.1111/j.1748-5827.1998.tb03661.x</pub-id>.<pub-id pub-id-type="pmid">9494927</pub-id>
+</mixed-citation></ref><ref id="rda70281-bib-0075"><mixed-citation publication-type="journal" id="rda70281-cit-0075">
+<string-name name-style="western">
+<surname>Xavier</surname>, <given-names>R. G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. H. S.</given-names>
+<surname>da Silva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. D.</given-names>
+<surname>Trindade</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Characterization of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> in Dogs With Pyometra and the Influence of Diet on the Intestinal Colonization of Extraintestinal Pathogenic <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> (ExPEC)</article-title>.” <source>Veterinary Sciences</source>
+<volume>9</volume>, no. <issue>5</issue>: <elocation-id>245</elocation-id>. <pub-id pub-id-type="doi">10.3390/vetsci9050245</pub-id>.<pub-id pub-id-type="pmid">35622773</pub-id>
+<pub-id pub-id-type="pmcid">PMC9144190</pub-id></mixed-citation></ref><ref id="rda70281-bib-0076"><mixed-citation publication-type="journal" id="rda70281-cit-0076">
+<string-name name-style="western">
+<surname>Xavier</surname>, <given-names>R. G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Santana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>de Castro</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Canine Pyometra: A Short Review of Current Advances</article-title>.” <source>Animals</source>
+<volume>13</volume>, no. <issue>21</issue>: <elocation-id>3310</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani13213310</pub-id>.<pub-id pub-id-type="pmid">37958065</pub-id>
+<pub-id pub-id-type="pmcid">PMC10647846</pub-id></mixed-citation></ref><ref id="rda70281-bib-0077"><mixed-citation publication-type="journal" id="rda70281-cit-0077">
+<string-name name-style="western">
+<surname>Ylhäinen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mölsä</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Grönthal</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>A Double‐Blinded Randomized Placebo‐Controlled Non‐Inferiority Trial Protocol for Postoperative Infections Associated With Canine Pyometra</article-title>.” <source>BMC Veterinary Research</source>
+<volume>19</volume>, no. <issue>1</issue>: <fpage>77</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-023-03629-w</pub-id>.<pub-id pub-id-type="pmid">37340459</pub-id>
+<pub-id pub-id-type="pmcid">PMC10280941</pub-id></mixed-citation></ref><ref id="rda70281-bib-0078"><mixed-citation publication-type="journal" id="rda70281-cit-0078">
+<string-name name-style="western">
+<surname>Ylhäinen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rantala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Thomson</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Placebo Is Non‐Inferior to Postoperative Antimicrobial Treatment in Uncomplicated Canine Pyometra ‐ A Double‐Blinded Randomized Controlled Trial</article-title>.” <source>Veterinary Journal</source>
+<volume>314</volume>: <elocation-id>106449</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.tvjl.2025.106449</pub-id>.<pub-id pub-id-type="pmid">40998150</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,173 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="age70118" xml:lang="en" article-type="brief-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Anim Genet</journal-id><journal-id journal-id-type="iso-abbrev">Anim Genet</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8605704</journal-id><journal-id journal-id-type="publisher-id">AGE</journal-id><journal-title-group><journal-title>Animal Genetics</journal-title></journal-title-group><issn pub-type="ppub">0268-9146</issn><issn pub-type="epub">1365-2052</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13158167</article-id><article-id pub-id-type="pmcid-ver">PMC13158167.1</article-id><article-id pub-id-type="pmcaid">13158167</article-id><article-id pub-id-type="pmcaiid">13158167</article-id><article-id pub-id-type="pmid">42108233</article-id><article-id pub-id-type="doi">10.1002/age.70118</article-id><article-id pub-id-type="publisher-id">AGE70118</article-id><article-id pub-id-type="other">5572476</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Short Communication</subject></subj-group><subj-group subj-group-type="heading"><subject>Short Communication</subject></subj-group></article-categories><title-group><article-title>Genetic Evidence of a Recent Decline and Crossbreed Distribution of <italic toggle="no">TRPV4</italic> c.1024G&gt;T Variant in Domestic Cats</article-title></title-group><contrib-group><contrib id="age70118-cr-0001" contrib-type="author"><name name-style="western"><surname>Ukawa</surname><given-names initials="H">Hisashi</given-names></name><xref rid="age70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70118-cr-0002" contrib-type="author"><name name-style="western"><surname>Akashi</surname><given-names initials="A">Ayako</given-names></name><xref rid="age70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70118-cr-0003" contrib-type="author"><name name-style="western"><surname>Hayashi</surname><given-names initials="H">Hinako</given-names></name><xref rid="age70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70118-cr-0004" contrib-type="author"><name name-style="western"><surname>Hiyoshi‐Kanemoto</surname><given-names initials="S">Saaya</given-names></name><xref rid="age70118-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="age70118-cr-0005" contrib-type="author"><name name-style="western"><surname>Onishi</surname><given-names initials="H">Haruka</given-names></name><xref rid="age70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70118-cr-0006" contrib-type="author"><name name-style="western"><surname>Ataka</surname><given-names initials="K">Kai</given-names></name><xref rid="age70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="age70118-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Matsumoto</surname><given-names initials="Y">Yuki</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9143-3498</contrib-id><xref rid="age70118-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="age70118-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="age70118-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>y-matsumoto@azabu-u.ac.jp</email></address></contrib></contrib-group><aff id="age70118-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Genetic Testing Section</named-content>
+<institution>Anicom Pafe Inc.</institution>
+<city>Yokohama</city>
+<named-content content-type="country-part">Kanagawa</named-content>
+<country country="JP">Japan</country>
+</aff><aff id="age70118-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Research and Development Section</named-content>
+<institution>Anicom Specialty Medical Institute Inc.</institution>
+<city>Yokohama</city>
+<named-content content-type="country-part">Kanagawa</named-content>
+<country country="JP">Japan</country>
+</aff><aff id="age70118-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Data Science Center</named-content>
+<institution>Azabu University</institution>
+<city>Sagamihara</city>
+<named-content content-type="country-part">Kanagawa</named-content>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Yuki Matsumoto (<email>y-matsumoto@azabu-u.ac.jp</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>10</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>6</month><year>2026</year></pub-date><volume>57</volume><issue-id pub-id-type="pmc-issue-id">513392</issue-id><elocation-id>e70118</elocation-id><history><date date-type="rev-recd"><day>05</day><month>4</month><year>2026</year></date><date date-type="received"><day>24</day><month>11</month><year>2025</year></date><date date-type="accepted"><day>04</day><month>5</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>11</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>12</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-05-12 00:25:18.057"><day>12</day><month>05</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Animal Genetics</italic> published by John Wiley &amp; Sons Ltd on behalf of Stichting International Foundation for Animal Genetics.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="AGE-57-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:AGE-57-0.pdf"/><abstract><title>ABSTRACT</title><p>The folded ear phenotype of Scottish Fold cats is associated with an autosomal dominant <italic toggle="no">TRPV4</italic> variant (c.1024G&gt;T) linked to osteochondrodysplasia. Although genetic testing has been implemented to guide breeding, empirical evidence of its impact on allele frequency remains limited, and crossbreed investigations are lacking. Here, we evaluated longitudinal changes in <italic toggle="no">TRPV4</italic> c.1024G&gt;T allele frequencies in Scottish Folds and surveyed the variant in 8610 cats from 14 breeds in Japan. Overall, between 2017 and 2024, the proportion of homozygous cats significantly declined (from 14.2% to 1.9%, <italic toggle="no">p</italic> &lt; 0.001), whereas the frequency of heterozygous cats remained stable (39.3% vs. 51.5%, <italic toggle="no">p</italic> &gt; 0.74). The variant was identified primarily in Scottish Folds but was also detected in American Curls, Norwegian Forest Cats, Munchkins, and Minuets. Taken together, our results highlight that integrating <italic toggle="no">TRPV4</italic> c.1024G&gt;T genotyping into breeding programs can effectively reduce the prevalence of this hereditary disorder, and they warrant the expansion of genetic testing to additional breeds.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="age70118-kwd-0001">breed‐wide distribution</kwd><kwd id="age70118-kwd-0002">domestic cat</kwd><kwd id="age70118-kwd-0003">feline genetics</kwd><kwd id="age70118-kwd-0004">genetic testing</kwd><kwd id="age70118-kwd-0005">osteochondrodysplasia</kwd><kwd id="age70118-kwd-0006"><italic toggle="no">TRPV4</italic></kwd></kwd-group><counts><fig-count count="2"/><table-count count="0"/><page-count count="4"/><word-count count="2100"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>June 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.6 mode:remove_FC converted:10.05.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="age70118-body-0001"><p>The Scottish Fold breed was first described in Scotland in the 1970s (Todd <xref rid="age70118-bib-0010" ref-type="bibr">1972</xref>; Jackson <xref rid="age70118-bib-0004" ref-type="bibr">1975</xref>). Its folded ears result from the decreased auricular cartilage elasticity and are inherited as an autosomal dominant trait (Todd <xref rid="age70118-bib-0010" ref-type="bibr">1972</xref>; Dyte and Turner <xref rid="age70118-bib-0002" ref-type="bibr">1973</xref>; Jackson <xref rid="age70118-bib-0004" ref-type="bibr">1975</xref>; Malik et al. <xref rid="age70118-bib-0005" ref-type="bibr">1999</xref>). A missense variant (c.1024G&gt;T, p.V342F: OMIA 000319‐9685) in the <italic toggle="yes">TRPV4</italic> gene links this phenotype (Gandolfi et al. <xref rid="age70118-bib-0003" ref-type="bibr">2016</xref>; OMIA 000319‐9685). Carriers develop Scottish Fold osteochondrodysplasia (SFOCD), characterized by bone deformities and periarticular bone formation in distal limb bones and caudal vertebrae. The variant exhibits high penetrance in homozygous cats (T/T), with varying clinical severity in heterozygous individuals (G/T) (Sartore et al. <xref rid="age70118-bib-0008" ref-type="bibr">2023</xref>). To prevent homozygous cats, mating between folded‐ear individuals was discouraged (OMIA 000319‐9685). Since the identification of the causal variant, genetic testing became available and may have been increasingly used to inform breeding decisions. While screening may have reduced the variant's allele frequency, supporting data remain limited. In Japan, the use of genetic testing in companion animals has accelerated since the late 2010s (Ukawa et al. <xref rid="age70118-bib-0011" ref-type="bibr">2024</xref>). The <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant is primarily observed in pedigreed Scottish Fold cats and non‐pedigreed Scottish Fold mixes (Anderson et al. <xref rid="age70118-bib-0001" ref-type="bibr">2022</xref>). However, the variant has also been detected in Highlander‐type cats (Anderson et al. <xref rid="age70118-bib-0001" ref-type="bibr">2022</xref>), as well as in American Curl and Munchkin individuals suspected to be outcrossed with Scottish Folds (Takanosu and Hattori <xref rid="age70118-bib-0009" ref-type="bibr">2020</xref>). Apart from comprehensive aggregate datasets (Anderson et al. <xref rid="age70118-bib-0001" ref-type="bibr">2022</xref>), few studies have specifically investigated the crossbreed distribution of the <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant allele frequency. This study aimed to evaluate longitudinal changes and breed‐wise distribution of <italic toggle="yes">TRPV4</italic> c.1024G&gt;T allele frequencies in Japanese purebred cats, focusing on genetic testing's impact on allele frequency and the variant spread beyond purebred Scottish Folds.</p><p>Samples were obtained from breeders and pet stores from cats born between 2017 and 2024, with 8610 animals tested across 14 breeds with &gt; 100 individuals per breed (American Curl (<italic toggle="yes">n</italic> = 115), American shorthair (<italic toggle="yes">n</italic> = 804), Exotic (<italic toggle="yes">n</italic> = 335), Siberian (<italic toggle="yes">n</italic> = 241), Scottish Fold (<italic toggle="yes">n</italic> = 2029), Norwegian Forest (<italic toggle="yes">n</italic> = 340), British Shorthair (<italic toggle="yes">n</italic> = 744), Persian (<italic toggle="yes">n</italic> = 395), Bengal (<italic toggle="yes">n</italic> = 102), Munchkin (<italic toggle="yes">n</italic> = 999), Minuet (<italic toggle="yes">n</italic> = 556), Maine Coon (<italic toggle="yes">n</italic> = 193), Ragamuffin (<italic toggle="yes">n</italic> = 483), and Ragdoll (<italic toggle="yes">n</italic> = 1274)). Oral mucosal tissue was collected via buccal swabs, and DNA was extracted using the Chemagic DNA Buccal Swab Kit (PerkinElmer, Waltham, MA, USA) or DNAdvance Kit (Beckman Coulter, Brea, CA, USA). Samples collected between 2017 and 2022 were genotyped via Sanger sequencing following PCR amplification with KOD‐Plus v.2 polymerase (TOYOBO, Osaka, Japan). The primers used were as follows: Forward: ACCAGCCCCACATCGTC and Reverse: CCCAATCTTGCCGGTCTTGGCGGCCATC. The genomic region encompassing the <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant was PCR amplified using primers designed based on the Felis_catus_9.0 reference genome assembly. PCR was performed under the following conditions: initial denaturation at 94°C for 2 min; 50 cycles of 94°C for 15 s, 61°C for 20 s, and 68°C for 25 s; followed by a final extension at 68°C for 5 min. Sequencing used BigDye Terminator v3.1 (Thermo Fisher Scientific, Waltham, MA, USA), analyzed on a 3730xl DNA Analyzer (Thermo Fisher Scientific). Samples from 2023 to 2024 were genotyped using an Illumina Infinium XT iSelect 96 kit (Illumina, San Diego, CA, USA), which includes a marker targeting the <italic toggle="yes">TRPV4 c.1024G&gt;T</italic> variant. Samples that failed genotype calling in the Illumina Infinium XT iSelect 96 assay were subsequently genotyped via Sanger sequencing. Bias‐reduced multinomial logistic regression was performed to analyze <italic toggle="yes">TRPV4</italic> diploid genotypes by birth year using the <italic toggle="yes">brmultinom</italic> function in the R package brglm2 and <italic toggle="yes">p</italic>‐values were calculated by Wald tests in R (R Foundation for Statistical Computing, Vienna, Austria). The statistical significance of potential sex differences in <italic toggle="yes">TRPV4</italic> genotyping results was determined by conducting a chi‐square test for 1847 Scottish folds with available sex information, excluding individuals with unknown sex.</p><p>The proportion of cats homozygous for <italic toggle="yes">TRPV4</italic> c.1024G&gt;T declined from 30/211 (14.2%) in 2017 to 14/730 (1.9%) in 2024. The regression analysis showed decreased homozygous cats (<italic toggle="yes">β</italic> = −0.25, standard error [SE] = 0.04, <italic toggle="yes">p</italic> &lt; 0.001), while no change was found in heterozygous cats (<italic toggle="yes">β</italic> = −0.01, SE = 0.02, <italic toggle="yes">p</italic> = 0.74; Figure <xref rid="age70118-fig-0001" ref-type="fig">1</xref>). No significant sex differences were observed (<italic toggle="yes">p</italic> = 0.47): homozygotes were 30/797 in males and 29/1050 in females, and heterozygotes were 385/797 and 507/1050, respectively. Previous studies have reported an association between <italic toggle="yes">TRPV4</italic> c.1024G&gt;T and osteochondrodysplasia, with variable phenotypic expression among heterozygous cats (Gandolfi et al. <xref rid="age70118-bib-0003" ref-type="bibr">2016</xref>; Sartore et al. <xref rid="age70118-bib-0008" ref-type="bibr">2023</xref>; Rorden et al. <xref rid="age70118-bib-0007" ref-type="bibr">2021</xref>), whereas homozygous individuals consistently exhibit severe clinical signs (Gandolfi et al. <xref rid="age70118-bib-0003" ref-type="bibr">2016</xref>; Rorden et al. <xref rid="age70118-bib-0007" ref-type="bibr">2021</xref>). For animal welfare, breeding pairs with the potential to produce <italic toggle="yes">TRPV4</italic> c.1024G&gt;T homozygous offspring should be avoided. Our results indicated a longitudinal decline in the proportion of homozygous individuals, whereas the frequency of heterozygous cats remained unchanged. The decreased frequency of homozygous cats coincided with the period during which testing for <italic toggle="yes">TRPV4</italic> c.1024G&gt;T became available and may reflect increased uptake of genetic screening, alongside other factors influencing breeding decisions. In Japan, genetic testing in companion animals has become increasingly widespread since the late 2010s (Ukawa et al. <xref rid="age70118-bib-0011" ref-type="bibr">2024</xref>). This shift has reportedly promoted selective breeding and reduced disease‐related variants in dogs (Ukawa et al. <xref rid="age70118-bib-0011" ref-type="bibr">2024</xref>), and a similar trend may be emerging in domestic cats.</p><fig position="float" fig-type="FIGURE" id="age70118-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Prevalence of the <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant by birth year in Scottish Folds. The numbers in the table indicate the number of individuals, and the values in parentheses represent the percentage for each genotype.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="AGE-57-0-g002.jpg"/></fig><p>Breed‐wise analysis showed that homozygous and heterozygous genotypes were most frequent in Scottish Folds among 14 breeds (Figure <xref rid="age70118-fig-0002" ref-type="fig">2</xref>). Nine breeds showed only the wild‐type genotype. Heterozygotes were detected in American Curls, Norwegian Forest, Munchkins, and Minuets, with rates of 1.7% (2/115), 0.29% (1/340), 2.8% (28/999), and 0.89% (5/556), respectively. Homozygous variants were detected in Munchkins at 0.33% (3/999). The detection of <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant in the four breeds implies historical crossbreeding with Scottish Folds. Previous reports of <italic toggle="yes">TRPV4</italic> c.1024G&gt;T homozygous American Curls and Munchkins exhibiting osteochondrodysplasia suggest cryptic Scottish Fold admixture within these Japanese populations (Takanosu and Hattori <xref rid="age70118-bib-0009" ref-type="bibr">2020</xref>). As the curled ear phenotype can mask the folded‐ear trait, phenotypic identification of carriers is unreliable (Takanosu and Hattori <xref rid="age70118-bib-0009" ref-type="bibr">2020</xref>; Anderson et al. <xref rid="age70118-bib-0001" ref-type="bibr">2022</xref>). Our confirmation of the variant in American Curls, Munchkins, and Minuets—including three homozygous Munchkins—highlights the importance of genetic screening in these breeds to mitigate osteochondrodysplasia risks, particularly where outcrossing is suspected, such as when curled or folded ear phenotypes are observed.</p><fig position="float" fig-type="FIGURE" id="age70118-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Crossbreed prevalence of the <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant allele frequency. The numbers in the table indicate the number of individuals, and the values in parentheses represent the percentage for each genotype.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="AGE-57-0-g001.jpg"/></fig><p>While we confirmed the variant in non‐Scottish Fold breeds, clinical associations remain unclear. Studies on American Curls and Munchkins are limited to case reports (Takanosu and Hattori <xref rid="age70118-bib-0009" ref-type="bibr">2020</xref>), and the variant impact in other breeds is uncertain. Furthermore, the results of the present study are based on Japanese cats only and given breed genetic differences across countries (Matsumoto et al. <xref rid="age70118-bib-0006" ref-type="bibr">2021</xref>), surveys elsewhere may show different outcomes. Further investigations across multiple countries are needed to evaluate <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant associations with osteochondrodysplasia and genetic testing effects.</p><p>This study examined <italic toggle="yes">TRPV4</italic> c.1024G&gt;T variant frequency in Scottish Folds and other breeds in Japan. Integrating <italic toggle="yes">TRPV4</italic> genotyping into breeding management may prevent variant spread and promote responsible breeding for feline welfare. While the variant exists in other breeds, its longitudinal impact and disease associations in diverse populations require further investigation. Given the ongoing debate among veterinary, breeding, and welfare communities, pursuing health‐conscious breeding and evidence‐based strategies to reduce disease risk while considering overall welfare remains important.</p><sec id="age70118-sec-0002"><title>Author Contributions</title><p>
+<bold>Hisashi Ukawa:</bold> data curation, formal analysis, visualization, writing – original draft, writing – review and editing. <bold>Ayako Akashi:</bold> data curation, formal analysis. <bold>Hinako Hayashi:</bold> formal analysis, writing – review and editing. <bold>Saaya Hiyoshi‐Kanemoto:</bold> supervision, writing – original draft, writing – review and editing. <bold>Haruka Onishi:</bold> supervision, writing – review and editing. <bold>Kai Ataka:</bold> supervision, writing – review and editing. <bold>Yuki Matsumoto:</bold> conceptualization, data curation, formal analysis, supervision, visualization, writing – original draft, writing – review and editing.</p></sec><sec id="age70118-sec-0005"><title>Ethics Statement</title><p>All procedures were conducted in accordance with institutional, national, and international ethical guidelines. All swab samples were obtained with the consent of the owners. This study was approved by the Ethics Committee of Anicom Specialty Medical Institute Inc. (ID: 2024‐01).</p></sec><sec sec-type="COI-statement" id="age70118-sec-0006"><title>Conflicts of Interest</title><p>H.U., A.A, H.H., H.O., and K.A. are employees of Anicom Pafe Inc., a DNA testing company that offers commercial testing for the variant described in this study. S.H.‐K. is an employee of Anicom Specialty Medical Institute Inc., a sister company of Anicom Pafe Inc. Y.M. is an employee of Anicom Pafe Inc. and Anicom Specialty Medical Institute Inc.</p></sec></body><back><ack id="age70118-sec-0003"><title>Acknowledgments</title><p>We would like to thank all Japanese breeders, veterinarians, and owners who participated in this study for providing buccal swabs from their domestic cats.</p></ack><sec sec-type="data-availability" id="age70118-sec-0008"><title>Data Availability Statement</title><p>The authors have nothing to report.</p></sec><ref-list content-type="cited-references" id="age70118-bibl-0001"><title>References</title><ref id="age70118-bib-0001"><mixed-citation publication-type="journal" id="age70118-cit-0001">
+<string-name name-style="western">
+<surname>Anderson</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Davison</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Lytle</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Genetic Epidemiology of Blood Type, Disease and Trait Variants, and Genome‐Wide Genetic Diversity in Over 11,000 Domestic Cats</article-title>.” <source>PLoS Genetics</source>
+<volume>18</volume>, no. <issue>6</issue>: <elocation-id>e1009804</elocation-id>.<pub-id pub-id-type="pmid">35709088</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1009804</pub-id><pub-id pub-id-type="pmcid">PMC9202916</pub-id></mixed-citation></ref><ref id="age70118-bib-0002"><mixed-citation publication-type="journal" id="age70118-cit-0002">
+<string-name name-style="western">
+<surname>Dyte</surname>, <given-names>C. E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Turner</surname>
+</string-name>. <year>1973</year>. “<article-title>Further Data on Folded‐Ear Cats</article-title>.” <source>Carnivore Genetics Newsletter</source>
+<volume>2</volume>: <fpage>112</fpage>.</mixed-citation></ref><ref id="age70118-bib-0003"><mixed-citation publication-type="journal" id="age70118-cit-0003">
+<string-name name-style="western">
+<surname>Gandolfi</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Alamri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. G.</given-names>
+<surname>Darby</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>A Dominant TRPV4 Variant Underlies Osteochondrodysplasia in Scottish Fold Cats</article-title>.” <source>Osteoarthritis and Cartilage</source>
+<volume>24</volume>, no. <issue>8</issue>: <fpage>1441</fpage>–<lpage>1450</lpage>.<pub-id pub-id-type="pmid">27063440</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.joca.2016.03.019</pub-id></mixed-citation></ref><ref id="age70118-bib-0004"><mixed-citation publication-type="journal" id="age70118-cit-0004">
+<string-name name-style="western">
+<surname>Jackson</surname>, <given-names>O. F.</given-names>
+</string-name>
+<year>1975</year>. “<article-title>Congenital Bone Lesions in Cats With Folded Ears</article-title>.” <source>Bulletin of the Feline Advisory Bureau</source>
+<volume>14</volume>: <fpage>2</fpage>–<lpage>4</lpage>.</mixed-citation></ref><ref id="age70118-bib-0005"><mixed-citation publication-type="journal" id="age70118-cit-0005">
+<string-name name-style="western">
+<surname>Malik</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Allan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Howlett</surname>
+</string-name>, et al. <year>1999</year>. “<article-title>Osteochondrodysplasia in Scottish Fold Cats</article-title>.” <source>Australian Veterinary Journal</source>
+<volume>77</volume>, no. <issue>2</issue>: <fpage>85</fpage>–<lpage>92</lpage>.<pub-id pub-id-type="pmid">10078353</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.1999.tb11672.x</pub-id></mixed-citation></ref><ref id="age70118-bib-0006"><mixed-citation publication-type="journal" id="age70118-cit-0006">
+<string-name name-style="western">
+<surname>Matsumoto</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ruamrungsri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Arahori</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Genetic Relationships and Inbreeding Levels Among Geographically Distant Populations of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Felis catus</italic>
+</styled-content> From Japan and the United States</article-title>.” <source>Genomics</source>
+<volume>113</volume>, no. <issue>1 Pt 1</issue>: <fpage>104</fpage>–<lpage>110</lpage>.<pub-id pub-id-type="pmid">33246017</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ygeno.2020.11.018</pub-id></mixed-citation></ref><ref id="age70118-bib-0007"><mixed-citation publication-type="journal" id="age70118-cit-0007">
+<string-name name-style="western">
+<surname>Rorden</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Griswold</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Moses</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Radiographical Survey of Osteochondrodysplasia in Scottish Fold Cats Caused by the <italic toggle="yes">TRPV4</italic> Gene Variant</article-title>.” <source>Human Genetics</source>
+<volume>140</volume>, no. <issue>11</issue>: <fpage>1525</fpage>–<lpage>1534</lpage>.<pub-id pub-id-type="pmid">34406467</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00439-021-02337-5</pub-id></mixed-citation></ref><ref id="age70118-bib-0008"><mixed-citation publication-type="journal" id="age70118-cit-0008">
+<string-name name-style="western">
+<surname>Sartore</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Moretti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Piras</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Longo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chessa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sacchi</surname>
+</string-name>. <year>2023</year>. “<article-title>Osteochondrodysplasia and the c.1024G&gt;T Variant of <italic toggle="yes">TRPV4</italic> Gene in Scottish Fold Cats: Genetic and Radiographic Evaluation</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>25</volume>, no. <issue>12</issue>: <elocation-id>1098612X231211763</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X231211763</pub-id><pub-id pub-id-type="pmcid">PMC10811760</pub-id><pub-id pub-id-type="pmid">38055304</pub-id></mixed-citation></ref><ref id="age70118-bib-0009"><mixed-citation publication-type="journal" id="age70118-cit-0009">
+<string-name name-style="western">
+<surname>Takanosu</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hattori</surname>
+</string-name>. <year>2020</year>. “<article-title>Osteochondrodysplasia in Scottish Fold Cross‐Breed Cats</article-title>.” <source>Journal of Veterinary Medical Science</source>
+<volume>82</volume>, no. <issue>12</issue>: <fpage>1769</fpage>–<lpage>1772</lpage>.<pub-id pub-id-type="pmid">33162427</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.20-0299</pub-id><pub-id pub-id-type="pmcid">PMC7804039</pub-id></mixed-citation></ref><ref id="age70118-bib-0010"><mixed-citation publication-type="journal" id="age70118-cit-0010">
+<string-name name-style="western">
+<surname>Todd</surname>, <given-names>N. B.</given-names>
+</string-name>
+<year>1972</year>. “<article-title>Folded‐Ear Cats: Further Observations</article-title>.” <source>Carnivore Genetics Newsletter</source>
+<volume>2</volume>: <fpage>64</fpage>–<lpage>65</lpage>.</mixed-citation></ref><ref id="age70118-bib-0011"><mixed-citation publication-type="journal" id="age70118-cit-0011">
+<string-name name-style="western">
+<surname>Ukawa</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Akiyama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ohashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Ishihara</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Matsumoto</surname>
+</string-name>. <year>2024</year>. “<article-title>Negative Selection on a SOD1 Mutation Limits Canine Degenerative Myelopathy While Avoiding Inbreeding</article-title>.” <source>Genome Biology and Evolution</source>
+<volume>16</volume>, no. <issue>1</issue>: <elocation-id>evad231</elocation-id>.<pub-id pub-id-type="pmid">38109923</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/gbe/evad231</pub-id><pub-id pub-id-type="pmcid">PMC10773665</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

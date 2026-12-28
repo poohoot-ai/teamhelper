@@ -1,0 +1,706 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms370594" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12372610</article-id><article-id pub-id-type="pmcid-ver">PMC12372610.1</article-id><article-id pub-id-type="pmcaid">12372610</article-id><article-id pub-id-type="pmcaiid">12372610</article-id><article-id pub-id-type="pmid">40844648</article-id><article-id pub-id-type="doi">10.1002/vms3.70594</article-id><article-id pub-id-type="publisher-id">VMS370594</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Cats</subject></subj-group></subj-group></article-categories><title-group><article-title>Comparative Detection and Genetic Characterization of Feline Panleukopenia Virus in Bangladesh</article-title></title-group><contrib-group><contrib id="vms370594-cr-0001" contrib-type="author"><name name-style="western"><surname>Jeba</surname><given-names initials="N">Nurejunnati</given-names></name><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370594-cr-0002" contrib-type="author"><name name-style="western"><surname>Mia</surname><given-names initials="R">Roni</given-names></name><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370594-cr-0003" contrib-type="author"><name name-style="western"><surname>Tarafder</surname><given-names initials="MMB">Md. Masum Billah</given-names></name><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370594-cr-0004" contrib-type="author"><name name-style="western"><surname>Mozumder</surname><given-names initials="A">Anandha</given-names></name><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370594-cr-0005" contrib-type="author"><name name-style="western"><surname>Farazi</surname><given-names initials="R">Raduyan</given-names></name><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370594-cr-0006" contrib-type="author"><name name-style="western"><surname>Hasan</surname><given-names initials="SMN">S. M. Nazmul</given-names></name><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370594-cr-0007" contrib-type="author"><name name-style="western"><surname>Bostami</surname><given-names initials="MB">Mohammad Bayazid</given-names></name><xref rid="vms370594-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms370594-cr-0008" contrib-type="author"><name name-style="western"><surname>Rahman</surname><given-names initials="AKMA">A. K. M. Anisur</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9660-4949</contrib-id><xref rid="vms370594-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vms370594-cr-0009" contrib-type="author"><name name-style="western"><surname>Mannan</surname><given-names initials="A">Abdul</given-names></name><xref rid="vms370594-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms370594-cr-0010" contrib-type="author"><name name-style="western"><surname>Akter</surname><given-names initials="S">Sharmin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6901-3377</contrib-id><xref rid="vms370594-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="vms370594-cr-0011" contrib-type="author"><name name-style="western"><surname>Saha</surname><given-names initials="S">Sukumar</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8036-0190</contrib-id><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370594-cr-0012" contrib-type="author"><name name-style="western"><surname>Islam</surname><given-names initials="T">Tofazzal</given-names></name><xref rid="vms370594-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="vms370594-cr-0013" contrib-type="author"><name name-style="western"><surname>Leal</surname><given-names initials="E">Elcio</given-names></name><xref rid="vms370594-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="vms370594-cr-0014" contrib-type="author"><name name-style="western"><surname>da Costa</surname><given-names initials="AC">Antonio Charlys</given-names></name><xref rid="vms370594-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="vms370594-cr-0015" contrib-type="author" corresp="yes"><name name-style="western"><surname>Hossain</surname><given-names initials="MG">Md. Golzar</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1487-5444</contrib-id><xref rid="vms370594-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>mghossain@bau.edu.bd</email></address></contrib></contrib-group><aff id="vms370594-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Microbiology and Hygiene</named-content>
+<institution>Bangladesh Agricultural University</institution>
+<city>Mymensingh</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms370594-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Teaching and Training Pet Hospital and Research Center</named-content>
+<institution>Chattogram Veterinary and Animal Sciences University</institution>
+<city>Chattogram</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms370594-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine</named-content>
+<institution>Bangladesh Agricultural University</institution>
+<city>Mymensingh</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms370594-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Physiology</named-content>
+<institution>Bangladesh Agricultural University</institution>
+<city>Mymensingh</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms370594-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Biotechnology and Genetic Engineering</named-content>
+<institution>Gazipur Agricultural University</institution>
+<city>Gazipur</city>
+<country country="BD">Bangladesh</country>
+</aff><aff id="vms370594-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Biological Sciences</named-content>
+<institution>Federal University of Pará</institution>
+<city>Belem</city>
+<named-content content-type="country-part">Pará</named-content>
+<country country="BR">Brazil</country>
+</aff><aff id="vms370594-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Instituto de Medicina Tropical</named-content>
+<named-content content-type="organisation-division">Faculdade de Medicina</named-content>
+<institution>Universidade de São Paulo</institution>
+<city>São Paulo, State of São Paulo</city>
+<country country="BR">Brazil</country>
+</aff><pub-date pub-type="epub"><day>22</day><month>8</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2025</year></pub-date><volume>11</volume><issue seq="780">5</issue><issue-id pub-id-type="pmc-issue-id">493599</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v11.5</issue-id><elocation-id>e70594</elocation-id><history><date date-type="rev-recd"><day>22</day><month>7</month><year>2025</year></date><date date-type="received"><day>13</day><month>4</month><year>2025</year></date><date date-type="accepted"><day>11</day><month>8</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>22</day><month>08</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>26</day><month>08</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-24 21:45:43.833"><day>24</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-11-e70594.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-11-e70594.pdf"/><abstract><title>ABSTRACT</title><sec id="vms370594-sec-0010"><title>Background</title><p>
+<italic toggle="yes">Feline panleukopenia</italic> virus (FPV) is a highly contagious and often fatal disease affecting domestic and wild felines. Accurate diagnosis and understanding of circulating strains are essential for effective control.</p></sec><sec id="vms370594-sec-0020"><title>Objectives</title><p>This study aimed to evaluate the diagnostic accuracy of a rapid immunochromatographic (IC) antigen test compared to PCR for FPV detection in clinically suspected pet cats in Bangladesh. It also aimed to investigate the genetic and evolutionary characteristics of circulating FPV strains.</p></sec><sec id="vms370594-sec-0030"><title>Methods</title><p>Faecal or rectal swab samples from suspected cats were tested using both IC strip tests and PCR. Sensitivity and specificity of the IC test were analysed using PCR as the reference. Partial sequencing of the <italic toggle="yes">VP2</italic> gene was performed on four PCR‐positive samples for phylogenetic and mutational analysis. Structural modelling of VP2 proteins was conducted to predict conformational changes.</p></sec><sec id="vms370594-sec-0040"><title>Results</title><p>The IC test detected FPV in 84% of cases, whereas PCR confirmed only 60%, indicating a 24% false‐positive rate. PCR showed higher diagnostic reliability. FPV prevalence was 92% among unvaccinated cats. Phylogenetic analysis of VP2 sequences revealed close genetic similarity with Chinese and Portuguese strains, suggesting possible cross‐border transmission. Mutations such as A756G, A896G, E299G and T236I were consistently observed. Structural modelling indicated minor conformational changes in VP2.</p></sec><sec id="vms370594-sec-0050"><title>Conclusion and clinical significance</title><p>PCR offers superior accuracy over IC testing for FPV diagnosis. Mutational changes may impact antigenicity and diagnostic performance. Improved diagnostic accuracy, molecular surveillance and updated vaccination strategies are essential to control FPV outbreaks in feline populations.</p></sec></abstract><abstract id="vms370594-abs-0001" abstract-type="graphical"><p>PCR analysis of rectal swab samples from cats suspected of <italic toggle="yes">Feline panleukopenia</italic> virus (FPV) infection demonstrated higher diagnostic reliability compared to the immunochromatographic (IC) strip test. Epidemiological and demographic data revealed a high prevalence of FPV among unvaccinated, male and local‐breed cats. Foul‐smelling faeces and diarrhoea were identified as key clinical indicators. Phylogenetic analysis of <italic toggle="yes">VP2 gene</italic> sequences showed close genetic similarity to strains from China and Portugal. Several amino acid mutations were detected in the VP2 proteins, which may cause minor conformational changes in the protein structure. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-11-e70594-g010.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms370594-kwd-0001">
+<italic toggle="yes">Feline panleukopenia</italic> virus</kwd><kwd id="vms370594-kwd-0002">IC strip test</kwd><kwd id="vms370594-kwd-0003">PCR</kwd><kwd id="vms370594-kwd-0004">phylogenetic analysis</kwd><kwd id="vms370594-kwd-0005">VP2 gene mutations</kwd></kwd-group><counts><fig-count count="11"/><table-count count="4"/><page-count count="14"/><word-count count="6376"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.0 mode:remove_FC converted:22.08.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vms370594-cit-0001">
+<string-name name-style="western">
+<surname>Jeba</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M. B.</given-names>
+<surname>Tarafder</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Comparative Detection and Genetic Characterization of Feline Panleukopenia Virus in Bangladesh</article-title>.” <source>Veterinary Medicine and Science</source>
+<volume>11</volume>, no. <issue>5</issue>: <volume>11</volume>, <elocation-id>e70594</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.70594</pub-id>
+<pub-id pub-id-type="pmcid">PMC12372610</pub-id><pub-id pub-id-type="pmid">40844648</pub-id></mixed-citation>
+</p><fn-group><fn id="vms370594-note-0001"><p>
+<bold>Funding</bold>: This study was supported by a research grant from the Ministry of Science and Technology, Government of the People's Republic of Bangladesh via Project SRG‐231080.</p></fn></fn-group></notes></front><body><sec id="vms370594-sec-0060"><label>1</label><title>Introduction</title><p>
+<italic toggle="yes">Feline panleukopenia</italic> virus (FPV) is a highly contagious and significant viral pathogen affecting domestic cats, often leading to fatal outcomes in severe cases (Barrs <xref rid="vms370594-bib-0006" ref-type="bibr">2019</xref>; Kruse et al. <xref rid="vms370594-bib-0021" ref-type="bibr">2010</xref>). It infects all felids and some related species, including domestic and wild cats, raccoons and minks (Barrs <xref rid="vms370594-bib-0006" ref-type="bibr">2019</xref>). FPV primarily causes high mortality in kittens with underdeveloped immune systems (Cave et al. <xref rid="vms370594-bib-0010" ref-type="bibr">2002</xref>; Raheena et al. <xref rid="vms370594-bib-0031" ref-type="bibr">2017</xref>). Transmission occurs mainly through direct contact with infected cats, respiratory droplets and contaminated fomites (Truyen et al. <xref rid="vms370594-bib-0040" ref-type="bibr">2009</xref>). The severity of FPV infection is closely related to clinical signs and symptoms (Porporato et al. <xref rid="vms370594-bib-0030" ref-type="bibr">2018</xref>), which vary based on age, immune status, vaccination history and concurrent infections (Foley et al. <xref rid="vms370594-bib-0013" ref-type="bibr">1999</xref>; Kruse et al. <xref rid="vms370594-bib-0021" ref-type="bibr">2010</xref>). Clinical manifestations range from mild illness to severe disease, which can lead to rapid death (Kruse et al. <xref rid="vms370594-bib-0021" ref-type="bibr">2010</xref>). Infected cats commonly exhibit symptoms such as depression, anorexia, vomiting, diarrhoea and severe dehydration (Sykes <xref rid="vms370594-bib-0037" ref-type="bibr">2013</xref>). The disease progresses through four clinical forms: subacute, peracute, acute and perinatal. Moreover, the morbidity and mortality rates are influenced by the pathogenicity of the viral strain (Tuzio <xref rid="vms370594-bib-0041" ref-type="bibr">2021</xref>).</p><p>FPV is a small, non‐enveloped, single‐stranded DNA virus belonging to the Parvoviridae family. It shares genetic, structural and antigenic similarities with canine parvovirus (CPV), which can also infect cats (CPV strains 2a, 2b and 2c) (Holzworth <xref rid="vms370594-bib-0016" ref-type="bibr">1987</xref>; Porporato et al. <xref rid="vms370594-bib-0030" ref-type="bibr">2018</xref>). The most widely accepted theory suggests that FPV is the ancestral virus of CPV, emerging due to spontaneous genetic mutations (Horiuchi et al. <xref rid="vms370594-bib-0017" ref-type="bibr">1998</xref>). Feline parvoviruses within the genus Parvovirus include FPV, CPV and mink enteritis virus (MEV), which are closely related antigenically (Carmichael et al. <xref rid="vms370594-bib-0009" ref-type="bibr">1980</xref>; Horiuchi et al. <xref rid="vms370594-bib-0017" ref-type="bibr">1998</xref>; Johnson and Spradbrow <xref rid="vms370594-bib-0019" ref-type="bibr">1979</xref>; Siegl et al. <xref rid="vms370594-bib-0035" ref-type="bibr">1985</xref>).</p><p>The FPV genome is approximately 5.2 kb long and contains four open reading frames (ORFs) encoding two structural proteins (VP1, VP2) and two non‐structural proteins (NS1, NS2) (Balboni et al. <xref rid="vms370594-bib-0004" ref-type="bibr">2018</xref>; Yang et al. <xref rid="vms370594-bib-0046" ref-type="bibr">2022</xref>). VP2, encoded by the fourth ORF, constitutes about 90% of the viral capsid. It plays a crucial role in determining host range and contains several B‐cell epitopes responsible for inducing protective antibodies with neutralizing capacity (Chang et al. <xref rid="vms370594-bib-0011" ref-type="bibr">2020</xref>). Due to its genetic and epidemiological significance, the ORF encoding VP2 has been extensively studied, particularly as an antigen for subunit vaccine development (Chang et al. <xref rid="vms370594-bib-0011" ref-type="bibr">2020</xref>; Su et al. <xref rid="vms370594-bib-0036" ref-type="bibr">2009</xref>).</p><p>Meta‐analysis data indicate a high global prevalence of FPV infection in domestic cats (Alessa et al. <xref rid="vms370594-bib-0002" ref-type="bibr">2026</xref>). Several diagnostic methods are available for detecting FPV, including immunochromatographic (IC) strip tests, haemagglutination (HA) tests, serum neutralization (SN) tests, haemagglutination inhibition (HI) assays, SNAP ELISA and PCR (Brower et al. <xref rid="vms370594-bib-0008" ref-type="bibr">2004</xref>; Jacobson et al. <xref rid="vms370594-bib-0018" ref-type="bibr">2021</xref>; Raheena et al. <xref rid="vms370594-bib-0031" ref-type="bibr">2017</xref>). Although FPV does not directly impact the economy, it can cause significant financial losses for breeders and pet owners.</p><p>In Bangladesh, a large number of cats die each year due to FPV infection (Kabir et al. <xref rid="vms370594-bib-0020" ref-type="bibr">2023</xref>). False‐negative or false‐positive test results can occur, making early and accurate diagnosis essential for saving lives. Additionally, significant global variations in FPV infection rates suggest that current preventive measures may be inadequate. Findings emphasize the need for stricter control strategies and a greater focus on risk factors (Alessa et al. <xref rid="vms370594-bib-0002" ref-type="bibr">2026</xref>). Furthermore, the potential genomic relationship between viral antigenicity and diagnostic test failures should be confirmed using PCR (Jacobson et al. <xref rid="vms370594-bib-0018" ref-type="bibr">2021</xref>).</p><p>As no molecular data on circulating FPV strains have been reported to date from districts of Bangladesh with relatively high pet populations—such as Narayanganj, Narsingdi and Cumilla—this study aims to detect FPV infection in suspected cats using a commercially available rapid antigen detection kit and PCR, followed by sensitivity and specificity analyses. Additionally, the study seeks to characterize the partial <italic toggle="yes">VP2</italic> gene from these underrepresented regions to explore their evolutionary origins. Furthermore, amino acid (aa) mutations and structural alterations in VP2 proteins were examined.</p></sec><sec id="vms370594-sec-0070"><label>2</label><title>Methods</title><sec id="vms370594-sec-0080"><label>2.1</label><title>Questionnaire Preparation</title><p>A structured questionnaire was developed to document the clinico‐epidemiological data of suspected pet cats. It included qualitative data such as age, sex and vaccination history, along with clinical data, including anorexia, vomiting, diarrhoea, foul‐smelling faeces, fever and other symptoms. As the primary aim of this study was the molecular detection and genetic characterization of FPV, information on treatment was not collected during clinical data collection. The questionnaire was designed on the basis of literature reviews relevant to FPV infection. Informed consent was obtained from all cat owners before data and sample collection.</p></sec><sec id="vms370594-sec-0090"><label>2.2</label><title>Sample Collection</title><p>The samples were collected from the Teaching and Training Pet Hospital and Research Centre (TTPHRC), Purbachal, a major healthcare facility for pet cats in Dhaka, Bangladesh. The hospital was selected due to its high case volume, providing a representative sample of suspected cases. A convenience sampling approach was used, and pet cats were selected on the basis of their clinical presentation and suspected illness. A total of 50 faecal or rectal swab samples were collected under aseptic conditions. Samples were obtained from four districts: Dhaka, Narayanganj, Narsingdi and Cumilla (Figure <xref rid="vms370594-fig-0001" ref-type="fig">1</xref>). The collected samples were transported to the Virology Laboratory at the Department of Microbiology and Hygiene, Bangladesh Agricultural University, and stored at −80°C until further analysis. However, the survival outcomes of cats after diagnosis could not be recorded due to the lack of systematic follow‐up and limited access to hospital records. Similarly, treatment modalities administered to the infected cats were not documented, as they were beyond the scope of the study.</p><fig position="float" fig-type="FIGURE" id="vms370594-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>
+<bold>Geographical representation of the locations included in this FPV study</bold>. The map was created using QGIS software.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-11-e70594-g007.jpg"/></fig></sec><sec id="vms370594-sec-0100"><label>2.3</label><title>IC Strip Test</title><p>The Rapid FPV Antigen Test Kit (Testsealabs <italic toggle="yes">F. Panleukopenia</italic> Antigen FPV Ag Test, Hangzhou Testsea Biotechnology Co. Ltd.) was used for the preliminary detection of FPV infection. A sufficient amount of the faecal swab sample was mixed with the sample dilution buffer and stirred to disperse the sample. Then, 3–4 drops of the diluted sample were added drop by drop into the test device's sample well. The test was performed following the manufacturer's instructions, and results were interpreted visually on the basis of the presence of coloured lines in the control (C) and test (T) regions. The outcomes were recorded as either positive or negative (Figure <xref rid="vms370594-fig-0002" ref-type="fig">2A</xref>).</p><fig position="float" fig-type="FIGURE" id="vms370594-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>
+<bold>Identification of FPV</bold>. (A) Preliminary detection using the IC test. Coloured lines in both the test (T) and control (C) regions indicate the presence of the target analyte in the sample, confirming a positive result. (B) Identification by PCR. Gel electrophoresis showing the <italic toggle="yes">VP2</italic> gene amplicons of FPV (698 bp). Lanes: M—100 bp DNA ladder (Thermo Fisher, USA), N—Negative control, C—Positive control, Lanes 1–9—Representative FPV‐positive samples showing bands at approximately 698 bp. FPV, <italic toggle="yes">Feline panleukopenia</italic> virus.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-11-e70594-g002.jpg"/></fig></sec><sec id="vms370594-sec-0110"><label>2.4</label><title>Extraction of Viral DNA</title><p>An adequate amount of PBS was added to the samples and vortexed thoroughly. The samples were then centrifuged at 3000 rpm for 3 min. The clear supernatant was collected and used for DNA extraction. Viral DNA was extracted using the boiling snap‐chilling method, as described previously (Parthiban et al. <xref rid="vms370594-bib-0029" ref-type="bibr">2012</xref>). Briefly, approximately 200 µL of the prepared sample was boiled for 10 min, followed by rapid cooling on ice for another 10 min. The chilled samples were centrifuged at 10,000 rpm for 10 min, and the clear supernatant was collected as extracted DNA, which was subsequently stored at −80°C for further analysis.</p></sec><sec id="vms370594-sec-0120"><label>2.5</label><title>Molecular Detection</title><p>A <italic toggle="yes">VP2</italic> gene‐specific primer set (FM‐F: 5′‐GCTTTAGATGATACTCATGT‐3′ and FM‐R: 5′‐GTAGCTTCAGTAATATAGTC‐3′) was used to amplify a 698 bp fragment (Mochizuki et al. <xref rid="vms370594-bib-0028" ref-type="bibr">1993</xref>; Yang et al. <xref rid="vms370594-bib-0047" ref-type="bibr">2010</xref>). PCR amplification was performed under the following conditions: initial denaturation at 94°C for 30 s, followed by 30 cycles of denaturation at 94°C for 30 s, annealing at 55°C for 2 min, extension at 72°C for 2 min and a final extension at 72°C for 7 min. The reactions were carried out using GoTaq G2 Green Master Mix (Promega Fisher Scientific, USA). The PCR‐amplified products were separated on a 1.5% agarose gel in Tris‐acetate EDTA buffer, stained with ethidium bromide and electrophoresed for 25 min at 100 V. The amplified products were visualized using a gel documentation system (GelDoc Go, BioRad, USA).</p></sec><sec id="vms370594-sec-0130"><label>2.6</label><title>Sensitivity and Specificity Analysis</title><p>The sensitivity and specificity of the rapid antigen test (IC strip) and PCR were calculated and expressed as percentages using the following formulas, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline"><mml:mrow><mml:mrow><mml:mrow><mml:mi>sensitivity</mml:mi><mml:mspace width="0.28em"/></mml:mrow><mml:mo>=</mml:mo><mml:mfrac><mml:mi>TP</mml:mi><mml:mrow><mml:mi>TP</mml:mi><mml:mo>+</mml:mo><mml:mi>FN</mml:mi></mml:mrow></mml:mfrac><mml:mspace width="0.28em"/></mml:mrow></mml:mrow></mml:math>× 100 and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="inline"><mml:mrow><mml:mrow><mml:mrow><mml:mi>specificity</mml:mi><mml:mspace width="0.28em"/></mml:mrow><mml:mo>=</mml:mo><mml:mfrac><mml:mi>TN</mml:mi><mml:mrow><mml:mi>TN</mml:mi><mml:mo>+</mml:mo><mml:mi>FP</mml:mi></mml:mrow></mml:mfrac><mml:mspace width="0.28em"/></mml:mrow></mml:mrow></mml:math>× 100 as described previously (Baratloo et al. <xref rid="vms370594-bib-0005" ref-type="bibr">2015</xref>).</p></sec><sec id="vms370594-sec-0140"><label>2.7</label><title>Statistical Analysis of Demographic and Epidemiological Data</title><p>All collected data were initially organized using Microsoft Excel 2016 and then exported to SPSS for descriptive statistical analysis. Demographic variables such as age, sex, vaccination status and breed were analysed using Pearson's Chi‐square test to determine potential risk factors for FPV infection (Awad et al. <xref rid="vms370594-bib-0003" ref-type="bibr">2018</xref>). Additionally, multivariable logistic regression analysis (MLRA) was conducted to examine the relationship between clinical signs and FPV infection (Table <xref rid="vms370594-supinfo-0001" ref-type="">S1</xref>) (Rehme et al. <xref rid="vms370594-bib-0034" ref-type="bibr">2022</xref>).</p></sec><sec id="vms370594-sec-0150"><label>2.8</label><title>Sequencing and Evolutionary Origin Analysis</title><p>Four representative PCR‐amplified partial <italic toggle="yes">VP2</italic> gene sequences were selected for sequencing; three FPV‐positive samples containing a 698 bp <italic toggle="yes">VP2</italic> gene fragment, one FPV‐positive sample containing a 1073 bp <italic toggle="yes">VP2</italic> gene fragment. The sequencing was conducted at the National Institute of Bangladesh (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://nib.gov.bd/" ext-link-type="uri">https://nib.gov.bd/</ext-link>) and the University of São Paulo, Brazil (Table <xref rid="vms370594-tbl-0001" ref-type="table">1</xref>). The raw sequences were edited, annotated and analysed using CLC Sequence Viewer version 8.0 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.clcbio.com" ext-link-type="uri">http://www.clcbio.com</ext-link>) and compared with the reference sequence (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MZ712026.1">MZ712026.1</ext-link>). Additional reference FPV <italic toggle="yes">VP2</italic> gene sequences were retrieved from GenBank for evolutionary analysis. A phylogenetic tree was constructed using MEGA11 software. Nucleotide sequences were aligned using the ClustalW technique. The Tamura–Nei model and Neighbour‐Joining method were used to infer evolutionary relationships (Tamura and Nei <xref rid="vms370594-bib-0038" ref-type="bibr">1993</xref>). The proportion of trees where associated taxa clustered together is shown below the branches. Initial trees for heuristic searches were automatically generated using the Neighbour‐Joining and BioNJ algorithms on the basis of a pairwise distance matrix computed with the Tamura–Nei model. The topology with the highest log‐likelihood value was selected (Tamura et al. <xref rid="vms370594-bib-0039" ref-type="bibr">2021</xref>).</p><table-wrap position="float" id="vms370594-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>List of primers used for sequencing the partial <italic toggle="yes">VP2</italic> gene.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Primer names</th><th align="center" rowspan="1" colspan="1">Sequence (5′–3′)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">FM‐F</td><td align="center" rowspan="1" colspan="1">GCTTTAGATGATACTCATGT</td></tr><tr><td align="left" rowspan="1" colspan="1">FM‐R</td><td align="center" rowspan="1" colspan="1">GTAGCTTCAGTAATATAGTC</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_5_F</td><td align="center" rowspan="1" colspan="1">CCAACCATACCAACTCCATGG</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_5a_F</td><td align="center" rowspan="1" colspan="1">GTTCAACAAGATAAAAGACGTGG</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_5_R</td><td align="center" rowspan="1" colspan="1">CATTAATACTCATTTGTTGAATTGG</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_6_F</td><td align="center" rowspan="1" colspan="1">ATTGCTACCAACAGATCCAATTGGAG</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_6a_F</td><td align="center" rowspan="1" colspan="1">CAAAATATTAACTTTAACCTTCC</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_6_R</td><td align="center" rowspan="1" colspan="1">ACTATGATCTAAATGTTCTTCTAT</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_7_F</td><td align="center" rowspan="1" colspan="1">ATAGAAGAACATTTAGATCATAGT</td></tr></tbody></table><table-wrap-foot><fn id="vms370594-tbl1-note-0001"><p>Abbreviation: FPV, <italic toggle="yes">Feline panleukopenia</italic> virus.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms370594-sec-0160"><label>2.9</label><title>Mutational Analysis and Structural Modelling of VP2 Protein</title><p>The identified partial <italic toggle="yes">VP2</italic> gene sequences were compared against the reference sequence (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MZ712026.1">MZ712026.1</ext-link>) and the Indian FPV strain (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PP035817.1">PP035817.1</ext-link>) for mutational analysis. Using CLC Sequence Viewer version 8.0, the nucleotide sequences were translated into aa sequences and aligned with the reference sequences. For structural analysis, the secondary structures of VP2 proteins were predicted using the SOPMA online server with default parameters. Tertiary structures of the mutant proteins were modelled using SWISS‐MODEL (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://swissmodel.expasy.org/" ext-link-type="uri">https://swissmodel.expasy.org/</ext-link>) (Waterhouse et al. <xref rid="vms370594-bib-0042" ref-type="bibr">2018</xref>). The protein sequence was submitted to the server for template search, and models were selected on the basis of GMQE (Global Model Quality Estimation) scores, query coverage and identity values. The final 3D structural models were visualized using PyMOL software. To validate the modelled structures, Ramachandran plot analysis and <italic toggle="yes">Z</italic>‐score calculations were performed using Procheck tools from SAVESv6.0 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://saves.mbi.ucla.edu/" ext-link-type="uri">https://saves.mbi.ucla.edu/</ext-link>) (Laskowski et al. <xref rid="vms370594-bib-0022" ref-type="bibr">1993</xref>) and ProSA‐web (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://prosa.services.came.sbg.ac.at/prosa.php" ext-link-type="uri">https://prosa.services.came.sbg.ac.at/prosa.php</ext-link>) (Wiederstein and Sippl <xref rid="vms370594-bib-0044" ref-type="bibr">2007</xref>).</p></sec></sec><sec id="vms370594-sec-0170"><label>3</label><title>Results</title><sec id="vms370594-sec-0180"><label>3.1</label><title>Comparison of Rapid Antigen Test and PCR for FPV Detection</title><p>Initially, FPV was detected using a rapid antigen detection kit from faecal or rectal swab samples of suspected cats, followed by conventional PCR. The results indicated that 84% of the samples (42/50) tested positive using the IC strip test kit (Figure <xref rid="vms370594-fig-0002" ref-type="fig">2A</xref>). PCR is considered the gold standard for FPV detection (Abdelbaky et al. <xref rid="vms370594-bib-0001" ref-type="bibr">2024</xref>). In this study, conventional PCR targeting the <italic toggle="yes">VP2</italic> gene revealed that 60% (30/50) of the samples were positive for FPV (Figure <xref rid="vms370594-fig-0002" ref-type="fig">2B</xref> and Table <xref rid="vms370594-supinfo-0001" ref-type="">S1</xref>). These 30 PCR‐positive samples also tested positive using the IC strip test and were considered true positives. Conversely, 24% (12/50) of the IC test‐positive samples tested negative using PCR and were classified as false positives. These findings suggest that PCR is highly specific compared to the IC strip test for FPV detection.</p></sec><sec id="vms370594-sec-0190"><label>3.2</label><title>Epidemiology and Susceptibility Patterns of FPV‐Infected Cats</title><p>Most affected cats exhibited common clinical symptoms, including diarrhoea, vomiting, anorexia, foul‐smelling faeces, weakness and elevated body temperature (Table <xref rid="vms370594-supinfo-0001" ref-type="">S1</xref> and Figure <xref rid="vms370594-fig-0003" ref-type="fig">3</xref>). The ages of the suspected cats ranged from 1 to 84 months, with the majority being male (72%) and a smaller proportion female (28%). A total of 92% (46/50) of the suspected cats were unvaccinated, whereas 8% (4/50) were vaccinated (Table <xref rid="vms370594-supinfo-0001" ref-type="">S1</xref> and Figure <xref rid="vms370594-fig-0004" ref-type="fig">4B,C</xref>). According to Pearson's Chi‐Square test analysis of positive samples identified by both IC strip and PCR, approximately 93.33% of FPV‐infected cats exhibited diarrhoea, vomiting and anorexia. Additionally, the percentages of FPV‐infected cats displaying fever, weakness and foul‐smelling faeces were 26.67%, 70% and 63.33%, respectively (Figure <xref rid="vms370594-fig-0003" ref-type="fig">3</xref>). The study revealed that the susceptibility of kittens (≤5 months) and older cats (&gt;5 months) was similar, with infection rates of 60.71% and 59.09%, respectively (Figure <xref rid="vms370594-fig-0004" ref-type="fig">4A</xref>). Furthermore, male cats were found to be more susceptible (73.3%) than female cats (66.7%) (Figure <xref rid="vms370594-fig-0004" ref-type="fig">4B</xref>). Among the infected cats, 60.9% were unvaccinated, whereas 50% of the vaccinated cats were also infected (Figure <xref rid="vms370594-fig-0004" ref-type="fig">4C</xref>). The highest number of positive cases (76.92%) were found in local breeds, followed by 50% in mixed breeds and 40.9% in Persian breeds (Figure <xref rid="vms370594-fig-0004" ref-type="fig">4D</xref>). The study identified diarrhoea and foul‐smelling faeces as diagnostic symptoms of FPV infection. An MLRA showed significant correlations with FPV infection (<italic toggle="yes">p</italic> &lt; 0.05) among suspected cats (Table <xref rid="vms370594-tbl-0002" ref-type="table">2</xref>). According to the analysis, cats with diarrhoea (OR = 8.2) and foul‐smelling faeces (OR = 23.1) had 8.2 and 23.1 times higher chances of testing positive for FPV infection, respectively, compared to cats without these symptoms.</p><fig position="float" fig-type="FIGURE" id="vms370594-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>
+<bold>Distribution of the cat population based on clinical signs and symptoms</bold>. The clustered column bar diagrams illustrate the number of FPV‐infected cats exhibiting clinical symptoms such as diarrhoea, fever, weakness, vomiting, anorexia and foul‐smelling faeces.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-11-e70594-g003.jpg"/></fig><fig position="float" fig-type="FIGURE" id="vms370594-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>
+<bold>Distribution of FPV‐infected cats by age, sex and vaccination status</bold>. (A) Age distribution: cats aged ≤5 months versus &gt;5 months. (B) Sex distribution: male versus female cats. (C) Vaccination status: vaccinated versus unvaccinated cats. (D) Breed distribution: Persian, local and mixed breeds.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="VMS3-11-e70594-g009.jpg"/></fig><table-wrap position="float" id="vms370594-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Summary of multivariate logistic regression analysis.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Multivariate</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">OR</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Diarrhoea</td><td align="center" rowspan="1" colspan="1">8.2</td><td align="center" rowspan="1" colspan="1">0.03114</td></tr><tr><td align="left" rowspan="1" colspan="1">Bad odour in faeces</td><td align="center" rowspan="1" colspan="1">23.1</td><td align="center" rowspan="1" colspan="1">0.00536</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms370594-sec-0200"><label>3.3</label><title>Sequencing and Evolutionary Origin Analysis</title><p>Four representative samples were selected on the basis of PCR band intensity for further genome sequence analysis. The partial <italic toggle="yes">VP2</italic> genes were successfully sequenced using <italic toggle="yes">VP2</italic> gene‐specific primer sets (Table <xref rid="vms370594-tbl-0001" ref-type="table">1</xref>). The lengths of the partially sequenced <italic toggle="yes">VP2</italic> genes were 331–969, 325–969, 344–967 and 682–1755 bp, respectively. We obtained accession numbers from GenBank for the identified isolates: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PV211206">PV211206</ext-link> (FPV‐VP2/Dhaka‐1/MGH‐BD), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PV211207">PV211207</ext-link> (FPV‐VP2/Dhaka‐2/MGH‐BD), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PV211208">PV211208</ext-link> (FPV‐VP2/Narayanganj/MGH‐BD) and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PV211209">PV211209</ext-link> (FPV‐VP2/Cumilla/MGH‐BD). Phylogenetic tree analysis showed that three strains, FPV‐VP2/Dhaka‐1/MGH‐BD, FPV‐VP2/Dhaka‐2/MGH‐BD and FPV‐VP2/Narayanganj/MGH‐BD formed an independent branch and were evolutionarily related to FPV isolates from China. Meanwhile, one strain, FPV‐VP2/Cumilla/MGH‐BD, showed close relation to isolates from both China and Portugal (Figure <xref rid="vms370594-fig-0005" ref-type="fig">5</xref>).</p><fig position="float" fig-type="FIGURE" id="vms370594-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>
+<bold>Phylogenetic tree of FPV isolates identified in this study</bold>. (A) Neighbour‐Joining tree was constructed using 79 partial <italic toggle="yes">VP2</italic> gene sequences retrieved from GenBank. Evolutionary distances were calculated using the Tamura–Nei method. Sequence alignment and evolutionary analyses were performed using MEGA11 software and ClustalW. Sequences obtained in this study are highlighted in blue.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="VMS3-11-e70594-g006.jpg"/></fig></sec><sec id="vms370594-sec-0210"><label>3.4</label><title>Genomic Characteristics of the Identified FPV VP2 Sequences</title><p>The VP2 protein plays a crucial role in determining the host range of the virus and is considered the major capsid protein of parvovirus (Brindhalakshmi et al. <xref rid="vms370594-bib-0007" ref-type="bibr">2016</xref>). Variations among different parvovirus strains result from mutations in specific aas of the VP2 capsid protein (Chowdhury et al. <xref rid="vms370594-bib-0012" ref-type="bibr">2021</xref>). Nucleotide substitution analysis, compared to two reference sequences, REF_FPV_VP2 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="MZ712026.1">MZ712026.1</ext-link>) and FPV_VP2_India (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="PP035817.1">PP035817.1</ext-link>), revealed several nucleotide substitutions in all four identified and sequenced isolates (Figure <xref rid="vms370594-fig-0006" ref-type="fig">6</xref>). Notably, an A756G substitution was found in all identified strains compared to both reference sequences. Additionally, an A896G substitution was observed in all isolates compared to REF_FPV_VP2, whereas T871C and C942T mutations were reported in all isolates compared to FPV_VP2_India (Figure <xref rid="vms370594-fig-0006" ref-type="fig">6</xref>).</p><fig position="float" fig-type="FIGURE" id="vms370594-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>
+<bold>Nucleotide substitution analysis of the <italic toggle="yes">VP2</italic> gene in identified FPV isolates</bold>. Mutational analysis was conducted by aligning <italic toggle="yes">VP2</italic> gene sequences from this study with reference sequences using CLC Sequence Viewer 8.0. Dots represent identical residues, whereas letters indicate nucleotide substitutions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="VMS3-11-e70594-g011.jpg"/></fig></sec><sec id="vms370594-sec-0220"><label>3.5</label><title>AA Mutations and Structural Alterations in VP2 Proteins</title><p>The impact of nucleotide substitutions on aa mutations in VP2 proteins was analysed. All VP2 proteins of the identified FPV isolates exhibited an E299G mutation compared to REF_FPV_VP2 (Figure <xref rid="vms370594-fig-0007" ref-type="fig">7</xref>). The S122N and T179S mutations were found in three isolates, FPV‐VP2/Dhaka‐1/MGH‐BD, FPV‐VP2/Dhaka‐2/MGH‐BD and FPV‐VP2/Narayanganj/MGH‐BD compared to FPV_VP2_India. Moreover, FPV‐VP2/Cumilla/MGH‐BD displayed two aa mutations at positions T236I and D237E compared to both reference sequences, as well as another substitution at V401I compared to FPV_VP2_India (Figure <xref rid="vms370594-fig-0007" ref-type="fig">7</xref>). Additionally, an L111W mutation was reported only in FPV‐VP2/Dhaka‐2/MGH‐BD compared to REF_FPV_VP2 (Figure <xref rid="vms370594-fig-0007" ref-type="fig">7</xref>). Secondary structure analysis of VP2 proteins from all identified FPV isolates revealed slight variations in the structures of beta‐turns, random coils, alpha‐helices and extended strands compared to the reference sequences (Figure <xref rid="vms370594-fig-0008" ref-type="fig">8</xref> and Table <xref rid="vms370594-tbl-0003" ref-type="table">3</xref>). Despite minor structural inconsistencies, the tertiary structures of the identified FPV isolates were of high quality, as confirmed by the Ramachandran plot and <italic toggle="yes">Z</italic>‐score analysis (Figure <xref rid="vms370594-fig-0009" ref-type="fig">9</xref>). Tertiary structural analysis of VP2 proteins from the four identified FPV isolates, in comparison with reference sequences, revealed alterations in their physicochemical characteristics, including molecular weight, theoretical pI, aliphatic index, instability index and GRAVY value (Figure <xref rid="vms370594-fig-0010" ref-type="fig">10</xref>). The FPV‐VP2/Dhaka‐1/MGH‐BD, FPV‐VP2/Narayanganj/MGH‐BD and FPV‐VP2/Cumilla/MGH‐BD exhibited similar most‐favoured regions (85%), generously allowed regions (1.50%) and additional allowed regions (12.60%) compared to FPV_VP2_India. However, a slight increase in most‐favoured regions (85.3%) and additional allowed regions (12.8%) was observed in FPV‐VP2/Dhaka‐2/MGH‐BD, with a decrease in generously allowed regions (1.1%) (Table <xref rid="vms370594-tbl-0004" ref-type="table">4</xref>).</p><fig position="float" fig-type="FIGURE" id="vms370594-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>
+<bold>Amino acid variations in the VP2 protein of identified FPV isolates</bold>. Amino acid sequences of VP2 proteins were aligned and compared with reference strains. Dots indicate identical residues, whereas letters denote substitutions. Analysis was performed using CLC Sequence Viewer 8.0.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="VMS3-11-e70594-g005.jpg"/></fig><fig position="float" fig-type="FIGURE" id="vms370594-fig-0008" orientation="portrait"><label>FIGURE 8</label><caption><p>
+<bold>Secondary structure analysis of the VP2 protein in identified FPV isolates and reference strains</bold>. Secondary structures were predicted and analysed using the SOPMA online server with default parameters.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="VMS3-11-e70594-g004.jpg"/></fig><table-wrap position="float" id="vms370594-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Secondary structure analysis of VP2 protein compared with reference proteins.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Protein name</th><th align="center" rowspan="1" colspan="1">Alpha helix</th><th align="center" rowspan="1" colspan="1">Extended strand</th><th align="center" rowspan="1" colspan="1">Random coil</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">REF_FPV_VP2</td><td align="center" rowspan="1" colspan="1">3.77</td><td align="center" rowspan="1" colspan="1">18.66</td><td align="center" rowspan="1" colspan="1">77.57</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_VP2_India</td><td align="center" rowspan="1" colspan="1">4.45</td><td align="center" rowspan="1" colspan="1">18.49</td><td align="center" rowspan="1" colspan="1">77.06</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Dhaka‐1/MGH‐BD</td><td align="center" rowspan="1" colspan="1">3.94</td><td align="center" rowspan="1" colspan="1">19.35</td><td align="center" rowspan="1" colspan="1">76.71</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Dhaka‐2/MGH‐BD</td><td align="center" rowspan="1" colspan="1">3.94</td><td align="center" rowspan="1" colspan="1">19.35</td><td align="center" rowspan="1" colspan="1">76.71</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Narayanganj/MGH‐BD</td><td align="center" rowspan="1" colspan="1">3.60</td><td align="center" rowspan="1" colspan="1">18.66</td><td align="center" rowspan="1" colspan="1">77.74</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Cumilla/MGH‐BD</td><td align="center" rowspan="1" colspan="1">4.45</td><td align="center" rowspan="1" colspan="1">17.81</td><td align="center" rowspan="1" colspan="1">77.74</td></tr></tbody></table><table-wrap-foot><fn id="vms370594-tbl3-note-0001"><p>Abbreviation: FPV, <italic toggle="yes">Feline panleukopenia</italic> virus.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vms370594-fig-0009" orientation="portrait"><label>FIGURE 9</label><caption><p>
+<bold>Prediction and analysis of the tertiary structure of the VP2 protein</bold>. The hydrophobicity of the predicted VP2 protein structures was analysed using SWISS‐MODEL and compared with reference proteins. Identity, <italic toggle="yes">Z</italic>‐score, Ramachandran plots and hydrophobic surface regions (orange patches) are depicted.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="VMS3-11-e70594-g001.jpg"/></fig><fig position="float" fig-type="FIGURE" id="vms370594-fig-0010" orientation="portrait"><label>FIGURE 10</label><caption><p>
+<bold>Physicochemical properties of the VP2 protein compared with reference proteins</bold>. Clustered column bar diagrams depict various properties. (A) Molecular weight and aliphatic index. (B) Theoretical pI and instability index. (C) GRAVY value of the VP2 capsid protein.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="VMS3-11-e70594-g008.jpg"/></fig><table-wrap position="float" id="vms370594-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Protein structure validation.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="4" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Statistics of Ramachandran plot</th><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Protein name</th><th align="center" rowspan="1" colspan="1">Most favoured regions (%)</th><th align="center" rowspan="1" colspan="1">Additional allowed regions (%)</th><th align="center" rowspan="1" colspan="1">Generously allowed regions (%)</th><th align="center" rowspan="1" colspan="1">Disallowed regions (%)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Z</italic>‐score</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">REF_FPV_VP2</td><td align="center" rowspan="1" colspan="1">84.2</td><td align="center" rowspan="1" colspan="1">13.4</td><td align="center" rowspan="1" colspan="1">1.5</td><td align="center" rowspan="1" colspan="1">0.9</td><td align="center" rowspan="1" colspan="1">−6.16</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV_VP2_India</td><td align="center" rowspan="1" colspan="1">85</td><td align="center" rowspan="1" colspan="1">12.6</td><td align="center" rowspan="1" colspan="1">1.5</td><td align="center" rowspan="1" colspan="1">0.9</td><td align="center" rowspan="1" colspan="1">−6.10</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Dhaka‐1/MGH‐BD</td><td align="center" rowspan="1" colspan="1">85</td><td align="center" rowspan="1" colspan="1">12.6</td><td align="center" rowspan="1" colspan="1">1.5</td><td align="center" rowspan="1" colspan="1">0.9</td><td align="center" rowspan="1" colspan="1">−6.15</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Dhaka‐2/MGH‐BD</td><td align="center" rowspan="1" colspan="1">85.3</td><td align="center" rowspan="1" colspan="1">12.8</td><td align="center" rowspan="1" colspan="1">1.1</td><td align="center" rowspan="1" colspan="1">0.9</td><td align="center" rowspan="1" colspan="1">−6.16</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Narayanganj/MGH‐BD</td><td align="center" rowspan="1" colspan="1">85</td><td align="center" rowspan="1" colspan="1">12.6</td><td align="center" rowspan="1" colspan="1">1.5</td><td align="center" rowspan="1" colspan="1">0.9</td><td align="center" rowspan="1" colspan="1">−6.14</td></tr><tr><td align="left" rowspan="1" colspan="1">FPV‐VP2/Cumilla/MGH‐BD</td><td align="center" rowspan="1" colspan="1">85</td><td align="center" rowspan="1" colspan="1">12.6</td><td align="center" rowspan="1" colspan="1">1.5</td><td align="center" rowspan="1" colspan="1">0.9</td><td align="center" rowspan="1" colspan="1">−6.12</td></tr></tbody></table><table-wrap-foot><fn id="vms370594-tbl4-note-0001"><p>Abbreviation: FPV, <italic toggle="yes">Feline panleukopenia</italic> virus.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms370594-sec-0230"><label>4</label><title>Discussion</title><p>
+<italic toggle="yes">F. panleukopenia</italic> is one of the most contagious and fatal diseases affecting the global feline population. Despite routine vaccination practices, the incidence of FPV infection is rising among cats in Bangladesh. FPV detection in suspected cases is commonly performed using rapid antigen test kits; however, these tests may yield false results (Gans et al. <xref rid="vms370594-bib-0014" ref-type="bibr">2022</xref>; Herbert et al. <xref rid="vms370594-bib-0015" ref-type="bibr">2024</xref>). Moreover, genomic analyses have revealed unique variations in the antigenicity of FPV field and vaccine strains (Raja et al. <xref rid="vms370594-bib-0032" ref-type="bibr">2024</xref>). In this study, we conducted a comparative analysis of the sensitivity and specificity of rapid antigen test kits versus PCR for FPV detection. Additionally, we investigated the evolutionary origin of FPV circulating in Bangladesh by analysing <italic toggle="yes">VP2</italic> gene sequences, identifying mutations and predicting structural changes in VP2 proteins of the identified strains.</p><p>Detection of FPV using rapid antigen testing and PCR revealed significant differences in sensitivity and specificity. The IC strip test detected FPV in 84% of samples, whereas PCR confirmed only 60% positivity. This discrepancy likely arises due to differences in detection mechanisms. The IC test identifies viral antigens in faecal samples, whereas PCR amplifies viral DNA, ensuring higher specificity (Raheena et al. <xref rid="vms370594-bib-0031" ref-type="bibr">2017</xref>). False positives in the IC test may result from antigen persistence or cross‐reactivity with closely related viruses, such as CPV (Sykes <xref rid="vms370594-bib-0037" ref-type="bibr">2013</xref>). Additionally, IC test based diagnostic performance may be compromised by an operational factor, including result variability due to user handling (Miller and Sikes <xref rid="vms370594-bib-0027" ref-type="bibr">2015</xref>). Hence, the implementation of IC test kits from reputable manufacturers should be accompanied by proper user training, strict adherence to standardized protocols and local validation efforts to ensure reliable detection of FPV in resource‐constrained settings. As PCR targets the <italic toggle="yes">VP2</italic> gene, which encodes the viral capsid protein, it offers greater accuracy due to its conserved nature (Kabir et al. <xref rid="vms370594-bib-0020" ref-type="bibr">2023</xref>; Xue et al. <xref rid="vms370594-bib-0045" ref-type="bibr">2023</xref>).</p><p>FPV primarily targets rapidly dividing cells, including those in the intestinal crypts and bone marrow, leading to severe immunosuppression and enteritis (Litster and Benjanirut <xref rid="vms370594-bib-0026" ref-type="bibr">2014</xref>). The clinical symptoms observed in this study, including diarrhoea, vomiting and anorexia, result from the destruction of intestinal epithelial cells, leading to malabsorption and increased gut permeability (Ramadhani et al. <xref rid="vms370594-bib-0033" ref-type="bibr">2024</xref>). The higher susceptibility observed in male cats aligns with previous studies; however, the underlying cause remains unclear, as this study did not investigate behavioural factors that may influence exposure risk (Rehme et al. <xref rid="vms370594-bib-0034" ref-type="bibr">2022</xref>). Additionally, the similar infection rates among kittens (≤5 months) and older cats (&gt;5 months) indicate that unvaccinated individuals remain highly vulnerable regardless of age (Rehme et al. <xref rid="vms370594-bib-0034" ref-type="bibr">2022</xref>). The findings highlight the diagnostic significance of clinical signs such as diarrhoea and foul‐smelling faeces in case of FPV. Diarrhoea results from enterocyte depletion, whereas malodorous faeces may be attributed to dysbiosis and bacterial overgrowth in the gut (Sykes <xref rid="vms370594-bib-0037" ref-type="bibr">2013</xref>). These findings reinforce the critical role of vaccination, as 92% of infected cats in this study were unvaccinated, confirming its importance in controlling FPV spread. However, although a few vaccinated cats were found positive for FPV, the sample size was too limited to draw any reliable statistical comparison regarding severity between vaccinated and unvaccinated cats. Furthermore, the study was conducted in specific districts which were previously unrepresented in FPV surveillance. These regional data help fill critical epidemiological gaps, thereby strengthening the overall national surveillance framework. By revealing local strain diversity and identifying high‐risk, unvaccinated populations, our findings offer valuable guidance for improving disease control measures and optimizing vaccination programmes across Bangladesh.</p><p>Phylogenetic analysis of <italic toggle="yes">VP2</italic> gene sequences revealed that three FPV isolates formed an independent branch closely related to Chinese strains, whereas FPV‐VP2/Cumilla/MGH‐BD shared similarities with strains from both China and Portugal. Although the partial <italic toggle="yes">VP2</italic> gene sequences showed phylogenetic similarity with strains from other countries, the limited number of analysed samples prevents drawing a definitive conclusion about possible cross‐border transmission of FPV into Bangladesh—likely facilitated by international pet trade and animal migration—highlighting the need for more comprehensive regional disease surveillance (Chowdhury et al. <xref rid="vms370594-bib-0012" ref-type="bibr">2021</xref>). Further investigations should include full‐length VP2 or whole‐genome sequencing from a larger and more diverse sample pool, encompassing a wider range of geographic regions and clinical cases, to enhance the accuracy of phylogeographic mapping and viral evolutionary analysis. The <italic toggle="yes">VP2</italic> gene, crucial for viral infectivity and host adaptation, exhibited multiple mutations across the identified FPV strains (Li et al. <xref rid="vms370594-bib-0025" ref-type="bibr">2024</xref>). The A756G and A896G substitutions, found in all isolates, suggest ongoing viral evolution and potential adaptation to local feline populations (Wen et al. <xref rid="vms370594-bib-0043" ref-type="bibr">2024</xref>; Zhang et al. <xref rid="vms370594-bib-0049" ref-type="bibr">2024</xref>). Mutations such as E299G and S122N may impact capsid stability and receptor‐binding affinity, potentially influencing virulence (Yi et al. <xref rid="vms370594-bib-0048" ref-type="bibr">2021</xref>). Structural alterations in the VP2 protein, including T236I and D237E mutations, may contribute to changes in antigenicity and immune evasion mechanisms (Leal et al. <xref rid="vms370594-bib-0023" ref-type="bibr">2020</xref>; Li et al. <xref rid="vms370594-bib-0024" ref-type="bibr">2017</xref>; Li et al. <xref rid="vms370594-bib-0025" ref-type="bibr">2024</xref>). Secondary structure analysis revealed subtle shifts in beta‐turns, random coils and alpha‐helices of the VP2 protein, which may affect capsid assembly and stability (Wen et al. <xref rid="vms370594-bib-0043" ref-type="bibr">2024</xref>; Zhang et al. <xref rid="vms370594-bib-0049" ref-type="bibr">2024</xref>). Tertiary structural modelling suggested that all identified FPV strains retained overall structural integrity, despite minor physicochemical variations. Changes in molecular weight, theoretical pI and aliphatic index suggest potential implications for host‐virus interactions (Li et al. <xref rid="vms370594-bib-0025" ref-type="bibr">2024</xref>). However, these interpretations are stated on the basis of previously published literature and still remain speculative, as no functional assays were conducted in this study to confirm such effects.</p><p>In conclusion, this study provides critical insights into FPV detection accuracy, epidemiological patterns and genetic evolution in previously unreported regions, thereby expanding the geographic coverage of FPV monitoring in Bangladesh and strengthening the national molecular surveillance framework. The higher specificity of PCR over the IC test highlights the necessity of molecular confirmation in diagnostic workflows. The VP2 mutations and structural variations indicate ongoing potential viral adaptation, necessitating continuous genomic surveillance. Given the high prevalence of FPV in unvaccinated cats, improved vaccination coverage and targeted regional monitoring are essential to mitigate future outbreaks. However, whole‐genome sequencing of both field and vaccine strains is required to better understand the genetic relationship between naturally circulating strains and the vaccine strain.</p></sec><sec id="vms370594-sec-0240"><title>Author Contributions</title><p>Md. Golzar Hossain designed the study. Nurejunnati Jeba, Md. Masum Billah Tarafder, Mohammad Bayazid Bostami, S. M. Nazmul Hasan and Abdul Mannan collected the samples. Nurejunnati Jeba, Roni Mia, S. M. Nazmul Hasan conducted the laboratory experiments. A. K. M. Anisur Rahman, Nurejunnati Jeba and Roni Mia analysed data. Roni Mia, Raduyan Farazi and Anandha Mozumder analysed the protein structures. Nurejunnati Jeba, Roni Mia and Md. Golzar Hossain wrote the draft version of the manuscript. Sharmin Akter, Sukumar Saha, Tofazzal Islam, Antonio Charlys da Costa, Elcio Leal and Md. Golzar Hossain reviewed and edited the manuscript. All authors have read and agreed to the published version of the manuscript.</p></sec><sec id="vms370594-sec-0260"><title>Ethics Statement</title><p>All the protocols in this investigation have been performed in accordance with the guidelines of the Animal Welfare and Experimentation Ethics Committee (AWEEC) of Bangladesh Agricultural University.</p></sec><sec sec-type="COI-statement" id="vms370594-sec-0270"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="peer-review" id="vms370594-sec-0300"><title>Peer Review</title><p>The peer review history for this article is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://publons.com/publon/10.1002/vms3.70594" ext-link-type="uri">https://publons.com/publon/10.1002/vms3.70594</ext-link>.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vms370594-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vms370594-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1</bold>. Clinical and diagnostic data of study subjects based on sample collection locations.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-11-e70594-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vms370594-sec-0250"><title>Acknowledgements</title><p>The authors would like to acknowledge the pet owners and staffs of the Teaching and Training Pet Hospital and Research Center, Chattogram Veterinary and Animal Sciences University, Chattogram 4225, Bangladesh.</p></ack><sec sec-type="data-availability" id="vms370594-sec-0290"><title>Data Availability Statement</title><p>The data generated in this study are available in the <xref rid="vms370594-supinfo-0001" ref-type="">supplementary table</xref> and within the manuscript.</p></sec><ref-list id="vms370594-bibl-0001"><title>References</title><ref id="vms370594-bib-0001"><mixed-citation publication-type="journal" id="vms370594-cite-0001">
+<string-name name-style="western">
+<surname>Abdelbaky</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>El‐Khabaz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. I.</given-names>
+<surname>Hamed</surname>
+</string-name>. <year>2024</year>. “<article-title>Diagnostic Performance of a Rapid in‐Clinic Test for the Detection of Feline Parvovirus</article-title>.” <source>Assiut Veterinary Medical Journal</source>
+<volume>70</volume>, no. <issue>182</issue>: <fpage>253</fpage>–<lpage>262</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0002"><mixed-citation publication-type="journal" id="vms370594-cite-0002">
+<string-name name-style="western">
+<surname>Alessa</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Marzok</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Elnafarawy</surname>
+</string-name>, et al. <year>2026</year>. “<article-title>Prevalence of <italic toggle="yes">Feline panleukopenia</italic> (FPL) in Domestic Cats: A Systematic Meta‐Analysis</article-title>.” <source>Veterinary Integrative Sciences</source>
+<volume>24</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.12982/VIS.2026.001</pub-id>.</mixed-citation></ref><ref id="vms370594-bib-0003"><mixed-citation publication-type="journal" id="vms370594-cite-0003">
+<string-name name-style="western">
+<surname>Awad</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. K. B.</given-names>
+<surname>Khalil</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Attallah</surname>
+</string-name>. <year>2018</year>. “<article-title>Epidemiology and Diagnosis of <italic toggle="yes">Feline panleukopenia</italic> Virus in Egypt: Clinical and Molecular Diagnosis in Cats</article-title>.” <source>Veterinary World</source>
+<volume>11</volume>, no. <issue>5</issue>: <fpage>578</fpage>–<lpage>584</lpage>. <pub-id pub-id-type="doi">10.14202/vetworld.2018.578-584</pub-id>.<pub-id pub-id-type="pmid">29915494</pub-id>
+<pub-id pub-id-type="pmcid">PMC5993757</pub-id></mixed-citation></ref><ref id="vms370594-bib-0004"><mixed-citation publication-type="journal" id="vms370594-cite-0004">
+<string-name name-style="western">
+<surname>Balboni</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Bassi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Arcangeli</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Molecular Analysis of Carnivore Protoparvovirus Detected in White Blood Cells of Naturally Infected Cats</article-title>.” <source>BMC Veterinary Research</source>
+<volume>14</volume>, no. <issue>1</issue>: <fpage>41</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-018-1356-9</pub-id>.<pub-id pub-id-type="pmid">29402272</pub-id>
+<pub-id pub-id-type="pmcid">PMC5799907</pub-id></mixed-citation></ref><ref id="vms370594-bib-0005"><mixed-citation publication-type="journal" id="vms370594-cite-0005">
+<string-name name-style="western">
+<surname>Baratloo</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hosseini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Negida</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>El Ashal</surname>
+</string-name>. <year>2015</year>. “<article-title>Part 1: Simple Definition and Calculation of Accuracy, Sensitivity and Specificity</article-title>.” <source>Emergency</source>
+<volume>3</volume>, no. <issue>2</issue>: <fpage>48</fpage>–<lpage>49</lpage>.<pub-id pub-id-type="pmid">26495380</pub-id>
+<pub-id pub-id-type="pmcid">PMC4614595</pub-id></mixed-citation></ref><ref id="vms370594-bib-0006"><mixed-citation publication-type="journal" id="vms370594-cite-0006">
+<string-name name-style="western">
+<surname>Barrs</surname>, <given-names>V. R.</given-names>
+</string-name>
+<year>2019</year>. “<article-title>
+<italic toggle="yes">Feline panleukopenia</italic>: A Re‐Emergent Disease</article-title>.” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>49</volume>, no. <issue>4</issue>: <fpage>651</fpage>–<lpage>670</lpage>. <pub-id pub-id-type="doi">10.1016/j.cvsm.2019.02.006</pub-id>.<pub-id pub-id-type="pmid">30967253</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0007"><mixed-citation publication-type="journal" id="vms370594-cite-0007">
+<string-name name-style="western">
+<surname>Brindhalakshmi</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mukhopadhyay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Antony</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Thanislass</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Vijayalakshmi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Mangadevi</surname>
+</string-name>. <year>2016</year>. “<article-title>Isolation and Molecular Characterization of Canine and Feline Parvovirus Strains‐An Updated Review</article-title>.” <source>Journal of Dairy, Veterinary &amp; Animal Research</source>
+<volume>3</volume>, no. <issue>5</issue>: <fpage>164</fpage>–<lpage>169</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0008"><mixed-citation publication-type="journal" id="vms370594-cite-0008">
+<string-name name-style="western">
+<surname>Brower</surname>, <given-names>A. I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Radi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Krueger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Toohey‐Kurth</surname>
+</string-name>. <year>2004</year>. “<article-title>
+<italic toggle="yes">Feline panleukopenia</italic>: A Diagnostic Laboratory's Perspective</article-title>.” <source>Veterinary Medicine</source>
+<volume>99</volume>, no. <issue>8</issue>: <fpage>714</fpage>–<lpage>720</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0009"><mixed-citation publication-type="journal" id="vms370594-cite-0009">
+<string-name name-style="western">
+<surname>Carmichael</surname>, <given-names>L. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Joubert</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. V.</given-names>
+<surname>Pollock</surname>
+</string-name>. <year>1980</year>. “<article-title>Hemagglutination by Canine Parvovirus: Serologic Studies and Diagnostic Applications</article-title>.” <source>American Journal of Veterinary Research</source>
+<volume>41</volume>, no. <issue>5</issue>: <fpage>784</fpage>–<lpage>791</lpage>.<pub-id pub-id-type="pmid">6250432</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0010"><mixed-citation publication-type="journal" id="vms370594-cite-0010">
+<string-name name-style="western">
+<surname>Cave</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Thompson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Reid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Hodgson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. D.</given-names>
+<surname>Addie</surname>
+</string-name>. <year>2002</year>. “<article-title>Kitten Mortality in the United Kingdom: A Retrospective Analysis of 274 Histopathological Examinations (1986 to 2000)</article-title>.” <source>Veterinary Record</source>
+<volume>151</volume>, no. <issue>17</issue>: <fpage>497</fpage>–<lpage>501</lpage>. <pub-id pub-id-type="doi">10.1136/vr.151.17.497</pub-id>.<pub-id pub-id-type="pmid">12430997</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0011"><mixed-citation publication-type="journal" id="vms370594-cite-0011">
+<string-name name-style="western">
+<surname>Chang</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Study of the Immunogenicity of the VP2 Protein of Canine Parvovirus Produced Using an Improved Baculovirus Expression System</article-title>.” <source>BMC Veterinary Research</source>
+<volume>16</volume>, no. <issue>1</issue>: <fpage>202</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-020-02422-3</pub-id>.<pub-id pub-id-type="pmid">32552679</pub-id>
+<pub-id pub-id-type="pmcid">PMC7301529</pub-id></mixed-citation></ref><ref id="vms370594-bib-0012"><mixed-citation publication-type="journal" id="vms370594-cite-0012">
+<string-name name-style="western">
+<surname>Chowdhury</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Alam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S. R.</given-names>
+<surname>Chowdhury</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>First Molecular Characterization and Phylogenetic Analysis of the VP2 Gene of <italic toggle="yes">Feline panleukopenia</italic> Virus in Bangladesh</article-title>.” <source>Archives of Virology</source>
+<volume>166</volume>, no. <issue>8</issue>: <fpage>2273</fpage>–<lpage>2278</lpage>. <pub-id pub-id-type="doi">10.1007/s00705-021-05113-y</pub-id>.<pub-id pub-id-type="pmid">34059971</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0013"><mixed-citation publication-type="journal" id="vms370594-cite-0013">
+<string-name name-style="western">
+<surname>Foley</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Orgad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Hirsh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Poland</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Pedersen</surname>
+</string-name>. <year>1999</year>. “<article-title>Outbreak of Fatal Salmonellosis in Cats Following Use of a High‐Titer Modified‐Live Panleukopenia Virus Vaccine</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>214</volume>, no. <issue>1</issue>: <fpage>67</fpage>–<lpage>70</lpage>.<pub-id pub-id-type="pmid">9887942</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0014"><mixed-citation publication-type="journal" id="vms370594-cite-0014">
+<string-name name-style="western">
+<surname>Gans</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Goldfarb</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Agrawal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sennik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Stein</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Rosella</surname>
+</string-name>. <year>2022</year>. “<article-title>False‐Positive Results in Rapid Antigen Tests for SARS‐CoV‐2</article-title>.” <source>Jama</source>
+<volume>327</volume>, no. <issue>5</issue>: <fpage>485</fpage>–<lpage>486</lpage>. <pub-id pub-id-type="doi">10.1001/jama.2021.24355</pub-id>.<pub-id pub-id-type="pmid">34994775</pub-id>
+<pub-id pub-id-type="pmcid">PMC8742218</pub-id></mixed-citation></ref><ref id="vms370594-bib-0015"><mixed-citation publication-type="journal" id="vms370594-cite-0015">
+<string-name name-style="western">
+<surname>Herbert</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. D.</given-names>
+<surname>McManus</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Soni</surname>
+</string-name>. <year>2024</year>. “<article-title>Persistent False Positive Covid‐19 Rapid Antigen Tests</article-title>.” <source>New England Journal of Medicine</source>
+<volume>390</volume>, no. <issue>8</issue>: <fpage>764</fpage>–<lpage>765</lpage>. <pub-id pub-id-type="doi">10.1056/NEJMc2313517</pub-id>.<pub-id pub-id-type="pmid">38381681</pub-id>
+<pub-id pub-id-type="pmcid">PMC11156185</pub-id></mixed-citation></ref><ref id="vms370594-bib-0016"><mixed-citation publication-type="book" id="vms370594-cite-0016">
+<string-name name-style="western">
+<surname>Holzworth</surname>, <given-names>J.</given-names>
+</string-name>
+<year>1987</year>. <source>Diseases of the Cat: Medicine &amp; Surgery</source>. <publisher-name>Saunders</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://books.google.com.bd/books?id=JQyu5FcHV6gC" ext-link-type="uri">https://books.google.com.bd/books?id=JQyu5FcHV6gC</ext-link>.</mixed-citation></ref><ref id="vms370594-bib-0017"><mixed-citation publication-type="journal" id="vms370594-cite-0017">
+<string-name name-style="western">
+<surname>Horiuchi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yamaguchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gojobori</surname>
+</string-name>, et al. <year>1998</year>. “<article-title>Differences in the Evolutionary Pattern of <italic toggle="yes">Feline panleukopenia</italic> Virus and Canine Parvovirus</article-title>.” <source>Virology</source>
+<volume>249</volume>, no. <issue>2</issue>: <fpage>440</fpage>–<lpage>452</lpage>. <pub-id pub-id-type="doi">10.1006/viro.1998.9335</pub-id>.<pub-id pub-id-type="pmid">9791034</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0018"><mixed-citation publication-type="journal" id="vms370594-cite-0018">
+<string-name name-style="western">
+<surname>Jacobson</surname>, <given-names>L. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Janke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Giacinti</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Weese</surname>
+</string-name>. <year>2021</year>. “<article-title>Diagnostic Testing for <italic toggle="yes">Feline panleukopenia</italic> in a Shelter Setting: A Prospective, Observational Study</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>23</volume>, no. <issue>12</issue>: <fpage>1192</fpage>–<lpage>1199</lpage>.<pub-id pub-id-type="pmid">33847532</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X211005301</pub-id><pub-id pub-id-type="pmcid">PMC8637359</pub-id></mixed-citation></ref><ref id="vms370594-bib-0019"><mixed-citation publication-type="journal" id="vms370594-cite-0019">
+<string-name name-style="western">
+<surname>Johnson</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Spradbrow</surname>
+</string-name>. <year>1979</year>. “<article-title>Isolation From Dogs With Severe Enteritis of a Parvovirus Related to <italic toggle="yes">Feline panleukopenia</italic> Virus</article-title>.” <source>Australian Veterinary Journal</source>
+<volume>55</volume>: <fpage>151</fpage>–<lpage>152</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0020"><mixed-citation publication-type="journal" id="vms370594-cite-0020">
+<string-name name-style="western">
+<surname>Kabir</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Habib</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Chouhan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hassan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rahman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nazir</surname>
+</string-name>. <year>2023</year>. “<article-title>Epidemiology and Molecular Characterization of <italic toggle="yes">Feline panleukopenia</italic> Virus From Suspected Domestic Cats in Selected Bangladesh Regions</article-title>.” <source>PLoS ONE</source>
+<volume>18</volume>, no. <issue>10</issue>: <elocation-id>e0282559</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0282559</pub-id>.<pub-id pub-id-type="pmid">37862355</pub-id>
+<pub-id pub-id-type="pmcid">PMC10588828</pub-id></mixed-citation></ref><ref id="vms370594-bib-0021"><mixed-citation publication-type="journal" id="vms370594-cite-0021">
+<string-name name-style="western">
+<surname>Kruse</surname>, <given-names>B. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Unterer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Horlacher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sauter‐Louis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hartmann</surname>
+</string-name>. <year>2010</year>. “<article-title>Prognostic Factors in Cats with <italic toggle="yes">Feline panleukopenia</italic>
+</article-title>.” <source>Journal of Veterinary Internal Medicine</source>
+<volume>24</volume>, no. <issue>6</issue>: <fpage>1271</fpage>–<lpage>1276</lpage>. <pub-id pub-id-type="doi">10.1111/j.1939-1676.2010.0604.x</pub-id>.<pub-id pub-id-type="pmid">21039863</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0022"><mixed-citation publication-type="journal" id="vms370594-cite-0022">
+<string-name name-style="western">
+<surname>Laskowski</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>MacArthur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Moss</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Thornton</surname>
+</string-name>. <year>1993</year>. “<article-title>PROCHECK: A Program to Check the Stereochemical Quality of Protein Structures</article-title>.” <source>Applied Crystallography</source>
+<volume>26</volume>, no. <issue>2</issue>: <fpage>283</fpage>–<lpage>291</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0023"><mixed-citation publication-type="journal" id="vms370594-cite-0023">
+<string-name name-style="western">
+<surname>Leal</surname>, <given-names>É.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liu</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Regional Adaptations and Parallel Mutations in <italic toggle="yes">Feline panleukopenia</italic> Virus Strains from China Revealed by Nearly‐Full Length Genome Analysis</article-title>.” <source>PLoS ONE</source>
+<volume>15</volume>, no. <issue>1</issue>: <elocation-id>e0227705</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0227705</pub-id>.<pub-id pub-id-type="pmid">31945103</pub-id>
+<pub-id pub-id-type="pmcid">PMC6964837</pub-id></mixed-citation></ref><ref id="vms370594-bib-0024"><mixed-citation publication-type="journal" id="vms370594-cite-0024">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhai</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Evolutionary and Genetic Analysis of the VP2 Gene of Canine Parvovirus</article-title>.” <source>BMC Genomics</source>
+<volume>18</volume>, no. <issue>1</issue>: <fpage>534</fpage>. <pub-id pub-id-type="doi">10.1186/s12864-017-3935-8</pub-id>.<pub-id pub-id-type="pmid">28716118</pub-id>
+<pub-id pub-id-type="pmcid">PMC5512735</pub-id></mixed-citation></ref><ref id="vms370594-bib-0025"><mixed-citation publication-type="journal" id="vms370594-cite-0025">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zeng</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Isolation of a Feline‐Derived <italic toggle="yes">Feline panleukopenia</italic> Virus With an A300P Substitution in the VP2 Protein and Confirmation of Its Pathogenicity in Dogs</article-title>.” <source>Animal Diseases</source>
+<volume>4</volume>, no. <issue>1</issue>: <fpage>5</fpage>.</mixed-citation></ref><ref id="vms370594-bib-0026"><mixed-citation publication-type="journal" id="vms370594-cite-0026">
+<string-name name-style="western">
+<surname>Litster</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Benjanirut</surname>
+</string-name>. <year>2014</year>. “<article-title>Case Series of <italic toggle="yes">Feline panleukopenia</italic> Virus in an Animal Shelter</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>16</volume>, no. <issue>4</issue>: <fpage>346</fpage>–<lpage>353</lpage>. <pub-id pub-id-type="doi">10.1177/1098612X13497738</pub-id>.<pub-id pub-id-type="pmid">23873047</pub-id>
+<pub-id pub-id-type="pmcid">PMC11383103</pub-id></mixed-citation></ref><ref id="vms370594-bib-0027"><mixed-citation publication-type="journal" id="vms370594-cite-0027">
+<string-name name-style="western">
+<surname>Miller</surname>, <given-names>E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>H. D.</given-names>
+<surname>Sikes</surname>
+</string-name>. <year>2015</year>. “<article-title>Addressing Barriers to the Development and Adoption of Rapid Diagnostic Tests in Global Health</article-title>.” <source>Nanobiomedicine (Rij)</source>
+<volume>2</volume>: <fpage>6</fpage>. <pub-id pub-id-type="doi">10.5772/61114</pub-id>.<pub-id pub-id-type="pmid">26594252</pub-id>
+<pub-id pub-id-type="pmcid">PMC4652944</pub-id></mixed-citation></ref><ref id="vms370594-bib-0028"><mixed-citation publication-type="journal" id="vms370594-cite-0028">
+<string-name name-style="western">
+<surname>Mochizuki</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>San Gabriel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Nakatani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yoshida</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Harasawa</surname>
+</string-name>. <year>1993</year>. “<article-title>Comparison of Polymerase Chain Reaction With Virus Isolation and Haemagglutination Assays for the Detection of Canine Parvoviruses in Faecal Specimens</article-title>.” <source>Research in Veterinary Science</source>
+<volume>55</volume>, no. <issue>1</issue>: <fpage>60</fpage>–<lpage>63</lpage>.<pub-id pub-id-type="pmid">8397433</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0034-5288(93)90035-e</pub-id></mixed-citation></ref><ref id="vms370594-bib-0029"><mixed-citation publication-type="journal" id="vms370594-cite-0029">
+<string-name name-style="western">
+<surname>Parthiban</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Saranya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. C.</given-names>
+<surname>Divya</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kumanan</surname>
+</string-name>. <year>2012</year>. “<article-title>Detection of Antigenic Variation of Canine Parvovirus Strains of Tamil Nadu Using Differential PCR</article-title>.” <source>Indian Journal of Animal Sciences</source>
+<volume>82</volume>, no. <issue>3</issue>: <fpage>237</fpage>–<lpage>239</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0030"><mixed-citation publication-type="journal" id="vms370594-cite-0030">
+<string-name name-style="western">
+<surname>Porporato</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Horzinek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hofmann‐Lehmann</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Survival Estimates and Outcome Predictors for Shelter Cats with <italic toggle="yes">Feline panleukopenia</italic> Virus Infection</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>253</volume>, no. <issue>2</issue>: <fpage>188</fpage>–<lpage>195</lpage>. <pub-id pub-id-type="doi">10.2460/javma.253.2.188</pub-id>.<pub-id pub-id-type="pmid">29963955</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0031"><mixed-citation publication-type="journal" id="vms370594-cite-0031">
+<string-name name-style="western">
+<surname>Raheena</surname>, <given-names>K. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Priya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Mani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mini</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>U. N.</given-names>
+<surname>Pillai</surname>
+</string-name>. <year>2017</year>. “<article-title>Comparison of Different Diagnostic Test to Detect <italic toggle="yes">Feline panleukopenia</italic> Virus Among Cats in Kerala, India</article-title>.” <source>Indian Journal of Animal Research</source>
+<volume>51</volume>, no. <issue>2</issue>: <fpage>347</fpage>–<lpage>349</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0032"><mixed-citation publication-type="journal" id="vms370594-cite-0032">
+<string-name name-style="western">
+<surname>Raja</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. S.</given-names>
+<surname>Mallika</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. Y.</given-names>
+<surname>Viva</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Complete Genome Sequence and Phylogenetic Analysis of <italic toggle="yes">Feline panleukopenia</italic> Virus From India</article-title>.” <source>Virusdisease</source>
+<volume>35</volume>, no. <issue>1</issue>: <fpage>34</fpage>–<lpage>40</lpage>. <pub-id pub-id-type="doi">10.1007/s13337-023-00854-7</pub-id>.<pub-id pub-id-type="pmid">38817404</pub-id>
+<pub-id pub-id-type="pmcid">PMC11133262</pub-id></mixed-citation></ref><ref id="vms370594-bib-0033"><mixed-citation publication-type="journal" id="vms370594-cite-0033">
+<string-name name-style="western">
+<surname>Ramadhani</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Indarjulianto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yanuartono</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Diagnosis of <italic toggle="yes">Feline panleukopenia</italic> Based on Clinical Signs and Polymerase Chain Reaction in Various Ages of Cats</article-title>.” <source>Jurnal Sain Veteriner</source>
+<volume>42</volume>, no. <issue>1</issue>: <fpage>121</fpage>–<lpage>128</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0034"><mixed-citation publication-type="journal" id="vms370594-cite-0034">
+<string-name name-style="western">
+<surname>Rehme</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hartmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Truyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zablotski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bergmann</surname>
+</string-name>. <year>2022</year>. “<article-title>
+<italic toggle="yes">Feline panleukopenia</italic> Outbreaks and Risk Factors in Cats in Animal Shelters</article-title>.” <source>Viruses</source>
+<volume>14</volume>, no. <issue>6</issue>: <fpage>1248</fpage>. <pub-id pub-id-type="doi">10.3390/v14061248</pub-id>.<pub-id pub-id-type="pmid">35746719</pub-id>
+<pub-id pub-id-type="pmcid">PMC9227120</pub-id></mixed-citation></ref><ref id="vms370594-bib-0035"><mixed-citation publication-type="journal" id="vms370594-cite-0035">
+<string-name name-style="western">
+<surname>Siegl</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>Bates</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. I.</given-names>
+<surname>Berns</surname>
+</string-name>, et al. <year>1985</year>. “<article-title>Characteristics and Taxonomy of Parvoviridae</article-title>.” <source>Intervirology</source>
+<volume>23</volume>, no. <issue>2</issue>: <fpage>61</fpage>–<lpage>73</lpage>. <pub-id pub-id-type="doi">10.1159/000149587</pub-id>.<pub-id pub-id-type="pmid">3980186</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0036"><mixed-citation publication-type="journal" id="vms370594-cite-0036">
+<string-name name-style="western">
+<surname>Su</surname>, <given-names>W. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W. D.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Gao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Wang</surname>
+</string-name>. <year>2009</year>. “<article-title>A Novel Way to Purify Recombinant Baculoviruses by Using bacmid</article-title>.” <source>Bioscience Reports</source>
+<volume>29</volume>, no. <issue>2</issue>: <fpage>71</fpage>–<lpage>75</lpage>. <pub-id pub-id-type="doi">10.1042/bsr20080074</pub-id>.<pub-id pub-id-type="pmid">18684105</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0037"><mixed-citation publication-type="journal" id="vms370594-cite-0037">
+<string-name name-style="western">
+<surname>Sykes</surname>, <given-names>J. E.</given-names>
+</string-name>
+<year>2013</year>. “<article-title>
+<italic toggle="yes">Feline panleukopenia</italic> Virus Infection and Other Viral Enteritides</article-title>.” <source>Canine and Feline Infectious Diseases</source>
+<volume>19</volume>: <fpage>187</fpage>–<lpage>194</lpage>.</mixed-citation></ref><ref id="vms370594-bib-0038"><mixed-citation publication-type="journal" id="vms370594-cite-0038">
+<string-name name-style="western">
+<surname>Tamura</surname>, <given-names>K.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nei</surname>
+</string-name>. <year>1993</year>. “<article-title>Estimation of the Number of Nucleotide Substitutions in the Control Region of Mitochondrial DNA in Humans and Chimpanzees</article-title>.” <source>Molecular Biology and Evolution</source>
+<volume>10</volume>, no. <issue>3</issue>: <fpage>512</fpage>–<lpage>526</lpage>. <pub-id pub-id-type="doi">10.1093/oxfordjournals.molbev.a040023</pub-id>.<pub-id pub-id-type="pmid">8336541</pub-id>
+</mixed-citation></ref><ref id="vms370594-bib-0039"><mixed-citation publication-type="journal" id="vms370594-cite-0039">
+<string-name name-style="western">
+<surname>Tamura</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Stecher</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kumar</surname>
+</string-name>. <year>2021</year>. “<article-title>MEGA11: Molecular Evolutionary Genetics Analysis Version 11</article-title>.” <source>Molecular Biology and Evolution</source>
+<volume>38</volume>, no. <issue>7</issue>: <fpage>3022</fpage>–<lpage>3027</lpage>. <pub-id pub-id-type="doi">10.1093/molbev/msab120</pub-id>.<pub-id pub-id-type="pmid">33892491</pub-id>
+<pub-id pub-id-type="pmcid">PMC8233496</pub-id></mixed-citation></ref><ref id="vms370594-bib-0040"><mixed-citation publication-type="journal" id="vms370594-cite-0040">
+<string-name name-style="western">
+<surname>Truyen</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Addie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Belák</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>
+<italic toggle="yes">Feline panleukopenia</italic>. ABCD Guidelines on Prevention and Management</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>11</volume>, no. <issue>7</issue>: <fpage>538</fpage>–<lpage>546</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2009.05.002</pub-id>.<pub-id pub-id-type="pmid">19481033</pub-id>
+<pub-id pub-id-type="pmcid">PMC7129762</pub-id></mixed-citation></ref><ref id="vms370594-bib-0041"><mixed-citation publication-type="book" id="vms370594-cite-0041">
+<string-name name-style="western">
+<surname>Tuzio</surname>, <given-names>H.</given-names>
+</string-name>
+<year>2021</year>. “<part-title>
+<italic toggle="yes">Feline panleukopenia</italic>
+</part-title>.” In <source>Infectious Disease Management in Animal Shelters</source>, <fpage>337</fpage>–<lpage>366</lpage>. <publisher-name>Wiley</publisher-name>.</mixed-citation></ref><ref id="vms370594-bib-0042"><mixed-citation publication-type="journal" id="vms370594-cite-0042">
+<string-name name-style="western">
+<surname>Waterhouse</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bertoni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bienert</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>SWISS‐MODEL: Homology Modelling of Protein Structures and Complexes</article-title>.” <source>Nucleic Acids Research</source>
+<volume>46</volume>, no. <issue>W1</issue>: <fpage>W296</fpage>–<lpage>W303</lpage>.<pub-id pub-id-type="pmid">29788355</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gky427</pub-id><pub-id pub-id-type="pmcid">PMC6030848</pub-id></mixed-citation></ref><ref id="vms370594-bib-0043"><mixed-citation publication-type="journal" id="vms370594-cite-0043">
+<string-name name-style="western">
+<surname>Wen</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Epidemiological and Molecular Investigation of <italic toggle="yes">Feline panleukopenia</italic> Virus Infection in China</article-title>.” <source>Viruses</source>
+<volume>16</volume>, no. <issue>12</issue>: <fpage>1967</fpage>. <pub-id pub-id-type="doi">10.3390/v16121967</pub-id>.<pub-id pub-id-type="pmid">39772273</pub-id>
+<pub-id pub-id-type="pmcid">PMC11728606</pub-id></mixed-citation></ref><ref id="vms370594-bib-0044"><mixed-citation publication-type="journal" id="vms370594-cite-0044">
+<string-name name-style="western">
+<surname>Wiederstein</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Sippl</surname>
+</string-name>. <year>2007</year>. “<article-title>ProSA‐Web: Interactive Web Service for the Recognition of Errors in Three‐Dimensional Structures of Proteins</article-title>.” <source>Nucleic Acids Research</source>
+<volume>35</volume>, no. <issue>S2</issue>: <fpage>W407</fpage>–<lpage>W410</lpage>.<pub-id pub-id-type="pmid">17517781</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkm290</pub-id><pub-id pub-id-type="pmcid">PMC1933241</pub-id></mixed-citation></ref><ref id="vms370594-bib-0045"><mixed-citation publication-type="journal" id="vms370594-cite-0045">
+<string-name name-style="western">
+<surname>Xue</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Gao</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Development and Application of nanoPCR Method for Detection of <italic toggle="yes">Feline panleukopenia</italic> Virus</article-title>.” <source>Veterinary Sciences</source>
+<volume>10</volume>, no. <issue>7</issue>: <fpage>440</fpage>. <pub-id pub-id-type="doi">10.3390/vetsci10070440</pub-id>.<pub-id pub-id-type="pmid">37505845</pub-id>
+<pub-id pub-id-type="pmcid">PMC10386105</pub-id></mixed-citation></ref><ref id="vms370594-bib-0046"><mixed-citation publication-type="journal" id="vms370594-cite-0046">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>D.‐K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐R.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Park</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Isolation and Molecular Characterization of <italic toggle="yes">Feline panleukopenia</italic> Viruses From Korean Cats</article-title>.” <source>Korean Journal of Veterinary Research</source>
+<volume>62</volume>, no. <issue>1</issue>: <elocation-id>e10</elocation-id>.</mixed-citation></ref><ref id="vms370594-bib-0047"><mixed-citation publication-type="journal" id="vms370594-cite-0047">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Feng</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Isolation and Characterization of <italic toggle="yes">Feline panleukopenia</italic> Virus From a Diarrheic Monkey</article-title>.” <source>Veterinary Microbiology</source>
+<volume>143</volume>, no. <issue>2–4</issue>: <fpage>155</fpage>–<lpage>159</lpage>.<pub-id pub-id-type="pmid">20044220</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetmic.2009.11.023</pub-id><pub-id pub-id-type="pmcid">PMC7117194</pub-id></mixed-citation></ref><ref id="vms370594-bib-0048"><mixed-citation publication-type="journal" id="vms370594-cite-0048">
+<string-name name-style="western">
+<surname>Yi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Meng</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>
+<italic toggle="yes">Feline panleukopenia</italic> Virus With G299E Substitution in the VP2 Protein First Identified From a Captive Giant Panda in China</article-title>.” <source>Frontiers in Cellular and Infection Microbiology</source>
+<volume>11</volume>: <elocation-id>820144</elocation-id>. <pub-id pub-id-type="doi">10.3389/fcimb.2021.820144</pub-id>.<pub-id pub-id-type="pmid">35198456</pub-id>
+<pub-id pub-id-type="pmcid">PMC8859993</pub-id></mixed-citation></ref><ref id="vms370594-bib-0049"><mixed-citation publication-type="journal" id="vms370594-cite-0049">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Pan</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Evolutionary Dynamics and Pathogenicity Analysis of <italic toggle="yes">Feline panleukopenia</italic> Virus in Xinjiang, China</article-title>.” <source>Microorganisms</source>
+<volume>12</volume>, no. <issue>11</issue>: <fpage>2205</fpage>. <pub-id pub-id-type="doi">10.3390/microorganisms12112205</pub-id>.<pub-id pub-id-type="pmid">39597594</pub-id>
+<pub-id pub-id-type="pmcid">PMC11596581</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

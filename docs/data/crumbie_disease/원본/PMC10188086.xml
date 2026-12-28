@@ -1,0 +1,409 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms31120" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10188086</article-id><article-id pub-id-type="pmcid-ver">PMC10188086.1</article-id><article-id pub-id-type="pmcaid">10188086</article-id><article-id pub-id-type="pmcaiid">10188086</article-id><article-id pub-id-type="pmid">36913145</article-id><article-id pub-id-type="doi">10.1002/vms3.1120</article-id><article-id pub-id-type="publisher-id">VMS31120</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>CATS</subject><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></subj-group></article-categories><title-group><article-title>Molecular study of feline dermatophytosis and Toll‐like receptor 2 and 4 gene expression in their lesions</article-title><alt-title alt-title-type="left-running-head">KASMAEI <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="vms31120-cr-0001" contrib-type="author"><name name-style="western"><surname>Kasmaei</surname><given-names initials="A">Anahita</given-names></name><xref rid="vms31120-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31120-cr-0002" contrib-type="author"><name name-style="western"><surname>Salimi</surname><given-names initials="A">Alireza</given-names></name><xref rid="vms31120-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31120-cr-0003" contrib-type="author"><name name-style="western"><surname>Helan</surname><given-names initials="JA">Javad Ashrafi</given-names></name><xref rid="vms31120-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31120-cr-0004" contrib-type="author"><name name-style="western"><surname>Asl</surname><given-names initials="SAS">Seyed Ali Shabestari</given-names></name><xref rid="vms31120-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms31120-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Katiraee</surname><given-names initials="F">Farzad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8634-4378</contrib-id><xref rid="vms31120-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>f.katiraee@tabrizu.ac.ir</email></address></contrib></contrib-group><aff id="vms31120-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathobiology</named-content>
+<institution>Faculty of Veterinary Medicine, University of Tabriz</institution>
+<city>Tabriz</city>
+<country country="IR">Iran</country>
+</aff><aff id="vms31120-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine</named-content>
+<institution>Islamic Azad University of Tabriz</institution>
+<city>Tabriz</city>
+<country country="IR">Iran</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Farzad Katiraee, Department of Pathobiology, Faculty of Veterinary Medicine, University of Tabriz, Tabriz, Iran.<break/>Email: <email>f.katiraee@tabrizu.ac.ir</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>13</day><month>3</month><year>2023</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2023</year></pub-date><volume>9</volume><issue seq="60">3</issue><issue-id pub-id-type="pmc-issue-id">435913</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v9.3</issue-id><fpage>1036</fpage><lpage>1042</lpage><history><date date-type="rev-recd"><day>03</day><month>12</month><year>2022</year></date><date date-type="received"><day>09</day><month>4</month><year>2022</year></date><date date-type="accepted"><day>26</day><month>2</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>13</day><month>03</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>17</day><month>05</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-26 21:47:16.503"><day>26</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-9-1036.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-9-1036.pdf"/><abstract><title>Abstract</title><sec id="vms31120-sec-0010"><title>Background</title><p>Pattern recognition receptors (PRRs) as the recognition of pathogenic fungal structures induce the secretion of cytokines by immune systems. Toll‐like receptors (TLRs) 2 and 4 are the main PRRs that recognize fungal components.</p></sec><sec id="vms31120-sec-0020"><title>Aim</title><p>The present study aimed to assess the presence of dermatophyte species in symptomatic cats in a region of Iran and to investigate the expression of TLR‐2 and 4 in cat lesions with dermatophytosis.</p></sec><sec id="vms31120-sec-0030"><title>Methods</title><p>A total of 105 cats suspected of dermatophytosis with skin lesions were examined. Samples were analysed by direct microscopy using potassium hydroxide (20%) and culture on Mycobiotic agar. Dermatophytes strains were confirmed by the polymerase chain reaction (PCR) amplification and then sequencing of the Internal Transcribed Spacer rDNA region. Also, for pathology and real‐time PCR studies, skin biopsies were taken by sterile single‐use biopsy punch from active ringworm lesions.</p></sec><sec id="vms31120-sec-0040"><title>Results</title><p>Dermatophytes were found in 41 felines. Based on the sequencing of all strains, <italic toggle="yes">Microsporum canis</italic> (80.48%, <italic toggle="yes">p</italic> &lt; 0.05), <italic toggle="yes">Microsporum gypseum</italic> (17.07%) and <italic toggle="yes">Trichophyton mentagrophytes</italic> (2.43%) were the dermatophytes isolated from cultures. Cats under 1 year (78.04%) revealed a statistically significantly higher prevalence of infection (<italic toggle="yes">p</italic> &lt; 0.05). Gene expression by real‐time PCR revealed the increased TLR‐2 and 4 mRNA levels in skin biopsies of cats with dermatophytosis.</p></sec><sec id="vms31120-sec-0050"><title>Conclusions</title><p>
+<italic toggle="yes">M. canis</italic> is the most prevalent dermatophyte species isolated from feline dermatophytosis lesions. Increased expression of TLR‐2 and TLR‐4 mRNAs in cat skin biopsies suggests that these receptors are involved in the immune response by recognizing dermatophytosis.</p></sec></abstract><abstract id="vms31120-abs-0001" abstract-type="graphical"><p>Toll‐like Receptors (TLRs) 2 and 4 are the main PRRs that recognize fungal components. The present study aimed to investigate the expression of TLR‐2 and 4 in cat lesions with dermatophytosis. Increased expression of TLR‐2 and TLR‐4 mRNAs in cat skin biopsies suggests that these receptors are involved in the immune response by recognizing dermatophytosis.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-9-1036-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms31120-kwd-0001">cat</kwd><kwd id="vms31120-kwd-0002">dermatophytosis</kwd><kwd id="vms31120-kwd-0003">PCR</kwd><kwd id="vms31120-kwd-0004">Toll‐like receptor</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>University of Tabriz, Tabriz, Iran</funding-source></award-group></funding-group><counts><fig-count count="4"/><table-count count="3"/><page-count count="7"/><word-count count="4955"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.8 mode:remove_FC converted:16.05.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vms31120-cit-0035">
+<string-name name-style="western">
+<surname>Kasmaei</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salimi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Helan</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Asl</surname>, <given-names>S. A. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Katiraee</surname>, <given-names>F.</given-names>
+</string-name> (<year>2023</year>). <article-title>Molecular study of feline dermatophytosis and Toll‐like receptor 2 and 4 gene expression in their lesions</article-title>. <source>Veterinary Medicine and Science</source>, <volume>9</volume>, <fpage>1036</fpage>–<lpage>1042</lpage>. <pub-id pub-id-type="doi">10.1002/vms3.1120</pub-id>
+<pub-id pub-id-type="pmid">36913145</pub-id><pub-id pub-id-type="pmcid">PMC10188086</pub-id></mixed-citation>
+</p></notes></front><body><sec id="vms31120-sec-0060"><label>1</label><title>INTRODUCTION</title><p>Dermatophytosis is a common superficial infection in pets caused by a group of fungi, called dermatophytes, which belong to Ascomycota filamentous fungi. The growth of these fungi is typically limited to keratinized structures in the body (stratum corneum, hair, nail or claw). The dermatophytes are cosmopolitan fungi and include over 52 species from the genera, Arthroderma, Nannizzia, Trichophyton, Microsporum, Epidermophyton, Lophophyton and Paraphyton (de Hoog et al., <xref rid="vms31120-bib-0015" ref-type="bibr">2017</xref>). The most prevalent dermatophyte species in small animals include <italic toggle="yes">Microsporum canis</italic> and <italic toggle="yes">Trichophyton mentagrophytes. M. canis</italic> is the most commonly identified dermatophyte, accounting for over 80% of dermatophytosis in dogs and cats, while <italic toggle="yes">T. mentagrophytes</italic> infection is uncommon (5%), and <italic toggle="yes">M. gypseum</italic> infection is rare (1−3%) (Katiraee et al., <xref rid="vms31120-bib-0019" ref-type="bibr">2021</xref>; Paryuni et al., <xref rid="vms31120-bib-0027" ref-type="bibr">2020</xref>).</p><p>The clinical presentation and disease progression of dermatophyte infection depends on several factors, such as the topography of infection, sex, age, the host's immune status and the species infecting dermatophytes (Cambier et al., <xref rid="vms31120-bib-0009" ref-type="bibr">2016</xref>; Jackson &amp; Marsella, <xref rid="vms31120-bib-0018" ref-type="bibr">2012</xref>; Oliveira et al., <xref rid="vms31120-bib-0026" ref-type="bibr">2015</xref>). Despite much progress in research into the immune response in human dermatophytosis, little is known about the host's immune response to dermatophytosis in animals. Interaction between the fungal component and the host immune system initiates a significant of innate immune responses, but further studies are needed to investigate the role of immune responses in dermatophyte infection.</p><p>Fungal pathogens are identified by specific receptors on immune system cells that are called pattern recognition receptors (PRRs) and are expressed on immune cells, including keratinocytes (Mignon et al., <xref rid="vms31120-bib-0024" ref-type="bibr">2008</xref>). The recognition of pathogenic fungal structures by PRRs causes the secretion of pro‐inflammatory cytokines by immune system cells (Vermout et al., <xref rid="vms31120-bib-0033" ref-type="bibr">2008</xref>). If these mechanisms are not sufficient to prevent fungal invasion, the adaptive immune system is turned on (Celestrino et al., <xref rid="vms31120-bib-0010" ref-type="bibr">2019</xref>; Celestrino et al., <xref rid="vms31120-bib-0011" ref-type="bibr">2021</xref>).</p><p>Toll‐like receptors (TLRs) are a family of PRRs as crucial signalling receptors mediating innate immune recognition, comprising 10 receptors with distinct recognition profiles. Keratinocytes are known to express TLRs‐1 to 6, as well as TLR‐9 (Oliveira et al., <xref rid="vms31120-bib-0026" ref-type="bibr">2015</xref>).</p><p>After the ability of TLRs to control fungal infections in Drosophila was described, further research showed that they mediate the host's response to microbial pathogens. (Lemaitre et al., <xref rid="vms31120-bib-0022" ref-type="bibr">1996</xref>). To stimulate an inflammatory response, TLR intracellular signalling is mediated by TIR domain‐containing adapter‐inducer interferon‐b (TRIF) and myeloid differentiation primary response 88 (MyD88). Fungal ligands that bind to TLR are not entirely determined. Anyway, an experimental study showed that TLRs cross‐signal together with C type lectins and modulate the antifungal defence (Burstein et al., <xref rid="vms31120-bib-0006" ref-type="bibr">2020</xref>).</p><p>Also, TLRs act as a link between innate and acquired immune responses.</p><p>For example, cellular maturation and expression of stimulatory molecules, such as CD40 and CD80, occur when TLRs are activated on dendritic cells (DCs) by their respective pathogen‐associated molecular patterns (PAMPs). The activation of TLRs on DCs also results in an increased production of IL‐12, which subsequently promotes Th‐1 cell‐mediated adaptive immune response (Miller &amp; Modlin, <xref rid="vms31120-bib-0025" ref-type="bibr">2007</xref>). Besides, TLR‐2 is expressed in monocytes, macrophages and polymorphonuclear neutrophils (PMNs) and recognizes various ligands in the fungal cell wall (Celestrino et al., <xref rid="vms31120-bib-0010" ref-type="bibr">2019</xref>). Keratinocytes and fibroblasts increase TLR‐2 and 4 mRNA expression on interaction with dermatophytes (Burstein et al., <xref rid="vms31120-bib-0006" ref-type="bibr">2020</xref>). In this study, we aimed to investigate the expression of TLR‐2 and TLR‐4 in feline dermatophytosis lesions and clear the importance of these receptors in host immune response by the recognition of dermatophytes.</p></sec><sec id="vms31120-sec-0070"><label>2</label><title>MATERIALS AND METHODS</title><sec id="vms31120-sec-0080"><label>2.1</label><title>Study population</title><p>Sampling was performed among cats suspected of having dermatophytosis that were referred to veterinary clinics in Tabriz, Iran, from September 2018 to December 2020. Thus, 105 cats in northwestern Iran were obtained and examined for evidence of dermatophytosis at the Mycology Lab of the Faculty of Veterinary Medicine, University of Tabriz. All demographic data were recorded and the results were analysed based on age, sex and hair length. Most of the infected cats were under 1‐year old and were kept indoors but sometimes went outside, as well.</p><p>The clinical manifestation of dermatophytosis is different. However, the best samples for dermatophyte testing will have the hair shaft or scales from areas of inflammation. Clinical samples (skin scrapings, scalp scales and hair) were collected in petri dishes and stored in plastic closed containers without humidity for transfer to the veterinary mycology laboratory of the Faculty of Veterinary Medicine, University of Tabriz. Also, skin biopsies were removed by a sterile, punch biopsy (size 3.5 mm), from the margins of ringworm lesions for pathology and real‐time PCR studies. Pathology samples were placed in formalin, and real‐time PCR samples were transferred inside RNA later solution.</p></sec><sec id="vms31120-sec-0090"><label>2.2</label><title>Direct examination</title><p>Routinely, all clinical samples were pre‐digested and examined with potassium hydroxide (20%) for hyphae and arthroconidia by microscopy examination.</p></sec><sec id="vms31120-sec-0100"><label>2.3</label><title>Fungal culture and identification</title><p>All samples were inoculated into Sabouraud dextrose agar containing chloramphenicol (50 mg/L) and mycobiotic agar. The inoculated agar media were incubated at room temperature for 4 weeks and checked daily. Each grown dermatophyte isolate on culture was identified based on its macroscopy and microscopy characteristics. The conidia were identified after lactophenol blue staining. Also, the Internal Transcribed Spacer (ITS)‐PCR method relying on the ITS1 and 2 and 5.8S ribosomal DNA subunit region was performed for the final diagnosis of dermatophyte species (Taghipour et al., <xref rid="vms31120-bib-0032" ref-type="bibr">2021</xref>). Amplification was performed by the universal primers V9G (5′‐TTACgTCCCTgCCCTTTgTA‐3′) and LS266 (5′‐GCATTCCCAAACAACTCgACTC‐3′). The amplified ITS region was sequenced and a comparison of nucleotide sequences was carried out with reference fungal nucleotide sequences obtained from the Central Bureau of Fungal Cultures database at the Westerdijk Fungal Biodiversity Institute (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.cbs.knaw.nl/dermatophytes/BioloMICSID.aspx" ext-link-type="uri">http://www.cbs.knaw.nl/dermatophytes/BioloMICSID.aspx</ext-link>). The similarity of &gt;99% to the reference ITS sequences was found.</p></sec><sec id="vms31120-sec-0110"><label>2.4</label><title>Pathology</title><p>In this study, there are two study groups for pathology and gene expression: infected animal groups and the healthy control group. Skin tissue samples from the margins of lesions were collected and fixed in 10% buffered formalin, routinely processed and embedded in paraffin. Sections were cut and stained with haematoxylin and eosin.</p></sec><sec id="vms31120-sec-0120"><label>2.5</label><title>RNA extraction</title><p>The RNA was extracted to evaluate the expression of TLR‐2 and 4 genes in dermatophyte isolates. The RNA extraction was performed using a Gen all nucleic acid extraction kit made in Korea. The product was obtained based on the 260–280 nm absorption ratio of about 1.2–2 in a spectrophotometer. This method was used to extract RNA from all strains. The extraction steps are summarized as follows:</p><p>Approximately 5 g of the tissue sample was placed in a microtube, and 750 μL of RL buffer was added and placed at room temperature for 10 min. Then, 150 μL of chloroform solution was added to the microtube and vortexed for 15 s. It was then placed at real‐time (RT) for 3 min. The tube was centrifuged at 13,000 rpm for 12 min at 4°C. After centrifugation, the solution assumed a three‐phase state. Then, 400 μL of the supernatant was poured into other tube, and 400 μL of ethanol was added. The resulting solution was poured into a filter and placed in a tube. The filter was centrifuged for 1 min at 13,000 rpm. Next, 700 μL of purified water solution was poured into a filter and centrifuged at 13,000 rpm for 1 min. The filter was centrifuged separately for 2 min at 13,000 rpm. Next, 50 μL of diethyl pyrocarbonate (DEPC)‐treated water solution was poured in the middle of the filter and placed at room temperature for 3 min. The filter was centrifuged for 13 min at 13,000 rpm to yield the final product, RNA. After RNA extraction, its quality was evaluated by agarose gel electrophoresis and staining with Safe Stain®.</p></sec><sec id="vms31120-sec-0130"><label>2.6</label><title>cDNA synthesis</title><p>After disclosing the quality and concentration of RNA, using the cDNA synthesis kit of Yektatahiz Azma Company, cDNAs were made from RNAs according to the kit instructions and then stored at −20°C. The protocol introduced by the company was used to generate single‐stranded cDNA using real‐time PCR. All reaction compounds were centrifuged for several seconds after thawing and kept on ice. The following compounds were added to a 0.2 sterile free nuclease nucleotide on ice: 0.1 ng∼5 μg Template RNA, 1 μL Random Hexamer, DEPC‐treated water up to 13.4 μL. After gently mixing, the mixture was incubated for 5 min at 70°C and then cooled on ice. The cDNA synthesis mix, which contained 4 μL 5x first‐strand buffer, 1 μL dNTPs (10 mM each), 0.5 μL RNasin (40 U/μL) and 1 μL M‐MLV (200 U/μL), was added to the previous reaction product to bring the total volume of the reaction product to 20 μL. The resulting reaction mixture was incubated at 37°C for 1 h and then at 70°C for 5 min and, finally, transferred to a −20°C freezer.</p></sec><sec id="vms31120-sec-0140"><label>2.7</label><title>Real‐time PCR</title><p>The real‐time PCR method was used to examine part of the exon of the TLR‐2 and 4 genes, as well as part of the ACTIN gene in the RNA extracted from the samples, and to determine the expression level of TLR‐2 and 4 genes in comparison with the reference gene. Amplification was performed in a reaction mixture with a total volume of 20 μL using the master mix (2X real‐time PCR Master Mix), SYBR Green, a ready‐to‐use solution for quantitative real‐time PCR. The real‐time PCR was carried out with a Stratagene Mx3000p system.</p><p>Melting curve analysis was performed to confirm the amplification of a single product in each reaction. In this study, relative real‐time PCR data were studied using the 2<sup>−ΔΔCt</sup> method. The relative level of each mRNA in the sample was calculated and expressed as a ratio relative to the endogenous ACTIN housekeeper locus. The nucleotides primer used are shown in Table <xref rid="vms31120-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="vms31120-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Primers used in real‐time PCR</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Gene</th><th align="left" rowspan="1" colspan="1">Nucleotide sequences of three‐pair primers used in real‐time (RT)‐PCR</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">ACTIN</td><td align="left" rowspan="1" colspan="1">
+<p>F: CACTGGTATTGTCATGGACTCT</p>
+<p>R: GTAGCACAGCTTCTCCTTGAT</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">TLR2</td><td align="left" rowspan="1" colspan="1">
+<p>F: GAAAGTTATCGTCGTGGTGTC</p>
+<p>R: CTGCTGAGAAACTGCCAAGT</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">TLR4</td><td align="left" rowspan="1" colspan="1">
+<p>F: TGCTTCAGGGTTTCATCCA</p>
+<p>R: GACACTCGCTCAGCTTCTTG</p>
+</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms31120-sec-0150"><label>2.8</label><title>Statistical analysis</title><p>The data were pooled and analysed using GraphPad Prism 9.0.2 statistical software. The results are provided as the mean and standard errors of the mean. A <italic toggle="yes">t</italic> test was used to make the two‐group comparisons. The chi‐square (<italic toggle="yes">X</italic>
+<sup>2</sup>) test was applied to assess statistical differences between the test groups. The level of significance was set at <italic toggle="yes">p</italic> &lt; 0.05.</p></sec></sec><sec id="vms31120-sec-0160"><label>3</label><title>RESULTS</title><sec id="vms31120-sec-0170"><label>3.1</label><title>Clinical observation study</title><p>In clinical observation using Wood's lamp, acute fungal lesions were observed in the ears, forehead, nose, snout, under the chin, hands, nails, under the abdomen, behind the waist and at the base of the tail, which were often round with hair loss and more severe inflammation in the margins. There was also seborrhoea in these areas, sometimes due to the itching of bloody scabs. In cats whose hands were infected, snouts were also seen due to the licking of these areas. In a small number of cases, the size of the lesions was over 5 cm, and the wounds were usually not deep, but there was no symmetrical shape. In infected animals, the outer covering was usually opaque and dark, and hair dampness and ringworm hair loss were also visible. Chronic lesions showed less inflammation and redness.</p></sec><sec id="vms31120-sec-0180"><label>3.2</label><title>Direct microscopy and culture study</title><p>Out of 105 samples studied, 40 samples were positive by direct microscopic examination and had fungal elements, including mycelium or arthrospores (Figure <xref rid="vms31120-fig-0001" ref-type="fig">1</xref>). Table <xref rid="vms31120-tbl-0002" ref-type="table">2</xref> shows the results of the direct microscopic examination in cats suspected of dermatophytosis. In this study, the rate of positive results was higher in long hair cats, which included 73.13% of infected cats. Also, in terms of gender, the number of females was slightly more than that of males (56.09%).</p><fig position="float" fig-type="FIGURE" id="vms31120-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Direct microscopic examination (KOH 20%) of cat hair, arthrospores were seen in the hair shaft.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-9-1036-g001.jpg"/></fig><table-wrap position="float" id="vms31120-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Direct microscopic examinations and fungal cultures</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th colspan="2" align="left" rowspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Cats</th></tr><tr style="border-bottom:solid 1px #000000"><th colspan="2" align="left" rowspan="1">Test results</th><th align="left" rowspan="1" colspan="1">Number</th><th align="left" rowspan="1" colspan="1">Percentage (%)</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Microscopy</td><td align="left" rowspan="1" colspan="1">Positive</td><td align="left" rowspan="1" colspan="1">40</td><td align="left" rowspan="1" colspan="1">38.09%</td></tr><tr><td align="left" rowspan="1" colspan="1">Negative</td><td align="left" rowspan="1" colspan="1">65</td><td align="left" rowspan="1" colspan="1">61.90%</td></tr><tr><td rowspan="2" align="left" colspan="1">Culture</td><td align="left" rowspan="1" colspan="1">Positive</td><td align="left" rowspan="1" colspan="1">41</td><td align="left" rowspan="1" colspan="1">39.04%</td></tr><tr><td align="left" rowspan="1" colspan="1">Negative</td><td align="left" rowspan="1" colspan="1">64</td><td align="left" rowspan="1" colspan="1">60.95%</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>From an age perspective, dermatophytosis was seen in most animal age groups, but the disease was significantly more common in young animals. The results of direct microscopic examination, which indicated dermatophytosis infection, showed that 78.04% of infected cats in the sample were under 1‐year‐old at the time of infection, and 21.95% were over 1‐year old (<italic toggle="yes">p</italic> &lt; 0.05) (Table <xref rid="vms31120-tbl-0003" ref-type="table">3</xref>). In other words, the development of dermatophytosis was associated with young age.</p><table-wrap position="float" id="vms31120-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Demographic data of cats with suspected cases of dermatophytosis</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th colspan="2" align="left" rowspan="1"/><th align="left" rowspan="1" colspan="1">Cats</th><th align="left" rowspan="1" colspan="1">Percentage (%)</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Age</td><td align="left" rowspan="1" colspan="1">&lt;1‐year old</td><td align="left" rowspan="1" colspan="1">32</td><td align="left" rowspan="1" colspan="1">78.04%</td></tr><tr><td align="left" rowspan="1" colspan="1">&gt;1‐year old</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">21.95%</td></tr><tr><td rowspan="2" align="left" colspan="1">Sex</td><td align="left" rowspan="1" colspan="1">Female</td><td align="left" rowspan="1" colspan="1">23</td><td align="left" rowspan="1" colspan="1">56.09%</td></tr><tr><td align="left" rowspan="1" colspan="1">Male</td><td align="left" rowspan="1" colspan="1">18</td><td align="left" rowspan="1" colspan="1">43.90%</td></tr><tr><td rowspan="2" align="left" colspan="1">Habitat</td><td align="left" rowspan="1" colspan="1">Indoor</td><td align="left" rowspan="1" colspan="1">19</td><td align="left" rowspan="1" colspan="1">46.34%</td></tr><tr><td align="left" rowspan="1" colspan="1">Outdoor</td><td align="left" rowspan="1" colspan="1">22</td><td align="left" rowspan="1" colspan="1">53.65%</td></tr><tr><td rowspan="2" align="left" colspan="1">Disease in owner</td><td align="left" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">36.58%</td></tr><tr><td align="left" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">26</td><td align="left" rowspan="1" colspan="1">63.41%</td></tr><tr><td rowspan="2" align="left" colspan="1">Outer covering</td><td align="left" rowspan="1" colspan="1">Long‐hair</td><td align="left" rowspan="1" colspan="1">30</td><td align="left" rowspan="1" colspan="1">73.13</td></tr><tr><td align="left" rowspan="1" colspan="1">Short‐hair</td><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">26.82</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Fungal culture experiments were performed on Sabouraud dextrose agar containing chloramphenicol (SC) and Sabouraud dextrose agar containing chloramphenicol and cyclohexime (SCC) media. A total of 41 culture samples were dermatophyte‐positive (39.04%). One (0.95%) sample which was negative in microscopy examination, dermatophytes grew in a culture medium (Table <xref rid="vms31120-tbl-0002" ref-type="table">2</xref>). In the culture experiment, the characteristics of the grown colonies were examined. The positive culture of the grown colonies was consistent with the typical colony of <italic toggle="yes">M. canis</italic>. Some colonies also showed an atypical appearance and did not have any colour or pigment. The amount of sporulation was different in different types of colonies. In 30% of the cases, colonies without macroconidia were observed, for which macroscopic and microscopic diagnoses are difficult and depend on molecular diagnosis.</p><p>Based on the sequencing of all strains, <italic toggle="yes">M. canis</italic> (80.48%), <italic toggle="yes">M. gypseum</italic> (17.07%) and <italic toggle="yes">T. mentagrophytes</italic> (2.43%) were the dermatophytes isolated from cultures. There were no significant differences between the obtained sequences and reference ITS sequences.</p></sec><sec id="vms31120-sec-0190"><label>3.3</label><title>Pathological study</title><p>In this study, skin punches were taken from the margins of dermatophytosis lesions. After fixation in formalin, a pathology slide was prepared and studied under a light microscope at different magnifications. Infection of hair follicles with <italic toggle="yes">M. canis</italic> could be seen in the forms of endothrix, ectothrix and favus. The frequency of the ectothrix (73.17%) (Figure <xref rid="vms31120-fig-0002" ref-type="fig">2</xref>) form was higher than the endothrix (7.31%) and favus (19.51%).</p><fig position="float" fig-type="FIGURE" id="vms31120-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Magnification 400, severe infection of hair follicle in the form of ectothrix (a), normal hair follicle (b).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-9-1036-g002.jpg"/></fig></sec><sec id="vms31120-sec-0200"><label>3.4</label><title>Real‐time PCR study and TLR 2 and 4 gene expression</title><p>The RNA extraction, cDNA conversion and real‐time PCR were performed on 33 skin biopsies infected with dermatophytosis and control samples. The expression of TLR‐2 and 4 genes was higher in all samples than in controls. Also, the pure value of the <italic toggle="yes">t</italic> test to compare between healthy control and infected groups was less than 0.005, a significant change was confirmed in gene expression (Figure <xref rid="vms31120-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="FIGURE" id="vms31120-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>The bar chart shows the relative expression of TLR2 and 4 in control and patients. In patients, the expression of the TLR2 and 4 is increased &lt;0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-9-1036-g004.jpg"/></fig></sec></sec><sec id="vms31120-sec-0210"><label>4</label><title>DISCUSSION</title><p>Dermatophytosis is a zoonosis fungal infection. Thus, animal contact is an effective factor that causes the transmission of dermatophytes infection. Dermatophytosis occurs at all ages but frequently is seen in cats less than 12 months of age. This is in line with our results, as we observed that 78.04% of infected cats were less than 1 year of age. In agreement with our results, there are similar studies conducted by Lefkaditis (<xref rid="vms31120-bib-0021" ref-type="bibr">2006</xref>), Cafarchia et al. (<xref rid="vms31120-bib-0007" ref-type="bibr">2013</xref>), Gangil et al. (<xref rid="vms31120-bib-0016" ref-type="bibr">2012</xref>) and Shokri and Khosravi (<xref rid="vms31120-bib-0031" ref-type="bibr">2016</xref>). The current article revealed that in 41 dermatophytosis cases, there were 56.09% females and 43.90% males; but, there were no significant differences in dermatophytosis in males and females. Other studies have reported that male cats are more likely to be affected by dermatophytosis (Cafarchia et al., <xref rid="vms31120-bib-0008" ref-type="bibr">2004</xref>), although most other reports have found no association between sex and the presence of dermatophytosis (Cafarchia et al., <xref rid="vms31120-bib-0007" ref-type="bibr">2013</xref>; Debnath et al., <xref rid="vms31120-bib-0014" ref-type="bibr">2016</xref>). Identification of the causative agent of dermatophytosis is a key step in fungal epidemiological studies. Because of the resemblance between dermatophytes, different physiological and phenotypic methods are essential for accurate identification. Due to the time‐consuming and insufficient of these methods to diagnosis, nowadays, the rDNA sequencing method is used for the identification of dermatophytes and the ITS region for the identification of dermatophyte species is exploited (Garg et al., <xref rid="vms31120-bib-0017" ref-type="bibr">2009</xref>; Petrucelli et al., <xref rid="vms31120-bib-0028" ref-type="bibr">2020</xref>).</p><p>In the present study, <italic toggle="yes">M. canis</italic>, <italic toggle="yes">M. gypseum</italic> and <italic toggle="yes">T. mentagrophytes</italic> were isolated from cats with dermatophytosis. The dermatophyte species identified in this study are similar to the species isolated from cats reported in Iran (Khosravi &amp; Mahmoudi, <xref rid="vms31120-bib-0020" ref-type="bibr">2003</xref>; Shokri &amp; Khosravi, <xref rid="vms31120-bib-0031" ref-type="bibr">2016</xref>) and other countries (Chermette et al., <xref rid="vms31120-bib-0012" ref-type="bibr">2008</xref>). The most common genera of dermatophytes isolated from our samples were <italic toggle="yes">M. canis</italic>, which is in agreement with earlier studies (Beigh et al., <xref rid="vms31120-bib-0002" ref-type="bibr">2014</xref>; da Costa et al., <xref rid="vms31120-bib-0013" ref-type="bibr">2013</xref>; Seker &amp; Dogan, <xref rid="vms31120-bib-0030" ref-type="bibr">2011</xref>). However, some studies contradict our results (Sarifakioglu et al., <xref rid="vms31120-bib-0029" ref-type="bibr">2007</xref>). Possibly, the use of molecular techniques for dermatophyte identification is the reason for the discrepancy between studies.</p><p>Dermatophytosis is a cutaneous fungal disease, which is difficult to treat and usually chronic. Previous studies have shown that TLRs play critical roles during contracting infectious fungal diseases (Celestrino et al., <xref rid="vms31120-bib-0010" ref-type="bibr">2019</xref>). This study showed that mRNAs expression of TLR 2 and 4 increased in cat skin, suggesting that these immune proteins played a role in the host immune response through the recognition of dermatophytes. It is the first time that feline skin biopsies are clinically examined for TLR‐2 and TLR‐4 gene expression in animal dermatophytosis. Other studies showed the importance of these receptors in the host immune response against fungal infection. In human neutrophils, the TLR‐2 and TLR‐4 are involved in recognizing fungal PAMPs and, consequently, help to create a protective immune response (Acorci‐Valério et al., <xref rid="vms31120-bib-0001" ref-type="bibr">2010</xref>). Another study showed that cat PMNs secreted pro‐inflammatory cytokines, including IL‐8, TNFa and IL‐1b, in response to <italic toggle="yes">M. canis</italic> arthroconidia stimulation (Cambier et al., <xref rid="vms31120-bib-0009" ref-type="bibr">2016</xref>). On the other hand, TLR‐2 and TLR‐4 expression increased in cats PMNs exposed to live and heat‐killed arthroconidia from <italic toggle="yes">M. canis</italic>; these results strongly suggest the role of these receptors in immunity against this dermatophyte (Cambier et al., <xref rid="vms31120-bib-0009" ref-type="bibr">2016</xref>).</p><p>In comparison, Oliveira et al. (2015) described that the expression of TLR‐4 (but not of TLR‐2) was decreased in lesions of patients with disseminated dermatophytosis, which indicates the possible mechanism for the chronicity of dermatophytosis. Likewise, in other mycology studies, we could find the importance of these receptors. The study results on <italic toggle="yes">Trichophyton rubrum</italic> demonstrated that TLR‐2 is important for the elimination of <italic toggle="yes">T. rubrum</italic> conidia and the production of pro‐inflammatory cytokines by human monocytes (Celestrino et al., <xref rid="vms31120-bib-0010" ref-type="bibr">2019</xref>). The measurement of TLR‐2, 4 and dectin‐1 mRNA in the HaCaT, co‐cultured with the arthroconidia of <italic toggle="yes">T. rubrum</italic>, showed that TLR‐2, 4 and dectin‐1 mRNA expression increased in response to <italic toggle="yes">T. rubrum</italic> conidia (Li et al., <xref rid="vms31120-bib-0023" ref-type="bibr">2011</xref>). Also, dectin‐1 recognizes b‐glucans, whereas TLR‐2 and TLR‐4 are receptors that bind to the mannans of fungi. Mannans are more external components than b‐glucans in the cell wall of fungi. Therefore, mannan is more accessible to PRRs than b‐glucans (Brown, <xref rid="vms31120-bib-0005" ref-type="bibr">2011</xref>). In addition, a study on <italic toggle="yes">Aspergillus fumigatus</italic> in China showed that the expression of TLR‐2 and TLR‐4 and the release of IL‐1β and IL‐6 increased in cells stimulated with supernatants or hyphae from <italic toggle="yes">A. fumigatus</italic>. The expression of pIκB was also enhanced after exposure to the supernatant and hyphae. This finding suggests that the increased expression of TLR‐2 and TLR‐4 in response to <italic toggle="yes">A. fumigatus</italic> may result in the cytokines expression, which activates underlying stromal keratocytes, and recruits polymorph nuclear neutrophils to the infection site (Zhao &amp; Wu, <xref rid="vms31120-bib-0034" ref-type="bibr">2008</xref>). Additionally, a study on <italic toggle="yes">Candida albicans</italic> indicated that TLR‐2 is involved in macrophage‐mediated anticandidal activity, while the secretory response to <italic toggle="yes">C. albicans</italic> depends on TLR‐4 (Blasi et al., <xref rid="vms31120-bib-0003" ref-type="bibr">2005</xref>). In Brasch's study on pityriasis versicolor, the expressions of TLR‐2 and TLR‐4 were more pronounced in infected skin than in normal skin (Brasch et al., <xref rid="vms31120-bib-0004" ref-type="bibr">2014</xref>). All of these studies showed that the expression of TLR‐2, TLR‐4 and cytokines in response to different fungal species strongly depends on the host's genetic base and the type of fungal pathogen, indicating that these receptors have remarkable roles in the antifungal response.</p><p>We concluded from our findings that TLR‐2 and TLR‐4 are involved in recognizing <italic toggle="yes">M. canis</italic>. These receptors could also induce the secretion of pro‐inflammatory cytokines and lead the infection to heal. In this way, these receptors inhibited the preservation of dermatophytosis and stopped chronicity. However, not much has been discovered about these mechanisms in innate immunity. The characterization of these receptors would help understand the mechanisms of immunity against <italic toggle="yes">M. canis</italic>. In future studies, it would be beneficial to determine the expression of pro‐inflammatory cytokines of TLR‐2, TLR‐4 and in felines with chronic dermatophytosis lesions. Despite the role of PRRs to be investigated in human superficial dermatophytosis, they have rarely been studied in pets.</p></sec><sec id="vms31120-sec-0220"><title>AUTHOR CONTRIBUTIONS</title><p>Anahita Kasmaei: Data curation, investigation, writing—original draft. Alireza Salimi: Data curation, investigation, methodology. Farzad Katiraee: Conceptualization, methodology, supervision, validation, writing—review &amp; editing. Javad Ashrafi Helan: Investigation, supervision, writing—review &amp; editing. Seyed Ali Shabestari Asl: Investigation, methodology.</p></sec><sec sec-type="COI-statement" id="vms31120-sec-0240"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare that there is no conflict of interest regarding the authorship and publication of this research article.</p></sec><sec id="vms31120-sec-0250"><title>ETHICS STATEMENT</title><p>The authors confirm that the ethical policies of the journal, as noted on the journal's author guidelines page, have been adhered to.</p></sec><sec id="vms31120-sec-0260"><sec disp-level="2" id="vms31120-sec-0280"><title>PEER REVIEW</title><p>The peer review history for this article is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://publons.com/publon/10.1002/vms3.1120" ext-link-type="uri">https://publons.com/publon/10.1002/vms3.1120</ext-link>.</p></sec></sec></body><back><ack id="vms31120-sec-0230"><title>ACKNOWLEDGEMENTS</title><p>The current study was supported by the Research Council of the University of Tabriz, Tabriz, Iran.</p></ack><sec sec-type="data-availability" id="vms31120-sec-0270"><title>DATA AVAILABILITY STATEMENT</title><p>Data are openly available in a public repository that issues datasets with DOIs.</p></sec><ref-list id="vms31120-bibl-0001"><title>REFERENCES</title><ref id="vms31120-bib-0001"><mixed-citation publication-type="journal" id="vms31120-cit-0001">
+<string-name name-style="western">
+<surname>Acorci‐Valério</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bordon‐Graciani</surname>, <given-names>A. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dias‐Melicio</surname>, <given-names>L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Assis Golim</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakaira‐Takahagi</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>de Campos Soares</surname>, <given-names>A. M.</given-names>
+</string-name> (<year>2010</year>). <article-title>Role of TLR2 and TLR4 in human neutrophil functions against <italic toggle="yes">Paracoccidioides brasiliensis</italic>
+</article-title>. <source>Scandinavian Journal of Immunology</source>, <volume>71</volume>(<issue>2</issue>), <fpage>99</fpage>–<lpage>108</lpage>.<pub-id pub-id-type="pmid">20384861</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-3083.2009.02351.x</pub-id></mixed-citation></ref><ref id="vms31120-bib-0002"><mixed-citation publication-type="journal" id="vms31120-cit-0002">
+<string-name name-style="western">
+<surname>Beigh</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soodan</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>, <given-names>A. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dar</surname>, <given-names>M. A.</given-names>
+</string-name> (<year>2014</year>). <article-title>Evaluation of trace elements, oxidant/antioxidant status, vitamin C and β‐carotene in dogs with dermatophytosis</article-title>. <source>Mycoses</source>, <volume>57</volume>(<issue>6</issue>), <fpage>358</fpage>–<lpage>365</lpage>.<pub-id pub-id-type="pmid">24329950</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/myc.12163</pub-id></mixed-citation></ref><ref id="vms31120-bib-0003"><mixed-citation publication-type="journal" id="vms31120-cit-0003">
+<string-name name-style="western">
+<surname>Blasi</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mucci</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neglia</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pezzini</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colombari</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Radzioch</surname>, <given-names>D.</given-names>
+</string-name> (<year>2005</year>). <article-title>Biological importance of the two Toll‐like receptors, TLR2 and TLR4, in macrophage response to infection with <italic toggle="yes">Candida albicans</italic>
+</article-title>. <source>FEMS Microbiology Immunology</source>, <volume>44</volume>(<issue>1</issue>), <fpage>69</fpage>–<lpage>79</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.femsim.2004.12.005</pub-id><pub-id pub-id-type="pmid">15849871</pub-id></mixed-citation></ref><ref id="vms31120-bib-0004"><mixed-citation publication-type="journal" id="vms31120-cit-0004">
+<string-name name-style="western">
+<surname>Brasch</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mörig</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neumann</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Proksch</surname>, <given-names>E.</given-names>
+</string-name> (<year>2014</year>). <article-title>Expression of antimicrobial peptides and toll‐like receptors is increased in tinea and pityriasis versicolor</article-title>. <source>Mycoses</source>, <volume>57</volume>(<issue>3</issue>), <fpage>147</fpage>–<lpage>152</lpage>.<pub-id pub-id-type="pmid">23952012</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/myc.12118</pub-id></mixed-citation></ref><ref id="vms31120-bib-0005"><mixed-citation publication-type="journal" id="vms31120-cit-0005">
+<string-name name-style="western">
+<surname>Brown</surname>, <given-names>G. D.</given-names>
+</string-name> (<year>2011</year>). <article-title>Innate antifungal immunity: The key role of phagocytes</article-title>. <source>Annual Review of Immunology</source>, <volume>29</volume>, <fpage>1</fpage>–<lpage>21</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-immunol-030409-101229</pub-id><pub-id pub-id-type="pmcid">PMC3434799</pub-id><pub-id pub-id-type="pmid">20936972</pub-id></mixed-citation></ref><ref id="vms31120-bib-0006"><mixed-citation publication-type="journal" id="vms31120-cit-0006">
+<string-name name-style="western">
+<surname>Burstein</surname>, <given-names>V. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beccacece</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guasconi</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mena</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cervi</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Chiapello</surname>, <given-names>L. S.</given-names>
+</string-name> (<year>2020</year>). <article-title>Skin immunity to dermatophytes: From experimental infection models to human disease</article-title>. <source>Frontiers in Immunology</source>, <volume>11</volume>, <elocation-id>605644</elocation-id>.<pub-id pub-id-type="pmid">33343578</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2020.605644</pub-id><pub-id pub-id-type="pmcid">PMC7738607</pub-id></mixed-citation></ref><ref id="vms31120-bib-0007"><mixed-citation publication-type="journal" id="vms31120-cit-0007">
+<string-name name-style="western">
+<surname>Cafarchia</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gasser</surname>, <given-names>R. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Figueredo</surname>, <given-names>L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weigl</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Danesi</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Capelli</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Otranto</surname>, <given-names>D.</given-names>
+</string-name> (<year>2013</year>). <article-title>An improved molecular diagnostic assay for canine and feline dermatophytosis</article-title>. <source>Medical Mycology</source>, <volume>51</volume>(<issue>2</issue>), <fpage>136</fpage>–<lpage>143</lpage>.<pub-id pub-id-type="pmid">22686247</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/13693786.2012.691995</pub-id></mixed-citation></ref><ref id="vms31120-bib-0008"><mixed-citation publication-type="journal" id="vms31120-cit-0008">
+<string-name name-style="western">
+<surname>Cafarchia</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romito</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sasanelli</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lia</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Capelli</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Otranto</surname>, <given-names>D.</given-names>
+</string-name> (<year>2004</year>). <article-title>The epidemiology of canine and feline dermatophytoses in southern Italy</article-title>. <source>Mycoses</source>, <volume>47</volume>(<issue>11–12</issue>), <fpage>508</fpage>–<lpage>513</lpage>.<pub-id pub-id-type="pmid">15601458</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1439-0507.2004.01055.x</pub-id></mixed-citation></ref><ref id="vms31120-bib-0009"><mixed-citation publication-type="journal" id="vms31120-cit-0009">
+<string-name name-style="western">
+<surname>Cambier</surname>, <given-names>L. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heinen</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bagut</surname>, <given-names>E. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Antoine</surname>, <given-names>N. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mignon</surname>, <given-names>B. R.</given-names>
+</string-name> (<year>2016</year>). <article-title>Overexpression of TLR‐2 and TLR‐4 mRNA in feline polymorphonuclear neutrophils exposed to <italic toggle="yes">Microsporum canis</italic>
+</article-title>. <source>Veterinary Dermatology</source>, <volume>27</volume>(<issue>2</issue>), <fpage>78</fpage>–<lpage>81.e22</lpage>.<pub-id pub-id-type="pmid">26914839</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12295</pub-id></mixed-citation></ref><ref id="vms31120-bib-0010"><mixed-citation publication-type="journal" id="vms31120-cit-0010">
+<string-name name-style="western">
+<surname>Celestrino</surname>, <given-names>G. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reis</surname>, <given-names>A. P. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Criado</surname>, <given-names>P. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benard</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sousa</surname>, <given-names>M. G. T.</given-names>
+</string-name> (<year>2019</year>). <article-title>
+<italic toggle="yes">Trichophyton rubrum</italic> elicits phagocytic and pro‐inflammatory responses in human monocytes through toll‐like receptor 2</article-title>. <source>Frontiers in Immunology</source>, <volume>10</volume>, <fpage>2589</fpage>.<pub-id pub-id-type="pmid">31824444</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmicb.2019.02589</pub-id><pub-id pub-id-type="pmcid">PMC6881456</pub-id></mixed-citation></ref><ref id="vms31120-bib-0011"><mixed-citation publication-type="journal" id="vms31120-cit-0011">
+<string-name name-style="western">
+<surname>Celestrino</surname>, <given-names>G. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Verrinder</surname>, <given-names>V. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benard</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sousa</surname>, <given-names>M. G. T.</given-names>
+</string-name> (<year>2021</year>). <article-title>Host immune responses in dermatophytes infection</article-title>. <source>Mycoses</source>, <volume>64</volume>(<issue>5</issue>), <fpage>477</fpage>–<lpage>483</lpage>.<pub-id pub-id-type="pmid">33480106</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/myc.13246</pub-id></mixed-citation></ref><ref id="vms31120-bib-0012"><mixed-citation publication-type="journal" id="vms31120-cit-0012">
+<string-name name-style="western">
+<surname>Chermette</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferreiro</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Guillot</surname>, <given-names>J.</given-names>
+</string-name> (<year>2008</year>). <article-title>Dermatophytoses in animals</article-title>. <source>Mycopathologia</source>, <volume>166</volume>(<issue>5–6</issue>), <fpage>385</fpage>–<lpage>405</lpage>.<pub-id pub-id-type="pmid">18478363</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11046-008-9102-7</pub-id></mixed-citation></ref><ref id="vms31120-bib-0013"><mixed-citation publication-type="journal" id="vms31120-cit-0013">
+<string-name name-style="western">
+<surname>da Costa</surname>, <given-names>F. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farias</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bier</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Andrade</surname>, <given-names>C. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Castro</surname>, <given-names>L. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>da Silva</surname>, <given-names>S. C.</given-names>
+</string-name> (<year>2013</year>). <article-title>Genetic variability in <italic toggle="yes">Microsporum canis</italic> isolated from cats, dogs and humans in Brazil</article-title>. <source>Mycoses</source>, <volume>56</volume>(<issue>5</issue>), <fpage>582</fpage>–<lpage>588</lpage>.<pub-id pub-id-type="pmid">23551796</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/myc.12078</pub-id></mixed-citation></ref><ref id="vms31120-bib-0014"><mixed-citation publication-type="journal" id="vms31120-cit-0014">
+<string-name name-style="western">
+<surname>Debnath</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitra</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Samanta</surname>, <given-names>I.</given-names>
+</string-name> (<year>2016</year>). <article-title>Detection of dermatophytes in healthy companion dogs and cats in eastern India</article-title>. <source>Iranian Journal of Veterinary Research</source>, <volume>17</volume>(<issue>1</issue>), <fpage>20</fpage>–<lpage>24</lpage>.<pub-id pub-id-type="pmid">27656224</pub-id><pub-id pub-id-type="pmcid">PMC4898015</pub-id></mixed-citation></ref><ref id="vms31120-bib-0015"><mixed-citation publication-type="journal" id="vms31120-cit-0015">
+<string-name name-style="western">
+<surname>de Hoog</surname>, <given-names>G. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dukik</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monod</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Packeu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stubbe</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hendrickx</surname>, <given-names>M.</given-names>
+</string-name> (<year>2017</year>). <article-title>Toward a novel multilocus phylogenetic taxonomy for the dermatophytes</article-title>. <source>Mycopathologia</source>, <volume>182</volume>(<issue>1–2</issue>), <fpage>5</fpage>–<lpage>31</lpage>.<pub-id pub-id-type="pmid">27783317</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11046-016-0073-9</pub-id><pub-id pub-id-type="pmcid">PMC5283515</pub-id></mixed-citation></ref><ref id="vms31120-bib-0016"><mixed-citation publication-type="journal" id="vms31120-cit-0016">
+<string-name name-style="western">
+<surname>Gangil</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dutta</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tripathi</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Singathia</surname>, <given-names>R.</given-names>
+</string-name> (<year>2012</year>). <article-title>Incidence of dermatophytosis in canine cases presented at Apollo Veterinary College, Rajashtan, India</article-title>. <source>Veterinary World</source>, <volume>5</volume>, <fpage>682</fpage>–<lpage>684</lpage>.</mixed-citation></ref><ref id="vms31120-bib-0017"><mixed-citation publication-type="journal" id="vms31120-cit-0017">
+<string-name name-style="western">
+<surname>Garg</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tilak</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garg</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prakash</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gulati</surname>, <given-names>A. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nath</surname>, <given-names>G.</given-names>
+</string-name> (<year>2009</year>). <article-title>Rapid detection of dermatophytes from skin and hair</article-title>. <source>BMC Research Notes</source>, <volume>2</volume>, <fpage>60</fpage>.<pub-id pub-id-type="pmid">19374765</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1756-0500-2-60</pub-id><pub-id pub-id-type="pmcid">PMC2678142</pub-id></mixed-citation></ref><ref id="vms31120-bib-0018"><mixed-citation publication-type="book" id="vms31120-cit-0018">
+<string-name name-style="western">
+<surname>Jackson</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Marsella</surname>, <given-names>R.</given-names>
+</string-name> (<year>2012</year>). <source>Manual of canine and feline dermatology</source> (<edition>3rd ed.</edition>). <publisher-loc>Quedgeley</publisher-loc>: <publisher-name>British Small Animal Veterinary Association</publisher-name>.</mixed-citation></ref><ref id="vms31120-bib-0019"><mixed-citation publication-type="journal" id="vms31120-cit-0019">
+<string-name name-style="western">
+<surname>Katiraee</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kouchak Kosari</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soltani</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shokri</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Minooieanhaghighi</surname>, <given-names>M. H.</given-names>
+</string-name> (<year>2021</year>). <article-title>Molecular identification and antifungal susceptibility patterns of dermatophytes isolated from companion animals with clinical symptoms of dermatophytosis</article-title>. <source>Journal of Veterinary Research</source>, <volume>65</volume>(<issue>2</issue>), <fpage>175</fpage>–<lpage>182</lpage>.<pub-id pub-id-type="pmid">34250302</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2478/jvetres-2021-0020</pub-id><pub-id pub-id-type="pmcid">PMC8256462</pub-id></mixed-citation></ref><ref id="vms31120-bib-0020"><mixed-citation publication-type="journal" id="vms31120-cit-0020">
+<string-name name-style="western">
+<surname>Khosravi</surname>, <given-names>A. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mahmoudi</surname>, <given-names>M.</given-names>
+</string-name> (<year>2003</year>). <article-title>Dermatophytes isolated from domestic animals in Iran</article-title>. <source>Mycoses</source>, <volume>46</volume>(<issue>5–6</issue>), <fpage>222</fpage>–<lpage>225</lpage>.<pub-id pub-id-type="pmid">12801367</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1439-0507.2003.00868.x</pub-id></mixed-citation></ref><ref id="vms31120-bib-0021"><mixed-citation publication-type="journal" id="vms31120-cit-0021">
+<string-name name-style="western">
+<surname>Lefkaditis</surname>, <given-names>A. M.</given-names>
+</string-name> (<year>2006</year>). <article-title>Dermatophytosis in dog and cat</article-title>. <source>Bulletin of University of Agricultural Sciences and Veterinary Medicine Cluj‐Napoca Agriculture</source>, <volume>63</volume>, <fpage>2499</fpage>.</mixed-citation></ref><ref id="vms31120-bib-0022"><mixed-citation publication-type="journal" id="vms31120-cit-0022">
+<string-name name-style="western">
+<surname>Lemaitre</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicolas</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michaut</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reichhart</surname>, <given-names>J. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hoffmann</surname>, <given-names>J. A.</given-names>
+</string-name> (<year>1996</year>). <article-title>The dorsoventral regulatory gene cassette spätzle/Toll/cactus controls the potent antifungal response in <italic toggle="yes">Drosophila</italic> adults</article-title>. <source>Cell</source>, <volume>86</volume>(<issue>6</issue>), <fpage>973</fpage>–<lpage>983</lpage>.<pub-id pub-id-type="pmid">8808632</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0092-8674(00)80172-5</pub-id></mixed-citation></ref><ref id="vms31120-bib-0023"><mixed-citation publication-type="journal" id="vms31120-cit-0023">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wan</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lai</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>R. Z.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Li</surname>, <given-names>X. X.</given-names>
+</string-name> (<year>2011</year>). <article-title>The immune response of human keratinocytes to <italic toggle="yes">Trichophyton rubrum</italic> conidia is partially mediated by toll‐like receptor‐2, 4, dectin‐1 and cytokines. Nan Fang Yi Ke Da Xue Xue Bao:</article-title>
+<source>Journal of Southern Medical University</source>, <volume>31</volume>(<issue>4</issue>), <fpage>678</fpage>–<lpage>681</lpage>.<pub-id pub-id-type="pmid">21515468</pub-id></mixed-citation></ref><ref id="vms31120-bib-0024"><mixed-citation publication-type="journal" id="vms31120-cit-0024">
+<string-name name-style="western">
+<surname>Mignon</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tabart</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baldo</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathy</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Losson</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vermout</surname>, <given-names>S.</given-names>
+</string-name> (<year>2008</year>). <article-title>Immunization and dermatophytes</article-title>. <source>Current Opinion in Infectious Disease</source>, <volume>21</volume>(<issue>2</issue>), <fpage>134</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/QCO.0b013e3282f55de6</pub-id><pub-id pub-id-type="pmid">18317035</pub-id></mixed-citation></ref><ref id="vms31120-bib-0025"><mixed-citation publication-type="journal" id="vms31120-cit-0025">
+<string-name name-style="western">
+<surname>Miller</surname>, <given-names>L. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Modlin</surname>, <given-names>R. L.</given-names>
+</string-name> (<year>2007</year>). <article-title>Toll‐like receptors in the skin</article-title>. <source>Seminars in Immunopathology</source>, <volume>29</volume>(<issue>1</issue>), <fpage>15</fpage>–<lpage>26</lpage>.<pub-id pub-id-type="pmid">17621951</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00281-007-0061-8</pub-id></mixed-citation></ref><ref id="vms31120-bib-0026"><mixed-citation publication-type="journal" id="vms31120-cit-0026">
+<string-name name-style="western">
+<surname>Oliveira</surname>, <given-names>C. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vasconcellos</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sakai‐Valente</surname>, <given-names>N. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sotto</surname>, <given-names>M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luiz</surname>, <given-names>F. G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Belda Júnior</surname>, <given-names>W.</given-names>
+</string-name> (<year>2015</year>). <article-title>Toll‐like receptors (TLR) 2 and 4 expression of keratinocytes from patients with localized and disseminated dermatophytosis</article-title>. <source>Revista do Instituto de Medicina Tropical de São Paulo</source>, <volume>57</volume>(<issue>1</issue>), <fpage>57</fpage>–<lpage>61</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1590/S0036-46652015000100008</pub-id><pub-id pub-id-type="pmcid">PMC4325524</pub-id><pub-id pub-id-type="pmid">25651327</pub-id></mixed-citation></ref><ref id="vms31120-bib-0027"><mixed-citation publication-type="journal" id="vms31120-cit-0027">
+<string-name name-style="western">
+<surname>Paryuni</surname>, <given-names>A. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Indarjulianto</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Widyarini</surname>, <given-names>S.</given-names>
+</string-name> (<year>2020</year>). <article-title>Dermatophytosis in companion animals: A review</article-title>. <source>Veterinary World</source>, <volume>13</volume>(<issue>6</issue>), <fpage>1174</fpage>–<lpage>1181</lpage>.<pub-id pub-id-type="pmid">32801570</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.14202/vetworld.2020.1174-1181</pub-id><pub-id pub-id-type="pmcid">PMC7396343</pub-id></mixed-citation></ref><ref id="vms31120-bib-0028"><mixed-citation publication-type="journal" id="vms31120-cit-0028">
+<string-name name-style="western">
+<surname>Petrucelli</surname>, <given-names>M. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abreu</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cantelli</surname>, <given-names>B. A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Segura</surname>, <given-names>G. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nishimura</surname>, <given-names>F. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bitencourt</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marins</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fachin</surname>, <given-names>A. L.</given-names>
+</string-name> (<year>2020</year>). <article-title>Epidemiology and diagnostic perspectives of dermatophytoses</article-title>. <source>Journal of Fungi</source>, <volume>6</volume>(<issue>4</issue>), <fpage>310</fpage>.<pub-id pub-id-type="pmid">33238603</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jof6040310</pub-id><pub-id pub-id-type="pmcid">PMC7712040</pub-id></mixed-citation></ref><ref id="vms31120-bib-0029"><mixed-citation publication-type="journal" id="vms31120-cit-0029">
+<string-name name-style="western">
+<surname>Sarifakioglu</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seçkin</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demirbilek</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Can</surname>, <given-names>F.</given-names>
+</string-name> (<year>2007</year>). <article-title>In vitro antifungal susceptibility patterns of dermatophyte strains causing tinea unguium</article-title>. <source>Clinical and Experimental Dermatology</source>, <volume>32</volume>(<issue>6</issue>), <fpage>675</fpage>–<lpage>679</lpage>.<pub-id pub-id-type="pmid">17714532</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2230.2007.02480.x</pub-id></mixed-citation></ref><ref id="vms31120-bib-0030"><mixed-citation publication-type="journal" id="vms31120-cit-0030">
+<string-name name-style="western">
+<surname>Seker</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dogan</surname>, <given-names>N.</given-names>
+</string-name> (<year>2011</year>). <article-title>Isolation of dermatophytes from dogs and cats with suspected dermatophytosis in Western Turkey</article-title>. <source>Preventive Veterinary Medicine</source>, <volume>98</volume>(<issue>1</issue>), <fpage>46</fpage>–<lpage>51</lpage>.<pub-id pub-id-type="pmid">21126787</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.prevetmed.2010.11.003</pub-id></mixed-citation></ref><ref id="vms31120-bib-0031"><mixed-citation publication-type="journal" id="vms31120-cit-0031">
+<string-name name-style="western">
+<surname>Shokri</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Khosravi</surname>, <given-names>A. R.</given-names>
+</string-name> (<year>2016</year>). <article-title>An epidemiological study of animals dermatomycoses in Iran</article-title>. <source>Journal of Medical Mycology</source>, <volume>26</volume>(<issue>2</issue>), <fpage>170</fpage>–<lpage>177</lpage>.<pub-id pub-id-type="pmid">27180290</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.mycmed.2016.04.007</pub-id></mixed-citation></ref><ref id="vms31120-bib-0032"><mixed-citation publication-type="journal" id="vms31120-cit-0032">
+<string-name name-style="western">
+<surname>Taghipour</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abastabar</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Piri</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aboualigalehdari</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jabbari</surname>, <given-names>M. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zarrinfar</surname>, <given-names>H.</given-names>
+</string-name> (<year>2021</year>). <article-title>Diversity of geophilic dermatophytes species in the soils of Iran, the significant preponderance of <italic toggle="yes">Nannizzia fulva</italic>
+</article-title>. <source>Journal of Fungi</source>, <volume>7</volume>(<issue>5</issue>), <fpage>345</fpage>.<pub-id pub-id-type="pmid">33925095</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jof7050345</pub-id><pub-id pub-id-type="pmcid">PMC8145706</pub-id></mixed-citation></ref><ref id="vms31120-bib-0033"><mixed-citation publication-type="journal" id="vms31120-cit-0033">
+<string-name name-style="western">
+<surname>Vermout</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tabart</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baldo</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathy</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Losson</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mignon</surname>, <given-names>B.</given-names>
+</string-name> (<year>2008</year>). <article-title>Pathogenesis of dermatophytosis</article-title>. <source>Mycopathologia</source>, <volume>166</volume>(<issue>5–6</issue>), <fpage>267</fpage>–<lpage>275</lpage>.<pub-id pub-id-type="pmid">18478361</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11046-008-9104-5</pub-id></mixed-citation></ref><ref id="vms31120-bib-0034"><mixed-citation publication-type="journal" id="vms31120-cit-0034">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wu</surname>, <given-names>X.‐Y.</given-names>
+</string-name> (<year>2008</year>). <article-title>
+<italic toggle="yes">Aspergillus fumigatus</italic> antigens activate immortalized human corneal epithelial cells via toll‐like receptors 2 and 4</article-title>. <source>Current Eye Research</source>, <volume>33</volume>(<issue>5–6</issue>), <fpage>447</fpage>–<lpage>454</lpage>.<pub-id pub-id-type="pmid">18568882</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/02713680802130339</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

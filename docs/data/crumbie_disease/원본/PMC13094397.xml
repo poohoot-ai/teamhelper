@@ -1,0 +1,557 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vru70172" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Radiol Ultrasound</journal-id><journal-id journal-id-type="iso-abbrev">Vet Radiol Ultrasound</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9209635</journal-id><journal-id journal-id-type="publisher-id">VRU</journal-id><journal-title-group><journal-title>Veterinary Radiology &amp; Ultrasound</journal-title></journal-title-group><issn pub-type="ppub">1058-8183</issn><issn pub-type="epub">1740-8261</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13094397</article-id><article-id pub-id-type="pmcid-ver">PMC13094397.1</article-id><article-id pub-id-type="pmcaid">13094397</article-id><article-id pub-id-type="pmcaiid">13094397</article-id><article-id pub-id-type="pmid">42007658</article-id><article-id pub-id-type="doi">10.1111/vru.70172</article-id><article-id pub-id-type="publisher-id">VRU70172</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>Investigation of the Accuracy and Contributing Factors of AI‐Based Diagnosis of Urothelial Carcinoma in Canine Abdominal Radiography</article-title></title-group><contrib-group><contrib id="vru70172-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Murakami</surname><given-names initials="M">Masahiro</given-names></name><xref rid="vru70172-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>mmuraka@purdue.edu</email></address></contrib><contrib id="vru70172-cr-0002" contrib-type="author"><name name-style="western"><surname>Kinoshita</surname><given-names initials="K">Kosuke</given-names></name><xref rid="vru70172-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vru70172-cr-0003" contrib-type="author"><name name-style="western"><surname>Sola</surname><given-names initials="M">Mario</given-names></name><xref rid="vru70172-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vru70172-cr-0004" contrib-type="author"><name name-style="western"><surname>Lutz</surname><given-names initials="A">Anthony</given-names></name><xref rid="vru70172-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib></contrib-group><aff id="vru70172-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Clinical Sciences</named-content>
+<named-content content-type="organisation-division">College of Veterinary Medicine</named-content>
+<institution>Purdue University</institution>
+<city>West Lafayette</city>
+<named-content content-type="country-part">Indiana</named-content>
+<country country="US">USA</country>
+</aff><aff id="vru70172-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Comparative Pathobiology</named-content>
+<named-content content-type="organisation-division">College of Veterinary Medicine</named-content>
+<institution>Purdue University</institution>
+<city>West Lafayette</city>
+<named-content content-type="country-part">Indiana</named-content>
+<country country="US">USA</country>
+</aff><aff id="vru70172-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Vetology Innovations, LLC</institution>
+<city>San Diego</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><pub-date pub-type="epub"><day>20</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2026</year></pub-date><volume>67</volume><issue-id pub-id-type="pmc-issue-id">511980</issue-id><elocation-id>e70172</elocation-id><history><date date-type="rev-recd"><day>29</day><month>1</month><year>2026</year></date><date date-type="received"><day>27</day><month>11</month><year>2024</year></date><date date-type="accepted"><day>06</day><month>4</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>20</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>21</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-22 14:25:16.500"><day>22</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Radiology &amp; Ultrasound</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Radiology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VRU-67-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VRU-67-0.pdf"/><abstract><title>ABSTRACT</title><p>Urothelial carcinoma (UC) is a highly malignant urinary cancer of the transitional epithelium in dogs. Recent advances in artificial intelligence (AI) and machine learning have shown substantial potential in veterinary medicine. The purpose of this study was to evaluate the accuracy of AI‐based software in detecting UC in dogs using abdominal radiography and to identify factors that influence the sensitivity of AI‐based diagnosis. Dogs underwent abdominal radiography, and ultrasound was retrospectively retrieved. Dogs with histologically confirmed UC and ultrasound changes were included in UC training and UC validation groups, whereas dogs without clinical suspicion of urinary neoplasia and without ultrasound findings consistent with UC were included as non‐UC training and non‐UC validation groups. Histological and imaging findings of UC were recorded. A convolutional neural network (CNN) was trained with 500 studies from the UC training and 500 studies from the non‐UC training groups. For validation, an additional 185 studies from the UC validation and 180 studies from the non‐UC validation groups were used to provide AI‐based diagnosis of UC by the trained CNN. The sensitivity, specificity, and accuracy of the AI‐based diagnosis of UC were 69%, 67%, and 68%, respectively. The software showed higher sensitivity in detecting more severe UC with mineralization. However, medial iliac lymphadenomegaly and ureteral obstruction did not improve the sensitivity of AI‐based diagnosis. In conclusion, well‐trained CNN demonstrated moderate accuracy for detecting UC using abdominal radiographs, with higher sensitivity in cases with more advanced disease. The unexpectedly superior performance of the ventrodorsal (VD) view warrants further investigation.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vru70172-kwd-0001">artificial intelligence</kwd><kwd id="vru70172-kwd-0002">explainable AI</kwd><kwd id="vru70172-kwd-0003">transitional cell carcinoma</kwd><kwd id="vru70172-kwd-0004">x‐ray</kwd></kwd-group><counts><fig-count count="2"/><table-count count="2"/><page-count count="9"/><word-count count="6177"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:20.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><def-list list-content="abbreviations" id="vru70172-dl-0001"><title>Abbreviations</title><def-item><term>AI</term><def><p>artificial intelligence</p></def></def-item><def-item><term>CNN</term><def><p>convolutional neural network</p></def></def-item><def-item><term>ML</term><def><p>machine learning</p></def></def-item><def-item><term>TCC</term><def><p>transitional cell carcinoma</p></def></def-item><def-item><term>UC</term><def><p>urothelial carcinoma</p></def></def-item><def-item><term>VD</term><def><p>ventrodorsal</p></def></def-item></def-list><sec id="vru70172-sec-0010"><label>1</label><title>Introduction</title><p>Urothelial carcinoma (UC), also known as transitional cell carcinoma (TCC), is a highly malignant neoplasm that primarily affects the transitional epithelium of the urinary tract. The incidence of UC in dogs is estimated to be 1%–2% in the general dog population [<xref rid="vru70172-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70172-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70172-bib-0003" ref-type="bibr">3</xref>]. The etiology of UC is multifactorial, with contributions from both genetic factors and environmental exposures [<xref rid="vru70172-bib-0003" ref-type="bibr">3</xref>]. Identified risk factors include sex, with females at higher risk, neutered status, obesity, specific breeds, and exposure to certain pesticides and herbicides [<xref rid="vru70172-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70172-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70172-bib-0005" ref-type="bibr">5</xref>]. In particular, Scottish Terriers have an 18‐fold increased risk of UC compared to mixed‐breed dogs [<xref rid="vru70172-bib-0003" ref-type="bibr">3</xref>]. Similarly, West Highland White Terriers and Shetland Sheepdogs have been reported to have an increased risk [<xref rid="vru70172-bib-0003" ref-type="bibr">3</xref>]. A retrospective analysis found a female‐to‐male ratio of 1.7:1 among dogs with UC [<xref rid="vru70172-bib-0003" ref-type="bibr">3</xref>], suggesting a sex predisposition.</p><p>The clinical prognosis for dogs with UC remains poor, as evidenced by a median survival of 251 days post‐diagnosis [<xref rid="vru70172-bib-0006" ref-type="bibr">6</xref>]. Distant metastasis is a common and challenging complication; in fact, more than 50% of dogs with UC are found to have distant metastasis at the time of death, severely compromising their prognosis [<xref rid="vru70172-bib-0002" ref-type="bibr">2</xref>]. Diagnostic approaches for UC are varied and commonly include diagnostic imaging in addition to histopathologic evaluation. Tumor samples can be obtained by cystoscopy, traumatic catheterization, or laparotomy with subsequent cystotomy [<xref rid="vru70172-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70172-bib-0006" ref-type="bibr">6</xref>, <xref rid="vru70172-bib-0007" ref-type="bibr">7</xref>]. Prognostic assessment is based on imaging features, with ultrasound evidence of urinary bladder wall muscular invasion, heterogeneity within the mass, and involvement of the trigone region of the urinary bladder being associated with decreased survival [<xref rid="vru70172-bib-0008" ref-type="bibr">8</xref>]. In addition, radiographic findings of lumbar metastatic spondylitis, prostatomegaly, or enlarged regional lymph nodes are reported in dogs with UC.</p><p>Recent advances in artificial intelligence (AI) and machine learning (ML) technologies have shown remarkable potential for improving diagnostic efficiency in both medical and veterinary medicine [<xref rid="vru70172-bib-0009" ref-type="bibr">9</xref>, <xref rid="vru70172-bib-0010" ref-type="bibr">10</xref>, <xref rid="vru70172-bib-0011" ref-type="bibr">11</xref>]. These technologies, particularly in the area of image analysis, enable the differentiation of specific features across a range of medical conditions and imaging techniques [<xref rid="vru70172-bib-0012" ref-type="bibr">12</xref>, <xref rid="vru70172-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70172-bib-0014" ref-type="bibr">14</xref>, <xref rid="vru70172-bib-0015" ref-type="bibr">15</xref>, <xref rid="vru70172-bib-0016" ref-type="bibr">16</xref>]. In human medicine, AI applications support the initial interpretation of medical radiographs, with algorithms designed to identify thoracic conditions, such as pneumothorax and malignant neoplasms, and extrathoracic abnormalities, including bone fractures [<xref rid="vru70172-bib-0017" ref-type="bibr">17</xref>, <xref rid="vru70172-bib-0018" ref-type="bibr">18</xref>, <xref rid="vru70172-bib-0019" ref-type="bibr">19</xref>]. In addition, AI has enhanced mammography analysis to facilitate early detection of breast cancer, potentially reducing the workload of radiologists [<xref rid="vru70172-bib-0020" ref-type="bibr">20</xref>]. Similarly, in veterinary medicine, AI software has been reported to detect pleural effusions and hip dysplasia with high accuracy [<xref rid="vru70172-bib-0021" ref-type="bibr">21</xref>, <xref rid="vru70172-bib-0022" ref-type="bibr">22</xref>]. Despite these advances, research into the application of deep learning to veterinary diagnostic imaging is relatively limited, suggesting an area for further investigation.</p><p>The purpose of this study was (1) to quantify the diagnostic performance of a convolutional neural network (CNN) for identifying canine UC/TCC using routine abdominal radiographs, using histopathology as the reference standard, and (2) to explore, a priori, whether model sensitivity varies with clinically relevant indicators of disease extent and severity, thereby providing an interpretable context for model strengths and failure modes. We hypothesized that overall performance would be moderate because radiographic signs of UC can be subtle or absent, but that sensitivity would be higher in cases with radiographically apparent mineralization and other markers of advanced disease. We also evaluated projection‐specific performance (lateral vs. ventrodorsal [VD]) to assess whether view‐dependent information influences model predictions.</p></sec><sec id="vru70172-sec-0020"><label>2</label><title>Materials and Methods</title><sec id="vru70172-sec-0030"><label>2.1</label><title>Study Design and Case Population</title><p>We conducted a retrospective analysis of diagnostic accuracy using the Purdue University Veterinary Hospital Medical Record database from January 1, 2017, to January 2023. The study population included canine patients who underwent abdominal radiography and abdominal ultrasonography within 24 h of one another.</p></sec><sec id="vru70172-sec-0040"><label>2.2</label><title>Ethical Considerations</title><p>Given the retrospective nature of the study, using data from routine clinical practice, formal ethics committee approval was not required. However, informed consent for the processing of personal data was obtained from all participating dog owners.</p></sec><sec id="vru70172-sec-0050"><label>2.3</label><title>Data Selection and Recording of Patient Information</title><p>Under the guidance of an American College of Veterinary Radiology (ACVR) board‐certified radiologist (M.M.), a veterinarian (K.K.) performed case selection and categorized cases into four groups: UC training, UC validation, non‐UC training, and non‐UC validation. Inclusion criteria for UC groups required a minimum of two orthogonal abdominal radiographs per study, and histopathologic confirmation of UC or TCC. In this study, abdominal ultrasound was performed in all cases as part of routine clinical evaluation, and ultrasound‐derived variables were used in secondary analyses. The UC group was divided into a training group (UC training, consisting of 500 studies) and a validation group (UC validation). The non‐UC groups included dogs without lower urinary tract neoplasia, either clinically or ultrasonographically, matched by age to the UC groups. Cases with cystolithiasis or other diseases were not excluded unless there was a suspicion of lower urinary tract neoplasia. Recruitment continued until the non‐UC groups were comparable in size to the UC groups.</p><p>A board‐certified radiologist (M.M.) and a veterinarian (K.K.) reviewed the ultrasound images and corresponding abdominal radiographs, as well as the medical records, including histology report. Data recorded included patient age, along with detailed information on UC: histological grade, organ involved, specific location within the urinary bladder (if present in the urinary bladder), presence of mineralization, medial iliac lymphadenomegaly (sublumbar region), ureteral obstruction at the ureterovesical junction, muscular invasion, and lumbar metastatic spondylitis.</p></sec><sec id="vru70172-sec-0060"><label>2.4</label><title>Histopathology and Grading</title><p>Histologic diagnosis of UC/TCC was established on routine H&amp;E preparations by board‐certified pathologists. Grading primarily followed a canine two‐tier scheme (low vs. high grade) based on cellular morphology and growth patterns [<xref rid="vru70172-bib-0023" ref-type="bibr">23</xref>]. For institutional comparability, cases were also mapped to a four‐tier system adapted from human pathology [<xref rid="vru70172-bib-0024" ref-type="bibr">24</xref>]; this four‐tier mapping has not been validated for direct applicability in dogs. In this mapping, Grades 1 and 2 correspond to low‐grade and Grades 3 and 4 to high‐grade carcinoma. Operational features included Grade 1—papillary or flat; ≥7 cell layers; orderly maturation; minimal atypia; rare mitoses; no invasion, Grade 2—mild cellular atypia and nuclear pleomorphism with visible nucleoli, Grade 3—loss of polarity; moderate atypia/pleomorphism; clumped chromatin; visible nucleoli; invasion into lamina propria may be present, and Grade 4—disorganized architecture; marked atypia/pleomorphism; frequent (including atypical) mitoses; invasion beyond lamina propria into muscularis. Because small cystoscopic biopsies can underestimate invasion, muscular invasion was additionally abstracted from ultrasound or surgical reports when reported.</p></sec><sec id="vru70172-sec-0070"><label>2.5</label><title>Data Collection and Processing for AI Training</title><p>DICOM files of abdominal radiographs were collected from two different groups: the UC training group and the non‐UC training group. Once collected, the DICOM files were securely transmitted to the AI program engineer (A.L.) for training of the Vetology AI software. The transferred datasets included identifiers indicating the group affiliation of each image (UC or non‐UC) but intentionally excluded any patient history, identifying information, and accompanying radiology reports. Each radiograph was labeled with the radiographic view it represented.</p><p>In cases where multiple radiographs were available for the same radiographic view, a composite approach was used. All images representing the same view were used in the training dataset. When multiple radiographs existed for the same view, per‐image predicted probabilities were averaged (arithmetic mean) to obtain the view‐level prediction. In the external validation cohort (<italic toggle="yes">n</italic> = 365 studies), lateral projections comprised 466 images; 254/365 studies (69.6%) had a single lateral image; and 111/365 (30.4%) had ≥2 lateral images (e.g., multiple exposures required to include the entire abdomen and/or bilateral lateral recumbency projections). VD projections comprised 447 images; 241/365 studies (66.0%) had a single VD image; and 124/365 (34.0%) had ≥2 VD images (e.g., multiple exposures required to include the entire abdomen).</p><p>Preprocessing was fully automated using Vetology's in‐house library. Steps included intensity normalization (OpenCV normalize, scaling pixel values to 0–255), denoising via OpenCV fastNlMeansDenoising, and gamma correction that brightened pixels in the lowest quartile and darkened those in the highest quartile to mitigate under‐/overexposure. No manual per‐image adjustments were performed.</p></sec><sec id="vru70172-sec-0080"><label>2.6</label><title>AI Training</title><p>The software used in this study classified images into two groups: UC and non‐UC. The CNN was trained on 500 abdominal radiograph studies from dogs with UC (UC training group) and 500 abdominal radiograph studies from dogs without UC (non‐UC training group) using the TensorFlow 2.6 Python library. TensorFlow is an open‐source platform used for ML that provides a user interface for executing AI algorithms. For the training of Vetology AI software, initial weights were produced by pretraining the model on 20,000 unlabeled canine images with the SimCLR framework. This contrastive learning method optimizes the initial training weights to detect relevant features in the radiograph and boosts performance when training with smaller datasets. We used a modified EfficientNetV2 (B0) network architecture, importing the base model from the Keras library and truncating the final dense layers to allow for binary classification. The modified EfficientNetV2 (B0) model was transfer‐learned using these pretrained weights and the UC dataset.</p><p>We trained the model using an 80:10:10 split for training, validation, and testing. The validation set was a random subset (10% of the total training data), which was used for inter‐model tuning during each epoch of training. The test set was an additional random 10% subset that was then used to verify model performance one training was complete. The optimal model was chosen on the basis of the best performance (AUC, area under the curve) with respect to the holdout testing set. The final metrics for this model were then confirmed by analysis on the blind test set cases. The workflow of the AI training, validation, specific radiographic view analysis, and sensitivity analysis is depicted in Figure <xref rid="vru70172-fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="FIGURE" id="vru70172-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Workflow of the AI‐based diagnostic study for UC in canine abdominal radiographs. The study was divided into four stages: training stage, validation stage, analysis of specific radiographic views, and sensitivity analysis. In the training stage, abdominal radiographic DICOM files from dogs with UC (<italic toggle="yes">n</italic> = 500) and without UC (<italic toggle="yes">n</italic> = 500) were used to train the AI model using the Vetology AI software with an 80:20 split for training and validation. The validation stage included blinded testing of the trained model on new cases (UC group: <italic toggle="yes">n</italic> = 185; non‐UC group: <italic toggle="yes">n</italic> = 180) to evaluate its diagnostic performance (accuracy, sensitivity, and specificity). Specific radiographic view analysis separately tested the diagnostic ability of the model for lateral and ventrodorsal (VD) views only. Finally, sensitivity analysis was performed by recalculating diagnostic sensitivity based on histologic, morphologic, and imaging parameters. AI, artificial intelligence; CNN, convolutional neural network; UC, urothelial carcinoma.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VRU-67-0-g002.jpg"/></fig></sec><sec id="vru70172-sec-0090"><label>2.7</label><title>Validation</title><p>Three hundred eighty‐six abdominal radiographic studies not used during training were collected for validation (UC validation and non‐UC validation groups). The validation group consisted of 185 studies from the UC validation group and 180 studies from the non‐UC validation group. The DICOM files of the abdominal radiograph studies from these groups were transferred to the AI program engineer (A.L.) to test using trained Vetology AI software without any other information. The diagnosis of UC, as well as all patient information, was blinded to the AI program engineer (A.L.).</p></sec><sec id="vru70172-sec-0100"><label>2.8</label><title>Statistical Analysis</title><p>The diagnostic ability of the trained AI program for UC was evaluated for sensitivity (TP/[TP + FN]), specificity (TN/[TN + FP]), and accuracy ((TP + TN)/[TP + TN + FP + FN]). In addition, <italic toggle="yes">F</italic>1 score and Matthews correlation coefficient (MCC) were calculated from the 2 × 2 contingency table as complementary performance metrics commonly reported for vision‐based AI. These values were derived by comparing the AI‐based diagnoses from the validation groups with the gold standard of histologic diagnosis. To determine the impact of radiographic views on diagnostic accuracy, the additional analysis was performed separately for AI‐based radiographic diagnosis using only the lateral view and those using only the VD view. To further determine the impact of UC characteristics on radiographic diagnosis, the sensitivity of AI‐based diagnosis of UC was recalculated for a variety of histologic, morphologic, and imaging parameters. These parameters included histological grade, the organ involved, specific location within the urinary bladder (if present in the urinary bladder), the presence of mineralization, medial iliac lymph node enlargement, ureteral obstruction at the ureterovesical junction, muscular invasion, and lumbar metastatic spondylitis. Ureteral obstruction status was recorded from the abdominal ultrasound report by ACVR board‐certified radiologists.</p></sec></sec><sec id="vru70172-sec-0110"><label>3</label><title>Results</title><p>A total of 1386 abdominal radiographic studies were retrospectively investigated; 685 were from dogs diagnosed with UC, and 680 were from dogs without UC. These studies were further divided into training groups (500 with UC and 500 without UC) and validation groups (185 with UC and 180 without UC). The mean age of the UC groups was 10.7 ± 2.2 years for the training group and 10.4 ± 1.9 years for the validation group.</p><p>After training on 1000 abdominal radiographic studies (500 in the UC training group and 500 in the non‐UC training group), its diagnostic performance on the validation groups showed a sensitivity of 69.0%, a specificity of 67.4%, and an accuracy of 68.2% for the detection of UC (Table <xref rid="vru70172-tbl-0001" ref-type="table">1</xref>). The corresponding <italic toggle="yes">F</italic>1 score was 0.68, and the MCC was 0.36. Analysis of the effect of specific radiographic views on the diagnostic accuracy of the trained AI program showed a sensitivity of 68.9%, a specificity of 75.4%, and an accuracy of 72.1% for the diagnosis of UC using the lateral view only. For the VD view, the sensitivity was 95.6%, the specificity was 85.1%, and the accuracy was 90.7%.</p><table-wrap position="float" id="vru70172-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Contingency table summarizing the diagnostic performance of the trained artificial intelligence (AI) model in the validation dataset for detecting urothelial carcinoma (UC).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th colspan="2" style="border-bottom:solid 1px #000000" rowspan="2" align="left">Validation dataset</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Trained AI model diagnosis</th><th rowspan="2" align="center" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">UC</th><th align="center" rowspan="1" colspan="1">Non‐UC</th></tr></thead><tbody><tr><td rowspan="2" align="left" colspan="1">Histological diagnosis</td><td align="center" rowspan="1" colspan="1">UC group</td><td align="center" rowspan="1" colspan="1">127</td><td align="center" rowspan="1" colspan="1">58</td><td align="center" rowspan="1" colspan="1">185</td></tr><tr><td align="center" rowspan="1" colspan="1">Non‐UC group</td><td align="center" rowspan="1" colspan="1">59</td><td align="center" rowspan="1" colspan="1">121</td><td align="center" rowspan="1" colspan="1">180</td></tr><tr><td colspan="2" align="left" rowspan="1"/><td align="center" rowspan="1" colspan="1">186</td><td align="center" rowspan="1" colspan="1">179</td><td align="center" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="vru70172-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: Results are presented by comparing the AI model's diagnoses (UC or non‐UC) with histological diagnoses. Sensitivity (69.0%), specificity (67.4%), accuracy (68.2%), <italic toggle="yes">F</italic>1 score (0.68), and MCC (0.36) were calculated to evaluate the model's performance.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Within the UC validation group of 185 cases, histologic grades were available for 103 cases, with 8 cases of Grade 2, 22 of Grade 3, and 74 of Grade 4 UC. The distribution of UC was in the urinary bladder in 178 studies, followed by the urethra in 105 studies and the prostate in 55 studies, with some cases showing multiorgan involvement. Of the UC cases involving the urinary bladder, the localization was as follows: 63 in the trigone/urinary bladder neck, 11 apical, 2 in the body, and 103 were diffuse.</p><p>In all 185 studies with confirmed diagnosis of UC, mineralization was present in 136, medial iliac lymph node enlargement in 36, ureteral obstruction at the ureterovesical junction in 52, muscular invasion in 87, and lumbar metastatic spondylitis in 2 studies.</p><p>The diagnostic sensitivity of the trained AI software for UC varies according to different UC characteristics and categories, as shown in Table <xref rid="vru70172-tbl-0002" ref-type="table">2</xref>. Representative cases are shown in Figure <xref rid="vru70172-fig-0002" ref-type="fig">2</xref>. A true‐positive case (Figure <xref rid="vru70172-fig-0002" ref-type="fig">2A–C</xref>) exhibited urinary bladder mineralization without medial iliac lymphadenomegaly and was correctly classified as UC. A false‐negative case (Figure <xref rid="vru70172-fig-0002" ref-type="fig">2D–F</xref>) showed urinary bladder‐neck/proximal urethral thickening with mineralization and ultrasound‐confirmed medial iliac lymphadenomegaly, yet the model predicted non‐UC. The sensitivity for histologic grading was 63.0% for Grade 2 in eight cases, 68.2% for Grade 3 in 22 cases, and an increased sensitivity of 82.4% for Grade 4 in 74 cases. When assessing the location of UC, the trained AI software demonstrated a sensitivity of 71.3% for urinary bladder UC in 178 cases, 68.6% for urethral UC in 105 cases, and 67.3% for prostatic UC in 55 cases. Within the various urinary bladder locations, the sensitivities were 59.0% for UC involving the trigone or urinary bladder neck in 63 cases, 72.7% for apical urinary bladder UC in 11 cases, a 100% for urinary bladder body UC in two cases, and 76.7% for diffuse urinary bladder UC in 103 cases. Diagnostic sensitivity was influenced by the presence of mineralization, with a higher sensitivity of 75.7% in the presence of mineralization versus 55.1% in the absence. The sensitivity of the trained AI software was 66.7% in the presence of medial iliac lymph node enlargement in 36 cases, which increased slightly to 71.1% in the absence of enlargement in 149 cases. In cases with ureteral obstruction at the ureterovesical junction, the sensitivity was 63.5% in 52 cases, increasing to 72.4% in the absence of obstruction in 134 cases. Muscular invasion showed an increase of sensitivity, with 83.9% in 87 cases with invasion and a lower sensitivity of 58.2% in 98 cases without invasion. In the few cases with lumbar metastatic spondylitis, the trained AI software demonstrated a sensitivity of 100% in two cases, compared to a sensitivity of 70% in 183 cases without metastatic spondylitis.</p><table-wrap position="float" id="vru70172-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Sensitivity of the trained artificial intelligence (AI) software to diagnose urothelial carcinoma (UC) across various histologic, morphologic, and imaging parameters in the validation dataset.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Sensitivity for entire dataset: 69.0%</th><th align="center" rowspan="1" colspan="1">Specific histologic, morphologic, and imaging parameters</th><th align="center" rowspan="1" colspan="1">UC diagnosis sensitivity by trained AI model (%)</th></tr></thead><tbody><tr><td rowspan="3" align="left" colspan="1">Histologic grade</td><td align="center" rowspan="1" colspan="1">Grade 2/4 (<italic toggle="yes">n</italic> = 8)</td><td align="center" rowspan="1" colspan="1">63.0</td></tr><tr><td align="center" rowspan="1" colspan="1">Grade 3/4 (<italic toggle="yes">n</italic> = 22)</td><td align="center" rowspan="1" colspan="1">68.2</td></tr><tr><td align="center" rowspan="1" colspan="1">Grade 4/4 (<italic toggle="yes">n</italic> = 74)</td><td align="center" rowspan="1" colspan="1">82.4</td></tr><tr><td rowspan="3" align="left" colspan="1">Affected organ</td><td align="center" rowspan="1" colspan="1">Urinary bladder (<italic toggle="yes">n</italic> = 178)</td><td align="center" rowspan="1" colspan="1">71.3</td></tr><tr><td align="center" rowspan="1" colspan="1">Urethra (<italic toggle="yes">n</italic> = 105)</td><td align="center" rowspan="1" colspan="1">68.6</td></tr><tr><td align="center" rowspan="1" colspan="1">Prostate (<italic toggle="yes">n</italic> = 55)</td><td align="center" rowspan="1" colspan="1">67.3</td></tr><tr><td rowspan="3" align="left" colspan="1">Location in urinary bladder</td><td align="center" rowspan="1" colspan="1">Trigone/Urinary bladder neck (<italic toggle="yes">n</italic> = 61)</td><td align="center" rowspan="1" colspan="1">59.0</td></tr><tr><td align="center" rowspan="1" colspan="1">Apical urinary bladder (<italic toggle="yes">n</italic> = 11)</td><td align="center" rowspan="1" colspan="1">72.7</td></tr><tr><td align="center" rowspan="1" colspan="1">Diffuse urinary bladder (<italic toggle="yes">n</italic> = 103)</td><td align="center" rowspan="1" colspan="1">76.7</td></tr><tr><td rowspan="10" align="left" colspan="1">Imaging findings</td><td align="center" rowspan="1" colspan="1">Mineralization + (<italic toggle="yes">n</italic> = 136)</td><td align="center" rowspan="1" colspan="1">75.7</td></tr><tr><td align="center" rowspan="1" colspan="1">Mineralization − (<italic toggle="yes">n</italic> = 49)</td><td align="center" rowspan="1" colspan="1">55.1</td></tr><tr><td align="center" rowspan="1" colspan="1">Muscular invasion + (<italic toggle="yes">n</italic> = 87)</td><td align="center" rowspan="1" colspan="1">83.9</td></tr><tr><td align="center" rowspan="1" colspan="1">Muscular invasion − (<italic toggle="yes">n</italic> = 98)</td><td align="center" rowspan="1" colspan="1">58.2</td></tr><tr><td align="center" rowspan="1" colspan="1">Medial iliac lymphadenomegaly + (<italic toggle="yes">n </italic>= 36)</td><td align="center" rowspan="1" colspan="1">66.7</td></tr><tr><td align="center" rowspan="1" colspan="1">Medial iliac lymphadenomegaly − (<italic toggle="yes">n </italic>= 149)</td><td align="center" rowspan="1" colspan="1">71.1</td></tr><tr><td align="center" rowspan="1" colspan="1">Urethral obstruction + (<italic toggle="yes">n </italic>= 52)</td><td align="center" rowspan="1" colspan="1">63.5</td></tr><tr><td align="center" rowspan="1" colspan="1">Urethral obstruction − (<italic toggle="yes">n</italic> = 134)</td><td align="center" rowspan="1" colspan="1">72.4</td></tr><tr><td align="center" rowspan="1" colspan="1">Lumbar spondylitis + (<italic toggle="yes">n</italic> = 2)</td><td align="center" rowspan="1" colspan="1">100</td></tr><tr><td align="center" rowspan="1" colspan="1">Lumbar spondylitis − (<italic toggle="yes">n</italic> = 183)</td><td align="center" rowspan="1" colspan="1">70.0</td></tr></tbody></table><table-wrap-foot><fn id="vru70172-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: Sensitivities were calculated for histologic grading, affected organs, bladder locations within the bladder, and specific imaging findings.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vru70172-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Representative radiograph and ultrasound images of canine UC cases illustrating true‐positive and false‐negative AI classifications. (A–C) (True‐positive case): (A) Left lateral abdominal radiograph shows several pinpoint mineralizations centered on the urinary bladder; no medial iliac (sublumbar region) lymphadenomegaly is present. (B) Ventrodorsal (VD) view. (C) Abdominal ultrasound confirms mineralization within a urinary bladder trigone mass consistent with urothelial carcinoma (UC); no medial iliac lymphadenomegaly is detected sonographically. The trained CNN classified this study as UC (positive). (D–F) (False‐negative case). (D) Left lateral abdominal radiograph demonstrates thickening of the urinary bladder neck extending into the proximal urethra with punctate mineralization; increased soft‐tissue opacity is present ventral to L7. (E) Ventrodorsal (VD) view. (F) Abdominal ultrasound confirms a urinary bladder‐neck/proximal urethral mass with mineralization and medial iliac lymphadenomegaly. Despite these findings and histologic confirmation of UC, the trained CNN classified this study as non‐UC (negative).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VRU-67-0-g001.jpg"/></fig></sec><sec id="vru70172-sec-0120"><label>4</label><title>Discussion</title><p>In this study, the AI program, trained on a substantial dataset of 1000 canine abdominal radiograph studies, achieved a diagnostic accuracy rate of 68.2%. Consistent with our a priori expectation that radiographic signs of UC can be subtle or absent, overall performance was moderate. Importantly, we observed increased diagnostic sensitivity of the AI‐based diagnosis when applied to cases with characteristic UC features, particularly those with histologic Grade 4/4, diffuse, muscular invasion, and mineralization. This increase in sensitivity supports the clinical value of the feature‐stratified sensitivity analyses as an interpretable way to contextualize model strengths and failure modes. A notable finding was observed when radiographic views were separated: The use of either lateral or VD views independently led to increased accuracy, with the VD view alone surpassing the lateral view in diagnostic yield. This is contrary to our initial expectations and suggests an area for further investigation.</p><p>When applying ML to medical imaging, the adequacy of the dataset size is a critical factor for the successful training of CNNs. The inherent complexity and wide range of medical images require large and diverse datasets. The dataset size has been empirically shown to have a strong impact on model performance; in general, larger datasets correlate with increased accuracy and improved diagnostic performance [<xref rid="vru70172-bib-0015" ref-type="bibr">15</xref>, <xref rid="vru70172-bib-0025" ref-type="bibr">25</xref>]. However, the exact number of images required for model training is not a one‐size‐fits‐all approach; it depends on the complexity of the diagnostic process, the heterogeneity of the medical conditions being examined, and the types and reliability of the ground truth. Certain studies have shown a steep decline in model accuracy when the dataset per class falls below 100 images [<xref rid="vru70172-bib-0025" ref-type="bibr">25</xref>]. Conversely, datasets of more than 1000 images per class appear to be optimal for achieving reliable accuracy [<xref rid="vru70172-bib-0025" ref-type="bibr">25</xref>]. On the basis of previous publications, CNNs have been used in medical imaging, typically with training sets of more than 500 images for each class [<xref rid="vru70172-bib-0026" ref-type="bibr">26</xref>, <xref rid="vru70172-bib-0027" ref-type="bibr">27</xref>], as for example in mammography image evaluation [<xref rid="vru70172-bib-0028" ref-type="bibr">28</xref>]. In veterinary medicine, where dataset availability is often limited, a recent trend has been to use datasets with more than 1000 cases per class for CNN training [<xref rid="vru70172-bib-0021" ref-type="bibr">21</xref>, <xref rid="vru70172-bib-0022" ref-type="bibr">22</xref>, <xref rid="vru70172-bib-0029" ref-type="bibr">29</xref>, <xref rid="vru70172-bib-0030" ref-type="bibr">30</xref>, <xref rid="vru70172-bib-0031" ref-type="bibr">31</xref>, <xref rid="vru70172-bib-0032" ref-type="bibr">32</xref>]. However, it is important to note that most of these studies use ground truth from the same object that is the radiographic evaluation. In the present study, we used a dataset with approximately 500 cases in each group, diseased and non‐diseased, to train the CNN. Histopathological diagnoses were used as the definitive ground truth. The number of cases is considered sufficient for our study, especially as we are focusing on diseases that cannot be diagnosed by image analysis alone, such as radiographs.</p><p>Histopathological analysis remains the definitive diagnosis of UC in dogs [<xref rid="vru70172-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70172-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70172-bib-0033" ref-type="bibr">33</xref>]. Complementarily, ultrasonography is the preferred modality for clinical evaluation due to its ability to detect important features such as muscular invasion, vascularization, mineralization, and ureteral obstruction at the ureterovesical junction [<xref rid="vru70172-bib-0008" ref-type="bibr">8</xref>, <xref rid="vru70172-bib-0034" ref-type="bibr">34</xref>, <xref rid="vru70172-bib-0035" ref-type="bibr">35</xref>]. The ability to detect these features is critical as they may carry prognostic value. Conversely, radiography, while able to identify certain pathologic changes such as mineralization, metastatic lumbar spondylitis, medial iliac lymphadenopathy, and renomegaly due to ureteral obstruction, is generally not able to provide a clear demarcation of urinary tract tumors [<xref rid="vru70172-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70172-bib-0036" ref-type="bibr">36</xref>]. Accordingly, we expected overall CNN performance on radiographs to be moderate rather than high. The results of our study support this hypothesis, demonstrating a sensitivity of 69.0%, a specificity of 67.4%, and an overall accuracy of 68.2%. These results support the idea that while advanced ML methods such as CNNs are promising, radiographs alone are not a reliable single diagnostic tool for UC in canine patients.</p><p>The results of the current study revealed the counterintuitive finding that CNN demonstrated greater sensitivity in the diagnosis of UC when analyzing VD views alone, compared to lateral views alone or both orthogonal views. This finding challenges the traditional belief in the primacy of lateral views for evaluation of the canine urinary bladder. Generally, the VD view is not considered optimal for evaluation of the lower urinary tract and sublumbar region due to the superimposed position of the spine, which may obscure pathologic changes in the urinary bladder, urethra, and sublumbar structures, including metastatic spondylitis and lymphadenomegaly. A possible explanation for the superior sensitivity of the VD view could be the diagnostic influence of renomegaly resulting from ureteral obstruction. However, this assumption does not hold when considering that only 52 of 185 dogs had evidence of ureteral obstruction, and furthermore, there was no increased sensitivity in the detection of UC in these particular cases compared to those without obstruction. Although we did not perform pixel‐level explainability analyses (e.g., saliency mapping) in the present study, we visually confirmed that the pixel data contained no burned‐in annotations other than standard laterality markers (L/R), which were present in both projections. Therefore, the reasons for the VD–lateral discrepancy remain uncertain and warrant prospective validation in multi‐institutional datasets, ideally incorporating explainability methods (e.g., saliency mapping and occlusion sensitivity) to localize image regions driving predictions.</p><p>Current research on CNNs in veterinary diagnostic imaging is primarily focused on refining model accuracy to augment or even surpass human diagnostic performance [<xref rid="vru70172-bib-0010" ref-type="bibr">10</xref>, <xref rid="vru70172-bib-0021" ref-type="bibr">21</xref>, <xref rid="vru70172-bib-0022" ref-type="bibr">22</xref>, <xref rid="vru70172-bib-0029" ref-type="bibr">29</xref>, <xref rid="vru70172-bib-0030" ref-type="bibr">30</xref>, <xref rid="vru70172-bib-0032" ref-type="bibr">32</xref>]. Recognizing the limitations of radiography as a diagnostic tool for canine UC and the moderate performance of trained CNNs, our study adopts an alternative analytical strategy called feature‐stratified sensitivity analysis, which provides a clinically grounded and interpretable assessment of when the model is more likely to detect UC. By focusing on the diagnostic sensitivity associated with specific features of UC, our approach indirectly assesses the influence of these individual features on diagnostic performance, despite the overall moderate accuracy of CNNs. Our results indicate that the diagnostic sensitivity of the CNN improves when identifying UC in more advanced stages, as indicated by features such as higher histologic grades, diffuse involvement of urinary bladder, muscular invasion, and mineralization. Notably, radiographic features considered to improve accuracy, such as medial iliac lymphadenopathy and ureteral obstruction, did not affect the performance of the CNN. The potential effect of lumbar spondylitis on the diagnostic accuracy of CNN remains unclear due to its rare occurrence in our study cohort. Further research is needed to elucidate the reasons for these findings and to determine which imaging features contribute most to accurate radiographic diagnosis of UC. Dedicated follow‐up studies incorporating pixel‐level explainability methods (e.g., saliency mapping and occlusion sensitivity) and prospective multi‐reader evaluation may help clarify the image features the model uses and how these relate to clinically recognizable radiographic signs.</p><p>Our study has several limitations. First, cystolithiasis was not an exclusion criterion; therefore, mineral opacities from uroliths may have contributed to false‐positive predictions and could confound associations involving mineralization. We did not stratify performance by cystolithiasis status due to the retrospective design and the possibility of occult or small uroliths being missed on radiography and ultrasonography. Second, sex and neuter status, while available, were not analyzed because the study focused on model performance. Third, the occurrence of certain radiographic changes was limited to a small number of cases, which raises concerns about the evaluation of these features. Fourth, assessment of ureteral obstruction relied on ultrasound report text rather than standardized image re‐review due to the retrospective nature of the study. Lastly, from a modeling perspective, we selected EfficientNetV2‐B0 for its parameter efficiency and because prior internal experience suggested favorable AUC on small veterinary radiography datasets compared with older backbones. We did not perform cross‐backbone benchmarking in this cohort, which represents a methodological limitation. Finally, we did not perform pixel‐level explainability analyses to investigate why VD views outperformed lateral views; thus, the reasons for this projection‐specific discrepancy remain to be clarified. A direct comparison with radiologist performance was outside the scope of this retrospective diagnostic accuracy study and warrants a prospective, blinded multi‐reader comparison in future work. To enhance interpretability in subsequent work, we plan to implement saliency mapping (Grad‐CAM and Score‐CAM) to visualize image regions most influential to model decisions. Future work should also evaluate renal size metrics, such as kidney‐to‐L2 ratio on radiographs and subjective renomegaly, as potential predictors or modifiers of model performance in UC/TCC.</p><p>In conclusion, this study illustrates the capabilities and current limitations of AI in the diagnosis of UC in dogs using abdominal radiographs, with trained CNN demonstrating overall moderate accuracy and improved sensitivity in cases with features consistent with more advanced disease. The unexpectedly superior performance of the VD view over the lateral view warrants further research. Future studies should prospectively validate these findings in multi‐institutional datasets, investigate the reproducibility of the VD–lateral performance discrepancy, and incorporate explainability methods (e.g., saliency mapping and occlusion sensitivity) to localize image regions driving predictions. Evaluating multi‐view fusion strategies and conducting prospective blinded multi‐reader comparisons will be important to fully elucidate the role of AI in advancing veterinary diagnostic imaging.</p></sec><sec id="vru70172-sec-0130"><title>Author Contributions</title><p>
+<bold>Anthony Lutz</bold>: conceptualization, methodology, software, investigation, validation, formal analysis, visualization, writing – review and editing. <bold>Masahiro Murakami</bold>: conceptualization, methodology, data curation, investigation, validation, formal analysis, supervision, visualization, project administration, writing – original draft, writing – review and editing, resources. <bold>Mario Sola</bold>: methodology, investigation, validation, writing – review and editing. <bold>Kosuke Kinoshita</bold>: methodology, data curation, investigation, writing – original draft, writing – review and editing.</p></sec><sec id="vru70172-sec-0140"><title>Disclosure</title><p>Presented as an oral presentation at the 2023 Annual Scientific Conference of the American College of Veterinary Radiology. An EQUATOR network checklist was not used.</p></sec><sec sec-type="COI-statement" id="vru70172-sec-0150"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="vru70172-sec-0170"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vru70172-bibl-0001"><title>References</title><ref id="vru70172-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vru70172-cite-0001">
+<string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Fulkerson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Knapp</surname>
+</string-name>, “<article-title>Management of Transitional Cell Carcinoma of the Urinary Bladder in Dogs: A Review</article-title>,” <source>Veterinary Journal</source>
+<volume>205</volume> (<year>2015</year>): <fpage>217</fpage>–<lpage>225</lpage>.<pub-id pub-id-type="pmid">25747698</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2015.01.017</pub-id></mixed-citation></ref><ref id="vru70172-bib-0002"><label>2</label><mixed-citation publication-type="book" id="vru70172-cite-0002">
+<string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Fulkerson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Knapp</surname>
+</string-name>, “<part-title>Tumors of the Urinary System</part-title>,” in <source>Withrow and MacEwen's Small Animal Clinical Oncology</source>, ed. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+</string-name>
+</person-group>
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Vail</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D. H.</given-names>
+</string-name>
+</person-group>
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Thamm</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+</string-name>
+</person-group>
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Liptak</surname>
+</string-name>
+</person-group> (<publisher-name>Elsevier Health Sciences</publisher-name>, <year>2019</year>), <fpage>645</fpage>–<lpage>656</lpage>.</mixed-citation></ref><ref id="vru70172-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vru70172-cite-0003">
+<string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Knapp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Ramos‐Vara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Dhawan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Bonney</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>Young</surname>
+</string-name>, “<article-title>Urinary Bladder Cancer in Dogs, a Naturally Occurring Model for Cancer Biology and Drug Development</article-title>,” <source>ILAR Journal</source>
+<volume>55</volume> (<year>2014</year>): <fpage>100</fpage>–<lpage>118</lpage>.<pub-id pub-id-type="pmid">24936033</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ilar/ilu018</pub-id></mixed-citation></ref><ref id="vru70172-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vru70172-cite-0004">
+<string-name name-style="western">
+<given-names>L. T.</given-names>
+<surname>Glickman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Raghavan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Knapp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Bonney</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Dawson</surname>
+</string-name>, “<article-title>Herbicide Exposure and the Risk of Transitional Cell Carcinoma of the Urinary Bladder in Scottish Terriers</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>224</volume> (<year>2004</year>): <fpage>1290</fpage>–<lpage>1297</lpage>.<pub-id pub-id-type="pmid">15112777</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2004.224.1290</pub-id></mixed-citation></ref><ref id="vru70172-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vru70172-cite-0005">
+<string-name name-style="western">
+<given-names>L. T.</given-names>
+<surname>Glickman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Schofer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>McKee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Reif</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Goldschmidt</surname>
+</string-name>, “<article-title>Epidemiologic Study of Insecticide Exposures, Obesity, and Risk of Bladder Cancer in Household Dogs</article-title>,” <source>Journal of Toxicology and Environmental Health</source>
+<volume>28</volume> (<year>1989</year>): <fpage>407</fpage>–<lpage>414</lpage>.<pub-id pub-id-type="pmid">2593174</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/15287398909531360</pub-id></mixed-citation></ref><ref id="vru70172-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vru70172-cite-0006">
+<string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Rocha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. N.</given-names>
+<surname>Mauldin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Patnaik</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Bergman</surname>
+</string-name>, “<article-title>Prognostic Factors in Dogs With Urinary Bladder Carcinoma</article-title>,” <source>Journal of Veterinary Internal Medicine/American College of Veterinary Internal Medicine</source>
+<volume>14</volume> (<year>2000</year>): <fpage>486</fpage>–<lpage>490</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2000)014&lt;0486:pfidwu&gt;2.3.co;2</pub-id><pub-id pub-id-type="pmid">11012109</pub-id></mixed-citation></ref><ref id="vru70172-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vru70172-cite-0007">
+<string-name name-style="western">
+<given-names>M. O.</given-names>
+<surname>Childress</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Adams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Ramos‐Vara</surname>
+</string-name>, et al., “<article-title>Results of Biopsy via Transurethral Cystoscopy and Cystotomy for Diagnosis of Transitional Cell Carcinoma of the Urinary Bladder and Urethra in Dogs: 92 Cases (2003–2008)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>239</volume> (<year>2011</year>): <fpage>350</fpage>–<lpage>356</lpage>.<pub-id pub-id-type="pmid">21801049</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.239.3.350</pub-id></mixed-citation></ref><ref id="vru70172-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vru70172-cite-0008">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanazono</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Fukumoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Endo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ueno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kadosawa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Uchide</surname>
+</string-name>, “<article-title>Ultrasonographic Findings Related to Prognosis in Canine Transitional Cell Carcinoma</article-title>,” <source>Veterinary Radiology &amp; Ultrasound: The Official Journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association</source>
+<volume>55</volume> (<year>2014</year>): <fpage>79</fpage>–<lpage>84</lpage>.<pub-id pub-id-type="pmid">23890180</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.12085</pub-id></mixed-citation></ref><ref id="vru70172-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vru70172-cite-0009">
+<string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Lake</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. D.</given-names>
+<surname>Ullman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Tenenbaum</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Gershman</surname>
+</string-name>, “<article-title>Building Machines That Learn and Think Like People</article-title>,” <source>Behavioral and Brain Sciences</source>
+<volume>40</volume> (<year>2017</year>): <elocation-id>e253</elocation-id>.<pub-id pub-id-type="pmid">27881212</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0140525X16001837</pub-id></mixed-citation></ref><ref id="vru70172-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vru70172-cite-0010">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Boissady</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>de</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Comble</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Hespel</surname>
+</string-name>, “<article-title>Artificial Intelligence Evaluating Primary Thoracic Lesions Has an Overall Lower Error Rate Compared to Veterinarians or Veterinarians in Conjunction With the Artificial Intelligence</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>61</volume> (<year>2020</year>): <fpage>619</fpage>–<lpage>627</lpage>.<pub-id pub-id-type="pmid">32996208</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.12912</pub-id></mixed-citation></ref><ref id="vru70172-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vru70172-cite-0011">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Cihan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Gokce</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Kalipsiz</surname>
+</string-name>, “<article-title>A Review of Machine Learning Applications in Veterinary Field</article-title>,” <source>Kafkas Universitesi Veteriner Fakultesi Dergisi</source>
+<volume>23</volume> (<year>2017</year>): <fpage>673</fpage>–<lpage>680</lpage>.</mixed-citation></ref><ref id="vru70172-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vru70172-cite-0012">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Brejnebol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. W.</given-names>
+<surname>Nielsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Taubmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Eibenberger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F. C.</given-names>
+<surname>Muller</surname>
+</string-name>, “<article-title>Artificial Intelligence Based Detection of Pneumoperitoneum on CT Scans in Patients Presenting With Acute Abdominal Pain: A Clinical Diagnostic Test Accuracy Study</article-title>,” <source>European Journal of Radiology</source>
+<volume>150</volume> (<year>2022</year>): <elocation-id>110216</elocation-id>.<pub-id pub-id-type="pmid">35259709</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejrad.2022.110216</pub-id></mixed-citation></ref><ref id="vru70172-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vru70172-cite-0013">
+<string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wit</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Thurston</surname>
+</string-name>, et al., “<article-title>An Artificial Intelligence Deep Learning Model for Identification of Small Bowel Obstruction on Plain Abdominal Radiographs</article-title>,” <source>BJR</source>
+<volume>94</volume> (<year>2021</year>): <elocation-id>20201407</elocation-id>.<pub-id pub-id-type="pmid">33904763</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1259/bjr.20201407</pub-id><pub-id pub-id-type="pmcid">PMC8173678</pub-id></mixed-citation></ref><ref id="vru70172-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vru70172-cite-0014">
+<string-name name-style="western">
+<given-names>Y.‐C.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. H.‐S.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐T. H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.‐C.</given-names>
+<surname>Chang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.‐H.</given-names>
+<surname>Chou</surname>
+</string-name>, “<article-title>Can a Deep‐Learning Model for the Automated Detection of Vertebral Fractures Approach the Performance Level of Human Subspecialists?</article-title>,” <source>Clinical Orthopaedics and Related Research</source>
+<volume>479</volume> (<year>2021</year>): <fpage>1598</fpage>.<pub-id pub-id-type="pmid">33651768</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/CORR.0000000000001685</pub-id><pub-id pub-id-type="pmcid">PMC8208416</pub-id></mixed-citation></ref><ref id="vru70172-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vru70172-cite-0015">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Litjens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kooi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. E.</given-names>
+<surname>Bejnordi</surname>
+</string-name>, et al., “<article-title>A Survey on Deep Learning in Medical Image Analysis</article-title>,” <source>Medical Image Analysis</source>
+<volume>42</volume> (<year>2017</year>): <fpage>60</fpage>–<lpage>88</lpage>.<pub-id pub-id-type="pmid">28778026</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.media.2017.07.005</pub-id></mixed-citation></ref><ref id="vru70172-bib-0016"><label>16</label><mixed-citation publication-type="miscellaneous" id="vru70172-cite-0016">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Vinicki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ferrari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Belic</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Turk</surname>
+</string-name>, “<article-title>Using Convolutional Neural Networks for Determining Reticulocyte Percentage in Cats</article-title>,” preprint, arXiv: 180304873, March 14, <year>2018</year>.</mixed-citation></ref><ref id="vru70172-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vru70172-cite-0017">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Patel</surname>
+</string-name>, “<article-title>Automated Pneumothorax Triaging in Chest X‐Rays in the New Zealand Population Using Deep‐Learning Algorithms</article-title>,” <source>Journal of Medical Imaging and Radiation Oncology</source>
+<volume>66</volume> (<year>2022</year>): <fpage>1035</fpage>–<lpage>1043</lpage>.<pub-id pub-id-type="pmid">35224858</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/1754-9485.13393</pub-id></mixed-citation></ref><ref id="vru70172-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vru70172-cite-0018">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hashimoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Requa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Dao</surname>
+</string-name>, et al., “<article-title>Artificial Intelligence Using Convolutional Neural Networks for Real‐Time Detection of Early Esophageal Neoplasia in Barrett's Esophagus (With Video)</article-title>,” <source>Gastrointestinal Endoscopy</source>
+<volume>91</volume> (<year>2020</year>): <elocation-id>1264</elocation-id>–1271. e1261.<pub-id pub-id-type="pmid">31930967</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.gie.2019.12.049</pub-id></mixed-citation></ref><ref id="vru70172-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vru70172-cite-0019">
+<string-name name-style="western">
+<given-names>K. H. A.</given-names>
+<surname>Lai</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Ma</surname>
+</string-name>, “<article-title>Sensitivity and Specificity of Artificial Intelligence With Microsoft Azure in Detecting Pneumothorax in Emergency Department: A Pilot Study</article-title>,” <source>Hong Kong Journal of Emergency Medicine</source>
+<volume>30</volume> (<year>2023</year>): <fpage>8</fpage>–<lpage>15</lpage>.</mixed-citation></ref><ref id="vru70172-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vru70172-cite-0020">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>McKinney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sieniek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Godbole</surname>
+</string-name>, et al., “<article-title>International Evaluation of an AI System for Breast Cancer Screening</article-title>,” <source>Nature</source>
+<volume>577</volume> (<year>2020</year>): <fpage>89</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">31894144</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-019-1799-6</pub-id></mixed-citation></ref><ref id="vru70172-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vru70172-cite-0021">
+<string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>McEvoy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. F.</given-names>
+<surname>Proschowsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Müller</surname>
+</string-name>, et al., “<article-title>Deep Transfer Learning Can be Used for the Detection of Hip Joints in Pelvis Radiographs and the Classification of Their Hip Dysplasia Status</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>62</volume> (<year>2021</year>): <fpage>387</fpage>–<lpage>393</lpage>.<pub-id pub-id-type="pmid">33818829</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.12968</pub-id></mixed-citation></ref><ref id="vru70172-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vru70172-cite-0022">
+<string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Muller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Solano</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Tsunemi</surname>
+</string-name>, “<article-title>Accuracy of Artificial Intelligence Software for the Detection of Confirmed Pleural Effusion in Thoracic Radiographs in Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound: The Official Journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association</source>
+<volume>63</volume> (<year>2022</year>): <fpage>573</fpage>–<lpage>579</lpage>.<pub-id pub-id-type="pmid">35452142</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.13089</pub-id></mixed-citation></ref><ref id="vru70172-bib-0023"><label>23</label><mixed-citation publication-type="book" id="vru70172-cite-0023">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Meuten</surname>
+</string-name>, “<part-title>Tumors of the Urinary System</part-title>,” in <source>Tumors in <italic toggle="yes">Domestic Animals</italic>
+</source> (<publisher-name>Wiley Online Library</publisher-name>, <year>2002</year>).</mixed-citation></ref><ref id="vru70172-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vru70172-cite-0024">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. T.</given-names>
+<surname>MacLennan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lopez‐Beltran</surname>
+</string-name>, “<article-title>Histologic Grading of Urothelial Carcinoma: A Reappraisal</article-title>,” <source>Human Pathology</source>
+<volume>43</volume> (<year>2012</year>): <fpage>2097</fpage>–<lpage>2108</lpage>.<pub-id pub-id-type="pmid">22542126</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.humpath.2012.01.008</pub-id></mixed-citation></ref><ref id="vru70172-bib-0025"><label>25</label><mixed-citation publication-type="miscellaneous" id="vru70172-cite-0025">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Choy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Do</surname>
+</string-name>, “<article-title>How Much Data Is Needed to Train a Medical Image Deep Learning System to Achieve Necessary High Accuracy</article-title>?,” preprint, arXiv: 151106348, November 19, <year>2015</year>.</mixed-citation></ref><ref id="vru70172-bib-0026"><label>26</label><mixed-citation publication-type="book" id="vru70172-cite-0026">
+<string-name name-style="western">
+<given-names>M. I.</given-names>
+<surname>Razzak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Naz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zaib</surname>
+</string-name>, “<part-title>Deep Learning for Medical Image Processing: Overview, Challenges and the Future</part-title>,” in <source>Classification in BioApps: Automation of Decision Making</source> (<publisher-name>Springer Nature</publisher-name>, <year>2018</year>).</mixed-citation></ref><ref id="vru70172-bib-0027"><label>27</label><mixed-citation publication-type="book" id="vru70172-cite-0027">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lim</surname>
+</string-name>, <source>Deep Learning Applications in Medical Image Analysis</source> (<publisher-name>Ieee Access</publisher-name>, <year>2017</year>).</mixed-citation></ref><ref id="vru70172-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vru70172-cite-0028">
+<string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Wong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Gandomkar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>Artificial Intelligence and Convolution Neural Networks Assessing Mammographic Images: A Narrative Literature Review</article-title>,” <source>Journal of Medical Radiation Sciences</source>
+<volume>67</volume> (<year>2020</year>): <fpage>134</fpage>–<lpage>142</lpage>.<pub-id pub-id-type="pmid">32134206</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jmrs.385</pub-id><pub-id pub-id-type="pmcid">PMC7276180</pub-id></mixed-citation></ref><ref id="vru70172-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vru70172-cite-0029">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Choi</surname>
+</string-name>, et al., “<article-title>Deep Learning‐Based Diagnosis of Stifle Joint Diseases in Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>64</volume> (<year>2023</year>): <fpage>113</fpage>–<lpage>122</lpage>.<pub-id pub-id-type="pmid">36444910</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.13181</pub-id></mixed-citation></ref><ref id="vru70172-bib-0030"><label>30</label><mixed-citation publication-type="book" id="vru70172-cite-0030">
+<string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Gomes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Alves‐Pimenta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ginja</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Filipe</surname>
+</string-name>, “<part-title>Predicting Canine Hip Dysplasia in X‐Ray Images Using Deep Learning</part-title>,” in <source>International Conference on Optimization, Learning Algorithms and Applications</source> (<publisher-name>Springer</publisher-name>, <year>2021</year>).</mixed-citation></ref><ref id="vru70172-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vru70172-cite-0031">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Banzato</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Wodzinski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Burti</surname>
+</string-name>, et al., “<article-title>Automatic Classification of Canine Thoracic Radiographs Using Deep Learning</article-title>,” <source>Scientific Reports</source>
+<volume>11</volume> (<year>2021</year>): <fpage>3964</fpage>.<pub-id pub-id-type="pmid">33597566</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-021-83515-3</pub-id><pub-id pub-id-type="pmcid">PMC7889925</pub-id></mixed-citation></ref><ref id="vru70172-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vru70172-cite-0032">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Burti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. L.</given-names>
+<surname>Osti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zotti</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Banzato</surname>
+</string-name>, “<article-title>Use of Deep Learning to Detect Cardiomegaly on Thoracic Radiographs in Dogs</article-title>,” <source>Veterinary Journal</source>
+<volume>262</volume> (<year>2020</year>): <elocation-id>105505</elocation-id>.<pub-id pub-id-type="pmid">32792095</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2020.105505</pub-id></mixed-citation></ref><ref id="vru70172-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vru70172-cite-0033">
+<string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Rasteiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. L. E.</given-names>
+<surname>Sa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Oliveira</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Gil da Costa</surname>
+</string-name>, “<article-title>Molecular Markers in Urinary Bladder Cancer: Applications for Diagnosis, Prognosis and Therapy</article-title>,” <source>Veterinary Science</source>
+<volume>9</volume>, no. <issue>3</issue> (<year>2022</year>): <fpage>107</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci9030107</pub-id><pub-id pub-id-type="pmcid">PMC8950778</pub-id><pub-id pub-id-type="pmid">35324835</pub-id></mixed-citation></ref><ref id="vru70172-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vru70172-cite-0034">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Dinesh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Behl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Tayal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Chandolia</surname>
+</string-name>, “<article-title>Diagnosis of Urinary Bladder Diseases in Dogs by Using Two‐Dimensional and Three‐Dimensional Ultrasonography</article-title>,” <source>Veterinary World</source>
+<volume>8</volume> (<year>2015</year>): <fpage>819</fpage>–<lpage>822</lpage>.<pub-id pub-id-type="pmid">27047159</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.14202/vetworld.2015.819-822</pub-id><pub-id pub-id-type="pmcid">PMC4774671</pub-id></mixed-citation></ref><ref id="vru70172-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vru70172-cite-0035">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Hamlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Chadwick</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Fox‐Alvarez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. T.</given-names>
+<surname>Hostnik</surname>
+</string-name>, “<article-title>Ultrasound Characteristics of Feline Urinary Bladder Transitional Cell Carcinoma Are Similar to Canine Urinary Bladder Transitional Cell Carcinoma</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>60</volume> (<year>2019</year>): <fpage>552</fpage>–<lpage>559</lpage>.<pub-id pub-id-type="pmid">31144408</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.12777</pub-id></mixed-citation></ref><ref id="vru70172-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vru70172-cite-0036">
+<string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Bradbury</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Westropp</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Pollard</surname>
+</string-name>, “<article-title>Relationship Between Prostatomegaly, Prostatic Mineralization, and Cytologic Diagnosis</article-title>,” <source>Veterinary Radiology &amp; Ultrasound</source>
+<volume>50</volume> (<year>2009</year>): <fpage>167</fpage>–<lpage>171</lpage>.<pub-id pub-id-type="pmid">19400462</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2009.01510.x</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

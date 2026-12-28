@@ -1,0 +1,390 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jvim16781" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10473046</article-id><article-id pub-id-type="pmcid-ver">PMC10473046.1</article-id><article-id pub-id-type="pmcaid">10473046</article-id><article-id pub-id-type="pmcaiid">10473046</article-id><article-id pub-id-type="pmid">37596730</article-id><article-id pub-id-type="doi">10.1111/jvim.16781</article-id><article-id pub-id-type="publisher-id">JVIM16781</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SMALL ANIMAL</subject><subj-group subj-group-type="heading"><subject>Standard Articles</subject><subj-group subj-group-type="heading"><subject>Hepatology</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>Repeated specific canine pancreatic lipase measurements do not identify multiple acquired portosystemic shunts in dogs after extrahepatic portosystemic shunt attenuation</article-title><alt-title alt-title-type="left-running-head">Serrano et al.</alt-title></title-group><contrib-group><contrib id="jvim16781-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Serrano</surname><given-names initials="G">Gonçalo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0138-4064</contrib-id><xref rid="jvim16781-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jvim16781-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>goncalo.serrano@ugent.be</email></address></contrib><contrib id="jvim16781-cr-0002" contrib-type="author"><name name-style="western"><surname>Devriendt</surname><given-names initials="N">Nausikaa</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5070-8176</contrib-id><xref rid="jvim16781-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim16781-cr-0003" contrib-type="author"><name name-style="western"><surname>de Rooster</surname><given-names initials="H">Hilde</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8087-256X</contrib-id><xref rid="jvim16781-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jvim16781-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Small Animal Department</named-content>
+<institution>Ghent University, Faculty of Veterinary Medicine</institution>
+<city>Merelbeke</city>
+<country country="BE">Belgium</country>
+</aff><aff id="jvim16781-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Evidensia Hart van Brabant</institution>
+<city>Waalwijk</city>
+<country country="NL">Netherlands</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Gonçalo Serrano, Small Animal Department, Ghent University, Faculty of Veterinary Medicine, Salisburylaan 133, 9820 Merelbeke, Belgium.<break/>
+Email: <email>goncalo.serrano@ugent.be</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>18</day><month>8</month><year>2023</year></pub-date><pub-date pub-type="collection"><season>Sep-Oct</season><year>2023</year></pub-date><volume>37</volume><issue seq="140">5</issue><issue-id pub-id-type="pmc-issue-id">444525</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v37.5</issue-id><fpage>1760</fpage><lpage>1765</lpage><history><date date-type="received"><day>12</day><month>10</month><year>2022</year></date><date date-type="accepted"><day>11</day><month>5</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>08</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>02</day><month>09</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-09-02 12:25:09.627"><day>02</day><month>09</month><year>2023</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals LLC. on behalf of the American College of Veterinary Internal Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-37-1760.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-37-1760.pdf"/><abstract><title>Abstract</title><sec id="jvim16781-sec-0001"><title>Background</title><p>In dogs with portal hypertension (PH), spec cPL is suggested to be increased despite normal pancreatic histology. After attenuation of congenital extrahepatic portosystemic shunts (cEHPSS), multiple acquired portosystemic shunt (MAPSS) can develop as consequence of sustained PH. Presence of MAPSS affects future therapeutic options and prognosis.</p></sec><sec id="jvim16781-sec-0002"><title>Objective</title><p>Evaluate if spec cPL concentrations increase postoperatively in dogs that develop MAPSS and can thus serve as an indicator of PH.</p></sec><sec id="jvim16781-sec-0003"><title>Animals</title><p>Twenty‐four dogs with cEHPSS.</p></sec><sec id="jvim16781-sec-0004"><title>Methods</title><p>Dogs classified according to surgical outcome after cEHPSS attenuation (8 with MAPSS [group M], 9 with closed cEHPSS [group C] and 7 with patent blood flow through the original cEHPSS, without evidence of MAPSS [group P]). Spec cPL was measured in preoperative samples (T0), 4 days (T1) and 1 (T2) and 3‐ to 6‐months (T3) after surgery.</p></sec><sec id="jvim16781-sec-0005"><title>Results</title><p>Spec cPL was within reference interval (&lt;200 μg/L) at all timepoints except at T1. At T1, 2 dogs in group M (321 and &gt;2000 μg/L) and also 1 in group C (688 μg/L) and 1 in group P (839 μg/L) had increased spec cPL concentrations. No differences in spec cPL concentrations between groups or changes over time were identified.</p></sec><sec id="jvim16781-sec-0006"><title>Conclusions and Clinical Importance</title><p>Spec cPL is not consistently increased in dogs that develop MAPSS after cEHPSS attenuation and has no potential as a biomarker for the identification of MAPSS after cEHPSS attenuation.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim16781-kwd-0001">dog</kwd><kwd id="jvim16781-kwd-0002">hepatic disease</kwd><kwd id="jvim16781-kwd-0003">lipase</kwd><kwd id="jvim16781-kwd-0004">pancreatitis</kwd><kwd id="jvim16781-kwd-0005">portal hypertension</kwd><kwd id="jvim16781-kwd-0006">portosystemic shunts</kwd></kwd-group><counts><fig-count count="1"/><table-count count="3"/><page-count count="6"/><word-count count="4341"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September/October 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.3 mode:remove_FC converted:01.09.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim16781-cit-9001">
+<string-name name-style="western">
+<surname>Serrano</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devriendt</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Rooster</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Repeated specific canine pancreatic lipase measurements do not identify multiple acquired portosystemic shunts in dogs after extrahepatic portosystemic shunt attenuation</article-title>. <source>J Vet Intern Med</source>. <year>2023</year>;<volume>37</volume>(<issue>5</issue>):<fpage>1760</fpage>‐<lpage>1765</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.16781</pub-id>
+<pub-id pub-id-type="pmid">37596730</pub-id><pub-id pub-id-type="pmcid">PMC10473046</pub-id></mixed-citation>
+</p></notes></front><body id="jvim16781-body-0001"><def-list list-content="abbreviations" id="jvim16781-lp-0001"><title>Abbreviations</title><def-item><term id="jvim16781-li-0001">cPSS</term><def id="jvim16781-li-0002"><p>congenital portosystemic shunt</p></def></def-item><def-item><term id="jvim16781-li-0003">cEHPSS</term><def id="jvim16781-li-0004"><p>congenital extrahepatic portosystemic shunt</p></def></def-item><def-item><term id="jvim16781-li-0005">MAPSS</term><def id="jvim16781-li-0006"><p>multiple acquired portosystemic shunts</p></def></def-item><def-item><term id="jvim16781-li-0007">PH</term><def id="jvim16781-li-0008"><p>portal hypertension</p></def></def-item><def-item><term id="jvim16781-li-0009">spec cPL</term><def id="jvim16781-li-0010"><p>specific canine pancreatic lipase</p></def></def-item><def-item><term id="jvim16781-li-0011">T0</term><def id="jvim16781-li-0012"><p>time point 0</p></def></def-item><def-item><term id="jvim16781-li-0013">T1</term><def id="jvim16781-li-0014"><p>time point 1</p></def></def-item><def-item><term id="jvim16781-li-0015">T2</term><def id="jvim16781-li-0016"><p>time point 2</p></def></def-item><def-item><term id="jvim16781-li-0017">T3</term><def id="jvim16781-li-0018"><p>time point 3</p></def></def-item><def-item><term id="jvim16781-li-0019">TSPS</term><def id="jvim16781-li-0020"><p>transplenic portal scintigraphy</p></def></def-item></def-list><sec id="jvim16781-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Congenital portosystemic shunts (cPSS) are abnormal vascular communications between the portal and systemic circulation.<xref rid="jvim16781-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Hemodynamically, the normal portal vasculature is a low‐pressure conduit system with a mild pressure gradient between the caudal vena cava and the portal system, which results in hepatopetal blood flow.<xref rid="jvim16781-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The presence of cPSS makes the blood flow hepatofugally, which leads to hepatic hypoperfusion and microhepatica.<xref rid="jvim16781-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Successful attenuation of cPSS changes the preferential portal blood flow to hepatopetal, resulting in an increase in intrahepatic vascularization and a subsequent increase in hepatic volume and improvement of hepatic synthetic function.<xref rid="jvim16781-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="jvim16781-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="jvim16781-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Because of poor intrahepatic portal vein development in dogs with cPSS, excessively abrupt attenuation of the shunting vessel can lead to portal hypertension (PH).<xref rid="jvim16781-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Portal hypertension, defined as an increase in portal pressure &gt;10 mm Hg, can cause splanchnic congestion and abdominal effusion, leading to death caused by hemodynamic shock or development of multiple acquired portosystemic shunts (MAPSS).<xref rid="jvim16781-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p><p>Portal hypertension can be diagnosed by direct portal vein catheterization or indirectly by hepatic vein catheterization (wedged hepatic vein pressure), splenic pulp pressure, transplenic portal vein pressure or doppler ultrasonography.<xref rid="jvim16781-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jvim16781-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="jvim16781-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Except for doppler ultrasonography, all techniques are invasive and not routinely performed in awake animals. Consequently, the occurrence of PH often is presumed by the presence of ascites, MAPSS or both.</p><p>The identification of MAPSS after cPSS attenuation is of critical importance. Dogs that develop MAPSS no longer are surgical candidates, whereas dogs with cPSS patency might benefit from additional surgical interventions. The observation that dogs with persistent shunting after cPSS attenuation have a worse long‐term prognosis than dogs in which shunt closure is achieved supports complete shunt occlusion as a surgical goal.<xref rid="jvim16781-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jvim16781-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Currently, advanced imaging techniques (such as computed tomography angiography [CTA] or transplenic portal scintigraphy) or direct visualization during laparotomy are needed to identify MAPSS.<xref rid="jvim16781-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="jvim16781-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> These methods are expensive and invasive. Identification of noninvasive biomarkers that predict MAPSS development is therefore important and relevant in the field of veterinary hepatology.</p><p>Pancreatic lipase is an enzyme produced exclusively by pancreatic acinar cells that is stored intracellularly in zymogen granules. Specific canine pancreatic lipase (spec cPL) is a test that solely measures pancreatic lipase.<xref rid="jvim16781-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> It was developed as a noninvasive test for the diagnosis of pancreatitis in dogs, but conditions other than pancreatitis might increase circulating spec cPL.<xref rid="jvim16781-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jvim16781-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim16781-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="jvim16781-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="jvim16781-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Among these, an association with PH in the presence of normal pancreatic histology has been described.<xref rid="jvim16781-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> The authors of that pilot study hypothesized that increases in portal pressure caused pancreatic congestion and subsequent extravasation of pancreatic lipase into the portal and systemic circulation, despite the absence of pancreatic inflammation. Related to this finding, our study objective was to assess if spec cPL concentrations, at different time points after surgical attenuation of congenital extrahepatic portosystemic shunt (cEHPSS), were higher in dogs that developed MAPSS as compared to in those that did not.</p></sec><sec sec-type="materials-and-methods" id="jvim16781-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><p>Frozen surplus serum samples from previous prospective studies involving surgically‐treated dogs with congenital extrahepatic portosystemic shunts (cEHPSS), approved by the local ethical and deontological committee of Ghent University, were used for the current study. Because of prospective inclusion in previous studies, all dogs underwent pre‐ and postoperative examinations according to a standardized protocol and at predetermined times. The cEHPSS had been attenuated either by ameroid constrictor placement, by thin film banding or by partial or complete ligation. The choice of the surgical technique was at the discretion of the European College of Veterinary Surgeons (ECVS)‐boarded attending surgeon. Three‐ to 6 months postsurgery, all dogs underwent transplenic portal scintigraphy (TSPS). Based on the shunt fraction and pattern, dogs were allocated to group C when shunting was no longer present, to group M when MAPSS were present or to group P when blood flow persisted through the cEHPSS without evidence of MAPSS. Dogs were assigned to 1 of the latter groups if shunt fraction was &gt;4.3% and the pattern was suggestive of the presence of MAPSS or persistent shunting.<xref rid="jvim16781-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jvim16781-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>The samples, collected between June 2017 and July 2020, were taken presurgically (time point 0—T0), 4 days postsurgery (time point 1—T1), during a 1‐month postsurgery recheck (time point 2—T2) and at 3 to 6 months postsurgery (time point 3—T3), a triarm longitudinal study design. Blood in the serum tubes had always immediately been centrifuged at 3500g for 5 minutes upon clotting, and serum was frozen at −80°C until being thawed. The number of dogs included was based on the number of dogs that had 0.5 mL frozen serum at all 4 time points. Dogs that had any clinical sign compatible with pancreatitis based on history or clinical assessment at any of the time points were excluded. Dogs with immune‐mediated disease, congestive heart failure or azotemia were excluded.</p><p>The presence of MAPSS at T3 was considered to be an indication that PH had developed and persisted long enough after surgery to allow MAPSS to develop. Alternatively, in case of closed or patent cEHPSS without MAPSS development, it was presumed that PH did not occur or, if it did, that the episode of PH was not severe enough or present long enough for MAPSS to develop.</p><sec id="jvim16781-sec-0009"><label>2.1</label><title>Analytic procedures</title><p>The spec cPL assay is a quantitative ELISA and concentrations were measured using a microplate reader (Idexx).<xref rid="jvim16781-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Spec cPL detection interval varied from 30 to 2000 μg/L. Dogs with spec cPL concentrations &lt;200 μg/L were considered to have results within the reference interval. Based on the assumption that, in the absence of pancreatitis, assay results should be lower than the above‐mentioned cut‐off, spec cPL values &gt;200 μg/L were considered to be increased.</p></sec><sec id="jvim16781-sec-0010"><label>2.2</label><title>Statistics</title><p>Statistical analyses were performed using SPSS Statistics 26 (IBM, Armonk, USA). Data were assessed for normality using Shapiro‐Wilk tests. Kruskal Wallis tests were performed to assess differences in age, body weight and spec cPL concentration among the 3 outcome groups. In the case of significant differences, Bonferroni corrections were used during multiple comparisons. To assess differences in spec cPL over time for the different groups, Friedman's 2‐way analyses were performed with Bonferroni corrections during multiple comparisons in case of significant differences. A Mann‐Whitney <italic toggle="yes">U</italic> test was performed to evaluate for the presence of any differences in spec cPL concentration between group C and P combined versus group M. Results were considered significant if <italic toggle="yes">P</italic> ≤ .05. The <italic toggle="yes">P</italic>‐values are provided in the respective tables, but, because allocation to 3 groups resulted in small numbers per group, results are presented as descriptive statistics in the text.</p></sec></sec><sec sec-type="results" id="jvim16781-sec-0011"><label>3</label><title>RESULTS</title><p>In total, 96 serum samples from 24 dogs were analyzed. Of the 24 dogs included, 11 were male, of which 2 were neutered, and 13 were female, of which 4 were spayed at the time of cEHPSS diagnosis. The breeds were Maltese (n = 5), Yorkshire Terrier (n = 3), Pug (n = 3), cross breed dog, Dachshund, Jack Russell Terrier, West Highland White Terrier (n = 2 each), Boomer, Border Collie, Chihuahua, Papillon and Pomeranian (n = 1 each). Nine dogs were included in group C, 8 in group M and 7 in group P. Of the 96 samples, 2 had been previously thawed and refrozen at −80°C immediately after being used. Both were T1 samples in group C. For logistical reasons, spec cPL was measured in 2 different batches separated by 2 years. The first batch had T0 and T1 samples of all group C and P dogs and 3 dogs in group M, whereas batch 2 had 5 T0 and T1 samples from group M, all group M T2 and T3 samples and all groups C and P T2 and T3 samples. The median (range) serum storage time was 18.5 months (2‐28 months) for T0, 20.5 months (6‐30 months) for T1, 38 months (12‐53 months) for T2, and 36 months (2‐51 months) for T3 samples. Significant differences in storage time between T0 and T2, and T0 and T3 (<italic toggle="yes">P</italic> &lt; .001 and <italic toggle="yes">P</italic> &lt; .001, respectively) and T1 and T2 and T1 and T3 (<italic toggle="yes">P</italic> &lt; .001 and <italic toggle="yes">P</italic> = .004, respectively) were identified. No storage time differences between T0 and T1, and T2 and T3 (<italic toggle="yes">P</italic> = 1.00 and <italic toggle="yes">P</italic> = 1.00, respectively) were identified.</p><p>The median (range) age and body weight of the included dogs was 182.5 days (102‐2250 days) and 3 kg (1.0‐8.8 kg). Median and ranges for age and body weight for the different groups at the different time points are presented in Table <xref rid="jvim16781-tbl-0001" ref-type="table">1</xref>. No differences among groups for age or weight were observed (Table <xref rid="jvim16781-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="jvim16781-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Median age in days (range) and median body weight in kilograms (range) for each group before surgery.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="(" span="1"/><col align="char" char="(" span="1"/><col align="char" char="(" span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">Group C (n = 9)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Group M (n = 8)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Group P (n = 7)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>‐value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age</td><td align="char" valign="top" rowspan="1" colspan="1">176 (102‐425)</td><td align="char" valign="top" rowspan="1" colspan="1">172.5 (114‐184)</td><td align="char" valign="top" rowspan="1" colspan="1">706 (109‐2250)</td><td align="char" valign="top" rowspan="1" colspan="1">.19</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Body weight</td><td align="char" valign="top" rowspan="1" colspan="1">2.4 (1.3‐7.8)</td><td align="char" valign="top" rowspan="1" colspan="1">3.2 (1‐5.8)</td><td align="char" valign="top" rowspan="1" colspan="1">2.8 (1.8‐8.8)</td><td align="char" valign="top" rowspan="1" colspan="1">.69</td></tr></tbody></table><table-wrap-foot id="jvim16781-ntgp-0001"><fn id="jvim16781-note-0001"><p>
+<italic toggle="yes">Note</italic>: Group C—closed cEHPSS 3 to 6 months after surgery; Group M—multiple acquired portosystemic shunt (MAPSS) 3 to 6 months after surgery; Group P—patent cEHPSS without MAPSS development 3 to 6 months after surgery.</p></fn></table-wrap-foot></table-wrap><p>All dogs in group C had ameroid constrictors placed as a surgical technique, 6 dogs in group M underwent ameroid constrictor placement and 2 had thin film banding. In group P, 4 dogs had ameroid constrictors placed, 2 had thin film banding and 1 underwent partial suture ligation.</p><p>Median and ranges of postoperative time intervals at which T1, T2 and T3 rechecks were performed are presented in Table <xref rid="jvim16781-tbl-0002" ref-type="table">2</xref>. Times from surgery to postsurgical time points were not significantly different among groups (Table <xref rid="jvim16781-tbl-0002" ref-type="table">2</xref>). The relationship between spec cPL and different time points is presented in Figure <xref rid="jvim16781-fig-0001" ref-type="fig">1</xref>.</p><table-wrap position="float" id="jvim16781-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Median time after surgery in days (range) at which rechecks were performed.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">Group C (n = 9)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Group M (n = 8)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Group P (n = 7)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>‐value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">T1</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="char" valign="top" rowspan="1" colspan="1">1.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">T2</td><td align="left" valign="top" rowspan="1" colspan="1">32 (21‐40)</td><td align="left" valign="top" rowspan="1" colspan="1">32 (28‐52)</td><td align="left" valign="top" rowspan="1" colspan="1">29 (25‐31)</td><td align="char" valign="top" rowspan="1" colspan="1">.21</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">T3</td><td align="left" valign="top" rowspan="1" colspan="1">98 (88‐113)</td><td align="left" valign="top" rowspan="1" colspan="1">99.5 (89‐172)</td><td align="left" valign="top" rowspan="1" colspan="1">95 (85‐106)</td><td align="char" valign="top" rowspan="1" colspan="1">.59</td></tr></tbody></table><table-wrap-foot id="jvim16781-ntgp-0002"><fn id="jvim16781-note-0002"><p>
+<italic toggle="yes">Note</italic>: Group C—closed congenital extrahepatic portosystemic shunts after surgery; Group M—multiple acquired portosystemic shunt (MAPSS) after surgery; Group P—patent cEHPSS without MAPSS development after surgery; T1—time point 1 (4 days postsurgery); T2—time point 2 (1‐month postsurgery recheck), T3—time point 3 (3 to 6 months postsurgery recheck).</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="jvim16781-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Relationship between spec cPL (μg/L) and time (days) from time point 0 for samples included at time point 1, time point 2 and time point 3. Spec cPL concentrations &gt;2000 μg/L are presented as 2001; Spec cPL concentrations &lt;30 μg/L are presented as 29. Black circles—Time point 0; Blue rhombuses—Time point 1; Green squares—Time point 2; Gray triangles—Time point 3.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JVIM-37-1760-g001.jpg"/></fig><p>Median and ranges of spec cPL for groups C, M and P at the 4 different time points are presented in Table <xref rid="jvim16781-tbl-0003" ref-type="table">3</xref>. No differences in median spec cPL among groups were present at any of the time points. No changes in spec cPL over time were identified in any of the groups. At T1, spec cPL was above the reference interval in 2 dogs that later developed MAPS (group M, 321 μg/L and &gt;2000 μg/L) but also in 1 dog in group C (688 μg/L) and 1 in group P (839 μg/L). In all 4 dogs, ameroid constrictors had been used to attenuate the cEHPSS.</p><table-wrap position="float" id="jvim16781-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Median serum concentrations of spec cPL in μg/L (range) at 4 different standardized time points.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">Group C (n = 9)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Group M (n = 8)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Group P (n = 7)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>‐value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">T0</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;30 (&lt;30 to 63)</td><td align="left" valign="top" rowspan="1" colspan="1">38.5 (&lt;30 to 77)</td><td align="left" valign="top" rowspan="1" colspan="1">35 (&lt;30 to 111)</td><td align="char" valign="top" rowspan="1" colspan="1">.81</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">T1</td><td align="left" valign="top" rowspan="1" colspan="1">31 (&lt;30 to 688)</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;30 (&lt;30 to &gt;2000)</td><td align="left" valign="top" rowspan="1" colspan="1">32 (&lt;30 to 839)</td><td align="char" valign="top" rowspan="1" colspan="1">.62</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">T2</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;30 (&lt;30 to 64)</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;30 (&lt;30 to 127)</td><td align="left" valign="top" rowspan="1" colspan="1">36 (&lt;30 to 104)</td><td align="char" valign="top" rowspan="1" colspan="1">.31</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">T3</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;30 (&lt;30 to 58)</td><td align="left" valign="top" rowspan="1" colspan="1">&lt;30 (&lt;30 to 54)</td><td align="left" valign="top" rowspan="1" colspan="1">39 (&lt;30 to 68)</td><td align="char" valign="top" rowspan="1" colspan="1">.12</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>‐value</td><td align="left" valign="top" rowspan="1" colspan="1">.04<xref rid="jvim16781-note-0004" ref-type="table-fn">*</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">.15</td><td align="left" valign="top" rowspan="1" colspan="1">.24</td><td align="char" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot id="jvim16781-ntgp-0003"><fn id="jvim16781-note-0003"><p>
+<italic toggle="yes">Note</italic>: Group C—closed cEHPSS 3 to 6 months after surgery; Group M—multiple acquired portosystemic shunt (MAPSS) 3 to 6 months after surgery; Group P—patent cEHPSS without MAPSS development 3 to 6 months after surgery; T0—before surgery; T1—time point 1; T2—time point 2, T3—time point 3.</p></fn><fn id="jvim16781-note-0004"><label>*</label><p>Statistical differences were no longer present after Bonferroni corrections.</p></fn></table-wrap-foot></table-wrap><p>In 3 dogs, abdominal distention with positive fluid ballottement was noticed after surgery and was present at T1. Two of these dogs had a T1 spec cPL lower than the assay detection limit (30 μg/L) and 1 had a spec cPL of 76 μg/L. Only 1 of these dogs developed MAPSS, with 1 developing cEHPSS closure and the other having persistent blood flow through the cEHPSS.</p><p>No differences in spec cPL concentrations were present between combined group C and P versus group M at any of the time points assessed (<italic toggle="yes">P</italic> = .95, <italic toggle="yes">P</italic> = .52, <italic toggle="yes">P</italic> = .97, <italic toggle="yes">P</italic> = .59, respectively for T0, T1, T2 and T3).</p></sec><sec sec-type="discussion" id="jvim16781-sec-0012"><label>4</label><title>DISCUSSION</title><p>The most important finding was that serial spec cPL measurement at surgery or after surgical cEHPSS attenuation did not prove useful as a marker in identifying the development of MAPSS after surgical attenuation of a cEHPSSS and thus indirectly PH. This finding is in contrast to what was suggested in a recent study, in which the observed increase in spec cPL in the absence of pancreatitis was suggested to be the result of PH.<xref rid="jvim16781-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> In that study, only dogs with MAPSS and abdominal transudate were included. The presence of abdominal effusion was consistent with the presence of PH at the time blood was taken for spec cPL measurement. Conversely, in our study, spec cPL was measured at predefined time points, at which hepatic/portal vein catheterization, splenic catheterization, ultrasonographic portal velocity measurement or assessment for the presence of abdominal effusion had not been performed and thus the presence of PH at the time of blood sampling was not confirmed. It could be argued that 4 days after gradual attenuation could have been too soon for PH to develop when gradual attenuation techniques are used, whereas, on the other hand, the magnitude of the original PH leading to MAPSS development might have decreased as a result of MAPSS development between T2 and T3.<xref rid="jvim16781-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Therefore, a temporary increase in spec cPL could have occurred at some point in at least some of the dogs that developed MAPSS after cEHPSS attenuation. All 3 dogs that developed abdominal distention with positive fluid ballottement at T1 had spec cPL concentrations within reference interval at that time point. This finding seems to support that spec cPL does not increase in the presence of PH. This conclusion is hindered by the absence of imaging, portal vein pressure or both at this time point, because positive fluid ballottement can be misinterpreted on physical examination. Nevertheless, all physical examinations were conducted by the same clinicians, either residency‐trained European College of Veterinary Internal Medicine ‐ Companion Animals (ECVIM‐CA) or ECVS diplomate, thus minimizing this misinterpretation risk.</p><p>Transplenic portal scintigraphy correctly identified 13 of 14 dogs with MAPSS and all 28 dogs with cEHPSS in a previous study, making it an accurate diagnostic technique for MAPSS detection.<xref rid="jvim16781-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> The MAPSS determined by TSPS at T3 were not present at the time of surgery and must have occurred secondary to the development of PH somewhere between the surgery and the time of TSPS. However, only 1 dog had the cEHPSS partially ligated at surgery, whereas 23 of 24 dogs underwent a gradual attenuation surgical technique (19 ameroid constrictor and 4 thin film band). Consequently, it was impossible to determine the onset of PH in all dogs (except the 3 that developed abdominal distention with positive fluid ballottement) because the time to complete vessel occlusion can be highly variable. Complete vessel occlusion has been described to occur as early as 8 days after ameroid constrictor placement and 18 days after thin film banding.<xref rid="jvim16781-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="jvim16781-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Therefore, increases in pancreatic lipase extravasation caused by pancreatic congestion secondary to PH might have developed and resolved at the measured time points. After MAPSS development, PH is expected to subside or decrease substantially,<xref rid="jvim16781-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> making it unlikely that PH persists months after the cEHPSS attenuation. Similarly, cEHPSS attenuation after ameroid constrictor or thin film banding is expected to occur in the first few weeks after placement and by 3 months, PH, if occurred, is expected to have subsided. Furthermore, the half‐life of canine pancreatic lipase has been reported to be &lt;2 hours, suggesting a rapid clearance rate (&lt;24 h) after cessation of pancreatic damage.<xref rid="jvim16781-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Once again, the possibility that an increase of spec cPL may have been missed because of the large intervals between the sampling time points and the unpredictable nature of cEHPSS closure after surgical attenuation techniques is possible.</p><p>Only daily blood collection from cEHPSS attenuation until TSPS would allow conclusive elucidation of whether spec cPL does increase at the time of postoperative PH and thus reflect the subsequent development of MAPSS. Nevertheless, even if such correlation were to be found, spec cPL measurement would not be of any value in a clinical setting, taking into consideration the invasiveness and costs of such serial measurements and the unpredictable time needed for gradual attenuation techniques to cause complete cEHPSS occlusion.</p><p>Study limitations that might have impacted our results are the absence of portal pressure measurement at the different time points, duration of sample storage and the small number of dogs included. The samples were stored at −80°C for different durations of time, with maximum sample storage being 53 months. Studies describing long‐term spec cPL stability are unavailable, but, in a study in which serum samples had been stored over 20 years, high spec cPL could be measured in 1 of them.<xref rid="jvim16781-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Nevertheless, it is possible that serum cPLI would have been higher if the samples had been analyzed sooner. The small number of dogs might have caused the study to be underpowered, but the lack of significance with the current number of dogs included suggests that there would be no clinical relevance in analyzing more samples. In conclusion, no significant difference in spec cPL among groups was present and, when measured at the standardized time points, spec cPL was not increased in dogs that developed MAPSS after cEHPSS attenuation. Thus, spec cPL has no potential as a biomarker for the identification of MAPSS after cEHPSS attenuation.</p></sec><sec sec-type="COI-statement" id="jvim16781-sec-0014"><title>CONFLICT OF INTEREST DECLARATION</title><p>Authors declare no conflict of interest.</p></sec><sec id="jvim16781-sec-0015"><title>OFF‐LABEL ANTIMICROBIAL DECLARATION</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim16781-sec-0016"><title>INSTITUTIONAL ANIMAL CARE AND USE COMMITTEE (<styled-content style="fixed-case" toggle="no">IACUC</styled-content>) OR OTHER APPROVAL DECLARATION</title><p>Approved by Ghent University, EC2014/179 from 27th January, 2015 and DC2015N03 from 16th March, 2015; EC2017/49 from 7th September, 2017 and DC2017N06 from 7th November, 2017.</p></sec><sec id="jvim16781-sec-0017"><title>HUMAN ETHICS APPROVAL DECLARATION</title><p>Authors declare human ethics approval was not needed for this study.</p></sec></body><back><ack id="jvim16781-sec-0013"><title>ACKNOWLEDGMENT</title><p>No funding was received for this study.</p></ack><ref-list id="jvim16781-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="jvim16781-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim16781-cit-0001">
+<string-name name-style="western">
+<surname>Sutter</surname>
+<given-names>PF</given-names>
+</string-name>. <article-title>Portal vein anomalies in the dog: their angiographic diagnosis</article-title>. <source>Vet Radiol</source>. <year>1975</year>;<volume>16</volume>:<fpage>84</fpage>‐<lpage>97</lpage>.</mixed-citation></ref><ref id="jvim16781-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim16781-cit-0002">
+<string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sutter</surname>
+<given-names>PF</given-names>
+</string-name>. <article-title>Indirect and direct determination of the portal vein pressure in normal and abnormal dogs and normal cats</article-title>. <source>Vet Radiol</source>. <year>1980</year>;<volume>21</volume>:<fpage>246</fpage>‐<lpage>259</lpage>.</mixed-citation></ref><ref id="jvim16781-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim16781-cit-0003">
+<string-name name-style="western">
+<surname>Szatmari</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rothuizen</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Sluijs</surname>
+<given-names>FJ</given-names>
+</string-name>, et al. <article-title>Ultrasonographic evaluation of partially attenuated congenital extrahepatic portosystemic shunts in 14 dogs</article-title>. <source>Vet Rec</source>. <year>2004</year>;<volume>155</volume>:<fpage>448</fpage>‐<lpage>456</lpage>.<pub-id pub-id-type="pmid">15518405</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.155.15.448</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim16781-cit-0004">
+<string-name name-style="western">
+<surname>Kummeling</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vrakking</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rothuizen</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Hepatic volume measurements in dogs with extrahepatic congenital portosystemic shunts before and after surgical attenuation</article-title>. <source>J Vet Intern Med</source>. <year>2010</year>;<volume>24</volume>:<fpage>114</fpage>‐<lpage>119</lpage>.<pub-id pub-id-type="pmid">20391636</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2009.0439.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim16781-cit-0005">
+<string-name name-style="western">
+<surname>Serrano</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devriendt</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paepe</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Rooster</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Serum insulin‐like growth factor‐1 as a marker of improved liver function and surgical outcome in dogs with congenital extrahepatic portosystemic shunts</article-title>. <source>Vet J</source>. <year>2021</year>;<volume>274</volume>:<elocation-id>105716</elocation-id>.<pub-id pub-id-type="pmid">34252551</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2021.105716</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim16781-cit-0006">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>KC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lipscomb</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>CR</given-names>
+</string-name>, et al. <article-title>Association of portovenographic findings with outcome in dogs receiving surgical treatment for single congenital portosystemic shunts: 45 cases (2000‐2004)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2006</year>;<volume>229</volume>:<fpage>1122</fpage>‐<lpage>1129</lpage>.<pub-id pub-id-type="pmid">17014361</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.229.7.1122</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim16781-cit-0007">
+<string-name name-style="western">
+<surname>Buob</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnston</surname>
+<given-names>AN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Webster</surname>
+<given-names>CR</given-names>
+</string-name>. <article-title>Portal hypertension: pathophysiology, diagnosis, and treatment</article-title>. <source>J Vet Intern Med</source>. <year>2011</year>;<volume>25</volume>:<fpage>169</fpage>‐<lpage>186</lpage>.<pub-id pub-id-type="pmid">21382073</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2011.00691.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim16781-cit-0008">
+<string-name name-style="western">
+<surname>Sakamoto</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sakai</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watari</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Three minimally invasive methods of measuring of portal vein pressure in healthy dogs</article-title>. <source>J Vet Med Sci</source>. <year>2012</year>;<volume>74</volume>:<fpage>1299</fpage>‐<lpage>1302</lpage>.<pub-id pub-id-type="pmid">23123767</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.11-0549</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim16781-cit-0009">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>YW</given-names>
+</string-name>. <article-title>Pulsed Doppler ultrasonographic evaluation of portal blood flow in dogs with experimental portal vein branch ligation</article-title>. <source>J Vet Med Sci</source>. <year>1999</year>;<volume>61</volume>:<fpage>59</fpage>‐<lpage>61</lpage>.<pub-id pub-id-type="pmid">10027166</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.61.59</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim16781-cit-0010">
+<string-name name-style="western">
+<surname>Hottinger</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walshaw</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hauptman</surname>
+<given-names>JG</given-names>
+</string-name>. <article-title>Long‐term results of complete and partial ligation of congenital portosystemic shunts in dogs</article-title>. <source>Vet Surg</source>. <year>1995</year>;<volume>24</volume>:<fpage>331</fpage>‐<lpage>336</lpage>.<pub-id pub-id-type="pmid">7571385</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950x.1995.tb01339.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim16781-cit-0011">
+<string-name name-style="western">
+<surname>Mehl</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kyles</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hardie</surname>
+<given-names>EM</given-names>
+</string-name>, et al. <article-title>Evaluation of ameroid ring constrictors for treatment for single extrahepatic portosystemic shunts in dogs: 168 cases (1995‐2001)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2005</year>;<volume>226</volume>:<fpage>2020</fpage>‐<lpage>2030</lpage>.<pub-id pub-id-type="pmid">15989185</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2005.226.2020</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim16781-cit-0012">
+<string-name name-style="western">
+<surname>d'Anjou</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Penninck</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cornejo</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pibarot</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Ultrasonographic diagnosis of portosystemic shunting in dogs and cats</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2004</year>;<volume>45</volume>:<fpage>424</fpage>‐<lpage>437</lpage>.<pub-id pub-id-type="pmid">15487568</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2004.04076.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim16781-cit-0013">
+<string-name name-style="western">
+<surname>Morandi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sura</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharp</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Characterization of multiple acquired portosystemic shunts using transplenic portal scintigraphy</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2010</year>;<volume>51</volume>:<fpage>466</fpage>‐<lpage>471</lpage>.<pub-id pub-id-type="pmid">20806882</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2010.01687.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim16781-cit-0014">
+<string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berridge</surname>
+<given-names>BR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wojcieszyn</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>DA</given-names>
+</string-name>. <article-title>Cellular immunolocalization of gastric and pancreatic lipase in various tissues obtained from dogs</article-title>. <source>Am J Vet Res</source>. <year>2002</year>;<volume>63</volume>:<fpage>722</fpage>‐<lpage>727</lpage>.<pub-id pub-id-type="pmid">12013474</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.2002.63.722</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim16781-cit-0015">
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hyun</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Canine pancreatic‐specific lipase concentrations in dogs with heart failure and chronic mitral valvular insufficiency</article-title>. <source>J Vet Intern Med</source>. <year>2015</year>;<volume>29</volume>:<fpage>180</fpage>‐<lpage>183</lpage>.<pub-id pub-id-type="pmid">25586363</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.12521</pub-id><pub-id pub-id-type="pmcid">PMC4858084</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim16781-cit-0016">
+<string-name name-style="western">
+<surname>Schueler</surname>
+<given-names>RO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schueler</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wassef</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Canine pancreatic lipase immunoreactivity concentrations associated with intervertebral disc disease in 84 dogs</article-title>. <source>J Small Anim Pract</source>. <year>2018</year>;<volume>59</volume>:<fpage>305</fpage>‐<lpage>310</lpage>.<pub-id pub-id-type="pmid">29355958</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.12818</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0017"><label>17</label><mixed-citation publication-type="book" id="jvim16781-cit-0017">
+<string-name name-style="western">
+<surname>Warman</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suchodolski</surname>
+<given-names>J</given-names>
+</string-name>, et al. <part-title>Canine pancreatic lipase immunoreactivity concentrations in dogs with IMHA</part-title>. <source>British Small Animal Veterinary Congress, Birmingham</source>; <year>2008</year>.</mixed-citation></ref><ref id="jvim16781-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim16781-cit-0018">
+<string-name name-style="western">
+<surname>Ohta</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morita</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yokoyama</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Serial measurement of pancreatic lipase immunoreactivity concentration in dogs with immune‐mediated disease treated with prednisolone</article-title>. <source>J Small Anim Pract</source>. <year>2017</year>;<volume>58</volume>:<fpage>342</fpage>‐<lpage>347</lpage>.<pub-id pub-id-type="pmid">28247954</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.12652</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim16781-cit-0019">
+<string-name name-style="western">
+<surname>Serrano</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paepe</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watson</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Increased canine pancreatic lipase immunoreactivity (cPLI) and 1,2‐o‐dilauryl‐rac‐glycero‐3‐glutaric acid‐(6′‐methylresorufin) ester (DGGR) lipase in dogs with evidence of portal hypertension and normal pancreatic histology: a pilot study</article-title>. <source>J Vet Diagn Invest</source>. <year>2021</year>;<volume>33</volume>:<fpage>548</fpage>‐<lpage>553</lpage>.<pub-id pub-id-type="pmid">33797297</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/10406387211003987</pub-id><pub-id pub-id-type="pmcid">PMC8120087</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim16781-cit-0020">
+<string-name name-style="western">
+<surname>Cole</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morandi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Avenell</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniel</surname>
+<given-names>GB</given-names>
+</string-name>. <article-title>Trans‐splenic portal scintigraphy in normal dogs</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2005</year>;<volume>46</volume>:<fpage>146</fpage>‐<lpage>152</lpage>.<pub-id pub-id-type="pmid">15869160</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2005.00029.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim16781-cit-0021">
+<string-name name-style="western">
+<surname>Huth</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Relford</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strong‐Townsend</surname>
+<given-names>MI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>DA</given-names>
+</string-name>. <article-title>Analytical validation of an ELISA for measurement of canine pancreas‐specific lipase</article-title>. <source>Vet Clin Pathol</source>. <year>2010</year>;<volume>39</volume>:<fpage>346</fpage>‐<lpage>353</lpage>.<pub-id pub-id-type="pmid">20698941</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-165X.2010.00245.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim16781-cit-0022">
+<string-name name-style="western">
+<surname>Van Acker</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Rooster</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serrano</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Is there a rationale to supplement hepatotropic factors to dogs with multiple acquired portosystemic shunts secondary to congenital portosystemic shunt attenuation?</article-title>
+<source>Vlaams Diergeneeskundig Tijdschrift</source>. <year>2021</year>;<volume>90</volume>:<fpage>209</fpage>‐<lpage>215</lpage>.</mixed-citation></ref><ref id="jvim16781-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim16781-cit-0023">
+<string-name name-style="western">
+<surname>Besancon</surname>
+<given-names>MF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kyles</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffey</surname>
+<given-names>SM</given-names>
+</string-name>, et al. <article-title>Evaluation of the characteristics of venous occlusion after placement of an ameroid constrictor in dogs</article-title>. <source>Vet Surg</source>. <year>2004</year>;<volume>33</volume>:<fpage>597</fpage>‐<lpage>605</lpage>.<pub-id pub-id-type="pmid">15659014</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950x.2004.04082.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim16781-cit-0024">
+<string-name name-style="western">
+<surname>Youmans</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hunt</surname>
+<given-names>GB</given-names>
+</string-name>. <article-title>Cellophane banding for the gradual attenuation of single extrahepatic portosystemic shunts in eleven dogs</article-title>. <source>Aust Vet J</source>. <year>1998</year>;<volume>76</volume>:<fpage>531</fpage>‐<lpage>537</lpage>.<pub-id pub-id-type="pmid">9741718</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1751-0813.1998.tb10208.x</pub-id></mixed-citation></ref><ref id="jvim16781-bib-0025"><label>25</label><mixed-citation publication-type="book" id="jvim16781-cit-0025">
+<string-name name-style="western">
+<surname>Dossin</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rick</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ridge</surname>
+<given-names>TK</given-names>
+</string-name>, et al. <part-title>Pharmacokinetics of pancreatic lipase in healthy dogs</part-title>. <source>European College of Veterinary Internal Medicine Congress, Seville</source>; <year>2011</year>:<fpage>238</fpage>.</mixed-citation></ref><ref id="jvim16781-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jvim16781-cit-0026">
+<string-name name-style="western">
+<surname>Steiner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finco</surname>
+<given-names>DR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Serum lipase activity and canine pancreatic lipase immunoreactivity (cPLI) concentration in dogs with experimentally induced chronic renal failure</article-title>. <source>Vet Res</source>. <year>2010</year>;<volume>3</volume>:<fpage>58</fpage>‐<lpage>63</lpage>.</mixed-citation></ref></ref-list></back></article></pmc-articleset>

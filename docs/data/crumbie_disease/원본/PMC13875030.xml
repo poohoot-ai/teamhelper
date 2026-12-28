@@ -1,0 +1,460 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vru70306" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Radiol Ultrasound</journal-id><journal-id journal-id-type="iso-abbrev">Vet Radiol Ultrasound</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9209635</journal-id><journal-id journal-id-type="publisher-id">VRU</journal-id><journal-title-group><journal-title>Veterinary Radiology &amp; Ultrasound</journal-title></journal-title-group><issn pub-type="ppub">1058-8183</issn><issn pub-type="epub">1740-8261</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13875030</article-id><article-id pub-id-type="pmcid-ver">PMC13875030.1</article-id><article-id pub-id-type="pmcaid">13875030</article-id><article-id pub-id-type="pmcaiid">13875030</article-id><article-id pub-id-type="pmid">43194806</article-id><article-id pub-id-type="doi">10.1111/vru.70306</article-id><article-id pub-id-type="publisher-id">VRU70306</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>High‐Field MRI Assessment for Differentiating Thoracolumbar Intervertebral Disc Extrusion and Protrusion in Dogs &lt;20 kg: A Blinded Multi‐Reader Retrospective Study</article-title></title-group><contrib-group><contrib id="vru70306-cr-0001" contrib-type="author"><name name-style="western"><surname>Neo</surname><given-names initials="J">Jacelyn</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-0396-9449</contrib-id><xref rid="vru70306-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vru70306-cr-0002" contrib-type="author"><name name-style="western"><surname>Hopper</surname><given-names initials="B">Belinda</given-names></name><xref rid="vru70306-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vru70306-cr-0003" contrib-type="author"><name name-style="western"><surname>Martig</surname><given-names initials="S">Sandra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4484-8084</contrib-id><xref rid="vru70306-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vru70306-cr-0004" contrib-type="author"><name name-style="western"><surname>Nekouei</surname><given-names initials="O">Omid</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2427-4159</contrib-id><xref rid="vru70306-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vru70306-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Bęczkowski</surname><given-names initials="PM">Paweł M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0498-3254</contrib-id><xref rid="vru70306-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>pbeczkow@cityu.edu.hk</email></address></contrib><contrib id="vru70306-cr-0006" contrib-type="author"><name name-style="western"><surname>Lenard</surname><given-names initials="Z">Zoe</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-0380-3383</contrib-id><xref rid="vru70306-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vru70306-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Animalius</institution>
+<city>Bayswater</city>
+<named-content content-type="country-part">Western Australia</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="vru70306-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Infectious Diseases and Public Health</named-content>
+<named-content content-type="organisation-division">Jockey Club College of Veterinary Medicine and Life Sciences</named-content>
+<institution>City University of Hong Kong</institution>
+<city>Hong Kong</city>
+<country country="CN">China</country>
+</aff><aff id="vru70306-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Veterinary Clinical Sciences</named-content>
+<named-content content-type="organisation-division">Jockey Club College of Veterinary Medicine and Life Sciences</named-content>
+<institution>City University of Hong Kong</institution>
+<city>Hong Kong</city>
+<country country="CN">China</country>
+</aff><pub-date pub-type="epub"><day>16</day><month>12</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>1</month><year>2027</year></pub-date><volume>68</volume><issue seq="260">1</issue><issue-id pub-id-type="pmc-issue-id">527320</issue-id><issue-id pub-id-type="doi">10.1111/vru.v68.1</issue-id><elocation-id>e70306</elocation-id><history><date date-type="rev-recd"><day>03</day><month>8</month><year>2026</year></date><date date-type="received"><day>23</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>30</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>16</day><month>12</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>17</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-17 00:16:32.727"><day>17</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Radiology &amp; Ultrasound</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Radiology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VRU-68-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VRU-68-0.pdf"/><abstract><title>ABSTRACT</title><p>Differentiating intervertebral disc extrusion (IVDE) from intervertebral disc protrusion (IVDP) is clinically important because the surgical approach and prognosis can differ. This cross‐sectional, blinded multi‐reader study evaluated the accuracy of high‐field magnetic resonance imaging (MRI) in differentiating thoracolumbar IVDE from IVDP in dogs &lt;20 kg using predefined criteria and holistic assessment. Dogs &lt;20 kg that underwent thoracolumbar MRI and decompressive surgery within 48 h were included. The diagnosis was determined by three board‐certified radiologists, blinded to surgical findings, using a set of predefined variables: lateralization of disc herniation, disc degeneration, presence or absence of multiple disc herniations, confinement of herniated material to the disc space, and duration of clinical signs (&lt;21 vs. &gt;21 days). A criteria‐based diagnosis was assigned when ≥3/5 variables supported IVDE or IVDP. Each radiologist also provided a holistic diagnosis. Surgical findings served as the reference standard. The diagnostic accuracy and interobserver agreement were assessed using Fleiss’ <italic toggle="yes">κ</italic>. Forty‐four dogs (32 IVDE and 12 IVDP) were included. Mean accuracy was 81.8% for the criteria‐based assessment and 79.5% for the holistic assessment. Interobserver agreement was moderate for criteria‐based diagnosis (<italic toggle="yes">κ</italic> = 0.54) and fair for holistic diagnosis (<italic toggle="yes">κ</italic> = 0.37). The most accurate variables were lateralization of disc material, confinement of disc material to the disc space, and duration of clinical signs. Both the criteria‐based assessment and holistic assessment achieved approximately 80% accuracy for differentiating IVDE from IVDP in dogs &lt;20 kg. Three key variables identified were lateralization, confinement of herniated disc material, and duration of clinical signs.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vru70306-kwd-0001">canine</kwd><kwd id="vru70306-kwd-0002">corpectomy</kwd><kwd id="vru70306-kwd-0003">hemilaminectomy</kwd><kwd id="vru70306-kwd-0004">intervertebral disc disease</kwd><kwd id="vru70306-kwd-0005">intervertebral disc herniation</kwd><kwd id="vru70306-kwd-0006">magnetic resonance imaging (MRI)</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Open Access Publishing Fund of the City University of Hong Kong</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="4"/><page-count count="8"/><word-count count="5654"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2027</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.9.0 mode:remove_FC converted:16.12.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vru70306-sec-0010"><label>1</label><title>Introduction</title><p>Intervertebral disc disease (IVDD) is a common cause of thoracolumbar myelopathy in dogs [<xref rid="vru70306-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70306-bib-0002" ref-type="bibr">2</xref>]. Advances in diagnostic imaging have improved the recognition of distinct IVDD subtypes preoperatively [<xref rid="vru70306-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70306-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>]. The two most common subtypes of IVDD are intervertebral disc protrusion (IVDP) and intervertebral disc extrusion (IVDE) [<xref rid="vru70306-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>]. IVDE is most frequently reported in small or chondrodystrophic breeds, typically presenting acutely and producing a wide spectrum of clinical signs ranging from spinal hyperaesthesia to paralysis [<xref rid="vru70306-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>]. In contrast, IVDP is commonly identified in large, non‐chondrodystrophic breeds; it is frequently chronic, ventrally located within the spinal canal, and often calcified [<xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70306-bib-0006" ref-type="bibr">6</xref>, <xref rid="vru70306-bib-0007" ref-type="bibr">7</xref>, <xref rid="vru70306-bib-0008" ref-type="bibr">8</xref>]. Despite these recognized trends, overlap exists, and both conditions can occur across body sizes and breeds [<xref rid="vru70306-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0007" ref-type="bibr">7</xref>].</p><p>Accurate preoperative differentiation between IVDE and IVDP is clinically important because surgical planning and anticipated intraoperative complexity may differ. A hemilaminectomy (HL) alone is generally sufficient for IVDE [<xref rid="vru70306-bib-0009" ref-type="bibr">9</xref>, <xref rid="vru70306-bib-0010" ref-type="bibr">10</xref>, <xref rid="vru70306-bib-0011" ref-type="bibr">11</xref>], whereas IVDP may be chronic, associated with disc calcification, and may be associated with adhesions to the dura or vertebral venous sinus [<xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70306-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70306-bib-0006" ref-type="bibr">6</xref>, <xref rid="vru70306-bib-0007" ref-type="bibr">7</xref>]. These features can necessitate additional debridement, such as a partial lateral corpectomy (PLC), annulectomy, or partial discectomy to achieve adequate decompression [<xref rid="vru70306-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70306-bib-0006" ref-type="bibr">6</xref>, <xref rid="vru70306-bib-0009" ref-type="bibr">9</xref>, <xref rid="vru70306-bib-0012" ref-type="bibr">12</xref>, <xref rid="vru70306-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70306-bib-0014" ref-type="bibr">14</xref>, <xref rid="vru70306-bib-0015" ref-type="bibr">15</xref>]. These additional procedures can be technically demanding, may prolong surgical time and hospitalization, and may require a consideration of vertebral stabilization, especially if performed concurrently with an HL [<xref rid="vru70306-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70306-bib-0006" ref-type="bibr">6</xref>, <xref rid="vru70306-bib-0012" ref-type="bibr">12</xref>, <xref rid="vru70306-bib-0013" ref-type="bibr">13</xref>, <xref rid="vru70306-bib-0014" ref-type="bibr">14</xref>, <xref rid="vru70306-bib-0016" ref-type="bibr">16</xref>]. Although IVDE is more common in dogs &lt;20 kg, IVDP is also encountered in this population [<xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0007" ref-type="bibr">7</xref>]. Therefore, uncertainty regarding these two types of IVDD can complicate surgical decision‐making and client counseling regarding prognosis and recovery.</p><p>Magnetic resonance imaging (MRI) is currently considered the modality of choice for diagnosing thoracolumbar IVDD because it provides superior evaluation of spinal cord pathology, owing to its capacity to assess multiple anatomical structures with improved tissue contrast [<xref rid="vru70306-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70306-bib-0002" ref-type="bibr">2</xref>, <xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70306-bib-0017" ref-type="bibr">17</xref>, <xref rid="vru70306-bib-0018" ref-type="bibr">18</xref>, <xref rid="vru70306-bib-0019" ref-type="bibr">19</xref>, <xref rid="vru70306-bib-0020" ref-type="bibr">20</xref>]. However, the diagnostic performance of MRI for reliably differentiating between IVDP and IVDE remains poorly defined, particularly in smaller dogs. A predefined set of discriminating features, consisting of four imaging variables (lateralization, degree of disc degeneration, presence or absence of multiple disc herniations, and confinement of herniated material to the disc space) and one clinical variable (duration of clinical signs), has been evaluated in dogs &gt;20 kg [<xref rid="vru70306-bib-0020" ref-type="bibr">20</xref>], with the reported diagnostic accuracy of approximately 70%–80% based on preoperative MRI assessment and an interobserver agreement from fair to moderate [<xref rid="vru70306-bib-0019" ref-type="bibr">19</xref>, <xref rid="vru70306-bib-0020" ref-type="bibr">20</xref>, <xref rid="vru70306-bib-0021" ref-type="bibr">21</xref>]. It remains uncertain whether these criteria perform similarly in dogs &lt;20 kg. This population differs in expected IVDD subtype distribution and image acquisition, such as thinner slices, influencing assessment of imaging features [<xref rid="vru70306-bib-0022" ref-type="bibr">22</xref>, <xref rid="vru70306-bib-0023" ref-type="bibr">23</xref>]. Therefore, MRI criteria derived from larger dogs may not extrapolate accurately to this cohort.</p><p>In a clinical setting, radiologists typically integrate multiple imaging features and cues rather than relying on a single binary criterion. Given the variability in interobserver agreement reported in previous studies, it is therefore relevant to compare the performance of a predefined criteria set with holistic interpretation in this population.</p><sec id="vru70306-sec-0020"><label>1.1</label><title>Aims</title><p>Accordingly, the aims of this study were (1) to determine the overall diagnostic accuracy of high‐field MRI for differentiating thoracolumbar IVDE from IVDP in dogs &lt;20 kg, using a predefined set of four imaging variables and one clinical variable and to compare this criteria‐based diagnosis with a radiologist's holistic diagnosis; (2) to assess interobserver agreement for each diagnostic approach; and (3) to identify which individual variables were most accurate in this population, using surgical diagnosis as the reference standard.</p></sec></sec><sec id="vru70306-sec-0030"><label>2</label><title>Methods</title><p>This retrospective cross‐sectional study was conducted at Animalius, a private veterinary referral hospital in Western Australia. The study was approved by the City University of Hong Kong Animal Ethics Committee (AN‐STA‐000001006) and was conducted in accordance with institutional guidelines. The electronic medical records database was searched between July 2021 and October 2024. Dogs were eligible for inclusion if they met the following criteria: (1) High‐field MRI of the thoracolumbar to lumbar vertebral column (T3–L6) was performed and included T2‐weighted (T2W) sagittal, T2W transverse, and T1‐weighted (T1W) transverse series; (2) surgical decompression was performed within 48 h of MRI acquisition; and (3) body weight was less than 20 kg. Exclusion criteria included (1) disease affecting the cervical or lumbosacral regions; (2) another diagnosed spinal disease; (3) incomplete MRI sequences; or (4) cases in which neither IVDP nor IVDE was specified in the surgery report. Only the first MRI acquisition and surgical procedure were included for dogs with multiple events.</p><p>All dogs underwent general anesthesia with varying anesthetic protocols selected by the attending anesthetist. MRI studies were performed with a 1.5‐Tesla MRI unit and an 8‐channel flexible small or medium coil (FLEX 8) (MAGNETOM Sempra, Siemens Healthineers, Forchheim, Germany), with dogs positioned in dorsal recumbency. Sequences included the following: sagittal T2W turbo spin‐echo (TSE) (slice thickness [ST]: 3.0 mm, repetition time [TR]: 4000–5000 ms, echo time [TE]: 80–95 ms, number of acquisitions [NEX]: 3.0, field of view [FOV]: 200 mm, matrix dimensions [MD]: 0.7 × 0.7 × 3.0 mm<sup>3</sup>), transverse T2W TSE (ST: 3.0 mm, TR: 4000–5000 ms, TE: 80–95 ms, NEX: 1.0, FOV: 100 mm, MD: 0.3 × 0.3 × 3.0 mm<sup>3</sup>), and transverse T1W TSE (ST: 3.0 mm, TR: 600–650 ms, TE: 10–20 ms, NEX: 1.0, FOV: 90 mm, MD: 0.7 × 0.7 × 3 mm<sup>3</sup>). Transverse series were angled through the disc space.</p><p>A deep learning‐based reconstruction (DLR) method (Deep Resolve Boost, Siemens Healthineers, Forchheim, Germany) was incorporated into the acquisition phase of the institution's system beginning June 2024; it uses raw data‐to‐image DLR to reduce image noise and enable shorter acquisition times. Sequences were as follows: sagittal T2W TSE (ST: 2.0 mm, TR: 3000–4000 ms, TE: 80–95 ms, NEX: 2.0, FOV: 300 mm, MD: 0.3 × 0.3 × 2.0 mm<sup>3</sup>), transverse T2W TSE (ST: 2.0 mm, TR: 8000–9000 ms, TE: 70–80 ms, NEX: 2.0, FOV: 120 mm, MD: 0.3 × 0.3 × 2.0 mm<sup>3</sup>), and transverse T1W TSE (ST: 2.0 mm, TR: 600 ms, TE: 10–20 ms, NEX: 2.0, FOV: 100 mm, MD: 0.3 × 0.3 × 2.0 mm<sup>3</sup>). Use of DLR was documented, but no prior subgroup analysis was planned for DLR versus non‐DLR examinations. Following the MRI acquisition, all studies were interpreted by a board‐certified radiologist on duty prior to surgery.</p><p>A single board‐certified veterinary surgeon (DACVS) not blinded to the MRI interpretation performed the surgical decompression within 48 h of image acquisition. The intraoperative diagnosis of IVDE was made when herniated disc material was not adhered, and decompression was achieved with an HL alone. IVDP was diagnosed when the herniated disc material was firm, calcified, and adhered over the affected disc space, requiring a combination of HL and PLC. The intraoperative diagnosis of either an IVDE or IVDP, and the surgical procedure performed, was recorded postoperatively.</p><p>MRI studies were retrospectively reviewed by three board‐certified veterinary radiologists: two FANZCVS‐certified and one ECVDI‐certified veterinary radiologists, each with more than 18 years of post‐certification experience in veterinary diagnostic imaging. Observers were blinded to surgical findings and signalment and had no access to the original radiology or surgical report. Observers were provided the estimated length of clinical signs prior to MRI and the site of most severe spinal cord compression. The entire MRI examination (T3–L6) was reviewed for each dog, including assessment for additional disc herniations. The MRI studies were compiled in a dedicated folder, and cases were assessed independently with no consensus permitted using image archiving and viewing software (Asteris, Keystone Omni, Version 1.8.280.14496, Valsoft Corporation, USA). The duration of clinical signs was retrieved from medical records, based on information provided by the referring veterinarian and owner.</p><p>A structured questionnaire was created in Microsoft Excel (Microsoft Corporation, Redmond, WA, USA) for each case. The questionnaire provided the estimated duration of clinical signs and the site of most severe spinal cord compression. During the same review session, each radiologist first assessed the four MRI variables described by Gomes et al. [<xref rid="vru70306-bib-0020" ref-type="bibr">20</xref>] (Table <xref rid="vru70306-tbl-0001" ref-type="table">1</xref>): (1) lateralization of the intervertebral disc herniation, (2) degree of intervertebral disc degeneration (partial or complete), (3) presence or absence of multiple intervertebral disc herniations, and (4) confinement of herniated material to the disc space (Figure <xref rid="vru70306-fig-0001" ref-type="fig">1</xref>). Each variable was scored as “yes,” “no,” or “equivocal” using the definitions shown in Figure <xref rid="vru70306-fig-0001" ref-type="fig">1</xref>.</p><table-wrap position="float" id="vru70306-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>MRI variables from Gomes et al. [<xref rid="vru70306-bib-0020" ref-type="bibr">20</xref>], as a guideline for the differentiation between intervertebral disc extrusion and intervertebral disc protrusion in dogs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">MRI variable</th><th align="center" rowspan="1" colspan="1">Intervertebral disc extrusion</th><th align="center" rowspan="1" colspan="1">Intervertebral disc protrusion</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Lateralized intervertebral disc herniation</td><td align="center" rowspan="1" colspan="1">More likely</td><td align="center" rowspan="1" colspan="1">Less likely</td></tr><tr><td align="left" rowspan="1" colspan="1">Partial, instead of complete, intervertebral disc degeneration</td><td align="center" rowspan="1" colspan="1">Less likely</td><td align="center" rowspan="1" colspan="1">More likely</td></tr><tr><td align="left" rowspan="1" colspan="1">Multiple intervertebral disc herniations</td><td align="center" rowspan="1" colspan="1">Less likely</td><td align="center" rowspan="1" colspan="1">More likely</td></tr><tr><td align="left" rowspan="1" colspan="1">Herniated disc material confined to intervertebral disc space</td><td align="center" rowspan="1" colspan="1">Less likely</td><td align="center" rowspan="1" colspan="1">More likely</td></tr><tr><td align="left" rowspan="1" colspan="1">Duration of clinical signs</td><td align="center" rowspan="1" colspan="1">Less than 21 days</td><td align="center" rowspan="1" colspan="1">More than 21 days</td></tr></tbody></table><table-wrap-foot><fn id="vru70306-tbl1-note-0001"><p>Abbreviation: MRI, magnetic resonance imaging.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vru70306-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Representative MRI images illustrating the four assessed variables described by Gomes et al. [<xref rid="vru70306-bib-0020" ref-type="bibr">20</xref>] for the differentiation between IVDE and IVDP. The top row demonstrates findings more commonly associated with IVDE, and the bottom row demonstrates findings more commonly associated with IVDP. Lateralized disc herniation: The disc is most likely lateralized for IVDE and centralized for IVDP (arrowheads). Degree of disc degeneration (partial or complete): The disc is most likely completely degenerated for IVDE and partially degenerated for IVDP (arrow). Multiple disc herniations: Multiple herniations are less likely with IVDE and more common with IVDP (asterisk). Confinement of herniated material to disc space: The herniated material is most likely to be confined to the disc space in IVDP (double arrows). IVDE, intervertebral disc extrusion; IVDP, intervertebral disc protrusion; MRI, magnetic resonance imaging.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VRU-68-0-g002.webp"/></fig><p>For the criteria‐based assessment, these responses were converted to numerical weights (yes = 1, no = 0, and equivocal = 0.5) to reflect diagnostic uncertainty while retaining equivocal responses in the analysis. Together with duration of clinical signs, the weighted variables were used to derive a criteria‐based presumptive diagnosis according to the predefined rule in Table <xref rid="vru70306-tbl-0001" ref-type="table">1</xref>. Each variable contributed support toward either IVDE or IVDP, and the diagnosis was assigned when the summed support for one category reached ≥3 of 5 variables.</p><p>After completion of the individual variable scoring, and at the end of the same questionnaire, each radiologist recorded a separate holistic presumptive diagnosis based on their overall interpretation of the MRI findings and the same clinical information available during criteria‐based scoring. Therefore, two presumptive diagnoses were recorded for each dog by each radiologist: one criteria‐based diagnosis and one holistic diagnosis.</p><sec id="vru70306-sec-0040"><label>2.1</label><title>Statistical Analysis</title><p>Data extracted from the radiologists’ assessments of the five variables, holistic assessment, and final diagnoses were compiled in Microsoft Excel and analyzed using Stata v18 (StataCorp LLC, College Station, TX, USA).</p><p>Diagnostic accuracies across the three radiologists were calculated using surgical findings as the reference standard and reported as a percentage (%). The agreement between diagnoses obtained using the criteria‐based and the holistic assessment was also calculated and expressed as a percentage (%).</p><p>Interobserver agreement among the three radiologists for the MRI variables was evaluated using Fleiss’ kappa coefficient simultaneously. Calculated kappa coefficients were interpreted according to Landis and Koch's scale [<xref rid="vru70306-bib-0024" ref-type="bibr">24</xref>]. The percentage (%) accuracy of each MRI variable was calculated to identify the most and least reliable variables.</p></sec></sec><sec id="vru70306-sec-0050"><label>3</label><title>Results</title><sec id="vru70306-sec-0060"><label>3.1</label><title>Case Selection and Population</title><p>A total of 46 dogs were identified; one dog had two MRI studies and surgeries at different time points (only the first event was included), and two dogs were excluded due to incomplete MRI sequences, leaving 44 dogs for analysis (Table <xref rid="vru70306-tbl-0002" ref-type="table">2</xref>). Surgical reports confirmed the diagnosis of IVDE in 32/44 (72.7%) and IVDP in 12/44 (27.3%). Deep Resolve Boost was used in 31/44 (70.4%) examinations. Of the dogs presented with IVDE, 28/32 (87.5%) dogs had clinical signs for less than 21 days, and 4/32 dogs (12.5%) had clinical signs for more than 21 days. Of the dogs presented with IVDP, 4/12 dogs (33.3%) had clinical signs for less than 21 days, and 8/12 (66.7%) had clinical signs for more than 21 days.</p><table-wrap position="float" id="vru70306-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Signalment, lesion characteristics, and surgical procedure of dogs with IVDE and IVDP.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">IVDE (<italic toggle="yes">n</italic> = 32)</th><th align="center" rowspan="1" colspan="1">IVDP (<italic toggle="yes">n</italic> = 12)</th><th align="center" rowspan="1" colspan="1">Total (<italic toggle="yes">n</italic> = 44)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age (years)</td><td align="center" rowspan="1" colspan="1">4.5 (3.7–6.2)</td><td align="center" rowspan="1" colspan="1">6.5 (5.7–7)</td><td align="center" rowspan="1" colspan="1">5 (4–7)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sex</td><td align="center" rowspan="1" colspan="1">
+<p>MN: 14; FS: 14</p>
+<p>ME: 2; FE: 2</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>MN: 5; FS: 5</p>
+<p>ME: 1; FE: 1</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>MN: 19; FS: 19</p>
+<p>ME: 3; FE: 3</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Weight (kg)</td><td align="center" rowspan="1" colspan="1">9.1 (7.2–12.3)</td><td align="center" rowspan="1" colspan="1">7.5 (5.9–8.3)</td><td align="center" rowspan="1" colspan="1">7.9 (6.8–11.3)</td></tr><tr><td align="left" rowspan="1" colspan="1">Breed</td><td align="center" rowspan="1" colspan="1">Dachshund: 10; French bulldog: 8; Maltese cross: 4; and others: 10</td><td align="center" rowspan="1" colspan="1">Dachshund: 7; Maltese cross: 1; Pug: 1; and others: 3</td><td align="center" rowspan="1" colspan="1">Dachshund: 17; French bulldog: 8; Maltese cross: 5; Pug: 1; and others: 13</td></tr><tr><td align="left" rowspan="1" colspan="1">Lesion site</td><td align="center" rowspan="1" colspan="1">
+<p>T10–L1: 20 (62.5%)</p>
+<p>L1–L6: 12 (37.5%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>T10–L1: 10 (83.3%)</p>
+<p>L1–L6: 2 (16.7%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>T10–L1: 30 (68.2%)</p>
+<p>L1–L6: 14 (31.8%)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Surgical procedure</td><td align="center" rowspan="1" colspan="1">
+<p>HL: 31 (96.9%)</p>
+<p>HL + fenestration: 1 (3.1%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>HL + PLC: 11 (91.7%)</p>
+<p>HL, PLC + lateral stabilization: 1 (8.3%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>HL: 31 (70.4%)</p>
+<p>HL + fenestration: 1 (2.3%)</p>
+<p>HL + PLC: 11 (25%)</p>
+<p>HL, PLC + lateral stabilization: 1 (2.3%)</p>
+</td></tr></tbody></table><table-wrap-foot><fn id="vru70306-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: Values are presented as median (25–75 percentile range) or number (%). Percentages are calculated using the total number within each column.</p></fn><fn id="vru70306-tbl2-note-0002"><p>Abbreviations: FE, female entire; FS, female spayed; HL, hemilaminectomy; IVDE, intervertebral disc extrusion; IVDP, intervertebral disc protrusion; ME, male entire; MN, male neutered; PLC, partial lateral corpectomy.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vru70306-sec-0070"><label>3.2</label><title>Diagnostic Accuracy</title><p>Criteria‐based diagnoses yielded a mean (across observers) accuracy of 36/44 (81.8%), and holistic interpretation yielded a mean accuracy of 35/44 (79.5%) (Table <xref rid="vru70306-tbl-0003" ref-type="table">3</xref>). Agreement between criteria‐based and holistic interpretation was 77.3%, 84.1%, and 81.8% for the three radiologists (mean 81.8%). An example of diagnostic disagreement between the two approaches is demonstrated in Figure <xref rid="vru70306-fig-0002" ref-type="fig">2</xref>.</p><table-wrap position="float" id="vru70306-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Diagnostic accuracy of criteria‐based and holistic assessment by three radiologists for differentiating IVDE from IVDP in 44 dogs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Radiologist</th><th align="center" rowspan="1" colspan="1">Criteria‐based assessment</th><th align="center" rowspan="1" colspan="1">Holistic assessment</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">36 (81.8%)</td><td align="center" rowspan="1" colspan="1">36 (81.8%)</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">37 (84.1%)</td><td align="center" rowspan="1" colspan="1">33 (75%)</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">35 (79.5%)</td><td align="center" rowspan="1" colspan="1">35 (79.5%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Mean (%)</td><td align="center" rowspan="1" colspan="1">36 (81.8%)</td><td align="center" rowspan="1" colspan="1">35 (79.5%)</td></tr></tbody></table><table-wrap-foot><fn id="vru70306-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: Values represent the number of dogs correctly classified by each radiologist relative to the surgical diagnosis, with diagnostic accuracy shown in parentheses. Surgical diagnosis confirmed IVDE in 32/44 dogs and IVDP in 12/44 dogs.</p></fn><fn id="vru70306-tbl3-note-0002"><p>Abbreviations: IVDE, intervertebral disc extrusion; IVDP, intervertebral disc protrusion.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="vru70306-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Representative case demonstrating disagreement between criteria‐based and holistic diagnoses. This dog had a surgically confirmed IVDE at L4–L5 with &gt;21 days of clinical signs. Using the criteria‐based guideline, all radiologists diagnosed IVDP, whereas all radiologists diagnosed IVDE on holistic assessment. (A) T2‐weighted sagittal image showing partial disc degeneration of L4–L5 (arrow), multiple disc herniations (*), and herniated disc material not confined to the disc space (arrowheads). (B and C) T1‐ and T2‐weighted transverse images of the same disc space showing lateralization of the herniated disc material (arrowheads), with full agreement between radiologists. IVDE, intervertebral disc extrusion; IVDP, intervertebral disc protrusion.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VRU-68-0-g003.webp"/></fig></sec><sec id="vru70306-sec-0080"><label>3.3</label><title>Inter‐Rater Agreement</title><p>Fleiss's kappa for criteria‐based and holistic diagnosis showed moderate agreement (<italic toggle="yes">κ</italic> = 0.54, <italic toggle="yes">p</italic> &lt; 0.001) and fair agreement (<italic toggle="yes">κ</italic> = 0.37, <italic toggle="yes">p</italic> &lt; 0.001), respectively. An example of interobserver variability between the two approaches is demonstrated in Figure <xref rid="vru70306-fig-0003" ref-type="fig">3</xref>.</p><fig position="float" fig-type="FIGURE" id="vru70306-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Representative case demonstrating interobserver variability. This dog had surgically confirmed IVDP at T12–T13 with &gt;21 days of clinical signs. Using the criteria‐based assessment, two radiologists diagnosed IVDP, and one diagnosed IVDE. Using holistic assessment, one diagnosed IVDP, and two diagnosed IVDE. (A) T2‐weighted sagittal image showing partial disc degeneration of the affected disc space (arrow) and multiple disc herniations (*). There was no agreement among radiologists (one equivocal, one yes, and one no) on whether the herniated disc material (arrowheads) was confined to the intervertebral disc space. (B and C) T1‐ and T2‐weighted transverse images of the same disc space showing lateralization of the herniated disc material (arrowheads), with full agreement between radiologists. IVDE, intervertebral disc extrusion; IVDP, intervertebral disc protrusion.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VRU-68-0-g001.webp"/></fig></sec><sec id="vru70306-sec-0090"><label>3.4</label><title>Accuracy of Each MRI Variable</title><p>Criterion accuracy was defined as the proportion of dogs in which the scored criterion corresponded to the surgically confirmed category as specified in the guideline (Table <xref rid="vru70306-tbl-0001" ref-type="table">1</xref>), with equivocal scores counted as half a weighting. Lateralization of the herniated disc (81.8%), confinement of herniated material to the disc space (77.3%), and duration of clinical signs (81.8%) had the highest accuracies. Degree of disc degeneration (45.4%) and presence of multiple herniations (59%) were the least accurate (Table <xref rid="vru70306-tbl-0004" ref-type="table">4</xref>).</p><table-wrap position="float" id="vru70306-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Performance of individual MRI variables for supporting the final surgical diagnosis of IVDE or IVDP in 44 dogs, as assessed by three radiologists.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Radiologist</th><th align="center" rowspan="1" colspan="1">Lateralized disc</th><th align="center" rowspan="1" colspan="1">Partial or complete disc degeneration</th><th align="center" rowspan="1" colspan="1">Multiple disc herniations</th><th align="center" rowspan="1" colspan="1">Herniated disc confined to disc space</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">38 (86.3%)</td><td align="center" rowspan="1" colspan="1">19 (43.2%)</td><td align="center" rowspan="1" colspan="1">23 (52.3%)</td><td align="center" rowspan="1" colspan="1">34 (77.3%)</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">35 (79.5%)</td><td align="center" rowspan="1" colspan="1">21 (47.7%)</td><td align="center" rowspan="1" colspan="1">19 (43.2%)</td><td align="center" rowspan="1" colspan="1">33 (75%)</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">36 (81.8%)</td><td align="center" rowspan="1" colspan="1">20 (45.4%)</td><td align="center" rowspan="1" colspan="1">36 (81.8%)</td><td align="center" rowspan="1" colspan="1">35 (79.5%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Mean (%)</td><td align="center" rowspan="1" colspan="1">36 (81.8%)</td><td align="center" rowspan="1" colspan="1">20 (45.4%)</td><td align="center" rowspan="1" colspan="1">26 (59%)</td><td align="center" rowspan="1" colspan="1">34 (77.3%)</td></tr></tbody></table><table-wrap-foot><fn id="vru70306-tbl4-note-0001"><p>
+<italic toggle="yes">Note</italic>: Values represent the number of cases in which each radiologist's MRI assessment of the individual variable supported the same diagnostic category, IVDE or IVDP, as the surgical reference diagnosis, with diagnostic accuracy shown in parentheses. Individual MRI variables were classified according to the predefined criteria in Table <xref rid="vru70306-tbl-0002" ref-type="table">2</xref>; surgery served as the reference standard for the final diagnosis of IVDE or IVDP. Surgical diagnosis confirmed IVDE in 32/44 dogs and IVDP in 12/44 dogs.</p></fn><fn id="vru70306-tbl4-note-0002"><p>Abbreviations: IVDE, intervertebral disc extrusion; IVDP, intervertebral disc protrusion.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vru70306-sec-0100"><label>4</label><title>Discussion</title><p>This study evaluated the diagnostic accuracy of high‐field MRI for differentiating thoracolumbar IVDE from IVDP in dogs weighing &lt;20 kg using a predefined criteria set (four imaging variables and the duration of clinical signs) and compared this with the radiologist's holistic interpretation. In this cohort of 44 dogs, both approaches achieved a similar mean diagnostic accuracy (approximately 80%), and interobserver agreement was moderate for criteria‐based diagnosis and fair for holistic diagnosis. These findings suggest that, even with a high‐field MRI and experienced observers, a subset of cases remains challenging to classify preoperatively.</p><p>The overall accuracy observed here is comparable to prior studies evaluating similar criteria in larger dogs, which reported diagnostic accuracies in the range of approximately 70%–80% with fair to moderate agreement [<xref rid="vru70306-bib-0019" ref-type="bibr">19</xref>]. The study presented herein extends those observations to a clinically important population of smaller dogs. It shows that criteria derived from heavier dogs can perform similarly when applied to dogs &lt;20 kg.</p><p>Cooper et al. [<xref rid="vru70306-bib-0025" ref-type="bibr">25</xref>] reported a high relative sensitivity of MRI for detecting thoracolumbar IVDD lesions compared with computed tomography; however, interobserver agreement for differentiating IVDP from IVDE was poor. De Decker et al. [<xref rid="vru70306-bib-0019" ref-type="bibr">19</xref>] further demonstrated that observer experience can influence diagnostic accuracy, highlighting the observer‐dependent nature of MRI interpretation. Although observer experience was not specifically evaluated in the present study, all observers were experienced board‐certified radiologists, and the criteria‐based and holistic approaches achieved similar diagnostic accuracies. Nevertheless, neither approach achieved perfect accuracy. This suggests that residual diagnostic variability may also reflect overlap in the MRI characteristics of IVDP and IVDE, as well as limited reproducibility or diagnostic reliability of some guideline variables.</p><p>Radiologists’ holistic diagnoses showed similar overall accuracy to the criteria‐based approach, with a mean agreement of 81% between the two methods. Our study did find that three variables were more useful in the differentiation of IVDP from IVDE: lateralization of herniated disc material, confinement of herniated material to the disc space, and duration of clinical signs. In contrast, the degree of disc degeneration and the presence of multiple disc herniations demonstrated lower reliability, with the greatest interobserver variation observed for multiple disc herniations. These findings suggest that greater emphasis on the three more reliable variables may improve the clinical application of the guideline, particularly for readers with less experience interpreting MRI.</p><p>In contrast to the aforementioned three variables, using the variables of the degree of disc degeneration and the presence of multiple herniations was less useful to differentiate between IVDP and IVDE. Radiologists found dichotomizing disc degeneration into a binary category of “partial” or “complete” challenging, which likely reflects the continuous nature of disc degeneration and the limited discriminative value of a binary categorization on routine clinical images. The intervertebral disc appearance on T2W images depends on the MRI sequence quality, as well as its overall underlying pathophysiology of disc degeneration, which involves a progressive, cell‐mediated process with similar macroscopic, histopathological, and biochemical changes in both chondrodystrophic and non‐chondrodystrophic dogs: Disc degeneration is not a binary process [<xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0022" ref-type="bibr">22</xref>, <xref rid="vru70306-bib-0023" ref-type="bibr">23</xref>, <xref rid="vru70306-bib-0026" ref-type="bibr">26</xref>]. As a result, the MRI appearance of the nucleus pulposus of the affected sites on T2W images may be similar in patients with either IVDE or IVDP, reiterating that the degree of disc degeneration is a less helpful criterion [<xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0007" ref-type="bibr">7</xref>, <xref rid="vru70306-bib-0021" ref-type="bibr">21</xref>].</p><p>Similarly, our study showed that the presence of multiple disc herniations had a low diagnostic accuracy of only 59%. The presence of multiple sites of disc herniations can occur with both IVDP and IVDE [<xref rid="vru70306-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0007" ref-type="bibr">7</xref>, <xref rid="vru70306-bib-0027" ref-type="bibr">27</xref>]. Previous studies have reported that multiple herniations are more commonly associated with IVDP, as affected dogs are older and more chronically affected [<xref rid="vru70306-bib-0003" ref-type="bibr">3</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0005" ref-type="bibr">5</xref>, <xref rid="vru70306-bib-0006" ref-type="bibr">6</xref>, <xref rid="vru70306-bib-0007" ref-type="bibr">7</xref>, <xref rid="vru70306-bib-0008" ref-type="bibr">8</xref>]. However, IVDE may occasionally involve multiple adjacent disc spaces, and a combination of both IVDE and IVDP can occur within the same patient [<xref rid="vru70306-bib-0001" ref-type="bibr">1</xref>, <xref rid="vru70306-bib-0004" ref-type="bibr">4</xref>, <xref rid="vru70306-bib-0028" ref-type="bibr">28</xref>]. Accordingly, multiple herniations alone should be interpreted cautiously and considered alongside other, more discriminative variables, such as lateralization of herniated disc material, confinement of herniated material to the disc space, and duration of clinical signs.</p><p>Differences in body size between our study and De Decker's study should be considered when interpreting diagnostic performance. Imaging dogs &lt;20 kg requires thinner slices, which may increase noise, reducing resolution, thus potentially affecting diagnostic accuracy [<xref rid="vru70306-bib-0022" ref-type="bibr">22</xref>, <xref rid="vru70306-bib-0023" ref-type="bibr">23</xref>, <xref rid="vru70306-bib-0029" ref-type="bibr">29</xref>]. During the study period, Deep Resolve Boost was introduced, which may alter image appearance and could influence scoring of certain variables. Prospective studies with standardized acquisition protocols could clarify whether DLR meaningfully affects diagnostic performance in small‐breed dogs. Other future opportunities also include the analysis of other MR acquisition parameters that are known to increase signal and decrease noise, as well as improve reconstructability, such as the use of three‐dimensional (3D) fast spin echo (FSE).</p><p>Several limitations are identified in this study. First, the retrospective design introduced potential inaccuracies in clinical data recording, and the recorded duration of clinical signs may have been affected by owner recall bias or referral delays. Second, MRI acquisition parameters were not standardized across the study period, and the incorporation of DLR may have altered image appearance and influenced scoring of some criteria; however, the images assessed were standardized across radiologists at the time of assessment, ensuring that all observers assessed the same image sets. Third, although surgical diagnosis was used as the reference standard, intraoperative classification may have been influenced by preoperative imaging interpretation in routine clinical practice. Finally, although similar accuracies were identified between criteria‐based and holistic diagnoses, the relatively small sample size may have limited the ability to detect differences between the interpretive approaches. Additionally, because the holistic diagnosis was recorded at the end of the same questionnaire, after the assessment of the individual criteria‐based variables, the holistic interpretation may have been influenced by an order effect or anchoring to the structured variables. Ideally, criteria‐based and holistic assessments would be performed as independent blinded readings separated by an adequate washout interval to reduce this potential bias.</p></sec><sec id="vru70306-sec-0110"><label>5</label><title>Conclusions</title><p>Despite these limitations, the study presented herein has clinically relevant implications. In small breed dogs &lt;20 kg with thoracolumbar IVDD, high‐field MRI supported the differentiation of IVDE and IVDP with a mean diagnostic accuracy of approximately 80% using either a structured criteria‐based approach or radiologists’ holistic interpretation. When a structured approach is used, the three most useful variables identified were lateralization of the disc herniation, confinement of the herniated material to the disc space, and length of clinical signs. These findings may be particularly useful in clinical practice when observer experience is limited. Prospective studies with a standardized acquisition and balanced representation of IVDE and IVDP are warranted to determine whether structured criteria improve diagnostic performance and agreement among less experienced observers. Further studies comparing DLR with conventional imaging are warranted to clarify its impact on diagnostic accuracy.</p></sec><sec id="vru70306-sec-0120"><title>Author Contributions</title><p>
+<bold>Jacelyn Neo</bold>: formal analysis, data curation, investigation, writing – original draft, methodology, visualization. <bold>Belinda Hopper</bold>: conceptualization, investigation, methodology, writing – review and editing, supervision, formal analysis, visualization. <bold>Sandra Martig</bold>: conceptualization, investigation, writing – review and editing, supervision, methodology, formal analysis, visualization. <bold>Omid Nekouei</bold>: writing – review and editing, formal analysis. <bold>Paweł M. Bęczkowski</bold>: writing – review and editing, supervision, project administration. <bold>Zoe Lenard</bold>: conceptualization, investigation, methodology, writing – review and editing, formal analysis, supervision, visualization.</p></sec><sec id="vru70306-sec-0140"><title>Disclosure</title><p>An abstract including preliminary findings of this study was presented at the Australian and New Zealand College of Veterinary Scientists 24th Annual Vet Science Week Conference, Gold Coast, Australia, 2025. This manuscript has not been published elsewhere, in part or in its entirety, and is not under consideration by another journal.</p></sec><sec sec-type="COI-statement" id="vru70306-sec-0150"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vru70306-sec-0130"><title>Acknowledgments</title><p>The authors wish to acknowledge Dr. Caitlin Tzounos for her support, opinion, and writing assistance and Dr Takanori Sugiyama for performing the surgeries and providing advice during the initial phase of the study. Open Access made possible with partial support from the Open Access Publishing Fund of the City University of Hong Kong.</p></ack><sec sec-type="data-availability" id="vru70306-sec-0170"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vru70306-bibl-0001"><title>References</title><ref id="vru70306-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vru70306-cite-0001">
+<string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Besalti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Pekcan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Sirin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Erbas</surname>
+</string-name>, “<article-title>Magnetic Resonance Imaging Findings in Dogs With Thoracolumbar Intervertebral Disk Disease: 69 Cases (1997–2005)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>228</volume>, no. <issue>6</issue> (<year>2006</year>): <fpage>902</fpage>–<lpage>908</lpage>, <pub-id pub-id-type="doi">10.2460/javma.228.6.902</pub-id>.<pub-id pub-id-type="pmid">16536704</pub-id></mixed-citation></ref><ref id="vru70306-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vru70306-cite-0002">
+<string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>da Costa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Decker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Lewis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Volk</surname>
+</string-name>, “<article-title>Diagnostic Imaging in Intervertebral Disc Disease</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>7</volume>, no. (<issue>October</issue>) (<year>2020</year>): <fpage>1</fpage>–<lpage>24</lpage>, <pub-id pub-id-type="doi">10.3389/fvets.2020.588338</pub-id>.<pub-id pub-id-type="pmcid">PMC7642913</pub-id><pub-id pub-id-type="pmid">33195623</pub-id></mixed-citation></ref><ref id="vru70306-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vru70306-cite-0003">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bergknut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Smolders</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. C. M.</given-names>
+<surname>Grinwis</surname>
+</string-name>, et al., “<article-title>Intervertebral Disc Degeneration in the Dog. Part 1: Anatomy and Physiology of the Intervertebral Disc and Characteristics of Intervertebral Disc Degeneration</article-title>,” <source>Veterinary Journal</source>
+<volume>195</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>282</fpage>–<lpage>291</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2012.10.024</pub-id>.<pub-id pub-id-type="pmid">23177522</pub-id></mixed-citation></ref><ref id="vru70306-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vru70306-cite-0004">
+<string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Smolders</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bergknut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. C. M.</given-names>
+<surname>Grinwis</surname>
+</string-name>, et al., “<article-title>Intervertebral Disc Degeneration in the Dog. Part 2: Chondrodystrophic and Non‐Chondrodystrophic Breeds</article-title>,” <source>Veterinary Journal</source>
+<volume>195</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>292</fpage>–<lpage>299</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2012.10.011</pub-id>.<pub-id pub-id-type="pmid">23154070</pub-id></mixed-citation></ref><ref id="vru70306-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vru70306-cite-0005">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Moissonnier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Meheust</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Carozzo</surname>
+</string-name>, “<article-title>Thoracolumbar Lateral Corpectomy for Treatment of Chronic Disk Herniation: Technique Description and Use in 15 Dogs</article-title>,” <source>Veterinary Surgery</source>
+<volume>33</volume>, no. <issue>6</issue> (<year>2004</year>): <fpage>620</fpage>–<lpage>628</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2004.04085.x</pub-id>.<pub-id pub-id-type="pmid">15659018</pub-id></mixed-citation></ref><ref id="vru70306-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vru70306-cite-0006">
+<string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Crawford</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Decker</surname>
+</string-name>, “<article-title>Clinical Presentation and Outcome of Dogs Treated Medically or Surgically for Thoracolumbar Intervertebral Disc Protrusion</article-title>,” <source>Veterinary Record</source>
+<volume>180</volume>, no. <issue>23</issue> (<year>2017</year>): <fpage>569</fpage>, <pub-id pub-id-type="doi">10.1136/vr.103871</pub-id>.<pub-id pub-id-type="pmid">28283670</pub-id></mixed-citation></ref><ref id="vru70306-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vru70306-cite-0007">
+<string-name name-style="western">
+<given-names>H. J. C.</given-names>
+<surname>Kranenburg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. C. M.</given-names>
+<surname>Grinwis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bergknut</surname>
+</string-name>, et al., “<article-title>Intervertebral Disc Disease in Dogs—Part 2: Comparison of Clinical, Magnetic Resonance Imaging, and Histological Findings in 74 Surgically Treated Dogs</article-title>,” <source>Veterinary Journal</source>
+<volume>195</volume>, no. <issue>2</issue> (<year>2013</year>): <fpage>164</fpage>–<lpage>171</lpage>, <pub-id pub-id-type="doi">10.1016/j.tvjl.2012.06.001</pub-id>.<pub-id pub-id-type="pmid">22795604</pub-id></mixed-citation></ref><ref id="vru70306-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vru70306-cite-0008">
+<string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Olby</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Brisson</surname>
+</string-name>, et al., “<article-title>ACVIM Consensus Statement on Diagnosis and Management of Acute Canine Thoracolumbar Intervertebral Disc Extrusion</article-title>,” <source>Journal of Veterinary Internal Medicine</source>
+<volume>36</volume>, no. <issue>5</issue> (<year>2022</year>): <fpage>1570</fpage>–<lpage>1596</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.16480</pub-id>.<pub-id pub-id-type="pmcid">PMC9511077</pub-id><pub-id pub-id-type="pmid">35880267</pub-id></mixed-citation></ref><ref id="vru70306-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vru70306-cite-0009">
+<string-name name-style="western">
+<given-names>N. D.</given-names>
+<surname>Jeffery</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Harcourt‐Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Barker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Levine</surname>
+</string-name>, “<article-title>Choices and Decisions in Decompressive Surgery for Thoracolumbar Intervertebral Disk Herniation</article-title>,” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>48</volume>, no. <issue>1</issue> (<year>2018</year>): <fpage>169</fpage>–<lpage>186</lpage>, <pub-id pub-id-type="doi">10.1016/j.cvsm.2017.08.014</pub-id>.<pub-id pub-id-type="pmid">29074335</pub-id></mixed-citation></ref><ref id="vru70306-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vru70306-cite-0010">
+<string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Huska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Gaitero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Brisson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nykamp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Thomason</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. C.</given-names>
+<surname>Sears</surname>
+</string-name>, “<article-title>Comparison of the Access Window Created by Hemilaminectomy and Mini‐Hemilaminectomy in the Thoracolumbar Vertebral Canal Using Computed Tomography</article-title>,” <source>Canadian Veterinary Journal</source>
+<volume>55</volume>, no. <issue>5</issue> (<year>2014</year>): <fpage>449</fpage>–<lpage>455</lpage>.<pub-id pub-id-type="pmcid">PMC3992305</pub-id><pub-id pub-id-type="pmid">24790230</pub-id></mixed-citation></ref><ref id="vru70306-bib-0011"><label>11</label><mixed-citation publication-type="book" id="vru70306-cite-0011">
+<string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Sharp</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Wheeler</surname>
+</string-name>, “<part-title>Thoracolumbar Disc Disease</part-title>,” in <source>Small Animal Spinal Disorders: Diagnosis and Surgery</source>, <edition>2nd ed</edition>. (<publisher-name>Mosby</publisher-name>, <year>2005</year>): <fpage>121</fpage>–<lpage>159</lpage>, <pub-id pub-id-type="doi">10.1016/B978-0-7234-3209-8.50012-1</pub-id>.</mixed-citation></ref><ref id="vru70306-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vru70306-cite-0012">
+<string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Crawford</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Decker</surname>
+</string-name>, “<article-title>Comparison Between Hemilaminectomy With Either Anulectomy or Partial Discectomy for Treatment of Thoracolumbar Intervertebral Disc Protrusion in Dogs</article-title>,” <source>Veterinary and Comparative Orthopaedics and Traumatology</source>
+<volume>31</volume>, no. <issue>3</issue> (<year>2018</year>): <fpage>194</fpage>–<lpage>201</lpage>, <pub-id pub-id-type="doi">10.1055/s-0038-1639590</pub-id>.<pub-id pub-id-type="pmid">29684920</pub-id></mixed-citation></ref><ref id="vru70306-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vru70306-cite-0013">
+<string-name name-style="western">
+<given-names>N. V.</given-names>
+<surname>Revés</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bürki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ferguson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Geissbühler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Stahl</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Forterre</surname>
+</string-name>, “<article-title>Influence of Partial Lateral Corpectomy With and Without Hemilaminectomy on Canine Thoracolumbar Stability: A Biomechanical Study</article-title>,” <source>Veterinary Surgery</source>
+<volume>41</volume>, no. <issue>2</issue> (<year>2012</year>): <fpage>228</fpage>–<lpage>234</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2011.00912.x</pub-id>.<pub-id pub-id-type="pmid">22092156</pub-id></mixed-citation></ref><ref id="vru70306-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vru70306-cite-0014">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Salger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ziegler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. C.</given-names>
+<surname>Böttcher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Oechtering</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Böttcher</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Flegel</surname>
+</string-name>, “<article-title>Neurologic Outcome After Thoracolumbar Partial Lateral Corpectomy for Intervertebral Disc Disease in 72 Dogs</article-title>,” <source>Veterinary Surgery</source>
+<volume>43</volume>, no. <issue>5</issue> (<year>2014</year>): <fpage>581</fpage>–<lpage>588</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2014.12157.x</pub-id>.<pub-id pub-id-type="pmid">24484371</pub-id></mixed-citation></ref><ref id="vru70306-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vru70306-cite-0015">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Flegel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. C.</given-names>
+<surname>Boettcher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ludewig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kiefer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Oechtering</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Böttcher</surname>
+</string-name>, “<article-title>Partial Lateral Corpectomy of the Thoracolumbar Spine in 51 Dogs: Assessment of Slot Morphometry and Spinal Cord Decompression</article-title>,” <source>Veterinary Surgery</source>
+<volume>40</volume>, no. <issue>1</issue> (<year>2011</year>): <fpage>14</fpage>–<lpage>21</lpage>, <pub-id pub-id-type="doi">10.1111/j.1532-950X.2010.00747.x</pub-id>.<pub-id pub-id-type="pmid">21077918</pub-id></mixed-citation></ref><ref id="vru70306-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vru70306-cite-0016">
+<string-name name-style="western">
+<given-names>F. X.</given-names>
+<surname>Ferrand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Moissonnier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Filleur</surname>
+</string-name>, et al., “<article-title>Thoracolumbar Partial Lateral Corpectomy for the Treatment of Chronic Intervertebral Disc Disease in 107 Dogs</article-title>,” <source>Irish Veterinary Journal</source>
+<volume>68</volume>, no. <issue>1</issue> (<year>2015</year>): <fpage>1</fpage>–<lpage>7</lpage>, <pub-id pub-id-type="doi">10.1186/s13620-015-0056-z</pub-id>.<pub-id pub-id-type="pmcid">PMC4666084</pub-id><pub-id pub-id-type="pmid">26629329</pub-id></mixed-citation></ref><ref id="vru70306-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vru70306-cite-0017">
+<string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Bos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Brisson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Nykamp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Poma</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Foster</surname>
+</string-name>, “<article-title>Accuracy, Intermethod Agreement, and Inter‐Reviewer Agreement for Use of Magnetic Resonance Imaging and Myelography in Small‐Breed Dogs With Naturally Occurring First‐Time Intervertebral Disk Extrusion</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>240</volume>, no. <issue>8</issue> (<year>2012</year>): <fpage>969</fpage>–<lpage>977</lpage>, <pub-id pub-id-type="doi">10.2460/javma.240.8.969</pub-id>.<pub-id pub-id-type="pmid">22471826</pub-id></mixed-citation></ref><ref id="vru70306-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vru70306-cite-0018">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Guillem Gallach</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Suran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Cáceres</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Reetz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Brown</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Mai</surname>
+</string-name>, “<article-title>Reliability of t2‐Weighted Sagittal Magnetic Resonance Images for Determining the Location of Compressive Disk Herniation in Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound: The Official Journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association</source>
+<volume>52</volume>, no. <issue>5</issue> (<year>2011</year>): <fpage>479</fpage>–<lpage>486</lpage>, <pub-id pub-id-type="doi">10.1111/j.1740-8261.2011.01833.x</pub-id>.<pub-id pub-id-type="pmid">21689199</pub-id></mixed-citation></ref><ref id="vru70306-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vru70306-cite-0019">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Decker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Gomes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Packer</surname>
+</string-name>, et al., “<article-title>Evaluation of Magnetic Resonance Imaging Guidelines for Differentiation Between Thoracolumbar Intervertebral Disk Extrusions and Intervertebral Disk Protrusions in Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound: The Official Journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association</source>
+<volume>57</volume>, no. <issue>5</issue> (<year>2016</year>): <fpage>526</fpage>–<lpage>533</lpage>, <pub-id pub-id-type="doi">10.1111/vru.12394</pub-id>.<pub-id pub-id-type="pmid">27374979</pub-id></mixed-citation></ref><ref id="vru70306-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vru70306-cite-0020">
+<string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Gomes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Volk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Packer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Kenny</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Beltran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Decker</surname>
+</string-name>, “<article-title>Clinical and Magnetic Resonance Imaging Characteristics of Thoracolumbar Intervertebral Disk Extrusions and Protrusions in Large Breed Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound: The Official Journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association</source>
+<volume>57</volume>, no. <issue>4</issue> (<year>2016</year>): <fpage>417</fpage>–<lpage>426</lpage>, <pub-id pub-id-type="doi">10.1111/vru.12359</pub-id>.<pub-id pub-id-type="pmid">27038182</pub-id></mixed-citation></ref><ref id="vru70306-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vru70306-cite-0021">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Caine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. B.</given-names>
+<surname>Cherubini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sparks</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Housley</surname>
+</string-name>, “<article-title>Accuracy of Low‐Field Magnetic Resonance Imaging for Differentiating Intervertebral Disc Extrusions and Protrusions at the Lumbosacral Disc Space in Dogs</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>10</volume>, no. (<issue>November</issue>) (<year>2023</year>): <fpage>1</fpage>–<lpage>10</lpage>, <pub-id pub-id-type="doi">10.3389/fvets.2023.1279378</pub-id>.<pub-id pub-id-type="pmcid">PMC10657993</pub-id><pub-id pub-id-type="pmid">38026646</pub-id></mixed-citation></ref><ref id="vru70306-bib-0022"><label>22</label><mixed-citation publication-type="book" id="vru70306-cite-0022">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dennis</surname>
+</string-name>, “<part-title>Optimized Technique: Spine</part-title>,” in <source>Diagnostic MRI in Dogs and Cats</source>, ed. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Mai</surname>
+</string-name>
+</person-group>, <edition>1st ed</edition>. (<publisher-name>CRC Press</publisher-name>, <year>2018</year>): <fpage>106</fpage>–<lpage>129</lpage>, <pub-id pub-id-type="doi">10.1201/9781315121055</pub-id>.</mixed-citation></ref><ref id="vru70306-bib-0023"><label>23</label><mixed-citation publication-type="book" id="vru70306-cite-0023">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Mai</surname>
+</string-name>, “<part-title>Image Characteristics in MRI and Principal Pulse Sequences</part-title>,” in <source>Diagnostic MRI Dogs Cats</source>, ed. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Mai</surname>
+</string-name>
+</person-group>, <edition>1st ed.</edition> (<publisher-name>CRC Press</publisher-name>, <year>2018</year>): <fpage>36</fpage>–<lpage>69</lpage>, <pub-id pub-id-type="doi">10.1201/9781315121055</pub-id>.</mixed-citation></ref><ref id="vru70306-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vru70306-cite-0024">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Landis</surname>
+</string-name> and <string-name name-style="western">
+<given-names>G. G.</given-names>
+<surname>Koch</surname>
+</string-name>, “<article-title>The Measurement of Observer Agreement for Categorical Data</article-title>,” <source>Biometrics</source>
+<volume>33</volume>, no. <issue>1</issue> (<year>1977</year>): <fpage>159</fpage>–<lpage>174</lpage>.<pub-id pub-id-type="pmid">843571</pub-id></mixed-citation></ref><ref id="vru70306-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vru70306-cite-0025">
+<string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Cooper</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Young</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Griffin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. T.</given-names>
+<surname>Fosgate</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Levine</surname>
+</string-name>, “<article-title>Comparison Between Noncontrast Computed Tomography and Magnetic Resonance Imaging for Detection and Characterization of Thoracolumbar Myelopathy Caused by Intervertebral Disk Herniation in Dogs</article-title>,” <source>Veterinary Radiology &amp; Ultrasound: The Official Journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association</source>
+<volume>55</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>182</fpage>–<lpage>189</lpage>, <pub-id pub-id-type="doi">10.1111/vru.12114</pub-id>.<pub-id pub-id-type="pmid">24118546</pub-id></mixed-citation></ref><ref id="vru70306-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vru70306-cite-0026">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Bergknut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Auriemma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Safferira</surname>
+</string-name>, et al., “<article-title>Evaluation of Intervertebral Disk Degeneration in Chondrodystrophic and Nonchondrodystrophic Dogs by Use of Pfirrmann Grading of Images Obtained With Low‐Field Magnetic Resonance Imaging</article-title>,” <source>American Journal of Veterinary Research</source>
+<volume>72</volume>, no. <issue>7</issue> (<year>2011</year>): <fpage>893</fpage>–<lpage>898</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.72.7.893</pub-id><pub-id pub-id-type="pmid">21728849</pub-id></mixed-citation></ref><ref id="vru70306-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vru70306-cite-0027">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Fenn</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Olby</surname>
+</string-name>, “<article-title>Classification of Intervertebral Disc Disease</article-title>,” <source>Frontiers in Veterinary Science</source>
+<volume>7</volume>, no. (<issue>October</issue>) (<year>2020</year>): <fpage>1</fpage>–<lpage>17</lpage>, <pub-id pub-id-type="doi">10.3389/fvets.2020.579025</pub-id>.<pub-id pub-id-type="pmcid">PMC7572860</pub-id><pub-id pub-id-type="pmid">33134360</pub-id></mixed-citation></ref><ref id="vru70306-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vru70306-cite-0028">
+<string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Mayhew</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. C.</given-names>
+<surname>McLear</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Ziemer</surname>
+</string-name>, et al., “<article-title>Risk Factors for Recurrence of Clinical Signs Associated With Thoracolumbar Intervertebral Disk Herniation in Dogs: 229 Cases (1994–2000)</article-title>,” <source>Journal of the American Veterinary Medical Association</source>
+<volume>225</volume>, no. <issue>8</issue> (<year>2004</year>): <fpage>1231</fpage>–<lpage>1236</lpage>, <pub-id pub-id-type="doi">10.2460/javma.2004.225.1231</pub-id>.<pub-id pub-id-type="pmid">15521446</pub-id></mixed-citation></ref><ref id="vru70306-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vru70306-cite-0029">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Noh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Choi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Lee</surname>
+</string-name>, “<article-title>Deep Learning‐Based Reconstruction Can Improve Canine Thoracolumbar Magnetic Resonance Image Quality and Reduce Slice Thickness</article-title>,” <source>Veterinary Radiology &amp; Ultrasound: The Official Journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association</source>
+<volume>64</volume>, no. <issue>6</issue> (<year>2023</year>): <fpage>1063</fpage>–<lpage>1070</lpage>, <pub-id pub-id-type="doi">10.1111/vru.13298</pub-id>.<pub-id pub-id-type="pmid">37667979</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

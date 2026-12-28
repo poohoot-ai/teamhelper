@@ -1,0 +1,1258 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vetr5324" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Rec</journal-id><journal-id journal-id-type="iso-abbrev">Vet Rec</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0031164</journal-id><journal-id journal-id-type="publisher-id">VETR</journal-id><journal-title-group><journal-title>The Veterinary Record</journal-title></journal-title-group><issn pub-type="ppub">0042-4900</issn><issn pub-type="epub">2042-7670</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12578361</article-id><article-id pub-id-type="pmcid-ver">PMC12578361.1</article-id><article-id pub-id-type="pmcaid">12578361</article-id><article-id pub-id-type="pmcaiid">12578361</article-id><article-id pub-id-type="pmid">40391779</article-id><article-id pub-id-type="doi">10.1002/vetr.5324</article-id><article-id pub-id-type="publisher-id">VETR5324</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Research</subject><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></subj-group></article-categories><title-group><article-title>Peripheral vestibular syndrome in cats: Clinical presentation, diagnostic findings and outcome in 196 cases</article-title></title-group><contrib-group><contrib id="vetr5324-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Caldero Carrete</surname><given-names initials="J">Jordina</given-names></name><xref rid="vetr5324-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>jcaldero@liverpool.ac.uk</email></address></contrib><contrib id="vetr5324-cr-0002" contrib-type="author"><name name-style="western"><surname>De Decker</surname><given-names initials="S">Steven</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2505-2152</contrib-id><xref rid="vetr5324-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vetr5324-cr-0003" contrib-type="author"><name name-style="western"><surname>Volk</surname><given-names initials="HA">Holger A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7312-638X</contrib-id><xref rid="vetr5324-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vetr5324-cr-0004" contrib-type="author"><name name-style="western"><surname>Gutierrez‐Quintana</surname><given-names initials="R">Rodrigo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3570-2542</contrib-id><xref rid="vetr5324-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="vetr5324-cr-0005" contrib-type="author"><name name-style="western"><surname>Mosel</surname><given-names initials="AM">Anna Morgana</given-names></name><xref rid="vetr5324-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="vetr5324-cr-0006" contrib-type="author"><name name-style="western"><surname>Gonçalves</surname><given-names initials="R">Rita</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5420-9801</contrib-id><xref rid="vetr5324-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vetr5324-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Small Animal Teaching Hospital, School of Veterinary Science</named-content>
+<institution>University of Liverpool</institution>
+<city>Neston</city>
+<country country="GB">UK</country>
+</aff><aff id="vetr5324-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Queen Mother Hospital for Animals</named-content>
+<institution>Royal Veterinary College</institution>
+<city>Hatfield</city>
+<country country="GB">UK</country>
+</aff><aff id="vetr5324-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Small Animal Medicine and Surgery</named-content>
+<institution>University of Veterinary Medicine Hannover</institution>
+<city>Hanover</city>
+<country country="DE">Germany</country>
+</aff><aff id="vetr5324-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">School of Biodiversity, One Health and Veterinary Medicine, College of Medical Veterinary and Life Sciences</named-content>
+<institution>University of Glasgow</institution>
+<city>Glasgow</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Jordina Caldero Carrete, Small Animal Teaching Hospital, School of Veterinary Science, University of Liverpool, Chester High Road, Neston CH64 7TE, UK.<break/> Email: <email>jcaldero@liverpool.ac.uk</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>20</day><month>5</month><year>2025</year></pub-date><pub-date pub-type="ppub"><day>01</day><month>11</month><year>2025</year></pub-date><volume>197</volume><issue seq="270">9</issue><issue-id pub-id-type="pmc-issue-id">499805</issue-id><issue-id pub-id-type="doi">10.1002/vetr.v197.9</issue-id><elocation-id>e5324</elocation-id><history><date date-type="rev-recd"><day>31</day><month>1</month><year>2025</year></date><date date-type="received"><day>07</day><month>6</month><year>2024</year></date><date date-type="accepted"><day>27</day><month>2</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>31</day><month>10</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>01</day><month>11</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-11-01 17:25:53.757"><day>01</day><month>11</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Veterinary Record</italic> published by John Wiley &amp; Sons Ltd on behalf of British Veterinary Association.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VETR-197-e5324.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VETR-197-e5324.pdf"/><abstract><title>Abstract</title><sec id="vetr5324-sec-0010"><title>Background</title><p>Disorders of the vestibular system are frequent in cats. This study aimed to describe the clinical presentation, diagnostic findings, underlying aetiologies and outcome of cats with peripheral vestibular syndrome (PVS).</p></sec><sec id="vetr5324-sec-0020"><title>Methods</title><p>This was a retrospective study of cats presented with PVS at four referral hospitals. All of the cats underwent magnetic resonance imaging or computed tomography of the head. Multivariable logistic regression analysis was performed to identify clinical variables associated with the most common diagnoses.</p></sec><sec id="vetr5324-sec-0030"><title>Results</title><p>A total of 196 cats were included. The most common diagnosis was otitis media/interna (OMI) alone (<italic toggle="yes">n</italic> = 91) or with aural polyps (<italic toggle="yes">n</italic> = 49), followed by idiopathic vestibular syndrome (IVS) (<italic toggle="yes">n</italic> = 47), middle ear neoplasia (<italic toggle="yes">n</italic> = 7) and congenital vestibular syndrome (<italic toggle="yes">n</italic> = 2). A diagnosis of OMI was associated with younger age (odds ratio [OR] = 0.993, 95% confidence interval [CI]: 0.986‒1.000, <italic toggle="yes">p</italic> = 0.044), longer duration of clinical signs (OR = 1.034, 95% CI: 1.008‒1.061, <italic toggle="yes">p</italic> = 0.009), history of otitis externa/upper respiratory signs (OR = 5.245, 95% CI: 1.849‒14.882, <italic toggle="yes">p</italic> = 0.002), facial nerve paralysis (OR = 6.531, 95% CI: 1.287‒31.335, <italic toggle="yes">p</italic> = 0.023) and Horner syndrome (OR = 15.804, 95% CI: 2.014‒124.02, <italic toggle="yes">p</italic> = 0.009). Follow‐up data for 104 cats revealed full recovery in 33 cats, partial recovery in 67 cats and no recovery in four cats.</p></sec><sec id="vetr5324-sec-0040"><title>Limitations</title><p>The limitations of this study include its retrospective nature, multicentre approach and incomplete outcome data.</p></sec><sec id="vetr5324-sec-0050"><title>Conclusion</title><p>OMI is the most common cause of PVS in cats and is associated with younger age, longer duration of clinical signs, history of otitis externa/upper respiratory signs, facial nerve paralysis and Horner syndrome. The majority of cats diagnosed with OMI and IVS experience at least partial recovery from the vestibular signs.</p></sec></abstract><counts><fig-count count="2"/><table-count count="3"/><ref-count count="61"/><page-count count="11"/><word-count count="8864"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>1/8 November 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.4 mode:remove_FC converted:31.10.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="self-citation" id="vetr5324-cite-0001">
+<string-name name-style="western">
+<surname>Caldero Carrete</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Decker</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutierrez‐Quintana</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mosel</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gonçalves</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Peripheral vestibular syndrome in cats: Clinical presentation, diagnostic findings and outcome in 196 cases</article-title>. <source>Vet Rec</source>. <year>2025</year>;<elocation-id>e5324</elocation-id>. <pub-id pub-id-type="doi">10.1002/vetr.5324</pub-id>
+<pub-id pub-id-type="pmid">40391779</pub-id>
+<pub-id pub-id-type="pmcid">PMC12578361</pub-id></mixed-citation>
+</p></notes></front><body><sec id="vetr5324-sec-0060"><title>INTRODUCTION</title><p>The vestibular system is the primary sensory system that maintains body posture, balance and normal orientation relative to the influence of gravitational forces.<xref rid="vetr5324-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr5324-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The anatomical portions of the vestibular system can be divided into peripheral and central components. The peripheral components of the vestibular system are located in the inner ear and include the vestibular receptors and vestibular division of the cranial nerve VIII, while the central components are the vestibular nuclei in the medulla oblongata and the flocculonodular lobes and fastigial nucleus of the cerebellum.<xref rid="vetr5324-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr5324-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr5324-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>Disorders of the vestibular system occur frequently in cats.<xref rid="vetr5324-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> The main causes include otitis media/interna (OMI), idiopathic vestibular syndrome (IVS) and middle ear neoplasia.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr5324-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr5324-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> In cats, OMI is often associated with aural polyps that arise from the mucosa of the tympanic cavity or the auditory tube.<xref rid="vetr5324-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="vetr5324-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="vetr5324-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr5324-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr5324-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Other causes of peripheral vestibular signs include ototoxicity, trauma to the tympanic bulla or petrosal portion of the temporal bone and congenital vestibular syndrome.<xref rid="vetr5324-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr5324-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr5324-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="vetr5324-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>Peripheral vestibular dysfunction results from disorders involving the vestibular receptor or nerve.<xref rid="vetr5324-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Clinical signs of unilateral peripheral vestibular dysfunction include asymmetric ataxia and loss of balance, with leaning, falling and rolling towards the side of the lesion, spontaneous or positional horizontal or rotatory jerk nystagmus, head tilt and positional strabismus.<xref rid="vetr5324-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr5324-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr5324-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Ipsilateral Horner syndrome and facial neuropathy may be present in OMI due to the postganglionic sympathetic fibres and the facial nerve passing through the tympanic cavity.<xref rid="vetr5324-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr5324-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr5324-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>The largest previous studies investigating vestibular dysfunction in cats included a combination of feline populations with central and peripheral vestibular dysfunction.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> OMI and IVS have been described as the most commonly reported underlying aetiologies for peripheral vestibular syndrome (PVS).<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> However, outcome information is sparse, and the outcome of these patients remains poorly documented.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Therefore, this study aimed to determine the prevalence of the different causes of PVS in cats, describe the clinical presentation, diagnostic findings and outcome and identify possible risk factors associated with the underlying aetiologies.</p></sec><sec id="vetr5324-sec-0070"><title>MATERIALS AND METHODS</title><p>The digital medical records of the Small Animal Hospitals of the University of Liverpool, Royal Veterinary College, University of Glasgow and University of Veterinary Medicine Hannover were searched to identify cats with a neurolocalisation compatible with peripheral vestibular dysfunction and a final diagnosis affecting a structure within the peripheral vestibular system that underwent magnetic resonance imaging (MRI) or computed tomography (CT) of the head as part of their diagnostic investigations between 2009 and 2023. The search terms used were ‘feline’ and ‘vestibular’ or their variations, with only cases meeting the inclusion criteria being reviewed. A clinical presentation suggestive of unilateral PVS was defined by observing one or more of the following signs: asymmetric ataxia, spontaneous or positional nystagmus, head tilt and/or positional strabismus. In cases with ataxia alone, the absence of detectable paresis or proprioceptive deficits was required to differentiate from proprioceptive ataxia, and cases were included if they presented leaning and falling to one side. Evidence of facial nerve paralysis or Horner syndrome (miosis, ptosis, enophthalmos and protrusion of the third eyelid) was also recorded when present. Bilateral vestibular dysfunction was defined on the basis of observing a symmetric ataxia and oscillating head movements, with the absence of a head tilt and absence of pathological or physiological nystagmus.<xref rid="vetr5324-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="vetr5324-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Cats with mentation changes, postural deficits and/or deficits associated with additional cranial nerve deficits (other than cranial nerves VII and VIII) were diagnosed with suspected central vestibular dysfunction<xref rid="vetr5324-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> and therefore excluded from the study. Cats were also excluded if their medical records were incomplete, if they had not undergone MRI or CT of the head or if they had signs consistent with peripheral vestibular dysfunction but advanced imaging findings indicating central vestibular involvement (except those with otogenic intracranial extension without clinical signs of central vestibular disease).</p><p>The following data were extracted from the medical records of cats meeting the inclusion criteria: signalment (age, sex, neuter status, bodyweight and breed); previous medical history (previous vestibular episodes, concurrent diseases and initiation of medical therapy before referral); onset, progression and duration of clinical signs; physical and neurological examination findings on admission; diagnostic testing findings, including results of advanced imaging, cerebrospinal fluid (CSF) analysis, histology and other ancillary tests; and treatment and outcome where available. Breed was categorised as purebred or non‐purebred for analysis. Onset of the clinical signs was defined as the period of time between when the cat was last clinically normal and the most severe neurological status and was classified as acute (24 hours or less) or chronic (more than 24 hours). Progression was divided into progressing, non‐progressing (including stable and improving) and waxing and waning. Treatment was categorised into four groups: no treatment, medical treatment only, myringotomy/ear flush with medical treatment, and surgery (bulla osteotomies and traction avulsion) with or without medical treatment.</p><p>CT was performed with either a 16‐slice (PQ 500, Universal Systems, Solon; GE Healthcare), an 80‐slice (Aquilion Prime, Canon), a 256‐slice (IQon Spectral CT, Philips Healthcare), a 320‐slice (Canon Aquilion ONE/GENESIS; Toshiba Medical Systems) or a dual‐slice (Dual Slice Somaton Spirit, Siemens) helical scanner under sedation or general anaesthesia. Injectable ioversol (600 mg/kg) was administered intravenously (IV). MRI was performed with a 1.5 T (Phillips Interna 1.5 T system, Philips Medical Systems), a 1.5 T (Gyroscan ACS‐NT, Philips Medical System), a 1 T (Magnetom Harmony, Siemens) or a 3.0 T (Phillips Achieva, Philips Medical Systems) scanner under general anaesthesia. The following sequences were obtained in all patients: turbo spin‐echo T2‐weighted images (T2W) in transverse, sagittal and dorsal planes, T2W fluid‐attenuated inversion recovery (FLAIR) and pre‐ and postcontrast (IV injection of 0.1 mmol/kg of gadopentetate dimeglumine) T1‐weighted images (T1W) in transverse plane. Thin slice sequences (T1W gradient echo VIBE‐MRI sequences—1 mm slice thickness; T2W gradient echo CISS, BALT‐GRAD or T1W mDIXON—2 mm slice thickness) postcontrast were also obtained in most but not all patients. One of each institution's board‐certified radiologists reviewed the MRI and CT images from their respective institution.</p><p>CSF was collected from the cerebellomedullary cistern under general anaesthesia. For CSF analysis, pleocytosis was defined as a total nucleated cell concentration (TNCC) of more than 5 cells/µL, and total proteins (TP) were considered elevated when greater than 0.25 g/L.<xref rid="vetr5324-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>Short‐term outcome information (less than 6‐month follow‐up period) was obtained from the medical records. Long‐term outcome information (follow‐up period longer than 6 months) was evaluated when available and was obtained through the medical records when this was possible or via telephone consultation with the referring veterinarian or owner. When short‐ and long‐term outcomes were available for the same case, only the long‐term outcome was used as follow‐up information. Conforming to local ethics, only owners of cats that were still alive at the time of data collection were contacted. Recurrence was defined as the return of peripheral vestibular signs. Time to episode recurrence was divided into less than 3 months, within 3‒12 months and later than 12 months after initial diagnosis. Full recovery was defined as complete resolution of neurological signs, partial recovery as an improvement in signs but persistence of some neurological deficits and no recovery as persistence of the presenting neurological deficits.</p><p>A diagnosis of OMI was achieved when advanced imaging showed compatible changes and was supported by cytology and/or culture.<xref rid="vetr5324-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="vetr5324-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vetr5324-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Findings consistent with OMI on MRI were hyperintense tympanic bulla material on T2W images, with or without peripheral contrast enhancement on T1W images, and lack of signal on T2W images and/or increased signal intensity on FLAIR images from the intralabyrinthine fluid with or without contrast enhancement on T1W images.<xref rid="vetr5324-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vetr5324-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="vetr5324-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> CT changes consistent with OMI included thickening, irregularity or lysis of the tympanic bulla wall, soft tissue material within the tympanic bulla with or without contrast enhancement, and destruction of the inner ear.<xref rid="vetr5324-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="vetr5324-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vetr5324-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> In both imaging modalities, aural polyps were suspected when well‐defined homogeneous pedunculated growths with postcontrast rim enhancement were found invading the tympanic bulla.<xref rid="vetr5324-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="vetr5324-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="vetr5324-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="vetr5324-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> In cases where histology could not be performed, a polyp was suspected based on imaging findings only. Neoplasia was diagnosed when an abnormal soft tissue mass affecting the middle ear was identified on MRI or CT and further confirmed by histopathology.<xref rid="vetr5324-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="vetr5324-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="vetr5324-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> Cats were diagnosed with IVS when advanced imaging did not show any abnormalities or only identified facial and/or vestibulocochlear nerve changes on MRI.<xref rid="vetr5324-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr5324-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="vetr5324-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> A diagnosis of congenital vestibular syndrome was considered when vestibular signs developed at or shortly after birth and there were no abnormalities on advanced imaging.<xref rid="vetr5324-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr5324-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="vetr5324-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>Statistical analysis was performed using the software SPSS 27.0 (SPSS). Continuous data were tested for normality using the Shapiro‒Wilk test. Most data were not normally distributed, so descriptive statistics were calculated as medians and interquartile ranges (IQRs). Univariable logistic regression was performed to identify variables associated with final diagnosis (only cats diagnosed with IVS and OMI were included in this analysis). Factors hypothesised to be associated with these diagnoses were age, bodyweight, breed (purebred or non‐purebred), centre, onset of the clinical signs (acute or chronic), progression or not of the clinical signs, duration of the clinical signs (days), presence of previous vestibular episodes, previous history of otitis externa or upper respiratory signs and neurological signs (head tilt, nystagmus, facial nerve paralysis and Horner syndrome). Before multivariable analysis, all variables were assessed for correlation using Spearman's rank correlation coefficients. If Spearman's rank correlation coefficient was more than 0.8, the most statistically significant or biologically plausible variable was selected. Any independent variable demonstrating some association on preliminary univariable analysis (<italic toggle="yes">p</italic> &lt; 0.25) was considered for inclusion in a multivariable model. Multivariable models were constructed with a manual backwards stepwise removal approach where variables with a <italic toggle="yes">p</italic>‐value of less than 0.05 were retained. The association between outcome and the presence or absence of intracranial extension in cats with OMI was evaluated using a chi‐squared test in a post hoc analysis.</p></sec><sec id="vetr5324-sec-0080"><title>RESULTS</title><p>A total of 196 cats fulfilled the inclusion criteria (76 of which were included in a previous study<xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>). Non‐purebred cats were more common (<italic toggle="yes">n</italic> = 131, 66.8%), consisting of domestic longhair (<italic toggle="yes">n</italic> = 11) and domestic shorthair (<italic toggle="yes">n</italic> = 120). The most prevalent purebred cats were British shorthair (<italic toggle="yes">n</italic> = 14), Maine coon (<italic toggle="yes">n</italic> = 12), Bengal (<italic toggle="yes">n</italic> = 7), Burmese (<italic toggle="yes">n</italic> = 6) and Siamese (<italic toggle="yes">n</italic> = 6). The study population consisted of 107 males (54.6%, 98 neutered) and 89 females (45.4%, 83 neutered). The median age at diagnosis was 96 months (interquartile range [IQR] 48‒144), and the median bodyweight was 4 kg (IQR 3.5‒4.6). Thirty‐four cats (17%) were reported to have had at least one previous episode of vestibular dysfunction. Previous history of otitis externa and/or upper respiratory tract disease was reported in 68 cats (34%). Thirty‐six cats (18.4%) presented with an acute onset of clinical signs, and 160 (81.6%) presented with a chronic onset. In 130 cats (66.3%), medications had been administered for their PVS signs prior to referral. The median duration of clinical signs prior to presentation was 7 days (IQR 2‒30). Clinical signs were non‐progressive in 103 cats (52.6%), progressive in 50 cats (25.5%) and waxing and waning in 43 cats (21.9%). Clinical signs on presentation included vestibular ataxia (<italic toggle="yes">n</italic> = 162, 82.7%), head tilt (<italic toggle="yes">n</italic> = 152, 77.6%), nystagmus (<italic toggle="yes">n</italic> = 82, 41.8%), Horner syndrome (<italic toggle="yes">n</italic> = 37, 18.9%), oscillating head movements (<italic toggle="yes">n</italic> = 26, 13.3%), facial nerve paralysis (<italic toggle="yes">n</italic> = 26, 13.3%) and positional strabismus (<italic toggle="yes">n</italic> = 12, 6.1%). Seven cats presented with vestibular ataxia as the only clinical sign, of which three had a previous diagnosis of otitis externa and/or media, three had progressive signs and one had recurring episodes of balance loss (and was always assessed after improvement). Bilateral peripheral vestibular signs were present in 26 cats (13.3%). The clinical information is summarised in Table <xref rid="vetr5324-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="vetr5324-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Signalment, clinical presentation, neurological examination and diagnostic findings of 196 cats with peripheral vestibular syndrome</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Number of cats</th><th align="left" rowspan="1" colspan="1">Median age (months)</th><th align="left" rowspan="1" colspan="1">Sex</th><th align="left" rowspan="1" colspan="1">Onset</th><th align="left" rowspan="1" colspan="1">Median duration of signs (days)</th><th align="left" rowspan="1" colspan="1">Progression</th><th align="left" rowspan="1" colspan="1">Head tilt</th><th align="left" rowspan="1" colspan="1">Bilateral head excursion</th><th align="left" rowspan="1" colspan="1">Ataxia</th><th align="left" rowspan="1" colspan="1">Nystagmus</th><th align="left" rowspan="1" colspan="1">Facial nerve paralysis</th><th align="left" rowspan="1" colspan="1">Horner syndrome</th><th align="left" rowspan="1" colspan="1">Abnormalities in CN VII/CN VIII in MRI</th><th align="left" rowspan="1" colspan="1">CSF abnormalities</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">OMI</td><td align="left" rowspan="1" colspan="1">140 (71.4%)</td><td align="left" rowspan="1" colspan="1">84</td><td align="left" rowspan="1" colspan="1">
+<p>M: 78</p>
+<p>F: 62</p>
+</td><td align="left" rowspan="1" colspan="1">
+<p>Acute: 21</p>
+<p>Chronic: 119</p>
+</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">
+<p>Prog: 41</p>
+<p>Non‐prog: 66</p>
+<p>Waxing and waning: 33</p>
+</td><td align="left" rowspan="1" colspan="1">116 (82.82%)</td><td align="left" rowspan="1" colspan="1">19 (13.6%)</td><td align="left" rowspan="1" colspan="1">111 (79.3%)</td><td align="left" rowspan="1" colspan="1">53 (79.3%)</td><td align="left" rowspan="1" colspan="1">24 (17.1%)</td><td align="left" rowspan="1" colspan="1">35 (25%)</td><td align="left" rowspan="1" colspan="1">
+<p>CV VII: 14 (10%)</p>
+<p>CN VIII: 18 (12.8%)</p>
+</td><td align="left" rowspan="1" colspan="1">
+<p>Pleocytosis: 7 (5%)</p>
+<p>Pleocytosis and increased TP: 4 (2.8%)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">IVS</td><td align="left" rowspan="1" colspan="1">47 (24%)</td><td align="left" rowspan="1" colspan="1">117</td><td align="left" rowspan="1" colspan="1">
+<p>M: 24</p>
+<p>F: 23</p>
+</td><td align="left" rowspan="1" colspan="1">
+<p>Acute: 23</p>
+<p>Chronic: 14</p>
+</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">
+<p>Prog: 8</p>
+<p>Non‐prog: 30</p>
+<p>Waxing and waning: 9</p>
+</td><td align="left" rowspan="1" colspan="1">32 (68%)</td><td align="left" rowspan="1" colspan="1">6 (12.7%)</td><td align="left" rowspan="1" colspan="1">43 (91.4%)</td><td align="left" rowspan="1" colspan="1">26 (55.3%)</td><td align="left" rowspan="1" colspan="1">2 (4.2%)</td><td align="left" rowspan="1" colspan="1">1 (2.1%)</td><td align="left" rowspan="1" colspan="1">CN VIII: 3 (6.38%)</td><td align="left" rowspan="1" colspan="1">
+<p>Pleocytosis: 2 (4.2%)</p>
+<p>Ad: 1 (2.1%)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Neoplasia</td><td align="left" rowspan="1" colspan="1">7 (3.6%)</td><td align="left" rowspan="1" colspan="1">111</td><td align="left" rowspan="1" colspan="1">
+<p>M: 4</p>
+<p>F: 3</p>
+</td><td align="left" rowspan="1" colspan="1">
+<p>Acute: 2</p>
+<p>Chronic: 5</p>
+</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">
+<p>Prog: 1</p>
+<p>Non‐prog: 5</p>
+<p>Waxing and waning: 1</p>
+</td><td align="left" rowspan="1" colspan="1">3 (42.8%)</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">6 (85.7%)</td><td align="left" rowspan="1" colspan="1">3 (42.8%)</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">1 (14.2%)</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">Congenital vestibular syndrome</td><td align="left" rowspan="1" colspan="1">2 (1%)</td><td align="left" rowspan="1" colspan="1">8.5</td><td align="left" rowspan="1" colspan="1">
+<p>M: 1</p>
+<p>F: 1</p>
+</td><td align="left" rowspan="1" colspan="1">
+<p>Acute: 0</p>
+<p>Chronic: 2</p>
+</td><td align="left" rowspan="1" colspan="1">2432</td><td align="left" rowspan="1" colspan="1">
+<p>Prog: 0</p>
+<p>Non‐prog: 2</p>
+<p>Waxing and waning: 0</p>
+</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">1 (50%)</td><td align="left" rowspan="1" colspan="1">2 (100%)</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr></tbody></table><table-wrap-foot><fn id="vetr5324-tbl1-note-0001"><p>Abbreviations: Ad, albuminocytological dissociation; CN, cranial nerve; CSF, cerebrospinal fluid; F, female; IVS, idiopathic vestibular syndrome; M, male; Non‐prog, non‐progressive; OMI, otitis media/interna; Prog, progressive; TP, total protein.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The most commonly diagnosed condition was OMI (<italic toggle="yes">n</italic> = 140, 71.4%), alone (<italic toggle="yes">n</italic> = 91) or secondary to polyps (<italic toggle="yes">n</italic> = 49), followed by IVS (<italic toggle="yes">n</italic> = 47, 24%), middle ear neoplasia (<italic toggle="yes">n</italic> = 7, 3.6%) and congenital vestibular syndrome (<italic toggle="yes">n</italic> = 2, 1%). The most common neoplasia was middle ear adenoma (<italic toggle="yes">n</italic> = 3), followed by adenocarcinoma (<italic toggle="yes">n</italic> = 2), endocrine tumour (<italic toggle="yes">n</italic> = 1) and squamous cell carcinoma (<italic toggle="yes">n</italic> = 1).</p><p>MRI was performed in 147 cats (75%), of which 102 had abnormal MRI findings. Abnormalities were identified in the middle and/or inner ear in 99 cats. Among the group of 99 cats with middle and/or inner ear abnormalities, vestibulocochlear and facial nerve enhancement were found in 18 and 14 cases, respectively (Figure <xref rid="vetr5324-fig-0001" ref-type="fig">1</xref>). In three cats, vestibulocochlear nerve enhancement was the only MRI finding, and in 45 cats, there were no MRI abnormalities. CT was performed in 70 cases (35.7%), with 21 cats (10.7%) undergoing both diagnostic imaging modalities. CT abnormalities were found in 64 of 70 cats, all of them being related to the middle and/or inner ear (Figure <xref rid="vetr5324-fig-0002" ref-type="fig">2</xref>). Otogenic intracranial extension from the OMI was observed in 26 cats (<italic toggle="yes">n</italic> = 20 on MRI and <italic toggle="yes">n</italic> = 6 on CT), and in two of these cats, adjacent intracranial empyema was found (the remaining 24 cats had meningeal enhancement only). Middle ear neoplasia was suspected in seven cases (<italic toggle="yes">n</italic> = 5 on CT, <italic toggle="yes">n</italic> = 1 on MRI, and <italic toggle="yes">n</italic> = 1 on both CT and MRI) and was subsequently confirmed by histopathology.</p><fig position="float" fig-type="FIGURE" id="vetr5324-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Transverse (a) T2‐weighted (T2W), (b) T2W fluid‐attenuated inversion recovery (FLAIR), (c) T1‐weighted (T1W) pre‐gadolinium contrast and (d) T1W post‐gadolinium contrast administration magnetic resonance images at the level of the tympanic bullae in a cat with an aural polyp and otitis media/interna. There is T2W/FLAIR hypo to isointense and T1W hypointense material filling part of the ventromedial compartment of the left tympanic bullae, surrounded by T2W/FLAIR hyperintense and T1W isointense material. The left cochlea has a mild loss of T2W signal and does not suppress on FLAIR. Postcontrast images show moderate heterogeneous enhancement of the material, bulla lining and cochlea. The left facial and vestibulocochlear nerves are mildly thickened (c, arrow) and contrast enhancing. There is mild and focal meningeal enhancement (d, dotted arrow)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VETR-197-e5324-g002.jpg"/></fig><fig position="float" fig-type="FIGURE" id="vetr5324-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Transverse (a) soft tissue window, (b) soft tissue window post‐ioversol contrast administration and (c) bone window computed tomography images at the level of the tympanic bullae in a cat with an aural polyp and otitis media/interna. There is a large volume of soft tissue/fluid attenuating and contrast‐enhancing material in the right tympanic bulla, which extends into the external ear canal. Note the periosteal reaction arising from the ventral wall of the tympanic bulla (c, arrow)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VETR-197-e5324-g001.jpg"/></fig><p>CSF analysis was performed in 74 cats and was abnormal in 14. In 11 of the 14 cats with abnormal results, the final diagnosis was OMI (six with signs of otogenic intracranial extension in MRI), and in three cats it was IVS. Mild to marked mixed pleocytosis was found in the 11 cats diagnosed with OMI (median 22 TNCC/µL, IQR 6‒610). Four of these cases had concurrent increased protein (median 1.2 g/L, IQR 0.69‒2.17). Rods and/or cocci were found in cytology for two of these cats. CSF culture was positive in two cases, and <italic toggle="yes">Clostridium beijerinkii</italic>, <italic toggle="yes">Enterococcus faecalis</italic> and <italic toggle="yes">Staphylococcus epidermis</italic> were isolated. Of the cats diagnosed with IVS, one had albuminocytological dissociation (protein 0.57 g/L) and two had mixed pleocytosis (21 and 10 TNCC/µL, respectively).</p><p>Forty‐nine cats within the OMI group (49/140, 68.6%) were diagnosed with aural polyps based on histopathology results, and in five other cats, a polyp was suspected based on imaging findings only. Fifty‐four cats had a positive bacterial culture of the material obtained via myringotomy or a surgical procedure. The most common bacterial isolates were <italic toggle="yes">Staphylococcus</italic> species (<italic toggle="yes">n</italic> = 31), <italic toggle="yes">Pasteurella multocida</italic> (<italic toggle="yes">n</italic> = 13), <italic toggle="yes">Streptococcus</italic> species (<italic toggle="yes">n</italic> = 5) and <italic toggle="yes">Escherichia coli</italic> (<italic toggle="yes">n</italic> = 4). Two cats had a positive culture for <italic toggle="yes">Aspergillus</italic>, and three cats had a positive culture for <italic toggle="yes">Malassezia</italic>.</p><p>Thirty‐eight cats (19.4%) received no treatment. Within this group, 34 had a final diagnosis of IVS, two were diagnosed with congenital vestibular syndrome, one died due to cardiopulmonary arrest under general anaesthesia during diagnostic tests for PVS and one was euthanased at the time of diagnosis owing to poor prognosis associated with the extension of a middle ear mass. Fine needle aspirate was non‐diagnostic in this case, and the owner elected euthanasia. Thirty‐one cats (15.8%) underwent solely medical management, which included anti‐nausea medication, oral or topical antimicrobial therapy, oral or topical glucocorticoids, antifungals, gabapentinoids, opioids, non‐steroidal anti‐inflammatory drugs, appetite stimulants and eye lubrication. Medical treatment was combined with surgery in 96 cats (49%) and with myringotomy and flushing of the tympanic cavity in 31 cats (15.8%). All cats that underwent surgery were diagnosed with OMI or neoplasia. Forty‐five cats with OMI secondary to aural polyps and 48 cats diagnosed with OMI alone were treated surgically. The most common surgical procedure was ventral bulla osteotomy (VBO), which was performed in 83 cats (bilateral in 12 cats), followed by total ear canal ablations with lateral bulla osteotomies in 10 cats. Traction avulsion of polyps alone was performed in three cats and as part of another surgical procedure in six cats. Regarding surgical complications, 70 cats developed Horner syndrome and 11 developed facial nerve paralysis. None of these cats had Horner syndrome or facial nerve paralysis preoperatively. Nine cats had temporary worsening of vestibular signs, one cat with previously diagnosed hypertrophic cardiomyopathy developed congestive heart failure and two cats suffered acute upper airway obstruction on recovery, one of which had to be mechanically ventilated.</p><p>Outcome data were obtained for 104 cats (Table <xref rid="vetr5324-tbl-0002" ref-type="table">2</xref>). Of the 92 cats for which outcome could not be obtained, five were known to be dead at the time of data collection and 87 were lost to follow‐up. Short‐term outcome information only was available for 56 cats, with a median follow‐up time of 1 month (IQR 1‒2). Residual neurological deficits included head tilt (<italic toggle="yes">n</italic> = 35), ataxia (<italic toggle="yes">n</italic> = 16), Horner syndrome (<italic toggle="yes">n</italic> = 14), facial nerve paralysis (<italic toggle="yes">n</italic> = 2) and oscillating head movements (<italic toggle="yes">n</italic> = 1). Long‐term outcome information was available in 48 cats, with a median follow‐up time of 24 months (IQR 9.5‒46.5). In 10 cats, this was obtained by contacting the owners. Persistent neurological deficits included: head tilt in 19 cats and oscillating head movements in one, all of them diagnosed with OMI; ataxia in 12 cats (10 diagnosed with OMI, one with IVS and one with congenital vestibular syndrome); and Horner syndrome and facial nerve paralysis in six and five cats, respectively, all diagnosed with OMI. In the cats with known outcome, there was no significant difference in the extent of recovery between cats with OMI that had intracranial extension and those that did not (<italic toggle="yes">p</italic> = 0.057); in fact, all cats with intracranial extension showed some improvement (9/16) or resolution (7/16) of the clinical signs.</p><table-wrap position="float" id="vetr5324-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Treatment modalities and associated short‐ and long‐term outcomes of 104 cats presented with peripheral vestibular syndrome</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1"/><th colspan="3" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Short‐term outcome</th><th colspan="3" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Long‐term outcome</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Diagnosis</th><th align="left" rowspan="1" colspan="1">Treatment</th><th align="left" rowspan="1" colspan="1">Full recovery</th><th align="left" rowspan="1" colspan="1">Partial recovery</th><th align="left" rowspan="1" colspan="1">No recovery</th><th align="left" rowspan="1" colspan="1">Full recovery</th><th align="left" rowspan="1" colspan="1">Partial recovery</th><th align="left" rowspan="1" colspan="1">No recovery</th></tr></thead><tbody><tr><td rowspan="3" align="left" colspan="1">OMI without IC extension (<italic toggle="yes">n</italic> = 72)</td><td align="left" rowspan="1" colspan="1">Medical (<italic toggle="yes">n</italic> = 5)</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td></tr><tr><td align="left" rowspan="1" colspan="1">Myringotomy/ear flush (<italic toggle="yes">n</italic> = 20)</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">‒</td></tr><tr><td align="left" rowspan="1" colspan="1">Surgical (<italic toggle="yes">n</italic> = 47)</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">18</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">‒</td></tr><tr><td rowspan="2" align="left" colspan="1">OMI with IC extension (<italic toggle="yes">n</italic> = 16)</td><td align="left" rowspan="1" colspan="1">Medical (<italic toggle="yes">n</italic> = 3)</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">‒</td></tr><tr><td align="left" rowspan="1" colspan="1">Surgical (<italic toggle="yes">n</italic> = 13)</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">‒</td></tr><tr><td align="left" rowspan="1" colspan="1">IVS (<italic toggle="yes">n</italic> = 12)</td><td align="left" rowspan="1" colspan="1">No treatment (<italic toggle="yes">n</italic> = 12)</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">‒</td></tr><tr><td align="left" rowspan="1" colspan="1">Neoplasia (<italic toggle="yes">n</italic> = 3)</td><td align="left" rowspan="1" colspan="1">Surgical (<italic toggle="yes">n</italic> = 3)</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td></tr><tr><td align="left" rowspan="1" colspan="1">Congenital vestibular syndrome (<italic toggle="yes">n</italic> = 1)</td><td align="left" rowspan="1" colspan="1">No treatment (<italic toggle="yes">n</italic> = 1)</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">‒</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">‒</td></tr></tbody></table><table-wrap-foot><fn id="vetr5324-tbl2-note-0001"><p>Abbreviations: IC, intracranial; IVS, idiopathic vestibular syndrome; OMI, otitis media/interna.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Of the 104 cats with outcome data, 22 cats (21 initially diagnosed with OMI and one initially diagnosed with IVS) had at least one recurrence of their clinical signs. Recurrence occurred within 3 months of diagnosis in nine cats, between 3 and 6 months in eight cats and after 12 months in five cats. In two of these cats, recurrence occurred both within 3 months and after 12 months. Fourteen cats underwent advanced imaging on recurrence. Two of these cats were initially diagnosed and treated surgically for OMI (one with a polyp and one without), and no abnormalities were detected on imaging 48 and 30 months later. One cat originally diagnosed with OMI without a polyp experienced OMI in the contralateral ear, and 11 cats were diagnosed with recurrence of OMI in the same ear (five initially diagnosed with OMI alone and six with OMI secondary to a polyp), three of them with aural polyp regrowth. Seven cats with confirmed recurrence of OMI were initially treated surgically and four medically.</p><p>There was no correlation between the variables so all were included in the univariable analysis, which showed that age, centre, progression, history of otitis externa or upper respiratory signs, speed of onset of the clinical signs, duration of the clinical signs, progression or not of the clinical signs, presence of head tilt, nystagmus, ataxia, facial nerve paralysis, Horner syndrome, vestibulocochlear nerve MRI abnormalities and CSF abnormalities had some evidence of association (<italic toggle="yes">p</italic> &lt; 0.25) with the final diagnosis (IVS or OMI). Following multivariable regression analysis, five factors remained statistically significant (Table <xref rid="vetr5324-tbl-0003" ref-type="table">3</xref>). In this population, the likelihood of having a final diagnosis of OMI rather than IVS was five times higher in cats with a history of otitis externa or upper respiratory signs, six times higher in cats with facial nerve paralysis and 15 times higher in cats with Horner syndrome. Duration of clinical signs and age at diagnosis were also associated with the final diagnosis, with a 26% increase in the likelihood of having a final diagnosis of OMI per week of duration of the clinical signs and an 8% increase in the likelihood of having a final diagnosis of OMI per year of age.</p><table-wrap position="float" id="vetr5324-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Final multivariable logistic regression model for risk factors associated with a final diagnosis of idiopathic vestibular disease versus otitis media/interna</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">OR</th><th align="left" rowspan="1" colspan="1">95% CI</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">p‐</italic>value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age (months)</td><td align="char" rowspan="1" colspan="1">0.993</td><td align="left" rowspan="1" colspan="1">0.986‒1.000</td><td align="left" rowspan="1" colspan="1">0.044</td></tr><tr><td align="left" rowspan="1" colspan="1">Duration of clinical signs (days)</td><td align="char" rowspan="1" colspan="1">1.034</td><td align="left" rowspan="1" colspan="1">1.008‒1.061</td><td align="left" rowspan="1" colspan="1">0.009</td></tr><tr><td align="left" rowspan="1" colspan="1">History of otitis externa or upper respiratory signs</td><td align="char" rowspan="1" colspan="1">5.245</td><td align="left" rowspan="1" colspan="1">1.849‒14.882</td><td align="left" rowspan="1" colspan="1">0.002</td></tr><tr><td align="left" rowspan="1" colspan="1">Facial nerve paralysis</td><td align="char" rowspan="1" colspan="1">6.531</td><td align="left" rowspan="1" colspan="1">1.287‒31.335</td><td align="left" rowspan="1" colspan="1">0.023</td></tr><tr><td align="left" rowspan="1" colspan="1">Horner syndrome</td><td align="char" rowspan="1" colspan="1">15.804</td><td align="left" rowspan="1" colspan="1">2.014‒124.02</td><td align="left" rowspan="1" colspan="1">0.009</td></tr></tbody></table><table-wrap-foot><fn id="vetr5324-tbl3-note-0001"><p>Abbreviations: CI, confidence interval; OR, odds ratio.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vetr5324-sec-0090"><title>DISCUSSION</title><p>The most common cause of peripheral vestibular signs in the cats in the present study was OMI, followed by IVS. This supports recent findings where OMI was the most prevalent cause of PVS in a study of cats with peripheral and central vestibular dysfunction<xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> but differs from another study that also included both presentations in which IVS and OMI were equally represented.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> The latter study included cats undergoing MRI only, which could explain the difference in the results, as CT is more often performed in cases with high suspicion of OMI.<xref rid="vetr5324-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> In contrast, in dogs with peripheral vestibular dysfunction, IVS has been reported as the most prevalent condition.<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="vetr5324-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+</p><p>OMI in dogs typically results from otitis externa, while in cats, it most often occurs as a result of infection ascending through the Eustachian tube or secondary to an inflammatory aural polyp.<xref rid="vetr5324-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vetr5324-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="vetr5324-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> More than one‐third of cats with OMI in the present patient cohort had a confirmed or suspected aural polyp. The prevalence of polyps in our population is higher than that reported in previous studies of feline PVS, which could be due to the high number of cats with histopathology of the tympanic bulla.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> In agreement with previously published literature, the most common types of bacteria cultured from the middle ear were <italic toggle="yes">Staphylococcus</italic> species and <italic toggle="yes">P. multocida</italic>. <xref rid="vetr5324-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="vetr5324-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="vetr5324-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="vetr5324-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Fungal infections were less frequent.<sup>16</sup> Due to anatomical proximity, meningitis and OMI can occur concomitantly.<xref rid="vetr5324-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="vetr5324-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> The perilymph contained within the osseous labyrinth of the inner ear communicates with the CSF in the subarachnoid space medial to the petrosal portion of the temporal bone via the perilymphatic duct.<xref rid="vetr5324-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Meningeal enhancement has been reported to occur in approximately 50% of cats with PVS diagnosed with OMI.<xref rid="vetr5324-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Meningoencephalomyelitis and intracranial abscesses have also been documented as a rare intracranial complication in cats.<xref rid="vetr5324-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="vetr5324-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="vetr5324-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, <xref rid="vetr5324-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p><p>The 26 cats with intracranial extension of OMI in our study had no evidence of CNS involvement on examination. CNS involvement in cats with signs that were localised to the peripheral vestibular system based on the neurological examination has been previously reported.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr5324-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> In dogs, several studies have also reported that neurological examination findings are not always reliable for the localisation of vestibular dysfunction, with inflammation being the most frequent aetiology in incorrectly localised lesions.<xref rid="vetr5324-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="vetr5324-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="vetr5324-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> It is possible that treatment prior to referral reduces the severity of the neurological signs or that cats have delayed manifestation of central vestibular signs.<xref rid="vetr5324-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> The lack of difference in the degree of recovery between cats with OMI that had intracranial extension and those that did not suggests that cats with OMI can have a good outcome despite CNS involvement on advanced imaging.</p><p>CSF analysis is another diagnostic tool used to identify otogenic intracranial extension in cats.<xref rid="vetr5324-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Five cats diagnosed with OMI that underwent MRI had mixed pleocytosis with no evidence of intracranial disease on imaging. An increased CSF cell count compared to a control group has been reported in cats diagnosed with OMI and no signs of CNS involvement.<xref rid="vetr5324-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> In another study, there was no association between abnormal CSF results and meningeal enhancement secondary to OMI.<xref rid="vetr5324-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Only three cats with IVS had an abnormal CSF result, similar to findings described in dogs.<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="vetr5324-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> CSF has not been shown to reliably differentiate between central and peripheral vestibular syndrome, and its analysis should therefore be interpreted in conjunction with the clinical presentation and other diagnostic tests.<xref rid="vetr5324-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> The specificities of elevated CSF TNCC and TP to differentiate between central and peripheral vestibular syndrome were 90% and 39%, respectively, in dogs.<xref rid="vetr5324-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+</p><p>IVS was the second most common cause of PVS in our feline population. IVS is described as a peracute to acute non‐progressive condition with a good prognosis for spontaneous recovery.<xref rid="vetr5324-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr5324-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="vetr5324-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> Although IVS can occur in cats of any age, in our study, the median age was 117 months, similar to the 108 months described by Grapes et al.<xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> These results are in contrast with those reported in a previous study, where the median age of cats with IVS was 62 months.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Negrin et al. found that most cats with IVS presented with progressive clinical signs and associated this presentation with an atypical form of the disease.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> In our population, we found that most cats (83%) diagnosed with IVS had a non‐progressive or waxing and waning clinical course. The pathogenesis of IVS remains undetermined, and it is unclear if this disease represents a single condition or if there are multiple aetiologies involved in the different clinical courses. Infestation with botfly (<italic toggle="yes">Cuterebra</italic> species) larvae was suggested as a causative agent of a seasonal presentation of feline IVS in the United States, although no associated lesions have been found in histopathology, suggesting a possible role of environmental factors.<xref rid="vetr5324-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="vetr5324-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="vetr5324-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> Vestibulocochlear nerve enhancement was found in three cats with IVS, which has not been previously reported in cats, although vestibular and facial nerve enhancement has been reported in dogs diagnosed with IVS. In canine PVS, enhancement of these cranial nerves was more common than in cats, regardless of the underlying cause.<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> It is possible that due to the smaller cranial nerve diameter in cats, MRI may lack sensitivity for detecting subtle cranial nerve changes in this species. Alternatively, it may simply be that these nerves are not frequently affected in cats with PVS.</p><p>Approximately 20% of cats in our study had Horner syndrome. In agreement with previous reports in cats and dogs, the presence of Horner syndrome was associated with a diagnosis of OMI.<xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr5324-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Horner syndrome in these cases is due to the interruption of the postganglionic oculosympathetic pathway. After leaving the cranial cervical ganglion, the postganglionic sympathetic fibres pass through the tympanic bulla and continue to the orbit to innervate the smooth muscle of the eyelid, periorbita and iris dilator muscle. It is therefore unsurprising that middle ear inflammation is frequently associated with Horner syndrome.<xref rid="vetr5324-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Cats seem to be more susceptible to Horner syndrome than dogs<xref rid="vetr5324-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>; Horner syndrome was present in 3.7‒16% of dogs diagnosed with PVS.<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> The incidence of Horner syndrome following bulla osteotomies is also significantly greater in cats compared to dogs.<xref rid="vetr5324-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="vetr5324-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="vetr5324-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="vetr5324-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> This may be related to the differences in the neuroanatomical structures of the tympanic bulla between these species. The feline ventral tympanic bulla is divided into a smaller dorsolateral and a larger ventromedial compartment by an incomplete thin bony septum. Postganglionic sympathetic fibres extend across the promontory and continue into the dorsolateral compartment through the septum.<xref rid="vetr5324-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Increased exposure or sensitivity of the postganglionic sympathetic fibres and the high prevalence of polyps that tend to severely affect the tympanic bulla are other possible reasons for the high frequency of Horner syndrome observed in cats.<xref rid="vetr5324-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="vetr5324-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> In contrast, only one of the cats diagnosed with IVS had Horner syndrome. Although Horner syndrome has been previously reported in some canine and feline IVS patients, the cause for this is yet unknown.<xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="vetr5324-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>
+</p><p>Twenty‐six cats had facial nerve paralysis. The presence of facial nerve paralysis was significantly associated with a diagnosis of OMI, which differs from a previous study in which there was no association between facial nerve deficits and diagnosis.<xref rid="vetr5324-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> The facial nerve emerges from the cranial cavity together with the vestibulocochlear nerve through the internal acoustic meatus. It then courses through the facial canal in the petrosal portion of the temporal bone. Facial neuropathy due to middle ear disease is common due to this canal lacking a bony wall in one of its portions adjacent to the middle ear.<xref rid="vetr5324-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="vetr5324-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref> In the present study, the majority of cases with vestibulocochlear nerve changes and all cases with facial nerve abnormalities on MRI were diagnosed with OMI, likely reflecting an extension of the inflammatory process. Only two cats diagnosed with IVS had facial nerve paralysis on presentation. Conversely, facial nerve paralysis has been found to be present in half of dogs presenting with PVS and was associated with IVS in the majority of these.<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Although concurrent facial neuropathy has been documented in 35‒67% of dogs with IVS,<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="vetr5324-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="vetr5324-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> this has only been reported previously in one cat.<xref rid="vetr5324-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Possible explanations for this include anatomical variations between the two species or canine and feline IVS being different entities. Similarly to what was seen in our feline population, acute vestibular conditions in people are not typically associated with facial nerve paralysis. These conditions mainly include benign positional paroxysmal vertigo, Ménière's disease and acute vestibular neuritis.<xref rid="vetr5324-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref>, <xref rid="vetr5324-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref>, <xref rid="vetr5324-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref> Fifteen percent of the human patients with idiopathic facial nerve paralysis or Bell's palsy have vestibular impairment only in the early stage.<xref rid="vetr5324-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>, <xref rid="vetr5324-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref>
+</p><p>Outcome information was obtained for 104 cats. Outcome data for cats with IVS and OMI were available in 12 and 88 cases, respectively. All cats with IVS showed partial or complete resolution of their clinical signs, while four cats with OMI did not improve. Persistent neurological deficits were also more common in patients diagnosed with OMI than in those with IVS. This differs from a previous study where the majority of cats with OMI recovered completely with medical treatment.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Interestingly, none of the cats in our study that did not recover had otogenic intracranial extension, although five of them had recurrence of clinical signs. The outcome for cats with OMI and meningeal enhancement has been described to be poorer than for those without meningeal enhancement.<xref rid="vetr5324-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Two cats included in our study had intracranial empyema; one recovered completely, while the other remained with a residual head tilt and facial nerve paralysis. Both cats had bulla osteotomies, and repeat imaging revealed that the intracranial lesions were resolving. Similarly, a previous study reported a better outcome in those cats with intracranial complications of OMI managed with VBO compared to the ones treated medically.<xref rid="vetr5324-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Twenty‐one patients with OMI had recurrence of vestibular signs. Within the group of cats with confirmed OMI recurrence, seven had initial surgery and four were treated medically, with or without myringotomy/ear flush. Unfortunately, the small number of recorded cases undergoing further investigations at the time of relapse is too low to draw conclusions about the best treatment options for OMI causing PVS. In cats with IVS, seven of 12 had a complete recovery and only one had recurrence of episodes, similar to previous reports in the literature.<xref rid="vetr5324-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="vetr5324-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> In canine IVS, relapses are more frequent and have been reported in 15‒20% of cases.<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="vetr5324-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+</p><p>Only four cats died due to their PVS, and two were euthanased after a diagnosis of neoplasia. Ear canal tumours are more aggressive in cats than they are in dogs<xref rid="vetr5324-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr5324-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Furthermore, neurological signs at the time of diagnosis have been associated with a poorer outcome in cats with tumours of the ear canal.<xref rid="vetr5324-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="vetr5324-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref> The most common persistent neurological deficit was head tilt, followed by ataxia. In dogs with PVS, head tilt and facial paresis are the most frequent persisting clinical signs, with a prevalence of approximately 30% for both neurological deficits.<xref rid="vetr5324-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</p><p>The limitations of the study were largely related to its retrospective nature and multicentre approach. There was no standardisation of the advanced imaging techniques, diagnostic tests or treatment methods used. The inclusion of cats that underwent solely CT may have overlooked inner ear and adjacent neural structure involvement, since MRI is preferable to CT for examining soft tissue components, including intralabyrinthine fluid.<xref rid="vetr5324-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="vetr5324-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> This is of particular significance for the investigations performed to reach a diagnosis of IVS. However, only one cat diagnosed with IVS underwent CT. Another limitation was the inclusion of cats without histopathological diagnosis; this is relevant for the cats that could have been incorrectly classified as having OMI with polyps instead of neoplasia. Follow‐up information was unavailable in a large number of cases; therefore, outcome and recurrence data could not be included in the statistical analysis. There was a larger proportion of IVS cats lost to follow‐up compared to OMI cases, which may have led to bias in the interpretation of the outcome results. Furthermore, follow‐up information was often based on clinical records and telephone conversations. Without direct neurological examination, mild residual neurological deficits could have been underestimated. Finally, this study only included referral populations, and it can be argued that less severe presentations, such as IVS cases with rapid improvement in clinical signs, may not be referred.</p><p>In conclusion, OMI is the most common condition in cats diagnosed with PVS. There is an association between this condition and younger age, longer duration of clinical signs, history of otitis externa or upper respiratory signs, facial neuropathy and Horner syndrome, which could help clinicians in predicting the most likely diagnosis for cats with PVS. The majority of cats diagnosed with PVS have a complete or partial recovery, although residual neurological deficits are common. Recurrence of signs is more frequent in cats with OMI than in those diagnosed with IVS.</p></sec><sec id="vetr5324-sec-0100"><title>AUTHOR CONTRIBUTIONS</title><p>
+<italic toggle="yes">Conceptualisation</italic>: Rita Gonçalves. <italic toggle="yes">Data collection</italic>: Jordina Caldero Carrete, Rita Gonçalves, Steven De Decker, Holger A. Volk, Rodrigo Gutierrez‐Quintana and Anna Morgana Mosel. <italic toggle="yes">Methodology and formal analysis</italic>: Jordina Caldero Carrete and Rita Gonçalves. <italic toggle="yes">Writing original draft</italic>: Jordina Caldero Carrete. <italic toggle="yes">Writing—review and editing</italic>: Jordina Caldero Carrete, Rita Gonçalves, Steven De Decker, Holger A. Volk, Rodrigo Gutierrez‐Quintana and Anna Morgana Mosel. All the authors have read and agreed to the published version of the manuscript.</p></sec><sec sec-type="COI-statement" id="vetr5324-sec-0110"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflicts of interest.</p></sec><sec id="vetr5324-sec-0120"><title>FUNDING INFORMATION</title><p>The authors received no specific funding for this work.</p></sec><sec id="vetr5324-sec-0150"><title>ETHICS STATEMENT</title><p>Ethical approval for the use of the clinical data was granted by the Ethics Committee of the University of Liverpool.</p></sec></body><back><sec sec-type="data-availability" id="vetr5324-sec-0140"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vetr5324-bibl-0001"><title>REFERENCES</title><ref id="vetr5324-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vetr5324-cite-0002">
+<string-name name-style="western">
+<surname>LeCouteur</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vernau</surname>
+<given-names>KM</given-names>
+</string-name>. <article-title>Feline vestibular disorders. Part I. Anatomy and clinical signs</article-title>. <source>J Feline Med Surg.</source>
+<year>1999</year>;<volume>1</volume>:<fpage>71</fpage>–<lpage>80</lpage>.<pub-id pub-id-type="pmid">11919020</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1098-612X(99)90063-3</pub-id><pub-id pub-id-type="pmcid">PMC10822464</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0002"><label>2</label><mixed-citation publication-type="book" id="vetr5324-cite-0003">
+<string-name name-style="western">
+<surname>De Lahunta</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glass</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kent</surname>
+<given-names>M</given-names>
+</string-name>. <part-title>Vestibular system: special proprioception</part-title>. In: <source>Veterinary neuroanatomy and clinical neurology</source>. Fifth edition. <publisher-loc>Philadelphia</publisher-loc>: <publisher-name>Elsevier</publisher-name>; <year>2020</year>. p. <fpage>345</fpage>–<lpage>373</lpage>.</mixed-citation></ref><ref id="vetr5324-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vetr5324-cite-0004">
+<string-name name-style="western">
+<surname>Rossmeisl</surname> Jr <given-names>JHJ</given-names>
+</string-name>. <article-title>Vestibular disease in dogs and cats</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2010</year>;4<volume>0</volume>:<fpage>81</fpage>–<lpage>100</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2009.09.007</pub-id><pub-id pub-id-type="pmid">19942058</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vetr5324-cite-0005">
+<string-name name-style="western">
+<surname>Kent</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Platt</surname>
+<given-names>SR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schatzberg</surname>
+<given-names>SJ</given-names>
+</string-name>. <article-title>The neurology of balance: function and dysfunction of the vestibular system in dogs and cats</article-title>. <source>Vet J.</source>
+<year>2010</year>;<volume>185</volume>:<fpage>247</fpage>–<lpage>258</lpage>.<pub-id pub-id-type="pmid">19944632</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2009.10.029</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vetr5324-cite-0006">
+<string-name name-style="western">
+<surname>Schunk</surname>
+<given-names>KL</given-names>
+</string-name>. <article-title>Disorders of the vestibular system</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>1988</year>;<volume>18</volume>:<fpage>641</fpage>–<lpage>665</lpage>.<pub-id pub-id-type="pmid">3289249</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(88)50060-8</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vetr5324-cite-0007">
+<string-name name-style="western">
+<surname>LeCouteur</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>Feline vestibular diseases—new developments</article-title>. <source>J Feline Med Surg.</source>
+<year>2003</year>;<volume>5</volume>:<fpage>101</fpage>–<lpage>108</lpage>.<pub-id pub-id-type="pmid">12670436</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1098-612X(02)00124-9</pub-id><pub-id pub-id-type="pmcid">PMC10822217</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vetr5324-cite-0008">
+<string-name name-style="western">
+<surname>Negrin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cherubini</surname>
+<given-names>GB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benigni</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adams</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Platt</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Clinical signs, magnetic resonance imaging findings and outcome in 77 cats with vestibular disease: a retrospective study</article-title>. <source>J Feline Med Surg.</source>
+<year>2010</year>;<volume>12</volume>:<fpage>291</fpage>–<lpage>299</lpage>.<pub-id pub-id-type="pmid">19932040</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2009.10.001</pub-id><pub-id pub-id-type="pmcid">PMC11135580</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vetr5324-cite-0009">
+<string-name name-style="western">
+<surname>Burke</surname>
+<given-names>EE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moise</surname>
+<given-names>NS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Lahunta</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Erb</surname>
+<given-names>HN</given-names>
+</string-name>. <article-title>Review of idiopathic feline vestibular syndrome in 75 cats</article-title>. <source>J Am Vet Med Assoc.</source>
+<year>1985</year>;<volume>187</volume>:<fpage>941</fpage>–<lpage>943</lpage>.<pub-id pub-id-type="pmid">4055520</pub-id>
+</mixed-citation></ref><ref id="vetr5324-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vetr5324-cite-0010">
+<string-name name-style="western">
+<surname>Grapes</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor‐Brown</surname>
+<given-names>FE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Decker</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Clinical reasoning in feline vestibular syndrome: which presenting features are the most important?</article-title>
+<source>J Feline Med Surg.</source>
+<year>2021</year>;<volume>23</volume>:<fpage>669</fpage>–<lpage>678</lpage>.<pub-id pub-id-type="pmid">33176542</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X20970869</pub-id><pub-id pub-id-type="pmcid">PMC10812200</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vetr5324-cite-0011">
+<string-name name-style="western">
+<surname>London</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dubilzeig</surname>
+<given-names>RR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vail</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogilvie</surname>
+<given-names>GK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hahn</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brewer</surname>
+<given-names>WG</given-names>
+</string-name>, et al. <article-title>Evaluation of dogs and cats with tumors of the ear canal: 145 cases (1978‒1992)</article-title>. <source>J Am Vet Med Assoc.</source>
+<year>1996</year>;<volume>208</volume>:<fpage>1413</fpage>–<lpage>1418</lpage>.<pub-id pub-id-type="pmid">8635990</pub-id>
+</mixed-citation></ref><ref id="vetr5324-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vetr5324-cite-0012">
+<string-name name-style="western">
+<surname>Dutil</surname>
+<given-names>GF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guevar</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schweizer</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roosje</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kajin</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, et al. <article-title>Otitis media and interna with or without polyps in cats: association between meningeal enhancement on postcontrast MRI, cerebrospinal fluid abnormalities, and clinician treatment choice and outcome</article-title>. <source>J Feline Med Surg.</source>
+<year>2022</year>;<volume>24</volume>:<fpage>481</fpage>–<lpage>489</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X221125573</pub-id><pub-id pub-id-type="pmcid">PMC10812352</pub-id><pub-id pub-id-type="pmid">36409551</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vetr5324-cite-0013">
+<string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>WB</given-names>
+</string-name>. <article-title>Vestibular dysfunction</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2000</year>;<volume>30</volume>:<fpage>227</fpage>–<lpage>249</lpage>.<pub-id pub-id-type="pmid">10680217</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(00)50011-4</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vetr5324-cite-0014">
+<string-name name-style="western">
+<surname>Cook</surname>
+<given-names>LB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bergman</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bahr</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boothe</surname>
+<given-names>HW</given-names>
+</string-name>. <article-title>Inflammatory polyp in the middle ear with secondary suppurative meningoencephalitis in a cat</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2003</year>;<volume>44</volume>:<fpage>648</fpage>–<lpage>651</lpage>.<pub-id pub-id-type="pmid">14703245</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2003.tb00525.x</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vetr5324-cite-0015">
+<string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sibbing</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Priestnall</surname>
+<given-names>SL</given-names>
+</string-name>. <article-title>Pathologic basis for rim enhancement observed in computed tomographic images of feline nasopharyngeal polyps</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2016</year>;<volume>57</volume>:<fpage>130</fpage>–<lpage>136</lpage>.<pub-id pub-id-type="pmid">26763944</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vru.12335</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vetr5324-cite-0016">
+<string-name name-style="western">
+<surname>Greci</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vernia</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mortellaro</surname>
+<given-names>CM</given-names>
+</string-name>. <article-title>Per‐endoscopic trans‐tympanic traction for the management of feline aural inflammatory polyps: a case review of 37 cats</article-title>. <source>J Feline Med Surg.</source>
+<year>2014</year>;<volume>16</volume>:<fpage>645</fpage>–<lpage>650</lpage>.<pub-id pub-id-type="pmid">24366845</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X13516620</pub-id><pub-id pub-id-type="pmcid">PMC11164151</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vetr5324-cite-0017">
+<string-name name-style="western">
+<surname>Fan</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Lorimier</surname>
+<given-names>L‐P</given-names>
+</string-name>. <article-title>Inflammatory polyps and aural neoplasia</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2004</year>;<volume>34</volume>:<fpage>489</fpage>–<lpage>509</lpage>.<pub-id pub-id-type="pmid">15062621</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2003.10.008</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vetr5324-cite-0018">
+<string-name name-style="western">
+<surname>Garosi</surname>
+<given-names>LS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lowrie</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swinbourne</surname>
+<given-names>NF</given-names>
+</string-name>. <article-title>Neurological manifestations of ear disease in dogs and cats</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2012</year>;<volume>42</volume>:<fpage>1143</fpage>–<lpage>1160</lpage>.<pub-id pub-id-type="pmid">23122174</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2012.08.006</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0018"><label>18</label><mixed-citation publication-type="book" id="vetr5324-cite-0019">
+<string-name name-style="western">
+<surname>Whitney</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coates</surname>
+<given-names>JR</given-names>
+</string-name>. <part-title>Cerebrospinal fluid analysis in the dog and cat</part-title>. In: Sharkey LC, Radin MJ, Seelig D, editors.<source>Veterinary cytology</source>. <publisher-loc>New Jersey</publisher-loc>: <publisher-name>Wiley</publisher-name>; <year>2020</year>. p. <fpage>638</fpage>–<lpage>654</lpage>.</mixed-citation></ref><ref id="vetr5324-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vetr5324-cite-0020">
+<string-name name-style="western">
+<surname>Brame</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cain</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Chronic otitis in cats: clinical management of primary, predisposing and perpetuating factors</article-title>. <source>J Feline Med Surg.</source>
+<year>2021</year>;<volume>23</volume>:<fpage>433</fpage>–<lpage>446</lpage>.<pub-id pub-id-type="pmid">33896249</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X211007072</pub-id><pub-id pub-id-type="pmcid">PMC10741284</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vetr5324-cite-0021">
+<string-name name-style="western">
+<surname>Gotthelf</surname>
+<given-names>LN</given-names>
+</string-name>. <article-title>Diagnosis and treatment of otitis media in dogs and cats</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2004</year>;<volume>34</volume>:<fpage>469</fpage>–<lpage>487</lpage>.<pub-id pub-id-type="pmid">15062620</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2003.10.007</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vetr5324-cite-0022">
+<string-name name-style="western">
+<surname>Vernau</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LeCouteur</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>Feline vestibular disorders. Part II. Diagnostic approach and differential diagnosis</article-title>. <source>J Feline Med Surg.</source>
+<year>1999</year>;<volume>1</volume>:<fpage>81</fpage>–<lpage>88</lpage>.<pub-id pub-id-type="pmid">11919021</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1098-612X(99)90064-5</pub-id><pub-id pub-id-type="pmcid">PMC7129052</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vetr5324-cite-0023">
+<string-name name-style="western">
+<surname>Bischoff</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kneller</surname>
+<given-names>SK</given-names>
+</string-name>. <article-title>Diagnostic imaging of the canine and feline ear</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2004</year>;<volume>34</volume>:<fpage>437</fpage>–<lpage>458</lpage>.<pub-id pub-id-type="pmid">15062618</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2003.10.013</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vetr5324-cite-0024">
+<string-name name-style="western">
+<surname>Everest</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monteith</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaitero</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Samarani</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Suppression of inner ear signal intensity on fluid‐attenuated inversion recovery magnetic resonance imaging in cats with vestibular disease</article-title>. <source>J Feline Med Surg.</source>
+<year>2023</year>;<volume>25</volume>:<elocation-id>1098612×231168001</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X231168001</pub-id><pub-id pub-id-type="pmcid">PMC10811974</pub-id><pub-id pub-id-type="pmid">37102785</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vetr5324-cite-0025">
+<string-name name-style="western">
+<surname>Allgoewer</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmitz</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Magnetic resonance imaging of the normal and diseased feline middle ear</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2000</year>;<volume>41</volume>:<fpage>413</fpage>–<lpage>418</lpage>.<pub-id pub-id-type="pmid">11052363</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2000.tb01863.x</pub-id><pub-id pub-id-type="pmcid">PMC7169331</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vetr5324-cite-0026">
+<string-name name-style="western">
+<surname>Garosi</surname>
+<given-names>LS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dennis</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwarz</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Review of diagnostic imaging of ear diseases in the dog and cat</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2003</year>;<volume>44</volume>:<fpage>137</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="pmid">12718347</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2003.tb01262.x</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vetr5324-cite-0027">
+<string-name name-style="western">
+<surname>Shanaman</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seiler</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holt</surname>
+<given-names>DE</given-names>
+</string-name>. <article-title>Prevalence of clinical and subclinical middle ear disease in cats undergoing computed tomographic scans of the head</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2012</year>;<volume>53</volume>:<fpage>76</fpage>–<lpage>79</lpage>.<pub-id pub-id-type="pmid">22092494</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2011.01873.x</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vetr5324-cite-0028">
+<string-name name-style="western">
+<surname>Benigni</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Diagnostic imaging of ear disease in the dog and cat</article-title>. <source>In Pract.</source>
+<year>2006</year>;<volume>28</volume>:<fpage>122</fpage>–<lpage>130</lpage>.</mixed-citation></ref><ref id="vetr5324-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vetr5324-cite-0029">
+<string-name name-style="western">
+<surname>Muilenburg</surname>
+<given-names>RK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fry</surname>
+<given-names>TR</given-names>
+</string-name>. <article-title>Feline nasopharyngeal polyps</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2002</year>;<volume>32</volume>:<fpage>839</fpage>–<lpage>849</lpage>.<pub-id pub-id-type="pmid">12148313</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(02)00024-4</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vetr5324-cite-0030">
+<string-name name-style="western">
+<surname>Tanaka</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akiyoshi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mie</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nishida</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>MRI findings, including diffusion‐weighted imaging and apparent diffusion coefficient value, in two cats with nasopharyngeal polyps and one cat with lymphoma</article-title>. <source>JFMS Open Rep.</source>
+<year>2018</year>;<volume>4</volume>:<elocation-id>2055116918812254</elocation-id>.<pub-id pub-id-type="pmid">30505455</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/2055116918812254</pub-id><pub-id pub-id-type="pmcid">PMC6259073</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vetr5324-cite-0031">
+<string-name name-style="western">
+<surname>Greci</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mortellaro</surname>
+<given-names>CM</given-names>
+</string-name>. <article-title>Management of otic and nasopharyngeal, and nasal polyps in cats and dogs</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2016</year>;<volume>46</volume>:<fpage>643</fpage>–<lpage>661</lpage>.<pub-id pub-id-type="pmid">26947114</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2016.01.004</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vetr5324-cite-0032">
+<string-name name-style="western">
+<surname>Orlandi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutierrez‐Quintana</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carletti</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brocal</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silva</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Clinical signs, MRI findings and outcome in dogs with peripheral vestibular disease: a retrospective study</article-title>. <source>BMC Vet Res.</source>
+<year>2020</year>;<volume>16</volume>:<fpage>159</fpage>.<pub-id pub-id-type="pmid">32450859</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-020-02366-8</pub-id><pub-id pub-id-type="pmcid">PMC7249679</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vetr5324-cite-0033">
+<string-name name-style="western">
+<surname>Fraser</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Long</surname>
+<given-names>SN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>le Chevoir</surname>
+<given-names>MA</given-names>
+</string-name>. <article-title>Concurrent idiopathic vestibular syndrome and facial nerve paralysis in a cat</article-title>. <source>Aust Vet J.</source>
+<year>2015</year>;<volume>93</volume>:<fpage>252</fpage>–<lpage>254</lpage>.<pub-id pub-id-type="pmid">26113351</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/avj.12338</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vetr5324-cite-0034">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gonçalves</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McConnell</surname>
+<given-names>JF</given-names>
+</string-name>. <article-title>Sensitivity and specificity of MRI for detecting facial nerve abnormalities in dogs with facial neuropathy</article-title>. <source>Vet Rec.</source>
+<year>2012</year>;<volume>171</volume>:<fpage>349</fpage>.<pub-id pub-id-type="pmid">22872128</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.100877</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vetr5324-cite-0035">
+<string-name name-style="western">
+<surname>Harrison</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grapes</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Decker</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Clinical reasoning in canine vestibular syndrome: which presenting factors are important?</article-title>
+<source>Vet Rec.</source>
+<year>2021</year>;<volume>188</volume>:<elocation-id>e61</elocation-id>.<pub-id pub-id-type="pmid">33739504</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vetr.61</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vetr5324-cite-0036">
+<string-name name-style="western">
+<surname>Bongartz</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nessler</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maiolini</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stein</surname>
+<given-names>VM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tipold</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bathen‐Nöthen</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Vestibular disease in dogs: association between neurological examination, MRI lesion localisation and outcome</article-title>. <source>J Small Anim Pract.</source>
+<year>2020</year>;<volume>61</volume>:<fpage>57</fpage>–<lpage>63</lpage>.<pub-id pub-id-type="pmid">31515806</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.13070</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vetr5324-cite-0037">
+<string-name name-style="western">
+<surname>Klose</surname>
+<given-names>TC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacPhail</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schultheiss</surname>
+<given-names>PC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosychuk</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hawley</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lappin</surname>
+<given-names>MR</given-names>
+</string-name>. <article-title>Prevalence of select infectious agents in inflammatory aural and nasopharyngeal polyps from client‐owned cats</article-title>. <source>J Feline Med Surg.</source>
+<year>2010</year>;<volume>12</volume>:<fpage>769</fpage>–<lpage>774</lpage>.<pub-id pub-id-type="pmid">20850367</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2010.05.013</pub-id><pub-id pub-id-type="pmcid">PMC11135514</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vetr5324-cite-0038">
+<string-name name-style="western">
+<surname>Swales</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foster</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barnard</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Retrospective study of the presentation, diagnosis and management of 16 cats with otitis media not due to nasopharyngeal polyp</article-title>. <source>J Feline Med Surg.</source>
+<year>2018</year>;<volume>20</volume>:<fpage>1082</fpage>–<lpage>1086</lpage>.<pub-id pub-id-type="pmid">29235932</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X17746282</pub-id><pub-id pub-id-type="pmcid">PMC11104215</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vetr5324-cite-0039">
+<string-name name-style="western">
+<surname>Hoppers</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>May</surname>
+<given-names>ER</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frank</surname>
+<given-names>LA</given-names>
+</string-name>. <article-title>Feline bilateral inflammatory aural polyps: a descriptive retrospective study</article-title>. <source>Vet Dermatol.</source>
+<year>2020</year>;<volume>31</volume>:<fpage>385</fpage>‐<lpage>e102</lpage>.<pub-id pub-id-type="pmid">32794342</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vde.12877</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vetr5324-cite-0040">
+<string-name name-style="western">
+<surname>Moore</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bentley</surname>
+<given-names>RT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carrera‐Justiz</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foss</surname>
+<given-names>KD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>da Costa</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cook</surname>
+<given-names>LB</given-names>
+</string-name>. <article-title>Clinical features and short‐term outcome of presumptive intracranial complications associated with otitis media/interna: a multi‐center retrospective study of 19 cats (2009–2017)</article-title>. <source>J Feline Med Surg.</source>
+<year>2019</year>;<volume>21</volume>:<fpage>148</fpage>–<lpage>155</lpage>.<pub-id pub-id-type="pmid">29667535</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X18764582</pub-id><pub-id pub-id-type="pmcid">PMC10814610</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vetr5324-cite-0041">
+<string-name name-style="western">
+<surname>Mellema</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Samii</surname>
+<given-names>VF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vernau</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LeCouteur</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>Meningeal enhancement on magnetic resonance imaging in 15 dogs and 3 cats</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2002</year>;<volume>43</volume>:<fpage>10</fpage>–<lpage>15</lpage>.<pub-id pub-id-type="pmid">11866038</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2002.tb00435.x</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vetr5324-cite-0042">
+<string-name name-style="western">
+<surname>Sturges</surname>
+<given-names>BK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dickinson</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kortz</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berry</surname>
+<given-names>WL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vernau</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wisner</surname>
+<given-names>ER</given-names>
+</string-name>, et al. <article-title>Clinical signs, magnetic resonance imaging features, and outcome after surgical and medical treatment of otogenic intracranial infection in 11 cats and 4 dogs</article-title>. <source>J Vet Intern Med.</source>
+<year>2006</year>;<volume>20</volume>:<fpage>648</fpage>–<lpage>656</lpage>.<pub-id pub-id-type="pmid">16734103</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2006)20[648:csmrif]2.0.co;2</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vetr5324-cite-0043">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drees</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szladovits</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beltran</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Comparison of medical and/or surgical management of 23 cats with intracranial empyema or abscessation</article-title>. <source>J Feline Med Surg.</source>
+<year>2019</year>;<volume>21</volume>:<fpage>566</fpage>–<lpage>574</lpage>.<pub-id pub-id-type="pmid">30106317</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X18792657</pub-id><pub-id pub-id-type="pmcid">PMC10814531</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vetr5324-cite-0044">
+<string-name name-style="western">
+<surname>Boudreau</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dominguez</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levine</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mankin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voges</surname>
+<given-names>AK</given-names>
+</string-name>, et al. <article-title>Reliability of interpretation of neurologic examination findings for the localization of vestibular dysfunction in dogs</article-title>. <source>J Am Vet Med Assoc.</source>
+<year>2018</year>;<volume>252</volume>:<fpage>830</fpage>–<lpage>838</lpage>.<pub-id pub-id-type="pmid">29553894</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.252.7.830</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vetr5324-cite-0045">
+<string-name name-style="western">
+<surname>Danciu</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szladovits</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crawford</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ognean</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Decker</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Cerebrospinal fluid analysis lacks diagnostic specificity in dogs with vestibular disease</article-title>. <source>Vet Rec.</source>
+<year>2021</year>;<volume>189</volume>:<elocation-id>e557</elocation-id>.<pub-id pub-id-type="pmid">34101197</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/vetr.557</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vetr5324-cite-0046">
+<string-name name-style="western">
+<surname>Jeandel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thibaud</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blot</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Facial and vestibular neuropathy of unknown origin in 16 dogs</article-title>. <source>J Small Anim Pract.</source>
+<year>2016</year>;<volume>57</volume>:<fpage>74</fpage>–<lpage>78</lpage>.<pub-id pub-id-type="pmid">27168487</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jsap.12428</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vetr5324-cite-0047">
+<string-name name-style="western">
+<surname>Mertens</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schenk</surname>
+<given-names>HC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>. <article-title>Current definition, diagnosis, and treatment of canine and feline idiopathic vestibular syndrome</article-title>. <source>Front Vet Sci.</source>
+<year>2023</year>;<volume>10</volume>:<elocation-id>1263976</elocation-id>.<pub-id pub-id-type="pmid">37808104</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2023.1263976</pub-id><pub-id pub-id-type="pmcid">PMC10556701</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vetr5324-cite-0048">
+<string-name name-style="western">
+<surname>Glass</surname>
+<given-names>EN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cometta</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DeLahunta</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Center</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kent</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Clinical and clinicopathologic features in 11 cats with <italic toggle="yes">C</italic>
+<italic toggle="yes">uterebra</italic> larvae myiasis of the central nervous system</article-title>. <source>J Vet Intern Med.</source>
+<year>1998</year>;<volume>12</volume>:<fpage>365</fpage>–<lpage>368</lpage>.<pub-id pub-id-type="pmid">9773413</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.1998.tb02136.x</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="vetr5324-cite-0049">
+<string-name name-style="western">
+<surname>Kennis</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>Feline otitis: diagnosis and treatment</article-title>. <source>Vet Clin North Am Small Anim Pract.</source>
+<year>2013</year>;<volume>43</volume>:<fpage>51</fpage>–<lpage>56</lpage>.<pub-id pub-id-type="pmid">23182324</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2012.09.009</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="vetr5324-cite-0050">
+<string-name name-style="western">
+<surname>Spivack</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elkins</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>GE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lantz</surname>
+<given-names>GC</given-names>
+</string-name>. <article-title>Postoperative complications following TECA‐LBO in the dog and cat</article-title>. <source>J Am Anim Hosp Assoc.</source>
+<year>2013</year>;<volume>49</volume>:<fpage>160</fpage>–<lpage>168</lpage>.<pub-id pub-id-type="pmid">23535749</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5326/JAAHA-MS-5738</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="vetr5324-cite-0051">
+<string-name name-style="western">
+<surname>Bacon</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilbert</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bostock</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>
+<given-names>RAS</given-names>
+</string-name>. <article-title>Total ear canal ablation in the cat: indications, morbidity and long‐term survival</article-title>. <source>J Small Anim Pract.</source>
+<year>2003</year>;<volume>44</volume>:<fpage>430</fpage>–<lpage>434</lpage>.<pub-id pub-id-type="pmid">14582656</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2003.tb00101.x</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="vetr5324-cite-0052">
+<string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Management of inflammatory polyps in 37 cats</article-title>. <source>Vet Rec.</source>
+<year>2000</year>;<volume>147</volume>:<fpage>684</fpage>–<lpage>687</lpage>.<pub-id pub-id-type="pmid">11132674</pub-id>
+</mixed-citation></ref><ref id="vetr5324-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="vetr5324-cite-0053">
+<string-name name-style="western">
+<surname>Anders</surname>
+<given-names>BB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoelzler</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scavelli</surname>
+<given-names>TD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fulcher</surname>
+<given-names>RP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bastian</surname>
+<given-names>RP</given-names>
+</string-name>. <article-title>Analysis of auditory and neurologic effects associated with ventral bulla osteotomy for removal of inflammatory polyps or nasopharyngeal masses in cats</article-title>. <source>J Am Vet Med Assoc.</source>
+<year>2008</year>;<volume>233</volume>:<fpage>580</fpage>–<lpage>585</lpage>.<pub-id pub-id-type="pmid">18710312</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.233.4.580</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="vetr5324-cite-0054">
+<string-name name-style="western">
+<surname>Oliveira</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Brien</surname>
+<given-names>RT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matheson</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carrera</surname>
+<given-names>I</given-names>
+</string-name>. <article-title>Computed tomographic features of feline nasopharyngeal polyps</article-title>. <source>Vet Radiol Ultrasound.</source>
+<year>2012</year>;<volume>53</volume>:<fpage>406</fpage>–<lpage>411</lpage>.<pub-id pub-id-type="pmid">22548247</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1740-8261.2012.01931.x</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="vetr5324-cite-0055">
+<string-name name-style="western">
+<surname>Garosi</surname>
+<given-names>LS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dennis</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Penderis</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Targett</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cappello</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Results of magnetic resonance imaging in dogs with vestibular disorders: 85 cases (1996–1999)</article-title>. <source>J Am Vet Med Assoc.</source>
+<year>2001</year>;<volume>218</volume>:<fpage>385</fpage>–<lpage>391</lpage>.<pub-id pub-id-type="pmid">11201565</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2001.218.385</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="vetr5324-cite-0056">
+<string-name name-style="western">
+<surname>Sula</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Njaa</surname>
+<given-names>BL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Payton</surname>
+<given-names>ME</given-names>
+</string-name>. <article-title>Histologic characterization of the cat middle ear: in sickness and in health</article-title>. <source>Vet Pathol.</source>
+<year>2014</year>;<volume>51</volume>:<fpage>951</fpage>–<lpage>967</lpage>.<pub-id pub-id-type="pmid">24280942</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985813511125</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="vetr5324-cite-0057">
+<string-name name-style="western">
+<surname>Thai‐Van</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bounaix</surname>
+<given-names>M‐J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fraysse</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Menière's disease: pathophysiology and treatment</article-title>. <source>Drugs.</source>
+<year>2001</year>;<volume>61</volume>:<fpage>1089</fpage>–<lpage>1102</lpage>.<pub-id pub-id-type="pmid">11465871</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2165/00003495-200161080-00005</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="vetr5324-cite-0058">
+<string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>JS</given-names>
+</string-name>. <article-title>Vestibular neuritis</article-title>. <source>Semin Neurol.</source>
+<year>2013</year>;<volume>33</volume>:<fpage>185</fpage>–<lpage>194</lpage>.<pub-id pub-id-type="pmid">24057821</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0033-1354598</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="vetr5324-cite-0059">
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>DJ</given-names>
+</string-name>. <article-title>The evolutionary hypothesis of benign paroxysmal positional vertigo</article-title>. <source>Med Hypotheses.</source>
+<year>2020</year>;<volume>134</volume>:<elocation-id>109445</elocation-id>.<pub-id pub-id-type="pmid">31669757</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.mehy.2019.109445</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="vetr5324-cite-0060">
+<string-name name-style="western">
+<surname>Song</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shin</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>HY</given-names>
+</string-name>. <article-title>Clinical characteristics of dizziness associated with acute peripheral facial palsy</article-title>. <source>J Audiol Otol.</source>
+<year>2018</year>;<volume>22</volume>:<fpage>148</fpage>–<lpage>153</lpage>.<pub-id pub-id-type="pmid">29656635</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7874/jao.2017.00374</pub-id><pub-id pub-id-type="pmcid">PMC6103497</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="vetr5324-cite-0061">
+<string-name name-style="western">
+<surname>Rauchbach</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>May</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stroud</surname>
+<given-names>MH</given-names>
+</string-name>. <article-title>Vestibular involvement in Bell's palsy</article-title>. <source>Laryngoscope.</source>
+<year>1975</year>;<volume>85</volume>:<fpage>1396</fpage>–<lpage>1398</lpage>.<pub-id pub-id-type="pmid">1160470</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1288/00005537-197508000-00017</pub-id></mixed-citation></ref><ref id="vetr5324-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="vetr5324-cite-0062">
+<string-name name-style="western">
+<surname>Trevor</surname>
+<given-names>PB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>RA</given-names>
+</string-name>. <article-title>Tympanic bulla osteotomy for treatment of middle‐ear disease in cats: 19 cases (1984‒1991)</article-title>. <source>J Am Vet Med Assoc.</source>
+<year>1993</year>;<volume>202</volume>:<fpage>123</fpage>–<lpage>128</lpage>.<pub-id pub-id-type="pmid">8420899</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

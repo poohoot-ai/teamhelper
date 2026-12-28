@@ -1,0 +1,703 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J. Vet. Intern. Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6766499</article-id><article-id pub-id-type="pmcid-ver">PMC6766499.1</article-id><article-id pub-id-type="pmcaid">6766499</article-id><article-id pub-id-type="pmcaiid">6766499</article-id><article-id pub-id-type="pmid">31400046</article-id><article-id pub-id-type="doi">10.1111/jvim.15594</article-id><article-id pub-id-type="publisher-id">JVIM15594</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SMALL ANIMAL</subject><subj-group subj-group-type="heading"><subject>Standard Articles</subject><subj-group subj-group-type="heading"><subject>Nephrology/Urology</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>A prospective randomized study of efficacy of 2 treatment protocols in preventing recurrence of clinical signs in 51 male cats with obstructive idiopathic cystitis</article-title><alt-title alt-title-type="left-running-head">Nivy et al.</alt-title></title-group><contrib-group><contrib id="jvim15594-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Nivy</surname><given-names initials="R">Ran</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5523-6411</contrib-id><xref ref-type="aff" rid="jvim15594-aff-0001">
+<sup>1</sup>
+</xref><address><email>rannivy1@gmail.com</email></address></contrib><contrib id="jvim15594-cr-0002" contrib-type="author"><name name-style="western"><surname>Segev</surname><given-names initials="G">Gilad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4714-3159</contrib-id><xref ref-type="aff" rid="jvim15594-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15594-cr-0003" contrib-type="author"><name name-style="western"><surname>Rimer</surname><given-names initials="D">Dar</given-names></name><xref ref-type="aff" rid="jvim15594-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15594-cr-0004" contrib-type="author"><name name-style="western"><surname>Bruchim</surname><given-names initials="Y">Yaron</given-names></name><xref ref-type="aff" rid="jvim15594-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15594-cr-0005" contrib-type="author"><name name-style="western"><surname>Aroch</surname><given-names initials="I">Itamar</given-names></name><xref ref-type="aff" rid="jvim15594-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim15594-cr-0006" contrib-type="author"><name name-style="western"><surname>Mazaki‐Tovi</surname><given-names initials="M">Michal</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6193-5817</contrib-id><xref ref-type="aff" rid="jvim15594-aff-0001">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jvim15594-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Veterinary Teaching Hospital and Koret School of Veterinary Medicine</named-content>
+<institution>The Hebrew University of Jerusalem</institution>
+<named-content content-type="city">Rehovot</named-content>
+<country country="IL">Israel</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Ran Nivy, Koret School of Veterinary Medicine, The Hebrew University of Jerusalem, P.O. Box 12, Rehovot 761001, Israel.<break/>
+Email: <email>rannivy1@gmail.com</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>10</day><month>8</month><year>2019</year></pub-date><pub-date pub-type="ppub"><season>Sep-Oct</season><year>2019</year></pub-date><volume>33</volume><issue>5</issue><issue-id pub-id-type="pmc-issue-id">342909</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v33.5</issue-id><fpage>2117</fpage><lpage>2123</lpage><history><date date-type="received"><day>20</day><month>1</month><year>2019</year></date><date date-type="accepted"><day>01</day><month>8</month><year>2019</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>09</month><year>2019</year></date></event><event event-type="pmc-live"><date><day>30</day><month>09</month><year>2019</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2020-02-06 14:56:34.137"><day>06</day><month>02</month><year>2020</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2019 The Authors. <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals, Inc. on behalf of the American College of Veterinary Internal Medicine.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-33-2117.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-33-2117.pdf"/><abstract><title>Abstract</title><sec id="jvim15594-sec-0001"><title>Background</title><p>Urethral obstruction (UO) is a common complication of feline idiopathic cystitis (FIC). Robust treatment recommendations to prevent its recurrence are scarce.</p></sec><sec id="jvim15594-sec-0002"><title>Objectives</title><p>To evaluate meloxicam treatment for prevention of clinical recrudescence in male cats with obstructive FIC.</p></sec><sec id="jvim15594-sec-0003"><title>Animals</title><p>Fifty‐one client‐owned cats.</p></sec><sec id="jvim15594-sec-0004"><title>Methods</title><p>Prospective, randomized clinical trial. Every male cat with FIC‐associated UO was deemed eligible for the study and was recruited during hospitalization. After discharge, cats were treated with phenoxybenzamine and alprazolam for 2 weeks, with (24 cats) or without (27 cats) low‐dose meloxicam (0.025 mg/kg/day PO) and monitored for 6 months.</p></sec><sec id="jvim15594-sec-0005"><title>Results</title><p>Cumulative number (%) of cats with recurrent UO at 10 days, 1‐, 2‐, and 6‐months after discharge was 1 (2%), 2 (4%), 4 (8%), and 8 (16%), respectively. Overall, 12 (24%) cats experienced signs of recurrent FIC within 6 months, with (8 cats) or without (4 cats) concurrent UO. No difference in the cumulative incidence of UO within 6 months was detected with addition of meloxicam (odds ratio [95% confidence interval], 0.63 [0.13‐2.97]; <italic toggle="yes">P</italic> = .70). All cats were alive at 6 months.</p></sec><sec id="jvim15594-sec-0006"><title>Conclusions and Clinical Importance</title><p>No clinical benefit was detected with the addition of low‐dose meloxicam to phenoxybenzamine and alprazolam treatment for 2 weeks after discharge. Nevertheless, this study was underpowered to identify potential differences, and its findings must be corroborated in larger studies.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim15594-kwd-0001">diet</kwd><kwd id="jvim15594-kwd-0002">heart rate</kwd><kwd id="jvim15594-kwd-0003">hyperkalemia</kwd><kwd id="jvim15594-kwd-0004">meloxicam</kwd><kwd id="jvim15594-kwd-0005">urinary obstruction</kwd></kwd-group><counts><fig-count count="0"/><table-count count="2"/><page-count count="7"/><word-count count="6460"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>component-id</meta-name><meta-value>jvim15594</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September/October 2019</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_NLMPMC version:5.6.9 mode:remove_FC converted:30.09.2019</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim15594-cit-9001">
+<string-name name-style="western">
+<surname>Nivy</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Segev</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rimer</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bruchim</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aroch</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazaki‐Tovi</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>A prospective randomized study of efficacy of 2 treatment protocols in preventing recurrence of clinical signs in 51 male cats with obstructive idiopathic cystitis</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2019</year>;<volume>33</volume>:<fpage>2117</fpage>–<lpage>2123</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.15594</pub-id>
+<pub-id pub-id-type="pmcid">PMC6766499</pub-id><pub-id pub-id-type="pmid">31400046</pub-id></mixed-citation>
+</p><fn-group id="jvim15594-ntgp-0501"><fn id="jvim15594-note-0901"><p>[Correction added on 15 August 2019, after first online publication: in the result section of Abstract, “No difference in the cumulative incidence of UO within 6 months was detected with addition of meloxicam (odds ration [95% confidence interval], 0.63 [0.13‐2.97]; P = .07)” was corrected to “No difference in the cumulative incidence of UO within 6 months was detected with addition of meloxicam (odds ratio [95% confidence interval], 0.63 [0.13‐2.97]; P = .70)” and in the second paragraph of Section 2.4, Statistical analysis, “a risk ratio of 5, 19 cats in each group are required to demonstrate a difference with 95% statistical confidence and a power of 80%” corrected to “a risk ratio of 0.2, 19 cats in each group are required to demonstrate a difference with 95% statistical confidence and a power of 80%”]</p></fn></fn-group></notes></front><body><def-list list-content="abbreviations" id="jvim15594-lp-0001"><title>Abbreviations</title><def-item><term id="jvim15594-li-0001">CKD</term><def id="jvim15594-li-0002"><p>chronic kidney disease</p></def></def-item><def-item><term id="jvim15594-li-0003">COX</term><def id="jvim15594-li-0004"><p>cyclooxygenase</p></def></def-item><def-item><term id="jvim15594-li-0005">FIC</term><def id="jvim15594-li-0006"><p>feline idiopathic cystitis</p></def></def-item><def-item><term id="jvim15594-li-0007">HR</term><def id="jvim15594-li-0008"><p>heart rate</p></def></def-item><def-item><term id="jvim15594-li-0009">IQR</term><def id="jvim15594-li-0010"><p>interquartile range</p></def></def-item><def-item><term id="jvim15594-li-0011">LUT</term><def id="jvim15594-li-0012"><p>lower urinary tract</p></def></def-item><def-item><term id="jvim15594-li-0013">ROC</term><def id="jvim15594-li-0014"><p>receiver operator characteristics</p></def></def-item><def-item><term id="jvim15594-li-0015">rUO</term><def id="jvim15594-li-0016"><p>recurrent urethral obstruction</p></def></def-item><def-item><term id="jvim15594-li-0017">UB</term><def id="jvim15594-li-0018"><p>urinary bladder</p></def></def-item></def-list><sec id="jvim15594-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Feline idiopathic cystitis (FIC) accounts for up to 55% to 65% of lower urinary tract (LUT) diseases in cats.<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0002" ref-type="ref">2</xref> A plethora of risk factors and purported physiological and behavioral alterations have been associated with FIC, but robust evidence regarding its pathogenesis is lacking, and the underlying causes of this noninfectious, inflammatory disease remain poorly elucidated.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Published risk factors include environmental and husbandry factors, such as indoor lifestyle,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0004" ref-type="ref">4</xref>, <xref rid="jvim15594-bib-0005" ref-type="ref">5</xref> type of litter,<xref rid="jvim15594-bib-0004" ref-type="ref">4</xref> dry diet,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0006" ref-type="ref">6</xref> cohabitation with additional cats,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0004" ref-type="ref">4</xref> conflict with other cats,<xref rid="jvim15594-bib-0007" ref-type="ref">7</xref> and lack of environmental enrichment,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> in addition to age and obesity.<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0006" ref-type="ref">6</xref>, <xref rid="jvim15594-bib-0007" ref-type="ref">7</xref>, <xref rid="jvim15594-bib-0008" ref-type="ref">8</xref> Neuroendocrine derangements, including increased systemic and localized sympathetic activity vis‐à‐vis suppressed hypothalamic‐pituitary‐adrenal response,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0009" ref-type="ref">9</xref> and increased responsiveness to muscarinic stimulation<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> have also been implicated in the pathogenesis of FIC. However, barring 1 study, where experimentally induced stress engendered increased urinary bladder (UB) permeability,<xref rid="jvim15594-bib-0009" ref-type="ref">9</xref> direct evidence between stress, abnormal neuroendocrine responses, and UB lesions is lacking.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>
+</p><p>Irrespective of its etiology, FIC is associated with UB inflammation, manifested by gross cystoscopic changes,<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0010" ref-type="ref">10</xref> increased urinary leukocyte and inflammatory protein concentrations,<xref rid="jvim15594-bib-0011" ref-type="ref">11</xref>, <xref rid="jvim15594-bib-0012" ref-type="ref">12</xref>, <xref rid="jvim15594-bib-0013" ref-type="ref">13</xref> decreased urinary glycosaminoglycan concentration and ulceration, and increased permeability of UB uroepithelium.<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Additionally, increased urethral pressure and spasm might contribute to clinical signs.<xref rid="jvim15594-bib-0014" ref-type="ref">14</xref>
+</p><p>The nebulous pathogenesis of FIC, lack of known etiologies, and its self‐limiting nature preclude tailoring specific, effective treatment.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Only diet regime has been associated with improved outcome and reduction of recurrent episodes in 1 prospective, randomized trial.<xref rid="jvim15594-bib-0015" ref-type="ref">15</xref> Additional treatments, including environmental enrichment,<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0016" ref-type="ref">16</xref> stress reduction,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref> promoting urethral relaxation,<xref rid="jvim15594-bib-0017" ref-type="ref">17</xref>, <xref rid="jvim15594-bib-0018" ref-type="ref">18</xref>, <xref rid="jvim15594-bib-0019" ref-type="ref">19</xref> and pain management<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0020" ref-type="ref">20</xref> are often advocated, notwithstanding a lack of high‐grade supportive evidence.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Feline pheromones<xref rid="jvim15594-bib-0021" ref-type="ref">21</xref> and glycosaminoglycans,<xref rid="jvim15594-bib-0022" ref-type="ref">22</xref>, <xref rid="jvim15594-bib-0023" ref-type="ref">23</xref>, <xref rid="jvim15594-bib-0024" ref-type="ref">24</xref>, <xref rid="jvim15594-bib-0025" ref-type="ref">25</xref> albeit unsupported by studies, are occasionally administered, especially in refractory recurring cases. Lastly, because FIC is associated with inflammation and pain, and based on current recommendations for idiopathic cystitis management in humans, anti‐inflammatory and analgesic drugs are commonly prescribed to cats, notwithstanding their inefficacy in retrospective and short‐term prospective studies.<xref rid="jvim15594-bib-0017" ref-type="ref">17</xref>, <xref rid="jvim15594-bib-0020" ref-type="ref">20</xref>, <xref rid="jvim15594-bib-0026" ref-type="ref">26</xref> Importantly, most of the aforementioned studies were likely underpowered, and a different outcome might have been found had more cases been recruited.</p><p>Although both female and male cats are affected by FIC, in the latter, it might result in urethral obstruction (UO), which might consequently lead to death.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Furthermore, management of obstructed male cats entails urethral catheterization and carries potential complications,<xref rid="jvim15594-bib-0027" ref-type="ref">27</xref> including urethral edema, tear and stricture formation,<xref rid="jvim15594-bib-0027" ref-type="ref">27</xref> anemia,<xref rid="jvim15594-bib-0028" ref-type="ref">28</xref> and catheter‐associated bacteriuria.<xref rid="jvim15594-bib-0029" ref-type="ref">29</xref> Overall, recurrence rate is high, greatly varying between studies and follow‐up periods, ranging from 15% to 65%.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0006" ref-type="ref">6</xref>, <xref rid="jvim15594-bib-0017" ref-type="ref">17</xref>, <xref rid="jvim15594-bib-0020" ref-type="ref">20</xref>, <xref rid="jvim15594-bib-0030" ref-type="ref">30</xref>, <xref rid="jvim15594-bib-0031" ref-type="ref">31</xref>, <xref rid="jvim15594-bib-0032" ref-type="ref">32</xref> Recurrence and refractory cases might ultimately lead to euthanasia in up to 20% of cases,<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0024" ref-type="ref">24</xref>, <xref rid="jvim15594-bib-0028" ref-type="ref">28</xref>, <xref rid="jvim15594-bib-0031" ref-type="ref">31</xref> underscoring the need for effective long‐term management protocols.</p><p>Owing to the consequences of recurrence, and lack of evidence‐based, effective treatment protocols, we aimed to evaluate the efficacy of a 2‐week‐long, low‐dose oral meloxicam treatment in reducing recurrence of urethral obstruction (rUO) in male cats with obstructive FIC. Our primary hypothesis was that low‐dose meloxicam treatment would decrease inflammation during 2 weeks of administration, when FIC was expected to persist, and consequently reduce long‐term recurrence rates. A secondary objective was to investigate possible prognostic markers for recrudescence of clinical signs and the outcome.</p></sec><sec id="jvim15594-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><sec id="jvim15594-sec-0009"><label>2.1</label><title>Cats and definitions</title><p>This study was conducted in a referral teaching hospital between the years 2016 and 2018 and was approved by the institutional ethics committee. Male cats with obstructive FIC were prospectively enrolled with their owner's consent. None of the cats had received any medication before admission. Additional inclusion criteria included resolution of azotemia and the ability to fully empty the UB before discharge. Obstructive FIC was diagnosed based on the presence of compatible history, clinical signs, and physical examination findings, including stranguria, hematuria, pollakiuria, periuria, and unsuccessful voiding attempts, in addition to a tense, painful UB, unamenable to manual voiding.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Upon enrollment to the study, abdominal sonography, urinalysis, and urine culture were performed in all cats, whereas survey radiographs and contrast retrograde urethrography were performed in only 20 of 51 cats (39%), due to owners' financial constraints. Nevertheless, all cats that had presented with a recurrent episode during the follow‐up period of this study eventually underwent contrast retrograde urethrography. Data extracted from medical records for statistical analyses included the signalment, season, number of episodes of FIC‐related signs, environment, type of diet before hospitalization and after discharge, clinical signs and duration thereof, vital signs upon admission, weight, duration and type of urinary catheter used during hospitalization and antibiotic treatment.</p></sec><sec id="jvim15594-sec-0010"><label>2.2</label><title>Collection of samples and laboratory methods</title><p>Blood samples for serum chemistry (Cobas 6000; Roche, Mannheim, Germany; at 37°C) and CBC (Advia 2120c, Siemens, Erfurt, Germany) were collected in plain tubes with gel separators and potassium‐EDTA tubes, respectively. In some cases, at the attending clinician's discretion, and depending on the owners' financial constraints, only serum creatinine and electrolytes, PCV, and total solids in plasma (measured by refractometry) were measured. Urine samples (5 mL) were collected by cystocentesis for routine urinalysis and urine culture before urinary catheterization and initiation of fluid therapy.</p></sec><sec id="jvim15594-sec-0011"><label>2.3</label><title>Treatment and study design</title><p>All cats were initially stabilized, and the UO was relieved by catheterization. Medical decisions before relieving the obstruction (eg, type of fluid, administration of IV dextrose, insulin or bicarbonate to control hyperkalemia, medical stabilization before relieving the UO, and the choice of urinary catheter type) and the timing of urinary catheter removal (eg, after azotemia had resolved and urine color and turbidity had improved) were made at the attending clinicians' discretion.</p><p>Cats were then randomly assigned to treatment after discharge by drawing the treatment protocol from a sealed envelope to receive either of the following 2 protocols: (1) phenoxybenzamine (Dibenzyline, AX Pharmaceutical Corp, Richmond Hill, Canada; 2 mg/cat, PO, q12h) with alprazolam (Alpralid, CTS Chemical Industries, Kiryat Malachi, Israel; 0.125 mg/cat, PO, q12h) and meloxicam (Loxicom, Norbrook, Newry, Northern Ireland; 0.025 mg/kg, PO, q24h) for 14 days (study group) or (2) phenoxybenzamine and alprazolam alone (control group). In addition, owners were instructed to change the diet to a therapeutic urinary diet and to implement husbandry and environmental measures as previously described.<xref rid="jvim15594-bib-0016" ref-type="ref">16</xref> Cats were subsequently followed up for 6 months. Recurrence of FIC‐related clinical signs and rUO were recorded at 10 days, 1‐, 2‐, and 6‐months after discharge.</p></sec><sec id="jvim15594-sec-0012"><label>2.4</label><title>Statistical analysis</title><p>Fisher's exact test was used to compare the proportion of recurrence between groups (ie, meloxicam treatment, antibiotic treatment, neuter status, breed, season of the year, indoors/outdoors living, type of food [kibble or canned, urinary prescription diet or nonprescription diet], feeding regimen [ad libitum, fixed meals], presence of azotemia, crystalluria, cylinduria, administration of antibiotics during hospitalization and at home, frequency of alprazolam and phenoxybenzamine administration, and type of urinary catheter). Logistic regression was used to determine the association between recurrences and continuous variables (ie, age, weight, number of episode of obstruction, duration of clinical signs, degree of azotemia, serum potassium concentrations, urine specific gravity, degree of proteinuria, urine pH, duration of urinary catheterization and hospitalization, actual dose and duration of alprazolam, phenoxybenzamine treatment). Receiver operator characteristic (ROC) analyses were used to assess the predictive performance of the heart rate (HR) at presentation for the presence of hyperkalemia. Log transformation of continuous variables was used to achieve normal distribution (as determined by the Shapiro‐Wilk test and Q‐Q plots), where appropriate. All tests were 2‐tailed, and <italic toggle="yes">P</italic> &lt; .05 was considered significant. Analyses were done using a statistical software package (SPSS 25.0, IBM, Chicago, Illinois).</p><p>Sample size was calculated using an additional statistical software (Gpower 3.0.10). The main outcome of the study for sample size calculation was the effect of treatment. Assuming recurrence rate of 50% in the control group and a risk ratio of 0.2, 19 cats in each group are required to demonstrate a difference with 95% statistical confidence and a power of 80%.</p></sec></sec><sec id="jvim15594-sec-0013"><label>3</label><title>RESULTS</title><p>The study included 51 male cats (intact, 7 cats; neutered, 44 cats), with overall median (interquartile range, IQR) age and body weight of 48 months (24‐72 months) and 6 kg (4.6‐6.5 kg), respectively. The control and study groups included 27 and 24 cats, respectively. Most cats (35; 68%) were domestic short hair. Additional breeds included Persian (4; 8%), Himalayan and British Shorthair (3 each; 6%), Ragdoll and Scottish fold (2 each; 4%), and Siamese and domestic long hair (1 each; 2%). The current obstructive FIC episode was the first in 37 (73%) cats, second in 10 (20%) cats, third in 1 (2%) cat, and fourth in 3 (5%) cats, without differences in their prevalence between treatment groups (<italic toggle="yes">P</italic> &gt; .1). Thirty‐four cats (67%) lived strictly indoors, 2 (4%) lived strictly outdoors, and the remainder (15; 29%) had access to both environments. Before the obstruction, most cats (39; 76%) were fed kibble‐based diet, whereas 11 (22%) were fed both kibble and canned diet. For 1 cat, this information was missing.</p><p>At presentation to the hospital, the median (IQR) rectal temperature, HR, and respiratory rate were 38°C (36.7°C‐38.8°C), 180 bpm (132‐200 bpm), and 40 breaths/min (30‐48 breaths/min), respectively. Selected laboratory results at presentation to the hospital are presented in Table <xref rid="jvim15594-tbl-0001" ref-type="table">1</xref>. Notably, 40 cats (78%) were azotemic (serum creatinine concentration &gt;1.6 mg/dL), and 27 (53%) were hyperkalemic (potassium &gt;5.35 mEq/L) at presentation.</p><table-wrap id="jvim15594-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>Selected biochemistry and CBC results from 51 male cats with obstructive feline idiopathic cystitis</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Analyte<xref ref-type="fn" rid="jvim15594-note-0003">a</xref>
+</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" rowspan="1">Median (IQR)</th><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">
+<italic toggle="yes">P</italic>
+<xref ref-type="fn" rid="jvim15594-note-0003">a</xref>
+</th><th rowspan="2" style="border-bottom:solid 1px #000000" align="left" valign="bottom" colspan="1">Reference interval</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study group</th><th align="left" valign="bottom" rowspan="1" colspan="1">Control group</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Leukocytes (×10<sup>3</sup>/mL)</td><td align="left" valign="top" rowspan="1" colspan="1">15 (13‐21)</td><td align="left" valign="top" rowspan="1" colspan="1">15 (11‐23)</td><td align="left" valign="top" rowspan="1" colspan="1">.98</td><td align="left" valign="top" rowspan="1" colspan="1">6.3‐19.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Red blood cells (×10<sup>6</sup>/mL)</td><td align="left" valign="top" rowspan="1" colspan="1">9 (8‐10)</td><td align="left" valign="top" rowspan="1" colspan="1">8 (7‐10)</td><td align="left" valign="top" rowspan="1" colspan="1">.28</td><td align="left" valign="top" rowspan="1" colspan="1">6.0‐10.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Platelets (10<sup>3</sup>/μL)</td><td align="left" valign="top" rowspan="1" colspan="1">201 (158‐268)</td><td align="left" valign="top" rowspan="1" colspan="1">233 (200‐276)</td><td align="left" valign="top" rowspan="1" colspan="1">.24</td><td align="left" valign="top" rowspan="1" colspan="1">156‐626</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Creatinine (mg/dL)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (3‐10)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (5‐11)</td><td align="left" valign="top" rowspan="1" colspan="1">.50</td><td align="left" valign="top" rowspan="1" colspan="1">0.6‐1.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Urea (mg/dL)</td><td align="left" valign="top" rowspan="1" colspan="1">162 (73‐267)</td><td align="left" valign="top" rowspan="1" colspan="1">228 (119‐410)</td><td align="left" valign="top" rowspan="1" colspan="1">.18</td><td align="left" valign="top" rowspan="1" colspan="1">38.5‐70.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Potassium (mEq/L)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (4‐7)</td><td align="left" valign="top" rowspan="1" colspan="1">6 (5‐8)</td><td align="left" valign="top" rowspan="1" colspan="1">.38</td><td align="left" valign="top" rowspan="1" colspan="1">3.6‐4.9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sodium (mmol/L)</td><td align="left" valign="top" rowspan="1" colspan="1">147 (141‐150)</td><td align="left" valign="top" rowspan="1" colspan="1">145 (142‐150)</td><td align="left" valign="top" rowspan="1" colspan="1">.88</td><td align="left" valign="top" rowspan="1" colspan="1">151‐158</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chloride (mmol/L)</td><td align="left" valign="top" rowspan="1" colspan="1">109 (105‐111)</td><td align="left" valign="top" rowspan="1" colspan="1">110 (105‐114)</td><td align="left" valign="top" rowspan="1" colspan="1">.72</td><td align="left" valign="top" rowspan="1" colspan="1">117‐126</td></tr></tbody></table><table-wrap-foot><fn id="jvim15594-note-0001"><p>The control group included 27 cats that were treated with phenoxybenzamine and alprazolam for 2 weeks, whereas the study group included 24 cats that received low‐dose meloxicam in addition.</p></fn><fn id="jvim15594-note-0002"><p>Abbreviation: IQR, interquartile range.</p></fn><fn id="jvim15594-note-0003"><label>a</label><p>Comparisons between groups were performed using the Wilcoxon‐Mann‐Whitney test.</p></fn></table-wrap-foot></table-wrap><p>Heart rate at presentation had a good predictive performance for hyperkalemia, with an area under the ROC curve of 0.86 (95% confidence interval [CI], 0.74‐0.97). Heart rate cutoff values of 150 and 129 bpm showed specificity of 100% and sensitivity of 50% for hyperkalemia (&gt;5.35 mEq/L) and severe hyperkalemia (&gt;7.0 mEq/L), respectively. Serum potassium concentration and the HR at presentation were significantly associated in a linear regression model, with each 1 mEq increment in serum potassium concentration corresponding to an 18 bpm decrease in HR.</p><p>Neither ketamine nor α‐2 adrenergic agonists were used in cats in this study. In addition to fluids administered IV, all cats received during hospitalization phenoxybenzamine (same dose as above) and analgesics (butorphanol, Richter Pharma AG, Wels, Austria; 0.2‐0.3 mg/kg, SC or IV, q4‐6h; or buprenorphine, compounded by the hospital's pharmacy; 0.005‐0.015 mg/kg, IV, q6h‐8 hours), and 33 cats received amoxicillin‐clavulanate (Maclivan, Sandoz GmbH, Kundl, Austria; 15‐20 mg/kg, IV, q12h) pending urine culture results.</p><p>Median (IQR) duration of indwelling urinary catheter was 2 (2‐3) days in both groups (<italic toggle="yes">P</italic> = .36), while hospitalization time was 3 (2‐4) days and 3 (3‐5) days in the study and control groups, respectively (<italic toggle="yes">P</italic> = .21). A 5‐Fr, polyvinyl chloride feeding tube (Willy Rusch, Kemen, Germany) or a 4‐Fr, low‐density polyethylene urinary catheter with stylet (Buster cat catheter; Kruuse, Langeskov, Denmark) were used in 41 and 7 cats, respectively, whereas for 3 cats, data were missing. The proportion of cats with either type of urinary catheter did not differ between the study and control groups (<italic toggle="yes">P</italic> = .77).</p><p>Median (IQR) phenoxybenzamine dose (administered q12h) was 0.375 mg/kg (0.310‐0.426 mg/kg) versus 0.417 mg/kg (0.345‐0.494 mg/kg) (<italic toggle="yes">P</italic> = .17), and median (IQR) alprazolam dose (administered q12h) was 0.025 mg/kg (0.021‐0.032 mg/kg) versus 0.028 mg/kg (0.023‐0.033 mg/kg) (<italic toggle="yes">P</italic> = .46) in the study and control groups, respectively. After discharge, most cats (42/51) were fed a therapeutic kibble‐based urinary diet (Hill's prescription diet c/d Multicare; 28 cats [55%] and Royal Canin's Urinary care; 14 cats [27%]), and the remainder continued to consume a non‐prescription kibble‐based diet. Eleven cats (22%) that were fed a mixture of kibble and canned food before obstruction continued to consume a non‐prescription canned diet in addition to their kibble diet (either prescription or non‐prescription). Additionally, 28 cats continued antibiotic treatment after discharge for a median of 7 days (range, 1‐14 days), with no difference in the frequency of antibiotic use between treatment groups (<italic toggle="yes">P</italic> = .3).</p><p>Overall, recurrent signs of FIC occurred in 12 cats (24%; 6 [25%] cats from the study group and 6 [22%] cats from the control group) over the 6 months after discharge, with (8 cats; 67%) or without (4 cats; 33%) concurrent UO. Recurrent UO occurred in 1, 0, 0, and 2 cats in the study group, and 0, 1, 2, and 2 cats in the control group at 10 days, 1‐, 2‐, and 6‐months after discharge, respectively. Signs of FIC without UO recurred in 3 cats in the study group within 21, 30, and 90 days and in 1 cat in the control group within 6 days. Neither the incidence of rUO or recurrent signs of FIC at any time point after discharge nor their cumulative incidence up to any time point was affected by the addition of meloxicam (<italic toggle="yes">P</italic> &gt; .3; Table <xref rid="jvim15594-tbl-0002" ref-type="table">2</xref>). With the unexpected low recurrence rate in the control group (22%), the present study with the actual sample size (27 control and 24 study cats) had a power of 30% to reveal a difference, assuming a risk ratio of 5 with 95% confidence.</p><table-wrap id="jvim15594-tbl-0002" xml:lang="en" orientation="portrait" position="float"><label>Table 2</label><caption><p>Odds ratio for signs of recurrent feline idiopathic cystitis, with or without urethral obstruction, in male cats receiving low‐dose meloxicam treatment for 2‐weeks after discharge, in addition to alprazolam and phenoxybenzamine, compared to cats without meloxicam treatment</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">Odds ratio (95% CI)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Recurrence of obstruction within 10 days</td><td align="left" valign="top" rowspan="1" colspan="1">1.04 (0.96‐1.13)</td><td align="left" valign="top" rowspan="1" colspan="1">.47</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recurrence of obstruction within 10 days to 1 month</td><td align="left" valign="top" rowspan="1" colspan="1">0.96 (0.89‐1.04)</td><td align="left" valign="top" rowspan="1" colspan="1">.99</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cumulative recurrence of obstruction within 1 month</td><td align="left" valign="top" rowspan="1" colspan="1">1.13 (0.07‐19.12)</td><td align="left" valign="top" rowspan="1" colspan="1">.99</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recurrence of obstruction within 1‐2 months</td><td align="left" valign="top" rowspan="1" colspan="1">0.92 (0.83‐1.03)</td><td align="left" valign="top" rowspan="1" colspan="1">.49</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cumulative recurrence of obstruction within 2 months</td><td align="left" valign="top" rowspan="1" colspan="1">0.35 (0.03‐3.59)</td><td align="left" valign="top" rowspan="1" colspan="1">.61</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recurrence of obstruction within 2‐6 months</td><td align="left" valign="top" rowspan="1" colspan="1">1.05 (0.14‐8.13)</td><td align="left" valign="top" rowspan="1" colspan="1">.99</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cumulative recurrence of obstruction within 6 months</td><td align="left" valign="top" rowspan="1" colspan="1">0.63 (0.13‐2.97)</td><td align="left" valign="top" rowspan="1" colspan="1">.70</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recurrence of signs without obstruction within 6 months</td><td align="left" valign="top" rowspan="1" colspan="1">3.5 (0.33‐36.67)</td><td align="left" valign="top" rowspan="1" colspan="1">.34</td></tr></tbody></table></table-wrap><p>Additionally, duration of indwelling urinary catheter (<italic toggle="yes">P</italic> &gt; .4), presence and severity of azotemia at presentation (<italic toggle="yes">P</italic> &gt; .3), antibiotic administration (<italic toggle="yes">P</italic> &gt; .3), neuter status (<italic toggle="yes">P</italic> &gt; .2), and season of the year (<italic toggle="yes">P</italic> &gt; .4) were not associated with rUO or recurrent signs of FIC at any time point.</p><p>No difference in recurrence was detected when cats were fed a prescription, kibble‐based diet, compared to cats that were fed non‐prescription, kibble‐based diet. Similarly, no difference in recurrence rate was observed between cats that were fed a prescription kibble diet, with or without the addition of non‐prescription canned food, to cats that were fed non‐prescription diet (<italic toggle="yes">P</italic> &gt; .3).</p><p>All cats survived to discharge and were alive at 6 months after discharge.</p></sec><sec id="jvim15594-sec-0014"><label>4</label><title>DISCUSSION</title><p>In the present randomized, prospective clinical trial, cumulative rUO rates over a 6‐month follow‐up period were low and no differences in recurrence rates at multiple time points were detected with the addition of low‐dose meloxicam. However, the study was underpowered to detect small differences.</p><p>Recurrence of clinical signs and UO is common in FIC, might result in life‐threatening complications, and occasionally might lead to euthanasia due to owners' consternation and financial constraints.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0031" ref-type="ref">31</xref> Barring diet change,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0015" ref-type="ref">15</xref> treatment protocols to reduce its incidence are scarce, and existing recommendations are often unsubstantiated.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Both treatment protocols used in this study included alprazolam and phenoxybenzamine. The former was administered to reduce FIC‐induced increased urethral pressure,<xref rid="jvim15594-bib-0014" ref-type="ref">14</xref> in addition to its anxiolytic effect, given the association between FIC and stress,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0009" ref-type="ref">9</xref> whereas the latter was chosen to reduce proximal urethral pressure.<xref rid="jvim15594-bib-0014" ref-type="ref">14</xref>, <xref rid="jvim15594-bib-0019" ref-type="ref">19</xref> The use of α‐1 adrenergic antagonists to reduce proximal urethral pressure is widespread in FIC, due to the findings from urodynamic studies in cats.<xref rid="jvim15594-bib-0017" ref-type="ref">17</xref>, <xref rid="jvim15594-bib-0018" ref-type="ref">18</xref>, <xref rid="jvim15594-bib-0032" ref-type="ref">32</xref>, <xref rid="jvim15594-bib-0033" ref-type="ref">33</xref>, <xref rid="jvim15594-bib-0034" ref-type="ref">34</xref>, <xref rid="jvim15594-bib-0035" ref-type="ref">35</xref> Because increased urethral pressure and anxiety are known causes and consequences of FIC,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0009" ref-type="ref">9</xref>, <xref rid="jvim15594-bib-0014" ref-type="ref">14</xref> all cats herein were administered a benzodiazepine and an α‐1 adrenergic antagonist, whereas meloxicam treatment was randomly assigned only to the study group.</p><p>A plethora of evidence supports the inflammatory nature of FIC. Mucosal edema, erythema, ulceration, and prominent blood vessels are noted macroscopically and microscopically,<xref rid="jvim15594-bib-0001" ref-type="ref">1</xref>, <xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0036" ref-type="ref">36</xref> whereas histological findings support the notion of chronic inflammation, with increased number of mucosal leukocytes and degranulated mast cells, concomitant increased suburethral proliferation, neovascularization, and elastin content.<xref rid="jvim15594-bib-0037" ref-type="ref">37</xref> Moreover, cats with FIC have increased concentrations of urinary (eg, fibronectin, thioredoxin, total protein)<xref rid="jvim15594-bib-0012" ref-type="ref">12</xref>, <xref rid="jvim15594-bib-0038" ref-type="ref">38</xref> and serum (eg, IL‐12, IL‐18)<xref rid="jvim15594-bib-0011" ref-type="ref">11</xref> pro‐inflammatory proteins. Recently, increased expression of cyclooxygenase (COX)‐1 and COX‐2 in the lamina propria of the UB and urethra was demonstrated in female cats with FIC,<xref rid="jvim15594-bib-0037" ref-type="ref">37</xref> further emphasizing the potential clinical benefit of anti‐inflammatory medications, including nonsteroidal anti‐inflammatory drugs. Notwithstanding the above, several studies failed to demonstrate any clinical benefit of administration of anti‐inflammatory medications in cats with FIC, but these were limited by their retrospective nature, small sample size, and short duration of treatment, as is the current study.<xref rid="jvim15594-bib-0017" ref-type="ref">17</xref>, <xref rid="jvim15594-bib-0020" ref-type="ref">20</xref>, <xref rid="jvim15594-bib-0026" ref-type="ref">26</xref> Similarly, in the present study, a 2‐week low‐dose meloxicam treatment course did not detect a difference in the incidence of relapse. However, several potential limitations must be considered while interpreting the current results. Firstly, with the present low recurrence rate, this study was underpowered to detect potential differences between the groups. Unfortunately, it was unfeasible to predict the proportion of rUO, because previous publications with similar protocols were lacking, whereas others employing different protocols reported significantly higher recurrence rates. Secondly, the meloxicam dose used herein was significantly lower than the licensed dose for cats, namely a single SC injection of 0.3 mg/kg.<xref rid="jvim15594-bib-0039" ref-type="ref">39</xref> There is a paucity of evidence to objectively justify the widespread use of low‐dose (0.02‐0.03 mg/kg/day) meloxicam administration. This treatment regimen has proven safe in long‐term studies, including those involving cats with stable chronic kidney disease (CKD),<xref rid="jvim15594-bib-0040" ref-type="ref">40</xref>, <xref rid="jvim15594-bib-0041" ref-type="ref">41</xref>, <xref rid="jvim15594-bib-0042" ref-type="ref">42</xref>, <xref rid="jvim15594-bib-0043" ref-type="ref">43</xref> and efficacious in improving life quality and alleviating osteoarthritis‐associated pain, as subjectively judged by owners.<xref rid="jvim15594-bib-0040" ref-type="ref">40</xref>, <xref rid="jvim15594-bib-0041" ref-type="ref">41</xref>, <xref rid="jvim15594-bib-0043" ref-type="ref">43</xref> However, only few studies utilized objective measures to demonstrate the efficacy of low‐dose meloxicam treatment,<xref rid="jvim15594-bib-0044" ref-type="ref">44</xref> and in cats with urate‐induced synovitis, low‐dose meloxicam only improved a subjective assessment of pain, whereas higher doses were required to improve objective outcome pain assessment measures.<xref rid="jvim15594-bib-0045" ref-type="ref">45</xref> Furthermore, the inhibitory effects of low‐dose meloxicam on COX‐2 and COX‐1 in cats have not been investigated. Higher doses (0.1 mg/kg) for 7 days were safe in cats with reduced renal mass and stable CKD<xref rid="jvim15594-bib-0046" ref-type="ref">46</xref> and might prove clinically useful in future studies. Importantly, these studies enrolled cats with stable CKD, while cats recovering from UO also recover from potential acute kidney injury. Even though a 5‐day, low‐dose meloxicam treatment in cats with UO was not associated with adverse effects,<xref rid="jvim15594-bib-0020" ref-type="ref">20</xref> the potential deleterious effects of long‐term, extra‐label, higher doses of meloxicam must be considered, and ideally kidney function markers should be monitored. Lastly, the duration of the present treatment might have been too short to document the clinical efficacy of meloxicam. A 2‐week protocol was used herein after previous reports, of considerably shorter duration (≤5 days in total, including hospitalization days), had failed to show clinical benefit,<xref rid="jvim15594-bib-0020" ref-type="ref">20</xref> and because most cases of acute FIC resolve within a week.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref> Nevertheless, other studies have reported a more protracted course of disease and bladder inflammation,<xref rid="jvim15594-bib-0020" ref-type="ref">20</xref> and recurrence can occur weeks to years after hospitalization, although the highest incidence occurs within the first few months after discharge.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0020" ref-type="ref">20</xref>, <xref rid="jvim15594-bib-0035" ref-type="ref">35</xref>, <xref rid="jvim15594-bib-0047" ref-type="ref">47</xref> Therefore, a longer treatment course might have resulted in a significant difference between the 2 protocols.</p><p>Contrary to 1 study,<xref rid="jvim15594-bib-0006" ref-type="ref">6</xref> and in corroboration with another,<xref rid="jvim15594-bib-0048" ref-type="ref">48</xref> in the present study, the HR at presentation had a good predictive performance for hyperkalemia. Severe hyperkalemia is a life‐threatening condition and an anesthetic risk, warranting immediate medical intervention and postponement of urethral deobstruction under general anesthesia.<xref rid="jvim15594-bib-0049" ref-type="ref">49</xref> Based on the present findings, a 150 bpm HR cutoff should alert clinicians to the presence of hyperkalemia, whereas a 129‐bpm cutoff should prompt immediate medical intervention.</p><p>Dearth of information and inconsistent reports also concern dietary recommendations for preventing rUO. In 1, nonrandomized controlled study of a singular diet, a canned formulation proved superior to a dry one in reducing the incidence of rUO,<xref rid="jvim15594-bib-0050" ref-type="ref">50</xref> whereas other retrospective studies failed to demonstrate significant protective effects of diets, canned or dry.<xref rid="jvim15594-bib-0032" ref-type="ref">32</xref>, <xref rid="jvim15594-bib-0051" ref-type="ref">51</xref> The only grade I evidence<xref rid="jvim15594-bib-0052" ref-type="ref">52</xref> treatment recommendation for cats with FIC concerns the consumption of a commercial prescription, cystitis preventive diet, compared to control food, where the former, irrespective of its formulation, reduced the incidence of recurrent signs of FIC.<xref rid="jvim15594-bib-0015" ref-type="ref">15</xref> Although no differences in recurrence rates were detected between the 2 treatment groups, the present study was not designed, and was likely underpowered, to investigate the efficacy of preventive therapeutic diets.</p><p>In contrast with previous reports, neither the duration of urinary catheterization<xref rid="jvim15594-bib-0032" ref-type="ref">32</xref> nor the type of urinary catheter<xref rid="jvim15594-bib-0017" ref-type="ref">17</xref> was associated with rUO in our study. Furthermore, both hospitalization‐ and 6‐month case fatality rates were nil, while previously reported case fatality rates of FIC ranged from 5.8% to 8.9%,<xref rid="jvim15594-bib-0006" ref-type="ref">6</xref>, <xref rid="jvim15594-bib-0031" ref-type="ref">31</xref>, <xref rid="jvim15594-bib-0053" ref-type="ref">53</xref>, <xref rid="jvim15594-bib-0054" ref-type="ref">54</xref> and none of our cats was euthanized, notwithstanding a similar recurrence rate to previous studies.<xref rid="jvim15594-bib-0003" ref-type="ref">3</xref>, <xref rid="jvim15594-bib-0006" ref-type="ref">6</xref>, <xref rid="jvim15594-bib-0017" ref-type="ref">17</xref>, <xref rid="jvim15594-bib-0020" ref-type="ref">20</xref>, <xref rid="jvim15594-bib-0030" ref-type="ref">30</xref>, <xref rid="jvim15594-bib-0031" ref-type="ref">31</xref>, <xref rid="jvim15594-bib-0032" ref-type="ref">32</xref> Recurrence is purportedly a leading cause of euthanasia in FIC, leading to euthanasia of 21% of cats in 1 study.<xref rid="jvim15594-bib-0031" ref-type="ref">31</xref> The discrepancy between the present study and previous ones likely reflects differing attitudes among clinicians, owners, and institutions (eg, reluctance to euthanize and financial aid funds) and, possibly, improved critical case management.</p><p>In addition to the above‐outlined limitations regarding cohort size, meloxicam dosing, and duration of treatment, this study had several additional limitations, which undermined standardization between the 2 treatment groups. Firstly, although all cat owners had been instructed to feed their cats with specific therapeutic urinary diets, different brands were administered, and occasionally, canned, commercial, non‐prescription diets were added. Secondly, the addition of antimicrobial treatment was at the attending clinicians' discretion, against current recommendation guidelines<xref rid="jvim15594-bib-0055" ref-type="ref">55</xref> and was always done in the absence of supporting bacteriological evidence. Although antimicrobial treatment in FIC has not been associated with improved outcome or decreased incidence of rUO,<xref rid="jvim15594-bib-0017" ref-type="ref">17</xref> it might have affected the present results nonetheless. Thirdly, there were several confounding factors that were not standardized among cats, including diet and implementation of environmental enrichment techniques, which might have affected results. Additionally, urethral deobstruction was performed by different clinicians with variable experience, which might have affected the chances of rUO. In many instances, contrast retrograde urethrography was not performed upon first admission due to owners' financial constraints. However, all cats that had sustained a recurrent FIC episode had eventually undergone LUT contrast studies, and urethral strictures and calculi were therefore ruled out. Additionally, although the study was prospective in nature, some data were retrospectively retrieved from medical records (eg, rectal temperature, urinary catheter type) and were thus missing in a minority of cases. Lastly, the study was performed at a university referral hospital and, based on our post hoc power analysis, was underpowered, rendering generalization to larger populations of cats difficult.</p><p>In conclusion, both protocols used in the present study were associated with relatively low rUO rates over the 6‐month follow‐up period, but future studies are warranted to investigate the clinical utility of meloxicam treatment in decreasing the incidence of recurrent signs of FIC in a larger cohort of cats and possibly at higher doses and for a longer duration.</p></sec><sec sec-type="COI-statement" id="jvim15594-sec-0016"><title>CONFLICT OF INTEREST DECLARATION</title><p>Authors declare no conflict of interest.</p></sec><sec id="jvim15594-sec-0017"><title>OFF‐LABEL ANTIMICROBIAL DECLARATION</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim15594-sec-0018"><title>INSTITUTIONAL ANIMAL CARE AND USE COMMITTEE (IACUC) OR OTHER APPROVAL DECLARATION</title><p>The study was approved by the institutional ethics committee (reference number: KSVM_VTH/24_2017).</p></sec><sec id="jvim15594-sec-0019"><title>HUMAN ETHICS APPROVAL DECLARATION</title><p>Authors declare human ethics approval was not needed for this study.</p></sec></body><back><ack id="jvim15594-sec-0015"><title>ACKNOWLEDGMENT</title><p>An abstract of this work was presented at the 2019 ACVIM Forum, Phoenix, AZ.</p></ack><ref-list id="jvim15594-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="jvim15594-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim15594-cit-0001">
+<string-name name-style="western">
+<surname>Sparkes</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Understanding feline idiopathic cystitis</article-title>. <source xml:lang="en">Vet Rec</source>. <year>2018</year>;<volume>182</volume>(<issue>17</issue>):<fpage>486</fpage>.<pub-id pub-id-type="pmid">29700187</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.k1848</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim15594-cit-0002">
+<string-name name-style="western">
+<surname>Dorsch</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Remer</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauter‐Louis</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Feline lower urinary tract disease in a German cat population. A retrospective analysis of demographic data, causes and clinical signs</article-title>. <source xml:lang="en">Tierarztl Prax Ausg K Kleintiere Heimtiere</source>. <year>2014</year>;<volume>42</volume>(<issue>4</issue>):<fpage>231</fpage>‐<lpage>239</lpage>.<pub-id pub-id-type="pmid">25119631</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim15594-cit-0003">
+<string-name name-style="western">
+<surname>Forrester</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Towell</surname>
+<given-names>TL</given-names>
+</string-name>. <article-title>Feline idiopathic cystitis</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2015</year>;<volume>45</volume>(<issue>4</issue>):<fpage>783</fpage>‐<lpage>806</lpage>.<pub-id pub-id-type="pmid">25813400</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2015.02.007</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim15594-cit-0004">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pfeiffer</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brodbelt</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Epidemiological study of feline idiopathic cystitis in Seoul, South Korea</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2018</year>;<volume>20</volume>(<issue>10</issue>):<fpage>913</fpage>‐<lpage>921</lpage>.<pub-id pub-id-type="pmid">28967795</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X17734067</pub-id><pub-id pub-id-type="pmcid">PMC11129250</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim15594-cit-0005">
+<string-name name-style="western">
+<surname>Longstaff</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gruffydd‐Jones</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buffington</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casey</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murray</surname>
+<given-names>JK</given-names>
+</string-name>. <article-title>Owner‐reported lower urinary tract signs in a cohort of young cats</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2017</year>;<volume>19</volume>(<issue>6</issue>):<fpage>609</fpage>‐<lpage>618</lpage>.<pub-id pub-id-type="pmid">27102690</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X16643123</pub-id><pub-id pub-id-type="pmcid">PMC11128815</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim15594-cit-0006">
+<string-name name-style="western">
+<surname>Segev</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Livne</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ranen</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lavy</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Urethral obstruction in cats: predisposing factors, clinical, clinicopathological characteristics and prognosis</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2011</year>;<volume>13</volume>(<issue>2</issue>):<fpage>101</fpage>‐<lpage>108</lpage>.<pub-id pub-id-type="pmid">21145768</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2010.10.006</pub-id><pub-id pub-id-type="pmcid">PMC10822313</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim15594-cit-0007">
+<string-name name-style="western">
+<surname>Cameron</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casey</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bradshaw</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waran</surname>
+<given-names>NK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunn‐Moore</surname>
+<given-names>DA</given-names>
+</string-name>. <article-title>A study of environmental and behavioural factors that may be associated with feline idiopathic cystitis</article-title>. <source xml:lang="en">J Small Anim Pract</source>. <year>2004</year>;<volume>45</volume>(<issue>3</issue>):<fpage>144</fpage>‐<lpage>147</lpage>.<pub-id pub-id-type="pmid">15049572</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2004.tb00216.x</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim15594-cit-0008">
+<string-name name-style="western">
+<surname>Lund</surname>
+<given-names>HS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sævik</surname>
+<given-names>BK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finstad</surname>
+<given-names>Ø</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grøntvedt</surname>
+<given-names>ET</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vatne</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eggertsdóttir</surname>
+<given-names>AV</given-names>
+</string-name>. <article-title>Risk factors for idiopathic cystitis in Norwegian cats: a matched case‐control study</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2016</year>;<volume>18</volume>(<issue>6</issue>):<fpage>483</fpage>‐<lpage>491</lpage>.<pub-id pub-id-type="pmid">26018550</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X15587955</pub-id><pub-id pub-id-type="pmcid">PMC11185226</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim15594-cit-0009">
+<string-name name-style="western">
+<surname>Westropp</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kass</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buffington</surname>
+<given-names>CA</given-names>
+</string-name>. <article-title>Evaluation of the effects of stress in cats with idiopathic cystitis</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2006</year>;<volume>67</volume>(<issue>4</issue>):<fpage>731</fpage>‐<lpage>736</lpage>.<pub-id pub-id-type="pmid">16579769</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.67.4.731</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim15594-cit-0010">
+<string-name name-style="western">
+<surname>Chew</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buffington</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kendall</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osborn</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Woodsworth</surname>
+<given-names>BE</given-names>
+</string-name>. <article-title>Urethroscopy, cystoscopy, and biopsy of the feline lower urinary tract</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>1996</year>;<volume>26</volume>(<issue>3</issue>):<fpage>441</fpage>‐<lpage>462</lpage>.<pub-id pub-id-type="pmid">9157646</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(96)50077-x</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim15594-cit-0011">
+<string-name name-style="western">
+<surname>Parys</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuzbasiyan‐Gurkan</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kruger</surname>
+<given-names>JM</given-names>
+</string-name>. <article-title>Serum cytokine profiling in cats with acute idiopathic cystitis</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2018</year>;<volume>32</volume>(<issue>1</issue>):<fpage>274</fpage>‐<lpage>279</lpage>.<pub-id pub-id-type="pmid">29356123</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15032</pub-id><pub-id pub-id-type="pmcid">PMC5787166</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim15594-cit-0012">
+<string-name name-style="western">
+<surname>Treutlein</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deeg</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hauck</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amann</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dorsch</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Follow‐up protein profiles in urine samples during the course of obstructive feline idiopathic cystitis</article-title>. <source xml:lang="en">Vet J</source>. <year>2013</year>;<volume>198</volume>(<issue>3</issue>):<fpage>625</fpage>‐<lpage>630</lpage>.<pub-id pub-id-type="pmid">24257070</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2013.09.015</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim15594-cit-0013">
+<string-name name-style="western">
+<surname>Panboon</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Asawakarn</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pusoonthornthum</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Urine protein, urine protein to creatinine ratio and N‐acetyl‐β‐D‐glucosaminidase index in cats with idiopathic cystitis vs healthy control cats</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2017</year>;<volume>19</volume>(<issue>8</issue>):<fpage>869</fpage>‐<lpage>875</lpage>.<pub-id pub-id-type="pmid">27538869</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X16663593</pub-id><pub-id pub-id-type="pmcid">PMC11104120</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim15594-cit-0014">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buffington</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fraser</surname>
+<given-names>MO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Westropp</surname>
+<given-names>JL</given-names>
+</string-name>. <article-title>Urodynamic evaluation of female cats with idiopathic cystitis</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2011</year>;<volume>72</volume>(<issue>4</issue>):<fpage>578</fpage>‐<lpage>582</lpage>.<pub-id pub-id-type="pmid">21453161</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.72.4.578</pub-id><pub-id pub-id-type="pmcid">PMC4511703</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim15594-cit-0015">
+<string-name name-style="western">
+<surname>Kruger</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lulich</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacLeay</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Comparison of foods with differing nutritional profiles for long‐term management of acute nonobstructive idiopathic cystitis in cats</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2015</year>;<volume>247</volume>(<issue>5</issue>):<fpage>508</fpage>‐<lpage>517</lpage>.<pub-id pub-id-type="pmid">26295556</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.247.5.508</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim15594-cit-0016">
+<string-name name-style="western">
+<surname>Buffington</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Westropp</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolus</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>Clinical evaluation of multimodal environmental modification (MEMO) in the management of cats with idiopathic cystitis</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2006</year>;<volume>8</volume>(<issue>4</issue>):<fpage>261</fpage>‐<lpage>268</lpage>.<pub-id pub-id-type="pmid">16616567</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2006.02.002</pub-id><pub-id pub-id-type="pmcid">PMC10822542</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jvim15594-cit-0017">
+<string-name name-style="western">
+<surname>Hetrick</surname>
+<given-names>PF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davidow</surname>
+<given-names>EB</given-names>
+</string-name>. <article-title>Initial treatment factors associated with feline urethral obstruction recurrence rate: 192 cases (2004‐2010)</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2013</year>;<volume>243</volume>(<issue>4</issue>):<fpage>512</fpage>‐<lpage>519</lpage>.<pub-id pub-id-type="pmid">23902444</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.243.4.512</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim15594-cit-0018">
+<string-name name-style="western">
+<surname>Reineke</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>EK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Syring</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Savini</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>. <article-title>The effect of prazosin on outcome in feline urethral obstruction</article-title>. <source xml:lang="en">J Vet Emerg Crit Care (San Antonio)</source>. <year>2017</year>;<volume>27</volume>(<issue>4</issue>):<fpage>387</fpage>‐<lpage>396</lpage>.<pub-id pub-id-type="pmid">28510274</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.12611</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim15594-cit-0019">
+<string-name name-style="western">
+<surname>Straeter‐Knowlen</surname>
+<given-names>IM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marks</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rishniw</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Speth</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wirth</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowlen</surname>
+<given-names>GC</given-names>
+</string-name>. <article-title>Urethral pressure response to smooth and skeletal muscle relaxants in anesthetized, adult male cats with naturally acquired urethral obstruction</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>1995</year>;<volume>56</volume>(<issue>7</issue>):<fpage>919</fpage>‐<lpage>923</lpage>.<pub-id pub-id-type="pmid">7574161</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim15594-cit-0020">
+<string-name name-style="western">
+<surname>Dorsch</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zellner</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulz</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauter‐Louis</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Evaluation of meloxicam for the treatment of obstructive feline idiopathic cystitis</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2016</year>;<volume>18</volume>(<issue>11</issue>):<fpage>925</fpage>‐<lpage>933</lpage>.<pub-id pub-id-type="pmid">26672127</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X15621603</pub-id><pub-id pub-id-type="pmcid">PMC11132225</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim15594-cit-0021">
+<string-name name-style="western">
+<surname>Gunn‐Moore</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cameron</surname>
+<given-names>ME</given-names>
+</string-name>. <article-title>A pilot study using synthetic feline facial pheromone for the management of feline idiopathic cystitis</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2004</year>;<volume>6</volume>(<issue>3</issue>):<fpage>133</fpage>‐<lpage>138</lpage>.<pub-id pub-id-type="pmid">15135349</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2004.01.006</pub-id><pub-id pub-id-type="pmcid">PMC10822346</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim15594-cit-0022">
+<string-name name-style="western">
+<surname>Panchaphanpong</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Asawakarn</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pusoonthornthum</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Effects of oral administration of N‐acetyl‐d‐glucosamine on plasma and urine concentrations of glycosaminoglycans in cats with idiopathic cystitis</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2011</year>;<volume>72</volume>(<issue>6</issue>):<fpage>843</fpage>‐<lpage>850</lpage>.<pub-id pub-id-type="pmid">21627533</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.72.6.843</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim15594-cit-0023">
+<string-name name-style="western">
+<surname>Wallius</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tidholm</surname>
+<given-names>AE</given-names>
+</string-name>. <article-title>Use of pentosan polysulphate in cats with idiopathic, non‐obstructive lower urinary tract disease: a double‐blind, randomised, placebo‐controlled trial</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2009</year>;<volume>11</volume>(<issue>6</issue>):<fpage>409</fpage>‐<lpage>412</lpage>.<pub-id pub-id-type="pmid">18996037</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2008.09.003</pub-id><pub-id pub-id-type="pmcid">PMC10832841</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim15594-cit-0024">
+<string-name name-style="western">
+<surname>Gunn‐Moore</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shenoy</surname>
+<given-names>CM</given-names>
+</string-name>. <article-title>Oral glucosamine and the management of feline idiopathic cystitis</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2004</year>;<volume>6</volume>(<issue>4</issue>):<fpage>219</fpage>‐<lpage>225</lpage>.<pub-id pub-id-type="pmid">15265477</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2003.09.007</pub-id><pub-id pub-id-type="pmcid">PMC10822600</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jvim15594-cit-0025">
+<string-name name-style="western">
+<surname>Bradley</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lappin</surname>
+<given-names>MR</given-names>
+</string-name>. <article-title>Intravesical glycosaminoglycans for obstructive feline idiopathic cystitis: a pilot study</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2014</year>;<volume>16</volume>(<issue>6</issue>):<fpage>504</fpage>‐<lpage>506</lpage>.<pub-id pub-id-type="pmid">24196569</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X13510918</pub-id><pub-id pub-id-type="pmcid">PMC11112186</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jvim15594-cit-0026">
+<string-name name-style="western">
+<surname>Osborne</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kruger</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lulich</surname>
+<given-names>JP</given-names>
+</string-name>, et al. <article-title>Prednisolone therapy of idiopathic feline lower urinary tract disease: a double‐blind clinical study</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>1996</year>;<volume>26</volume>(<issue>3</issue>):<fpage>563</fpage>‐<lpage>569</lpage>.<pub-id pub-id-type="pmid">9157654</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0195-5616(96)50085-9</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jvim15594-cit-0027">
+<string-name name-style="western">
+<surname>Corgozinho</surname>
+<given-names>KB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Souza</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>AN</given-names>
+</string-name>, et al. <article-title>Catheter‐induced urethral trauma in cats with urethral obstruction</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2007</year>;<volume>9</volume>(<issue>6</issue>):<fpage>481</fpage>‐<lpage>486</lpage>.<pub-id pub-id-type="pmid">17988915</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2007.09.002</pub-id><pub-id pub-id-type="pmcid">PMC10911510</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jvim15594-cit-0028">
+<string-name name-style="western">
+<surname>Beer</surname>
+<given-names>KS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>. <article-title>Severe anemia in cats with urethral obstruction: 17 cases (2002‐2011)</article-title>. <source xml:lang="en">J Vet Emerg Crit Care (San Antonio)</source>. <year>2016</year>;<volume>26</volume>(<issue>3</issue>):<fpage>393</fpage>‐<lpage>397</lpage>.<pub-id pub-id-type="pmid">26748857</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.12437</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jvim15594-cit-0029">
+<string-name name-style="western">
+<surname>Hugonnard</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chalvet‐Monfray</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dernis</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Occurrence of bacteriuria in 18 catheterised cats with obstructive lower urinary tract disease: a pilot study</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2013</year>;<volume>15</volume>(<issue>10</issue>):<fpage>843</fpage>‐<lpage>848</lpage>.<pub-id pub-id-type="pmid">23400682</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X13477414</pub-id><pub-id pub-id-type="pmcid">PMC11383146</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jvim15594-cit-0030">
+<string-name name-style="western">
+<surname>Kruger</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conway</surname>
+<given-names>TS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaneene</surname>
+<given-names>JB</given-names>
+</string-name>, et al. <article-title>Randomized controlled trial of the efficacy of short‐term amitriptyline administration for treatment of acute, nonobstructive, idiopathic lower urinary tract disease in cats</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2003</year>;<volume>222</volume>(<issue>6</issue>):<fpage>749</fpage>‐<lpage>758</lpage>.<pub-id pub-id-type="pmid">12675297</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2003.222.749</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jvim15594-cit-0031">
+<string-name name-style="western">
+<surname>Gerber</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eichenberger</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reusch</surname>
+<given-names>CE</given-names>
+</string-name>. <article-title>Guarded long‐term prognosis in male cats with urethral obstruction</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2008</year>;<volume>10</volume>(<issue>1</issue>):<fpage>16</fpage>‐<lpage>23</lpage>.<pub-id pub-id-type="pmid">17719255</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2007.06.007</pub-id><pub-id pub-id-type="pmcid">PMC10911149</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jvim15594-cit-0032">
+<string-name name-style="western">
+<surname>Eisenberg</surname>
+<given-names>BW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waldrop</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allen</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brisson</surname>
+<given-names>JO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aloisio</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horton</surname>
+<given-names>NJ</given-names>
+</string-name>. <article-title>Evaluation of risk factors associated with recurrent obstruction in cats treated medically for urethral obstruction</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2013</year>;<volume>243</volume>(<issue>8</issue>):<fpage>1140</fpage>‐<lpage>1146</lpage>.<pub-id pub-id-type="pmid">24094261</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.243.8.1140</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jvim15594-cit-0033">
+<string-name name-style="western">
+<surname>Mawby</surname>
+<given-names>DI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meric</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crichlow</surname>
+<given-names>EC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papich</surname>
+<given-names>MG</given-names>
+</string-name>. <article-title>Pharmacological relaxation of the urethra in male cats: a study of the effects of phenoxybenzamine, diazepam, nifedipine and xylazine</article-title>. <source xml:lang="en">Can J Vet Res</source>. <year>1991</year>;<volume>55</volume>(<issue>1</issue>):<fpage>28</fpage>‐<lpage>32</lpage>.<pub-id pub-id-type="pmid">1884281</pub-id><pub-id pub-id-type="pmcid">PMC1263409</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jvim15594-cit-0034">
+<string-name name-style="western">
+<surname>Marks</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Straeter‐Knowlen</surname>
+<given-names>IM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Speth</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rishniw</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knowlen</surname>
+<given-names>GG</given-names>
+</string-name>. <article-title>Effects of acepromazine maleate and phenoxybenzamine on urethral pressure profiles of anesthetized, healthy, sexually intact male cats</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>1996</year>;<volume>57</volume>(<issue>10</issue>):<fpage>1497</fpage>‐<lpage>1500</lpage>.<pub-id pub-id-type="pmid">8896691</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jvim15594-cit-0035">
+<string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>ES</given-names>
+</string-name>. <article-title>Controversies in the management of feline urethral obstruction</article-title>. <source xml:lang="en">J Vet Emerg Crit Care (San Antonio)</source>. <year>2015</year>;<volume>25</volume>(<issue>1</issue>):<fpage>130</fpage>‐<lpage>137</lpage>.<pub-id pub-id-type="pmid">25590677</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vec.12278</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jvim15594-cit-0036">
+<string-name name-style="western">
+<surname>Hostutler</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DiBartola</surname>
+<given-names>SP</given-names>
+</string-name>. <article-title>Recent concepts in feline lower urinary tract disease</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2005</year>;<volume>35</volume>(<issue>1</issue>):<fpage>147</fpage>‐<lpage>170</lpage>. vii.<pub-id pub-id-type="pmid">15627632</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2004.08.006</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jvim15594-cit-0037">
+<string-name name-style="western">
+<surname>Kullmann</surname>
+<given-names>FA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McDonnell</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolf‐Johnston</surname>
+<given-names>AS</given-names>
+</string-name>, et al. <article-title>Inflammation and tissue remodeling in the bladder and urethra in feline interstitial cystitis</article-title>. <source xml:lang="en">Front Syst Neurosci</source>. <year>2018</year>;<volume>12</volume>:<fpage>13</fpage>.<pub-id pub-id-type="pmid">29706873</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnsys.2018.00013</pub-id><pub-id pub-id-type="pmcid">PMC5908978</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jvim15594-cit-0038">
+<string-name name-style="western">
+<surname>Lemberger</surname>
+<given-names>SI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deeg</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hauck</surname>
+<given-names>SM</given-names>
+</string-name>, et al. <article-title>Comparison of urine protein profiles in cats without urinary tract disease and cats with idiopathic cystitis, bacterial urinary tract infection, or urolithiasis</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2011</year>;<volume>72</volume>(<issue>10</issue>):<fpage>1407</fpage>‐<lpage>1415</lpage>.<pub-id pub-id-type="pmid">21962285</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.72.10.1407</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jvim15594-cit-0039">
+<string-name name-style="western">
+<surname>McLean</surname>
+<given-names>MK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Toxicology of frequently encountered nonsteroidal anti‐inflammatory drugs in dogs and cats: an update</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2018</year>;<volume>48</volume>(<issue>6</issue>):<fpage>969</fpage>‐<lpage>984</lpage>.<pub-id pub-id-type="pmid">30149968</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2018.06.003</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jvim15594-cit-0040">
+<string-name name-style="western">
+<surname>Gowan</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baral</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lingard</surname>
+<given-names>AE</given-names>
+</string-name>, et al. <article-title>A retrospective analysis of the effects of meloxicam on the longevity of aged cats with and without overt chronic kidney disease</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2012</year>;<volume>14</volume>(<issue>12</issue>):<fpage>876</fpage>‐<lpage>881</lpage>.<pub-id pub-id-type="pmid">22821331</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X12454418</pub-id><pub-id pub-id-type="pmcid">PMC11108019</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jvim15594-cit-0041">
+<string-name name-style="western">
+<surname>Gowan</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lingard</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnston</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stansen</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malik</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Retrospective case‐control study of the effects of long‐term dosing with meloxicam on renal function in aged cats with degenerative joint disease</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2011</year>;<volume>13</volume>(<issue>10</issue>):<fpage>752</fpage>‐<lpage>761</lpage>.<pub-id pub-id-type="pmid">21906984</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2011.06.008</pub-id><pub-id pub-id-type="pmcid">PMC10832752</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jvim15594-cit-0042">
+<string-name name-style="western">
+<surname>Charlton</surname>
+<given-names>AN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benito</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simpson</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freire</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lascelles</surname>
+<given-names>BD</given-names>
+</string-name>. <article-title>Evaluation of the clinical use of tepoxalin and meloxicam in cats</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2013</year>;<volume>15</volume>(<issue>8</issue>):<fpage>678</fpage>‐<lpage>690</lpage>.<pub-id pub-id-type="pmid">23349526</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X12473994</pub-id><pub-id pub-id-type="pmcid">PMC11191708</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jvim15594-cit-0043">
+<string-name name-style="western">
+<surname>Gunew</surname>
+<given-names>MN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menrath</surname>
+<given-names>VH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marshall</surname>
+<given-names>RD</given-names>
+</string-name>. <article-title>Long‐term safety, efficacy and palatability of oral meloxicam at 0.01‐0.03 mg/kg for treatment of osteoarthritic pain in cats</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2008</year>;<volume>10</volume>(<issue>3</issue>):<fpage>235</fpage>‐<lpage>241</lpage>.<pub-id pub-id-type="pmid">18440263</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2007.10.007</pub-id><pub-id pub-id-type="pmcid">PMC10832690</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="jvim15594-cit-0044">
+<string-name name-style="western">
+<surname>Guillot</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moreau</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heit</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martel‐Pelletier</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pelletier</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Troncy</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Characterization of osteoarthritis in cats and meloxicam efficacy using objective chronic pain evaluation tools</article-title>. <source xml:lang="en">Vet J</source>. <year>2013</year>;<volume>196</volume>(<issue>3</issue>):<fpage>360</fpage>‐<lpage>367</lpage>.<pub-id pub-id-type="pmid">23416029</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2013.01.009</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="jvim15594-cit-0045">
+<string-name name-style="western">
+<surname>Carroll</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narbe</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kerwin</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peterson</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartsfield</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Dose range finding study for the efficacy of meloxicam administered prior to sodium urate‐induced synovitis in cats</article-title>. <source xml:lang="en">Vet Anaesth Analg</source>. <year>2011</year>;<volume>38</volume>(<issue>4</issue>):<fpage>394</fpage>‐<lpage>406</lpage>.<pub-id pub-id-type="pmid">21672128</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1467-2995.2011.00621.x</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="jvim15594-cit-0046">
+<string-name name-style="western">
+<surname>Surdyk</surname>
+<given-names>KK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Evaluation of glomerular filtration rate in cats with reduced renal mass and administered meloxicam and acetylsalicylic acid</article-title>. <source xml:lang="en">Am J Vet Res</source>. <year>2013</year>;<volume>74</volume>(<issue>4</issue>):<fpage>648</fpage>‐<lpage>651</lpage>.<pub-id pub-id-type="pmid">23531076</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.74.4.648</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="jvim15594-cit-0047">
+<string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cole</surname>
+<given-names>SG</given-names>
+</string-name>. <article-title>The influence of crystalloid type on acid–base and electrolyte status of cats with urethral obstruction</article-title>. <source xml:lang="en">J Vet Emerg Crit Care</source>. <year>2008</year>;<volume>18</volume>(<issue>4</issue>):<fpage>355</fpage>‐<lpage>361</lpage>.</mixed-citation></ref><ref id="jvim15594-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="jvim15594-cit-0048">
+<string-name name-style="western">
+<surname>Fults</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herold</surname>
+<given-names>LV</given-names>
+</string-name>. <article-title>Retrospective evaluation of presenting temperature of urethral obstructed male cats and the association with severity of azotemia and length of hospitalization: 243 cats (2006‐2009)</article-title>. <source xml:lang="en">J Vet Emerg Crit Care (San Antonio)</source>. <year>2012</year>;<volume>22</volume>(<issue>3</issue>):<fpage>347</fpage>‐<lpage>354</lpage>.<pub-id pub-id-type="pmid">22612674</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-4431.2012.00733.x</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="jvim15594-cit-0049">
+<string-name name-style="western">
+<surname>Schaer</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Therapeutic approach to electrolyte emergencies</article-title>. <source xml:lang="en">Vet Clin North Am Small Anim Pract</source>. <year>2008</year>;<volume>38</volume>(<issue>3</issue>):<fpage>513</fpage>‐<lpage>533</lpage>.<pub-id pub-id-type="pmid">18402878</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2008.01.012</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="jvim15594-cit-0050">
+<string-name name-style="western">
+<surname>Markwell</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buffington</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kendall</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harte</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DiBartola</surname>
+<given-names>SP</given-names>
+</string-name>. <article-title>Clinical evaluation of commercially available urinary acidification diets in the management of idiopathic cystitis in cats</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>1999</year>;<volume>214</volume>(<issue>3</issue>):<fpage>361</fpage>‐<lpage>365</lpage>.<pub-id pub-id-type="pmid">10023397</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="jvim15594-cit-0051">
+<string-name name-style="western">
+<surname>Defauw</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van de Maele</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duchateau</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polis</surname>
+<given-names>IE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saunders</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daminet</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Risk factors and clinical presentation of cats with feline idiopathic cystitis</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2011</year>;<volume>13</volume>(<issue>12</issue>):<fpage>967</fpage>‐<lpage>975</lpage>.<pub-id pub-id-type="pmid">22075439</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2011.08.001</pub-id><pub-id pub-id-type="pmcid">PMC10832981</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="jvim15594-cit-0052">
+<string-name name-style="western">
+<surname>Roudebush</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allen</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dodd</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Novotny</surname>
+<given-names>BJ</given-names>
+</string-name>. <article-title>Application of evidence‐based medicine to veterinary clinical nutrition</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2004</year>;<volume>224</volume>(<issue>11</issue>):<fpage>1765</fpage>‐<lpage>1771</lpage>.<pub-id pub-id-type="pmid">15198260</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2004.224.1766</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="jvim15594-cit-0053">
+<string-name name-style="western">
+<surname>Bovée</surname>
+<given-names>KC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reif</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>TG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaskell</surname>
+<given-names>CJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Batt</surname>
+<given-names>RM</given-names>
+</string-name>. <article-title>Recurrence of feline urethral obstruction</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>1979</year>;<volume>174</volume>(<issue>1</issue>):<fpage>93</fpage>‐<lpage>96</lpage>.<pub-id pub-id-type="pmid">457578</pub-id></mixed-citation></ref><ref id="jvim15594-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="jvim15594-cit-0054">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drobatz</surname>
+<given-names>KJ</given-names>
+</string-name>. <article-title>Characterization of the clinical characteristics, electrolytes, acid–base, and renal parameters in male cats with urethral obstruction</article-title>. <source xml:lang="en">J Vet Emerg Crit Care</source>. <year>2003</year>;<volume>13</volume>(<issue>4</issue>):<fpage>227</fpage>‐<lpage>233</lpage>.</mixed-citation></ref><ref id="jvim15594-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="jvim15594-cit-0055">
+<string-name name-style="western">
+<surname>Weese</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blondeau</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boothe</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Antimicrobial use guidelines for treatment of urinary tract disease in dogs and cats: antimicrobial guidelines working group of the international society for companion animal infectious diseases</article-title>. <source xml:lang="en">Vet Med Int</source>. <year>2011</year>;<volume>2011</volume>:<fpage>263768</fpage>.<pub-id pub-id-type="pmid">21776346</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.4061/2011/263768</pub-id><pub-id pub-id-type="pmcid">PMC3134992</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

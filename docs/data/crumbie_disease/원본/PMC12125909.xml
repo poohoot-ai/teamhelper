@@ -1,0 +1,483 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jvim70123" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12125909</article-id><article-id pub-id-type="pmcid-ver">PMC12125909.1</article-id><article-id pub-id-type="pmcaid">12125909</article-id><article-id pub-id-type="pmcaiid">12125909</article-id><article-id pub-id-type="pmid">40448678</article-id><article-id pub-id-type="doi">10.1111/jvim.70123</article-id><article-id pub-id-type="publisher-id">JVIM70123</article-id><article-id pub-id-type="other">JVIM-24-429.R4</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>STANDARD ARTICLE</subject><subj-group subj-group-type="heading"><subject>Small Animal Internal Medicine Gastroenterology</subject></subj-group></subj-group></article-categories><title-group><article-title>Long‐Term Follow‐Up After Acute Gastroenteritis Caused by <italic toggle="no">Giardia</italic> Infection in Juvenile Dogs</article-title></title-group><contrib-group><contrib id="jvim70123-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Walz</surname><given-names initials="KC">Karla C.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-8873-5038</contrib-id><xref rid="jvim70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>karla.walz@uzh.ch</email></address></contrib><contrib id="jvim70123-cr-0002" contrib-type="author"><name name-style="western"><surname>Suchodolski</surname><given-names initials="JS">Jan S.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2176-6932</contrib-id><xref rid="jvim70123-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jvim70123-cr-0003" contrib-type="author"><name name-style="western"><surname>Werner</surname><given-names initials="M">Melanie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1284-2048</contrib-id><xref rid="jvim70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim70123-cr-0004" contrib-type="author"><name name-style="western"><surname>Grimm</surname><given-names initials="F">Felix</given-names></name><xref rid="jvim70123-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim70123-cr-0005" contrib-type="author"><name name-style="western"><surname>Schnyder</surname><given-names initials="M">Manuela</given-names></name><xref rid="jvim70123-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim70123-cr-0006" contrib-type="author"><name name-style="western"><surname>Zablotski</surname><given-names initials="Y">Yury</given-names></name><xref rid="jvim70123-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jvim70123-cr-0007" contrib-type="author"><name name-style="western"><surname>Unterer</surname><given-names initials="S">Stefan</given-names></name><xref rid="jvim70123-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jvim70123-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Clinic for Small Animal Medicine, Vetsuisse Faculty</named-content>
+<institution>University of Zurich</institution>
+<city>Zurich</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="jvim70123-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Gastrointestinal Laboratory, Department of Small Animal Clinical Sciences</named-content>
+<institution>Texas A&amp;M University, TAMU</institution>
+<named-content content-type="country-part">Texas</named-content>
+<country country="US">USA</country>
+</aff><aff id="jvim70123-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Parasitology, Vetsuisse Faculty</named-content>
+<institution>University of Zurich</institution>
+<city>Zurich</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="jvim70123-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Clinic of Small Animal Medicine</named-content>
+<institution>Centre for Clinical Veterinary Medicine, LMU Munich</institution>
+<city>Munich</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Karla C. Walz (<email>karla.walz@uzh.ch</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>31</day><month>5</month><year>2025</year></pub-date><pub-date pub-type="collection"><season>Jul-Aug</season><year>2025</year></pub-date><volume>39</volume><issue seq="48">4</issue><issue-id pub-id-type="pmc-issue-id">489211</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v39.4</issue-id><elocation-id>e70123</elocation-id><history><date date-type="rev-recd"><day>25</day><month>4</month><year>2025</year></date><date date-type="received"><day>24</day><month>9</month><year>2024</year></date><date date-type="accepted"><day>06</day><month>5</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>31</day><month>05</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>31</day><month>05</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-12 20:24:39.037"><day>12</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Internal Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-39-e70123.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-39-e70123.pdf"/><abstract><title>ABSTRACT</title><sec id="jvim70123-sec-0001"><title>Background</title><p>In humans, there is a high prevalence of postinfectious irritable bowel syndrome (IBS) after acute giardiasis.</p></sec><sec id="jvim70123-sec-0002"><title>Objective</title><p>To evaluate the prevalence of chronic gastrointestinal and dermatologic signs in dogs after acute <italic toggle="no">Giardia</italic>‐associated gastroenteritis.</p></sec><sec id="jvim70123-sec-0003"><title>Animals</title><p>Forty‐nine dogs with acute gastroenteritis and confirmed <italic toggle="no">Giardia</italic> infection and fifty control dogs without a history of acute giardiasis.</p></sec><sec id="jvim70123-sec-0004"><title>Methods</title><p>Retrospective longitudinal study. Data were collected from dogs with acute gastrointestinal signs and confirmed <italic toggle="no">Giardia</italic> infection at a young age (&lt; 9 months) and from healthy controls matched by breed, sex, and age. After a minimum follow‐up period of 12 months, dog owners completed a questionnaire assessing chronic gastrointestinal and dermatologic signs later in life. Severity of chronic disease was quantified using a modified canine inflammatory bowel disease activity index (CIBDAI). Univariable logistic regression was used to compare frequencies of chronic signs between groups.</p></sec><sec id="jvim70123-sec-0005"><title>Results</title><p>Dogs with acute giardiasis at a young age had a higher prevalence of chronic intestinal signs (<italic toggle="no">Giardia</italic> 29%, 14/49; controls 10%, 5/50; <italic toggle="no">p</italic> = 0.03) and pruritus (<italic toggle="no">Giardia</italic> 33%, 16/49; controls 8%, 4/50; <italic toggle="no">p =</italic> 0.01) later in life than did control dogs. A high canine acute diarrhea severity (CADS) index during acute enteritis, combined with metronidazole treatment, increased the risk of developing chronic gastrointestinal signs (<italic toggle="no">p</italic> = 0.04).</p></sec><sec id="jvim70123-sec-0006"><title>Conclusion and Clinical Importance</title><p>Juvenile dogs with acute gastroenteritis and confirmed <italic toggle="no">Giardia</italic> infection had a higher prevalence of pruritus and chronic gastrointestinal signs. Severe enteritis and metronidazole administration may increase the risk of developing chronic gastrointestinal signs.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim70123-kwd-0001">canine</kwd><kwd id="jvim70123-kwd-0002">enteropathy</kwd><kwd id="jvim70123-kwd-0003">gastrointestinal</kwd><kwd id="jvim70123-kwd-0004"><italic toggle="no">Giardia</italic></kwd><kwd id="jvim70123-kwd-0005">IBD</kwd></kwd-group><counts><fig-count count="4"/><table-count count="3"/><page-count count="8"/><word-count count="5500"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July/August 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.6 mode:remove_FC converted:02.06.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="jvim70123-ntgp-0001"><fn fn-type="funding" id="jvim70123-note-0101"><p>
+<bold>Funding:</bold> The authors received no specific funding for this work.</p></fn></fn-group></notes></front><body id="jvim70123-body-0001"><def-list list-content="abbreviations" id="jvim70123-dl-0001"><title>Abbreviations</title><def-item><term id="jvim70123-li-0001">AHDS</term><def id="jvim70123-li-0002"><p>acute hemorrhagic diarrhea syndrome</p></def></def-item><def-item><term id="jvim70123-li-0003">CADS</term><def id="jvim70123-li-0004"><p>Canine Acute Diarrhea Severity Index</p></def></def-item><def-item><term id="jvim70123-li-0005">CIBDAI</term><def id="jvim70123-li-0006"><p>Canine IBD Activity Index</p></def></def-item><def-item><term id="jvim70123-li-0007">CPV</term><def id="jvim70123-li-0008"><p>canine parvovirus</p></def></def-item><def-item><term id="jvim70123-li-0009">IBD</term><def id="jvim70123-li-0010"><p>inflammatory bowel disease</p></def></def-item><def-item><term id="jvim70123-li-0011">IBS</term><def id="jvim70123-li-0012"><p>irritable bowel syndrome</p></def></def-item></def-list><sec id="jvim70123-sec-0007"><label>1</label><title>Introduction</title><p>In human medicine, acute enteritis is a potential risk factor for the development of chronic gastrointestinal and extraintestinal disease. The most important long‐term sequelae affecting the intestinal tract include irritable bowel syndrome (IBS) and inflammatory bowel disease (IBD) [<xref rid="jvim70123-bib-0001" ref-type="bibr">1</xref>, <xref rid="jvim70123-bib-0002" ref-type="bibr">2</xref>]. The main extraintestinal consequences include reactive arthritis, Guillain–Barré syndrome, and hemolytic uremic syndrome [<xref rid="jvim70123-bib-0003" ref-type="bibr">3</xref>, <xref rid="jvim70123-bib-0004" ref-type="bibr">4</xref>].</p><p>Data concerning the long‐term consequences of acute gastrointestinal disorders in dogs are sparse. Currently, three studies indicate that severe acute mucosal damage can lead to chronic gastrointestinal disorders. Compared with control dogs, dogs with a previous episode of acute enteritis caused by either canine parvovirus (CPV) infection or acute hemorrhagic diarrhea syndrome (AHDS) are more likely to develop chronic gastrointestinal signs later in life [<xref rid="jvim70123-bib-0005" ref-type="bibr">5</xref>, <xref rid="jvim70123-bib-0006" ref-type="bibr">6</xref>, <xref rid="jvim70123-bib-0007" ref-type="bibr">7</xref>].</p><p>The mechanisms involved in the development of chronic gastrointestinal disorders after an acute insult are not yet fully understood. During the acute phase of severe intestinal disease, which is characterized by epithelial necrosis, the potential exists for permanent alterations in mucosal structures (e.g., villus blunting, destruction of the brush border, fibrosis). However, there is more evidence that in acute disease, barrier dysfunction as well as dysbiosis can lead to loss of oral tolerance and sensitize the immune system to food components and the intestinal microbiota. Owing to the destruction of the epithelial mucosal barrier (e.g., villous and mucosal necrosis in CPV enteritis and AHDS), an increased number of food antigens and bacteria can pass through the intestinal barrier and potentially influence the immune system [<xref rid="jvim70123-bib-0008" ref-type="bibr">8</xref>, <xref rid="jvim70123-bib-0009" ref-type="bibr">9</xref>, <xref rid="jvim70123-bib-0010" ref-type="bibr">10</xref>]. Intestinal dysbiosis caused by antibiotic use during the acute phase of enteritis has been shown to be an additional risk factor with long‐term effects on metabolic and gastrointestinal health [<xref rid="jvim70123-bib-0002" ref-type="bibr">2</xref>]. Disruptions in the composition of gut microbes, intestinal permeability, or both during early life, a period characterized by an immature immune system and an unstable unbalanced microbiome, pose an additional risk for the onset of chronic disorders. The gut microbiome in humans is particularly susceptible during the first three years of life, creating a critical window of opportunity in early development [<xref rid="jvim70123-bib-0011" ref-type="bibr">11</xref>]. In dogs, major changes in the intestinal microbiome appear to occur in the first 6 months of life [<xref rid="jvim70123-bib-0012" ref-type="bibr">12</xref>].</p><p>In human medicine, the risk for developing chronic disorders after acute infectious enteritis also depends on the causative agent [<xref rid="jvim70123-bib-0013" ref-type="bibr">13</xref>]. The risk of developing postinfectious IBS is known to be higher in patients with enteritis caused by protozoa or other parasites. A total of 1252 people with verified giardiasis during an outbreak in 2004 in Bergen, Norway were evaluated after 3 years, and development of long‐term sequelae was assessed using a questionnaire. The prevalence of postinfectious IBS reported in this study was 47.9% (339/707) in the exposed group and only 14.3% (149/1042) in the control group [<xref rid="jvim70123-bib-0014" ref-type="bibr">14</xref>].</p><p>
+<italic toggle="yes">Giardia</italic> is highly prevalent, especially among young dogs, and is thus commonly found in dogs with and without acute diarrhea. The severity of the disease depends primarily on the immune competence and age of the dog, with conditions ranging from mild to severe and, in some cases, life‐threatening [<xref rid="jvim70123-bib-0015" ref-type="bibr">15</xref>]. The expert recommendation is to administer treatment (fenbendazole or metronidazole) to dogs displaying clinical signs [<xref rid="jvim70123-bib-0016" ref-type="bibr">16</xref>]. It is unknown whether <italic toggle="yes">Giardia</italic> infections can lead to chronic gastrointestinal disorders in dogs. Nonetheless, acute enteritis can lead to intestinal barrier dysfunction, and metronidazole administration can lead to clinically relevant intestinal dysbiosis, two main factors suspected of contributing to chronicity.</p><p>Our aims were to evaluate the prevalence of chronic gastrointestinal and dermatologic signs in dogs after acute enteritis associated with <italic toggle="yes">Giardia</italic> infection as juveniles and identify possible risk factors triggering these chronic gastrointestinal signs and pruritus (young age and treatment with antimicrobials).</p><p>Our hypothesis was that there would be a high prevalence of chronic gastrointestinal and dermatologic signs after acute <italic toggle="yes">Giardia</italic> infection in young dogs.</p></sec><sec sec-type="materials-and-methods" id="jvim70123-sec-0008"><label>2</label><title>Materials and Methods</title><sec id="jvim70123-sec-0009"><label>2.1</label><title>Study Design</title><p>Our study was conducted as a retrospective longitudinal study. Data were collected from dogs that had acute gastrointestinal signs and confirmed <italic toggle="yes">Giardia</italic> infection at a young age (&lt; 9 months) and from healthy controls matched by breed, sex, and age, for which follow‐up of at least 12 months was available. Dogs in the <italic toggle="yes">Giardia</italic> and control groups were identified by reviewing medical records from the Institute of Parasitology and the Clinic for Small Animal Internal Medicine of the Vetsuisse Faculty, University of Zurich, Switzerland. After giving consent, owners of dogs that met the criteria for participation in the study were provided with a questionnaire.</p></sec><sec id="jvim70123-sec-0010"><label>2.2</label><title>
+<italic toggle="no">Giardia</italic> Group</title><p>The medical records of dogs with confirmed <italic toggle="yes">Giardia</italic> infection were retrospectively searched between January 2017 and December 2021. Diagnosis was made by fecal examination using the sodium acetate formalin concentration (SAFC) method, a coproantigen detection test using a commercial ELISA (RIDASCREEN, R‐biopharm, Germany), or by PCR detection of <italic toggle="yes">Giardia</italic> DNA [<xref rid="jvim70123-bib-0017" ref-type="bibr">17</xref>, <xref rid="jvim70123-bib-0018" ref-type="bibr">18</xref>]. At the time of infection, the dogs had to be &lt; 9 months old and have acute gastrointestinal signs (e.g., acute diarrhea, vomiting). A minimum follow‐up period of 1 year was required for all dogs. If the dogs were not treated at the Clinic for Small Animal Medicine, Vetsuisse Faculty, University of Zurich, the medical history of the primary veterinarian was requested. Dogs were excluded if they had a history of chronic gastrointestinal (e.g., chronic diarrhea, vomiting, weight loss), chronic skin disease (e.g., atopic dermatitis) or an acute intestinal disease (e.g., canine parvovirosis enteritis) associated with increased risk for chronicity before and at the time of <italic toggle="yes">Giardia</italic> infection.</p></sec><sec id="jvim70123-sec-0011"><label>2.3</label><title>Control Group</title><p>For the control group, we included dogs that were of the same breed, sex, and age (with a margin of ±1 year) as the dogs in the <italic toggle="yes">Giardia</italic> group and that were presented for regular health screenings, vaccinations, elective surgical procedures, or uncomplicated nongastrointestinal problems (e.g., bee stings) within a similar timeframe (±1 year). They were not included if they had a history of <italic toggle="yes">Giardia</italic> infection or signs of chronic gastrointestinal disease before the matched time of presentation. The exclusion criterion also included dogs undergoing treatment with immunosuppressive medications such as corticosteroids or antibiotics at the time of presentation. For a few dogs (e.g., rare breeds), no matched control dogs could be recruited.</p></sec><sec id="jvim70123-sec-0012"><label>2.4</label><title>Questionnaire</title><p>The questionnaire was divided into three parts. The first part included general questions such as age of the dog, origin of the animal, diet, and health care routines (e.g., vaccinations, prophylaxis against endo‐ and ectoparasites). The second part focused on the period during which <italic toggle="yes">Giardia</italic> infection occurred, specifically inquiring about clinical signs, testing methods, and treatment protocols. The severity of the clinical signs was assessed using the Canine Acute Diarrhea Severity (CADS) index and the Purina fecal score (see Table <xref rid="jvim70123-tbl-0001" ref-type="table">1</xref>; Figure <xref rid="jvim70123-fig-0001" ref-type="fig">1</xref>). The third and final part concentrated on the health status of the animals from <italic toggle="yes">Giardia</italic> infection to the present day. Specific questions were asked about chronic gastrointestinal (GI) and dermatologic signs. The GI‐related questions focused on the period with the most severe clinical signs of chronicity. The severity of chronic gastrointestinal signs was quantified using a modified canine IBD activity index (CIBDAI; see Table <xref rid="jvim70123-tbl-0002" ref-type="table">2</xref>) [<xref rid="jvim70123-bib-0019" ref-type="bibr">19</xref>]. Chronicity was defined as episodes with signs of GI disease that lasted &gt; 3 weeks or recurrent episodes of acute diarrhea that lasted &gt; 7 days and occurred &gt; 3 times per year. An owner observation period of at least 1 year was required to evaluate the development of chronic GI signs in both groups (<italic toggle="yes">Giardia</italic> and control). Similar questionnaires have been successfully used in previous studies [<xref rid="jvim70123-bib-0005" ref-type="bibr">5</xref>, <xref rid="jvim70123-bib-0007" ref-type="bibr">7</xref>]. The questionnaire is provided as <xref rid="jvim70123-supitem-0001" ref-type="supplementary-material">Supporting Information</xref>.</p><table-wrap position="float" id="jvim70123-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Scoring system of the Canine Acute Diarrhea Severity (CADS) Index; severity levels: Insignificant (0–3); mild (4, 5); moderate (6–8); severe (≥ 9) disease.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Activity</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: Mild</td><td align="center" valign="top" rowspan="1" colspan="1">2: Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">3: Severely decreased</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Appetite</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: Mild</td><td align="center" valign="top" rowspan="1" colspan="1">2: Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">3: Severely decreased</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Vomiting</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: 1x/d</td><td align="center" valign="top" rowspan="1" colspan="1">2: 2‑3x/d</td><td align="center" valign="top" rowspan="1" colspan="1">3: &gt; 3x/d</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fecal consistency</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: Moist, shaped</td><td align="center" valign="top" rowspan="1" colspan="1">2: Pasty</td><td align="center" valign="top" rowspan="1" colspan="1">3: Watery diarrhea</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Frequency of defecation</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: 2‐3x/d</td><td align="center" valign="top" rowspan="1" colspan="1">2: 4‑5x/d</td><td align="center" valign="top" rowspan="1" colspan="1">3: &gt; 5x/d</td></tr></tbody></table></table-wrap><fig position="float" fig-type="FIGURE" id="jvim70123-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Purina fecal scoring chart; in a healthy dog, stool should ideally be scored 2.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JVIM-39-e70123-g001.jpg"/></fig><table-wrap position="float" id="jvim70123-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Scoring system of the modified Canine IBD Activity Index (CIBDAI); severity levels: Insignificant (0–3); mild (4, 5); moderate (6–8); severe (≥ 9) disease.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Activity</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: Mild</td><td align="center" valign="top" rowspan="1" colspan="1">2: Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">3: Severely decreased</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Appetite</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: Mild</td><td align="center" valign="top" rowspan="1" colspan="1">2: Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">3: Severely decreased</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Vomiting</td><td align="center" valign="top" rowspan="1" colspan="1">0: No Vomiting</td><td align="center" valign="top" rowspan="1" colspan="1">1: 1x/w</td><td align="center" valign="top" rowspan="1" colspan="1">2: 2‑3x/w</td><td align="center" valign="top" rowspan="1" colspan="1">3: &gt; 3x/w</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Blood in stool</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: Mild</td><td align="center" valign="top" rowspan="1" colspan="1">2: Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">3: Severe</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mucus in stool</td><td align="center" valign="top" rowspan="1" colspan="1">0: Normal</td><td align="center" valign="top" rowspan="1" colspan="1">1: Mild</td><td align="center" valign="top" rowspan="1" colspan="1">2: Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">3: Severe</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fecal consistency</td><td align="center" valign="top" rowspan="1" colspan="1">0: Firm, shaped</td><td align="center" valign="top" rowspan="1" colspan="1">1: Moist, shaped</td><td align="center" valign="top" rowspan="1" colspan="1">2: Pasty</td><td align="center" valign="top" rowspan="1" colspan="1">3: Watery</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Frequency of defecation</td><td align="center" valign="top" rowspan="1" colspan="1">0: 1x/d</td><td align="center" valign="top" rowspan="1" colspan="1">1: 2‐3x/d</td><td align="center" valign="top" rowspan="1" colspan="1">2: 4‑5x/d</td><td align="center" valign="top" rowspan="1" colspan="1">3: &gt; 5x/d</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Weight loss</td><td align="center" valign="top" rowspan="1" colspan="1">0: No weight loss</td><td align="center" valign="top" rowspan="1" colspan="1">1: Mild (&lt; 5%)</td><td align="center" valign="top" rowspan="1" colspan="1">2: Moderate (5%–10%)</td><td align="center" valign="top" rowspan="1" colspan="1">3: Severe (&gt; 10%)</td></tr></tbody></table></table-wrap></sec><sec id="jvim70123-sec-0013"><label>2.5</label><title>Statistical Analysis</title><p>Chronic GI signs within the <italic toggle="yes">Giardia</italic> group (excluding the control group because of the absence of observations) were modeled as the response variable using multivariable logistic regression. Two backward variable selection procedures (one with interaction terms and one without) were performed using the glmulti R package. These analyses included four predictors: age at presentation, observation period, antibiotic administration, and disease severity (quantified using the CADS‐Index).</p><p>To evaluate differences in the frequency of chronic GI signs, pruritus, and dermatologic signs between the <italic toggle="yes">Giardia</italic> and control groups, univariable logistic regression was applied. Additionally, the Mann–Whitney <italic toggle="yes">U</italic> test was used to compare CIBDAI index scores between the groups.</p><p>Before conducting the primary statistical analyses, several variables were assessed using univariable analysis to ensure proper matching between the <italic toggle="yes">Giardia</italic> and control groups. These included age, observation period, sex, neuter status, breed, endo‐ and ectoparasite prevention, vaccination status, and weight. The Mann–Whitney <italic toggle="yes">U</italic> test was used to compare non‐normally distributed numerical or ordinal data, whereas normally distributed data were analyzed using a Student's <italic toggle="yes">t</italic>‐test. Categorical data were assessed using the Chi‐squared test. These univariable tests were used solely to confirm group comparability, with no further inferences drawn from them.</p><p>Throughout the study, a <italic toggle="yes">p</italic>‐value of &lt; 0.05 was considered statistically significant.</p></sec></sec><sec sec-type="results" id="jvim70123-sec-0014"><label>3</label><title>Results</title><sec id="jvim70123-sec-0015"><label>3.1</label><title>Demographics</title><p>For the final analysis, 99 completed questionnaires were available: 49 questionnaires from the <italic toggle="yes">Giardia</italic> group and 50 from the control group.</p><p>The <italic toggle="yes">Giardia</italic> group consisted of six mixed breed dogs (12%) and 43 pure breed dogs (88%), with the most common breeds being French Bulldog (<italic toggle="yes">n</italic> = 6), Labrador Retriever (<italic toggle="yes">n</italic> = 4), Flat‐Coated Retriever (<italic toggle="yes">n</italic> = 3), and Lagotto Romagnolo (<italic toggle="yes">n</italic> = 3). Twenty‐nine dogs were female (59%), and 20 were male (41%). At data evaluation, the median age was 4.9 years (range, 2.6–7.6), the median weight was 19.6 kg (range, 2.5–48), and the median time span of observation was 4.5 years (range, 2.4–7.2). Forty‐eight dogs were still alive at the time of data acquisition.</p><p>The control group included 10 mixed breed dogs (20%) and 40 pure breed dogs (80%). The most common breeds were French Bulldog (<italic toggle="yes">n</italic> = 6), Labrador Retriever (<italic toggle="yes">n</italic> = 5), Flat‐Coated Retriever (<italic toggle="yes">n</italic> = 3), and Lagotto Romagnolo (<italic toggle="yes">n</italic> = 3). Thirty‐seven dogs were female (74%), and 13 were male (26%), with a median age of 5.3 years (range, 2.7–8.5), a median weight of 20.0 kg (range, 3–45), and a median observation period of 3.6 years (range, 2.3–6.3). All dogs in the control group were alive at the time of data collection.</p><p>No significant differences were found between the <italic toggle="yes">Giardia</italic> group and the control group in terms of breed, sex, age, weight, prevention of endo‐ and ectoparasites, or vaccinations. However, the time span of observation was significantly shorter for the control group (<italic toggle="yes">Giardia</italic> median: 4.5 years; range, 2.4–7.2; control median: 3.6 years; range, 2.3–6.3; <italic toggle="yes">p</italic> ≤ 0.003; Table <xref rid="jvim70123-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="jvim70123-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Comparison of baseline data between <italic toggle="no">Giardia</italic> and control group.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Variable</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Giardia</italic> group</th><th align="center" valign="bottom" rowspan="1" colspan="1">Control group</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Breeds</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>88% Purebred (<italic toggle="yes">n</italic> = 43), French Bulldog (<italic toggle="yes">n</italic> = 6), Labrador Retriever (<italic toggle="yes">n</italic> = 4), Flat‐Coated Retriever (<italic toggle="yes">n</italic> = 3), Lagotto Romagnolo (<italic toggle="yes">n</italic> = 3), (other)</p>
+<p>12% Mixed breed (<italic toggle="yes">n</italic> = 6)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>80% Purebred (<italic toggle="yes">n</italic> = 40), French Bulldog (<italic toggle="yes">n</italic> = 6), Labrador Retriever (<italic toggle="yes">n</italic> = 5), Flat‐Coated Retriever (<italic toggle="yes">n</italic> = 3), Lagotto Romagnolo (<italic toggle="yes">n</italic> = 3), (other)</p>
+<p>20% Mixed breed (<italic toggle="yes">n</italic> = 10)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.29</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Sex</td><td align="center" valign="top" rowspan="1" colspan="1">0.12</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female</td><td align="center" valign="top" rowspan="1" colspan="1">59% (<italic toggle="yes">n</italic> = 29)</td><td align="center" valign="top" rowspan="1" colspan="1">74% (<italic toggle="yes">n</italic> = 37)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">41% (<italic toggle="yes">n</italic> = 20)</td><td align="center" valign="top" rowspan="1" colspan="1">26% (<italic toggle="yes">n</italic> = 13)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age (years)</td><td align="center" valign="top" rowspan="1" colspan="1">Median 4.9 (range 2.6–7.6)</td><td align="center" valign="top" rowspan="1" colspan="1">Median 5.3 (range 2.7–8.5)</td><td align="center" valign="top" rowspan="1" colspan="1">0.26</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Weight (kg)</td><td align="center" valign="top" rowspan="1" colspan="1">Median 19.6 (range 2.5–48)</td><td align="center" valign="top" rowspan="1" colspan="1">Median 20.0 (range 3–45)</td><td align="center" valign="top" rowspan="1" colspan="1">0.88</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">Prevention of ectoparasites</td><td align="center" valign="top" rowspan="1" colspan="1">Regularly 63% (<italic toggle="yes">n</italic> = 31)</td><td align="center" valign="top" rowspan="1" colspan="1">Regularly 76% (<italic toggle="yes">n</italic> = 38)</td><td align="center" rowspan="2" valign="top" colspan="1">0.17</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Not regularly 37% (<italic toggle="yes">n</italic> = 18)</td><td align="center" valign="top" rowspan="1" colspan="1">Not regularly 24% (<italic toggle="yes">n</italic> = 12)</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">Prevention of endoparasites</td><td align="center" valign="top" rowspan="1" colspan="1">Regularly 76% (<italic toggle="yes">n</italic> = 37)</td><td align="center" valign="top" rowspan="1" colspan="1">Regularly 76% (<italic toggle="yes">n</italic> = 38)</td><td align="center" rowspan="2" valign="top" colspan="1">0.95</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Not regularly 24% (<italic toggle="yes">n</italic> = 12)</td><td align="center" valign="top" rowspan="1" colspan="1">Not regularly 24% (<italic toggle="yes">n</italic> = 12)</td></tr><tr><td align="left" rowspan="2" valign="top" colspan="1">
+<p>Vaccinations</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Regularly 94% (<italic toggle="yes">n</italic> = 46)</td><td align="center" valign="top" rowspan="1" colspan="1">Regularly 96% (<italic toggle="yes">n</italic> = 48)</td><td align="center" rowspan="2" valign="top" colspan="1">0.63</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Not regularly 6% (<italic toggle="yes">n</italic> = 3)</td><td align="center" valign="top" rowspan="1" colspan="1">Not regularly 4% (<italic toggle="yes">n</italic> = 2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Time span of observation (years)</td><td align="center" valign="top" rowspan="1" colspan="1">Median 4.5 (range 2.4–7.2)</td><td align="center" valign="top" rowspan="1" colspan="1">Median 3.6 (range 2.3–6.3)</td><td align="center" valign="top" rowspan="1" colspan="1">&gt; 0.003</td></tr></tbody></table></table-wrap></sec><sec id="jvim70123-sec-0016"><label>3.2</label><title>Period During <italic toggle="no">Giardia</italic> Infection</title><p>The median age at presentation with acute giardiasis was 4.6 months (range, 2–9). Twenty‐nine dogs (59%) were &gt; 3 months at the time of presentation, and 20 dogs (41%) were ≤ 3 months old. All 49 dogs (100%) presented with acute diarrhea, and 16 dogs (33%) presented with acute vomiting. The median CADS index was 12.1 (range, 4–23), and the median Purina fecal score was 5.7 (range, 2.5–7). <italic toggle="yes">Giardia</italic> infection was diagnosed by SAFC in 33 patients (67%), ELISA in 15 patients (31%), and PCR in one patient (2%). Twenty‐three dogs (47%) received treatment exclusively with fenbendazole, whereas another 23 dogs (47%) were treated with metronidazole, either alone or in combination with fenbendazole. Treatment details were unavailable for three dogs (6%). Twenty‐one dogs (43%) underwent multiple treatments against <italic toggle="yes">Giardia</italic> during infection. Additionally, nine dogs (18%) experienced recurrent <italic toggle="yes">Giardia</italic> infections throughout their lives. Eight dogs (16%) had concurrent infections at the time of <italic toggle="yes">Giardia</italic> infection: three with <italic toggle="yes">Isospora</italic> spp., two with <italic toggle="yes">Toxocara canis</italic>, and one each with <italic toggle="yes">Trichuris vulpis</italic>, <italic toggle="yes">Strongyloides stercoralis</italic>, and <italic toggle="yes">Coccidia</italic>.</p></sec><sec id="jvim70123-sec-0017"><label>3.3</label><title>Period of Chronic Gastrointestinal Signs</title><p>Fourteen of 49 (29%) dog owners in the <italic toggle="yes">Giardia</italic> group and 5/50 (10%) in the control group reported chronic GI signs in their dogs later in life (Figure <xref rid="jvim70123-fig-0002" ref-type="fig">2</xref>), indicating a higher prevalence of chronic GI disorders in young dogs with acute giardiasis (<italic toggle="yes">p</italic> = 0.03). Among the main clinical signs, chronic diarrhea was observed in all 14 dogs (100%) in the <italic toggle="yes">Giardia</italic> group, with 4 dogs (29%) also exhibiting chronic vomiting. In the control group, all 5 dogs (100%) experienced chronic diarrhea, whereas 1 dog (20%) also showed chronic vomiting. The clinical activity at the chronic phase in dogs with previous <italic toggle="yes">Giardia</italic> infection was scored as a median CIBDAI of 3 (range, 1–19), whereas the median CIBDAI score for control dogs was 1.6 (range, 0–6). Both groups had similar degrees of disease activity when they developed chronic GI signs (<italic toggle="yes">p</italic> = 0.32). Fecal consistency, assessed by the Purina fecal score, was similar: the median score for <italic toggle="yes">Giardia</italic> dogs was 2.9 (range, 1–7), and for control dogs was 2.4 (range, 2–6). In the <italic toggle="yes">Giardia</italic> group, most dogs (12/14) with chronic GI signs responded to dietary changes. The most frequently used diets were hypoallergenic (6 dogs), monoprotein (3 dogs) and highly digestible (3 dogs). One dog additionally required corticosteroids for resolution of chronic GI signs, and one dog received no treatment. In the control group, four dogs improved with dietary modifications, whereas one dog also required corticosteroids for resolution of chronic GI signs.</p><fig position="float" fig-type="FIGURE" id="jvim70123-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Comparison of chronic GI disease later in life between <italic toggle="yes">Giardia</italic> and control group.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JVIM-39-e70123-g002.jpg"/></fig></sec><sec id="jvim70123-sec-0018"><label>3.4</label><title>Period of Chronic Skin Signs</title><p>Sixteen of 49 (33%) dog owners in the <italic toggle="yes">Giardia</italic> group and 4/50 (8%) in the control group reported pruritus in their dogs later in life (Figure <xref rid="jvim70123-fig-0003" ref-type="fig">3</xref>). Only 4/49 (8%) owners of dogs in the <italic toggle="yes">Giardia</italic> group and one in the control group mentioned a specific diagnosis of a skin disease. This finding indicates a higher frequency of pruritus in dogs that experienced acute giardiasis at a young age than in control dogs (<italic toggle="yes">p</italic> = 0.01).</p><fig position="float" fig-type="FIGURE" id="jvim70123-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Comparison of pruritus later in life between <italic toggle="yes">Giardia</italic> and control group.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JVIM-39-e70123-g003.jpg"/></fig></sec><sec id="jvim70123-sec-0019"><label>3.5</label><title>Assessment of Risk Factors</title><p>When applying the backward selection approach without interaction terms, none of the predictors showed a significant association with the development of chronic GI signs, including antibiotic administration (<italic toggle="yes">p</italic> &gt; 0.9) and disease severity, as measured by the CADS index (<italic toggle="yes">p</italic> = 0.13). However, when interactions between predictors were systematically analyzed using the glmulti algorithm, a significant interaction was identified (Figure <xref rid="jvim70123-fig-0004" ref-type="fig">4</xref>). Specifically, a high CADS index (reflecting severe disease) during an episode of acute enteritis, in combination with metronidazole administration, was associated with a significantly increased likelihood of developing chronic GI signs compared with dogs with lower CADS scores (<italic toggle="yes">p</italic> = 0.04). In contrast, disease severity (CADS index) did not significantly affect the risk of chronic GI signs in dogs receiving only fenbendazole as an antiparasitic treatment (<italic toggle="yes">p</italic> = 0.59). This interaction emphasizes the important role of disease severity, in combination with antimicrobial treatment, in influencing the risk of chronicity.</p><fig position="float" fig-type="FIGURE" id="jvim70123-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Prevalence of chronic GI signs in relation to treatment and disease severity.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JVIM-39-e70123-g004.jpg"/></fig></sec></sec><sec sec-type="discussion" id="jvim70123-sec-0020"><label>4</label><title>Discussion</title><p>Our study indicated that dogs with <italic toggle="yes">Giardia</italic> infection as juveniles had a higher prevalence of chronic GI signs later in life than did dogs in the control group. This observation aligns with findings from previous studies involving dogs that experienced episodes of CPV and AHDS, which also showed increased risks for chronic GI diseases (CPV, 42%; AHDS, 28%) [<xref rid="jvim70123-bib-0005" ref-type="bibr">5</xref>, <xref rid="jvim70123-bib-0007" ref-type="bibr">7</xref>]. The high prevalence of dogs with pruritus, along with chronic GI signs of moderate disease activity that improved with dietary changes, suggests that immune sensitization to food components may have developed in a subset of dogs during the acute phase of enteritis.</p><p>Dogs with hemorrhagic diarrhea caused by CPV or AHDS show destruction of the epithelial lining and are likely to have impaired intestinal barrier function. A recent study in dogs with AHDS demonstrated that a subpopulation with more severe clinical signs exhibited significant dysfunction of the intestinal barrier, as assessed by serum iohexol measurements [<xref rid="jvim70123-bib-0020" ref-type="bibr">20</xref>]. An effective intestinal barrier facilitates the uptake of nutrients and fluids while concurrently preventing detrimental elements such as large‐sized food, antigens, toxins, and bacteria from traversing the intestinal epithelium into the underlying tissue [<xref rid="jvim70123-bib-0019" ref-type="bibr">19</xref>]. There is evidence that in acute disease, barrier dysfunction can lead to loss of oral tolerance and sensitize the immune system to food components and the intestinal microbiota [<xref rid="jvim70123-bib-0021" ref-type="bibr">21</xref>]. Owing to destruction of the epithelial mucosal barrier, an increased number of food antigens and bacteria can pass through the intestinal barrier and influence the immune system [<xref rid="jvim70123-bib-0022" ref-type="bibr">22</xref>].</p><p>Currently, data on potential intestinal barrier dysfunction caused by <italic toggle="yes">Giardia</italic> infection are available from human medicine and from mouse models. In humans, <italic toggle="yes">Giardia</italic> infection leads to increased rates of enterocyte apoptosis and shortening of the brush border microvilli, with or without accompanying villus atrophy, resulting in intestinal barrier dysfunction [<xref rid="jvim70123-bib-0023" ref-type="bibr">23</xref>]. This pathogenesis has been confirmed in mouse models and generally is hypothesized for different hosts, including dogs, for which the invasion of trophozoites leading to damaged brush borders has been confirmed [<xref rid="jvim70123-bib-0024" ref-type="bibr">24</xref>, <xref rid="jvim70123-bib-0025" ref-type="bibr">25</xref>].</p><p>In our study, only dogs with signs of acute enteritis associated with <italic toggle="yes">Giardia</italic> infection were included. Although dogs with acute giardiasis do not normally exhibit hemorrhagic diarrhea, the initial contact or infection with <italic toggle="yes">Giardia</italic> in young dogs might result in disruption of the intestinal barrier. Additional studies are needed to assess the degree of intestinal permeability dysfunction during episodes of acute giardiasis and to evaluate the potential association between an altered intestinal barrier during acute enteritis and the development of chronic intestinal disease later in life.</p><p>One putative pathway for a protective effect against food allergen sensitization involves the intestinal microbiota [<xref rid="jvim70123-bib-0026" ref-type="bibr">26</xref>]. This pathway was demonstrated in an experimental study in mice, where sensitization to a food allergen increased after antibiotic treatment [<xref rid="jvim70123-bib-0027" ref-type="bibr">27</xref>]. Research in humans indicates that antibiotic‐induced dysbiosis might increase the risk of developing conditions such as asthma, allergic diseases, and IBD [<xref rid="jvim70123-bib-0028" ref-type="bibr">28</xref>, <xref rid="jvim70123-bib-0029" ref-type="bibr">29</xref>, <xref rid="jvim70123-bib-0030" ref-type="bibr">30</xref>, <xref rid="jvim70123-bib-0031" ref-type="bibr">31</xref>].</p><p>In our study, no overall difference was observed in the development of chronic disorders between dogs treated with fenbendazole and those treated with metronidazole after experiencing enteritis associated with <italic toggle="yes">Giardia</italic> infection. However, our results suggest that the combination of severe enteritis and metronidazole treatment increases the risk of developing chronic GI signs. Both barrier dysfunction in severe enteritis and intestinal dysbiosis caused by antimicrobial treatment are considered potential mechanisms for triggering chronicity. It is likely that dogs with both factors have an even higher probability of developing chronic GI signs. Metronidazole can cause substantial, possibly long‐lasting, dysbiosis because of its anaerobic spectrum [<xref rid="jvim70123-bib-0032" ref-type="bibr">32</xref>]. Thus, it should not be used as a first‐line drug in young dogs with <italic toggle="yes">Giardia</italic> infection. During infancy and early childhood, the immune system and the composition of the intestinal microbiome are not completely mature or stable. The intestinal microbiome follows a strict developmental maturation process as long as there is no substantial influence on the intestinal microbiota or interactions between the host and microbiome. In particular, delayed gut microbiota maturation during the first 100 days of life in humans can influence the development of allergic diseases and poor metabolic health [<xref rid="jvim70123-bib-0033" ref-type="bibr">33</xref>]. In our study, no significant difference was found in the age at presentation among the <italic toggle="yes">Giardia</italic> group for dogs with and without chronic GI signs. However, in our study, we included only dogs &lt; 9 months of age, and that had a median age of 4.6 months (range, 2–9 months) at the time of acute enteritis. Thus, we were not able to assess the difference between adult and young dogs, as well as between dogs &gt; 2 months of age and very young puppies. Because the immune system seems to be vulnerable, especially during the first weeks of life, which represents a neonatal window of opportunity, very young puppies (&lt; 2 months) might fail to develop a resilient intestinal microbiota after metronidazole‐induced dysbiosis and be at especially high risk of developing chronic intestinal disorders later in life.</p><p>Our study had several limitations. As a retrospective study based on owner‐reported questionnaires, it inherently is affected by variability and potential bias. Although the questionnaire provided valuable insights, the lack of standardized diagnostic evaluations limits the ability to establish a direct causal relationship between <italic toggle="yes">Giardia</italic> infection and chronic signs. To minimize misclassification, we attempted to obtain additional diagnostic information from private practitioners when possible.</p><p>The potential influence of other factors further complicates the interpretation of the results. A substantial proportion of dogs in the <italic toggle="yes">Giardia</italic> group required multiple treatments (43%) or experienced recurrent infections (18%), suggesting underlying conditions that could contribute to chronic signs. Additionally, 16% had concurrent parasitic infections, making it difficult to isolate the impact of <italic toggle="yes">Giardia</italic> infection.</p><p>Similarly, although pruritus was more common in the <italic toggle="yes">Giardia</italic> group, the underlying cause of pruritus could not be determined. Given that 37% of dogs in this group and 24% of controls lacked regular ectoparasitic prevention, flea infestation or flea allergy dermatitis could have contributed. Without dermatologic testing, we cannot confirm whether pruritus was directly related to <italic toggle="yes">Giardia</italic> infection.</p><p>Finally, the small sample size, particularly for dogs treated with metronidazole, limits our ability to fully assess the association between antimicrobial‐induced dysbiosis and chronicity. Additionally, although our data did not directly demonstrate a negative impact of metronidazole, its known potential to cause substantial, long‐lasting dysbiosis suggests that disease severity may play a key role in shaping treatment outcomes. Additionally, differences in the observation period between the <italic toggle="yes">Giardia</italic> and control groups may have influenced the results, and a longer observation period could allow for the detection of chronic conditions in more dogs.</p><p>In conclusion, our study contributes to the evidence that specific acute intestinal disorders potentially can lead to chronic disorders. Dogs with acute gastroenteritis and confirmed <italic toggle="yes">Giardia</italic> infection were found to have a higher prevalence of chronic GI signs and pruritus later in life. Our results also suggest that the combination of severe enteritis and metronidazole treatment may increase the risk of developing chronic GI signs. These findings must be interpreted in the context of the limitations of the study. Additional studies are needed to confirm our findings and identify key factors contributing to chronicity, such as young age, intestinal dysbiosis, barrier dysfunction, or type of infection. The knowledge gained might help establish new preventative treatment strategies.</p></sec><sec id="jvim70123-sec-0021"><title>Disclosure</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim70123-sec-0022"><title>Ethics Statement</title><p>Authors declare no institutional animal care and use committee or other approval was needed. Authors declare human ethics approval was not needed.</p></sec><sec sec-type="COI-statement" id="jvim70123-sec-0023"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jvim70123-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S1.</bold> Supplementary Information.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-39-e70123-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ref-list content-type="cited-references" id="jvim70123-bibl-0001"><title>References</title><ref id="jvim70123-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim70123-cit-0001">
+<string-name name-style="western">
+<given-names>L. A. G.</given-names>
+<surname>Rodríguez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ruigómez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Panés</surname>
+</string-name>, “<article-title>Acute Gastroenteritis Is Followed by an Increased Risk of Inflammatory Bowel Disease</article-title>,” <source>Gastroenterology</source>
+<volume>130</volume>, no. <issue>6</issue> (<year>2006</year>): <fpage>1588</fpage>–<lpage>1594</lpage>.<pub-id pub-id-type="pmid">16697722</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.gastro.2006.02.004</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim70123-cit-0002">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Klem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wadhwa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Prokop</surname>
+</string-name>, et al., “<article-title>Prevalence, Risk Factors, and Outcomes of Irritable Bowel Syndrome After Infectious Enteritis: A Systematic Review and Meta‐Analysis</article-title>,” <source>Gastroenterology</source>
+<volume>152</volume>, no. <issue>5</issue> (<year>2017</year>): <fpage>1042.e1</fpage>–<lpage>1054.e1</lpage>.<pub-id pub-id-type="pmid">28069350</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.gastro.2016.12.039</pub-id><pub-id pub-id-type="pmcid">PMC5367939</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim70123-cit-0003">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Ajene</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L. F.</given-names>
+<surname>Walker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Black</surname>
+</string-name>, “<article-title>Enteric Pathogens and Reactive Arthritis: A Systematic Review of Campylobacter, Salmonella and Shigella‐Associated Reactive Arthritis</article-title>,” <source>Journal of Health, Population, and Nutrition</source>
+<volume>31</volume>, no. <issue>3</issue> (<year>2013</year>): <fpage>299</fpage>–<lpage>307</lpage>.<pub-id pub-id-type="pmid">24288942</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3329/jhpn.v31i3.16515</pub-id><pub-id pub-id-type="pmcid">PMC3805878</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim70123-cit-0004">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Keithlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sargeant</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Thomas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fazil</surname>
+</string-name>, “<article-title>Systematic Review and Meta‐Analysis of the Proportion of Campylobacter Cases That Develop Chronic Sequelae</article-title>,” <source>BMC Public Health</source>
+<volume>14</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>1203</fpage>.<pub-id pub-id-type="pmid">25416162</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2458-14-1203</pub-id><pub-id pub-id-type="pmcid">PMC4391665</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim70123-cit-0005">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kilian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Suchodolski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hartmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Mueller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wess</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Unterer</surname>
+</string-name>, “<article-title>Long‐Term Effects of Canine Parvovirus Infection in Dogs</article-title>,” <source>PLoS One</source>
+<volume>13</volume>, no. <issue>3</issue> (<year>2018</year>): <elocation-id>e0192198</elocation-id>.<pub-id pub-id-type="pmid">29547647</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0192198</pub-id><pub-id pub-id-type="pmcid">PMC5856261</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim70123-cit-0006">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Sato‐Takada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Flemming</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Voordouw</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Carr</surname>
+</string-name>, “<article-title>Parvovirus Enteritis and Other Risk Factors Associated With Persistent Gastrointestinal Signs in Dogs Later in Life: A Retrospective Cohort Study</article-title>,” <source>BMC Veterinary Research</source>
+<volume>18</volume>, no. <issue>1</issue> (<year>2022</year>): <fpage>96</fpage>.<pub-id pub-id-type="pmid">35277172</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-022-03187-7</pub-id><pub-id pub-id-type="pmcid">PMC8915519</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim70123-cit-0007">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Skotnitzki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Suchodolski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Busch</surname>
+</string-name>, et al., “<article-title>Frequency of Signs of Chronic Gastrointestinal Disease in Dogs After an Episode of Acute Hemorrhagic Diarrhea</article-title>,” <source>Veterinary Internal Medicne</source>
+<volume>36</volume>, no. <issue>1</issue> (<year>2022</year>): <fpage>59</fpage>–<lpage>65</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.16312</pub-id><pub-id pub-id-type="pmcid">PMC8783318</pub-id><pub-id pub-id-type="pmid">34894013</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim70123-cit-0008">
+<string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Pabst</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Mowat</surname>
+</string-name>, “<article-title>Oral Tolerance to Food Protein</article-title>,” <source>Mucosal Immunology</source>
+<volume>5</volume>, no. <issue>3</issue> (<year>2012</year>): <fpage>232</fpage>–<lpage>239</lpage>.<pub-id pub-id-type="pmid">22318493</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/mi.2012.4</pub-id><pub-id pub-id-type="pmcid">PMC3328017</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim70123-cit-0009">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Nylund</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Satokari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Salminen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>De Vos</surname>
+</string-name>, “<article-title>Intestinal Microbiota During Early Life – Impact on Health and Disease</article-title>,” <source>Proceedings of the Nutrition Society</source>
+<volume>73</volume>, no. <issue>4</issue> (<year>2014</year>): <fpage>457</fpage>–<lpage>469</lpage>.<pub-id pub-id-type="pmid">24902044</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0029665114000627</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim70123-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chehade</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Mayer</surname>
+</string-name>, “<article-title>Oral Tolerance and Its Relation to Food Hypersensitivities</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>115</volume>, no. <issue>1</issue> (<year>2005</year>): <fpage>3</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="pmid">15637539</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2004.11.008</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim70123-cit-0011">
+<string-name name-style="western">
+<given-names>A. M. F.</given-names>
+<surname>Johnson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>DePaolo</surname>
+</string-name>, “<article-title>Window‐Of‐Opportunity: Neonatal Gut Microbiota and Atopy</article-title>,” <source>Hepatobiliary Surgery and Nutrition</source>
+<volume>6</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>190</fpage>–<lpage>192</lpage>.<pub-id pub-id-type="pmid">28653002</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.21037/hbsn.2017.03.05</pub-id><pub-id pub-id-type="pmcid">PMC5474444</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim70123-cit-0012">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Blake</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cigarroa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. L.</given-names>
+<surname>Klein</surname>
+</string-name>, et al., “<article-title>Developmental Stages in Microbiota, Bile Acids, and Clostridial Species in Healthy Puppies</article-title>,” <source>Veterinary Internal Medicne</source>
+<volume>34</volume>, no. <issue>6</issue> (<year>2020</year>): <fpage>2345</fpage>–<lpage>2356</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15928</pub-id><pub-id pub-id-type="pmcid">PMC7694855</pub-id><pub-id pub-id-type="pmid">33047396</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim70123-cit-0013">
+<string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Annamalai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. S. C.</given-names>
+<surname>Rao</surname>
+</string-name>, “<article-title>Post‐Infectious Irritable Bowel Syndrome</article-title>,” <source>Current Gastroenterology Reports</source>
+<volume>19</volume>, no. <issue>11</issue> (<year>2017</year>): <fpage>56</fpage>.<pub-id pub-id-type="pmid">28948467</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11894-017-0595-4</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim70123-cit-0014">
+<string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Wensaas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanevik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hausken</surname>
+</string-name>, et al., “<article-title>Postinfectious and Sporadic Functional Gastrointestinal Disorders Have Different Prevalences and Rates of Overlap: Results From a Controlled Cohort Study 3 Years After Acute Giardiasis</article-title>,” <source>Journal of Neurogastroenterology and Motility</source>
+<volume>28</volume>, no. <issue>10</issue> (<year>2016</year>): <fpage>1561</fpage>–<lpage>1569</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nmo.12856</pub-id><pub-id pub-id-type="pmid">27189227</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim70123-cit-0015">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tangtrongsup</surname>
+</string-name> and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Scorza</surname>
+</string-name>, “<article-title>Update on the Diagnosis and Management of <italic toggle="yes">Giardia</italic> spp Infections in Dogs and Cats</article-title>,” <source>Topics in Companion Animal Medicine</source>
+<volume>25</volume>, no. <issue>3</issue> (<year>2010</year>): <fpage>155</fpage>–<lpage>162</lpage>.<pub-id pub-id-type="pmid">20937499</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.tcam.2010.07.003</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0016"><label>16</label><mixed-citation publication-type="book" id="jvim70123-cit-0016">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gottstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Deplazes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Pfister</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Frey</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schnyder</surname>
+</string-name>, <source>Bekämpfung von intestinalen Protozoen bei Hunden und Katzen</source> (<publisher-name>European Scientific Counsel Companion Animal Parasites (ESCCAP)</publisher-name>, <year>2013</year>).</mixed-citation></ref><ref id="jvim70123-bib-0017"><label>17</label><mixed-citation publication-type="book" id="jvim70123-cit-0017">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Deplazes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Eckert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mathis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. v.</given-names>
+<surname>Samson‐Himmelstjerna</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zahner</surname>
+</string-name>, <source>Parasitology in Veterinary Medicine</source> (<publisher-name>Wageningen Academic Publishers</publisher-name>, <year>2016</year>), <fpage>653</fpage>.</mixed-citation></ref><ref id="jvim70123-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim70123-cit-0018">
+<string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Verweij</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Blangé</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Templeton</surname>
+</string-name>, et al., “<article-title>Simultaneous Detection of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Entamoeba histolytica</italic>, <italic toggle="no">Giardia lamblia</italic>, and <italic toggle="no">Cryptosporidium parvum</italic>
+</styled-content> in Fecal Samples by Using Multiplex Real‐Time PCR</article-title>,” <source>Journal of Clinical Microbiology</source>
+<volume>42</volume>, no. <issue>3</issue> (<year>2004</year>): <fpage>1220</fpage>–<lpage>1223</lpage>.<pub-id pub-id-type="pmid">15004079</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JCM.42.3.1220-1223.2004</pub-id><pub-id pub-id-type="pmcid">PMC356880</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim70123-cit-0019">
+<string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Jergens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Schreiner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Frank</surname>
+</string-name>, et al., “<article-title>A Scoring Index for Disease Activity in Canine Inflammatory Bowel Disease</article-title>,” <source>Veterinary Internal Medicne</source>
+<volume>17</volume>, no. <issue>3</issue> (<year>2003</year>): <fpage>291</fpage>–<lpage>297</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2003.tb02450.x</pub-id><pub-id pub-id-type="pmid">12774968</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim70123-cit-0020">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Reisinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Stübing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Ishii</surname>
+</string-name>, et al., “<article-title>Evaluation of Intestinal Barrier Dysfunction With Serum Iohexol Concentration in Dogs With Acute Hemorrhagic Diarrhea Syndrome</article-title>,” <source>Animals</source>
+<volume>14</volume>, no. <issue>6</issue> (<year>2024</year>): <fpage>963</fpage>.<pub-id pub-id-type="pmid">38540064</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani14060963</pub-id><pub-id pub-id-type="pmcid">PMC10967324</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim70123-cit-0021">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Grootjans</surname>
+</string-name>, “<article-title>Non‐Invasive Assessment of Barrier Integrity and Function of the Human Gut</article-title>,” <source>World Journal of Gastrointestinal Surgery</source>
+<volume>2</volume>, no. <issue>3</issue> (<year>2010</year>): <fpage>61</fpage>.<pub-id pub-id-type="pmid">21160852</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4240/wjgs.v2.i3.61</pub-id><pub-id pub-id-type="pmcid">PMC2999221</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim70123-cit-0022">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>König</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wells</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Cani</surname>
+</string-name>, et al., “<article-title>Human Intestinal Barrier Function in Health and Disease</article-title>,” <source>Clinical and Translational Gastroenterology</source>
+<volume>7</volume>, no. <issue>10</issue> (<year>2016</year>): <elocation-id>e196</elocation-id>.<pub-id pub-id-type="pmid">27763627</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ctg.2016.54</pub-id><pub-id pub-id-type="pmcid">PMC5288588</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim70123-cit-0023">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Halliez</surname>
+</string-name>, “<article-title>Extra‐Intestinal and Long Term Consequences of <italic toggle="yes">Giardia duodenalis</italic> Infections</article-title>,” <source>World Journal of Gastrointestinal</source>
+<volume>19</volume>, no. <issue>47</issue> (<year>2013</year>): <fpage>8974</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3748/wjg.v19.i47.8974</pub-id><pub-id pub-id-type="pmcid">PMC3870550</pub-id><pub-id pub-id-type="pmid">24379622</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim70123-cit-0024">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Khanna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Joshi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Malik</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V. K.</given-names>
+<surname>Vinayak</surname>
+</string-name>, “<article-title>An Ultrastructural Analysis of Changes in Surface Architecture of Intestinal Mucosa Following <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Giardia lamblia</italic>
+</styled-content> Infection in Mice</article-title>,” <source>Gastroenterologia Japonica</source>
+<volume>25</volume>, no. <issue>5</issue> (<year>1990</year>): <fpage>649</fpage>–<lpage>658</lpage>.<pub-id pub-id-type="pmid">2227257</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF02779368</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jvim70123-cit-0025">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ponce‐Macotela</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>González‐Maciel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Reynoso‐Robles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Martínez‐Gordillo</surname>
+</string-name>, “<article-title>Goblet Cells: Are They an Unspecific Barrier Against <italic toggle="yes">Giardia intestinalis</italic> or a Gate?</article-title>,” <source>Parasitology Research</source>
+<volume>102</volume>, no. <issue>3</issue> (<year>2008</year>): <fpage>509</fpage>–<lpage>513</lpage>.<pub-id pub-id-type="pmid">18038237</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00436-007-0790-6</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jvim70123-cit-0026">
+<string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Plunkett</surname>
+</string-name> and <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Nagler</surname>
+</string-name>, “<article-title>The Influence of the Microbiome on Allergic Sensitization to Food</article-title>,” <source>Journal of Immunology</source>
+<volume>198</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>581</fpage>–<lpage>589</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4049/jimmunol.1601266</pub-id><pub-id pub-id-type="pmcid">PMC5228404</pub-id><pub-id pub-id-type="pmid">28069753</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jvim70123-cit-0027">
+<string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Stefka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Feehley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Tripathi</surname>
+</string-name>, et al., “<article-title>Commensal Bacteria Protect Against Food Allergen Sensitization</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>111</volume>, no. <issue>36</issue> (<year>2014</year>): <fpage>13145</fpage>–<lpage>13150</lpage>.<pub-id pub-id-type="pmid">25157157</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1412008111</pub-id><pub-id pub-id-type="pmcid">PMC4246970</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jvim70123-cit-0028">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ungaro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. N.</given-names>
+<surname>Bernstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gearry</surname>
+</string-name>, et al., “<article-title>Antibiotics Associated With Increased Risk of New‐Onset Crohn's Disease but Not Ulcerative Colitis: A Meta‐Analysis</article-title>,” <source>American Journal of Gastroenterology</source>
+<volume>109</volume>, no. <issue>11</issue> (<year>2014</year>): <fpage>1728</fpage>–<lpage>1738</lpage>.<pub-id pub-id-type="pmid">25223575</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ajg.2014.246</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jvim70123-cit-0029">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Metsälä</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lundqvist</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Virta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kaila</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gissler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Virtanen</surname>
+</string-name>, “<article-title>Prenatal and Post‐Natal Exposure to Antibiotics and Risk of Asthma in Childhood</article-title>,” <source>Clinical and Experimental Allergy</source>
+<volume>45</volume>, no. <issue>1</issue> (<year>2015</year>): <fpage>137</fpage>–<lpage>145</lpage>.<pub-id pub-id-type="pmid">24943808</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cea.12356</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jvim70123-cit-0030">
+<string-name name-style="western">
+<given-names>C. V.</given-names>
+<surname>Obiakor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Tun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Bridgman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Arrieta</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Kozyrskyj</surname>
+</string-name>, “<article-title>The Association Between Early Life Antibiotic Use and Allergic Disease in Young Children: Recent Insights and Their Implications</article-title>,” <source>Expert Review of Clinical Immunology</source>
+<volume>14</volume>, no. <issue>10</issue> (<year>2018</year>): <fpage>841</fpage>–<lpage>855</lpage>.<pub-id pub-id-type="pmid">30198345</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/1744666X.2018.1521271</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jvim70123-cit-0031">
+<string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Hirsch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pollak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Glass</surname>
+</string-name>, et al., “<article-title>Early‐Life Antibiotic Use and Subsequent Diagnosis of Food Allergy and Allergic Diseases</article-title>,” <source>Clinical and Experimental Allergy</source>
+<volume>47</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>236</fpage>–<lpage>244</lpage>.<pub-id pub-id-type="pmid">27562571</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cea.12807</pub-id><pub-id pub-id-type="pmcid">PMC5345106</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jvim70123-cit-0032">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Suchodolski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Markel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Garcia‐Mazcorro</surname>
+</string-name>, et al., “<article-title>The Fecal Microbiome in Dogs With Acute Diarrhea and Idiopathic Inflammatory Bowel Disease. Heimesaat MM, Editor</article-title>,” <source>PLoS One</source>
+<volume>7</volume>, no. <issue>12</issue> (<year>2012</year>): <fpage>e51907</fpage>.<pub-id pub-id-type="pmid">23300577</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0051907</pub-id><pub-id pub-id-type="pmcid">PMC3530590</pub-id></mixed-citation></ref><ref id="jvim70123-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jvim70123-cit-0033">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Hoskinson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L. Y.</given-names>
+<surname>Dai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Del Bel</surname>
+</string-name>, et al., “<article-title>Delayed Gut Microbiota Maturation in the First Year of Life Is a Hallmark of Pediatric Allergic Disease</article-title>,” <source>Nature Communications</source>
+<volume>14</volume>, no. <issue>1</issue> (<year>2023</year>): <fpage>4785</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-023-40336-4</pub-id><pub-id pub-id-type="pmcid">PMC10465508</pub-id><pub-id pub-id-type="pmid">37644001</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

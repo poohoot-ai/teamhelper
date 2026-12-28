@@ -1,0 +1,974 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms370987" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13138116</article-id><article-id pub-id-type="pmcid-ver">PMC13138116.1</article-id><article-id pub-id-type="pmcaid">13138116</article-id><article-id pub-id-type="pmcaiid">13138116</article-id><article-id pub-id-type="pmid">42081195</article-id><article-id pub-id-type="doi">10.1002/vms3.70987</article-id><article-id pub-id-type="publisher-id">VMS370987</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Cats</subject></subj-group></subj-group></article-categories><title-group><article-title>Investigation of Some Clinicopathologic Alterations in Cats Infected With <italic toggle="yes">Mycoplasma haemofelis</italic> and <italic toggle="yes">Candidatus Mycoplasma haemominutum</italic> in Mashhad, Iran: An Observational Cross‐Sectional Study</article-title></title-group><contrib-group><contrib id="vms370987-cr-0001" contrib-type="author"><name name-style="western"><surname>Shahtahmasbi</surname><given-names initials="E">Esmaeel</given-names></name><xref rid="vms370987-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370987-cr-0002" contrib-type="author"><name name-style="western"><surname>Valavi</surname><given-names initials="E">Elham</given-names></name><xref rid="vms370987-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms370987-cr-0003" contrib-type="author"><name name-style="western"><surname>Razmi</surname><given-names initials="GR">Gholam Reza</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0754-1278</contrib-id><xref rid="vms370987-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms370987-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Zaeemi</surname><given-names initials="M">Mahdieh</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4226-8393</contrib-id><xref rid="vms370987-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>zaeemi@um.ac.ir</email></address></contrib></contrib-group><aff id="vms370987-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Sciences, Faculty of Veterinary Medicine</named-content>
+<institution>Ferdowsi University of Mashhad</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="vms370987-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pathobiology, Faculty of Veterinary Medicine</named-content>
+<institution>Ferdowsi University of Mashhad</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><pub-date pub-type="epub"><day>04</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2026</year></pub-date><volume>12</volume><issue seq="860">3</issue><issue-id pub-id-type="pmc-issue-id">510736</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.3</issue-id><elocation-id>e70987</elocation-id><history><date date-type="rev-recd"><day>10</day><month>12</month><year>2025</year></date><date date-type="received"><day>08</day><month>4</month><year>2025</year></date><date date-type="accepted"><day>13</day><month>4</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>05</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-20 09:29:21.903"><day>20</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e70987.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e70987.pdf"/><abstract><title>ABSTRACT</title><sec id="vms370987-sec-0010"><title>Background</title><p>Data on feline hemotropic mycoplasmas is limited in Iran. Aim. The aim of this study was to investigate the infection rate of cats with this pathogen in Mashhad,Iran and evaluate its assosiation with cliniopathological changes.</p></sec><sec id="vms370987-sec-0020"><title>Materias &amp; Methods</title><p>Blood samples from 100 cats presenting at veterinary clinics were analysed for <italic toggle="yes">Mycoplasma haemofelis</italic> (Mhf) and <italic toggle="yes">Candidatus Mycoplasma haemominutum</italic> (CMhm). Samples were screened for hemotropic mycoplasmas using microscopic examination and conventional polymerase chain reaction (PCR). Samples were also subjected to haematological and biochemical analysis.</p></sec><sec id="vms370987-sec-0030"><title>Results</title><p>Microscopic examination detected hemotropic mycoplasmas in 65% of samples, whereas PCR identified a 23% infection rate, with 65.21% (<italic toggle="yes">n </italic>= 15) positive for CMhm and 34.78% (<italic toggle="yes">n </italic>= 8) for Mhf. The presence of <italic toggle="yes">Haemomycoplasma</italic> DNA was significantly associated with age, gender, breed and roaming status (<italic toggle="yes">p </italic>&lt; 0.05). Infected cats exhibited significant alterations (<italic toggle="yes">p</italic> &lt; 0.05) in haematocrit (Hct), red blood cell count (RBC), haemoglobin (HGB), white blood cell count (WBC), neutrophil counts, serum total protein (TP), globulin, phosphorus (Pi), aspartate aminotransferase (AST) levels and the albumin/globulin ratio (AGR).</p></sec><sec id="vms370987-sec-0040"><title>Conclusions</title><p>Our study highlights a high prevalence of feline hemoplasmosis in northeastern Iran, with CMhm as the predominant species. Key risk factors included male gender, adult, outdoor access and domestic short hair (DSH) breed. Although infected cats showed consistent clinicopathologic changes, no differences were observed between Mhf and CMhm infections.</p></sec></abstract><abstract abstract-type="highlights"><title>Highlights</title><p>
+<list list-type="bullet" id="vms370987-list-0001"><list-item><p>23% Haemomycoplasma infection in Mashhad; CMhm dominant (66.22%)</p></list-item><list-item><p>Low microscopic‐PCR agreement; PCR is more reliable for feline haemplasmas</p></list-item><list-item><p>Infection associated with age, gender, outdoor access, and some clinical parameters
+</p></list-item></list>
+</p></abstract><abstract id="vms370987-abs-0001" abstract-type="graphical"><p>This study detected <italic toggle="yes">Mycoplasma haemofelis</italic> (34.78%) and <italic toggle="yes">Candidatus M. haemominutum</italic> (65.21%) in 23% of Iranian cats via PCR. Infection correlated with age, gender and outdoor access (*<italic toggle="yes">p</italic> &lt; 0.05), causing significant hematologic/biochemical changes. No inter‐species differences in clinical presentation emerged between Mhf and CMhm. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e70987-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms370987-kwd-0001">cat</kwd><kwd id="vms370987-kwd-0002">hemotropic mycoplasmas</kwd><kwd id="vms370987-kwd-0003">microscopic observation</kwd><kwd id="vms370987-kwd-0004">molecular detection</kwd><kwd id="vms370987-kwd-0005">prevalence</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Vice President Research and Technology of Veterinary Medicine</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="3"/><table-count count="4"/><page-count count="9"/><word-count count="5776"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.4 mode:remove_FC converted:30.07.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="vms370987-sec-0050"><label>1</label><title>Introduction</title><p>Feline hemotropic mycoplasmosis is a disease in cats that ranges from acute to chronic, characterized by the destruction of red blood cells. The disease is caused by vector‐borne bacterial pathogens that reside within the red blood cells. These gram‐negative bacteria are fastidious and difficult to culture in a laboratory setting. Various species of hemotropic mycoplasma have been identified in cats, including <italic toggle="yes">Mycoplasma haemofelis</italic> (Mhf), <italic toggle="yes">Candidatus Mycoplasma haemominutum</italic> (CMhm) and <italic toggle="yes">Candidatus</italic> Mycoplasma turicensis (CMt) (Yasmin et al. <xref rid="vms370987-bib-0040" ref-type="bibr">2022</xref>).</p><p>The disease caused by these species manifests in various clinical presentations, ranging from asymptomatic infection to acute haemolytic anaemia. Among different species, Mhf is considered the most pathogenic in cats, whereas CMhm, the most common species in cats, generally exhibits low virulence. However, the severity of the disease caused by CMhm can be increased if cats are co‐infected with other pathogens, stressed, or immunodeficient (Tasker <xref rid="vms370987-bib-0032" ref-type="bibr">2010</xref>; Tasker et al. <xref rid="vms370987-bib-0033" ref-type="bibr">2018</xref>).</p><p>Diagnosing feline hemoplasmosis traditionally involves microscopic examination of stained blood smears to detect organisms attached to erythrocytes. However, this method has limitations due to the potential detachment of organisms during sample storage and the difficulty in distinguishing haemoplasmas from staining artefacts or other cellular structures. Consequently, polymerase chain reaction (PCR) assays have become the preferred diagnostic tool, offering higher sensitivity and specificity by detecting low levels of hemoplasma DNA and accurately identifying different species (Tasker et al. <xref rid="vms370987-bib-0033" ref-type="bibr">2018</xref>; Hoseinpoor et al. <xref rid="vms370987-bib-0015" ref-type="bibr">2024</xref>; Messick and Harvey <xref rid="vms370987-bib-0024" ref-type="bibr">2023</xref>).</p><p>Feline hemotropic mycoplasma infections have been reported across Asia, with varying prevalence rates in countries such as Qatar (5.9%), India (9.01%) and Saudi Arabia (13.6%) (Alho et al. <xref rid="vms370987-bib-0002" ref-type="bibr">2017</xref>; Malangmei et al. <xref rid="vms370987-bib-0022" ref-type="bibr">2021</xref>; Alanazi et al. <xref rid="vms370987-bib-0001" ref-type="bibr">2020</xref>). Recent studies in Türkiye—a region bridging Asia and Europe—have further expanded epidemiological insights, reporting prevalence rates of 9.4%–19.3% and highlighting genetic diversity in local strains (Muz et al. <xref rid="vms370987-bib-0025" ref-type="bibr">2021</xref>; Cetinkaya et al. <xref rid="vms370987-bib-0008" ref-type="bibr">2016</xref>; Ceylan, Culha, et al. <xref rid="vms370987-bib-0009" ref-type="bibr">2024</xref>; Ceylan, Ma, et al. <xref rid="vms370987-bib-0010" ref-type="bibr">2024</xref>).</p><p>Although Iranian studies report wide‐ranging hemotropic mycoplasmas prevalence in cats (11.67%–53% by microscopy vs. 0%–25.96% by PCR) (Hoseinpoor et al. <xref rid="vms370987-bib-0015" ref-type="bibr">2024</xref>; Vahedi et al. <xref rid="vms370987-bib-0037" ref-type="bibr">2014</xref>; Hooshyar et al. <xref rid="vms370987-bib-0014" ref-type="bibr">2016</xref>; Rassouli <xref rid="vms370987-bib-0027" ref-type="bibr">2016</xref>; Ranjbar‐Bahadori et al. <xref rid="vms370987-bib-0026" ref-type="bibr">2015</xref>), molecular data from Iran remain limited. The recent nationwide PCR survey (Hoseinpoor et al. <xref rid="vms370987-bib-0015" ref-type="bibr">2024</xref>), while valuable for documenting 25.96% prevalence in our study region (Khorasan Razavi province), did not perform microscopic evaluation and characterize disease manifestations. Our investigation in Mashhad—a high‐referral zone for suspected cats—addresses these oversights through clinical–pathologic profiling and parallel microscopy evaluation.</p></sec><sec id="vms370987-sec-0060"><label>2</label><title>Materials and Methods</title><sec id="vms370987-sec-0070"><label>2.1</label><title>Sample Collection</title><p>This observational cross‐sectional study included domestic cats of various ages, breeds and genders presenting at veterinary clinics in Mashhad. A random selection of cats was made for inclusion to ensure a representative sample and minimize selection bias. The selection of cats was not based on clinical signs, as infection with this pathogen can be asymptomatic in some cats, whereas others may present with visible signs such as icterus and anaemia, thereby preventing bias towards symptomatic cases. Cats were excluded if they had a recent history (within 6 months) of blood transfusions, hemoplasma treatment, antibiotic therapy, surgical procedures (except routine neutering ≥3 months prior), documented renal or hepatic insufficiency, haemorrhagic episodes or current use of immunomodulators/hematopoietic supplements to minimize potential confounders. Furthermore, all selected cats tested negative for FIV/FeLV using a commercial rapid test kit (Pet Rapid Test, Quicking Biotech Co. Ltd., China) and were regularly vaccinated with FVRCP (feline viral rhinotracheitis, calicivirus and panleukopenia) and rabies. A total of 100 jugular blood samples (each 3–4 mL) were randomly collected. The samples were collected from cats referred to private veterinary clinics in the urban area of Mashhad (36.20°N and 59.35°E) in northeastern Iran. Half of the blood volume was divided into K<sub>3</sub>‐EDTA tubes (FL medical, Italy) for haematological and molecular evaluation, whereas the other half was added to tubes without anticoagulant agents (WEGO, China) for biochemistry tests. The serum samples were separated immediately after clotting by centrifugation at 1800 <italic toggle="yes">g</italic> for 10 min (Jouan, C 412, France). The aliquots were stored at −80°C until analysis. The patient demographics of each animal, including gender, age and breed, were documented during the visit.</p></sec><sec id="vms370987-sec-0080"><label>2.2</label><title>Staining and Microscopic Examination</title><p>To minimize hemoplasma detachment from erythrocyte surfaces and ensure accurate detection and identification, blood smears were prepared immediately after collection. These smears were air‐dried and then fixed with absolute methanol for 5 min before being stained with a 5% filtered Giemsa solution. The use of filtered Giemsa stain minimized precipitation and prevented interference in hemoplasma identification, thus ensuring accurate diagnosis. After 45 min, the slides were washed with distilled water and carefully examined for hemoplasmas under a light microscope at ×1000 (Ceylan, Culha, et al. <xref rid="vms370987-bib-0009" ref-type="bibr">2024</xref>). A minimum of 100 fields was examined thoroughly before declaring a sample as negative. Hemoplasma infection was confirmed based on the observation of characteristic morphologies—including small round forms (coccobacilli, &lt;0.8 µm), rod‐shaped forms (up to 1.5 µm) and occasional ring forms—attached to the erythrocyte membrane, as described in standard references (Tvedten <xref rid="vms370987-bib-0036" ref-type="bibr">2010</xref>). All slides were independently evaluated by two experienced observers to ensure diagnostic consistency.</p></sec><sec id="vms370987-sec-0090"><label>2.3</label><title>Haematological and Biochemical Analysis</title><p>Haematological analyses were performed immediately after blood collection to ensure accurate results for time‐sensitive parameters. EDTA‐anticoagulated blood was used for measuring white blood cell count (WBC) and platelet (PLT) counts, haematocrit (Hct), red blood cell (RBC) count, haemoglobin (HGB), mean corpuscular volume (MCV), mean corpuscular haemoglobin (MCH) and mean corpuscular haemoglobin concentration (MCHC). These haematological parameters were assessed using an automated veterinary haematology cell counter (Nihon Kohden MEK6450K system, Japan). Manual differential leukocyte counts were performed on blood smears, with 200 cells classified and counted to determine absolute counts for each leukocyte type. Serum biochemical analyses were conducted using commercial kits from Pars Azmoon Company (Iran) and an autoanalyzer system (Biotecnica, BT 1500, Italy). The biochemical tests included total protein (TP), albumin (ALB), total globulin (calculated by subtracting ALB from TP), total bilirubin (BIT), glucose (GLU), albumin‐to‐globulin ratio (AGR), urea, creatinine (Cr), calcium (Ca), phosphorus (Pi), alkaline phosphatase (ALP), aspartate aminotransferase (AST) and alanine aminotransferase (ALT). The accuracy of these measurements was monitored using Randox control serum (Randox, UK).</p></sec><sec id="vms370987-sec-0100"><label>2.4</label><title>Molecular Detection</title><p>The genomic DNA was extracted from the animal's whole blood samples (100 µL) using DNA Isolation kits (MBST, Iran), following the manufacturer's instructions. The extracted DNA was then stored at −80°C for subsequent PCR detection of hemotropic mycoplasmas. The quality of the extracted DNA was assessed by running the samples on a 3% agarose gel.</p><p>For the molecular detection and differentiation of hemoplasmas through conventional PCR, all the extracted DNA samples were subjected to 16S rRNA amplification using forward (5′‐ACGAAAGTCTGATGGAGCAATA‐3′) and reverse (5′‐ACGCCCAATAAATCCGRATAAT‐3′) primers (Jensen et al. <xref rid="vms370987-bib-0019" ref-type="bibr">2001</xref>). The size of the expected PCR product was approximately 170 bp for and 193 bp for Mhf and CMhm, respectively. PCR was performed in a 20 µL reaction volume comprising 10 µL of 2× PCR Mastermix (AMPLIQON, Denmark), 1 µM of each specified primer and 6 µL of sample DNA, and the final volume was adjusted to 20 µL by adding 2 µL of DNase‐free water. The thermal cycling conditions consisted of an initial denaturation at 94°C for 5 min, followed by 45 cycles of amplification (95°C for 2 min, 60°C for 1 min and 72°C for 30 s), and a final extension step at 72°C for 10 min, utilizing the TC3000 thermocycler (USA). Subsequently, the PCR products were separated by electrophoresis on a 3% agarose gel containing Green Viewer (10 mg/mL) (Parstous, Iran) and visualized under ultraviolet light. The positive control hemoplasma DNA samples used in our study were obtained from archived samples at the Veterinary Teaching Hospital of Ferdowsi University of Mashhad, Iran. These archived samples were collected from cats that had previously tested positive for hemoplasma infection and were stored under appropriate conditions to maintain their integrity for research purposes.</p></sec><sec id="vms370987-sec-0110"><label>2.5</label><title>Statistical Analysis</title><p>Data were analysed using SPSS software, version 21. The kappa coefficient was used to evaluate agreement between molecular and microscopic methods for diagnosing hemotropic mycoplasma infection in cats. Statistical association between infection frequency and risk factors, including gender, age, breed, roaming status and clinical pathological findings, was investigated using a chi‐squared test. The normality of data distribution was assessed using the Kolmogorov–Smirnov test. Due to non‐normal distribution, haematological and biochemical parameters were compared between infected and non‐infected groups and between cats infected with Mhf and CMhm, using Kruskal–Wallis and Mann–Whitney <italic toggle="yes">U</italic> tests. A <italic toggle="yes">p</italic> value of less than 0.05 was considered statistically significant.</p></sec></sec><sec id="vms370987-sec-0120"><label>3</label><title>Results</title><sec id="vms370987-sec-0130"><label>3.1</label><title>Microscopic Examination</title><p>Feline hemoplasmas were identified as small, basophilic, epicellular bodies adherent to the erythrocyte surface in 65% of stained blood smear images using light microscopy. The hemoplasmas were detected as circular, single, or paired dots (Figure <xref rid="vms370987-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="FIGURE" id="vms370987-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Giemsa‐stained peripheral blood smear from a cat infected with Mhf (100×) which was confirmed by PCR.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e70987-g003.jpg"/></fig></sec><sec id="vms370987-sec-0140"><label>3.2</label><title>Molecular Detection</title><p>Regarding molecular detection, hemoplasma DNA was detected in 23% (23/100) of tested cats (Figure <xref rid="vms370987-fig-0002" ref-type="fig">2</xref>). Of the positive cases, 8 (34.78%) were Mhf, and 15 (65.22%) were CMhm. There was a low agreement (Kappa value = 0.139) between the molecular and microscopic methods for diagnosing hemoplasma infection in cats (Table <xref rid="vms370987-tbl-0001" ref-type="table">1</xref>).</p><fig position="float" fig-type="FIGURE" id="vms370987-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>PCR products of the Mhf (170 bp) and CMhm (193 bp) 16S rRNA. Lane 1, DNA 50 bp ladder; Lanes 3 and 14, negative controls (clinically healthy cat and distilled water, respectively); Lanes 2 and 4, positive control for Mhf and CMhm, respectively, Lanes 7, 9, 10 and 13, cats that tested positive for Mhf; remaining lanes, cats that tested positive for CMhm.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-12-e70987-g001.jpg"/></fig><table-wrap position="float" id="vms370987-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Comparison of results of polymerase chain reaction (PCR) assay and microscopic examination for detection of hemotropic mycoplasmas in cats.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Microscopic method</th><th align="center" rowspan="1" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Positive</th><th align="center" rowspan="1" colspan="1">Negative</th><th align="center" rowspan="1" colspan="1">Total</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Molecular method</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>Positive</bold>
+</td><td align="center" rowspan="1" colspan="1">19 (19%)</td><td align="center" rowspan="1" colspan="1">4 (4%)</td><td align="center" rowspan="1" colspan="1">23</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<bold>Negative</bold>
+</td><td align="center" rowspan="1" colspan="1">46 (46%)</td><td align="center" rowspan="1" colspan="1">31 (31%)</td><td align="center" rowspan="1" colspan="1">77</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<bold>Total</bold>
+</td><td align="center" rowspan="1" colspan="1">65</td><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">100</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms370987-sec-0150"><label>3.3</label><title>Risk Factors Associated With Feline Hemoplasmas Infection</title><p>Hemoplasma DNA presence was significantly associated with age, gender, breed and roaming status (Table <xref rid="vms370987-tbl-0002" ref-type="table">2</xref>). These risk factors were classified into two groups of sex (male and female), three age groups (&lt;1, 1–3 and &gt;3 years), three groups of breeds (domestic short hair [DSH], Persian and Siamese) and two groups of roaming status (stray and household cats). Cats aged 1 to 3 years were more likely to be infected with hemotropic mycoplasmas (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 7.78, <italic toggle="yes">p</italic> = 0.02). Male cats were more susceptible to hemoplasmosis than female cats (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 4.48, <italic toggle="yes">p</italic> = 0.034). The majority of infections were observed in DSH cats (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 10.45, <italic toggle="yes">p</italic> = 0.005), whereas no infection was detected in Siamese cats. Regarding roaming status, stray cats (43.2%; 16/37) had higher positive rates than household cats (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 13.6, <italic toggle="yes">p</italic> &lt; 0.0001).</p><table-wrap position="float" id="vms370987-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Association of gender, age, breed, housing condition and clinicopathological variables with infection confirmed by polymerase chain reaction (PCR).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable (<italic toggle="yes">n </italic>= 100)</th><th align="center" rowspan="1" colspan="1">Non‐infected cats</th><th align="center" rowspan="1" colspan="1">Infected cats</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">X</italic>
+<sup>2</sup>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<p>
+<bold>Gender</bold>
+</p>
+<p>Male (<italic toggle="yes">n</italic> = 64)</p>
+<p>Female (<italic toggle="yes">n</italic> = 36)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>45 (70.3%)</p>
+<p>32 (88.9%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>19 (29.7%)</p>
+<p>4 (11.1%)</p>
+</td><td align="center" rowspan="1" colspan="1">4.48</td><td align="center" rowspan="1" colspan="1">
+<bold>0.034</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Age</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>≤1 year (<italic toggle="yes">n </italic>= 27)</p>
+<p>1–3 year (<italic toggle="yes">n</italic> = 50)</p>
+<p>≥3 year (<italic toggle="yes">n</italic> = 23)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>26 (96.3%)</p>
+<p>35 (70.0%)</p>
+<p>16 (69.6%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>1 (3.7%)</p>
+<p>15 (30.0%)</p>
+<p>7 (30.4%)</p>
+</td><td align="center" rowspan="1" colspan="1">7.78</td><td align="center" rowspan="1" colspan="1">
+<bold>0.020</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Breed</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Domestic short hair (<italic toggle="yes">n</italic> = 45)</p>
+<p>Persian (<italic toggle="yes">n </italic>= 50)</p>
+<p>Siamese (<italic toggle="yes">n</italic> = 5)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>28 (62.20%)</p>
+<p>44 (88.00%)</p>
+<p>5 (100%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>17 (37.80%)</p>
+<p>6 (12.00%)</p>
+<p>0 (0.00%)</p>
+</td><td align="center" rowspan="1" colspan="1">10.45</td><td align="center" rowspan="1" colspan="1">
+<bold>0.005</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Roaming status</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Household (<italic toggle="yes">n</italic> = 63)</p>
+<p>Stray (<italic toggle="yes">n</italic> = 37)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>55 (87.30%)</p>
+<p>22 (59.45%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>8 (12.70%)</p>
+<p>15 (40.54%)</p>
+</td><td align="center" rowspan="1" colspan="1">10.203</td><td align="center" rowspan="1" colspan="1">
+<bold>0.002</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Hct</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">N</italic> = 17)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 83)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>4 (23.53%)</p>
+<p>73 (87.95%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>13 (76.47%)</p>
+<p>10 (12.05%)</p>
+</td><td align="center" rowspan="1" colspan="1">33.06</td><td align="center" rowspan="1" colspan="1">
+<bold>0.000</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>HGB</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 14)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 86)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>6 (42.86%)</p>
+<p>71 (82.56%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>8 (57.14%)</p>
+<p>15 (17.44%)</p>
+</td><td align="center" rowspan="1" colspan="1">10.71</td><td align="center" rowspan="1" colspan="1">
+<bold>0.003</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>RBC</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 12)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 88)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>5 (41.66%)</p>
+<p>72 (81.81%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>7 (58.33%)</p>
+<p>16 (18.18%)</p>
+</td><td align="center" rowspan="1" colspan="1">9.61</td><td align="center" rowspan="1" colspan="1">
+<bold>0.005</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>MCV</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 17</p>
+<p>Normal (<italic toggle="yes">n </italic>= 83)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>15 (88.24%)</p>
+<p>62 (74.70%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>2 (11.76%)</p>
+<p>21 (25.30%)</p>
+</td><td align="center" rowspan="1" colspan="1">1.469</td><td align="center" rowspan="1" colspan="1">0.340</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Platelet</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 88)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 12)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>69 (78.40%)</p>
+<p>8 (66.67%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>19 (21.60%)</p>
+<p>4 (33.33%)</p>
+</td><td align="center" rowspan="1" colspan="1">0.822</td><td align="center" rowspan="1" colspan="1">0.424</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>WBC</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 11)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 78)</p>
+<p>High (<italic toggle="yes">n</italic> = 11)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>6 (54.55%)</p>
+<p>71 (91.02%)</p>
+<p>0 (0.00%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>5 (45.45%)</p>
+<p>7 (8.98%)</p>
+<p>11 (100%)</p>
+</td><td align="center" rowspan="1" colspan="1">48.62</td><td align="center" rowspan="1" colspan="1">
+<bold>0.000</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Neut. seg</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 7)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 65)</p>
+<p>High (<italic toggle="yes">n</italic> = 28)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>6 (85.71%)</p>
+<p>55 (84.61%)</p>
+<p>16 (57.14%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>1 (14.28%)</p>
+<p>10 (15.38%)</p>
+<p>12 (42.85%)</p>
+</td><td align="center" rowspan="1" colspan="1">8.66</td><td align="center" rowspan="1" colspan="1">
+<bold>0.013</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Neut. band</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 92)</p>
+<p>High (<italic toggle="yes">n</italic> = 8)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>74 (80.43%)</p>
+<p>3 (37.5%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>18 (19.56%)</p>
+<p>5 (62.5%)</p>
+</td><td align="center" rowspan="1" colspan="1">7.66</td><td align="center" rowspan="1" colspan="1">
+<bold>0.015</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Lymphocyte</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 27)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 64)</p>
+<p>High (<italic toggle="yes">n</italic> = 9)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>20 (74.07%)</p>
+<p>51 (79.68%)</p>
+<p>6 (66.66%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>7 (25.92%)</p>
+<p>13 (20.31%)</p>
+<p>3 (33.33%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>0.934</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>0.640</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Total protein</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 78)</p>
+<p>High (<italic toggle="yes">n</italic> = 22)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>67 (85.89%)</p>
+<p>11 (45.45%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>10 (14.10%)</p>
+<p>12 (54.54%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>15.848</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.000</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Albumin</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 75)</p>
+<p>High (<italic toggle="yes">n</italic> = 25)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>57 (77.33%)</p>
+<p>19 (76.00%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>17 (22.66%)</p>
+<p>6 (24.00%)</p>
+</td><td align="center" rowspan="1" colspan="1">0.19</td><td align="center" rowspan="1" colspan="1">0.544</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Globulin</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 86)</p>
+<p>High (<italic toggle="yes">n</italic> = 14)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>71 (82.55%)</p>
+<p>6 (42.85%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>15 (17.44%)</p>
+<p>8 (57.14%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>10.715</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.003</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>AGR</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 12)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 72)</p>
+<p>High (<italic toggle="yes">n</italic> = 16)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>4 (33.33%)</p>
+<p>58 (80.55%)</p>
+<p>15 (93.75%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>8 (66.66%)</p>
+<p>14 (19.44%)</p>
+<p>1 (6.25%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>15.97</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Urea</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">N</italic> = 24)</p>
+<p>High (<italic toggle="yes">N</italic> = 76)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>19 (79.16%)</p>
+<p>58 (76.31%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>5 (20.83%)</p>
+<p>18 (23.68%)</p>
+</td><td align="center" rowspan="1" colspan="1">0.084</td><td align="center" rowspan="1" colspan="1">0.506</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Creatinine</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 64)</p>
+<p>High (<italic toggle="yes">n</italic> = 36)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>51 (79.68%)</p>
+<p>26 (72.22%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>13 (20.31%)</p>
+<p>10 (27.77%)</p>
+</td><td align="center" rowspan="1" colspan="1">0.725</td><td align="center" rowspan="1" colspan="1">0.461</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Glucose</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 12)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 52)</p>
+<p>High (<italic toggle="yes">n</italic> = 36)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>8 (66.66%)</p>
+<p>41 (78.84%)</p>
+<p>28 (77.77%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>4 (33.33%)</p>
+<p>11 (21.15%)</p>
+<p>8 (22.22%)</p>
+</td><td align="center" rowspan="1" colspan="1">0.836</td><td align="center" rowspan="1" colspan="1">0.658</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Total bilirubin</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 77)</p>
+<p>High (<italic toggle="yes">n</italic> = 23)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>68 (88.31%)</p>
+<p>9 (39.13%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>9 (11.69%)</p>
+<p>14 (60.87%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>15.99</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>AST</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 18)</p>
+<p>High (<italic toggle="yes">n</italic> = 18)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>66 (90.41%)</p>
+<p>11 (40.740%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>7 (9.59%)</p>
+<p>16 (59.26%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>
+<bold>27.45</bold>
+</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>
+<bold>0.001</bold>
+</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>ALT</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 85)</p>
+<p>High (<italic toggle="yes">n</italic> = 15)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>67 (78.82%)</p>
+<p>10 (66.66%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>18 (21.17%)</p>
+<p>5 (33.33%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>1.064</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>0.326</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>ALP</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 61)</p>
+<p>High (<italic toggle="yes">n</italic> = 39)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>46 (75.41%)</p>
+<p>31 (79.48%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>15 (24.59%)</p>
+<p>8 (20.51%)</p>
+</td><td align="center" rowspan="1" colspan="1">0.223</td><td align="center" rowspan="1" colspan="1">0.637</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Calcium</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Normal (<italic toggle="yes">n</italic> = 87)</p>
+<p>High (<italic toggle="yes">n</italic> = 13)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>68 (78.16%)</p>
+<p>9 (69.23%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>19 (21.83%)</p>
+<p>4 (30.76%)</p>
+</td><td align="center" rowspan="1" colspan="1">0.509</td><td align="center" rowspan="1" colspan="1">0.489</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Phosphorous</bold>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">
+<p>Low (<italic toggle="yes">n</italic> = 24)</p>
+<p>Normal (<italic toggle="yes">n</italic> = 68)</p>
+<p>High (<italic toggle="yes">n</italic> = 8)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>23 (95.83%)</p>
+<p>54 (79.41%)</p>
+<p>0 (0.00%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<p>1 (4.16%)</p>
+<p>14 (20.58%)</p>
+<p>8 (100%)</p>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>31.81</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.002</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="vms370987-tbl2-note-0001"><p>Abbreviations: AGR, albumin‐to‐globulin ratio; ALP, alkaline phosphatase; ALT, alanine aminotransferase; AST, aspartate aminotransferase; DSH, domestic short hair; Hct, haematocrit; HGB, haemoglobin; MCV, mean corpuscular volume; PLT, platelet; RBC, red blood cell count; TP, total protein; WBC, white blood cell count.</p></fn><fn id="vms370987-tbl2-note-0002"><p>Bold values indicate statistical significance (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms370987-sec-0160"><label>3.4</label><title>Haematological and Biochemical Findings</title><p>A significant association (<italic toggle="yes">p</italic> &lt; 0.05) was observed between hemoplasma infection and various laboratory findings. The RBC count, HGB levels and Hct were significantly lower in infected cats (<italic toggle="yes">p</italic> &lt; 0.05). Conversely, total WBC, segmented neutrophil and band cell counts were significantly elevated in infected cats compared to the non‐infected group (<italic toggle="yes">p</italic> &lt; 0.05). Infected cats also demonstrated significantly higher levels of serum TP, total globulin, BIT, Pi and AST activity while exhibiting a significant decrease in the AGR (<italic toggle="yes">p</italic> &lt; 0.05). Further examination of clinical signs revealed that 47.82% (11/23) of infected cats presented with icterus and anaemia. When comparing the two infected groups, no significant differences were noted in the haematological and biochemical parameters. Additional information is available in Table <xref rid="vms370987-tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="vms370987-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Comparison of haematological and some serum biochemical parameters (Median, 25th, and 75th percentiles) between infected and noninfected cats with hemotropic mycoplasmas.<italic toggle="yes">*</italic> indicates a significant difference between infected and non‐infected groups. Unlike superscript letters indicate significant difference between different groups</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th rowspan="3" align="left" colspan="1">Parameters</th><th colspan="4" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Groups</th></tr><tr><th rowspan="2" align="center" colspan="1">Non‐infected (<italic toggle="yes">n</italic> = 77)</th><th colspan="3" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Infected (<italic toggle="yes">n</italic> = 23)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">Mhf (<italic toggle="yes">n</italic> = 8)</th><th align="center" rowspan="1" colspan="1">CMhm (<italic toggle="yes">n</italic> = 15)</th><th align="center" rowspan="1" colspan="1">Total (<italic toggle="yes">n</italic> = 23)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<bold>Hct (%)</bold>
+</td><td align="center" rowspan="1" colspan="1">32 (28–36)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">23 (19–37)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">23 (18–32)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">23 (19–32)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>RBC (×106/µL)</bold>
+</td><td style="background-color:#FFFFFF" align="center" rowspan="1" colspan="1">8.41 (7.36–9.19)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">6.20 (4.17–9.23)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">5.49 (4.56–7.20)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">5.73 (4.59–7.29)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>HB (g/dL)</bold>
+</td><td style="background-color:#FFFFFF" align="center" rowspan="1" colspan="1">11.80 (10.30–13.40)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">8.80 (7.00–13.45)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">9.35 (6.82–10.52)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">8.80 (6.90–10.60)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>WBC (×10<sup>3</sup>/µL)</bold>
+</td><td align="center" rowspan="1" colspan="1">8.55 (7.47–11.85)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">16.85 (6.80–32.42)<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">18.400 (6.60–37.10)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">16.60 (5.30–28.00)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Seg. Neutrophil (×10<sup>3</sup>/µL)</bold>
+</td><td align="center" rowspan="1" colspan="1">5.14 (2.98–9.44)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">11.40 (3.84–27.65)<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">13.77 (5.21–23.00)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">12.45 (3.94–3.17)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Band. Neutrophil (×10<sup>3</sup>/µL)</bold>
+</td><td align="center" rowspan="1" colspan="1">0.00 (0.00–0.00)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">0.16 (0.00–0.40)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">0.16 (0.00–1.21)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">0.16 (0.00–0.85)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Total Protein (g/dL)</bold>
+</td><td align="center" rowspan="1" colspan="1">64<sup>a</sup> (60–68)</td><td align="center" rowspan="1" colspan="1">78 (62–98)<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">88 (70–97)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">93 (62–100)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Globulin (g/dL)</bold>
+</td><td align="center" rowspan="1" colspan="1">35<sup>a</sup> (30–38)</td><td align="center" rowspan="1" colspan="1">50 (28–68)<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">53 (40–65)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">54 (32–72)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>AGR</bold>
+</td><td align="center" rowspan="1" colspan="1">0.84<sup>a</sup> (0.78–1.06)</td><td align="center" rowspan="1" colspan="1">0.56 (0.44‐1.25)<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">0.62 (0.46–0.77)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">0.59 (0.35–0.90)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Total bilirubin (µmol/L)</bold>
+</td><td align="center" rowspan="1" colspan="1">1.03 (0.34–1.37)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">4.79 (4.62–23.6)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">8.21 (4.28–40.53)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">5.47 (4.62–30.78)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>AST (IU/L)</bold>
+</td><td align="center" rowspan="1" colspan="1">28 (23–44)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">37 (23–105)<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">69 (37–107)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">48 (25–118)*</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Phosphorous (mmol/L)</bold>
+</td><td align="center" rowspan="1" colspan="1">1.84 (1.25–2.08)<sup>a</sup>
+</td><td align="center" rowspan="1" colspan="1">3 (1.54–3.32)<sup>ab</sup>
+</td><td align="center" rowspan="1" colspan="1">2.19 (1.93–2.93)<sup>b</sup>
+</td><td align="center" rowspan="1" colspan="1">2.1 (1.4–3.0)*</td></tr></tbody></table><table-wrap-foot><fn id="vms370987-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: Unlike letters show significant differences between non‐infected cats and those infected with <italic toggle="yes">Mycoplasma haemofelis</italic> (Mhf) and <italic toggle="yes">Candidatus</italic> Mycoplasma haemominutum (CMhm).</p></fn><fn id="vms370987-tbl3-note-0002"><p>Abbreviations: AGR, albumin‐to‐globulin ratio; AST, aspartate aminotransferase; Hct, haematocrit; RBC, red blood cell count; TP, total protein; WBC, white blood cell count.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec id="vms370987-sec-0170"><label>4</label><title>Discussion</title><p>The significant discrepancy between microscopic (65% positivity) and PCR (23% positivity) results can be attributed to a combination of factors. First, microscopy has inherent limitations in specificity; stain precipitates, Howell–Jolly bodies or other erythrocytic artefacts can be misinterpreted as hemoplasma organisms, potentially leading to an overestimation of prevalence (Tasker and Lappin <xref rid="vms370987-bib-0034" ref-type="bibr">2002</xref>; Martínez‐Díaz et al. <xref rid="vms370987-bib-0023" ref-type="bibr">2013</xref>). Additionally, some microscopy‐positive cases could represent co‐infections with other hemotropic pathogens (e.g., <italic toggle="yes">Bartonella</italic> spp. and <italic toggle="yes">Babesia</italic> spp.).</p><p>Conversely, our PCR assay was designed to detect only the two most common species, CMhm and Mhf. Therefore, it may have failed to detect infections caused by other species, such as CMt, which has been reported in this region (Ghazisaeedi et al. <xref rid="vms370987-bib-0013" ref-type="bibr">2014</xref>). This limitation in the target scope likely contributed to an underestimation of the true infection rate. Thus, we will emphasize that future studies utilizing broader‐range molecular assays are necessary to fully resolve this diagnostic discrepancy and obtain a more accurate epidemiological picture.</p><p>The infection rate of hemotropic mycoplasma in our study (23%) was substantially higher than rates reported in neighbouring countries (5.9%–13.6%) (Alho et al. <xref rid="vms370987-bib-0002" ref-type="bibr">2017</xref>; Malangmei et al. <xref rid="vms370987-bib-0022" ref-type="bibr">2021</xref>; Alanazi et al. <xref rid="vms370987-bib-0001" ref-type="bibr">2020</xref>). Notably, our findings align with the highest reported infection rate in Iran by Hoseinpoor et al. <xref rid="vms370987-bib-0015" ref-type="bibr">(2024)</xref> in Khorasan Razavi Province (25.96%), whereas other regions like Kerman Province showed no detectable infection (Hoseinpoor et al. <xref rid="vms370987-bib-0015" ref-type="bibr">2024</xref>). This striking geographical disparity suggests that this region may represent an epidemiological hotspot for feline hemotropic mycoplasmosis. This geographical clustering can be related to high urban stray cat density or different climate conditions, which require further investigation in future studies.</p><p>Like previous research studies (Díaz‐Regañón et al. <xref rid="vms370987-bib-0011" ref-type="bibr">2018</xref>; Bergmann et al. <xref rid="vms370987-bib-0007" ref-type="bibr">2017</xref>; Assarasakorn et al. <xref rid="vms370987-bib-0003" ref-type="bibr">2012</xref>; Jenkins et al. <xref rid="vms370987-bib-0018" ref-type="bibr">2013</xref>; Sacristán et al. <xref rid="vms370987-bib-0029" ref-type="bibr">2019</xref>), CMhm appeared to be the most prevalent species in our sample set. The widespread presence of CMhm in cats could potentially be attributed to its ability to cause latent infections that do not significantly impact the cat's general health or hinder its socialization with other cats (Rosenqvist et al. <xref rid="vms370987-bib-0028" ref-type="bibr">2016</xref>). Additionally, CMhm is known to establish persistent infections for extended periods compared to other feline hemoplasmas (Barker and Tasker <xref rid="vms370987-bib-0004" ref-type="bibr">2013</xref>). In contrast, Mhf appeared more frequently than CMhm in Canada and an Iranian investigation (Kamrani et al. <xref rid="vms370987-bib-0020" ref-type="bibr">2008</xref>; Ghazisaeedi et al. <xref rid="vms370987-bib-0013" ref-type="bibr">2014</xref>), indicating regional differences in the distribution of these hemoplasma species.</p><p>The higher prevalence of hemotropic mycoplasmas in older cats (&gt;1 year) observed in this study aligns with prior findings (Korman et al. <xref rid="vms370987-bib-0021" ref-type="bibr">2012</xref>), potentially reflecting cumulative exposure or age‐related immune decline (Willi et al. <xref rid="vms370987-bib-0039" ref-type="bibr">2006</xref>; Bauer et al. <xref rid="vms370987-bib-0005" ref-type="bibr">2008</xref>). However, conflicting evidence exists, with some studies reporting no correlation or even an inverse relationship between age and infection risk (Hooshyar et al. <xref rid="vms370987-bib-0014" ref-type="bibr">2016</xref>; Sykes et al. <xref rid="vms370987-bib-0031" ref-type="bibr">2008</xref>; Torkan et al. <xref rid="vms370987-bib-0035" ref-type="bibr">2013</xref>), underscoring the need for further investigation into age‐dependent susceptibility.</p><p>The increased infection rate in male cats may stem from behavioural factors, such as aggressive interactions, which facilitate transmission. Although this supports the consensus of male predisposition (Sykes et al. <xref rid="vms370987-bib-0031" ref-type="bibr">2008</xref>; Ghazisaeedi et al. <xref rid="vms370987-bib-0013" ref-type="bibr">2014</xref>), other studies found no significant gender‐based differences (Hooshyar et al. <xref rid="vms370987-bib-0014" ref-type="bibr">2016</xref>; Torkan et al. <xref rid="vms370987-bib-0035" ref-type="bibr">2013</xref>).</p><p>Consistently, outdoor access was another predisposing risk factor for hemoplasma infection in our study. Stray cats, in particular, had a greater likelihood of being exposed to the infection compared to household cats (Díaz‐Regañón et al. <xref rid="vms370987-bib-0011" ref-type="bibr">2018</xref>; Spada et al. <xref rid="vms370987-bib-0030" ref-type="bibr">2014</xref>). Although purebred or pedigree cats have been reported to be less susceptible to hemoplasma infection, 6 out of 23 infected cats (26.08%) in our study were Persian cats. However, no infection was detected in Siamese cats, likely due to the small sample size of this breed in our study. Yasmin et al. <xref rid="vms370987-bib-0040" ref-type="bibr">(2022)</xref> hypothesized that the lower risk observed in purebred cats is not necessarily associated with their breed, but rather with their typically controlled and confined home environment compared to DSH breeds.</p><p>Although our study identified significant associations between hemoplasma infection and certain haematological/biochemical alterations, these findings must be interpreted cautiously as they are non‐specific and may overlap with other conditions, including chronic inflammatory diseases or hepatobiliary disorders. Although our exclusion criteria helped minimize confounding factors, the potential influence of undetected comorbidities cannot be entirely ruled out.</p><p>Of the infected cats, 12 (56.52%) developed anaemia, which we categorized by Hct levels (Tvedten <xref rid="vms370987-bib-0036" ref-type="bibr">2010</xref>) into: mild anaemia (Hct 20%–26%): 7 cases (53.8% of anemic cats); moderate anaemia (Hct 14%–19%): 3 cases (23.1%) and severe anaemia (Hct 10%–13%): 3 cases (23.1%). Notably, no cases of very severe anaemia (Hct &lt;10%) were observed. Our findings align with reports of hemoplasma‐associated anaemia (Jensen et al. <xref rid="vms370987-bib-0019" ref-type="bibr">2001</xref>; Torkan et al. <xref rid="vms370987-bib-0035" ref-type="bibr">2013</xref>), though discrepancies exist in the literature (Martínez‐Díaz et al. <xref rid="vms370987-bib-0023" ref-type="bibr">2013</xref>; Korman et al. <xref rid="vms370987-bib-0021" ref-type="bibr">2012</xref>). This variability may reflect differences in bacterial load or strain virulence, host immune status or infection stage and geographic factors in our study population.</p><p>Although leukocytosis (47.83%) and neutrophilia (52.17%) were observed in a higher number of the infected cats in this research, there were infected cases with normal leukograms or even leukopenia and neutropenia. Differential leukocyte counts can vary in cases of hemoplasmosis (Tasker <xref rid="vms370987-bib-0032" ref-type="bibr">2010</xref>; Duin et al. <xref rid="vms370987-bib-0012" ref-type="bibr">2009</xref>). Although experimental Mhf infection induces inflammatory leukogram changes (leukopenia and monocytosis) (Baumann et al. <xref rid="vms370987-bib-0006" ref-type="bibr">2015</xref>), our naturally infected cats showed normal values, suggesting chronic/subclinical presentations may lack this acute phase response. Hemoplasmosis may be accompanied by several modifications in serum biochemistry markers. Hyperproteinemia, hyperglobulinemia, and a remarkable reduction of AGR may suggest B cell activation and an inflammatory response during disease progression. However, upregulation of acute‐phase proteins and dehydration could also contribute to hyperproteinemia, as previously reported (Korman et al. <xref rid="vms370987-bib-0021" ref-type="bibr">2012</xref>; Duin et al. <xref rid="vms370987-bib-0012" ref-type="bibr">2009</xref>; Vilhena et al. <xref rid="vms370987-bib-0038" ref-type="bibr">2018</xref>).</p><p>BIT levels were significantly elevated in infected cats compared to non‐infected controls (<italic toggle="yes">p </italic>&lt; 0.01). Although hyperbilirubinemia can be associated with severe haemolytic anaemia and liver damage, the concurrent manifestation of icterus and anaemia in 47.82% of infected cases, together with markedly increased BIT (up to 30.78 µmol/L), elevated AST activity and normal ALT values, provides compelling evidence that the hyperbilirubinemia results primarily from haemolysis rather than hepatic dysfunction.</p><p>Among the observed biochemical alterations, elevated serum Pi concentrations were detected. This finding is consistent with previous reports of hemoplasma‐associated hyperphosphatemia (İder et al. <xref rid="vms370987-bib-0017" ref-type="bibr">2022</xref>; Ider et al. <xref rid="vms370987-bib-0016" ref-type="bibr">2024</xref>). As Pi is primarily an intracellular cation, its release into circulation likely results from intravascular haemolysis of infected erythrocytes.</p><p>Although Mhf is generally considered more pathogenic than CMhm, our study revealed no significant differences in clinico‐pathological findings between the two species. This apparent discrepancy may be attributed to several confounding factors, such as comorbidities, diagnostic limitations, and disease phase. As this study involved randomly sampled cats, concurrent diseases could have masked or altered disease manifestations. Conventional PCR detects the presence of infection but cannot quantify bacterial load. Quantitative PCR (qPCR) would better correlate pathogen burden with clinical severity, as low‐level infections may remain subclinical. Variations in infection stages (acute, subacute and chronic) might have influenced outcomes, as host responses and symptom severity often differ by phase.</p></sec><sec id="vms370987-sec-0180"><label>5</label><title>Conclusions</title><p>Our study reveals important insights into feline hemoplasmosis in northeastern Iran, demonstrating a relatively high prevalence with CMhm as the dominant species. The striking discordance between microscopy and PCR confirmation underscores microscopy's limitations due to false positives, strongly advocating for PCR‐based surveillance, particularly in asymptomatic carriers. We identified male sex, outdoor access and DSH breed as significant risk factors. Although some hematologic and biochemical alterations were consistently observed across infected cats, no inter‐species differences in clinical presentation emerged between Mhf and CMhm.</p><sec id="vms370987-sec-0190"><label>5.1</label><title>Our Study's Limitations</title><p>
+<list list-type="order" id="vms370987-list-0002"><list-item><p>Uncontrolled variables: These cats were randomly selected with no limitation for clinical and nutritional status 1.</p></list-item><list-item><p>Undetermined disease phase: The clinical stage of infection (acute, chronic, or subclinical) was not characterized, which may influence haematological and biochemical findings.</p></list-item><list-item><p>Limited sample size: While informative for preliminary analysis, a larger‐scale study would provide better insights into the pathogen's epidemiology and pathogenic mechanisms.</p></list-item><list-item><p>Limited diagnostic scope: The PCR assay was restricted to detecting only two species (CMhm and Mhf). Future work should include all locally prevalent species to avoid underestimation of infection prevalence.</p></list-item></list>
+</p></sec></sec><sec id="vms370987-sec-0200"><title>Author Contributions</title><p>
+<bold>Gholam Reza Razmi</bold>: methodology, investigation, resources, conceptualization, project administration, supervision. <bold>Elham Valavi</bold>: writing – original draft, investigation. <bold>Esmaeel Shahtahmasbi</bold>: methodology, investigation, writing – original draft. <bold>Mahdieh Zaeemi</bold>: funding acquisition, writing – original draft, writing – review and editing, validation, methodology, software, supervision, resources, investigation, conceptualization, project administration.</p></sec><sec id="vms370987-sec-0220"><title>Funding</title><p>This study was supported by Grant 3/45128 from the Vice President Research and Technology of Veterinary Medicine, Ferdowsi University of Mashhad, Iran.</p></sec><sec id="vms370987-sec-0230"><title>Ethics Statement</title><p>All animal experiments were performed in strict accordance with the guidelines approved by the Animal Ethics Committee of the Ferdowsi University of Mashhad, Iran (IR.UM.REC.1400.216).</p></sec><sec id="vms370987-sec-0240"><title>Consent</title><p>Informed consent was obtained from the owner of all cats involved in this study.</p></sec><sec sec-type="COI-statement" id="vms370987-sec-0250"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="vms370987-sec-0210"><title>Acknowledgements</title><p>We thank the research deputy of the Ferdowsi University of Mashhad for supporting us.</p></ack><sec sec-type="data-availability" id="vms370987-sec-0270"><title>Data Availability Statement</title><p>The datasets generated during and/or analysed during the current study are available from the corresponding author on reasonable request.</p></sec><ref-list id="vms370987-bibl-0001"><title>References</title><ref id="vms370987-bib-0001"><mixed-citation publication-type="journal" id="vms370987-cite-0001">
+<string-name name-style="western">
+<surname>Alanazi</surname>, <given-names>A. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Alouffi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Alyousif</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Molecular Survey of Vector‐Borne Pathogens of Dogs and Cats in Two Regions of Saudi Arabia</article-title>.” <source>Pathogens</source>
+<volume>10</volume>, no. <issue>1</issue>: <fpage>25</fpage>.<pub-id pub-id-type="pmid">33396491</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/pathogens10010025</pub-id><pub-id pub-id-type="pmcid">PMC7823254</pub-id></mixed-citation></ref><ref id="vms370987-bib-0002"><mixed-citation publication-type="journal" id="vms370987-cite-0002">
+<string-name name-style="western">
+<surname>Alho</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Latrofa</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Molecular Detection of Vector‐Borne Pathogens in Dogs and Cats From Qatar</article-title>.” <source>Parasites &amp; Vectors</source>
+<volume>10</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>5</lpage>.<pub-id pub-id-type="pmid">28633666</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13071-017-2237-y</pub-id><pub-id pub-id-type="pmcid">PMC5479033</pub-id></mixed-citation></ref><ref id="vms370987-bib-0003"><mixed-citation publication-type="journal" id="vms370987-cite-0003">
+<string-name name-style="western">
+<surname>Assarasakorn</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Veir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Hawley</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>Prevalence of Bartonella Species, Hemoplasmas, and Rickettsia Felis DNA in Blood and Fleas of Cats in Bangkok, Thailand</article-title>.” <source>Research in Veterinary Science</source>
+<volume>93</volume>, no. <issue>3</issue>: <fpage>1213</fpage>–<lpage>1216</lpage>. <pub-id pub-id-type="doi">10.1016/j.rvsc.2012.03.015</pub-id>.<pub-id pub-id-type="pmid">22521739</pub-id>
+</mixed-citation></ref><ref id="vms370987-bib-0004"><mixed-citation publication-type="journal" id="vms370987-cite-0004">
+<string-name name-style="western">
+<surname>Barker</surname>, <given-names>E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tasker</surname>
+</string-name>. <year>2013</year>. “<article-title>Haemoplasmas: Lessons Learnt From Cats</article-title>.” <source>New Zealand Veterinary Journal</source>
+<volume>61</volume>, no. <issue>4</issue>: <fpage>184</fpage>–<lpage>192</lpage>. <pub-id pub-id-type="doi">10.1080/00480169.2013.771760</pub-id>.<pub-id pub-id-type="pmid">23458414</pub-id>
+</mixed-citation></ref><ref id="vms370987-bib-0005"><mixed-citation publication-type="journal" id="vms370987-cite-0005">
+<string-name name-style="western">
+<surname>Bauer</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐J.</given-names>
+<surname>Balzer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Thüre</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moritz</surname>
+</string-name>. <year>2008</year>. “<article-title>Prevalence of Feline Haemotropic Mycoplasmas in Convenience Samples of Cats in Germany</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>10</volume>, no. <issue>3</issue>: <fpage>252</fpage>–<lpage>258</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfms.2007.12.004</pub-id>.<pub-id pub-id-type="pmid">18276180</pub-id>
+<pub-id pub-id-type="pmcid">PMC10832689</pub-id></mixed-citation></ref><ref id="vms370987-bib-0006"><mixed-citation publication-type="journal" id="vms370987-cite-0006">
+<string-name name-style="western">
+<surname>Baumann</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Novacco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Willi</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Lack of Cross‐Protection Against <italic toggle="yes">Mycoplasma haemofelis</italic> Infection and Signs of Enhancement in “Candidatus Mycoplasma Turicensis”‐Recovered Cats</article-title>.” <source>Veterinary Research</source>
+<volume>46</volume>, no. <issue>1</issue>: <fpage>104</fpage>. <pub-id pub-id-type="doi">10.1186/s13567-015-0240-x</pub-id>.<pub-id pub-id-type="pmid">26403079</pub-id>
+<pub-id pub-id-type="pmcid">PMC4581119</pub-id></mixed-citation></ref><ref id="vms370987-bib-0007"><mixed-citation publication-type="journal" id="vms370987-cite-0007">
+<string-name name-style="western">
+<surname>Bergmann</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Englert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Stuetzer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Hawley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Lappin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hartmann</surname>
+</string-name>. <year>2017</year>. “<article-title>Risk Factors of Different Hemoplasma Species Infections in Cats</article-title>.” <source>BMC Veterinary Research</source>
+<volume>13</volume>, no. <issue>1</issue>: <fpage>52</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-017-0953-3</pub-id>.<pub-id pub-id-type="pmid">28202016</pub-id>
+<pub-id pub-id-type="pmcid">PMC5312425</pub-id></mixed-citation></ref><ref id="vms370987-bib-0008"><mixed-citation publication-type="journal" id="vms370987-cite-0008">
+<string-name name-style="western">
+<surname>Cetinkaya</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Haktanir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Arun</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Vurusaner</surname>
+</string-name>. <year>2016</year>. “<article-title>Molecular Detection and Prevalence of Feline Hemotropic Mycoplasmas in Istanbul, Turkey</article-title>.” <source>Acta Parasitological</source>
+<volume>61</volume>: <fpage>165</fpage>–<lpage>171</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1515/ap-2016-0022</pub-id><pub-id pub-id-type="pmid">26751888</pub-id></mixed-citation></ref><ref id="vms370987-bib-0009"><mixed-citation publication-type="journal" id="vms370987-cite-0009">
+<string-name name-style="western">
+<surname>Ceylan</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Culha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Sonmez</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Feline Hemotropic Mycoplasma Species of Apparently Healthy Domestic Cats in Konya Province of Türkiye</article-title>.” <source>Veterinary Sciences</source>
+<volume>11</volume>: <fpage>530</fpage>.<pub-id pub-id-type="pmid">39591304</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci11110530</pub-id><pub-id pub-id-type="pmcid">PMC11599055</pub-id></mixed-citation></ref><ref id="vms370987-bib-0010"><mixed-citation publication-type="journal" id="vms370987-cite-0010">
+<string-name name-style="western">
+<surname>Ceylan</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ceylan</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Feline Vector‐Borne Haemopathogens in Türkiye: The First Molecular Detection of <italic toggle="yes">Mycoplasma wenyonii</italic> and Ongoing <italic toggle="yes">Babesia ovis</italic> DNA Presence in Unspecific Hosts</article-title>.” <source>BMC Veterinary Research</source>
+<volume>20</volume>: <fpage>365</fpage>. <pub-id pub-id-type="doi">10.1186/s12917-024-04209-2</pub-id>.<pub-id pub-id-type="pmid">39143614</pub-id>
+<pub-id pub-id-type="pmcid">PMC11323478</pub-id></mixed-citation></ref><ref id="vms370987-bib-0011"><mixed-citation publication-type="journal" id="vms370987-cite-0011">
+<string-name name-style="western">
+<surname>Díaz‐Regañón</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Villaescusa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ayllón</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Epidemiological Study of Hemotropic Mycoplasmas (Hemoplasmas) in Cats From Central Spain</article-title>.” <source>Parasites &amp; Vectors</source>
+<volume>11</volume>, no. <issue>1</issue>: <fpage>140</fpage>. <pub-id pub-id-type="doi">10.1186/s13071-018-2740-9</pub-id>.<pub-id pub-id-type="pmid">29554981</pub-id>
+<pub-id pub-id-type="pmcid">PMC5859754</pub-id></mixed-citation></ref><ref id="vms370987-bib-0012"><mixed-citation publication-type="journal" id="vms370987-cite-0012">
+<string-name name-style="western">
+<surname>Duin</surname>, <given-names>M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Moyaert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Van de Maele</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Daminet</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Boyen</surname>
+</string-name>. <year>2009</year>. “<article-title>Hemotropic Mycoplasmas in Cats, Part 2: Case Report</article-title>.” <source>Vlaams Diergeneeskundig Tijdschrift</source>
+<volume>78</volume>, no. <issue>3</issue>: <fpage>155</fpage>–<lpage>159</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0013"><mixed-citation publication-type="journal" id="vms370987-cite-0013">
+<string-name name-style="western">
+<surname>Ghazisaeedi</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Atyabi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zahrai Salehi</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>A Molecular Study of Hemotropic Mycoplasmas (Hemoplasmas) in Cats in Iran</article-title>.” <source>Veterinary Clinical Pathology</source>
+<volume>43</volume>, no. <issue>3</issue>: <fpage>381</fpage>–<lpage>386</lpage>.<pub-id pub-id-type="pmid">24948469</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vcp.12166</pub-id></mixed-citation></ref><ref id="vms370987-bib-0014"><mixed-citation publication-type="journal" id="vms370987-cite-0014">
+<string-name name-style="western">
+<surname>Hooshyar</surname>, <given-names>S. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Akhtardanesh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R. N.</given-names>
+<surname>Fard</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Khalili</surname>
+</string-name>. <year>2016</year>. “<article-title>Hemotropic Mycoplasmas in Stray Cats in Kerman, Iran</article-title>.” <source>Journal of Medical Bacteriology</source>
+<volume>5</volume>, no. <issue>3–4</issue>: <fpage>1</fpage>–<lpage>8</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0015"><mixed-citation publication-type="journal" id="vms370987-cite-0015">
+<string-name name-style="western">
+<surname>Hoseinpoor</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Goudarztalejerdi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sazmand</surname>
+</string-name>. <year>2024</year>. “<article-title>Molecular Prevalence and Phylogenetic Analysis of Hemotropic Mycoplasma Species in Cats in Different Regions of Iran</article-title>.” <source>BMC Microbiology</source>
+<volume>24</volume>: <fpage>198</fpage>.<pub-id pub-id-type="pmid">38849724</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12866-024-03356-8</pub-id><pub-id pub-id-type="pmcid">PMC11162091</pub-id></mixed-citation></ref><ref id="vms370987-bib-0016"><mixed-citation publication-type="journal" id="vms370987-cite-0016">
+<string-name name-style="western">
+<surname>Ider</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ceylan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Naseri</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Evaluation of Endothelial Glycocalyx Injury Biomarkers in Feline Hemotropic Mycoplasmosis</article-title>.” <source>Scientific Reports</source>
+<volume>14</volume>: <elocation-id>12931</elocation-id>.<pub-id pub-id-type="pmid">38839816</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-024-62359-7</pub-id><pub-id pub-id-type="pmcid">PMC11153643</pub-id></mixed-citation></ref><ref id="vms370987-bib-0017"><mixed-citation publication-type="journal" id="vms370987-cite-0017">
+<string-name name-style="western">
+<surname>İder</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Durgut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>İyigün</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ceylan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Kılıçkaya</surname>
+</string-name>. <year>2022</year>. “<article-title>Evaluation of Some Blood Gas, Hemogram and Biochemical Parameters in Cats With Hemoplasmosis</article-title>.” <source>Kocatepe Veterinary Journal</source>
+<volume>15</volume>, no. <issue>2</issue>: <fpage>401</fpage>–<lpage>411</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0018"><mixed-citation publication-type="journal" id="vms370987-cite-0018">
+<string-name name-style="western">
+<surname>Jenkins</surname>, <given-names>K. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. E.</given-names>
+<surname>Dittmer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Marshall</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tasker</surname>
+</string-name>. <year>2013</year>. “<article-title>Prevalence and Risk Factor Analysis of Feline Haemoplasma Infection in New Zealand Domestic Cats Using a Real‐Time PCR Assay</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>15</volume>, no. <issue>12</issue>: <fpage>1063</fpage>–<lpage>1069</lpage>. <pub-id pub-id-type="doi">10.1177/1098612x13488384</pub-id>.<pub-id pub-id-type="pmid">23666110</pub-id>
+<pub-id pub-id-type="pmcid">PMC10816462</pub-id></mixed-citation></ref><ref id="vms370987-bib-0019"><mixed-citation publication-type="journal" id="vms370987-cite-0019">
+<string-name name-style="western">
+<surname>Jensen</surname>, <given-names>W. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Lappin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kamkar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Reagan</surname>
+</string-name>. <year>2001</year>. “<article-title>Use of a Polymerase Chain Reaction Assay to Detect and Differentiate Two Strains of <italic toggle="yes">Haemobartonella felis</italic> in Naturally Infected Cats</article-title>.” <source>American Journal of Veterinary Research</source>
+<volume>62</volume>, no. <issue>4</issue>: <fpage>604</fpage>–<lpage>608</lpage>.<pub-id pub-id-type="pmid">11327472</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.2001.62.604</pub-id></mixed-citation></ref><ref id="vms370987-bib-0020"><mixed-citation publication-type="journal" id="vms370987-cite-0020">
+<string-name name-style="western">
+<surname>Kamrani</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V. R.</given-names>
+<surname>Parreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Greenwood</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Prescott</surname>
+</string-name>. <year>2008</year>. “<article-title>The Prevalence of Bartonella, Hemoplasma, and Rickettsia Felis Infections in Domestic Cats and in Cat Fleas in Ontario</article-title>.” <source>Canadian Journal of Veterinary Research</source>
+<volume>72</volume>, no. <issue>5</issue>: <fpage>411</fpage>–<lpage>419</lpage>.<pub-id pub-id-type="pmid">19086373</pub-id>
+<pub-id pub-id-type="pmcid">PMC2568045</pub-id></mixed-citation></ref><ref id="vms370987-bib-0021"><mixed-citation publication-type="journal" id="vms370987-cite-0021">
+<string-name name-style="western">
+<surname>Korman</surname>, <given-names>R. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Cerón</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. G.</given-names>
+<surname>Knowles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. N.</given-names>
+<surname>Barker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Eckersall</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tasker</surname>
+</string-name>. <year>2012</year>. “<article-title>Acute Phase Response to <italic toggle="yes">Mycoplasma haemofelis</italic> and ‘<italic toggle="yes">Candidatus</italic> Mycoplasma Haemominutum Infection in FIV‐Infected and Non‐FIV‐Infected Cats’</article-title>.” <source>Veterinary Journal</source>
+<volume>193</volume>, no. <issue>2</issue>: <fpage>433</fpage>–<lpage>438</lpage>.<pub-id pub-id-type="pmid">22763129</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2011.12.009</pub-id><pub-id pub-id-type="pmcid">PMC3778745</pub-id></mixed-citation></ref><ref id="vms370987-bib-0022"><mixed-citation publication-type="journal" id="vms370987-cite-0022">
+<string-name name-style="western">
+<surname>Malangmei</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Ajith Kumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nandini</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Molecular Characterization of Hemoparasites and Hemoplasmas Infecting Domestic Cats of Southern India</article-title>.” <source>Frontiers in Veterinary Science</source>
+<volume>7</volume>: <elocation-id>597598</elocation-id>.<pub-id pub-id-type="pmid">33569397</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2020.597598</pub-id><pub-id pub-id-type="pmcid">PMC7868331</pub-id></mixed-citation></ref><ref id="vms370987-bib-0023"><mixed-citation publication-type="journal" id="vms370987-cite-0023">
+<string-name name-style="western">
+<surname>Martínez‐Díaz</surname>, <given-names>V. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Silvestre‐Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Vilhena</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pastor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Francino</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Altet</surname>
+</string-name>. <year>2013</year>. “<article-title>Prevalence and Co‐Infection of Haemotropic Mycoplasmas in Portuguese Cats by Real‐Time Polymerase Chain Reaction</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>15</volume>, no. <issue>10</issue>: <fpage>879</fpage>–<lpage>885</lpage>.<pub-id pub-id-type="pmid">23482254</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X13480985</pub-id><pub-id pub-id-type="pmcid">PMC11383145</pub-id></mixed-citation></ref><ref id="vms370987-bib-0024"><mixed-citation publication-type="book" id="vms370987-cite-0024">
+<string-name name-style="western">
+<surname>Messick</surname>, <given-names>J. B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Harvey</surname>
+</string-name>. <year>2023</year>. “<part-title>Hemotropic Mycoplasmosis (Hemobartonellosis)</part-title>.” In <source>Greene's Infectious Diseases of the Dog and Cat</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Greene</surname>
+</string-name>
+</person-group>, <publisher-name>Elsevier Saunder</publisher-name>. <fpage>310</fpage>–<lpage>319</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0025"><mixed-citation publication-type="journal" id="vms370987-cite-0025">
+<string-name name-style="western">
+<surname>Muz</surname>, <given-names>M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Erat</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. Y.</given-names>
+<surname>Mumcuoglu</surname>
+</string-name>. <year>2021</year>. “<article-title>Protozoan and Microbial Pathogens of House Cats in the Province of Tekirdag in Western Turkey</article-title>.” <source>Pathogens</source>
+<volume>10</volume>, no. <issue>9</issue>: <fpage>1114</fpage>.<pub-id pub-id-type="pmid">34578146</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/pathogens10091114</pub-id><pub-id pub-id-type="pmcid">PMC8466416</pub-id></mixed-citation></ref><ref id="vms370987-bib-0026"><mixed-citation publication-type="journal" id="vms370987-cite-0026">
+<string-name name-style="western">
+<surname>Ranjbar‐Bahadori</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nooshirvani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shirani</surname>
+</string-name>. <year>2015</year>. “<article-title>Study on Incidence of Haemobartonelosis in Pet Cats of Tehran</article-title>.” <source>Journal of Veterinary Research</source>
+<volume>70</volume>, no. <issue>1</issue>: <fpage>23</fpage>–<lpage>28</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0027"><mixed-citation publication-type="journal" id="vms370987-cite-0027">
+<string-name name-style="western">
+<surname>Rassouli</surname>, <given-names>M.</given-names>
+</string-name>
+<year>2016</year>. “<article-title>High Prevalence of Hemotropic Mycoplasmosis Among Stray Cats in Iran</article-title>.” <source>Asian Pacific Journal of Tropical Disease</source>
+<volume>6</volume>, no. <issue>3</issue>: <fpage>204</fpage>–<lpage>207</lpage>. <pub-id pub-id-type="doi">10.1016/S2222-1808(15)61014-3</pub-id>.</mixed-citation></ref><ref id="vms370987-bib-0028"><mixed-citation publication-type="journal" id="vms370987-cite-0028">
+<string-name name-style="western">
+<surname>Rosenqvist</surname>, <given-names>M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.‐K. H.</given-names>
+<surname>Meilstrup</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Larsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Olsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Jensen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Thomsen</surname>
+</string-name>. <year>2016</year>. “<article-title>Prevalence of Feline Haemoplasma in Cats in Denmark</article-title>.” <source>Acta Veterinaria Scandinavica</source>
+<volume>58</volume>, no. <issue>1</issue>: <fpage>78</fpage>. <pub-id pub-id-type="doi">10.1186/s13028-016-0260-1</pub-id>.<pub-id pub-id-type="pmid">27832803</pub-id>
+<pub-id pub-id-type="pmcid">PMC5103603</pub-id></mixed-citation></ref><ref id="vms370987-bib-0029"><mixed-citation publication-type="journal" id="vms370987-cite-0029">
+<string-name name-style="western">
+<surname>Sacristán</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Acuña</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Aguilar</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Assessing Cross‐Species Transmission of Hemoplasmas at the Wild‐Domestic Felid Interface in Chile Using Genetic and Landscape Variables Analysis</article-title>.” <source>Scientific Reports</source>
+<volume>9</volume>, no. <issue>1</issue>: <elocation-id>16816</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-019-53184-4</pub-id>.<pub-id pub-id-type="pmid">31727935</pub-id>
+<pub-id pub-id-type="pmcid">PMC6856521</pub-id></mixed-citation></ref><ref id="vms370987-bib-0030"><mixed-citation publication-type="journal" id="vms370987-cite-0030">
+<string-name name-style="western">
+<surname>Spada</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Proverbio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Galluzzo</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>Prevalence of Haemoplasma Infections in Stray Cats in Northern Italy</article-title>.” <source>ISRN Microbiology</source>
+<volume>2014</volume>: <elocation-id>298352</elocation-id>. <pub-id pub-id-type="doi">10.1155/2014/298352</pub-id>.<pub-id pub-id-type="pmid">24707436</pub-id>
+<pub-id pub-id-type="pmcid">PMC3953429</pub-id></mixed-citation></ref><ref id="vms370987-bib-0031"><mixed-citation publication-type="journal" id="vms370987-cite-0031">
+<string-name name-style="western">
+<surname>Sykes</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Terry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Lindsay</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Owens</surname>
+</string-name>. <year>2008</year>. “<article-title>Prevalences of Various Hemoplasma Species Among Cats in the United States With Possible Haemoplasmosis</article-title>.” <source>Journal of the American Veterinary Medical Association</source>
+<volume>232</volume>, no. <issue>3</issue>: <fpage>372</fpage>–<lpage>379</lpage>.<pub-id pub-id-type="pmid">18241101</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.232.3.372</pub-id></mixed-citation></ref><ref id="vms370987-bib-0032"><mixed-citation publication-type="journal" id="vms370987-cite-0032">
+<string-name name-style="western">
+<surname>Tasker</surname>, <given-names>S.</given-names>
+</string-name>
+<year>2010</year>. “<article-title>Haemotropic Mycoplasmas: What's Their Real Significance in Cats?</article-title>” <source>Journal of Feline Medicine and Surgery</source>
+<volume>12</volume>, no. <issue>5</issue>: <fpage>369</fpage>–<lpage>381</lpage>.<pub-id pub-id-type="pmid">20417898</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2010.03.011</pub-id><pub-id pub-id-type="pmcid">PMC2880789</pub-id></mixed-citation></ref><ref id="vms370987-bib-0033"><mixed-citation publication-type="journal" id="vms370987-cite-0033">
+<string-name name-style="western">
+<surname>Tasker</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hofmann‐Lehmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Belák</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Haemoplasmosis in Cats: European Guidelines From the ABCD on Prevention and Management</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>20</volume>, no. <issue>3</issue>: <fpage>256</fpage>–<lpage>261</lpage>.<pub-id pub-id-type="pmid">29478400</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1098612X18758594</pub-id><pub-id pub-id-type="pmcid">PMC10816291</pub-id></mixed-citation></ref><ref id="vms370987-bib-0034"><mixed-citation publication-type="journal" id="vms370987-cite-0034">
+<string-name name-style="western">
+<surname>Tasker</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Lappin</surname>
+</string-name>. <year>2002</year>. “<article-title>Haemobartonella Felis: Recent Developments in Diagnosis and Treatment</article-title>.” <source>Journal of Feline Medicine and Surgery</source>
+<volume>4</volume>, no. <issue>1</issue>: <fpage>3</fpage>–<lpage>11</lpage>.<pub-id pub-id-type="pmid">11869051</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/jfms.2001.0155</pub-id><pub-id pub-id-type="pmcid">PMC10829151</pub-id></mixed-citation></ref><ref id="vms370987-bib-0035"><mixed-citation publication-type="journal" id="vms370987-cite-0035">
+<string-name name-style="western">
+<surname>Torkan</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Aldavood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Rafie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hejazi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shirani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Momtaz</surname>
+</string-name>. <year>2013</year>. “<article-title>Prevalence and Risk Factor Analysis of Haemobartonella Felis in Cats Using Direct Blood Smear and PCR Assay</article-title>.” <source>Comparative Clinical Pathology</source>
+<volume>22</volume>: <fpage>1103</fpage>–<lpage>1109</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0036"><mixed-citation publication-type="book" id="vms370987-cite-0036">
+<string-name name-style="western">
+<surname>Tvedten</surname>, <given-names>H</given-names>
+</string-name>
+<year>2010</year>. “<part-title>Laboratory and Clinical Diagnosis of Anemia</part-title>.” In <source>Schalm's Veterinary Hematology</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Weiss</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Wardrop</surname>
+</string-name>
+</person-group>, <edition>6th ed.</edition>
+<publisher-name>Wiley Blackwell</publisher-name>. <fpage>152</fpage>–<lpage>162</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0037"><mixed-citation publication-type="journal" id="vms370987-cite-0037">
+<string-name name-style="western">
+<surname>Vahedi</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bolourchian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Abolghasempour</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>Molecular Characterization and Phylogenetic Analysis of Feline Hemotropic Mycoplasmas</article-title>.” <source>Journal of Veterinary Research</source>
+<volume>69</volume>, no. <issue>3</issue>: <fpage>213</fpage>–<lpage>217</lpage>.</mixed-citation></ref><ref id="vms370987-bib-0038"><mixed-citation publication-type="journal" id="vms370987-cite-0038">
+<string-name name-style="western">
+<surname>Vilhena</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tvarijonaviciute</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Cerón</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Acute Phase Proteins Response in Cats Naturally Infected by Hemotropic Mycoplasmas</article-title>.” <source>Comparative Immunology, Microbiology and Infectious Diseases</source>
+<volume>56</volume>: <fpage>1</fpage>–<lpage>5</lpage>.<pub-id pub-id-type="pmid">29406276</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cimid.2017.11.001</pub-id></mixed-citation></ref><ref id="vms370987-bib-0039"><mixed-citation publication-type="journal" id="vms370987-cite-0039">
+<string-name name-style="western">
+<surname>Willi</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F. S.</given-names>
+<surname>Boretti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Baumgartner</surname>
+</string-name>, et al. <year>2006</year>. “<article-title>Prevalence, Risk Factor Analysis, and Follow‐Up of Infections Caused by Three Feline Hemoplasma Species in Cats in Switzerland</article-title>.” <source>Journal of Clinical Microbiology</source>
+<volume>44</volume>, no. <issue>3</issue>: <fpage>961</fpage>–<lpage>969</lpage>.<pub-id pub-id-type="pmid">16517884</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JCM.44.3.961-969.2006</pub-id><pub-id pub-id-type="pmcid">PMC1393118</pub-id></mixed-citation></ref><ref id="vms370987-bib-0040"><mixed-citation publication-type="journal" id="vms370987-cite-0040">
+<string-name name-style="western">
+<surname>Yasmin</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Tan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. A.</given-names>
+<surname>Azeez‐Okene</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Retrospective Prevalence and Associated Risk Factors of <italic toggle="yes">Mycoplasma haemofelis</italic> Infection in Owned Cats</article-title>.” <source>Tropical Biomedicine</source>
+<volume>39</volume>: <fpage>444</fpage>–<lpage>450</lpage>.<pub-id pub-id-type="pmid">36214442</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.47665/tb.39.3.015</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

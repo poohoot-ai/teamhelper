@@ -1,0 +1,996 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms31537" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11250153</article-id><article-id pub-id-type="pmcid-ver">PMC11250153.1</article-id><article-id pub-id-type="pmcaid">11250153</article-id><article-id pub-id-type="pmcaiid">11250153</article-id><article-id pub-id-type="pmid">39011594</article-id><article-id pub-id-type="doi">10.1002/vms3.1537</article-id><article-id pub-id-type="publisher-id">VMS31537</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>CATS</subject><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></subj-group></article-categories><title-group><article-title>Expression of somatostatin receptors in canine and feline meningioma</article-title><alt-title alt-title-type="left-running-head">IMMLER <sc>et al</sc>.</alt-title></title-group><contrib-group><contrib id="vms31537-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Immler</surname><given-names initials="M">Martin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-3507-1831</contrib-id><xref rid="vms31537-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>Martin.Immler@vetmeduni.ac.at</email></address></contrib><contrib id="vms31537-cr-0002" contrib-type="author"><name name-style="western"><surname>Wolfram</surname><given-names initials="M">Michael</given-names></name><xref rid="vms31537-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31537-cr-0003" contrib-type="author"><name name-style="western"><surname>Oevermann</surname><given-names initials="A">Anna</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3569-8547</contrib-id><xref rid="vms31537-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="vms31537-cr-0004" contrib-type="author"><name name-style="western"><surname>Walter</surname><given-names initials="I">Ingrid</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5038-188X</contrib-id><xref rid="vms31537-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31537-cr-0005" contrib-type="author"><name name-style="western"><surname>Wolfesberger</surname><given-names initials="B">Birgitt</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9536-5832</contrib-id><xref rid="vms31537-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31537-cr-0006" contrib-type="author"><name name-style="western"><surname>Tichy</surname><given-names initials="A">Alexander</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8668-3858</contrib-id><xref rid="vms31537-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms31537-cr-0007" contrib-type="author"><name name-style="western"><surname>Gradner</surname><given-names initials="G">Gabriele</given-names></name><xref rid="vms31537-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vms31537-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>University of Veterinary Medicine Vienna (Vetmeduni), Veterinaerplatz 1</institution>
+<city>Vienna</city>
+<country country="AT">Austria</country>
+</aff><aff id="vms31537-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Division of Neurological Sciences</named-content>
+<institution>Vetsuisse Faculty, University of Bern, Bremgartenstrasse 109a, 3012</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Martin Immler, Clinical unit small animal surgery, Department for small animals and horses, University of Veterinary Medicine Vienna, 1210 Veterinaerplatz 1, Vienna, Austria.<break/> Email: <email>Martin.Immler@vetmeduni.ac.at</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>16</day><month>7</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>7</month><year>2024</year></pub-date><volume>10</volume><issue seq="620">4</issue><issue-id pub-id-type="pmc-issue-id">462670</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v10.4</issue-id><elocation-id>e1537</elocation-id><history><date date-type="rev-recd"><day>11</day><month>6</month><year>2024</year></date><date date-type="received"><day>09</day><month>11</month><year>2023</year></date><date date-type="accepted"><day>14</day><month>6</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>16</day><month>07</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>16</day><month>07</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-07-17 10:25:15.587"><day>17</day><month>07</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-10-e1537.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-10-e1537.pdf"/><abstract><title>Abstract</title><sec id="vms31537-sec-0010"><title>Objectives</title><p>The standard treatment for canine and feline meningiomas includes radiotherapy, surgical excision or combined therapy. However, new therapeutic approaches are required due to the possible recurrence or progression of meningiomas despite initial therapy. Adjunctive therapy with synthetic long‐acting somatostatin (SST) analogues has been described in humans with SST‐expressing tumours. The expression of SST receptors (SSTRs) by feline meningiomas is currently unknown, and there are little data about canine meningiomas. We hypothesized that SSTR is expressed by canine and feline meningiomas (<xref rid="vms31537-supitem-0001" ref-type="supplementary-material">S1</xref>).</p></sec><sec id="vms31537-sec-0020"><title>Methods</title><p>Seven canines and 11 felines with histologically confirmed meningiomas underwent STTR screening. RNA expressions of SSTR1, SSTR2, SSTR3 and SSTR5 (canine) and SSTR1–SSTR 5 (feline) in fresh frozen and formalin‐fixed and paraffin‐embedded (FFPE) samples were investigated using real‐time (RT)‐qPCR. The expression of SSTR1 and SSTR2 in FFPE samples was evaluated using immunohistochemistry (IHC). The specificity of applied antibodies for canine and feline species was confirmed by western blotting.</p></sec><sec id="vms31537-sec-0030"><title>Results</title><p>In canine meningiomas (<italic toggle="yes">n</italic> = 7), RNA expression of SSTR1, SSTR2 and SSTR5 was detected in all samples; SSTR3 RNA expression was detected in only 33% of samples. In feline meningiomas (<italic toggle="yes">n</italic> = 12), RNA expression of SSTR1, SSTR4, SSTR5 and SSTR2 was detected in 91%, 46%, 46% and 36% of samples, respectively; SSTR3 was not expressed. Overall, the detection rate was lower in FFPE samples. IHC revealed the expression of SSTR1 and SSTR2 in all samples from both species. However, it is important to exercise caution when interpreting IHC results due to the presence of diffuse background staining.</p></sec><sec id="vms31537-sec-0040"><title>Conclusions</title><p>SSTRs are widely expressed in canine and feline meningiomas, thereby encouraging further studies investigating SSTR expression to conduct trials about the effect of adjunctive therapy with long‐acting SST‐analogues.</p></sec></abstract><abstract id="vms31537-abs-0001" abstract-type="graphical"><p>• Canine and feline meningiomas express somatostatin receptors (SSTRs).</p><p>• RNA analysis showed SSTR1, SSTR2 and SSTR5 expressions in canine meningiomas.</p><p>• Feline meningiomas exhibited SSTR1, SSTR4, SSTR5 and SSTR2 expressions.</p><p>• Immunohistochemistry confirmed SSTR1 and SSTR2 expressions in both species.</p><p>• There might be a potential for adjunctive therapy with long‐acting somatostatin analogues, but follow‐up studies with larger groups are required. Potentials of analogues are not evaluated in this study. 
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-10-e1537-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms31537-kwd-0001">cat</kwd><kwd id="vms31537-kwd-0002">dog</kwd><kwd id="vms31537-kwd-0003">immunohistochemistry</kwd><kwd id="vms31537-kwd-0004">meningioma</kwd><kwd id="vms31537-kwd-0005">RT‐qPCR</kwd><kwd id="vms31537-kwd-0006">somatostatin receptor</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>University of Veterinary Medicine Vienna
+</institution><institution-id institution-id-type="doi">10.13039/501100009088</institution-id></institution-wrap></funding-source></award-group></funding-group><counts><fig-count count="4"/><table-count count="4"/><page-count count="12"/><word-count count="7853"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.4.5 mode:remove_FC converted:16.07.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vms31537-cit-0051">
+<string-name name-style="western">
+<surname>Immler</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolfram</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oevermann</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walter</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolfesberger</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tichy</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gradner</surname>, <given-names>G.</given-names>
+</string-name> (<year>2024</year>). <article-title>Expression of somatostatin receptors in canine and feline meningioma</article-title>. <source>Veterinary Medicine and Science</source>, <volume>10</volume>, <elocation-id>e1537</elocation-id>. <pub-id pub-id-type="doi">10.1002/vms3.1537</pub-id>
+<pub-id pub-id-type="pmid">39011594</pub-id>
+<pub-id pub-id-type="pmcid">PMC11250153</pub-id></mixed-citation>
+</p></notes></front><body><sec id="vms31537-sec-0050"><label>1</label><title>INTRODUCTION</title><p>Meningioma, a slow‐growing tumour of the meninges, is the most common tumour of the central nervous system (CNS) in cats, dogs and humans (Arena et al., <xref rid="vms31537-bib-0004" ref-type="bibr">2004</xref>; Miller et al., <xref rid="vms31537-bib-0027" ref-type="bibr">2019</xref>; Troxel et al., <xref rid="vms31537-bib-0044" ref-type="bibr">2003</xref>). According to the World Health Organization (WHO), it can be categorized into three grades and further histological subtypes (Louis et al., <xref rid="vms31537-bib-0024" ref-type="bibr">2007</xref>). Meningiomas cause neurological deficits by compressing or invading the brain and other neural structures.</p><p>The standard treatments for meningiomas include radiotherapy, surgical excision or a combination of both approaches (Axlund et al., <xref rid="vms31537-bib-0005" ref-type="bibr">2002</xref>; Goldbrunner et al., <xref rid="vms31537-bib-0016" ref-type="bibr">2016</xref>). If radiation therapy is declined by the pet owners or surgical removal is not feasible, alternative or adjunctive treatment with long‐acting somatostatin (SST) analogues could be considered. These therapies have already been described for treating human meningiomas if there are signs of recurrence on diagnostic imaging without neurological deficits (Graillon, Romano, Defilles, Saveanu et al., <xref rid="vms31537-bib-0019" ref-type="bibr">2017</xref>; Wu et al., <xref rid="vms31537-bib-0048" ref-type="bibr">2020</xref>).</p><p>Tetradecapeptide SST inhibits tumour growth by blocking growth factor pathways (Pyronnet et al., <xref rid="vms31537-bib-0033" ref-type="bibr">2008</xref>). Moreover, its physiological function plays a pivotal role by modulating neurotransmission, secretion and cell proliferation in the pancreas, CNS, gastrointestinal tract and pituitary gland (Patel &amp; Srikant, <xref rid="vms31537-bib-0030" ref-type="bibr">1997</xref>; Reichlin, <xref rid="vms31537-bib-0034" ref-type="bibr">1983</xref>). SST also induces apoptosis and cell cycle arrest (Pyronnet et al., <xref rid="vms31537-bib-0033" ref-type="bibr">2008</xref>).</p><p>SST acts by binding to high‐affinity G‐protein‐coupled SST receptors (SSTRs). SSTRs can be divided into five subtypes: SSTR1–SSTR5 (Patel et al., <xref rid="vms31537-bib-0031" ref-type="bibr">1995</xref>; Weckbecker et al., <xref rid="vms31537-bib-0047" ref-type="bibr">2003</xref>). SSTR2 is the most widely expressed receptor in human tumours and has the strongest antitumor properties (Weckbecker et al., <xref rid="vms31537-bib-0047" ref-type="bibr">2003</xref>). The half‐life of SST is usually shorter than 3 min; in contrast, the half‐life of SST‐analogues, such as octreotide, pasireotide and lanreotide, is longer than that of SST, lasting from about 90 min to as long as 4 weeks (Chamberlain et al., <xref rid="vms31537-bib-0011" ref-type="bibr">2007</xref>; Susini &amp; Buscail, <xref rid="vms31537-bib-0043" ref-type="bibr">2006</xref>). SST‐analogues were developed for the treatment of neuroendocrine tumours in humans (Godara et al., <xref rid="vms31537-bib-0015" ref-type="bibr">2019</xref>). The synthetic analogues have a high affinity for SSTR2 and SSTR5, moderate affinity for SSTR1 and low affinity for SSTR3 and SSTR4 (Weckbecker et al., <xref rid="vms31537-bib-0047" ref-type="bibr">2003</xref>). SST‐analogues have already been used in veterinary medicine for treating feline hypersomatotropism, but not yet in canine and feline meningiomas (Altschul et al., <xref rid="vms31537-bib-0002" ref-type="bibr">1997</xref>; Gostelow et al., <xref rid="vms31537-bib-0017" ref-type="bibr">2017</xref>; Scudder et al., <xref rid="vms31537-bib-0039" ref-type="bibr">2015</xref>).</p><p>The presence of SSTRs in human meningiomas has been confirmed by several authors (Arena et al., <xref rid="vms31537-bib-0004" ref-type="bibr">2004</xref>; Oliveira Silva et al., <xref rid="vms31537-bib-0029" ref-type="bibr">2015</xref>; Reubi et al., <xref rid="vms31537-bib-0035" ref-type="bibr">1986</xref>), and SST‐analogues have been applied in the therapy of human meningiomas. A clinical study on human meningioma with long‐acting SST‐analogues reported a progression‐free survival of 6 months in 44% of patients (Chamberlain et al., <xref rid="vms31537-bib-0011" ref-type="bibr">2007</xref>). SSTRs have been detected in other tissues in veterinary medicine, such as mammary gland tumours, pituitary adenomas and more (Sakai et al., <xref rid="vms31537-bib-0036" ref-type="bibr">2015</xref>; Scudder et al., <xref rid="vms31537-bib-0040" ref-type="bibr">2019</xref>). However, only one study has reported SSTR2 expression in canine meningiomas (Foiani et al., <xref rid="vms31537-bib-0013" ref-type="bibr">2019</xref>). Thus, the data on SSTR expression in canine and feline meningiomas are limited.</p><p>This study aimed to investigate the RNA and protein expression of SSTR in canine and feline meningiomas via real‐time (RT)‐qPCR and immunohistochemistry (IHC), respectively. Specific antibody binding for canine and feline tissue was confirmed by western blotting (WB). We also compared whether the manner of sample preparation (fresh frozen or formalin‐fixed and paraffin‐embedded [FFPE] samples) affected the RT‐qPCR results.</p></sec><sec id="vms31537-sec-0060"><label>2</label><title>MATERIALS AND METHODS</title><sec id="vms31537-sec-0070"><label>2.1</label><title>Data</title><p>Tissue samples and data from feline (<italic toggle="yes">n</italic> = 12) and canine (<italic toggle="yes">n</italic> = 7) meningiomas were collected from routine patients who sought treatment at the university veterinary hospital in Vienna from 2007 to 2022. All pet owners signed a declaration of consent for the scientific use of the tumour samples.</p><p>The tissue samples were obtained by excision during surgical removal of the tumour or directly after euthanasia. All samples were directly collected and stored by the VetBiobank (Walter et al., <xref rid="vms31537-bib-0046" ref-type="bibr">2020</xref>). Parts of the samples were frozen immediately after removal or fixed in 4% neutral formaldehyde and embedded in paraffin wax (FFPE). Sex, age, breed, location of the tumour and identification number of the animals were recorded for each meningioma sample (Table <xref rid="vms31537-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="vms31537-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Patient overview and World Health Organization (WHO) grading.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th colspan="7" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Canine meningioma</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">N</th><th align="left" rowspan="1" colspan="1">Breed</th><th align="left" rowspan="1" colspan="1">Age (years)</th><th align="left" rowspan="1" colspan="1">Sex</th><th align="left" rowspan="1" colspan="1">L</th><th align="left" rowspan="1" colspan="1">Grade</th><th align="left" rowspan="1" colspan="1">Subtype</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">GS</td><td align="left" rowspan="1" colspan="1">10.4</td><td align="left" rowspan="1" colspan="1">m</td><td align="left" rowspan="1" colspan="1">Rostrotentorial</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">t</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">Mixed</td><td align="left" rowspan="1" colspan="1">5.1</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">Parietal/frontal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">at</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">Havanese</td><td align="left" rowspan="1" colspan="1">10.1</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">SP (T12/13)</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">mt</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">Jack Russell</td><td align="left" rowspan="1" colspan="1">10.9</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">Parietal</td><td align="left" rowspan="1" colspan="1">III</td><td align="left" rowspan="1" colspan="1">a</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">Maltese</td><td align="left" rowspan="1" colspan="1">3.7</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">SP (C1/2)</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">mt</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">Mixed</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Fossa cranii Cranialis</td><td align="left" rowspan="1" colspan="1">II</td><td align="left" rowspan="1" colspan="1">at</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">Labrador</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">m</td><td align="left" rowspan="1" colspan="1">Lobus olfactorius</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">mt</td></tr></tbody></table><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th colspan="7" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Feline meningioma</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">N</th><th align="left" rowspan="1" colspan="1">Breed</th><th align="left" rowspan="1" colspan="1">Age (y)</th><th align="left" rowspan="1" colspan="1">Sex</th><th align="left" rowspan="1" colspan="1">L</th><th align="left" rowspan="1" colspan="1">Grade</th><th align="left" rowspan="1" colspan="1">Subtype</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">Falx cerebri</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">f</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">5.1</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Parietal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">t</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">Tentorium cerebelli osseum</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">t</td></tr><tr><td align="left" rowspan="1" colspan="1">4¶</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">14.5</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Frontal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">t</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">BSH</td><td align="left" rowspan="1" colspan="1">11.8</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">Parietal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">f</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">10.2</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Frontal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">F</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Lobus temporalis</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">T</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">11.8</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Parietal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">t</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">11.5</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Parietal/Frontal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">f</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">10.0</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">Frontal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">t</td></tr><tr><td align="left" rowspan="1" colspan="1">11¶</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">16.8</td><td align="left" rowspan="1" colspan="1">mc</td><td align="left" rowspan="1" colspan="1">Frontal</td><td align="left" rowspan="1" colspan="1">I</td><td align="left" rowspan="1" colspan="1">f</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">DSH</td><td align="left" rowspan="1" colspan="1">12.0</td><td align="left" rowspan="1" colspan="1">fs</td><td align="left" rowspan="1" colspan="1">Frontal</td><td align="left" rowspan="1" colspan="1">II</td><td align="left" rowspan="1" colspan="1">at</td></tr></tbody></table><table-wrap-foot><fn id="vms31537-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: Summary of the clinical data of the patients presenting with meningiomas in the hospital. The WHO grade and subtype were assessed by a board‐certified pathohistologist.</p></fn><fn id="vms31537-tbl1-note-0002"><p>Abbreviations: a, anaplastic; at, atypical; BSH, British shorthair; DSH, domestic shorthair; EA, extra‐axial; f, fibroblastic; fs, female spayed; GS, German shepherd; L, location; mc, male castrated; mt, meningeal; P, parenchyma; SP, spine; t, transitional (mixed); VBNr, VetBiobank; ¶Same animal number;.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The samples were graded by a board‐certified veterinary pathologist (European College of Veterinary Pathology, ECVP) according to the 2016 WHO classification of meningioma for humans (Louis, Ohgaki et al., 2016, Louis et al., <xref rid="vms31537-bib-0026" ref-type="bibr">2021</xref>; Louis, Perry et al., <xref rid="vms31537-bib-0025" ref-type="bibr">2016</xref>). The meningioma was classified as grade III if the mitotic rate was ≧30 mitoses in 2.3758 mm<sup>2</sup> of tumour surface area, or if histological features of frank anaplasia were present (Yigit et al., <xref rid="vms31537-bib-0050" ref-type="bibr">2013</xref>). The meningioma was classified as grade II if the mitotic rate was 6–29 mitoses in 2.3758 mm<sup>2</sup>, if brain invasion was present or three of the following criteria were present: increased cellularity, high nuclear/cytoplasmic ratio, prominent nucleoli, uninterrupted pattern‐less or sheet‐like growth and foci of spontaneous necrosis. The meningioma was classified as grade I if the criteria for grade II or III were not met.</p></sec><sec id="vms31537-sec-0080"><label>2.2</label><title>RT‐qPCR</title><sec id="vms31537-sec-0090"><label>2.2.1</label><title>RNA of SSTR subtypes 1–5 was quantified using RT‐qPCR</title><p>Samples of frozen meningioma tissue of approximately 2 mm<sup>3</sup> volume were used for RNA extraction. The samples were homogenized using 1.4 mm ceramic beads (VWR) in a MagNa Lyser instrument (Roche) at 6500 rpm for 30 s. RNA extraction was performed subsequently using the RNeasy Mini Kit (QIAGEN) in accordance with the manufacturer's instructions. Genomic DNA was removed using the RNase‐free DNase Set (QIAGEN) in accordance with the manufacturer's instructions.</p><p>The RNeasy FFPE Kit (QIAGEN) was used to extract RNA from the FFPE samples in accordance with the manufacturer's instructions. Three to nine 10‐µm FFPE tissue sections were used, depending on the diameter of the embedded tissue. The following steps were equivalent to fresh frozen samples for RNA isolation and DNA digestion.</p><p>The RNA concentration was measured using a Spectrophotometer DS‐11 FX+ (DeNovix). The integrity of the RNA was determined using the Agilent 4200 Tape Station System (Agilent Technologies).</p><p>cDNA synthesis was performed in accordance with the protocol of the High‐Capacity cDNA Reverse Transcription Kit (Thermo Fisher Scientific Inc), which contained 1 µg total RNA. RT‐minus controls (without enzymes) were included to monitor the amplification of residual DNA. Subsequent to cDNA synthesis, the samples were diluted in 80 µL H<sub>2</sub>O and stored at −20°C.</p><p>RT‐qPCR was performed in 20 µL reactions, including 1× HOT FirePol EvaGreen qPCR Mix Plus (ROX) (Solis BioDyne), 200 nM of each primer and 25 ng cDNA.</p><p>The samples were analysed in duplicates using the Jena qTower3G qPCR Cycler (Analytik Jena GmbH) in accordance with the following temperature protocol: activation at 95°C for 12 min, 40 cycles at 95°C for 15 s and 60°C for 1 min and termination with a melting curve analysis over a temperature range of 60–95°C.</p><p>The following genes were analysed in feline meningioma samples: SSTR1, SSTR2, SSTR3, SSTR4 and SSTR5. Because the SSTR4 gene has not yet been described in dogs, the following genes were analysed in canine meningioma samples: SSTR1, SSTR2, SSTR3 and SSTR5 (Table <xref rid="vms31537-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="vms31537-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Primers that were used in real‐time (RT)‐qPCR.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="left" rowspan="1" colspan="1">Gene symbol</th><th align="left" rowspan="1" colspan="1">Accession number</th><th align="left" rowspan="1" colspan="1">Gene name</th><th align="left" rowspan="1" colspan="1">Oligo</th><th align="left" rowspan="1" colspan="1">Sequence (5′‐3′)</th><th align="left" rowspan="1" colspan="1">Amplicon length (bp)</th><th align="left" rowspan="1" colspan="1">TM</th></tr></thead><tbody><tr><td rowspan="12" align="left" colspan="1">
+<bold>Canine meningioma samples</bold>
+</td><td align="left" rowspan="1" colspan="1">EIF2B1</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_005636114.2">XM_005636114.2</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Canis lupus familiaris</italic> eukaryotic translation initiation factor 2B subunit alpha</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">CCAAGAAGCGTTTCAGTGTG</td><td rowspan="2" align="left" colspan="1">99</td><td rowspan="2" align="left" colspan="1">81.5</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">CAGTGACAGGGACGTTGAG</td></tr><tr><td align="left" rowspan="1" colspan="1">RPL37A</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_022415249.1">XM_022415249.1</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Canis lupus familiaris</italic> ribosomal protein L37a</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">CTCCTGCATGAAGACCGT</td><td rowspan="2" align="left" colspan="1">104</td><td rowspan="2" align="left" colspan="1">84.7</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">ACTGGTCTTTCAACTCCTTCAG</td></tr><tr><td align="left" rowspan="1" colspan="1">SSTR1</td><td align="left" rowspan="1" colspan="1">
+<xref rid="vms31537-tbl2-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_005623172.3">XM_005623172.3</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Canis lupus familiaris</italic> somatostatin receptor 1</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">ACGGGAGGAGGAAGATGA</td><td align="left" rowspan="1" colspan="1">1<sup>a</sup>347</td><td rowspan="2" align="left" colspan="1">84.8</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_022421736.1">XM_022421736.1</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_022421737.1">XM_022421737.1</ext-link></td><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">GACAGTCAGGCCGAGTTG</td><td align="left" rowspan="1" colspan="1">89</td></tr><tr><td align="left" rowspan="1" colspan="1">SSTR2</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_005623955.3">XM_005623955.3</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_005623953.3">XM_005623953.3</ext-link><xref rid="vms31537-tbl2-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Canis lupus familiaris</italic> somatostatin receptor 2</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">GCCGAGCTAGCGGATTG</td><td align="left" rowspan="1" colspan="1">95</td><td rowspan="2" align="left" colspan="1">82.3</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_014116187.2">XM_014116187.2</ext-link></td><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">GCCAGCCAGAGATCGTATTC</td><td align="left" rowspan="1" colspan="1">
+<sup>a</sup>248</td></tr><tr><td align="left" rowspan="1" colspan="1">SSTR3</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_005625695.3">XM_005625695.3</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Canis lupus familiaris</italic> somatostatin receptor 3</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">GGGCAGCAGAATGATAACCA</td><td align="left" rowspan="1" colspan="1">123</td><td align="left" rowspan="1" colspan="1">88.2</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">CCGATGCAGGATAGCCAAG</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">SSTR5</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="NM_001286852.1">NM_001286852.1</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Canis lupus familiaris</italic> somatostatin receptor 5</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">CTACTTCTTCGTGGTCATCCTG</td><td align="left" rowspan="1" colspan="1">76</td><td align="left" rowspan="1" colspan="1">83</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">GTTGTCAGAGAGGAAGCCATAG</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td rowspan="17" align="left" colspan="1">
+<bold>Cat meningioma samples</bold>
+</td><td align="left" rowspan="1" colspan="1">EIF2B1</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_006938384.4">XM_006938384.4</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_006938385.4">XM_006938385.4</ext-link></td><td rowspan="3" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> eukaryotic translation initiation factor 2B subunit alpha</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">CATCCGGACTTTGCTGGAAT</td><td align="left" rowspan="1" colspan="1">97</td><td align="left" rowspan="1" colspan="1">82.7</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_006938381.4">XM_006938381.4</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_006938380.4">XM_006938380.4</ext-link></td><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">GCCACACAGGGTTTCTATGG</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_006938382.4">XM_006938382.4</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_006938383.4">XM_006938383.4</ext-link></td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">RPL37A</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_004001367.5">XM_004001367.5</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> ribosomal protein L37a</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">ATAAGCCAGCACGCCAAG</td><td align="left" rowspan="1" colspan="1">89</td><td align="left" rowspan="1" colspan="1">83.1</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">CAGGAACCACAATGCCAGAT</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">SSTR1</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019832951.2">XM_019832951.2</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019832950.2">XM_019832950.2</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> somatostatin receptor 1</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">AGGACTTCCAGCCAGAGAA</td><td align="left" rowspan="1" colspan="1">104</td><td align="left" rowspan="1" colspan="1">86.5</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">TGAGGGTCAGGCAGAGTT</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">SSTR2</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_011289337.3">XM_011289337.3</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019816878.2">XM_019816878.2</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> somatostatin receptor 2</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">GGACTGTGCTACACGACAC</td><td align="left" rowspan="1" colspan="1">114</td><td align="left" rowspan="1" colspan="1">82.3</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019816880.2">XM_019816880.2</ext-link></td><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">TGTAGTAGACCGCTTCCGT</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">SSTR3_1</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019835518.2">XM_019835518.2</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019835519.2">XM_019835519.2</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> somatostatin receptor 3</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">GGCAGCAGGATGATAACCA</td><td align="left" rowspan="1" colspan="1">102</td><td align="left" rowspan="1" colspan="1">86.3</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">CTTTCTCCAGCTCTGACACTC</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">SSTR3_2</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019835518.2">XM_019835518.2</ext-link> <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019835523.2">XM_019835523.2</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> somatostatin receptor 3</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">GGCAGCAGGATGATAACCA</td><td align="left" rowspan="1" colspan="1">78</td><td align="left" rowspan="1" colspan="1">88.9</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_019835519.2">XM_019835519.2</ext-link></td><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">GTCAGCGGGCAGCTATT</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">SSTR4</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_003983838.5">XM_003983838.5</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> somatostatin receptor 4</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">GAGGCCAAAGGTCAGACAAG</td><td align="left" rowspan="1" colspan="1">88</td><td align="left" rowspan="1" colspan="1">86.6</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">GAGCGCGGTGGAGAGTA</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">SSTR5</td><td align="left" rowspan="1" colspan="1"><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="XM_006942579.4">XM_006942579.4</ext-link></td><td rowspan="2" align="left" colspan="1">
+<italic toggle="yes">Felis catus</italic> somatostatin receptor 5</td><td align="left" rowspan="1" colspan="1">Forward</td><td align="left" rowspan="1" colspan="1">GGTGGTCTTTGCGGACAT</td><td align="left" rowspan="1" colspan="1">104</td><td align="left" rowspan="1" colspan="1">88.5</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">Reverse</td><td align="left" rowspan="1" colspan="1">GCACGGAAGTGTAGATGATGAA</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="vms31537-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: A list of primers that were used for RT‐qPCR. EIF2B1 and RPL37A were used as reference genes.</p></fn><fn id="vms31537-tbl2-note-0002"><p>Abbreviations: CLP, <italic toggle="yes">Canis lupus familiaris</italic>; F, forward; FC, <italic toggle="yes">Felis catus</italic>; R, reverse; TM, primer melting temperature.</p></fn><fn id="vms31537-tbl2-note-0003"><label>
+<sup>a</sup>
+</label><p>Longer amplicon is an isoform that can also be detected with this pair of primers.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>EIF2B1 and RPL37A were used as endogenous control transcripts to monitor sample processing (Pfister et al., <xref rid="vms31537-bib-0032" ref-type="bibr">2012</xref>). The Cq values were determined for all samples in duplicate. Non‐specific signals were removed based on the melting curve analysis.</p></sec></sec><sec id="vms31537-sec-0100"><label>2.3</label><title>Western blotting</title><p>WB was performed to evaluate the specific binding of the antibodies for canine and feline species.</p><p>Portions of positive control samples (brain) were homogenized and immersed in ice‐cold lysis buffer containing 10 mM Tris‐HCl (pH 7.5), 100 mM NaCl, 1 mM ethylenediaminetetraacetic acid, 1 mM ethylene glycol tetraacetic acid, 1% Triton X‐100, 10% glycerol, 0.1% sodium dodecyl sulphate and 0.5% sodium deoxycholate supplemented with 1% (v/v) protease inhibitors (Protease Inhibitor Cocktail; Sigma‐Aldrich). The samples were denatured by heating at 95°C for 8 min. Protein separation was performed on a 10% acrylamide gel (Bio‐Rad Laboratories Inc.). Each lane was loaded with 20 µg of the sample. WB reagent (1:10 in a mixture of Tris‐buffered saline and Tween‐20 [TBST]; Roche Diagnostics) was used to block the membranes. The membranes were probed with SSTR1 (#ASR‐001, Alomone Laboratories) or SSTR2 (#ASR‐002) specific antibodies (diluted in PBS at a dilution of 1:200 and 1:500) and incubated at 4°C overnight.</p><p>A secondary antibody conjugated with horseradish peroxidase (1:10,000 in TBST, NA934, Amersham ECL Rabbit IgG, HRP‐linked F(ab′)<sub>2</sub> fragment from donkey) was applied, and the membrane was incubated for 30 min at room temperature (about 22°C) after adding the secondary antibody. The proteins were visualized using the Bio‐Rad Western Blotting Analysis System (GE Healthcare). The negative control involved the same steps as described above, except that the respective SSTR antibodies were replaced with TBST. Glyceraldehyde‐3‐phosphate dehydrogenase was used as the loading control. To verify the specificity of each antibody, antibodies were preincubated with the respective peptides (BLP‐SR001, BLP‐SR002, Alomone) at 4°C overnight before performing WB.</p></sec><sec id="vms31537-sec-0110"><label>2.4</label><title>IHC</title><p>IHC was performed for only two receptors due to financial limitations. SSTR2 was used because it has been demonstrated to be expressed in dogs in previous studies and is best stimulated by SST‐analogues (Foiani et al., <xref rid="vms31537-bib-0013" ref-type="bibr">2019</xref>; Weckbecker et al., <xref rid="vms31537-bib-0047" ref-type="bibr">2003</xref>). In addition, SSTR1 was chosen based on our qPCR result. Additionally, this receptor was more frequently detected in feline pituitary adenoma, and the respective antibody was available from the same company (Scudder et al., <xref rid="vms31537-bib-0039" ref-type="bibr">2015</xref>).</p><p>Paraffin sections of 2.5‐µm thickness were used for IHC. The slides were incubated in 0.6% H<sub>2</sub>O<sub>2</sub> in methanol for 20 min at room temperature to block endogenous peroxidase activity. Subsequently, all sections underwent heat epitope retrieval in citrate buffer (0.01 mM) at a pH of 6 in a steamer for 30 min. Protein‐blocking with 1.5% goat serum (Sigma‐Aldrich) in PBS was performed for 30 min to minimize the non‐specific binding of the primary antibody.</p><p>The antibodies against SSTR1 (#ASR‐001) and SSTR2 (#ASR‐002) (Alomone Laboratories) were diluted in PBS at a dilution of 1:200 and 1:500, respectively, and incubated at 4°C overnight. BrightVision Poly‐HRP anti‐rabbit (ImmunoLogic) was used as a secondary antibody.</p><p>The positive signals were detected using the chromogen DAB (Quanto, Thermo Scientific). The slides were subsequently counterstained with Mayer's Hemalum (Roth), dehydrated and mounted using DPX (Fluka).</p><p>The stained slides were scanned using a PANNORAMIC SCAN II (3DHISTECH Ltd.).</p><p>To eliminate the potential for non‐specific binding of SSTR antibodies, a pre‐adsorption control was implemented. The same protocol as previously used was followed, with an additional step according to the manufacturer's instructions. The primary antibodies, SSTR1 (#ASR‐001) and SSTR2 (#ASR‐002), were incubated with a blocking peptide for SSTR overnight. For this experiment, the SSTR1 and SSTR2 blocking peptides (#BLP‐SR001 and #BLP‐SR002, respectively) from Alomone Laboratories were utilized.</p><p>When the primary antibody was excluded, no signal was detected. However, a weaker signal was still evident when the primary antibody was preincubated with the blocking peptide, in contrast to the slides without. This observation suggests the occurrence of unspecific binding, yet specific binding accounts for the majority of the signal in the analysed tumour samples. For positive control pancreas was used. The pictures were provided in the supplementary material (<xref rid="vms31537-supitem-0001" ref-type="supplementary-material">S1</xref>).</p><p>IHC was scored for staining extent and staining pattern. The extent of staining was divided into the following categories: less than 25%, 25%–75% and more than 75%. In addition, the staining pattern (membranous, nuclear and cytoplasmic) was recorded. Figure <xref rid="vms31537-fig-0001" ref-type="fig">1</xref> shows examples of staining patterns of SSTR1, and Figure <xref rid="vms31537-fig-0002" ref-type="fig">2</xref> shows examples for SSTR2.</p><fig position="float" fig-type="FIGURE" id="vms31537-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Examples of immunohistochemistry (IHC) scoring for SSTR1. IHC staining examples for SSTR1. (A) serves as the negative control without the secondary antibody addition. (B) represents a feline meningioma with c staining. Letter (C) denotes a feline meningioma with m/c/n staining. (D) signifies a canine meningioma with m/c/n staining. c, cytoplasmic staining; m, membranous staining; n, nuclear staining.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-10-e1537-g001.jpg"/></fig><fig position="float" fig-type="FIGURE" id="vms31537-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Examples of immunohistochemistry (IHC) scoring for SSTR2. IHC staining examples for SSTR2. (A) serves as the negative control without the secondary antibody addition. (B) represents a feline meningioma with c staining. Letter (C) denotes a feline meningioma with m/c/n staining. (D) signifies a canine meningioma with m/c/n staining. c, cytoplasmic staining; m, membranous staining; n, nuclear staining.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-10-e1537-g002.jpg"/></fig><p>Non‐specific IgG (Rabbit DA1E mAb IgG XP #3900, Cell Signaling Technology Europe) was diluted in PBS at a ratio of 1:625 and incubated at 4°C overnight to control the non‐specific binding of the detection system and other protein–protein interactions. The same steps as described above were used to detect positive signals using IHC.</p></sec><sec id="vms31537-sec-0120"><label>2.5</label><title>Statistics</title><p>The data were analysed using IBM SPSS v28. The differences in the detection rates between fresh frozen and FFPE samples were analysed using Fisher's exact test. The differences between the scores of positive and negative samples were analysed using the nonparametric Mann–Whitney test. For all analyses, a <italic toggle="yes">p</italic>‐value below 5% (<italic toggle="yes">p</italic> &lt; 0.05) was considered statistically significant.</p></sec></sec><sec id="vms31537-sec-0130"><label>3</label><title>RESULTS</title><sec id="vms31537-sec-0140"><label>3.1</label><title>Cases</title><p>Nineteen meningioma samples, comprising 12 feline and 7 canine meningiomas, were collected. Two feline meningioma samples were collected from the same cat because the cat had undergone a second surgery due to tumour recurrence 2 years after the first surgery.</p><p>The sex distribution of the dogs was as follows: males (<italic toggle="yes">n</italic> = 2); castrated males (<italic toggle="yes">n</italic> = 2), two; and spayed females (<italic toggle="yes">n</italic> = 3). The median age of the dogs was 8.6 years (3.7–10.9 years). The distribution of dog breeds is presented in Table <xref rid="vms31537-tbl-0001" ref-type="table">1</xref>.</p><p>All six male cats were castrated, and all five females were spayed. The median age of the cats was 12 years (5.1–16.8). Ten cats were domestic shorthair, and one was British shorthair. Twelve feline meningioma samples were removed during surgery, whereas two samples were collected from euthanized cats. Most feline meningiomas were located adjacent to the frontal lobe (5/12), followed by the parietal lobe (3/12). Two canine meningiomas originated from the spinal dura mater. The locations of all the meningiomas are listed in Table <xref rid="vms31537-tbl-0001" ref-type="table">1</xref>.</p></sec><sec id="vms31537-sec-0150"><label>3.2</label><title>WHO grading</title><p>WHO grade I was the most common grade for canine meningioma (5/7), followed by grade II or atypical meningioma (1/7). One dog was diagnosed with grade III or anaplastic meningioma. In the grade I category, 4/7 meningiomas were of the meningothelial and 1/7 of the transitional histotype, respectively.</p><p>WHO grade I was the most common grade for feline meningiomas (11/12). One feline meningioma was grade II (atypical). Transitional (50%) and fibroblastic (42%) were the main subtypes of grade I feline tumours (Table <xref rid="vms31537-tbl-0001" ref-type="table">1</xref>). The cat that experienced meningioma recurrence displayed WHO grade I in both tumours, but the subtype transformed from transitional to fibroblastic.</p></sec><sec id="vms31537-sec-0160"><label>3.3</label><title>Real‐time‐qPCR</title><p>RT‐qPCR was performed on seven canine meningioma samples. For one meningioma, no fresh frozen samples were available. Fresh frozen (<italic toggle="yes">n</italic> = 6) and FFPE samples (<italic toggle="yes">n</italic> = 7) were both analysed by RT‐qPCR. SSTR1, SSTR2 and SSTR5 were detected in all fresh frozen samples (6/6), whereas SSTR3 was detected in two of the six samples (Table <xref rid="vms31537-tbl-0003" ref-type="table">3</xref>). SSTRs were detected less frequently in the FFPE samples: SSTR1 (5/7) and SSTR2 (3/7).</p><table-wrap position="float" id="vms31537-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Real‐time (RT)‐qPCR results.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th colspan="12" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Canine meningioma</th></tr><tr><th colspan="6" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Fresh frozen</th><th colspan="6" style="border-bottom:solid 1px #000000" align="left" rowspan="1">FFPE</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">N</th><th align="left" rowspan="1" colspan="1">SSTR1</th><th align="left" rowspan="1" colspan="1">SSTR2</th><th align="left" rowspan="1" colspan="1">SSTR3</th><th align="left" rowspan="1" colspan="1"> </th><th align="left" rowspan="1" colspan="1">SSTR5</th><th align="left" rowspan="1" colspan="1">N</th><th align="left" rowspan="1" colspan="1">SSTR1</th><th align="left" rowspan="1" colspan="1">SSTR2</th><th align="left" rowspan="1" colspan="1">SSTR3</th><th align="left" rowspan="1" colspan="1"> </th><th align="left" rowspan="1" colspan="1">SSTR5</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1">−</td></tr></tbody></table><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th colspan="12" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Feline meningioma</th></tr><tr><th colspan="6" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Fresh frozen</th><th colspan="6" align="left" style="border-bottom:solid 1px #000000" rowspan="1">FFPE</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">N</th><th align="left" rowspan="1" colspan="1">SSTR1</th><th align="left" rowspan="1" colspan="1">SSTR2</th><th align="left" rowspan="1" colspan="1">SSTR3</th><th align="left" rowspan="1" colspan="1">SSTR4</th><th align="left" rowspan="1" colspan="1">SSTR5</th><th align="left" rowspan="1" colspan="1">N</th><th align="left" rowspan="1" colspan="1">SSTR1</th><th align="left" rowspan="1" colspan="1">SSTR2</th><th align="left" rowspan="1" colspan="1">SSTR3</th><th align="left" rowspan="1" colspan="1">SSTR4</th><th align="left" rowspan="1" colspan="1">SSTR5</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">4¶</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">4¶</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1">11¶</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">11¶</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td></tr><tr><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">−</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">+</td><td align="left" rowspan="1" colspan="1">−</td></tr></tbody></table><table-wrap-foot><fn id="vms31537-tbl3-note-0001"><p>
+<italic toggle="yes">Note</italic>: An overview of the results of the RT‐qPCR analysis. Compared with that in fresh frozen samples, SSTR1–SSTR5 were detected less frequently in FFPE samples.</p></fn><fn id="vms31537-tbl3-note-0002"><p>Abbreviations: −, not detected; +, detected; ¶, same animal; FFPE, formalin‐fixed and paraffin‐embedded; SSTR, somatostatin receptor.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>In cats, 11 fresh frozen and 12 FFPE samples were analysed. SSTR1 was expressed in 91% (10/11) of the fresh frozen samples. SSTR4 and SSTR5 were detected at 46% (5/11) each (Table <xref rid="vms31537-tbl-0003" ref-type="table">3</xref>). SSTR2 was detected in 4/11 (36%). For FFPE samples, SSTR1, SSTR3 and SSTR4 could only be detected in different samples each. SSTR2 and SSTR5 could not be detected at all. The recurrent meningioma expressed SSTR1, which the first meningioma also expressed, and additionally expressed SSTR5.</p><p>The detection rates of SSTRs to the different histological subtypes of meningioma were not compared statistically due to the small sample size.</p></sec><sec id="vms31537-sec-0170"><label>3.4</label><title>Western blotting</title><p>WBs of respective positive control tissues resulted in bands of the expected molecular weight, and pre‐blocking of the antibodies with the respective peptides before the detection process resulted in a significant reduction in the intensity of the specific bands (Figure <xref rid="vms31537-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="FIGURE" id="vms31537-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Western blotting (WB). Specificity of the antibodies (SSTR1 [around 60 kDa] and SSTR2 [around 50 kDa]) for canine and feline tissue was assessed using WB. (A) WB for SSTR1; (B) WB for SSTR2. Lane 1, mouse brain; lane 2, dog brain; lane 3, cat brain. Pre‐blocking of the antibodies with the respective peptides before the detection process resulted in a significant reduction or decrease in the specific bands (lanes 1a–3a). Glyceraldehyde‐3‐phosphate dehydrogenase (GAPDH) (42 kDa) was used as the loading control. MW, molecular weight marker.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="VMS3-10-e1537-g004.jpg"/></fig></sec><sec id="vms31537-sec-0180"><label>3.5</label><title>IHC</title><p>IHC of 7 canine and 12 feline meningiomas utilizing antibodies against SSTR1 and SSTR2 revealed immunoreactivity in all feline and canine meningiomas. Immunoreactivity was observed in greater than 90% of neoplastic cells. Representative staining results are presented in Figures <xref rid="vms31537-fig-0001" ref-type="fig">1</xref> and <xref rid="vms31537-fig-0002" ref-type="fig">2</xref>.</p><p>Membranous and cytoplasmic staining were observed most frequently (SSTR1, 43%; and SSTR2, 71%) in canine meningiomas.</p><p>In feline meningiomas, membranous and cytoplasmic stainings were most common. The recurrent meningioma exhibited membranous SSTR1 staining, whereas SSTR2 showed additional nuclear staining. The specific stainings of each sample are listed in Table <xref rid="vms31537-tbl-0004" ref-type="table">4</xref>.</p><table-wrap position="float" id="vms31537-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Immunohistochemistry (IHC) results.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th colspan="5" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Canine meningioma</th></tr><tr><th rowspan="2" align="left" colspan="1">N</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">SSTR1</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">SSTR2</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Staining</th><th align="left" rowspan="1" colspan="1">Pattern</th><th align="left" rowspan="1" colspan="1">Staining</th><th align="left" rowspan="1" colspan="1">Pattern</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">C</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr></tbody></table><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th colspan="5" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Feline meningioma</th></tr><tr><th rowspan="2" align="left" colspan="1">N</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">SSTR1</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">SSTR2</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Staining</th><th align="left" rowspan="1" colspan="1">Pattern</th><th align="left" rowspan="1" colspan="1">Staining</th><th align="left" rowspan="1" colspan="1">Pattern</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">4¶</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">C</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">C</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">c</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td></tr><tr><td align="left" rowspan="1" colspan="1">11¶</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c/n</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">m/c</td><td align="left" rowspan="1" colspan="1">p</td><td align="left" rowspan="1" colspan="1">c</td></tr></tbody></table><table-wrap-foot><fn id="vms31537-tbl4-note-0001"><p>
+<italic toggle="yes">Note</italic>: Samples were graded according to the presence or absence of IHC staining. IHC staining was present in all cases of feline and canine meningiomas. In addition, the staining pattern (membranous, nucleolar and cytoplasmic staining) was also recorded. Staining extend was in all samples over 75%.</p></fn><fn id="vms31537-tbl4-note-0002"><p>Abbreviations: ¶, same animal; a, absent; c, cytoplasmic; m, membranous; n, nuclear; p, present.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The detection rates for the different subtypes and grades were not compared statistically due to the small sample size.</p></sec></sec><sec id="vms31537-sec-0190"><label>4</label><title>DISCUSSION</title><p>SSTRs are widely expressed across different tissues in nearly all species. Their potential for anti‐tumour effects can be a crucial treatment for meningioma in dogs and cats. Prior to administering an SSTR‐targeted therapy, one must confirm the presence of SSTR in canine and feline meningioma. Therefore, this study aimed to verify the SSTR expression in meningiomas present in dogs and cats.</p><p>SSTR‐targeted therapy is a recommended treatment for inoperable or recurrent meningiomas in humans (Graillon, Romano, Defilles, Saveanu et al., <xref rid="vms31537-bib-0019" ref-type="bibr">2017</xref>; Chamberlain et al., <xref rid="vms31537-bib-0011" ref-type="bibr">2007</xref>; Braat et al., <xref rid="vms31537-bib-0008" ref-type="bibr">2019</xref>; Graillon, Romano, Defilles, Lisbonis et al., <xref rid="vms31537-bib-0018" ref-type="bibr">2017</xref>; Mirian et al., <xref rid="vms31537-bib-0028" ref-type="bibr">2021</xref>; Schulz et al., <xref rid="vms31537-bib-0038" ref-type="bibr">2011</xref>; Seystahl et al., <xref rid="vms31537-bib-0041" ref-type="bibr">2016</xref>). Octreotide and pasireotide have already been used for the treatment of feline pituitary adenomas and canine gastrinomas, with partial success (Altschul et al., <xref rid="vms31537-bib-0002" ref-type="bibr">1997</xref>; Gostelow et al., <xref rid="vms31537-bib-0017" ref-type="bibr">2017</xref>). SSTR‐analogues could also be used as monotherapy or as adjunctive therapy after surgery or radiation therapy to reduce the frequency of recurrence or delay progression. Due to the mild side effects associated with its use, such as diarrhoea and polyphagia in dogs and cats, SSTR‐analogues would be a better therapeutic option for the treatment of weak or older patients, where anaesthesia or surgery may be contraindicated (Khanna et al., <xref rid="vms31537-bib-0022" ref-type="bibr">2002</xref>; Scudder et al., <xref rid="vms31537-bib-0039" ref-type="bibr">2015</xref>). According to human data, SSTR‐analogues as monotherapy did not improve the health of the patient due to a lack of tumour shrinkage in cases where neurologic deficits have already been observed (Graillon, Romano, Defilles, Saveanu et al., <xref rid="vms31537-bib-0019" ref-type="bibr">2017</xref>; Graillon, Romano, Defilles, Lisbonis et al., <xref rid="vms31537-bib-0018" ref-type="bibr">2017</xref>; García‐Luna et al., <xref rid="vms31537-bib-0014" ref-type="bibr">1993</xref>; Jaffrain‐Rea et al., <xref rid="vms31537-bib-0021" ref-type="bibr">1998</xref>).</p><p>Several synthetic SST‐analogues have been developed that stimulate the five different receptors to varying degrees (Chalabi et al., <xref rid="vms31537-bib-0010" ref-type="bibr">2014</xref>). Certain analogues may have a stronger effect, depending on the receptor distribution in the tumour. Pasireotide, octreotide and lanreotide are the most frequently used analogues (Chalabi et al., <xref rid="vms31537-bib-0010" ref-type="bibr">2014</xref>; Graillon, Romano, Defilles, Lisbonis et al., 2017). Octreotide and lanreotide stimulate SSTR1, SSTR2, SSTR3 and SSTR5, with SSTR2 being the most addressed one. Pasireotide stimulates SSTR1, SSTR2, SSTR3 and SSTR5, with a 30‐ to 40‐fold higher binding affinity to SSTR2 and SSTR5 than octreotide. It is used in the treatment of pituitary adenoma, where SSTR5 is more highly expressed than SSTR2 (Bruns et al., <xref rid="vms31537-bib-0009" ref-type="bibr">2002</xref>; Chalabi et al., <xref rid="vms31537-bib-0010" ref-type="bibr">2014</xref>; Godara et al., <xref rid="vms31537-bib-0015" ref-type="bibr">2019</xref>; Gostelow et al., <xref rid="vms31537-bib-0017" ref-type="bibr">2017</xref>; Iacovazzo et al., <xref rid="vms31537-bib-0020" ref-type="bibr">2016</xref>).</p><p>In this study, the prevalence of SSTR1–SSTR3 expressions based on PCR analysis in canine meningiomas was 100%, 100%, and 33%, respectively, which was similar to that observed in human meningiomas at 86%–93%, 79%–100% and 43%–60%, respectively (Arena et al., <xref rid="vms31537-bib-0004" ref-type="bibr">2004</xref>; Dutour et al., <xref rid="vms31537-bib-0012" ref-type="bibr">1998</xref>). SSTR5 has a higher prevalence in canine meningiomas than in human meningiomas (33%–67%) (Arena et al., <xref rid="vms31537-bib-0004" ref-type="bibr">2004</xref>; Dutour et al., <xref rid="vms31537-bib-0012" ref-type="bibr">1998</xref>).</p><p>The distribution of SSTR1, SSTR4 and SSTR5 in feline meningiomas was similar to that of human meningiomas (Arena et al., <xref rid="vms31537-bib-0004" ref-type="bibr">2004</xref>; Dutour et al., <xref rid="vms31537-bib-0012" ref-type="bibr">1998</xref>). However, the distribution of SSTR2 and SSTR3 was lower in feline meningiomas than in human meningiomas.</p><p>The PCR results from our study may be important for choosing the right SST‐analogue in future studies. The discoveries that pasireotide stimulates SSTR1 more than SSTR2 and that it has a 30‐ to 40‐fold higher affinity for SSTR1 than octreotide may allow pasireotide to be used as a treatment option; however, there is currently no clinical data on the treatment effect of pasireotide on dominantly SSTR1 expressing tumours (Bruns et al., <xref rid="vms31537-bib-0009" ref-type="bibr">2002</xref>; Iacovazzo et al., <xref rid="vms31537-bib-0020" ref-type="bibr">2016</xref>). Pasireotide also showed a better clinical outcome in cats with SST‐expressing pituitary adenomas (Gostelow et al., <xref rid="vms31537-bib-0017" ref-type="bibr">2017</xref>; Scudder et al., <xref rid="vms31537-bib-0039" ref-type="bibr">2015</xref>; Slingerland et al., <xref rid="vms31537-bib-0042" ref-type="bibr">2008</xref>). However, our study did not specifically investigate the efficacy of different analogues, and no SST‐analogues have been used for the treatment of feline meningiomas.</p><p>Only a single study on SSTR2 expression in canine meningiomas has been published; in contrast, no studies on the expression of any SSTR in feline meningiomas are available. However, in the study including canine meningiomas with a detection rate of 56%, only FFPE samples were analysed (Foiani et al., <xref rid="vms31537-bib-0013" ref-type="bibr">2019</xref>). In our study, the detection rate of SSTR2 was higher in fresh frozen samples than that in FFPE samples, particularly for feline meningiomas; higher degradation of RNA in FFPE material may result in reduced detection of SSTR (Sánchez‐Navarro et al., <xref rid="vms31537-bib-0037" ref-type="bibr">2010</xref>). Therefore, it is advisable to use fresh material whenever possible when screening for such receptors.</p><p>In this investigation, SSTR1 and SSTR2 detection rates in IHC were 100% in meningioma samples from both species. The prevalent, intense and widespread signal was interpreted to represent SSTR expression because preincubation of the primary antibody with the target protein inhibited SSTR detection on tumour slides, and confirmation of antibody cross‐reactivity was obtained through WB. Additionally, IHC data coincided with the PCR data. Furthermore, former investigations have documented similar IHC stain patterns, such as diffuse and cytoplasmic staining (Behling et al., <xref rid="vms31537-bib-0007" ref-type="bibr">2022</xref>; Sánchez‐Navarro et al., <xref rid="vms31537-bib-0037" ref-type="bibr">2010</xref>).</p><p>However, the interpretation of the IHC results must be approached with caution, as the presence of potential non‐specific antibody binding, as indicated by non‐specific background staining in negative control slides, raises concerns regarding the accuracy of the expression intensity. Therefore, we did not score expression intensity.</p><p>Nevertheless, despite these challenges, presenting the IHC results is deemed important as they complement the findings from PCR and WB analyses, providing a comprehensive understanding of the experimental outcomes while acknowledging the limitations inherent in each technique. Further studies should be re‐evaluated using SSTR antibodies from different manufacturers if this issue arises widely and to exclude any non‐specific binding.</p><p>Expression rate in canine and feline meningioma was slightly higher than the detection rate in human studies, ranging between 62%–98% and 81%–100% for SSTR1 and SSTR2, respectively (Ahsan et al., <xref rid="vms31537-bib-0001" ref-type="bibr">2019</xref>; Barresi et al., <xref rid="vms31537-bib-0006" ref-type="bibr">2008</xref>; Oliveira Silva et al., <xref rid="vms31537-bib-0029" ref-type="bibr">2015</xref>; Volante et al., <xref rid="vms31537-bib-0045" ref-type="bibr">2007</xref>). This difference could be due to species specific differences in SSTR expression of meningiomas, different properties of the included meningiomas or the use of different antibodies for IHC. In a study by Foiani et al. (<xref rid="vms31537-bib-0013" ref-type="bibr">2019</xref>), which used the same antibody as us for the screening of 21 canine meningiomas, the detection rate of SSTR2 by IHC was lower (81%), which might be related to the larger number of cases and grade III meningiomas in their study.</p><p>Currently, no data are available on the correlation between SSTR1 expression in canine and feline meningioma and therapeutic success. Membranous staining was present in all canine and 83% of feline meningiomas, indicating that SST‐analogue therapy may be a viable option for treating meningiomas as it was found that membrane staining is important for therapeutic success (Volante et al., <xref rid="vms31537-bib-0045" ref-type="bibr">2007</xref>). However, the assessment scheme of Volante et al. differs from our study. Membranous expression was assessed in our study as well, but it was not divided into fully (grade III) or partially (grade II) expression. Based on the study of Volante et al. (<xref rid="vms31537-bib-0045" ref-type="bibr">2007</xref>), it would be interesting to assess the form of membranous expression in future prospective studies that include the therapy response, particularly if there is a high number of tumours with membranous expression in the retrospective proportion.</p><p>Variations in histological subtype, IHC staining and qPCR results were observed between meningiomas obtained from the same cat. It was also noted that histological subtypes can change in human meningioma recurrence (Yamasaki et al., <xref rid="vms31537-bib-0049" ref-type="bibr">2000</xref>, Arao et al., <xref rid="vms31537-bib-0052" ref-type="bibr">1998</xref>). In addition, further studies on recurrent meningioma in cats and dogs are necessary to understand the behaviour of these tumours and improve the prediction of recurrence rates based on histological subtype or SSTR expression.</p><p>The study is limited by the small sample size and the use of only two out of five IHC antibodies. The sample size depended on the number of surgical cases carried out at the university hospital. Furthermore, due to standardized preparation protocols, only patients whose samples were obtained directly from the VetBiobank were included in the study. Additionally, it is essential to acknowledge the limitations posed by background staining in IHC, which could potentially confound the interpretation of results, especially considering the variability in staining patterns and intensities that may occur with different antibodies. In conclusion, the widespread expression of SSTR in these small cases of canine and feline meningiomas encourages further studies with larger samples to confirm the expression of SSTR. Once expression is confirmed in multiple studies, it will be important to conduct trials of SST‐analogues as an alternative treatment for inoperable meningiomas or in cases where pet owners refuse surgery or radiotherapy. Prior to treatment, SSTR scintigraphy should be performed to determine the patient's suitability for SST‐analogue or peptide receptor radionuclide therapy and, in turn, to determine which SSTR‐analogue will produce the best results. Alternatively, RT‐qPCR of biopsy tissue can determine the expression levels of SSTR1–SSTR5 and guide the selection of appropriate synthetic SSTR‐analogues (Seystahl et al., <xref rid="vms31537-bib-0041" ref-type="bibr">2016</xref>; Volante et al., <xref rid="vms31537-bib-0045" ref-type="bibr">2007</xref>; Wu et al., <xref rid="vms31537-bib-0048" ref-type="bibr">2020</xref>).</p></sec><sec id="vms31537-sec-0200"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Martin Immler</bold>: conceptualization (equal); formal analysis (supporting); data curation (equal); investigation (equal); methodology (equal); project administration (lead); validation (equal); visualization (equal); writing – original draft preparation (lead) <bold>Michael Wolfram</bold>: data curation (equal); investigation (equal); Methodology (equal); resources (equal); writing – review and editing (equal); <bold>Anna Oevermann</bold>: data curation (equal); investigation (equal); methodology (equal); supervision (supporting); validation (equal); visualization (equal); writing – review and editing (equal); <bold>Ingrid Walter</bold>: data curation (equal); investigation (equal); methodology (equal); resources (equal); supervision (supporting); validation (equal); visualization (equal); writing – review and editing (equal); <bold>Birgitt Wolfesberger</bold>: supervision (supporting); validation (equal); writing – review and editing (equal); <bold>Alexander Tichy</bold>: formal analysis (lead); writing – review and editing (supporting); <bold>Gabriele Gradner</bold>: conceptualization (equal); methodology (equal); resources (equal); supervision (lead); validation (equal); writing – review and editing (equal).</p></sec><sec sec-type="COI-statement" id="vms31537-sec-0220"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no potential conflicts of interest with respect to the research, authorship and/or publication of this article.</p></sec><sec id="vms31537-sec-0230"><title>CELL LINE VALIDATION STATEMENT</title><p>There is no cell line validation needed because the samples which were used were tumour samples that were formalin‐ and paraffin‐embedded and fresh frozen samples.</p></sec><sec id="vms31537-sec-0240"><title>ETHICS STATEMENT</title><p>There was no ethics statement needed because the samples were stored at the institute for pathology.</p></sec><sec id="vms31537-sec-0250"><sec disp-level="2" id="vms31537-sec-0270"><title>PEER REVIEW</title><p>The peer review history for this article is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://publons.com/publon/10.1002/vms3.1537" ext-link-type="uri">https://publons.com/publon/10.1002/vms3.1537</ext-link>.</p></sec></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vms31537-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Informations</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-10-e1537-s002.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vms31537-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Informations</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-10-e1537-s001.jpg" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="vms31537-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Informations</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-10-e1537-s003.jpg" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vms31537-sec-0210"><title>ACKNOWLEDGEMENTS</title><p>I would like to thank Prof. Dr. Gilles Dupre, Dipl. ECVS, former Head of Small Animal Surgery, for supporting this study. I would also like to thank Prof. Dr. Eva Schnabl‐Feichter, Dipl. ECVS, current Head of the Department of Small Animal Surgery; Prof. Dr. Britta Vidoni, Head of the Small Animal Clinic; Stefanie Burger, MSc.; Olga Olszanska, Mag., and Reinhard Ertl, MSc. for their support. This research was supported using resources of the VetCore Facility (VetImaging |. This study is supported by the University of Veterinary Medicine Vienna.</p></ack><sec sec-type="data-availability" id="vms31537-sec-0260"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vms31537-bibl-0001"><title>REFERENCES</title><ref id="vms31537-bib-0001"><mixed-citation publication-type="journal" id="vms31537-cit-0001">
+<string-name name-style="western">
+<surname>Ahsan</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chendeb</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Profyris</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teo</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sughrue</surname>, <given-names>M. E.</given-names>
+</string-name> (<year>2019</year>). <article-title>Pharmacotherapeutic options for atypical meningiomas</article-title>. <source>Expert Opinion on Pharmacotherapy</source>, <volume>20</volume>(<issue>15</issue>), <fpage>1831</fpage>–<lpage>1836</lpage>. <pub-id pub-id-type="doi">10.1080/14656566.2019.1643840</pub-id>
+<pub-id pub-id-type="pmid">31322413</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0002"><mixed-citation publication-type="journal" id="vms31537-cit-0002">
+<string-name name-style="western">
+<surname>Altschul</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simpson</surname>, <given-names>K. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dykes</surname>, <given-names>N. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mauldin</surname>, <given-names>E. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reubi</surname>, <given-names>J. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cummings</surname>, <given-names>J. F.</given-names>
+</string-name> (<year>1997</year>). <article-title>Evaluation of somatostatin analogues for the detection and treatment of gastrinoma in a dog</article-title>. <source>Journal of Small Animal Practice</source>, <volume>38</volume>(<issue>7</issue>), <fpage>286</fpage>–<lpage>291</lpage>. <pub-id pub-id-type="doi">10.1111/j.1748-5827.1997.tb03466.x</pub-id>
+<pub-id pub-id-type="pmid">9239629</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0052"><mixed-citation publication-type="journal" id="vms31537-cit-0052">
+<string-name name-style="western">
+<surname>Arai</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beppu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wada</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoshida</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kubo</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzuki</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ogawa</surname>, <given-names>A.</given-names>
+</string-name> (<year>1998</year>). <article-title>Pathological analyses of early recurrence and malignant transformation in meningiomas</article-title>. <source>Brain Tumor Pathology</source>, <volume>15</volume>(<issue>1</issue>), <fpage>37</fpage>–<lpage>40</lpage>. <pub-id pub-id-type="doi">10.1007/bf02482099</pub-id>
+<pub-id pub-id-type="pmid">9879462</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0004"><mixed-citation publication-type="journal" id="vms31537-cit-0004">
+<string-name name-style="western">
+<surname>Arena</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbieri</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thellung</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pirani</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corsaro</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Villa</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dadati</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dorcaratto</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lapertosa</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ravetti</surname>, <given-names>J.‐L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spaziante</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schettini</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Florio</surname>, <given-names>T.</given-names>
+</string-name> (<year>2004</year>). <article-title>Expression of somatostatin receptor mRNA in human meningiomas and their implication in in vitro antiproliferative activity</article-title>. <source>Journal of Neuro‐Oncology</source>, <volume>66</volume>(<issue>1</issue>), <fpage>155</fpage>–<lpage>166</lpage>. <pub-id pub-id-type="doi">10.1023/b:neon.0000013498.19981.55</pub-id>
+<pub-id pub-id-type="pmid">15015781</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0005"><mixed-citation publication-type="journal" id="vms31537-cit-0005">
+<string-name name-style="western">
+<surname>Axlund</surname>, <given-names>T. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mcglasson</surname>, <given-names>M. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Smith</surname>, <given-names>A. N.</given-names>
+</string-name> (<year>2002</year>). <article-title>Surgery alone or in combination with radiation therapy for treatment of intracranial meningiomas in dogs: 31 Cases (1989–2002)</article-title>. <source>Journal of the American Veterinary Medical Association</source>, <volume>221</volume>(<issue>11</issue>), <fpage>1597</fpage>–<lpage>1600</lpage>. <pub-id pub-id-type="doi">10.2460/javma.2002.221.1597</pub-id>
+<pub-id pub-id-type="pmid">12479332</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0006"><mixed-citation publication-type="journal" id="vms31537-cit-0006">
+<string-name name-style="western">
+<surname>Barresi</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alafaci</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salpietro</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tuccari</surname>, <given-names>G.</given-names>
+</string-name> (<year>2008</year>). <article-title>Sstr2A immunohistochemical expression in human meningiomas: Is there a correlation with the histological grade, proliferation or microvessel density?</article-title>
+<source>Oncology Reports</source>, <volume>20</volume>(<issue>3</issue>), <fpage>485</fpage>–<lpage>492</lpage>. <pub-id pub-id-type="doi">10.3892/or_00000032</pub-id>
+<pub-id pub-id-type="pmid">18695896</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0007"><mixed-citation publication-type="journal" id="vms31537-cit-0007">
+<string-name name-style="western">
+<surname>Behling</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fodi</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skardelly</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Renovanz</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castaneda</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tabatabai</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Honegger</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tatagiba</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Schittenhelm</surname>, <given-names>J.</given-names>
+</string-name> (<year>2022</year>). <article-title>Differences in the expression of SSTR1‐5 in meningiomas and its therapeutic potential</article-title>. <source>Neurosurgical Review</source>, <volume>45</volume>(<issue>1</issue>), <fpage>467</fpage>–<lpage>478</lpage>. <pub-id pub-id-type="doi">10.1007/s10143-021-01552-y</pub-id>
+<pub-id pub-id-type="pmid">33899156</pub-id>
+<pub-id pub-id-type="pmcid">PMC8827401</pub-id></mixed-citation></ref><ref id="vms31537-bib-0008"><mixed-citation publication-type="journal" id="vms31537-cit-0008">
+<string-name name-style="western">
+<surname>Braat</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snijders</surname>, <given-names>T. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seute</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vonken</surname>, <given-names>E. P. A.</given-names>
+</string-name> (<year>2019</year>). <article-title>Will <sup>177</sup>Lu‐DOTATATE treatment become more effective in salvage meningioma patients, when boosting somatostatin receptor saturation? A promising case on intra‐arterial administration</article-title>. <source>Cardiovascular and Interventional Radiology</source>, <volume>42</volume>(<issue>11</issue>), <fpage>1649</fpage>–<lpage>1652</lpage>. <pub-id pub-id-type="doi">10.1007/s00270-019-02262-1</pub-id>
+<pub-id pub-id-type="pmid">31187231</pub-id>
+<pub-id pub-id-type="pmcid">PMC6775534</pub-id></mixed-citation></ref><ref id="vms31537-bib-0009"><mixed-citation publication-type="journal" id="vms31537-cit-0009">
+<string-name name-style="western">
+<surname>Bruns</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Briner</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meno‐Tetang</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Weckbecker</surname>, <given-names>G.</given-names>
+</string-name> (<year>2002</year>). <article-title>SOM230: A novel somatostatin peptidomimetic with broad somatotropin release inhibiting factor (SRIF) receptor binding and a unique antisecretory profile</article-title>. <source>European Journal of Endocrinology</source>, <volume>146</volume>(<issue>5</issue>), <fpage>707</fpage>–<lpage>716</lpage>. <pub-id pub-id-type="doi">10.1530/eje.0.1460707</pub-id>
+<pub-id pub-id-type="pmid">11980628</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0010"><mixed-citation publication-type="journal" id="vms31537-cit-0010">
+<string-name name-style="western">
+<surname>Chalabi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duluc</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caron</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vezzosi</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guillermet‐Guibert</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pyronnet</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bousquet</surname>, <given-names>C.</given-names>
+</string-name> (<year>2014</year>). <article-title>Somatostatin analogs: Does pharmacology impact antitumor efficacy?</article-title>
+<source>Trends in Endocrinology and Metabolism</source>, <volume>25</volume>(<issue>3</issue>), <fpage>115</fpage>–<lpage>127</lpage>. <pub-id pub-id-type="doi">10.1016/j.tem.2013.11.003</pub-id>
+<pub-id pub-id-type="pmid">24405892</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0011"><mixed-citation publication-type="journal" id="vms31537-cit-0011">
+<string-name name-style="western">
+<surname>Chamberlain</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glantz</surname>, <given-names>M. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fadul</surname>, <given-names>C. E.</given-names>
+</string-name> (<year>2007</year>). <article-title>Recurrent meningioma: Salvage therapy with long‐acting somatostatin analogue</article-title>. <source>Neurology</source>, <volume>69</volume>(<issue>10</issue>), <fpage>969</fpage>–<lpage>973</lpage>. <pub-id pub-id-type="doi">10.1212/01.wnl.0000271382.62776.b7</pub-id>
+<pub-id pub-id-type="pmid">17785665</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0012"><mixed-citation publication-type="journal" id="vms31537-cit-0012">
+<string-name name-style="western">
+<surname>Dutour</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panetta</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ouafik</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fina</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sasi</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Patel</surname>, <given-names>Y. C.</given-names>
+</string-name> (<year>1998</year>). <article-title>Expression of somatostatin receptor subtypes in human brain tumors</article-title>. <source>International Journal of Cancer</source>, <volume>76</volume>(<issue>5</issue>), <fpage>620</fpage>–<lpage>627</lpage>. <pub-id pub-id-type="doi">10.1002/(SICI)1097-0215(19980529)76:5&lt;620:AID-IJC2&gt;3.0.CO;2-S</pub-id>
+<pub-id pub-id-type="pmid">9610716</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0013"><mixed-citation publication-type="journal" id="vms31537-cit-0013">
+<string-name name-style="western">
+<surname>Foiani</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guelfi</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiaradia</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mancini</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trivelli</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vitellozzi</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lepri</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mandara</surname>, <given-names>M. T.</given-names>
+</string-name> (<year>2019</year>). <article-title>Somatostatin receptor 2 expression in canine meningioma</article-title>. <source>Journal of Comparative Pathology</source>, <volume>166</volume>(<issue>1</issue>), <fpage>59</fpage>–<lpage>68</lpage>. <pub-id pub-id-type="doi">10.1016/j.jcpa.2018.11.002</pub-id>
+<pub-id pub-id-type="pmid">30691608</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0014"><mixed-citation publication-type="journal" id="vms31537-cit-0014">
+<string-name name-style="western">
+<surname>García‐Luna</surname>, <given-names>P. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Relimpio</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pumar</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pereira</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leal‐Cerro</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trujillo</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cortés</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Astorga</surname>, <given-names>R.</given-names>
+</string-name> (<year>1993</year>). <article-title>Clinical use of octreotide in unresectable meningiomas. A report of three cases</article-title>. <source>Journal of Neurosurgical Sciences</source>, <volume>37</volume>(<issue>4</issue>), <fpage>237</fpage>–<lpage>241</lpage>.<pub-id pub-id-type="pmid">7931648</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0015"><mixed-citation publication-type="journal" id="vms31537-cit-0015">
+<string-name name-style="western">
+<surname>Godara</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siddiqui</surname>, <given-names>N. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Byrne</surname>, <given-names>M. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Saif</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2019</year>). <article-title>The safety of lanreotide for neuroendocrine tumor</article-title>. <source>Expert Opinion on Drug Safety</source>, <volume>18</volume>(<issue>1</issue>), <fpage>1</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.1080/14740338.2019.1559294</pub-id>
+<pub-id pub-id-type="pmid">30582380</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0016"><mixed-citation publication-type="journal" id="vms31537-cit-0016">
+<string-name name-style="western">
+<surname>Goldbrunner</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minniti</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Preusser</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jenkinson</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sallabanda</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houdart</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Von Deimling</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stavrinou</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lefranc</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lund‐Johansen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moyal</surname>, <given-names>E. C.‐J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandsma</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henriksson</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soffietti</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Weller</surname>, <given-names>M.</given-names>
+</string-name> (<year>2016</year>). <article-title>EANO guidelines for the diagnosis and treatment of meningiomas</article-title>. <source>The Lancet Oncology</source>, <volume>17</volume>(<issue>9</issue>), <fpage>383</fpage>–<lpage>391</lpage>. <pub-id pub-id-type="doi">10.1016/S1470-2045(16)30321-7</pub-id>
+<pub-id pub-id-type="pmid">27599143</pub-id></mixed-citation></ref><ref id="vms31537-bib-0017"><mixed-citation publication-type="journal" id="vms31537-cit-0017">
+<string-name name-style="western">
+<surname>Gostelow</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scudder</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keyte</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forcada</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fowkes</surname>, <given-names>R. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmid</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Church</surname>, <given-names>D. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Niessen</surname>, <given-names>S. J. M.</given-names>
+</string-name> (<year>2017</year>). <article-title>Pasireotide long‐acting release treatment for diabetic cats with underlying hypersomatotropism</article-title>. <source>Journal of Veterinary Internal Medicine</source>, <volume>31</volume>(<issue>2</issue>), <fpage>355</fpage>–<lpage>364</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.14662</pub-id>
+<pub-id pub-id-type="pmid">28145031</pub-id>
+<pub-id pub-id-type="pmcid">PMC5354018</pub-id></mixed-citation></ref><ref id="vms31537-bib-0018"><mixed-citation publication-type="journal" id="vms31537-cit-0018">
+<string-name name-style="western">
+<surname>Graillon</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romano</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Defilles</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lisbonis</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saveanu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Figarella‐Branger</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roche</surname>, <given-names>P.‐H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuentes</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chinot</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dufour</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Barlier</surname>, <given-names>A.</given-names>
+</string-name> (<year>2017</year>). <article-title>Pasireotide is more effective than octreotide, alone or combined with everolimus on human meningioma in vitro</article-title>. <source>Oncotarget</source>, <volume>8</volume>(<issue>33</issue>), <fpage>55361</fpage>–<lpage>55373</lpage>. <pub-id pub-id-type="doi">10.18632/oncotarget.19517</pub-id>
+<pub-id pub-id-type="pmid">28903425</pub-id>
+<pub-id pub-id-type="pmcid">PMC5589664</pub-id></mixed-citation></ref><ref id="vms31537-bib-0019"><mixed-citation publication-type="journal" id="vms31537-cit-0019">
+<string-name name-style="western">
+<surname>Graillon</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romano</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Defilles</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saveanu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mohamed</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Figarella‐Branger</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roche</surname>, <given-names>P.‐H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuentes</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chinot</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dufour</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Barlier</surname>, <given-names>A.</given-names>
+</string-name> (<year>2017</year>). <article-title>Octreotide therapy in meningiomas: In vitro study, clinical correlation, and literature review</article-title>. <source>Journal of Neurosurgery</source>, <volume>127</volume>(<issue>3</issue>), <fpage>660</fpage>–<lpage>669</lpage>. <pub-id pub-id-type="doi">10.3171/2016.8.JNS16995</pub-id>
+<pub-id pub-id-type="pmid">27982767</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0020"><mixed-citation publication-type="journal" id="vms31537-cit-0020">
+<string-name name-style="western">
+<surname>Iacovazzo</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carlsen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lugli</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiloiro</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Piacentini</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bianchi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giampietro</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mormando</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clear</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doglietto</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anile</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maira</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lauriola</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rindi</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roncaroli</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pontecorvi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Korbonits</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>De Marinis</surname>, <given-names>L.</given-names>
+</string-name> (<year>2016</year>). <article-title>Factors predicting pasireotide responsiveness in somatotroph pituitary adenomas resistant to first‐generation somatostatin analogues: An immunohistochemical study</article-title>. <source>European Journal of Endocrinology</source>, <volume>174</volume>(<issue>2</issue>), <fpage>241</fpage>–<lpage>250</lpage>. <pub-id pub-id-type="doi">10.1530/EJE-15-0832</pub-id>
+<pub-id pub-id-type="pmid">26586796</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0021"><mixed-citation publication-type="journal" id="vms31537-cit-0021">
+<string-name name-style="western">
+<surname>Jaffrain‐Rea</surname>, <given-names>M.‐L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minniti</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santoro</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bastianello</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamburrano</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gulino</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cantore</surname>, <given-names>G.</given-names>
+</string-name> (<year>1998</year>). <article-title>Visual improvement during octreotide therapy in a case of episellar meningioma</article-title>. <source>Clinical Neurology and Neurosurgery</source>, <volume>100</volume>(<issue>1</issue>), <fpage>40</fpage>–<lpage>43</lpage>. <pub-id pub-id-type="doi">10.1016/s0303-8467(97)00110-8</pub-id>
+<pub-id pub-id-type="pmid">9637203</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0022"><mixed-citation publication-type="journal" id="vms31537-cit-0022">
+<string-name name-style="western">
+<surname>Khanna</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prehn</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayden</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cassaday</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caylor</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacob</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bose</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hong</surname>, <given-names>S. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hewitt</surname>, <given-names>S. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Helman</surname>, <given-names>L. J.</given-names>
+</string-name> (<year>2002</year>). <article-title>A randomized controlled trial of octreotide pamoate long‐acting release and carboplatin versus carboplatin alone in dogs with naturally occurring osteosarcoma: Evaluation of insulin‐like growth factor suppression and chemotherapy</article-title>. <source>Clinical Cancer Research</source>, <volume>8</volume>(<issue>7</issue>), <fpage>2406</fpage>–<lpage>2412</lpage>.<pub-id pub-id-type="pmid">12114446</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0023"><mixed-citation publication-type="book" id="vms31537-cit-0023">
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Louis</surname>, <given-names>D. N.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Ohgaki</surname>, <given-names>H.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Wiestler</surname>, <given-names>O. D.</given-names>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Cavenee</surname>, <given-names>W. K.</given-names>
+</string-name>
+</person-group> (Eds.). (<year>2016</year>). <part-title>WHO classification of tumours of the central nervous system</part-title>. In <source>World Health Organization classification of tumours Revised 4th edition</source> (Vol. <volume>1</volume>). <publisher-name>Lyon: International Agency for Research on Cancer</publisher-name>. <fpage>231</fpage>–<lpage>247</lpage>.</mixed-citation></ref><ref id="vms31537-bib-0024"><mixed-citation publication-type="journal" id="vms31537-cit-0024">
+<string-name name-style="western">
+<surname>Louis</surname>, <given-names>D. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohgaki</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiestler</surname>, <given-names>O. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cavenee</surname>, <given-names>W. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burger</surname>, <given-names>P. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jouvet</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scheithauer</surname>, <given-names>B. W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kleihues</surname>, <given-names>P.</given-names>
+</string-name> (<year>2007</year>). <article-title>The 2007 WHO classification of tumours of the central nervous system</article-title>. <source>Acta Neuropathologica</source>, <volume>114</volume>(<issue>2</issue>), <fpage>97</fpage>–<lpage>109</lpage>. <pub-id pub-id-type="doi">10.1007/s00401-007-0243-4</pub-id>
+<pub-id pub-id-type="pmid">17618441</pub-id>
+<pub-id pub-id-type="pmcid">PMC1929165</pub-id></mixed-citation></ref><ref id="vms31537-bib-0025"><mixed-citation publication-type="journal" id="vms31537-cit-0025">
+<string-name name-style="western">
+<surname>Louis</surname>, <given-names>D. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perry</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reifenberger</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Von Deimling</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Figarella‐Branger</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cavenee</surname>, <given-names>W. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohgaki</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiestler</surname>, <given-names>O. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kleihues</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ellison</surname>, <given-names>D. W.</given-names>
+</string-name> (<year>2016</year>). <article-title>The 2016 World Health Organization classification of tumors of the central nervous system: A summary</article-title>. <source>Acta Neuropathologica</source>, <volume>131</volume>(<issue>6</issue>), <fpage>803</fpage>–<lpage>820</lpage>. <pub-id pub-id-type="doi">10.1007/s00401-016-1545-1</pub-id>
+<pub-id pub-id-type="pmid">27157931</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0026"><mixed-citation publication-type="journal" id="vms31537-cit-0026">
+<string-name name-style="western">
+<surname>Louis</surname>, <given-names>D. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perry</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wesseling</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brat</surname>, <given-names>D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cree</surname>, <given-names>I. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Figarella‐Branger</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hawkins</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ng</surname>, <given-names>H. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pfister</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reifenberger</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soffietti</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Von Deimling</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ellison</surname>, <given-names>D. W.</given-names>
+</string-name> (<year>2021</year>). <article-title>The 2021 WHO classification of tumors of the central nervous system: A summary</article-title>. <source>Neuro‐Oncology</source>, <volume>23</volume>(<issue>8</issue>), <fpage>1231</fpage>–<lpage>1251</lpage>. <pub-id pub-id-type="doi">10.1093/neuonc/noab106</pub-id>
+<pub-id pub-id-type="pmid">34185076</pub-id>
+<pub-id pub-id-type="pmcid">PMC8328013</pub-id></mixed-citation></ref><ref id="vms31537-bib-0027"><mixed-citation publication-type="journal" id="vms31537-cit-0027">
+<string-name name-style="western">
+<surname>Miller</surname>, <given-names>A. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>, <given-names>C. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rossmeisl</surname>, <given-names>J. H.</given-names>
+</string-name> (<year>2019</year>). <article-title>Canine primary intracranial cancer: A clinicopathologic and comparative review of glioma, meningioma, and choroid plexus tumors</article-title>. <source>Frontiers in Oncology</source>, <volume>9</volume>, <fpage>1151</fpage>. <pub-id pub-id-type="doi">10.3389/fonc.2019.01151</pub-id>
+<pub-id pub-id-type="pmid">31788444</pub-id>
+<pub-id pub-id-type="pmcid">PMC6856054</pub-id></mixed-citation></ref><ref id="vms31537-bib-0028"><mixed-citation publication-type="journal" id="vms31537-cit-0028">
+<string-name name-style="western">
+<surname>Mirian</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duun‐Henriksen</surname>, <given-names>A. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maier</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pedersen</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jensen</surname>, <given-names>L. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bashir</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graillon</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hrachova</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bota</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Essen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spanjol</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kreis</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Law</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Broholm</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poulsgaard</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fugleholm</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziebell</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munch</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walter</surname>, <given-names>M. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mathiesen</surname>, <given-names>T.</given-names>
+</string-name> (<year>2021</year>). <article-title>Somatostatin receptor‐targeted radiopeptide therapy in treatment‐refractory meningioma: Individual patient data meta‐analysis</article-title>. <source>Journal of Nuclear Medicine</source>, <volume>62</volume>(<issue>4</issue>), <fpage>507</fpage>–<lpage>513</lpage>. <pub-id pub-id-type="doi">10.2967/jnumed.120.249607</pub-id>
+<pub-id pub-id-type="pmid">32859705</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0029"><mixed-citation publication-type="journal" id="vms31537-cit-0029">
+<string-name name-style="western">
+<surname>Oliveira Silva</surname>, <given-names>C. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ongaratti</surname>, <given-names>B. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trott</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haag</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferreira</surname>, <given-names>N. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leães</surname>, <given-names>C. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pereira‐Lima</surname>, <given-names>J. F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Oliveira</surname>, <given-names>M. C.</given-names>
+</string-name> (<year>2015</year>). <article-title>Expression of somatostatin receptors (SSTR1–SSTR5) in meningiomas and its clinicopathological significance</article-title>. <source>International Journal of Clinical and Experimental</source>, <volume>8</volume>(<issue>10</issue>), <fpage>13185</fpage>–<lpage>13192</lpage>.<pub-id pub-id-type="pmcid">PMC4680462</pub-id><pub-id pub-id-type="pmid">26722517</pub-id></mixed-citation></ref><ref id="vms31537-bib-0030"><mixed-citation publication-type="journal" id="vms31537-cit-0030">
+<string-name name-style="western">
+<surname>Patel</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Srikant</surname>, <given-names>C.</given-names>
+</string-name> (<year>1997</year>). <article-title>Somatostatin receptors</article-title>. <source>Trends in Endocrinology and Metabolism</source>, <volume>8</volume>(<issue>10</issue>), <fpage>398</fpage>–<lpage>405</lpage>. <pub-id pub-id-type="doi">10.1016/s1043-2760(97)00168-9</pub-id>
+<pub-id pub-id-type="pmid">18406829</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0031"><mixed-citation publication-type="journal" id="vms31537-cit-0031">
+<string-name name-style="western">
+<surname>Patel</surname>, <given-names>Y. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greenwood</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panetta</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demchyshyn</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niznik</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Srikant</surname>, <given-names>C. B.</given-names>
+</string-name> (<year>1995</year>). <article-title>The somatostatin receptor family</article-title>. <source>Life Sciences</source>, <volume>57</volume>(<issue>13</issue>), <fpage>1249</fpage>–<lpage>1265</lpage>. <pub-id pub-id-type="doi">10.1016/0024-3205(95)02082-t</pub-id>
+<pub-id pub-id-type="pmid">7674817</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0032"><mixed-citation publication-type="journal" id="vms31537-cit-0032">
+<string-name name-style="western">
+<surname>Pfister</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pfrommer</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tatagiba</surname>, <given-names>M. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Roser</surname>, <given-names>F.</given-names>
+</string-name> (<year>2012</year>). <article-title>Vascular endothelial growth factor signals through platelet‐derived growth factor receptor β in meningiomas in vitro</article-title>. <source>British Journal of Cancer</source>, <volume>107</volume>(<issue>10</issue>), <fpage>1702</fpage>–<lpage>1713</lpage>. <pub-id pub-id-type="doi">10.1038/bjc.2012.459</pub-id>
+<pub-id pub-id-type="pmid">23047550</pub-id>
+<pub-id pub-id-type="pmcid">PMC3493872</pub-id></mixed-citation></ref><ref id="vms31537-bib-0033"><mixed-citation publication-type="journal" id="vms31537-cit-0033">
+<string-name name-style="western">
+<surname>Pyronnet</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bousquet</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Najib</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azar</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laklai</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Susini</surname>, <given-names>C.</given-names>
+</string-name> (<year>2008</year>). <article-title>Antitumor effects of somatostatin</article-title>. <source>Molecular and Cellular Endocrinology</source>, <volume>286</volume>(<issue>1–2</issue>), <fpage>230</fpage>–<lpage>237</lpage>. <pub-id pub-id-type="doi">10.1016/j.mce.2008.02.002</pub-id>
+<pub-id pub-id-type="pmid">18359151</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0034"><mixed-citation publication-type="journal" id="vms31537-cit-0034">
+<string-name name-style="western">
+<surname>Reichlin</surname>, <given-names>S.</given-names>
+</string-name> (<year>1983</year>). <article-title>Somatostatin</article-title>. <source>New England Journal of Medicine</source>, <volume>309</volume>(<issue>24</issue>), <fpage>1495</fpage>–<lpage>1501</lpage>. <pub-id pub-id-type="doi">10.1056/NEJM198312153092406</pub-id>
+<pub-id pub-id-type="pmid">6139753</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0035"><mixed-citation publication-type="journal" id="vms31537-cit-0035">
+<string-name name-style="western">
+<surname>Reubi</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maurer</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klijn</surname>, <given-names>J. G. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stefanko</surname>, <given-names>S. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foekens</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blaauw</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blankenstein</surname>, <given-names>M. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lamberts</surname>, <given-names>S. W. J.</given-names>
+</string-name> (<year>1986</year>). <article-title>High incidence of somatostatin receptors in human meningiomas: Biochemical characterization</article-title>. <source>Journal of Clinical Endocrinology and Metabolism</source>, <volume>63</volume>(<issue>2</issue>), <fpage>433</fpage>–<lpage>438</lpage>. <pub-id pub-id-type="doi">10.1210/jcem-63-2-433</pub-id>
+<pub-id pub-id-type="pmid">3013920</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0036"><mixed-citation publication-type="journal" id="vms31537-cit-0036">
+<string-name name-style="western">
+<surname>Sakai</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yonezawa</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamawaki</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Oyamada</surname>, <given-names>T.</given-names>
+</string-name> (<year>2015</year>). <article-title>Alteration of somatostatin receptor 2 expression in canine mammary gland tumor</article-title>. <source>Journal of Veterinary Medical Science</source>, <volume>77</volume>(<issue>10</issue>), <fpage>1319</fpage>–<lpage>1322</lpage>. <pub-id pub-id-type="doi">10.1292/jvms.15-0002</pub-id>
+<pub-id pub-id-type="pmid">25985817</pub-id>
+<pub-id pub-id-type="pmcid">PMC4638304</pub-id></mixed-citation></ref><ref id="vms31537-bib-0037"><mixed-citation publication-type="journal" id="vms31537-cit-0037">
+<string-name name-style="western">
+<surname>Sánchez‐Navarro</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gámez‐Pozo</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>González‐Barón</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pinto‐Marín</surname>, <given-names>Á.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hardisson</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>López</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madero</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cejas</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mendiola</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Espinosa</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vara</surname>, <given-names>J. Á. F.</given-names>
+</string-name> (<year>2010</year>). <article-title>Comparison of gene expression profiling by reverse transcription quantitative PCR between fresh frozen and formalin‐fixed, paraffin‐embedded breast cancer tissues</article-title>. <source>Biotechniques</source>, <volume>48</volume>(<issue>5</issue>), <fpage>389</fpage>–<lpage>397</lpage>. <pub-id pub-id-type="doi">10.2144/000113388</pub-id>
+<pub-id pub-id-type="pmid">20569212</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0038"><mixed-citation publication-type="journal" id="vms31537-cit-0038">
+<string-name name-style="western">
+<surname>Schulz</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathieu</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kunz</surname>, <given-names>U.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mauer</surname>, <given-names>U. M.</given-names>
+</string-name> (<year>2011</year>). <article-title>Treatment of unresectable skull base meningiomas with somatostatin analogs</article-title>. <source>Neurosurgical Focus [Electronic Resource]</source>, <volume>30</volume>(<issue>5</issue>), <fpage>E11</fpage>. <pub-id pub-id-type="doi">10.3171/2011.1.focus111</pub-id>
+<pub-id pub-id-type="pmid">21529167</pub-id></mixed-citation></ref><ref id="vms31537-bib-0039"><mixed-citation publication-type="journal" id="vms31537-cit-0039">
+<string-name name-style="western">
+<surname>Scudder</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gostelow</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forcada</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmid</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Church</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Niessen</surname>, <given-names>S. J. M.</given-names>
+</string-name> (<year>2015</year>). <article-title>Pasireotide for the medical management of feline hypersomatotropism</article-title>. <source>Journal of Veterinary Internal Medicine</source>, <volume>29</volume>(<issue>4</issue>), <fpage>1074</fpage>–<lpage>1080</lpage>. <pub-id pub-id-type="doi">10.1111/jvim.12608</pub-id>
+<pub-id pub-id-type="pmid">25945588</pub-id>
+<pub-id pub-id-type="pmcid">PMC4895359</pub-id></mixed-citation></ref><ref id="vms31537-bib-0040"><mixed-citation publication-type="journal" id="vms31537-cit-0040">
+<string-name name-style="western">
+<surname>Scudder</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mirczuk</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richardson</surname>, <given-names>K. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crossley</surname>, <given-names>V. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Regan</surname>, <given-names>J. T. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gostelow</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forcada</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hazuchova</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harrington</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mcgonnell</surname>, <given-names>I. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Church</surname>, <given-names>D. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kenny</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Korbonits</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fowkes</surname>, <given-names>R. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Niessen</surname>, <given-names>S. J. M.</given-names>
+</string-name> (<year>2019</year>). <article-title>Pituitary pathology and gene expression in acromegalic cats</article-title>. <source>Journal of the Endocrine Society</source>, <volume>3</volume>(<issue>1</issue>), <fpage>181</fpage>–<lpage>200</lpage>. <pub-id pub-id-type="doi">10.1210/js.2018-00226</pub-id>
+<pub-id pub-id-type="pmid">30620005</pub-id>
+<pub-id pub-id-type="pmcid">PMC6316999</pub-id></mixed-citation></ref><ref id="vms31537-bib-0041"><mixed-citation publication-type="journal" id="vms31537-cit-0041">
+<string-name name-style="western">
+<surname>Seystahl</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoecklein</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schüller</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rushing</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicolas</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schäfer</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ilhan</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pangalu</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weller</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tonn</surname>, <given-names>J.‐C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sommerauer</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Albert</surname>, <given-names>N. L.</given-names>
+</string-name> (<year>2016</year>). <article-title>Somatostatin receptor‐targeted radionuclide therapy for progressive meningioma: Benefit linked to 68Ga‐DOTATATE/‐TOC uptake</article-title>. <source>Neuro‐Oncology</source>, <volume>18</volume>(<issue>11</issue>), <fpage>1538</fpage>–<lpage>1547</lpage>. <pub-id pub-id-type="doi">10.1093/neuonc/now060</pub-id>
+<pub-id pub-id-type="pmid">27106404</pub-id>
+<pub-id pub-id-type="pmcid">PMC5063513</pub-id></mixed-citation></ref><ref id="vms31537-bib-0042"><mixed-citation publication-type="journal" id="vms31537-cit-0042">
+<string-name name-style="western">
+<surname>Slingerland</surname>, <given-names>L. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voorhout</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rijnberk</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kooistra</surname>, <given-names>H. S.</given-names>
+</string-name> (<year>2008</year>). <article-title>Growth hormone excess and the effect of octreotide in cats with diabetes mellitus</article-title>. <source>Domestic Animal Endocrinology</source>, <volume>35</volume>(<issue>4</issue>), <fpage>352</fpage>–<lpage>361</lpage>. <pub-id pub-id-type="doi">10.1016/j.domaniend.2008.07.004</pub-id>
+<pub-id pub-id-type="pmid">18801640</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0043"><mixed-citation publication-type="journal" id="vms31537-cit-0043">
+<string-name name-style="western">
+<surname>Susini</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Buscail</surname>, <given-names>L.</given-names>
+</string-name> (<year>2006</year>). <article-title>Rationale for the use of somatostatin analogs as antitumor agents</article-title>. <source>Annals of Oncology</source>, <volume>17</volume>(<issue>12</issue>), <fpage>1733</fpage>–<lpage>1742</lpage>. <pub-id pub-id-type="doi">10.1093/annonc/mdl105</pub-id>
+<pub-id pub-id-type="pmid">16801334</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0044"><mixed-citation publication-type="journal" id="vms31537-cit-0044">
+<string-name name-style="western">
+<surname>Troxel</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vite</surname>, <given-names>C. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Winkle</surname>, <given-names>T. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Newton</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tiches</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dayrell‐Hart</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kapatkin</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shofer</surname>, <given-names>F. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Steinberg</surname>, <given-names>S. A.</given-names>
+</string-name> (<year>2003</year>). <article-title>Feline intracranial neoplasia: Retrospective review of 160 cases (1985–2001)</article-title>. <source>Journal of Veterinary Internal Medicine</source>, <volume>17</volume>(<issue>6</issue>), <fpage>850</fpage>–<lpage>859</lpage>. <pub-id pub-id-type="doi">10.1111/j.1939-1676.2003.tb02525.x</pub-id>
+<pub-id pub-id-type="pmid">14658723</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0045"><mixed-citation publication-type="journal" id="vms31537-cit-0045">
+<string-name name-style="western">
+<surname>Volante</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brizzi</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faggiano</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosa</surname>, <given-names>S. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rapa</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrero</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mansueto</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Righi</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garancini</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Capella</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Rosa</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dogliotti</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colao</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Papotti</surname>, <given-names>M.</given-names>
+</string-name> (<year>2007</year>). <article-title>Somatostatin receptor type 2A immunohistochemistry in neuroendocrine tumors: A proposal of scoring system correlated with somatostatin receptor scintigraphy</article-title>. <source>Modern Pathology</source>, <volume>20</volume>(<issue>11</issue>), <fpage>1172</fpage>–<lpage>1182</lpage>. <pub-id pub-id-type="doi">10.1038/modpathol.3800954</pub-id> ;<pub-id pub-id-type="pmid">17873898</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0046"><mixed-citation publication-type="journal" id="vms31537-cit-0046">
+<string-name name-style="western">
+<surname>Walter</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burger</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stargardt</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kummer</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wieser</surname>, <given-names>M.</given-names>
+</string-name> (<year>2020</year>). <article-title>VetBiobank, Vetmeduni Vienna: A bioresource for clinical animal biospecimens</article-title>. <source>Open Journal of Bioresources</source>, <volume>7</volume>(<issue>1673</issue>), <elocation-id>20140231</elocation-id>. <pub-id pub-id-type="doi">10.5334/ojb.60</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0047"><mixed-citation publication-type="journal" id="vms31537-cit-0047">
+<string-name name-style="western">
+<surname>Weckbecker</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Albert</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmid</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoyer</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bruns</surname>, <given-names>C.</given-names>
+</string-name> (<year>2003</year>). <article-title>Opportunities in somatostatin research: Biological, chemical and therapeutic aspects</article-title>. <source>Nature Reviews Drug Discovery</source>, <volume>2</volume>(<issue>12</issue>), <fpage>999</fpage>–<lpage>1017</lpage>. <pub-id pub-id-type="doi">10.1038/nrd1255</pub-id>
+<pub-id pub-id-type="pmid">14654798</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0048"><mixed-citation publication-type="journal" id="vms31537-cit-0048">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lou</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deng</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shao</surname>, <given-names>A.</given-names>
+</string-name> (<year>2020</year>). <article-title>Clinical significance of somatostatin receptor (SSTR) 2 in meningioma</article-title>. <source>Frontiers in Oncology</source>, <volume>10</volume>, <fpage>1633</fpage>. <pub-id pub-id-type="doi">10.3389/fonc.2020.01633</pub-id>
+<pub-id pub-id-type="pmid">33014821</pub-id>
+<pub-id pub-id-type="pmcid">PMC7494964</pub-id></mixed-citation></ref><ref id="vms31537-bib-0049"><mixed-citation publication-type="journal" id="vms31537-cit-0049">
+<string-name name-style="western">
+<surname>Yamasaki</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoshioka</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hama</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sugiyama</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arita</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kurisu</surname>, <given-names>K.</given-names>
+</string-name> (<year>2000</year>). <article-title>Recurrence of meningiomas</article-title>. <source>Cancer</source>, <volume>89</volume>(<issue>5</issue>), <fpage>1102</fpage>–<lpage>1110</lpage>. <pub-id pub-id-type="doi">10.1002/1097-0142(20000901)89:5&lt;1102:aid-cncr20&gt;3.0.co;2-l</pub-id>
+<pub-id pub-id-type="pmid">10964341</pub-id>
+</mixed-citation></ref><ref id="vms31537-bib-0050"><mixed-citation publication-type="journal" id="vms31537-cit-0050">
+<string-name name-style="western">
+<surname>Yigit</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunal</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kucukodaci</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karslioglu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onguru</surname>, <given-names>O.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ozcan</surname>, <given-names>A.</given-names>
+</string-name> (<year>2013</year>). <article-title>Are we counting mitoses correctly?</article-title>
+<source>Annals of Diagnostic Pathology</source>, <volume>17</volume>(<issue>6</issue>), <fpage>536</fpage>–<lpage>539</lpage>. <pub-id pub-id-type="doi">10.1016/j.anndiagpath.2013.05.005</pub-id>
+<pub-id pub-id-type="pmid">23806202</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

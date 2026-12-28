@@ -1,0 +1,862 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vsu70135" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Surg</journal-id><journal-id journal-id-type="iso-abbrev">Vet Surg</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8113214</journal-id><journal-id journal-id-type="publisher-id">VSU</journal-id><journal-title-group><journal-title>Veterinary Surgery</journal-title></journal-title-group><issn pub-type="ppub">0161-3499</issn><issn pub-type="epub">1532-950X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13643671</article-id><article-id pub-id-type="pmcid-ver">PMC13643671.1</article-id><article-id pub-id-type="pmcaid">13643671</article-id><article-id pub-id-type="pmcaiid">13643671</article-id><article-id pub-id-type="pmid">42535405</article-id><article-id pub-id-type="doi">10.1111/vsu.70135</article-id><article-id pub-id-type="publisher-id">VSU70135</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Clinical Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Clinical Research</subject></subj-group></article-categories><title-group><article-title>Computed tomography versus magnetic resonance imaging for the perioperative management of acute thoracolumbar intervertebral disc extrusion in non‐ambulatory chondrodystrophic dogs</article-title><alt-title alt-title-type="left-running-head">Low and Markovic</alt-title></title-group><contrib-group><contrib id="vsu70135-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Low</surname><given-names initials="D">Daniel</given-names></name><degrees>BVetMed, CertAVP(GSAS), PGCertVPS, MRCVS</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0215-4997</contrib-id><xref rid="vsu70135-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="vsu70135-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>daniel.kuan.chong.low@gmail.com</email></address></contrib><contrib id="vsu70135-cr-0002" contrib-type="author"><name name-style="western"><surname>Markovic</surname><given-names initials="A">Andrea</given-names></name><degrees>DVM, CertAVP, PGCertVPS, MRCVS</degrees><xref rid="vsu70135-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="vsu70135-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Swift Referrals</institution>
+<city>Wetherby</city>
+<country country="GB">UK</country>
+</aff><aff id="vsu70135-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>frank. Pet Surgeons</institution>
+<city>Leeds</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Daniel Low, Swift Referrals, Unit 706 Ave E W, Wetherby LS23 7GA, UK.<break/>
+Email: <email>daniel.kuan.chong.low@gmail.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>31</day><month>7</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>10</month><year>2026</year></pub-date><volume>55</volume><issue seq="50">7</issue><issue-id pub-id-type="pmc-issue-id">522917</issue-id><issue-id pub-id-type="doi">10.1111/vsu.v55.7</issue-id><fpage>1198</fpage><lpage>1211</lpage><history><date date-type="rev-recd"><day>29</day><month>5</month><year>2026</year></date><date date-type="received"><day>14</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>10</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-19 21:05:44.597"><day>19</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Surgery</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Surgeons.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VSU-55-1198.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VSU-55-1198.pdf"/><abstract><title>Abstract</title><sec id="vsu70135-sec-0001"><title>Objective</title><p>To determine whether perioperative management guided by conditional computed tomography‐myelography (C‐CTM) is non‐inferior to magnetic resonance imaging (MRI) regarding functional outcome for acute thoracolumbar intervertebral disc extrusion (IVDE) in non‐ambulatory chondrodystrophic dogs.</p></sec><sec id="vsu70135-sec-0002"><title>Study design</title><p>Quasi‐randomized natural experiment utilizing unscheduled MRI downtime as an exogenous instrument.</p></sec><sec id="vsu70135-sec-0003"><title>Sample population</title><p>A total of 560 client‐owned dogs (MRI, 518 dogs; C‐CTM, 42 dogs).</p></sec><sec id="vsu70135-sec-0004"><title>Methods</title><p>A retrospective cohort study was conducted. The primary outcome was recovery of ambulation, analyzed with intention‐to‐treat (ITT) and per‐protocol (PP) principles with a prespecified non‐inferiority margin of −12%. Secondary outcomes included safety events (postoperative neurologic deterioration, progressive myelomalacia, major complications) and time‐adjusted treatment costs.</p></sec><sec id="vsu70135-sec-0005"><title>Results</title><p>C‐CTM was non‐inferior to MRI for recovery of ambulation in both ITT (risk difference + 6.5%, 95% CI: −2.7%–15.7%, one‐sided <italic toggle="no">p</italic> &lt; .001) and PP analyses (risk difference + 2.5%, 95% CI: −7.3%–12.2%, one‐sided <italic toggle="no">p</italic> &lt; .001). There was no difference in rates of postoperative neurologic deterioration, progressive myelomalacia, or major complications. Total treatment costs and imaging costs were significantly lower for C‐CTM (<italic toggle="no">p</italic> &lt; .01). There was no difference in non‐imaging costs between groups.</p></sec><sec id="vsu70135-sec-0006"><title>Conclusion</title><p>In non‐ambulatory chondrodystrophic dogs with acute thoracolumbar IVDE, C‐CTM is non‐inferior to MRI for recovery of ambulation with a similar safety profile, at significantly lower cost.</p></sec><sec id="vsu70135-sec-0007"><title>Clinical significance</title><p>In dogs with a high pretest probability of acute thoracolumbar IVDE, routine use of MRI may not be justified given the comparable clinical outcomes and lower treatment costs achieved with C‐CTM.</p></sec></abstract><counts><fig-count count="1"/><table-count count="5"/><page-count count="14"/><word-count count="8900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>October 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:07.10.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="vsu70135-body-0001"><sec id="vsu70135-sec-0008"><label>1</label><title>INTRODUCTION</title><p>Thoracolumbar intervertebral disc extrusion (IVDE) is a leading cause of acute paraparesis or paraplegia in dogs.<xref rid="vsu70135-bib-0001" ref-type="bibr">1</xref>, <xref rid="vsu70135-bib-0002" ref-type="bibr">2</xref> Cross‐sectional imaging techniques such as non‐contrast computed tomography (CT), CT‐myelography, and magnetic resonance imaging (MRI), are all reasonable for diagnosis and treatment planning.<xref rid="vsu70135-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Non‐contrast CT is most sensitive in chondrodystrophic dogs with mineralized extruded disc material, with the benefit of shorter scan times and wider availability.<xref rid="vsu70135-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> CT‐myelography may be required to demonstrate extradural compression if non‐contrast CT is non‐diagnostic, with this procedure having been associated with post‐myelography adverse events.<xref rid="vsu70135-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> MRI is regarded as the reference standard for imaging canine intervertebral disc disease,<xref rid="vsu70135-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> but is disadvantaged by prolonged scan times and is less accessible to pet owners because of the resultant increase in costs.<xref rid="vsu70135-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p><p>Parry and others<xref rid="vsu70135-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> performed a retrospective comparison of myelography and MRI in dogs with acute thoracolumbar myelopathy and did not observe any clinical benefit with the use of MRI. A prospective comparison of CT and MRI for planning of decompressive hemilaminectomy has been performed, although evaluation of clinical outcomes was not within the scope of the study.<xref rid="vsu70135-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> MRI may be useful in guiding treatment decisions regarding durotomy,<xref rid="vsu70135-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> though the role of durotomy remains far from definitive.<xref rid="vsu70135-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Beyond diagnosis and treatment planning, MRI has been promoted for its prognostic potential especially for deep‐pain‐negative dogs with severe acute spinal cord injury, however evidence linking imaging biomarkers to clinically meaningful outcomes remains inconsistent. Several studies report that the presence of T2‐weighted intramedullary hyperintensity is associated with postoperative functional outcome<xref rid="vsu70135-bib-0010" ref-type="bibr">10</xref>, <xref rid="vsu70135-bib-0011" ref-type="bibr">11</xref>, <xref rid="vsu70135-bib-0012" ref-type="bibr">12</xref> but other studies have not replicated these findings.<xref rid="vsu70135-bib-0013" ref-type="bibr">13</xref>, <xref rid="vsu70135-bib-0014" ref-type="bibr">14</xref>, <xref rid="vsu70135-bib-0015" ref-type="bibr">15</xref> Certain MRI biomarkers have been associated with risk of progressive myelomalacia (PMM) but existing studies are limited by small case numbers and the inconsistent timing of image acquisition.<xref rid="vsu70135-bib-0016" ref-type="bibr">16</xref>, <xref rid="vsu70135-bib-0017" ref-type="bibr">17</xref>, <xref rid="vsu70135-bib-0018" ref-type="bibr">18</xref> This makes it challenging to establish a relationship between MRI biomarkers and risk of PMM, as the natural progression of acute severe spinal cord injury is also poorly understood.<xref rid="vsu70135-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> The choice of imaging modality has no direct influence on biological recovery but may affect outcomes indirectly through its impact on surgical planning and clinical decision‐making.</p><p>In dogs with thoracolumbar myelopathy, the use of CT as a first‐line imaging modality is appropriate<xref rid="vsu70135-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> but in the last decade, the use of MRI to manage acute thoracolumbar IVDE is becoming increasingly widespread in specialty practice, with a shift to almost exclusive use of MRI by neurologists and increasing routine use of MRI by surgeons.<xref rid="vsu70135-bib-0001" ref-type="bibr">1</xref>, <xref rid="vsu70135-bib-0021" ref-type="bibr">21</xref> The reasons for this shift are likely multifactorial with the perception that MRI the additional information offered by MRI improves outcomes being a contributing factor. Despite this shift, there is a remarkable lack of evidence directly comparing clinical outcomes in dogs imaged with CT or MRI, with serious implications regarding access to care if MRI is prioritized as a first‐line imaging modality.<xref rid="vsu70135-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</p><p>This study aimed to perform a non‐inferiority comparison of CT versus MRI for the perioperative management of acute thoracolumbar IVDE in non‐ambulatory chondrodystrophic dogs. The primary null hypothesis was that perioperative management guided by CT would result in a lower rate of recovery of ambulation than MRI‐guided management by more than the pre‐specified non‐inferiority margin. A secondary analysis of safety compared the risk of postoperative neurologic deterioration, development of PMM, and risk of postoperative complications. Finally, a comparative analysis of imaging and total treatment costs was performed.</p></sec><sec sec-type="methods" id="vsu70135-sec-0009"><label>2</label><title>METHODS</title><sec id="vsu70135-sec-0010"><label>2.1</label><title>Study design</title><p>This study was reported in accordance with the “Transparent Reporting of Evaluations with Nonrandomized Designs” statement (Data S1).<xref rid="vsu70135-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> All data in this study was obtained retrospectively from a single referral hospital in the United Kingdom with written client consent granting permission for the anonymized use of clinical data for research purposes. A natural experiment was conducted whereby unscheduled MRI scanner downtime was used as an exogenous instrument allocating dogs to conditional CT‐myelography (C‐CTM) in a quasi‐randomized fashion. At the authors' institution, MRI is the default imaging modality for dogs with acute thoracolumbar myelopathy. During periods of unscheduled MRI scanner downtime, C‐CTM was performed instead.<xref rid="vsu70135-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</p><p>The flow of dogs through screening, exclusion, and analysis is detailed in Figure <xref rid="vsu70135-fig-0001" ref-type="fig">1</xref>. Initial screening criteria aimed to identify chondrodystrophic dogs with a clinical<xref rid="vsu70135-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> or cross‐sectional imaging<xref rid="vsu70135-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> diagnosis of acute thoracolumbar IVDE, defined as clinical signs &lt;10 days in duration.<xref rid="vsu70135-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Chondrodystrophic dogs were defined according to previous studies.<xref rid="vsu70135-bib-0027" ref-type="bibr">27</xref>, <xref rid="vsu70135-bib-0028" ref-type="bibr">28</xref> From the screened population, dogs were excluded if they were ambulatory, managed conservatively without imaging, or euthanized without imaging. All MRI studies were acquired with a Siemens Aera 1.5‐Tesla (Munich, Germany). A minimum of T2‐weighted sagittal and T2‐weighted transverse sequences with slice thickness of 2.5 mm and field of view of 2.75 mm were obtained, with additional sequences at the discretion of the attending surgeon. All CT studies were performed using a General Electric Optima CT660 128‐slice (Boston, Massachusetts) with slice thickness of 1.25 mm, and reconstructed with standard bone and soft tissue algorithms. When indicated, myelography using 0.2–0.3 mL/kg iohexol (Omnipaque 240 mg iodine/ml; GE Healthcare, Chicago, Illinois) was performed in the same anesthetic episode, via cisternal or lumbar puncture. All imaging studies were performed under general anesthesia. Qualitative validity of quasi‐randomization was established through review of MRI service logs and corroboration with clinical records, to verify that CT and CT‐myelography were performed due to MRI scanner downtime and not for other reasons. All remaining dogs constituted the intention‐to‐treat (ITT) population. The ITT population included dogs that were conservatively managed after imaging, that were euthanized after imaging, and that underwent decompressive surgery. Dogs undergoing decompressive surgery which did not have outcome data available were analyzed within the ITT group only. Dogs within the ITT group either underwent MRI by default (ITT‐MRI) or were quasi‐randomized to C‐CTM during MRI downtime (ITT‐CT). The per‐protocol (PP) population was a subset of the ITT population, restricted to dogs that underwent decompressive hemilaminectomy and which had outcome data available. Dogs within the PP group either underwent MRI by default (PP‐MRI) or were quasi‐randomized to C‐CTM during MRI downtime (PP‐CT). Dogs experiencing multiple discrete episodes of IVDE were included more than once if full functional recovery occurred between episodes. Each episode was treated as an independent clinical event. In dogs undergoing surgical management of acute thoracolumbar IVDE, standard decompressive hemilaminectomy was performed, with adjunctive procedures such as fenestration or durotomy performed at the attending surgeon's discretion. Dogs were hospitalized postoperatively for multimodal analgesia with opioids, non‐steroidal anti‐inflammatory drugs, paracetamol, and gabapentin, and for bladder management. Dogs were discharged with multimodal oral analgesia with non‐steroidal anti‐inflammatory drugs, paracetamol, and gabapentin, and with instructions for 6 weeks of cage rest.</p><fig position="float" fig-type="FIGURE" id="vsu70135-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Flow diagram of initial screening, quasi‐randomization, progression through the intention‐to‐treat and per‐protocol analyses, and exclusions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VSU-55-1198-g001.webp"/></fig></sec><sec id="vsu70135-sec-0011"><label>2.2</label><title>Data extraction and outcome definition</title><p>Retrospective data extraction was performed via manual search of electronic health records and practice management invoice records from 2019 to 2025. Neurologic grade at presentation was assessed according to the ascending modified Frankel score; ambulatory status was based on functional clinical assessment, as determined by the managing clinician.<xref rid="vsu70135-bib-0019" ref-type="bibr">19</xref>, <xref rid="vsu70135-bib-0029" ref-type="bibr">29</xref> Preoperative clinical data collected included imaging modality, neurologic grade, attending surgeon, surgeon type (diplomate, resident under direct supervision, or non‐boarded clinician), signalment, bodyweight, time from onset of clinical signs to surgery, time from referral consultation to surgery, craniocaudal extent of hemilaminectomy (recorded as the number of articular facets removed), use of fenestration and number of intervertebral discs fenestrated, and the use and extent of durotomy. Postoperative clinical data collected included myelography‐related adverse events, postoperative neurologic grade to assess for postoperative neurologic deterioration, postoperative complications, time to follow‐up, and method of follow‐up. Specific complications recorded included the need for revision decompressive surgery, development of PMM, and death or euthanasia unrelated to PMM. Revision decompressive surgery was defined as re‐operation within 28 days as a result of de novo or residual extradural compression at the same site. The invoiced costs of diagnostic imaging and the total cost of treatment of the IVDE episode were collected from the practice management system.</p><p>Recovery of ambulation was defined as the primary outcome, defined as functional recovery. Outcome data was obtained at a minimum of 28 days via follow‐up neurologic examination or via remote video assessment. Secondary safety outcomes were included to evaluate whether differences in imaging‐derived information may be associated with differences in downstream clinical decision‐making, including surgical planning, treatment selection, and the use of adjunctive procedures. Three categories of secondary safety outcomes were analyzed, (1) postoperative neurologic deterioration, (2) development of PMM, and (3) postoperative complications. Postoperative neurologic deterioration was defined as an increase in one or more neurologic grades on the modified Frankel scale. Progressive myelomalacia was diagnosed with compatible clinical signs.<xref rid="vsu70135-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Postoperative complications were analyzed as a composite of the need for revision decompressive surgery, development of PMM, and death or euthanasia unrelated to PMM. Postoperative complications were collected up until the point of follow‐up assessment. Invoiced costs from the practice management system were compared between groups. Total treatment costs, total diagnostic imaging costs, and total non‐imaging treatment costs in pounds sterling were separately analyzed.</p></sec><sec id="vsu70135-sec-0012"><label>2.3</label><title>Statistical analysis</title><p>Based on a power calculation with expected proportions of 0.90, an allocation ratio of 10, a one‐sided alpha of 2.5%, a non‐inferiority margin of −12%, and study power of 80% for the primary outcome, a minimum group size of 41 dogs was required. The time from onset of signs to surgery and time from presentation to surgery were compared between groups using the Wilcoxon rank‐sum test. Quasi‐randomization was quantitatively validated by comparing baseline covariates between C‐CTM and MRI groups by calculating the standardized mean difference (SMD). Consistent with established convention, an SMD of &lt; 0.1 was taken as an indication of negligible difference between groups.<xref rid="vsu70135-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Robustness of primary analyses to potential unmeasured confounding was additionally assessed by the E‐value. The primary analysis tested non‐inferiority of C‐CTM to MRI in both ITT and PP groups, for recovery of ambulation using a −12% margin. Primary testing used unadjusted risk differences with supportive multivariable logistic regression adjusting for neurologic grade, surgeon type, and patient age. In ITT analysis only, robustness of findings was assessed through sensitivity analyses using (1) complete‐case analysis excluding dogs lost to follow‐up, and (2) additional adjustment for covariates with SMDs &gt; 0.1. In ITT analysis, dogs without outcome data were handled conservatively and considered as failures (did not recover ambulation) without complications (no postoperative neurologic deterioration, no PMM, and no postoperative complications). Secondary safety outcomes, including postoperative neurologic deterioration, development of PMM, and postoperative complications, were compared between groups with Fisher's exact test. Results of ITT and PP analysis were expressed as unadjusted risk differences and adjusted ORs, with associated 95% CIs. Subgroup analysis was performed on deep‐pain‐positive dogs as described above, to assess clinical outcomes in the deep‐pain‐positive subgroup where postoperative recovery rates are similar. To assess the impact of imaging modality on surgical planning, hemilaminectomy window size, fenestration variables, and durotomy variables were compared between groups using Wilcoxon rank‐sum tests for continuous variables and Fisher's exact tests for categorical variables. To assess the association between the use of same‐site fenestration and risk of revision decompressive surgery in the 28‐day follow‐up period, Fisher's exact test was used. Further sensitivity analysis for independence of observations was performed excluding further episodes from dogs contributing more than one episode.</p><p>Economic analysis was pre‐specified and contingent on non‐inferiority of the primary outcome. In the event that non‐inferiority was established for recovery of ambulation, a cost‐minimization analysis was planned. In the event that non‐inferiority was not established, a cost–benefit analysis was planned. To account for non‐clinical confounders such as inflation and fluctuating hospital pricing over the six‐year study period, a time‐adjusted cost analysis was performed. For each quarter, the quarter‐specific median cost of treatment was determined. The median value of the quarter‐specific median costs was defined as the reference and an adjustment factor applied, effectively scaling costs to the economic conditions of the reference period. Time‐adjusted total treatment costs, imaging costs, and non‐imaging costs were compared between groups using Wilcoxon rank‐sum tests.</p><p>Data normality was assessed with the Shapiro–Wilk test. Nonparametric data are expressed as median and interquartile range (IQR) and parametric data expressed as mean and SD. Statistical significance was defined as a <italic toggle="yes">p</italic>‐value of less than .05. All statistical analyses were performed with dplyr 1.1.4, tidyr 1.3.1, tableone 0.13.2, broom 1.0.10, tidyverse 2.0.0, and lubridate 1.9.4 in R version 4.5.2.<xref rid="vsu70135-bib-0031" ref-type="bibr">31</xref>, <xref rid="vsu70135-bib-0032" ref-type="bibr">32</xref>, <xref rid="vsu70135-bib-0033" ref-type="bibr">33</xref>, <xref rid="vsu70135-bib-0034" ref-type="bibr">34</xref>, <xref rid="vsu70135-bib-0035" ref-type="bibr">35</xref>, <xref rid="vsu70135-bib-0036" ref-type="bibr">36</xref>
+</p></sec></sec><sec sec-type="results" id="vsu70135-sec-0013"><label>3</label><title>RESULTS</title><sec id="vsu70135-sec-0014"><label>3.1</label><title>Study enrolment</title><p>Enrolment and exclusions are shown in Figure <xref rid="vsu70135-fig-0001" ref-type="fig">1</xref>. Initial screening identified consecutive records of 911 chondrodystrophic dogs presenting with clinical signs and a neurologic examination consistent with acute thoracolumbar IVDE. Dogs which were ambulatory (<italic toggle="yes">n</italic> = 308), imaged with CT but did not fulfill quasi‐randomization criteria (<italic toggle="yes">n</italic> = 9), managed conservatively without imaging (<italic toggle="yes">n</italic> = 27), or euthanized without imaging (<italic toggle="yes">n</italic> = 7) were excluded. Of the nine dogs imaged with CT not fulfilling quasi‐randomization criteria, owner preference was the recorded reason in seven dogs and the reason could not be verified in the other two dogs. Of the 27 dogs managed conservatively without imaging, 13 were neurologic grade 1, nine were neurologic grade 2, four were neurologic grade 3, and one was neurologic grade 4. Of the seven dogs euthanized without imaging, one was neurologic grade 2, one was neurologic grade 3, and five were neurologic grade 5.</p><p>After exclusions from initial screening, 560 non‐ambulatory chondrodystrophic dogs underwent cross‐sectional imaging and constituted the ITT group, with 518 dogs in ITT‐MRI and 42 dogs in ITT‐CT (non‐contrast CT, <italic toggle="yes">n</italic> = 29; CT‐myelogram, <italic toggle="yes">n</italic> = 13). Of these observations, 23 dogs (4.4% of observations) within ITT‐MRI had more than one episode of IVDE (two episodes, <italic toggle="yes">n</italic> = 21; three episodes, <italic toggle="yes">n</italic> = 2). Qualitative validity of quasi‐randomization in ITT‐CT was confirmed through review of MRI service logs and corroboration with clinical records. The attending surgeon was an ECVS diplomate in 163/560 (29.1%) dogs, a resident under direct supervision in 111/560 (19.8%) dogs, and a non‐boarded clinician in 286/560 (51.1%) dogs. Two dogs were managed conservatively after MRI; these dogs were neurologic grade 3 and neurologic grade 4 respectively. Five dogs were euthanized after MRI; one dog was neurologic grade 3 and four dogs were neurologic grade 5. In total, 511 dogs in ITT‐MRI underwent decompressive surgery; outcome data was unavailable for 30 of these dogs (neurologic grade 3, <italic toggle="yes">n</italic> = 11; neurologic grade 4, <italic toggle="yes">n</italic> = 14; neurologic grade 5, <italic toggle="yes">n</italic> = 5). No dogs in ITT‐CT underwent conservative management or were euthanized after CT. All 42 dogs in ITT‐CT underwent decompressive surgery; outcome data was unavailable for one dog (neurologic grade 3). After further exclusions, there were 481 dogs in PP‐MRI and 41 dogs in PP‐CT (non‐contrast CT, <italic toggle="yes">n</italic> = 28; CT‐myelogram, <italic toggle="yes">n</italic> = 13).</p></sec><sec id="vsu70135-sec-0015"><label>3.2</label><title>Clinical data and postoperative outcomes</title><p>Baseline characteristics of the ITT and PP groups are presented in Table <xref rid="vsu70135-tbl-0001" ref-type="table">1</xref>. Baseline covariate SMDs were &lt; 0.1 for all covariate comparisons except for sex and time from onset of clinical signs to surgery. Surgical treatments, representing perioperative decision‐making, were not significantly different between PP‐MRI and PP‐CT (Table <xref rid="vsu70135-tbl-0002" ref-type="table">2</xref>). There were no post‐myelographic adverse events recorded in the 13 dogs undergoing CT‐myelography. Postoperative neurologic deterioration was recorded in 61/481 (12.7%) dogs in PP‐MRI and 4/41 (9.8%) dogs in PP‐CT. Of dogs with postoperative neurologic deterioration, 24/61 (39.3%) dogs in PP‐MRI and 3/4 (75.0%) dogs in PP‐CT lost deep pain sensation.</p><table-wrap position="float" id="vsu70135-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline characteristics by imaging modality in ITT and PP groups, with ITT covariate SMDs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐MRI (<italic toggle="yes">n</italic> = 518)</th><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐CT (<italic toggle="yes">n</italic> = 42)</th><th align="left" valign="bottom" rowspan="1" colspan="1">SMD</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐MRI (<italic toggle="yes">n</italic> = 481)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐CT (<italic toggle="yes">n</italic> = 41)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age (years)</td><td align="left" valign="top" rowspan="1" colspan="1">4.8 (3.8–6.0)</td><td align="left" valign="top" rowspan="1" colspan="1">4.8 (3.8–6.1)</td><td align="left" valign="top" rowspan="1" colspan="1">0.015</td><td align="left" valign="top" rowspan="1" colspan="1">4.8 (3.8–6.0)</td><td align="left" valign="top" rowspan="1" colspan="1">4.8 (3.7–6.2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bodyweight (kg)</td><td align="left" valign="top" rowspan="1" colspan="1">8.5 (6.2–12.1)</td><td align="left" valign="top" rowspan="1" colspan="1">7.5 (5.8–12.5)</td><td align="left" valign="top" rowspan="1" colspan="1">0.041</td><td align="left" valign="top" rowspan="1" colspan="1">8.5 (6.2–12.2)</td><td align="left" valign="top" rowspan="1" colspan="1">7.5 (5.7–12.8)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Sex</td><td align="left" valign="top" rowspan="1" colspan="1">310 male (187 neutered)</td><td align="left" valign="top" rowspan="1" colspan="1">25 male (12 neutered)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>0.117</bold>
+</td><td align="left" valign="top" rowspan="1" colspan="1">288 male (174 neutered)</td><td align="left" valign="top" rowspan="1" colspan="1">25 male (12 neutered)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">208 female (137 neutered)</td><td align="left" valign="top" rowspan="1" colspan="1">17 female (10 neutered)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">193 female (130 neutered)</td><td align="left" valign="top" rowspan="1" colspan="1">16 female (9 neutered)</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Breed</td><td align="left" valign="top" rowspan="1" colspan="1">Dachshund (<italic toggle="yes">n</italic> = 244)</td><td align="left" valign="top" rowspan="1" colspan="1">Dachshund (<italic toggle="yes">n</italic> = 17)</td><td align="left" valign="top" rowspan="1" colspan="1">0.098</td><td align="left" valign="top" rowspan="1" colspan="1">Dachshund (<italic toggle="yes">n</italic> = 224)</td><td align="left" valign="top" rowspan="1" colspan="1">Dachshund (<italic toggle="yes">n</italic> = 16)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Crossbreed (<italic toggle="yes">n</italic> = 96)</td><td align="left" valign="top" rowspan="1" colspan="1">Crossbreed (<italic toggle="yes">n</italic> = 9)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Crossbreed (<italic toggle="yes">n</italic> = 91)</td><td align="left" valign="top" rowspan="1" colspan="1">Crossbreed (<italic toggle="yes">n</italic> = 9)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">French Bulldog (<italic toggle="yes">n</italic> = 92)</td><td align="left" valign="top" rowspan="1" colspan="1">French Bulldog (<italic toggle="yes">n</italic> = 5)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">French Bulldog (<italic toggle="yes">n</italic> = 85)</td><td align="left" valign="top" rowspan="1" colspan="1">French Bulldog (<italic toggle="yes">n</italic> = 5)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">English Cocker Spaniel (<italic toggle="yes">n</italic> = 32)</td><td align="left" valign="top" rowspan="1" colspan="1">English Cocker Spaniel (<italic toggle="yes">n</italic> = 2)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">English Cocker Spaniel (<italic toggle="yes">n</italic> = 29)</td><td align="left" valign="top" rowspan="1" colspan="1">English Cocker Spaniel (<italic toggle="yes">n</italic> = 2)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Others (<italic toggle="yes">n</italic> = 54)</td><td align="left" valign="top" rowspan="1" colspan="1">Others (<italic toggle="yes">n</italic> = 9)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Others (<italic toggle="yes">n</italic> = 52)</td><td align="left" valign="top" rowspan="1" colspan="1">Others (<italic toggle="yes">n</italic> = 9)</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Neurologic grade</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 3 (<italic toggle="yes">n</italic> = 273)</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 3 (<italic toggle="yes">n</italic> = 21)</td><td align="left" valign="top" rowspan="1" colspan="1">0.054</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 3 (<italic toggle="yes">n</italic> = 260)</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 3 (<italic toggle="yes">n</italic> = 20)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Grade 4 (<italic toggle="yes">n</italic> = 171)</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 4 (<italic toggle="yes">n</italic> = 16)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Grade 4 (<italic toggle="yes">n</italic> = 156)</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 4 (<italic toggle="yes">n</italic> = 16)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Grade 5 (<italic toggle="yes">n</italic> = 74)</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 5 (<italic toggle="yes">n</italic> = 5)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Grade 5 (<italic toggle="yes">n</italic> = 65)</td><td align="left" valign="top" rowspan="1" colspan="1">Grade 5 (<italic toggle="yes">n</italic> = 5)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Time from onset of signs to surgery (days)</td><td align="left" valign="top" rowspan="1" colspan="1">2.0 (2.0–3.0)</td><td align="left" valign="top" rowspan="1" colspan="1">2.0 (1.0–4.0)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>0.106</bold>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2.0 (2.0–3.0)</td><td align="left" valign="top" rowspan="1" colspan="1">2.0 (1.0–4.5)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Time from referral presentation to surgery (days)</td><td align="left" valign="top" rowspan="1" colspan="1">0.0 (0.0–1.0)</td><td align="left" valign="top" rowspan="1" colspan="1">0.0 (0.0–1.0)</td><td align="left" valign="top" rowspan="1" colspan="1">0.027</td><td align="left" valign="top" rowspan="1" colspan="1">0.0 (0.0–1.0)</td><td align="left" valign="top" rowspan="1" colspan="1">0.0 (0.0–1.0)</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Surgeon type</td><td align="left" valign="top" rowspan="1" colspan="1">ECVS diplomate (<italic toggle="yes">n</italic> = 150)</td><td align="left" valign="top" rowspan="1" colspan="1">ECVS diplomate (<italic toggle="yes">n</italic> = 13)</td><td align="left" valign="top" rowspan="1" colspan="1">0.013</td><td align="left" valign="top" rowspan="1" colspan="1">ECVS diplomate (<italic toggle="yes">n</italic> = 139)</td><td align="left" valign="top" rowspan="1" colspan="1">ECVS diplomate (<italic toggle="yes">n</italic> = 12)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Resident (<italic toggle="yes">n</italic> = 102)</td><td align="left" valign="top" rowspan="1" colspan="1">Resident (<italic toggle="yes">n</italic> = 9)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Resident (<italic toggle="yes">n</italic> = 95)</td><td align="left" valign="top" rowspan="1" colspan="1">Resident (<italic toggle="yes">n</italic> = 9)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Non‐boarded clinician (<italic toggle="yes">n</italic> = 266)</td><td align="left" valign="top" rowspan="1" colspan="1">Non‐boarded clinician (<italic toggle="yes">n</italic> = 20)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1">Non‐boarded clinician (<italic toggle="yes">n</italic> = 247)</td><td align="left" valign="top" rowspan="1" colspan="1">Non‐boarded clinician (<italic toggle="yes">n</italic> = 20)</td></tr></tbody></table><table-wrap-foot id="vsu70135-ntgp-0001"><fn id="vsu70135-note-0001"><p>
+<italic toggle="yes">Note</italic>: Covariates with SMD &gt; 0.1 highlighted in bold. Continuous data are presented as median (IQR). Categorical data reported as counts.</p></fn><fn id="vsu70135-note-0002"><p>Abbreviations: CT, computed tomography; ECVS, European College of Veterinary Surgeons; ITT, intention‐to‐treat; IQR, interquartile range; MRI, magnetic resonance imaging; PP, per‐protocol; SMD, standardized mean difference.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="vsu70135-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Summary of surgical treatments performed in PP‐MRI and PP‐CT groups.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐MRI (<italic toggle="yes">n</italic> = 481)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐CT (<italic toggle="yes">n</italic> = 41)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody valign="top"><tr><td colspan="4" align="left" valign="top" rowspan="1">Hemilaminectomy spaces</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Number of articular facets removed</td><td align="left" valign="top" rowspan="1" colspan="1">1.0 (1.0–2.0)</td><td align="left" valign="top" rowspan="1" colspan="1">1.0 (1.0–1.5)</td><td align="left" valign="top" rowspan="1" colspan="1">.551</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Single‐level decompression</td><td align="left" valign="top" rowspan="1" colspan="1">344 (71.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">31 (75.6%)</td><td rowspan="2" align="left" valign="top" colspan="1">.718</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Multi‐level decompression</td><td align="left" valign="top" rowspan="1" colspan="1">137 (28.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">10 (24.4%)</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Adjunctive procedures</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Fenestration performed</td><td align="left" valign="top" rowspan="1" colspan="1">157 (32.6%)</td><td align="left" valign="top" rowspan="1" colspan="1">10 (24.4%)</td><td align="left" valign="top" rowspan="1" colspan="1">.745</td></tr><tr><td rowspan="4" align="left" style="padding-left:10%" valign="top" colspan="1">Number of discs fenestrated</td><td align="left" valign="top" rowspan="1" colspan="1">0 discs: 324 (67.4%)</td><td align="left" valign="top" rowspan="1" colspan="1">0 discs: 31 (75.6%)</td><td rowspan="4" align="left" valign="top" colspan="1">.287</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1 disc: 128 (26.6%)</td><td align="left" valign="top" rowspan="1" colspan="1">1 disc: 8 (19.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2 discs: 23 (4.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">2 discs: 2 (4.9%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">≥3 discs: 6 (1.2%)</td><td align="left" valign="top" rowspan="1" colspan="1">≥3 discs: 0 (0%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Durotomy performed</td><td align="left" valign="top" rowspan="1" colspan="1">6 (1.2%)</td><td align="left" valign="top" rowspan="1" colspan="1">1 (2.4%)</td><td align="left" valign="top" rowspan="1" colspan="1">.438</td></tr><tr><td rowspan="4" align="left" style="padding-left:10%" valign="top" colspan="1">Vertebral body lengths of durotomy</td><td align="left" valign="top" rowspan="1" colspan="1">None: 475 (98.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">None: 40 (97.6%)</td><td rowspan="4" align="left" valign="top" colspan="1">.530</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1 body: 4 (0.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">1 body: 1 (2.4%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2 bodies: 1 (0.2%)</td><td align="left" valign="top" rowspan="1" colspan="1">2 bodies: 0 (0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">≥3 bodies: 1 (0.2%)</td><td align="left" valign="top" rowspan="1" colspan="1">≥3 bodies: 0 (0%)</td></tr></tbody></table><table-wrap-foot id="vsu70135-ntgp-0002"><fn id="vsu70135-note-0003"><p>
+<italic toggle="yes">Note</italic>: Continuous data are presented as median (IQR). Categorical data reported as counts (percentages).</p></fn><fn id="vsu70135-note-0004"><p>Abbreviations: CT, computed tomography; IQR, interquartile range; MRI, magnetic resonance imaging; PP, per‐protocol.</p></fn></table-wrap-foot></table-wrap><p>Follow‐up was obtained at a median of 46 days (IQR: 39–64 days) in PP‐MRI and 43 days (IQR: 36–60.5 days) in PP‐CT. Follow‐up was via neurologic examination in 350/481 (72.8%) dogs and remotely in 131/481 (27.2%) dogs in PP‐MRI. Follow‐up was via neurologic examination in 24/41 (58.5%) dogs and remotely in 17/41 (41.5%) dogs in PP‐CT. Rates of recovery of ambulation across neurologic grades and between the ITT and PP groups are presented in Table <xref rid="vsu70135-tbl-0003" ref-type="table">3</xref>. The rate of PMM was 15/481 (3.1%) dogs in PP‐MRI and 0/41 (0.0%) dogs in PP‐CT. There were 35/481 (7.3%) postoperative complications in PP‐MRI; these included revision decompressive surgery in 20 dogs, PMM in 15 dogs, and death or euthanasia unrelated to PMM in seven dogs, with some dogs having more than one complication. There were 2/41 (4.9%) postoperative complications in PP‐CT; both were revision decompressive surgeries, with no dogs developing PMM or experiencing death or euthanasia in the follow‐up period. Performing same‐site fenestration was not associated with the risk of revision decompressive surgery in the 28‐day follow‐up period (OR 1.78, 95% CI: 0.638–4.83, <italic toggle="yes">p</italic> = .225).</p><table-wrap position="float" id="vsu70135-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Rates of recovery of ambulation in ITT and PP groups, reported as counts (percentages).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐MRI (<italic toggle="yes">n</italic> = 518)</th><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐CT (<italic toggle="yes">n</italic> = 42)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐MRI (<italic toggle="yes">n</italic> = 481)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐CT (<italic toggle="yes">n</italic> = 41)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Neurologic grade 3</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">252/273 (92.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20/21 (95.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">252/260 (96.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20/20 (100.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neurologic grade 4</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">147/171 (86.0%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">15/16 (93.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">147/156 (94.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">15/16 (93.8%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neurologic grade 5</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">35/74 (47.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3/5 (60.0%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">35/65 (53.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3/5 (60.0%)</td></tr></tbody></table><table-wrap-foot id="vsu70135-ntgp-0003"><fn id="vsu70135-note-0005"><p>Abbreviations: CT, computed tomography; ITT, intention‐to‐treat; MRI, magnetic resonance imaging; PP, per‐protocol.</p></fn></table-wrap-foot></table-wrap></sec><sec id="vsu70135-sec-0016"><label>3.3</label><title>
+<styled-content style="fixed-case" toggle="no">ITT</styled-content> and <styled-content style="fixed-case" toggle="no">PP</styled-content> analyses</title><p>Analyses and effect sizes are presented in Table <xref rid="vsu70135-tbl-0004" ref-type="table">4</xref>. In ITT analysis, C‐CTM was non‐inferior to MRI for recovery of ambulation (unadjusted risk difference + 6.5%, 95% CI: −2.7%–15.7%, one‐sided <italic toggle="yes">p</italic> &lt; .001), exceeding the −12% pre‐specified non‐inferiority margin. The non‐inferiority finding was unchanged after multivariable adjustment (adjusted OR 1.41, 95% CI: 0.41–6.66; <italic toggle="yes">p</italic> = .617). This finding was robust to sensitivity analyses adjusting for sex and time‐to‐surgery covariates (adjusted OR 1.57, 95% CI: 0.45–7.62) and complete‐case multivariable analysis (adjusted OR 1.41, 95% CI: 0.41–6.66). Safety profiles between ITT‐MRI and ITT‐CT were comparable, with no significant differences in rates of postoperative neurologic deterioration, PMM, or postoperative complications.</p><table-wrap position="float" id="vsu70135-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Summary of postoperative outcomes and safety data in ITT and PP groups, with unadjusted and adjusted effect sizes and associated <italic toggle="no">p</italic>‐values.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐MRI (<italic toggle="yes">n</italic> = 518)</th><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐CT (<italic toggle="yes">n</italic> = 42)</th><th colspan="2" align="left" valign="bottom" rowspan="1">ITT effect size (95% CI)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐MRI (<italic toggle="yes">n</italic> = 481)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐CT (<italic toggle="yes">n</italic> = 41)</th><th colspan="2" align="left" valign="bottom" rowspan="1">PP effect size (95% CI)</th></tr></thead><tbody valign="top"><tr><td colspan="9" align="left" valign="top" rowspan="1">Primary outcome</td></tr><tr><td rowspan="2" align="left" style="padding-left:10%" valign="top" colspan="1">Recovery of ambulation</td><td rowspan="2" align="left" valign="top" colspan="1">434/518 (83.8%)</td><td rowspan="2" align="left" valign="top" colspan="1">38/42 (90.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference + 6.5% (95% CI: −2.7%–15.7%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>One‐sided <italic toggle="yes">p</italic> &lt; .001</bold>
+</td><td rowspan="2" align="left" valign="top" colspan="1">434/481 (90.2%)</td><td rowspan="2" align="left" valign="top" colspan="1">38/41 (92.7%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference + 2.5% (95% CI: −7.3%–12.2%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>One‐sided <italic toggle="yes">p</italic> &lt; .001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Adjusted odds ratio 1.41 (95% CI: 0.41–6.66)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .617</td><td align="left" valign="top" rowspan="1" colspan="1">Adjusted odds ratio 1.33 (95% CI: 0.385–6.32)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .681</td></tr><tr><td colspan="9" align="left" valign="top" rowspan="1">Secondary safety outcomes</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">All postoperative neurologic deterioration</td><td align="left" valign="top" rowspan="1" colspan="1">61/518 (11.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">4/42 (9.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference − 2.3% (95% CI: −12.8%–8.3%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .851</td><td align="left" valign="top" rowspan="1" colspan="1">61/481 (12.7%)</td><td align="left" valign="top" rowspan="1" colspan="1">4/41 (9.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference − 2.9% (95% CI: −12.5%–6.6%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .805</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Severe neurologic deterioration (loss of deep pain sensation)</td><td align="left" valign="top" rowspan="1" colspan="1">24/518 (4.6%)</td><td align="left" valign="top" rowspan="1" colspan="1">3/42 (7.1%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference 2.5% (95% CI: −6.8%–11.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .722</td><td align="left" valign="top" rowspan="1" colspan="1">24/481 (5.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">3/41 (7.3%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference 2.3% (95% CI: −5.9%– 10.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .461</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">PMM</td><td align="left" valign="top" rowspan="1" colspan="1">15/518 (2.9%)</td><td align="left" valign="top" rowspan="1" colspan="1">0/42 (0.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference − 2.9% (95% CI: −5.6%–0.2%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .535</td><td align="left" valign="top" rowspan="1" colspan="1">15/481 (3.1%)</td><td align="left" valign="top" rowspan="1" colspan="1">0/41 (0.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference − 3.1% (95% CI: −4.7% to −1.6%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .621</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Postoperative complications</td><td align="left" valign="top" rowspan="1" colspan="1">35/518 (6.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">2/42 (4.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference − 2% (95% CI: −10.1%–6.1%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .859</td><td align="left" valign="top" rowspan="1" colspan="1">35/481 (7.3%)</td><td align="left" valign="top" rowspan="1" colspan="1">2/41 (4.9%)</td><td align="left" valign="top" rowspan="1" colspan="1">Risk difference − 2.4% (95% CI: −9.4%–4.6%)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .758</td></tr></tbody></table><table-wrap-foot id="vsu70135-ntgp-0004"><fn id="vsu70135-note-0006"><p>
+<italic toggle="yes">Note</italic>: Unadjusted risk differences (95% CI) and adjusted OR (95% CI) expressed for CT group relative to MRI group. Categorical data reported as numbers (percentage). Statistical significance was defined as a <italic toggle="yes">p</italic>‐value of less than .05 (in bold).</p></fn><fn id="vsu70135-note-0007"><p>Abbreviations: CT, computed tomography; ITT, intention‐to‐treat; MRI, magnetic resonance imaging; PMM, progressive myelomalacia; PP, per‐protocol.</p></fn></table-wrap-foot></table-wrap><p>In PP analysis, C‐CTM was non‐inferior to MRI for recovery of ambulation (unadjusted risk difference + 2.5%, 95% CI: −7.3%–12.2%, one‐sided <italic toggle="yes">p</italic> &lt; .001), exceeding the −12% pre‐specified non‐inferiority margin. The non‐inferiority finding was unchanged after multivariable adjustment (adjusted OR 1.33, 95% CI: 0.385–6.32; <italic toggle="yes">p</italic> = .681). Safety profiles between PP‐MRI and PP‐CT were comparable, with no significant differences in rates of postoperative neurologic deterioration, PMM, or postoperative complications.</p><p>In PP subgroup analysis of non‐ambulatory deep‐pain‐positive dogs (<italic toggle="yes">n</italic> = 452), C‐CTM was non‐inferior to MRI for recovery of ambulation (unadjusted risk difference + 1.3%, 95% CI: −4.4%–7.0%, one‐sided <italic toggle="yes">p</italic> &lt; .001). Safety profiles between the PP subgroups of non‐ambulatory deep‐pain‐positive dogs were comparable, with no significant differences in rates of postoperative neurologic deterioration, PMM, or postoperative complications.</p><p>E‐value analysis for the primary outcome (adjusted OR = 1.41) yielded an E‐value of 1.66, indicating that unmeasured confounders would need risk ratios of at least 1.66 with both imaging exposure and outcome to fully explain away the observed treatment effect. Sensitivity analysis excluding second or further episodes showed no change to ITT and PP results.</p></sec><sec id="vsu70135-sec-0017"><label>3.4</label><title>Time‐adjusted economic analysis</title><p>Given the non‐inferiority established in both ITT and PP analyses, cost‐minimization analysis was performed (Table <xref rid="vsu70135-tbl-0005" ref-type="table">5</xref>). C‐CTM had significantly lower total treatment costs compared to MRI in both ITT (<italic toggle="yes">p</italic> = .006) and PP (<italic toggle="yes">p</italic> = .005) comparisons, and lower imaging costs in both ITT (<italic toggle="yes">p</italic> &lt; .001) and PP (<italic toggle="yes">p</italic> &lt; .001) comparisons. Non‐imaging costs were not different between ITT (<italic toggle="yes">p</italic> = .124) and PP (<italic toggle="yes">p</italic> = .133) comparisons.</p><table-wrap position="float" id="vsu70135-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Summary of time‐adjusted imaging costs, non‐imaging costs, and total treatment costs between ITT and PP groups, in pounds sterling.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐MRI (<italic toggle="yes">n</italic> = 518)</th><th align="left" valign="bottom" rowspan="1" colspan="1">ITT‐CT (<italic toggle="yes">n</italic> = 42)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐MRI (<italic toggle="yes">n</italic> = 481)</th><th align="left" valign="bottom" rowspan="1" colspan="1">PP‐CT (<italic toggle="yes">n</italic> = 41)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Imaging costs</td><td align="left" valign="top" rowspan="1" colspan="1">2117.59 (1741.5–2117.59)</td><td align="left" valign="top" rowspan="1" colspan="1">1085.40 (1026–1259.29)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic> &lt; .001</bold>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1960.74 (1772.69–2148.79)</td><td align="left" valign="top" rowspan="1" colspan="1">1005 (967–1043)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic> &lt; .001</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Non‐imaging costs</td><td align="left" valign="top" rowspan="1" colspan="1">6241.67 (5854.34–6508.51)</td><td align="left" valign="top" rowspan="1" colspan="1">6568.44 (4899–7515.01)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .124</td><td align="left" valign="top" rowspan="1" colspan="1">6253.54 (5926.45–6580.63)</td><td align="left" valign="top" rowspan="1" colspan="1">6568.44 (5260.44–7876.44)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> = .133</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Total treatment costs</td><td align="left" valign="top" rowspan="1" colspan="1">8250 (7572.76–8500)</td><td align="left" valign="top" rowspan="1" colspan="1">8176.61 (6000–8500)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic> = .006</bold>
+</td><td align="left" valign="top" rowspan="1" colspan="1">8250 (7803.13–8696.87)</td><td align="left" valign="top" rowspan="1" colspan="1">7518.44 (6268.44–8768.44)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<bold>
+<italic toggle="yes">p</italic> = .005</bold>
+</td></tr></tbody></table><table-wrap-foot id="vsu70135-ntgp-0005"><fn id="vsu70135-note-0008"><p>
+<italic toggle="yes">Note</italic>: Continuous data are presented as median (IQR). Statistical significance was defined as a <italic toggle="yes">p</italic>‐value of less than .05 (in bold).</p></fn><fn id="vsu70135-note-0009"><p>Abbreviations: CT, computed tomography; IQR, interquartile range; ITT, intention‐to‐treat; MRI, magnetic resonance imaging; PP, per‐protocol.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion" id="vsu70135-sec-0018"><label>4</label><title>DISCUSSION</title><p>This quasi‐randomized natural experiment demonstrated that C‐CTM was non‐inferior to MRI for perioperative management of non‐ambulatory chondrodystrophic dogs with acute thoracolumbar IVDE, with regards to the primary outcome of recovery of ambulation, and the primary null hypothesis was rejected. There was no difference in safety profile between C‐CTM and MRI. Total treatment costs and imaging costs were significantly lower with C‐CTM.</p><p>This study addresses a critical evidence gap in veterinary neurosurgery. Despite the increasing adoption of MRI over the past decade, there is no evidence showing that the use of MRI leads to better clinical outcomes.<xref rid="vsu70135-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> The only other comparative outcomes study in canine spinal disease compared myelography to MRI in dogs with acute thoracolumbar myelopathy (over 80% of which were due to disc disease),<xref rid="vsu70135-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> with limited relevance to current practice because of the declining use of myelography. This study replicates their findings and once again shows that the use of MRI reliably escalates costs without an associated improvement in patient‐centered outcomes. This study compares MRI to C‐CTM and provides contemporary evidence that clinical outcomes remain equivalent in this specific, surgically relevant population of non‐ambulatory chondrodystrophic dogs. In light of ongoing concerns regarding the cost of veterinary care,<xref rid="vsu70135-bib-0037" ref-type="bibr">37</xref>, <xref rid="vsu70135-bib-0038" ref-type="bibr">38</xref>, <xref rid="vsu70135-bib-0039" ref-type="bibr">39</xref> prioritizing MRI in non‐ambulatory chondrodystrophic dogs as an aggregate group may not be justified and may represent an unnecessary barrier to accessing care.</p><p>A retrospective observational study comparing MRI versus C‐CTM would be inevitably confounded by clinician selection bias, making it difficult to separate the effect of imaging from other factors influencing choice of imaging modality.<xref rid="vsu70135-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> To address this limitation, this study used a natural experiment design with MRI downtime as an exogenous instrument allocating dogs to C‐CTM. Natural experiments are a hybrid of observational studies and randomized trials, filling evidence gaps where randomization is ethically or logistically challenging.<xref rid="vsu70135-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> This study's results relied on the assumption that MRI downtime is a truly exogenous instrument allocating dogs to C‐CTM. Scanner downtime has not been previously used as a quasi‐randomization tool in human or veterinary medicine, nor has a natural experiment been conducted in small animal surgery. Parry and others<xref rid="vsu70135-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> utilized an exogenous factor, the variable availability of mobile MRI, in their retrospective comparison of MRI versus myelography, although their study was not explicitly designed as a natural experiment. In this study, we verified instrument validity qualitatively through corroboration of MRI service logs and clinical records, and quantitatively through assessment of baseline covariate balance. Standardized mean differences between ITT groups showed good to excellent covariate balance, and there was no evidence that the ITT‐CT group was systematically different to the ITT‐MRI group. Where minor imbalances were found in two covariates, multivariable regression in sensitivity analyses showed that these imbalances did not affect results. The robustness of the primary analysis is further supported by sensitivity analysis for unmeasured confounding. The E‐value of 1.66 showed that to negate the observed treatment effect, an unmeasured confounder would need to be strongly associated with both allocation to C‐CTM and recovery of ambulation by risk ratios of at least 1.66 each. In conjunction with the observed balance in measured baseline covariates, it is unlikely that confounding of this magnitude exists. Nonetheless, residual unmeasured endogeneity at the referral hospital level remains possible. During periods of MRI downtime, pre‐hospital factors<xref rid="vsu70135-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> leading to case redirection may have been present. For example, referring veterinarians aware of the out‐of‐service MRI scanner may have selectively redirected certain cases to other hospitals, or alternatively, clinicians in the studied referral hospital may have selectively triaged certain cases away during such periods of MRI downtime. These triage patterns cannot be captured retrospectively and would have affected the assumption of quasi‐randomization.</p><p>In this study, data analysis followed principles used in randomized trials to maximize the validity of causal inference from the natural experiment design.<xref rid="vsu70135-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> The original quasi‐randomized groups are preserved in ITT analysis regardless of protocol adherence to estimate the “real‐world” effect of being allocated to MRI versus C‐CTM, including the effect of all downstream clinical decisions, which may be surgical management, conservative management, or euthanasia. The PP analysis complements this by assessing the effect of imaging on surgical planning and clinical outcomes in protocol‐adherent dogs. The consistent findings of both the ITT and PP analyses robustly support this study's main conclusion that C‐CTM is non‐inferior to MRI where recovery of ambulation is concerned. A noninferiority study was performed instead of superiority testing, as a failure to demonstrate superiority of MRI over C‐CTM could reflect insufficient statistical power rather than true equivalence. In contrast, noninferiority testing allows an affirmative conclusion that C‐CTM performs within a prespecified margin of MRI, thereby supporting its use as an alternative imaging strategy. This approach aligns with contemporary comparative effectiveness research, where the goal is to identify interventions that achieve similar outcomes with lower resource utilization. Importantly, this study was only powered for the primary outcome of recovery of ambulation and not powered for the rarer secondary safety outcomes. While the similar point estimates for safety outcomes across both ITT and PP analyses are reassuring, this study lacks statistical power to definitively rule out small differences in rare complications. This study evaluated non‐ambulatory dogs as an aggregate group and lacked statistical power to evaluate the subgroup of neurologic grade 5 dogs. Subgroup analysis showed that in dogs with neurologic grades 3 and 4, the use of MRI or C‐CTM did not lead to different outcomes or a different safety profile. In non‐ambulatory deep‐pain‐positive dogs, recovery rates after surgical decompression are already known to be high regardless of imaging modality.<xref rid="vsu70135-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> This creates a statistical “ceiling effect,” making it methodologically challenging to design a trial with sufficient power to demonstrate the superiority of MRI, as any incremental benefit would be marginal at best. Future studies should therefore prioritize investigating C‐CTM versus MRI in deep‐pain‐negative dogs, where the potential for a clinically meaningful difference in outcomes is greatest.</p><p>MRI has been purported to enable precise preoperative patient selection, planning of decompressive surgery, and prognostication.<xref rid="vsu70135-bib-0003" ref-type="bibr">3</xref>, <xref rid="vsu70135-bib-0019" ref-type="bibr">19</xref> In this study, we found no evidence that these theoretical advantages translated into differences in clinical decision‐making, as reflected by similar rates of conservative management, surgical approach, extent of decompression, and use of adjunctive procedures between groups. A previous study showed that the use of MRI led to a greater theoretical extent of decompression compared to non‐contrast CT using within‐dog comparisons.<xref rid="vsu70135-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Our study design precluded direct within‐dog comparisons but we found no differences in surgical treatments between groups, including the extent of actual decompression and the use of adjunctive procedures. More importantly, we extend previous findings<xref rid="vsu70135-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> by demonstrating that both MRI and C‐CTM led to similar extents of decompression and use of adjunctive procedures, and to similar rates of recovery of ambulation with comparable safety profiles, bridging the gap between diagnostic imaging findings and clinical outcomes.</p><p>Beyond demonstrating clinical non‐inferiority, time‐adjusted economic analysis showed that the C‐CTM pathway resulted in cost savings, driven by the lower costs of the imaging procedure itself. This finding is consistent with prior economic observations.<xref rid="vsu70135-bib-0007" ref-type="bibr">7</xref>, <xref rid="vsu70135-bib-0023" ref-type="bibr">23</xref> The higher cost of MRI relative to non‐contrast CT with or without CT‐myelography is well‐established and reflects the fundamental technical and operational differences between imaging modalities including scanner acquisition costs, maintenance requirements, staffing requirements, and scan duration.<xref rid="vsu70135-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Importantly, no significant differences were observed in non‐imaging costs between groups. This isolates the economic impact of imaging modality choice to the imaging procedure itself and shows that the imaging modality did not lead to downstream cost differences in surgical or perioperative management. In human medicine, overuse of advanced diagnostic imaging is a recognized global problem and a major contributor to low‐value healthcare spending.<xref rid="vsu70135-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> In several clinical contexts in people, MRI has been shown to be overutilized without corresponding improvements in patient‐centered outcomes.<xref rid="vsu70135-bib-0044" ref-type="bibr">44</xref>, <xref rid="vsu70135-bib-0045" ref-type="bibr">45</xref>, <xref rid="vsu70135-bib-0046" ref-type="bibr">46</xref>, <xref rid="vsu70135-bib-0047" ref-type="bibr">47</xref> When considered alongside the clinical findings of this study, routine use of MRI in this population may represent a more expensive imaging strategy that results in similar clinical outcomes. Conversely, C‐CTM achieves comparable clinical outcomes at lower cost and may be considered an appropriate first‐line imaging modality for the perioperative management of non‐ambulatory dogs with acute thoracolumbar intervertebral disc extrusion.</p><p>The equivalent clinical outcomes observed between C‐CTM and MRI reflect the cumulative result of multiple decision points throughout the patient journey, rather than the studied imaging modalities alone, and should be interpreted with the single‐institutional study design in mind. Each milestone of the patient journey from initial referral consultation to diagnostic imaging, to decompressive surgery, to follow‐up, and the practice patterns of the surgeons in this study are reported. Results may not be generalizable to hospitals or surgeons where case management is markedly different. Similarly, safety events are a cumulative result of hospital case‐mix, case selection, preoperative decision‐making, surgical execution, and varying decision thresholds to perform postoperative imaging and revision decompressive surgery. It is therefore challenging to attribute postoperative neurologic deterioration, development of PMM, and composite postoperative complications to a single variable.<xref rid="vsu70135-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> As previously reported, there are important practice pattern differences between board‐certified neurologists and surgeons which evolve over time.<xref rid="vsu70135-bib-0001" ref-type="bibr">1</xref>, <xref rid="vsu70135-bib-0021" ref-type="bibr">21</xref> In this study, there was a strong institutional tendency toward surgical management of acute non‐ambulatory thoracolumbar IVDE. Imaging was used to confirm the diagnosis and guide surgical planning, although the threshold for proceeding to surgery was relatively consistent across cases within the confines of the retrospective study design. However, decisions regarding adjunctive procedures such as fenestration and durotomy are often influenced by surgeon preference and institutional practice patterns, which may limit the extent to which imaging‐derived information directly determines their use. In Europe, non‐boarded clinicians practicing neurosurgery are under‐represented in the literature<xref rid="vsu70135-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> but were over‐represented in this study. The results of this study are not definitive proof that MRI provides no benefit in this patient population, and we suggest that further studies are required to define whether and how MRI may benefit non‐ambulatory chondrodystrophic dogs with acute thoracolumbar IVDE.</p><p>The findings of the present study are not necessarily discordant with the body of literature suggesting that MRI may be prognostic in dogs with acute severe spinal cord injury.<xref rid="vsu70135-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> In spinal neurology, MRI is considered the anatomic gold standard as it provides superior detail of spinal cord parenchyma and related structures,<xref rid="vsu70135-bib-0006" ref-type="bibr">6</xref>, <xref rid="vsu70135-bib-0007" ref-type="bibr">7</xref> but this quality alone is insufficient to recommend its routine use in acute thoracolumbar IVDE.<xref rid="vsu70135-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> Numerous studies report associations between specific MRI biomarkers, neurologic grade, and postoperative outcomes.<xref rid="vsu70135-bib-0011" ref-type="bibr">11</xref>, <xref rid="vsu70135-bib-0012" ref-type="bibr">12</xref>, <xref rid="vsu70135-bib-0015" ref-type="bibr">15</xref>, <xref rid="vsu70135-bib-0049" ref-type="bibr">49</xref>, <xref rid="vsu70135-bib-0050" ref-type="bibr">50</xref>, <xref rid="vsu70135-bib-0051" ref-type="bibr">51</xref>, <xref rid="vsu70135-bib-0052" ref-type="bibr">52</xref> However, by design, these studies cannot answer whether routine use of MRI over another imaging modality improves aggregate patient outcomes. A test's ability to see more does not inherently equate to enabling better care.<xref rid="vsu70135-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> This study challenges the assumption that MRI is necessary in this patient population, as far as clinical outcomes are concerned.<xref rid="vsu70135-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> A limitation of retrospective prognostic biomarker research is the potential for a self‐fulfilling prophecy, particularly in dogs with severe neurologic injury. Clinical decision‐making, including euthanasia at presentation or following imaging based on perceived prognosis, may preclude observation of the true clinical course. This can result in selective exclusion of the most severely affected cases from outcome analyses, potentially biasing reported associations between imaging biomarkers and clinical outcomes. This phenomenon has been described in other veterinary conditions and may contribute to limited generalizability of retrospective imaging biomarker studies.<xref rid="vsu70135-bib-0053" ref-type="bibr">53</xref>, <xref rid="vsu70135-bib-0054" ref-type="bibr">54</xref> This study provides a framework to address this with a study design that mitigates confounding by indication and the bias arising from selective euthanasia. Within this framework, where surgeons practiced minimal preoperative selection, we found no evidence that the routine use of MRI improved outcomes. However, this study cannot rule out a potential prognostic benefit with MRI within a highly selective patient triage strategy; what the optimal patient triage strategy is, has not been defined. While we cannot prove this from our study, we believe that the benefits of MRI are likely to accrue to only a relatively small subset of these dogs, particularly deep‐pain‐negative dogs, as suggested by Parry and others,<xref rid="vsu70135-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> or those dogs where the pretest probability of IVDE is not high.<xref rid="vsu70135-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p><p>The practice patterns observed in this study align with recently reported clinical trends,<xref rid="vsu70135-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> supporting the generalizability of our findings to clinicians with similar approaches. Our sample population was representative of dogs predisposed to thoracolumbar IVDE, and the recovery rates we observed are consistent with previously reported benchmarks.<xref rid="vsu70135-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> The rate of adjunctive CT‐myelography and postoperative loss of deep pain sensation in our cohort was also similar to that in recent reports.<xref rid="vsu70135-bib-0026" ref-type="bibr">26</xref>, <xref rid="vsu70135-bib-0029" ref-type="bibr">29</xref> The study's most significant limitation is the inherent group imbalance from the natural experiment, where the quasi‐randomizing event was infrequent. Statistical power and precision of results are limited by the smaller C‐CTM group and the small number of deep‐pain‐negative dogs within this group. Acquisition of MRI studies was non‐standardized such that qualitative review of imaging findings and their association with decision‐making or clinical outcomes was not feasible. Relatedly, the clinical reasoning behind specific decisions was often not explicitly recorded, meaning our analysis could only examine the aggregate effects of decision‐making rather than specific clinical decisions. The modified Frankel score is inherently subjective and has less than perfect interobserver agreement.<xref rid="vsu70135-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref> Some dogs did not receive follow‐up neurologic examination and were followed up remotely. The study was powered to detect non‐inferiority with a margin of −12%; however, an acceptable margin of non‐inferiority has not been defined. The cost data in this study only reflected the studied hospital's pricing and may not be applicable to other hospitals where the cost disparity between CT with or without myelography and MRI may be different. This study only evaluated a population of dogs with a high pretest probability of acute thoracolumbar IVDE, and does not apply to clinical presentations outside this scope, where MRI may be superior due to different diagnostic sensitivities for non‐IVDE myelopathies. Lastly, follow‐up CT‐myelography is required for cases with non‐diagnostic or equivocal non‐contrast CT findings, which requires facilities and expertise that may not be universally available.</p><p>Future studies should aim to replicate our findings, ideally through a randomized trial utilizing within‐dog comparisons of C‐CTM and MRI. If randomization is not possible, a multicenter quasi‐randomized natural experiment similar to ours is warranted. Further studies should report pre‐imaging and preoperative case selection to allow interpretation of any clinician selection biases. Where feasible, prospective studies should incorporate structured decision‐making frameworks and standardized image acquisition to isolate which specific decisions (the optimal decompressive approach, the targeted use of adjunctive procedures,<xref rid="vsu70135-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> or improved patient selection) are genuinely enhanced by the additional information MRI provides. Future comparative studies should continue to analyze outcomes using ITT and PP principles. The ITT analysis would show any aggregate benefit of an MRI pathway, including that from improved preoperative patient selection. The PP analysis, by examining only protocol‐adherent dogs that proceed to surgery, would better isolate the effect of imaging on the quality of surgical decision‐making and execution. Future studies examining the reasons for the shifts in practice patterns may also be useful to determine the factors influencing clinician decisions regarding choice of diagnostic imaging modality.</p><p>In conclusion, this quasi‐randomized natural experiment showed that C‐CTM is non‐inferior to MRI for achieving recovery of ambulation in non‐ambulatory chondrodystrophic dogs with acute thoracolumbar IVDE, with a similar safety profile at significantly lower cost. Given its accessibility relative to MRI, C‐CTM may be preferred as a first‐line imaging strategy in dogs with a high pretest probability of acute thoracolumbar IVDE. The routine use of MRI in this patient population may not be justified.</p></sec><sec id="vsu70135-sec-0019"><title>AUTHOR CONTRIBUTIONS</title><p>Low D, BVetMed, CertAVP(GSAS), PGCertVPS, MRCVS: Study conception, study design, data collection, data analysis, interpretation of results, and manuscript writing. Markovic A, DVM, CertAVP, PGCertVPS, MRCVS: Data collection, data analysis, interpretation of results, manuscript writing. All authors approved the final manuscript.</p></sec><sec id="vsu70135-sec-0020"><title>FUNDING INFORMATION</title><p>We wish to thank IVC Evidensia Research Fund, for providing open access funding for this study. The funder did not have any involvement in the scientific conduct of this study.</p></sec><sec sec-type="COI-statement" id="vsu70135-sec-0021"><title>CONFLICT OF INTEREST STATEMENT</title><p>No conflicts of interest to declare.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vsu70135-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S1.</bold> TREND Statement Checklist.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VSU-55-1198-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vsu70135-sec-0100"><title>ACKNOWLEDGMENTS</title><p>The authors acknowledge employing ChatGPT‐5.3 for grammar and language editing. The authors affirm that the original intent and meaning of the content remain unaltered during editing and that the tool had no involvement in shaping the intellectual content of this work. The authors assume full responsibility for upholding the integrity of the content presented in this manuscript.</p></ack><sec sec-type="data-availability" id="vsu70135-sec-0023"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="vsu70135-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="vsu70135-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vsu70135-cit-0001">
+<string-name name-style="western">
+<surname>Moore</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Early</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hettlich</surname>
+<given-names>BF</given-names>
+</string-name>. <article-title>Practice patterns in the management of acute intervertebral disc herniation in dogs</article-title>. <source>J Small Anim Pract</source>. <year>2016</year>;<volume>57</volume>(<issue>8</issue>):<fpage>409</fpage>‐<lpage>415</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jsap.12496</pub-id>
+<pub-id pub-id-type="pmid">27256593</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vsu70135-cit-0002">
+<string-name name-style="western">
+<surname>Rossi</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stachel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lynch</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olby</surname>
+<given-names>NJ</given-names>
+</string-name>. <article-title>Intervertebral disc disease and aortic thromboembolism are the most common causes of acute paralysis in dogs and cats presenting to an emergency clinic</article-title>. <source>Vet Rec</source>. <year>2020</year>;<volume>187</volume>(<issue>10</issue>):<elocation-id>e81</elocation-id>. doi:<pub-id pub-id-type="doi">10.1136/vr.105844</pub-id>
+<pub-id pub-id-type="pmid">32471959</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vsu70135-cit-0003">
+<string-name name-style="western">
+<surname>Olby</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brisson</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>ACVIM consensus statement on diagnosis and management of acute canine thoracolumbar intervertebral disc extrusion</article-title>. <source>J Vet Intern Med</source>. <year>2022</year>;<volume>36</volume>(<issue>5</issue>):<fpage>1570</fpage>‐<lpage>1596</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.16480</pub-id>
+<pub-id pub-id-type="pmcid">PMC9511077</pub-id><pub-id pub-id-type="pmid">35880267</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vsu70135-cit-0004">
+<string-name name-style="western">
+<surname>Hecht</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>WB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marioni‐Henry</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Echandi</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matthews</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adams</surname>
+<given-names>WH</given-names>
+</string-name>. <article-title>Myelography vs. computed tomography in the evaluation of acute thoracolumbar intervertebral disk extrusion in chondrodystrophic dogs</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2009</year>;<volume>50</volume>(<issue>4</issue>):<fpage>353</fpage>‐<lpage>359</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1740-8261.2009.01549.x</pub-id>
+<pub-id pub-id-type="pmid">19697598</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vsu70135-cit-0005">
+<string-name name-style="western">
+<surname>Barone</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziemer</surname>
+<given-names>LS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shofer</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steinberg</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Risk factors associated with development of seizures after use of iohexol for myelography in dogs: 182 cases (1998)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2002</year>;<volume>220</volume>(<issue>10</issue>):<fpage>1499</fpage>‐<lpage>1502</lpage>. doi:<pub-id pub-id-type="doi">10.2460/javma.2002.220.1499</pub-id>
+<pub-id pub-id-type="pmid">12018377</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vsu70135-cit-0006">
+<string-name name-style="western">
+<surname>Greco</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meomartino</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gnudi</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brunetti</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Di Giancamillo</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Imaging techniques in veterinary medicine. Part II: computed tomography, magnetic resonance imaging, nuclear medicine</article-title>. <source>Eur J Radiol Open</source>. <year>2023</year>;<volume>10</volume>:<elocation-id>100467</elocation-id>. doi:<pub-id pub-id-type="doi">10.1016/j.ejro.2022.100467</pub-id>
+<pub-id pub-id-type="pmcid">PMC9768321</pub-id><pub-id pub-id-type="pmid">36570419</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vsu70135-cit-0007">
+<string-name name-style="western">
+<surname>Parry</surname>
+<given-names>AT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Upjohn</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chandler</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>CR</given-names>
+</string-name>. <article-title>Does choice of imaging modality affect outcome in dogs with thoracolumbar spinal conditions?</article-title>
+<source>J Small Anim Pract</source>. <year>2010</year>;<volume>51</volume>(<issue>6</issue>):<fpage>312</fpage>‐<lpage>317</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1748-5827.2010.00936.x</pub-id>
+<pub-id pub-id-type="pmid">20492451</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vsu70135-cit-0008">
+<string-name name-style="western">
+<surname>Noyes</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomovsky</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>AV</given-names>
+</string-name>, et al. <article-title>Magnetic resonance imaging versus computed tomography to plan hemilaminectomies in chondrodystrophic dogs with intervertebral disc extrusion</article-title>. <source>Vet Surg</source>. <year>2017</year>;<volume>46</volume>(<issue>7</issue>):<fpage>1025</fpage>‐<lpage>1031</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.12700</pub-id>
+<pub-id pub-id-type="pmid">28834552</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vsu70135-cit-0009">
+<string-name name-style="western">
+<surname>Jeffery</surname>
+<given-names>ND</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossmeisl</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harcourt‐Brown</surname>
+<given-names>TR</given-names>
+</string-name>, et al. <article-title>Randomized controlled trial of durotomy as an adjunct to routine decompressive surgery for dogs with severe acute spinal cord injury</article-title>. <source>Neurotrauma Rep</source>. <year>2024</year>;<volume>5</volume>(<issue>1</issue>):<fpage>128</fpage>‐<lpage>138</lpage>. doi:<pub-id pub-id-type="doi">10.1089/neur.2023.0129</pub-id>
+<pub-id pub-id-type="pmcid">PMC10898236</pub-id><pub-id pub-id-type="pmid">38414780</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vsu70135-cit-0010">
+<string-name name-style="western">
+<surname>Low</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stables</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kondrotaite</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garland</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutherford</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Machine‐learning‐based prediction of functional recovery in deep‐pain‐negative dogs after decompressive thoracolumbar hemilaminectomy for acute intervertebral disc extrusion</article-title>. <source>Vet Surg</source>. <year>2025</year>;<volume>54</volume>(<issue>4</issue>):<fpage>665</fpage>‐<lpage>674</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.14250</pub-id>
+<pub-id pub-id-type="pmcid">PMC12063718</pub-id><pub-id pub-id-type="pmid">40130766</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vsu70135-cit-0011">
+<string-name name-style="western">
+<surname>Mashita</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kamishina</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakamoto</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Combination of serum phosphorylated neurofilament heavy subunit and hyperintensity of intramedullary T2W on magnetic resonance imaging provides better prognostic value of canine thoracolumbar intervertebral disc herniation</article-title>. <source>J Vet Med Sci</source>. <year>2015</year>;<volume>77</volume>(<issue>4</issue>):<fpage>433</fpage>‐<lpage>438</lpage>. doi:<pub-id pub-id-type="doi">10.1292/jvms.14-0582</pub-id>
+<pub-id pub-id-type="pmcid">PMC4427744</pub-id><pub-id pub-id-type="pmid">25650056</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vsu70135-cit-0012">
+<string-name name-style="western">
+<surname>Ito</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matsunaga</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeffery</surname>
+<given-names>ND</given-names>
+</string-name>, et al. <article-title>Prognostic value of magnetic resonance imaging in dogs with paraplegia caused by thoracolumbar intervertebral disk extrusion: 77 cases (2000–2003)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2005</year>;<volume>227</volume>(<issue>9</issue>):<fpage>1454</fpage>‐<lpage>1460</lpage>. doi:<pub-id pub-id-type="doi">10.2460/javma.2005.227.1454</pub-id>
+<pub-id pub-id-type="pmid">16279391</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vsu70135-cit-0013">
+<string-name name-style="western">
+<surname>Violini</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tirrito</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cozzi</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Clinical presentation, magnetic resonance imaging findings, and outcome of 80 dachshunds with cervical intervertebral disc extrusion</article-title>. <source>Front Vet Sci</source>. <year>2024</year>;<volume>11</volume>:<elocation-id>1438300</elocation-id>. doi:<pub-id pub-id-type="doi">10.3389/fvets.2024.1438300</pub-id>
+<pub-id pub-id-type="pmcid">PMC11391899</pub-id><pub-id pub-id-type="pmid">39268524</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vsu70135-cit-0014">
+<string-name name-style="western">
+<surname>Wang‐Leandro</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siedenburg</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hobert</surname>
+<given-names>MK</given-names>
+</string-name>, et al. <article-title>Comparison of preoperative quantitative magnetic resonance imaging and clinical assessment of deep pain perception as prognostic tools for early recovery of motor function in paraplegic dogs with intervertebral disk herniations</article-title>. <source>J Vet Intern Med</source>. <year>2017</year>;<volume>31</volume>(<issue>3</issue>):<fpage>842</fpage>‐<lpage>848</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.14715</pub-id>
+<pub-id pub-id-type="pmcid">PMC5435037</pub-id><pub-id pub-id-type="pmid">28440586</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vsu70135-cit-0015">
+<string-name name-style="western">
+<surname>Boekhoff</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Flieshardt</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ensinger</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fork</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kramer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tipold</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Quantitative magnetic resonance imaging characteristics: evaluation of prognostic value in the dog as a translational model for spinal cord injury</article-title>. <source>J Spinal Disord Tech</source>. <year>2012</year>;<volume>25</volume>(<issue>3</issue>):<fpage>E81</fpage>‐<lpage>E87</lpage>. doi:<pub-id pub-id-type="doi">10.1097/BSD.0b013e31823f2f55</pub-id>
+<pub-id pub-id-type="pmid">22134733</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vsu70135-cit-0016">
+<string-name name-style="western">
+<surname>Okada</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitagawa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ito</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Itou</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kanayama</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sakai</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Magnetic resonance imaging features and clinical signs associated with presumptive and confirmed progressive myelomalacia in dogs: 12 cases (1997‐2008)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2010</year>;<volume>237</volume>(<issue>10</issue>):<fpage>1160</fpage>‐<lpage>1165</lpage>. doi:<pub-id pub-id-type="doi">10.2460/javma.237.10.1160</pub-id>
+<pub-id pub-id-type="pmid">21073387</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vsu70135-cit-0017">
+<string-name name-style="western">
+<surname>Castel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olby</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ru</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mariani</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muñana</surname>
+<given-names>KR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Early</surname>
+<given-names>PJ</given-names>
+</string-name>. <article-title>Risk factors associated with progressive myelomalacia in dogs with complete sensorimotor loss following intervertebral disc extrusion: a retrospective case‐control study</article-title>. <source>BMC Vet Res</source>. <year>2019</year>;<volume>15</volume>(<issue>1</issue>):<fpage>433</fpage>. doi:<pub-id pub-id-type="doi">10.1186/s12917-019-2186-0</pub-id>
+<pub-id pub-id-type="pmcid">PMC6892155</pub-id><pub-id pub-id-type="pmid">31796017</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vsu70135-cit-0018">
+<string-name name-style="western">
+<surname>Balducci</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Canal</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Contiero</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernardini</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Prevalence and risk factors for presumptive ascending/descending myelomalacia in dogs after thoracolumbar intervertebral disk herniation</article-title>. <source>J Vet Intern Med</source>. <year>2017</year>;<volume>31</volume>(<issue>2</issue>):<fpage>498</fpage>‐<lpage>504</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.14656</pub-id>
+<pub-id pub-id-type="pmcid">PMC5354033</pub-id><pub-id pub-id-type="pmid">28144987</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vsu70135-cit-0019">
+<string-name name-style="western">
+<surname>Olby</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>da Costa</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levine</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stein</surname>
+<given-names>VM</given-names>
+</string-name>. <article-title>Prognostic factors in canine acute intervertebral disc disease</article-title>. <source>Front Vet Sci</source>. <year>2020</year>;<volume>7</volume>:<elocation-id>596059</elocation-id>. doi:<pub-id pub-id-type="doi">10.3389/fvets.2020.596059</pub-id>
+<pub-id pub-id-type="pmcid">PMC7725764</pub-id><pub-id pub-id-type="pmid">33324703</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vsu70135-cit-0020">
+<string-name name-style="western">
+<surname>Emery</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hecht</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X</given-names>
+</string-name>. <article-title>Investigation of parameters predicting the need for diagnostic imaging beyond computed tomography in the evaluation of dogs with thoracolumbar myelopathy: retrospective evaluation of 555 dogs</article-title>. <source>Vet Radiol Ultrasound</source>. <year>2018</year>;<volume>59</volume>(<issue>2</issue>):<fpage>147</fpage>‐<lpage>154</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vru.12576</pub-id>
+<pub-id pub-id-type="pmid">29160005</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vsu70135-cit-0021">
+<string-name name-style="western">
+<surname>Moore</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Early</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olby</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hettlich</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>An update on practice patterns of north American and European veterinary neurology and surgery specialists for surgical management of acute canine thoracolumbar intervertebral disc extrusion</article-title>. <source>J Small Anim Pract</source>. <year>2026</year>;<volume>67</volume>(<issue>2</issue>):<fpage>112</fpage>‐<lpage>121</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jsap.70029</pub-id>
+<pub-id pub-id-type="pmid">40928088</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vsu70135-cit-0022">
+<string-name name-style="western">
+<surname>Des Jarlais</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lyles</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crepaz</surname>
+<given-names>N</given-names>
+</string-name>, <collab collab-type="authors">TREND Group</collab>
+. <article-title>Improving the reporting quality of nonrandomized evaluations of behavioral and public health interventions: the TREND statement</article-title>. <source>Am J Public Health</source>. <year>2004</year>;<volume>94</volume>(<issue>3</issue>):<fpage>361</fpage>‐<lpage>366</lpage>. doi:<pub-id pub-id-type="doi">10.2105/AJPH.94.3.361</pub-id>
+<pub-id pub-id-type="pmcid">PMC1448256</pub-id><pub-id pub-id-type="pmid">14998794</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vsu70135-cit-0023">
+<string-name name-style="western">
+<surname>Low</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Comparative cost‐effectiveness of cross‐sectional imaging strategies in the diagnosis of intervertebral disc extrusion in dogs: a United Kingdom‐based decision‐analytic study</article-title>. <source>J Vet Intern Med</source>. <year>2026</year>;<volume>40</volume>(<issue>1</issue>):<elocation-id>aalag016</elocation-id>. doi:<pub-id pub-id-type="doi">10.1093/jvimsj/aalag016</pub-id>
+<pub-id pub-id-type="pmcid">PMC12927879</pub-id><pub-id pub-id-type="pmid">41742591</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vsu70135-cit-0024">
+<string-name name-style="western">
+<surname>Cardy</surname>
+<given-names>TJA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Decker</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kenny</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>HA</given-names>
+</string-name>. <article-title>Clinical reasoning in canine spinal disease: what combination of clinical information is useful?</article-title>
+<source>Vet Rec</source>. <year>2015</year>;<volume>177</volume>(<issue>7</issue>):<fpage>171</fpage>. doi:<pub-id pub-id-type="doi">10.1136/vr.102988</pub-id>
+<pub-id pub-id-type="pmid">26198211</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vsu70135-cit-0025">
+<string-name name-style="western">
+<surname>Da Costa</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Decker</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volk</surname>
+<given-names>H</given-names>
+</string-name>, <collab collab-type="authors">The Canine Spinal Cord Injury Consortium (CANSORT‐SCI)</collab>
+. <article-title>Diagnostic imaging in intervertebral disc disease</article-title>. <source>Front Vet sci.</source>
+<year>2020</year>;<volume>7</volume>:<elocation-id>588338</elocation-id>. doi:<pub-id pub-id-type="doi">10.3389/fvets.2020.588338</pub-id>
+<pub-id pub-id-type="pmcid">PMC7642913</pub-id><pub-id pub-id-type="pmid">33195623</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vsu70135-cit-0026">
+<string-name name-style="western">
+<surname>Low</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutherford</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Investigating the weekend effect in decompressive thoracolumbar hemilaminectomy for acute intervertebral disc extrusion: an observational cohort study of 460 cases (2018–2023)</article-title>. <source>Vet Surg</source>. <year>2024</year>;<volume>53</volume>(<issue>8</issue>):<fpage>1420</fpage>‐<lpage>1429</lpage>. doi:<pub-id pub-id-type="doi">10.1111/vsu.14089</pub-id>
+<pub-id pub-id-type="pmid">38556784</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vsu70135-cit-0027">
+<string-name name-style="western">
+<surname>Low</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vallios</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Basto</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charalambous</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Longitudinal assessment and cost–benefit analysis of prophylactic fenestration in chondrodystrophic dogs with follow‐up magnetic resonance imaging</article-title>. <source>J Vet Intern Med</source>. <year>2025</year>;<volume>39</volume>(<issue>4</issue>):<elocation-id>e70191</elocation-id>. doi:<pub-id pub-id-type="doi">10.1111/jvim.70191</pub-id>
+<pub-id pub-id-type="pmcid">PMC12271825</pub-id><pub-id pub-id-type="pmid">40678823</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vsu70135-cit-0028">
+<string-name name-style="western">
+<surname>Smolders</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bergknut</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grinwis</surname>
+<given-names>GCM</given-names>
+</string-name>, et al. <article-title>Intervertebral disc degeneration in the dog. Part 2: chondrodystrophic and non‐chondrodystrophic breeds</article-title>. <source>Vet J</source>. <year>2013</year>;<volume>195</volume>(<issue>3</issue>):<fpage>292</fpage>‐<lpage>299</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.tvjl.2012.10.011</pub-id>
+<pub-id pub-id-type="pmid">23154070</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vsu70135-cit-0029">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liebel</surname>
+<given-names>FX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fadda</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lazzerini</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harcourt‐Brown</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Same‐day surgery may reduce the risk of losing pain perception in dogs with thoracolumbar disc extrusion</article-title>. <source>J Small Anim Pract</source>. <year>2020</year>;<volume>61</volume>(<issue>7</issue>):<fpage>442</fpage>‐<lpage>448</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jsap.13147</pub-id>
+<pub-id pub-id-type="pmid">32462659</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vsu70135-cit-0030">
+<string-name name-style="western">
+<surname>Austin</surname>
+<given-names>PC</given-names>
+</string-name>. <article-title>Balance diagnostics for comparing the distribution of baseline covariates between treatment groups in propensity‐score matched samples</article-title>. <source>Stat Med</source>. <year>2009</year>;<volume>28</volume>(<issue>25</issue>):<fpage>3083</fpage>‐<lpage>3107</lpage>. doi:<pub-id pub-id-type="doi">10.1002/sim.3697</pub-id>
+<pub-id pub-id-type="pmcid">PMC3472075</pub-id><pub-id pub-id-type="pmid">19757444</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0031"><label>31</label><mixed-citation publication-type="miscellaneous" id="vsu70135-cit-0031">
+<string-name name-style="western">
+<surname>Wickham</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>François</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Müller</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vaughan</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>dplyr: A Grammar of Data Manipulation</article-title>. R package version 1.1.4. Published online 2023. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/tidyverse/dplyr" ext-link-type="uri">https://github.com/tidyverse/dplyr</ext-link>.</mixed-citation></ref><ref id="vsu70135-bib-0032"><label>32</label><mixed-citation publication-type="miscellaneous" id="vsu70135-cit-0032">
+<string-name name-style="western">
+<surname>Wickham</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vaughan</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Girlich</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>tidyr: Tidy Messy Data</article-title>. R package version 1.3.1. Published online 2024. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/tidyverse/tidyr" ext-link-type="uri">https://github.com/tidyverse/tidyr</ext-link>.</mixed-citation></ref><ref id="vsu70135-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vsu70135-cit-0033">
+<string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Broom: an R package for converting statistical analysis objects into tidy data frames</article-title>. <source>arXiv</source>. <year>2014</year>. doi:<pub-id pub-id-type="doi">10.48550/ARXIV.1412.3565</pub-id>
+</mixed-citation></ref><ref id="vsu70135-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vsu70135-cit-0034">
+<string-name name-style="western">
+<surname>Panos</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mavridis</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>TableOne: an online web application and R package for summarising and visualising data</article-title>. <source>Evid Based Ment Health</source>. <year>2020</year>;<volume>23</volume>(<issue>3</issue>):<fpage>127</fpage>‐<lpage>130</lpage>. doi:<pub-id pub-id-type="doi">10.1136/ebmental-2020-300162</pub-id>
+<pub-id pub-id-type="pmcid">PMC10231609</pub-id><pub-id pub-id-type="pmid">32665250</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vsu70135-cit-0035">
+<string-name name-style="western">
+<surname>Grolemund</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wickham</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Dates and times made easy with lubridate</article-title>. <source>J Stat Softw</source>. <year>2011</year>;<volume>40</volume>(<issue>3</issue>):<fpage>1</fpage>‐<lpage>25</lpage>. doi:<pub-id pub-id-type="doi">10.18637/jss.v040.i03</pub-id>
+</mixed-citation></ref><ref id="vsu70135-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vsu70135-cit-0036">
+<string-name name-style="western">
+<surname>Wickham</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Averick</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bryan</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Welcome to the Tidyverse</article-title>. <source>J Open Source Softw</source>. <year>2019</year>;<volume>4</volume>(<issue>43</issue>):<fpage>1686</fpage>. doi:<pub-id pub-id-type="doi">10.21105/joss.01686</pub-id>
+</mixed-citation></ref><ref id="vsu70135-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vsu70135-cit-0037">
+<string-name name-style="western">
+<surname>Fingland</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stone</surname>
+<given-names>LR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Read</surname>
+<given-names>EK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>RM</given-names>
+</string-name>. <article-title>Preparing veterinary students for excellence in general practice: building confidence and competence by focusing on spectrum of care</article-title>. <source>J Am Vet Med Assoc</source>. <year>2021</year>;<volume>259</volume>(<issue>5</issue>):<fpage>463</fpage>‐<lpage>470</lpage>. doi:<pub-id pub-id-type="doi">10.2460/javma.259.5.463</pub-id>
+<pub-id pub-id-type="pmid">34388008</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0038"><label>38</label><mixed-citation publication-type="miscellaneous" id="vsu70135-cit-0038">
+<collab collab-type="authors">Competition &amp; Markets Authority</collab>
+. <article-title>Market Investigation Into The Supply Of Veterinary Services In The United Kingdom</article-title>. <year>2025</year>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://assets.publishing.service.gov.uk/media/6846e62357f3515d9611f115/___Extension_notice_.pdf" ext-link-type="uri">https://assets.publishing.service.gov.uk/media/6846e62357f3515d9611f115/___Extension_notice_.pdf</ext-link>.</mixed-citation></ref><ref id="vsu70135-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vsu70135-cit-0039">
+<string-name name-style="western">
+<surname>Brown</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garrett</surname>
+<given-names>LD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilles</surname>
+<given-names>WK</given-names>
+</string-name>, et al. <article-title>Spectrum of care: more than treatment options</article-title>. <source>J Am Vet Med Assoc</source>. <year>2021</year>;<volume>259</volume>(<issue>7</issue>):<fpage>712</fpage>‐<lpage>717</lpage>. doi:<pub-id pub-id-type="doi">10.2460/javma.259.7.712</pub-id>
+<pub-id pub-id-type="pmid">34516261</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vsu70135-cit-0040">
+<string-name name-style="western">
+<surname>Khullar</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jena</surname>
+<given-names>AB</given-names>
+</string-name>. “<article-title>Natural experiments” in health care research</article-title>. <source>JAMA Health Forum</source>. <year>2021</year>;<volume>2</volume>(<issue>6</issue>):<elocation-id>e210290</elocation-id>. doi:<pub-id pub-id-type="doi">10.1001/jamahealthforum.2021.0290</pub-id>
+<pub-id pub-id-type="pmid">36218753</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vsu70135-cit-0041">
+<string-name name-style="western">
+<surname>Molero‐Calafell</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burón</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castells</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Porta</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Intention to treat and per protocol analyses: differences and similarities</article-title>. <source>J Clin Epidemiol</source>. <year>2024</year>;<volume>173</volume>:<elocation-id>111457</elocation-id>. doi:<pub-id pub-id-type="doi">10.1016/j.jclinepi.2024.111457</pub-id>
+<pub-id pub-id-type="pmid">38977160</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vsu70135-cit-0042">
+<string-name name-style="western">
+<surname>Langerhuus</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miles</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Proportion recovery and times to ambulation for non‐ambulatory dogs with thoracolumbar disc extrusions treated with hemilaminectomy or conservative treatment: a systematic review and meta‐analysis of case‐series studies</article-title>. <source>Vet J</source>. <year>2017</year>;<volume>220</volume>:<fpage>7</fpage>‐<lpage>16</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.tvjl.2016.12.008</pub-id>
+<pub-id pub-id-type="pmid">28190499</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vsu70135-cit-0043">
+<string-name name-style="western">
+<surname>Kjelle</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandsæter</surname>
+<given-names>IØ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen</surname>
+<given-names>ER</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofmann</surname>
+<given-names>BM</given-names>
+</string-name>. <article-title>Cost of Low‐value imaging worldwide: a systematic review</article-title>. <source>Appl Health Econ Health Policy</source>. <year>2024</year>;<volume>22</volume>(<issue>4</issue>):<fpage>485</fpage>‐<lpage>501</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s40258-024-00876-2</pub-id>
+<pub-id pub-id-type="pmcid">PMC11178636</pub-id><pub-id pub-id-type="pmid">38427217</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vsu70135-cit-0044">
+<string-name name-style="western">
+<surname>Flaherty</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zepeda</surname>
+<given-names>ED</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mortele</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Young</surname>
+<given-names>GJ</given-names>
+</string-name>. <article-title>Magnitude and financial implications of inappropriate diagnostic imaging for three common clinical conditions</article-title>. <source>Int J Qual Health Care</source>. <year>2019</year>;<volume>31</volume>(<issue>9</issue>):<fpage>691</fpage>‐<lpage>697</lpage>. doi:<pub-id pub-id-type="doi">10.1093/intqhc/mzy248</pub-id>
+<pub-id pub-id-type="pmid">30689863</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vsu70135-cit-0045">
+<string-name name-style="western">
+<surname>Castillo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joodi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pezeshk</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chhabra</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Sacrum magnetic resonance imaging for low back and tail bone pain: a quality initiative to evaluate and improve imaging utility</article-title>. <source>World J Methodol</source>. <year>2021</year>;<volume>11</volume>(<issue>4</issue>):<fpage>110</fpage>‐<lpage>115</lpage>. doi:<pub-id pub-id-type="doi">10.5662/wjm.v11.i4.110</pub-id>
+<pub-id pub-id-type="pmcid">PMC8299904</pub-id><pub-id pub-id-type="pmid">34322363</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vsu70135-cit-0046">
+<string-name name-style="western">
+<surname>Issa</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jauregui</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McElroy</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Banerjee</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kapadia</surname>
+<given-names>BH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mont</surname>
+<given-names>MA</given-names>
+</string-name>. <article-title>Unnecessary magnetic resonance imaging of hips: an economic burden to patients and the healthcare system</article-title>. <source>J Arthroplasty</source>. <year>2014</year>;<volume>29</volume>(<issue>10</issue>):<fpage>1911</fpage>‐<lpage>1914</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.arth.2014.05.022</pub-id>
+<pub-id pub-id-type="pmid">25012918</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vsu70135-cit-0047">
+<string-name name-style="western">
+<surname>Jahanmehr</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bigdeli</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salari</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mokarami</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>KhodaKarim</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Damiri</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Analyzing inappropriate magnetic resonance imaging (MRI) prescriptions and resulting economic burden on patients suffering from back pain</article-title>. <source>Int J Health Plann Manage</source>. <year>2019</year>;<volume>34</volume>(<issue>4</issue>):<fpage>e1437</fpage>‐<lpage>e1447</lpage>. doi:<pub-id pub-id-type="doi">10.1002/hpm.2806</pub-id>
+<pub-id pub-id-type="pmid">31271228</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="vsu70135-cit-0048">
+<string-name name-style="western">
+<surname>Lamb</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>David</surname>
+<given-names>FH</given-names>
+</string-name>. <article-title>Advanced imaging: use and misuse</article-title>. <source>J Feline Med Surg</source>. <year>2012</year>;<volume>14</volume>(<issue>7</issue>):<fpage>483</fpage>‐<lpage>497</lpage>. doi:<pub-id pub-id-type="doi">10.1177/1098612X12451550</pub-id>
+<pub-id pub-id-type="pmcid">PMC10822383</pub-id><pub-id pub-id-type="pmid">22736682</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="vsu70135-cit-0049">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freeman</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>HASTE MRI sequence findings correlate with loss of deep pain perception in dogs with thoracolumbar disc extrusion</article-title>. <source>Vet Med sci</source>. <year>2023</year>;<volume>9</volume>(<issue>2</issue>):<fpage>604</fpage>‐<lpage>608</lpage>. doi:<pub-id pub-id-type="doi">10.1002/vms3.974</pub-id>
+<pub-id pub-id-type="pmcid">PMC10029906</pub-id><pub-id pub-id-type="pmid">36303241</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="vsu70135-cit-0050">
+<string-name name-style="western">
+<surname>Levine</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fosgate</surname>
+<given-names>GT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>AV</given-names>
+</string-name>, et al. <article-title>Magnetic resonance imaging in dogs with neurologic impairment due to acute thoracic and lumbar intervertebral disk herniation</article-title>. <source>J Vet Intern Med</source>. <year>2009</year>;<volume>23</volume>(<issue>6</issue>):<fpage>1220</fpage>‐<lpage>1226</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1939-1676.2009.0393.x</pub-id>
+<pub-id pub-id-type="pmid">19780928</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="vsu70135-cit-0051">
+<string-name name-style="western">
+<surname>Boudreau</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Otamendi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levine</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffin</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilmour</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeffery</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Relationship between machine‐learning image classification of T<sub>2</sub>‐weighted intramedullary hypointensity on 3 tesla magnetic resonance imaging and clinical outcome in dogs with severe spinal cord injury</article-title>. <source>J Neurotrauma</source>. <year>2021</year>;<volume>38</volume>(<issue>6</issue>):<fpage>725</fpage>‐<lpage>733</lpage>. doi:<pub-id pub-id-type="doi">10.1089/neu.2020.7188</pub-id>
+<pub-id pub-id-type="pmid">33054592</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="vsu70135-cit-0052">
+<string-name name-style="western">
+<surname>Griffin</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ji</surname>
+<given-names>JX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>ND</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Young</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levine</surname>
+<given-names>JM</given-names>
+</string-name>. <article-title>Quantitative magnetic resonance imaging in a naturally occurring canine model of spinal cord injury</article-title>. <source>Spinal Cord</source>. <year>2015</year>;<volume>53</volume>(<issue>4</issue>):<fpage>278</fpage>‐<lpage>284</lpage>. doi:<pub-id pub-id-type="doi">10.1038/sc.2014.244</pub-id>
+<pub-id pub-id-type="pmid">25600310</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="vsu70135-cit-0053">
+<string-name name-style="western">
+<surname>Borgeat</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wright</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garrod</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Payne</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuentes</surname>
+<given-names>VL</given-names>
+</string-name>. <article-title>Arterial thromboembolism in 250 cats in general practice: 2004–2012</article-title>. <source>J Vet Intern Med</source>. <year>2014</year>;<volume>28</volume>(<issue>1</issue>):<fpage>102</fpage>‐<lpage>108</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.12249</pub-id>
+<pub-id pub-id-type="pmcid">PMC4895537</pub-id><pub-id pub-id-type="pmid">24237457</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="vsu70135-cit-0054">
+<string-name name-style="western">
+<surname>Guillaumin</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Feline aortic thromboembolism: recent advances and future prospects</article-title>. <source>J Feline Med Surg</source>. <year>2024</year>;<volume>26</volume>(<issue>6</issue>):<elocation-id>1098612X241257878</elocation-id>. doi:<pub-id pub-id-type="doi">10.1177/1098612X241257878</pub-id>
+<pub-id pub-id-type="pmcid">PMC11274361</pub-id><pub-id pub-id-type="pmid">38857617</pub-id></mixed-citation></ref><ref id="vsu70135-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="vsu70135-cit-0055">
+<string-name name-style="western">
+<surname>Levine</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levine</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Budke</surname>
+<given-names>CM</given-names>
+</string-name>, et al. <article-title>Description and repeatability of a newly developed spinal cord injury scale for dogs</article-title>. <source>Prev Vet Med</source>. <year>2009</year>;<volume>89</volume>(<issue>1–2</issue>):<fpage>121</fpage>‐<lpage>127</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.prevetmed.2009.02.016</pub-id>
+<pub-id pub-id-type="pmid">19303151</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,2484 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Comp Oncol</journal-id><journal-id journal-id-type="iso-abbrev">Vet Comp Oncol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101185242</journal-id><journal-id journal-id-type="publisher-id">VCO</journal-id><journal-title-group><journal-title>Veterinary and Comparative Oncology</journal-title></journal-title-group><issn pub-type="ppub">1476-5810</issn><issn pub-type="epub">1476-5829</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7891631</article-id><article-id pub-id-type="pmcid-ver">PMC7891631.1</article-id><article-id pub-id-type="pmcaid">7891631</article-id><article-id pub-id-type="pmcaiid">7891631</article-id><article-id pub-id-type="pmid">32954630</article-id><article-id pub-id-type="doi">10.1111/vco.12655</article-id><article-id pub-id-type="publisher-id">VCO12655</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>One‐year conditional survival of dogs and cats with invasive mammary carcinomas: A concept inspired from human breast cancer</article-title><alt-title alt-title-type="left-running-head">Chocteau et al.</alt-title></title-group><contrib-group><contrib id="vco12655-cr-0001" contrib-type="author"><name name-style="western"><surname>Chocteau</surname><given-names initials="F">Florian</given-names></name><xref ref-type="aff" rid="vco12655-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="vco12655-cr-0002" contrib-type="author"><name name-style="western"><surname>Mordelet</surname><given-names initials="V">Valentin</given-names></name><xref ref-type="aff" rid="vco12655-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="vco12655-cr-0003" contrib-type="author"><name name-style="western"><surname>Dagher</surname><given-names initials="E">Elie</given-names></name><xref ref-type="aff" rid="vco12655-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="vco12655-cr-0004" contrib-type="author"><name name-style="western"><surname>Loussouarn</surname><given-names initials="D">Delphine</given-names></name><xref ref-type="aff" rid="vco12655-aff-0002">
+<sup>2</sup>
+</xref><xref ref-type="aff" rid="vco12655-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="vco12655-cr-0005" contrib-type="author"><name name-style="western"><surname>Abadie</surname><given-names initials="J">Jérôme</given-names></name><xref ref-type="aff" rid="vco12655-aff-0001">
+<sup>1</sup>
+</xref><xref ref-type="aff" rid="vco12655-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="vco12655-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Nguyen</surname><given-names initials="F">Frédérique</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7203-2982</contrib-id><xref ref-type="aff" rid="vco12655-aff-0001">
+<sup>1</sup>
+</xref><xref ref-type="aff" rid="vco12655-aff-0002">
+<sup>2</sup>
+</xref><xref ref-type="aff" rid="vco12655-aff-0004">
+<sup>4</sup>
+</xref><address><email>frederique.nguyen@oniris-nantes.fr</email></address></contrib></contrib-group><aff id="vco12655-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">AMaROC (Animal Cancers, Models for Research in Comparative Oncology)</named-content>
+<institution>Oniris, Nantes Atlantic College of Veterinary Medicine, Food Science and Engineering</institution>
+<city>Nantes</city>
+<country country="FR">France</country>
+</aff><aff id="vco12655-aff-0002">
+<label><sup>2</sup></label>
+<institution>Université de Nantes, Inserm, CRCINA</institution>
+<city>Nantes</city>
+<country country="FR">France</country>
+</aff><aff id="vco12655-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Department of Pathology</named-content>
+<institution>University Hospital</institution>
+<city>Nantes</city>
+<country country="FR">France</country>
+</aff><aff id="vco12655-aff-0004">
+<label><sup>4</sup></label>
+<institution>Integrated Center for Oncology Nantes/Angers</institution>
+<city>Saint‐Herblain</city>
+<country country="FR">France</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/> Frédérique Nguyen, Oniris, Nantes Atlantic College of Veterinary Medicine, Food Science and Engineering, Nantes, France.<break/>
+Email: <email>frederique.nguyen@oniris-nantes.fr</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>28</day><month>9</month><year>2020</year></pub-date><pub-date pub-type="ppub"><month>3</month><year>2021</year></pub-date><volume>19</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">375712</issue-id><issue-id pub-id-type="doi">10.1111/vco.v19.1</issue-id><fpage>140</fpage><lpage>151</lpage><history><date date-type="received"><day>13</day><month>5</month><year>2020</year></date><date date-type="rev-recd"><day>10</day><month>9</month><year>2020</year></date><date date-type="accepted"><day>18</day><month>9</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>02</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>02</day><month>03</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-02 21:25:13.437"><day>02</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2020 The Authors. <italic toggle="yes">Veterinary and Comparative Oncology</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VCO-19-140.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VCO-19-140.pdf"/><abstract><title>Abstract</title><p>Numerous studies have described the prognostic factors of canine and feline mammary carcinomas (MCs), that is, variables that predict patient survival after diagnosis. But how does survival estimation evolve in patients that escaped early death from their cancer? In human oncology, conditional survival (CS), the probability of surviving X further years when cancer patients have already survived Y years, is used to analyse cancer outcomes in a long‐term perspective. In this cohort of 344 dogs and 342 cats with surgically removed stage I to III invasive MCs, with a minimal follow‐up of 2 years, we calculated the 1‐year CS, that is, the probability for patients that have survived 1 year, to survive or to die from cancer during the subsequent year. The 1‐year conditional specific survival probabilities were 59% and 48% at diagnosis of invasive MC respectively in dogs and cats, and 80% and 52% in 1‐year surviving dogs and cats respectively, suggesting that 1‐year surviving dogs were relatively protected from cancer‐related death, whereas feline MCs remained life‐threatening cancers for longer periods of time. Among the most significant parameters associated with CS in surviving dogs and cats were the nodal stage and lymphovascular invasion, as well as patient age, cancer stage and margin status in surviving dogs. By comparison, tumour size and the histological grade did not significantly alter CS probabilities in surviving dogs and cats. Conditional survival may be considered a very interesting tool for veterinary practitioners to estimate the likely outcome of cancer survivors.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vco12655-kwd-0001">cat</kwd><kwd id="vco12655-kwd-0002">conditional survival</kwd><kwd id="vco12655-kwd-0003">dog</kwd><kwd id="vco12655-kwd-0004">invasive mammary carcinoma</kwd><kwd id="vco12655-kwd-0005">prognosis</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Institut National Du Cancer INCa‐DHOS 2010 and 201108 </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100006364</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0002"><funding-source>Roche Diagnostics GmbH</funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="4"/><page-count count="12"/><word-count count="10725"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.9.7 mode:remove_FC converted:18.02.2021</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="vco12655-cit-9001">
+<string-name name-style="western">
+<surname>Chocteau</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mordelet</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dagher</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loussouarn</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abadie</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>One‐year conditional survival of dogs and cats with invasive mammary carcinomas: A concept inspired from human breast cancer</article-title>. <source xml:lang="en">Vet Comp Oncol</source>. <year>2021</year>;<volume>19</volume>:<fpage>140</fpage>–<lpage>151</lpage>. <pub-id pub-id-type="doi">10.1111/vco.12655</pub-id>
+<pub-id pub-id-type="pmid">32954630</pub-id><pub-id pub-id-type="pmcid">PMC7891631</pub-id></mixed-citation>
+</p><fn-group><fn id="vco12655-note-1002"><p>
+<bold>Funding information</bold> Institut National Du Cancer INCa‐DHOS 2010 and 201108; Roche Diagnostics GmbH</p></fn></fn-group></notes></front><body id="vco12655-body-0001"><sec id="vco12655-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Mammary carcinomas (MCs) are among the most common malignant tumours in female dogs and cats, with an annual incidence of 192 MCs for 100 000 dogs<xref rid="vco12655-bib-0001" ref-type="ref">
+<sup>1</sup>
+</xref> and 230 mammary tumours for 100 000 cats, of which 80% to 90% are malignant.<xref rid="vco12655-bib-0002" ref-type="ref">
+<sup>2</sup>
+</xref>, <xref rid="vco12655-bib-0003" ref-type="ref">
+<sup>3</sup>
+</xref> MCs and, especially, invasive MCs show aggressive behaviour with high metastatic propensity<xref rid="vco12655-bib-0004" ref-type="ref">
+<sup>4</sup>
+</xref>, <xref rid="vco12655-bib-0005" ref-type="ref">
+<sup>5</sup>
+</xref>, <xref rid="vco12655-bib-0006" ref-type="ref">
+<sup>6</sup>
+</xref>, <xref rid="vco12655-bib-0007" ref-type="ref">
+<sup>7</sup>
+</xref> and short survival times after surgical removal (median overall survival of 11 months for dogs<xref rid="vco12655-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref> and 8 to 12 months for cats with MCs).<xref rid="vco12655-bib-0007" ref-type="ref">
+<sup>7</sup>
+</xref>, <xref rid="vco12655-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref>, <xref rid="vco12655-bib-0010" ref-type="ref">
+<sup>10</sup>
+</xref>, <xref rid="vco12655-bib-0011" ref-type="ref">
+<sup>11</sup>
+</xref> However, these data are general, and MCs in both dogs and cats show heterogeneity according to numerous factors. Among these, the histological subtype,<xref rid="vco12655-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="vco12655-bib-0012" ref-type="ref">
+<sup>12</sup>
+</xref>, <xref rid="vco12655-bib-0013" ref-type="ref">
+<sup>13</sup>
+</xref>, <xref rid="vco12655-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref> the histological grade,<xref rid="vco12655-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="vco12655-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref>, <xref rid="vco12655-bib-0012" ref-type="ref">
+<sup>12</sup>
+</xref>, <xref rid="vco12655-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12655-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="vco12655-bib-0017" ref-type="ref">
+<sup>17</sup>
+</xref>, <xref rid="vco12655-bib-0018" ref-type="ref">
+<sup>18</sup>
+</xref>, <xref rid="vco12655-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref>, <xref rid="vco12655-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref> the histological stage,<xref rid="vco12655-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref>, <xref rid="vco12655-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref> surgical margin status,<xref rid="vco12655-bib-0013" ref-type="ref">
+<sup>13</sup>
+</xref>, <xref rid="vco12655-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="vco12655-bib-0023" ref-type="ref">
+<sup>23</sup>
+</xref> and immunophenotype<xref rid="vco12655-bib-0024" ref-type="ref">
+<sup>24</sup>
+</xref>, <xref rid="vco12655-bib-0025" ref-type="ref">
+<sup>25</sup>
+</xref> are robust factors significantly associated with survival probabilities or disease‐free interval after diagnosis of invasive MCs. In human oncology and particularly in breast cancer, all of these factors also provide prognostic information,<xref rid="vco12655-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref>, <xref rid="vco12655-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="vco12655-bib-0028" ref-type="ref">
+<sup>28</sup>
+</xref>, <xref rid="vco12655-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref>, <xref rid="vco12655-bib-0030" ref-type="ref">
+<sup>30</sup>
+</xref>, <xref rid="vco12655-bib-0031" ref-type="ref">
+<sup>31</sup>
+</xref>, <xref rid="vco12655-bib-0032" ref-type="ref">
+<sup>32</sup>
+</xref> given to patients at time of diagnosis using median survival times or 5‐ and 10‐year survival probabilities.</p><p>In human oncology however, survival probabilities are better than in veterinary medicine because of earlier diagnosis and more efficient therapies, and follow‐up is more rigorous.<xref rid="vco12655-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref> In this context, medical oncologists use the tool of conditional survival (CS) that corresponds to the probability of surviving X further months, given that a patient has already survived Y months after cancer diagnosis.<xref rid="vco12655-bib-0034" ref-type="ref">
+<sup>34</sup>
+</xref> For example, in patients with pancreatic cancer, at diagnosis, the probability of surviving 5 years is 7%, but for patients who survive to the first year, this probability increases to 27%, and reaches 63% if they survive 3 years.<xref rid="vco12655-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref> CS can be divided into absolute CS and relative CS. Absolute CS is calculated from a single cohort of patients, whereas relative CS compares survival probabilities between a cohort and an age‐matched healthy reference population.</p><p>To our knowledge, very few studies have described CS in veterinary medicine: Bonnett et al described the probability for dogs of living at least 5, 7, 8 or 10 years according to their breed,<xref rid="vco12655-bib-0035" ref-type="ref">
+<sup>35</sup>
+</xref> as well as the probability for an 8‐year‐old dog of a given breed to be alive by age 10, data that can be considered as “conditional survival” although these dogs were not affected by a given disease entity. Kass et al described the survival probability of dogs and cats who had survived a resuscitation attempt for cardiac arrest.<xref rid="vco12655-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref> However, no studies have investigated CS in veterinary oncology. The aims of this study were (a) to describe the 1‐year absolute overall and cancer‐specific CS of female dogs and cats with invasive MCs, and (b) to analyse the influence of epidemiological, clinical, histological and immunohistochemical parameters on this CS.</p></sec><sec id="vco12655-sec-0002"><label>2</label><title>METHODS</title><sec id="vco12655-sec-0003"><label>2.1</label><title>Patients</title><p>This retrospective study included 344 canine and 342 feline invasive MCs that were diagnosed between 2004 and 2010 and have been previously described.<xref rid="vco12655-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="vco12655-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12655-bib-0024" ref-type="ref">
+<sup>24</sup>
+</xref> The owners' written consent and approval from the local animal welfare committee of Oniris were obtained prior to inclusion. Inclusion criteria comprised female dogs and cats, diagnosed with an invasive MC, surgically removed, with a minimal follow‐up of 2 years. Patients were excluded if records were incomplete, if distant metastases or any other malignant tumours were present at diagnosis (based on clinical examination, and medical imaging when available), or if adjuvant treatments were administered before or after surgery. Age, breed, reproductive and medical history, and outcomes were obtained through written questionnaires or telephone interviews with referring veterinarians and owners.</p></sec><sec id="vco12655-sec-0004"><label>2.2</label><title>Follow‐up and CS definition</title><p>The outcome data were overall survival (OS, time from mastectomy to death from any cause), and cancer‐specific survival (SS, time from mastectomy to death attributable to the MC). Because the follow‐up duration was 2 years in this study, we restricted our analyses to dogs and cats that had survived for 1 year, in order to calculate their probability of being alive, dead, or dying from cancer in the subsequent year. Thus, in this study, the 1‐year CS is defined as the probability of surviving one further year depending on the number of months (0‐12) already survived after diagnosis. More specifically, we separately calculated the 1‐year conditional overall survival (COS) and the 1‐year conditional cancer‐specific survival (CSS). Either natural or by euthanasia, death was considered “cancer‐related” in this study if it followed locoregional recurrence, distant metastasis (proven by medical imaging or necropsy, or highly suspected on clinical examination), or cancer cachexia, in the absence of any identified intercurrent disease.</p></sec><sec id="vco12655-sec-0005"><label>2.3</label><title>Histopathology</title><p>Formalin‐fixed paraffin‐embedded tumour samples were cut into 3 μm‐thick sections and stained with haematoxylin‐eosin‐saffron (HES). Compared with the more widely used HE stain, the use of saffron in HES stains collagen in orange, but otherwise does not modify the histologic interpretation. In case of multiple/multicentric invasive MCs, the carcinoma with the largest diameter upon histological section was selected for analysis; if tumour size was identical between two MCs in a given patient, the MC with the highest histological grade was considered. Histological subtypes were described according to the adapted World Health Organization classification system.<xref rid="vco12655-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref>, <xref rid="vco12655-bib-0023" ref-type="ref">
+<sup>23</sup>
+</xref> In cases that demonstrated more than one histological architecture, the less differentiated was chosen. Histological stages were defined as previously described<xref rid="vco12655-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref>, <xref rid="vco12655-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref> according to the pathological tumour size (pT with pT1 ≤ 20 mm and pT2 &gt; 20 mm), pathological nodal stage (pN with pN1, presence of nodal metastasis; pN0, absence of nodal metastasis, and pNX, lymph node not removed), and lymphovascular invasion (LVI, with LVI+ indicating presence, and LVI− indicating absence of lymphovascular invasion). Other recorded data included the Elston and Ellis histological grade, local invasion of dermis or muscle, margin status, tumour‐associated inflammation, central necrosis, ulceration, and squamous differentiation, as previously described.<xref rid="vco12655-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="vco12655-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>
+</p></sec><sec id="vco12655-sec-0006"><label>2.4</label><title>Immunohistochemistry</title><p>Immunohistochemistry (IHC) was performed using a Benchmark XT automated instrument (Ventana Medical Systems, Roche Diagnostics) as previously described,<xref rid="vco12655-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="vco12655-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref>, <xref rid="vco12655-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref>, <xref rid="vco12655-bib-0024" ref-type="ref">
+<sup>24</sup>
+</xref>, <xref rid="vco12655-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> and further detailed in Table S<xref rid="vco12655-supitem-0005" ref-type="supplementary-material">1</xref>. The antibodies used were p63 (used as myoepithelial marker), pancytokeratin (used as marker of metastatic epithelial cells in lymph nodes), LMO2 (lymphendothelial marker to better assess tumour emboli), ER (Oestrogen Receptor α), PR (Progesterone Receptor), HER2 (Human Epidermal growth factor Receptor 2), and Ki‐67 (proliferation marker). ER and PR were considered positive at a threshold of ≥10% in both dogs and cats and Ki‐67 was considered high at a threshold of &gt;33% for dogs and ≥42% for cats. Carcinomas were defined as luminal (ER ≥ 10% and/or PR ≥ 10%) or triple‐negative (ER &lt; 10%, PR &lt; 10%, HER2 scores 0‐2+).<xref rid="vco12655-bib-0038" ref-type="ref">
+<sup>38</sup>
+</xref>
+</p><p>Four veterinary pathologists and one medical pathologist examined the HES and IHC slides blindly, and collective agreement was obtained about the histological types, grades, and immunophenotypes. Involvement of a MD pathologist was indeed of invaluable help for immunophenotype assessment, especially for HER2 scoring.</p></sec><sec id="vco12655-sec-0007"><label>2.5</label><title>Statistical analyses</title><p>Statistical analyses were performed using the MedCalc (Ostend, Belgium) and Microsoft Excel (Redmond, United States) statistical software. Continuous variables were described as median, range, mean ± SD. Categorical variables were compared using the Pearson chi‐square test and continuous variables with an ANOVA test (one‐way analysis of variance). CS rates of two independent groups were compared using the Pearson chi‐square test with reporting of the odds ratio (OR), its confidence interval (95% CI) and the <italic toggle="yes">P</italic> value. A <italic toggle="yes">P</italic> value of strictly less than .05 was considered significant.</p></sec></sec><sec id="vco12655-sec-0008"><label>3</label><title>RESULTS</title><sec id="vco12655-sec-0009"><label>3.1</label><title>Characteristics of female dogs with <styled-content style="fixed-case" toggle="no">MCs</styled-content>
+</title><p>Three hundred and forty‐four bitches fulfilled the inclusion criteria (Table S<xref rid="vco12655-supitem-0005" ref-type="supplementary-material">2</xref>), including 78 cross‐bred (23%), 49 Poodle (14%), 23 German Shepherd (7%), 19 Labrador Retriever (6%), 19 Brittany Spaniel (6%), 10 Yorkshire Terrier (3%), and 146 other pure breed (41%) dogs. The median overall survival time post‐diagnosis was 11.7 months (mean 17.2 ± 16.9 months, range 0‐86.9 months). Further details on follow‐up are available in the <xref rid="vco12655-supitem-0005" ref-type="supplementary-material">Supporting Information</xref>.</p><p>Because CS is calculated in surviving patients, it was important to examine what were the characteristics of survivors, compared with canine patients that died within 1 year post‐diagnosis (Table S<xref rid="vco12655-supitem-0005" ref-type="supplementary-material">2</xref>). One hundred and seventy‐seven (51%) dogs died in the first year post‐diagnosis, and 167 (49%) survived at least 1 year. Compared with surviving dogs, those that died during the first year of follow‐up were significantly older (<italic toggle="yes">P</italic> = .003), were more likely to harbour a multicentric MC (<italic toggle="yes">P</italic> = .0197), with a larger tumour size (<italic toggle="yes">P</italic> = .0002), with nodal metastasis (<italic toggle="yes">P</italic> &lt; .0001) and/or lymphovascular invasion (<italic toggle="yes">P</italic> &lt; .0001), and thus a more advanced histological stage at diagnosis (<italic toggle="yes">P</italic> &lt; .0001). Their MC was more likely to be inflammatory or anaplastic (<italic toggle="yes">P</italic> = .0025), of higher histological grade (<italic toggle="yes">P</italic> &lt; .0001), with more severe tumour‐associated inflammation (<italic toggle="yes">P</italic> &lt; .0001), more common infiltrated surgical margins (<italic toggle="yes">P</italic> &lt; .0001) and muscle infiltration (<italic toggle="yes">P</italic> = .0126), and a higher Ki‐67 proliferation index (<italic toggle="yes">P</italic> = .0039).</p></sec><sec id="vco12655-sec-0010"><label>3.2</label><title>One‐year conditional overall survival of dogs with <styled-content style="fixed-case" toggle="no">MCs</styled-content>
+</title><p>In dogs, the probability of being alive 1 year after mastectomy was 49 ± 3% at diagnosis (Figure <xref rid="vco12655-fig-0001" ref-type="fig">1A</xref>), then the 1‐year conditional overall survival (COS) increased during the first 6 months after diagnosis, reaching 63 ± 3% in 6 month‐survivors, with a mean COS gain of 2.4% per month. From the 6th to the 12th month of survival, the COS probability levelled off (comprised between 59 ± 4% and 64 ± 4%).</p><fig fig-type="FIGURE" xml:lang="en" id="vco12655-fig-0001" orientation="portrait" position="float"><label>FIGURE 1</label><caption><p>One‐year conditional survival of dogs according to the number of months survived after diagnosis of an invasive mammary carcinoma. A, 1‐year conditional overall survival (COS). The probability of being alive 1 year later slightly increased from diagnosis (49 ± 3%) to 12 months post‐diagnosis (59 ± 4%). B, 1‐year conditional cancer‐specific survival (CSS). The probability of dying from cancer during the following year was relatively high at diagnosis (41 ± 3%), but decreased with time, and was only 20 ± 3% in 12‐month survivors</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-1" position="float" orientation="portrait" xlink:href="VCO-19-140-g001.jpg"/></fig><p>We then analysed which parameters influenced conditional overall survival in surviving dogs. At diagnosis, 8 parameters were significantly associated with higher probabilities of being dead 1 year later (Table <xref rid="vco12655-tbl-0001" ref-type="table">1</xref>): an older age at diagnosis (OR = 1.90, <italic toggle="yes">P</italic> &lt; .01), pT2 (OR = 2.22, <italic toggle="yes">P</italic> &lt; .001), pN1 (OR = 2.97, <italic toggle="yes">P</italic> &lt; .001), a histological stage III (OR = 6.48, <italic toggle="yes">P</italic> &lt; .001), a histological grade III (OR = 2.31, <italic toggle="yes">P</italic> &lt; .001), LVI+ (OR = 6.02, <italic toggle="yes">P</italic> &lt; .001), positive margins (OR = 3.08, <italic toggle="yes">P</italic> &lt; .001), and a high proliferation index (Ki‐67 &gt; 33%, OR = 1.92, <italic toggle="yes">P</italic> &lt; .01). With increasing numbers of months survived after diagnosis and up to 12 months after diagnosis, all of these factors, except pT (that lost its prognostic value after the 11th month of survival), were still significantly associated with COS probabilities (Figure <xref rid="vco12655-supitem-0001" ref-type="supplementary-material">S1</xref>). However, the odds ratios tended to decrease for the histological stage (OR = 2.35 for stage III in 12‐month survivors), LVI (OR = 2.32 for LVI+ in 12‐month survivors), and margin status (OR = 2.10 for positive margins in 12‐month survivors). Although the immunophenotype of canine MCs was not significantly prognostic at diagnosis, dogs with triple‐negative carcinomas had significantly lower COS after 7 months of survival than dogs with luminal MCs (OR = 2.85 in 9‐month survivors, OR = 2.20 in 12‐month survivors with triple‐negative MC, <italic toggle="yes">P</italic> &lt; .05) (Table <xref rid="vco12655-tbl-0001" ref-type="table">1</xref> and Figure <xref rid="vco12655-supitem-0001" ref-type="supplementary-material">S1</xref>H).</p><table-wrap id="vco12655-tbl-0001" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 1</label><caption><p>Odds ratios of clinical‐pathologic parameters that influenced conditional overall survival of dogs according to duration of survival (in months) after diagnosis</p></caption><table frame="hsides" rules="all"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Months after diagnosis</th><th align="left" valign="bottom" rowspan="1" colspan="1">0</th><th align="left" valign="bottom" rowspan="1" colspan="1">3</th><th align="left" valign="bottom" rowspan="1" colspan="1">6</th><th align="left" valign="bottom" rowspan="1" colspan="1">9</th><th align="left" valign="bottom" rowspan="1" colspan="1">12</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">Age at diagnosis (years)</td><td align="left" valign="top" rowspan="1" colspan="1">≤ 11.7 years, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 227</td><td align="left" valign="top" rowspan="1" colspan="1">N = 175</td><td align="left" valign="top" rowspan="1" colspan="1">N = 146</td><td align="left" valign="top" rowspan="1" colspan="1">N = 131</td><td align="left" valign="top" rowspan="1" colspan="1">N = 122</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt; 11.7 years, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.90</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.20‐3.00</p>
+<p>N = 116</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.12</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.84‐5.28</p>
+<p>N = 91</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.05</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.67‐5.55</p>
+<p>N = 67</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.24</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.70‐6.18</p>
+<p>N = 57</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.74</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.35‐5.57</p>
+<p>N = 44</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Pathologic tumour size (pT)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">pT1, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 160</td><td align="left" valign="top" rowspan="1" colspan="1">N = 136</td><td align="left" valign="top" rowspan="1" colspan="1">N = 119</td><td align="left" valign="top" rowspan="1" colspan="1">N = 106</td><td align="left" valign="top" rowspan="1" colspan="1">N = 94</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pT2, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.22</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.44‐3.42</p>
+<p>N = 184</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.24</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.37‐3.66</p>
+<p>N = 131</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.99</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.13‐3.50</p>
+<p>N = 95</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.06</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.14‐3.74</p>
+<p>N = 83</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.59</p>
+<p>0.85‐2.97</p>
+<p>N = 73</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Pathological nodal stage (pN)</td><td align="left" valign="top" rowspan="1" colspan="1">pN0 or pNX, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 270</td><td align="left" valign="top" rowspan="1" colspan="1">N = 219</td><td align="left" valign="top" rowspan="1" colspan="1">N = 185</td><td align="left" valign="top" rowspan="1" colspan="1">N = 162</td><td align="left" valign="top" rowspan="1" colspan="1">N = 146</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pN1, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.97</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.70‐5.20</p>
+<p>N = 74</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.04</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.57‐5.88</p>
+<p>N = 48</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.22</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.01‐4.90</p>
+<p>N = 29</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.22</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.38‐7.50</p>
+<p>N = 27</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.61</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.02‐6.28</p>
+<p>N = 21</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological stage</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stage I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 160</td><td align="left" valign="top" rowspan="1" colspan="1">N = 146</td><td align="left" valign="top" rowspan="1" colspan="1">N = 133</td><td align="left" valign="top" rowspan="1" colspan="1">N = 123</td><td align="left" valign="top" rowspan="1" colspan="1">N = 115</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Stage III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>6.48</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>4.05‐10.38</p>
+<p>N = 184</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.79</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.28‐6.31</p>
+<p>N = 121</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.94</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.65‐5.24</p>
+<p>N = 81</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.08</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.66‐5.74</p>
+<p>N = 66</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.35</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.21‐4.59</p>
+<p>N = 52</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological grade</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Grade I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 123</td><td align="left" valign="top" rowspan="1" colspan="1">N = 107</td><td align="left" valign="top" rowspan="1" colspan="1">N = 90</td><td align="left" valign="top" rowspan="1" colspan="1">N = 82</td><td align="left" valign="top" rowspan="1" colspan="1">N = 76</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Grade III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.31</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.47‐3.63</p>
+<p>N = 221</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.63</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>0.99‐2.69</p>
+<p>N = 160</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.26</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.26‐4.07</p>
+<p>N = 124</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.04</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.11‐3.75</p>
+<p>N = 107</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.90</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.01‐3.58</p>
+<p>N = 91</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Lymphovascular invasion</td><td align="left" valign="top" rowspan="1" colspan="1">LVI−, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 177</td><td align="left" valign="top" rowspan="1" colspan="1">N = 161</td><td align="left" valign="top" rowspan="1" colspan="1">N = 141</td><td align="left" valign="top" rowspan="1" colspan="1">N = 131</td><td align="left" valign="top" rowspan="1" colspan="1">N = 122</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>LVI+, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>6.02</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>3.77‐9.61</p>
+<p>N = 167</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.74</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.65‐4.54</p>
+<p>N = 106</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.56</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.43‐4.59</p>
+<p>N = 73</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.42</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.29‐4.56</p>
+<p>N = 58</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.32</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.15‐4.65</p>
+<p>N = 45</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Margin status</td><td align="left" valign="top" rowspan="1" colspan="1">Negative, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 189</td><td align="left" valign="top" rowspan="1" colspan="1">N = 164</td><td align="left" valign="top" rowspan="1" colspan="1">N = 141</td><td align="left" valign="top" rowspan="1" colspan="1">N = 128</td><td align="left" valign="top" rowspan="1" colspan="1">N = 115</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Positive, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.08</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.98‐4.80</p>
+<p>N = 155</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.49</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.50‐4.12</p>
+<p>N = 103</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.34</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.31‐4.20</p>
+<p>N = 73</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.35</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.26‐4.39</p>
+<p>N = 61</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.10</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.08‐4.08</p>
+<p>N = 52</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Ki‐67 index</td><td align="left" valign="top" rowspan="1" colspan="1">Ki‐67 ≤ 33%, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 161</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 111</td><td align="left" valign="top" rowspan="1" colspan="1">N = 99</td><td align="left" valign="top" rowspan="1" colspan="1">N = 92</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Ki‐67 &gt; 33%, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.92</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.25‐2.94</p>
+<p>N = 183</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.46</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.50‐4.04</p>
+<p>N = 138</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.78</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.56‐4.92</p>
+<p>N = 103</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.06</bold>
+<xref ref-type="fn" rid="vco12655-note-0004">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.66‐5.63</p>
+<p>N = 90</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.47</bold>
+<xref ref-type="fn" rid="vco12655-note-0003">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.31‐4.65</p>
+<p>N = 7</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Immunophenotype</td><td align="left" valign="top" rowspan="1" colspan="1">Luminal, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 82</td><td align="left" valign="top" rowspan="1" colspan="1">N = 75</td><td align="left" valign="top" rowspan="1" colspan="1">N = 57</td><td align="left" valign="top" rowspan="1" colspan="1">N = 50</td><td align="left" valign="top" rowspan="1" colspan="1">N = 43</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Triple‐negative, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.23</p>
+<p>0.75‐2.02</p>
+<p>N = 262</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.89</p>
+<p>0.52‐1.52</p>
+<p>N = 192</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.58</p>
+<p>0.82‐3.02</p>
+<p>N = 157</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.85</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.35‐6.03</p>
+<p>N = 139</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.20</bold>
+<xref ref-type="fn" rid="vco12655-note-0002">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.04‐4.68</p>
+<p>N = 124</p>
+</td></tr></tbody></table><table-wrap-foot id="vco12655-ntgp-0001"><fn id="vco12655-note-0001"><p>
+<italic toggle="yes">Note</italic>: Odds ratios (OR) expressed with 95% confidence interval (95% CI).</p></fn><fn id="vco12655-note-0002"><label><sup>*</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .05.</p></fn><fn id="vco12655-note-0003"><label><sup>**</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .01.</p></fn><fn id="vco12655-note-0004"><label><sup>***</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .001.</p></fn></table-wrap-foot></table-wrap></sec><sec id="vco12655-sec-0011"><label>3.3</label><title>One‐year conditional specific survival of dogs with <styled-content style="fixed-case" toggle="no">MCs</styled-content>
+</title><p>The 1‐year conditional CSS increased from time of diagnosis (59 ± 3%) to 6 months after (75 ± 3%) with a mean CSS gain of 2.75% per month (Figure <xref rid="vco12655-fig-0001" ref-type="fig">1B</xref>). After the sixth month, the CSS tended to stabilize (between 74 ± 3% and 80 ± 3%).</p><p>At diagnosis, the same eight parameters associated with overall survival were significantly associated with CSS (Table <xref rid="vco12655-tbl-0002" ref-type="table">2</xref>): age at diagnosis (OR = 1.86, <italic toggle="yes">P</italic> &lt; .01), pT (OR = 1.90, <italic toggle="yes">P</italic> &lt; .001), pN (OR = 3.22, <italic toggle="yes">P</italic> &lt; .001), the histological stage (OR = 7.29, <italic toggle="yes">P</italic> &lt; .001), histological grade (OR = 2.26, <italic toggle="yes">P</italic> &lt; .001), LVI (OR = 6.90, <italic toggle="yes">P</italic> &lt; .001), margin status (OR = 2.55, <italic toggle="yes">P</italic> &lt; .001), and the Ki‐67 proliferation index (OR = 2.67, <italic toggle="yes">P</italic> &lt; .001). The odds ratios tended to decrease with survival time post‐diagnosis for the histological stage (OR = 3.53 for stage III in 12‐month survivors) and LVI (OR = 2.56 for LVI+ in 12‐month survivors). Some prognosticators at diagnosis lost their influence on CSS in surviving dogs: pT after the third month (Figure <xref rid="vco12655-supitem-0002" ref-type="supplementary-material">S2</xref>B), the histological grade after the first month, the Ki‐67 index after the 10th month (Figure <xref rid="vco12655-supitem-0002" ref-type="supplementary-material">S2</xref>G). Regarding the immunophenotype, although not significantly prognostic at diagnosis, a triple‐negative MC in dogs was significantly associated with lower CSS than luminal MCs after 7 months (OR = 3.43 in 9‐month survivors with triple‐negative MC, <italic toggle="yes">P</italic> &lt; .01, Table <xref rid="vco12655-tbl-0002" ref-type="table">2</xref> and Figure <xref rid="vco12655-supitem-0002" ref-type="supplementary-material">S2</xref>H).</p><table-wrap id="vco12655-tbl-0002" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 2</label><caption><p>Odds ratios of clinical‐pathologic parameters that influenced conditional specific survival of dogs according to duration of survival (in months) after diagnosis</p></caption><table frame="hsides" rules="all"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Months after diagnosis</th><th align="left" valign="bottom" rowspan="1" colspan="1">0</th><th align="left" valign="bottom" rowspan="1" colspan="1">3</th><th align="left" valign="bottom" rowspan="1" colspan="1">6</th><th align="left" valign="bottom" rowspan="1" colspan="1">9</th><th align="left" valign="bottom" rowspan="1" colspan="1">12</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">Age at diagnosis (years)</td><td align="left" valign="top" rowspan="1" colspan="1">≤ 11.7 years, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 227</td><td align="left" valign="top" rowspan="1" colspan="1">N = 175</td><td align="left" valign="top" rowspan="1" colspan="1">N = 146</td><td align="left" valign="top" rowspan="1" colspan="1">N = 131</td><td align="left" valign="top" rowspan="1" colspan="1">N = 122</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt; 11.7 years, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.86</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.18‐2.93</p>
+<p>N = 116</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.28</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.92‐5.63</p>
+<p>N = 91</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.31</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.73‐6.35</p>
+<p>N = 67</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.95</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.46‐5.93</p>
+<p>N = 57</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.80</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.26‐6.18</p>
+<p>N = 44</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Pathologic tumour size (pT)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">pT1, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 160</td><td align="left" valign="top" rowspan="1" colspan="1">N = 136</td><td align="left" valign="top" rowspan="1" colspan="1">N = 119</td><td align="left" valign="top" rowspan="1" colspan="1">N = 106</td><td align="left" valign="top" rowspan="1" colspan="1">N = 94</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pT2, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.90</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.22‐2.95</p>
+<p>N = 184</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.55</bold>
+<xref ref-type="fn" rid="vco12655-note-0006">
+<bold>*</bold>
+</xref>
+</p>
+<p>0.93‐2.59</p>
+<p>N = 131</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.04</p>
+<p>0.56‐1.94</p>
+<p>N = 95</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.82</p>
+<p>0.42‐1.63</p>
+<p>N = 83</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.72</p>
+<p>0.33‐1.59</p>
+<p>N = 73</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Pathological nodal stage (pN)</td><td align="left" valign="top" rowspan="1" colspan="1">pN0 or pNX, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 270</td><td align="left" valign="top" rowspan="1" colspan="1">N = 219</td><td align="left" valign="top" rowspan="1" colspan="1">N = 185</td><td align="left" valign="top" rowspan="1" colspan="1">N = 162</td><td align="left" valign="top" rowspan="1" colspan="1">N = 146</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pN1, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.22</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.88‐5.49</p>
+<p>N = 74</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.96</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.07‐7.57</p>
+<p>N = 48</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.03</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.35‐6.81</p>
+<p>N = 29</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>4.34</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.86‐10.15</p>
+<p>N = 27</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.84</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.47‐10.06</p>
+<p>N = 21</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological stage</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stage I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 160</td><td align="left" valign="top" rowspan="1" colspan="1">N = 146</td><td align="left" valign="top" rowspan="1" colspan="1">N = 133</td><td align="left" valign="top" rowspan="1" colspan="1">N = 123</td><td align="left" valign="top" rowspan="1" colspan="1">N = 115</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Stage III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>7.29</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>4.43‐12.00</p>
+<p>N = 184</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>5.19</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.98‐9.05</p>
+<p>N = 121</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>4.83</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.49‐9.39</p>
+<p>N = 81</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>4.10</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.04‐8.24</p>
+<p>N = 66</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.53</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.62‐7.67</p>
+<p>N = 52</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological grade</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Grade I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 123</td><td align="left" valign="top" rowspan="1" colspan="1">N = 107</td><td align="left" valign="top" rowspan="1" colspan="1">N = 90</td><td align="left" valign="top" rowspan="1" colspan="1">N = 82</td><td align="left" valign="top" rowspan="1" colspan="1">N = 76</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Grade III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.26</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.41‐3.62</p>
+<p>N = 221</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.29</p>
+<p>0.76‐2.18</p>
+<p>N = 160</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.46</p>
+<p>0.77‐2.78</p>
+<p>N = 124</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.27</p>
+<p>0.64‐2.51</p>
+<p>N = 107</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.95</p>
+<p>0.45‐2.02</p>
+<p>N = 91</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Lymphovascular invasion</td><td align="left" valign="top" rowspan="1" colspan="1">LVI−, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 177</td><td align="left" valign="top" rowspan="1" colspan="1">N = 161</td><td align="left" valign="top" rowspan="1" colspan="1">N = 141</td><td align="left" valign="top" rowspan="1" colspan="1">N = 131</td><td align="left" valign="top" rowspan="1" colspan="1">N = 122</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>LVI+, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>6.90</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>4.26‐11.17</p>
+<p>N = 167</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.59</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.11‐6.13</p>
+<p>N = 106</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.84</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.01‐7.35</p>
+<p>N = 73</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.78</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.39‐5.56</p>
+<p>N = 58</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.56</bold>
+<xref ref-type="fn" rid="vco12655-note-0006">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.15‐5.68</p>
+<p>N = 45</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Margin status</td><td align="left" valign="top" rowspan="1" colspan="1">Negative, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 189</td><td align="left" valign="top" rowspan="1" colspan="1">N = 164</td><td align="left" valign="top" rowspan="1" colspan="1">N = 141</td><td align="left" valign="top" rowspan="1" colspan="1">N = 128</td><td align="left" valign="top" rowspan="1" colspan="1">N = 115</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Positive, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.55</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.64‐3.96</p>
+<p>N = 155</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.65</p>
+<p>0.98‐2.77</p>
+<p>N = 103</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.66</p>
+<p>0.88‐3.13</p>
+<p>N = 73</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.97</bold>
+<xref ref-type="fn" rid="vco12655-note-0006">
+<bold>*</bold>
+</xref>
+</p>
+<p>0.99‐3.90</p>
+<p>N = 61</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.21</bold>
+<xref ref-type="fn" rid="vco12655-note-0006">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.03‐4.72</p>
+<p>N = 52</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Ki‐67 index</td><td align="left" valign="top" rowspan="1" colspan="1">Ki‐67 ≤ 33%, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 161</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 111</td><td align="left" valign="top" rowspan="1" colspan="1">N = 99</td><td align="left" valign="top" rowspan="1" colspan="1">N = 92</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Ki‐67 &gt; 33%, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.67</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.71‐4.18</p>
+<p>N = 183</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.22</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.86‐5.56</p>
+<p>N = 138</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.70</bold>
+<xref ref-type="fn" rid="vco12655-note-0008">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.88‐7.28</p>
+<p>N = 103</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.16</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.55‐6.43</p>
+<p>N = 90</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.14</p>
+<p>0.98‐4.66</p>
+<p>N = 75</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Immunophenotype</td><td align="left" valign="top" rowspan="1" colspan="1">Luminal, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 82</td><td align="left" valign="top" rowspan="1" colspan="1">N = 75</td><td align="left" valign="top" rowspan="1" colspan="1">N = 57</td><td align="left" valign="top" rowspan="1" colspan="1">N = 50</td><td align="left" valign="top" rowspan="1" colspan="1">N = 43</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Triple‐negative, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.37</p>
+<p>0.82‐2.29</p>
+<p>N = 262</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.17</p>
+<p>0.66‐2.08</p>
+<p>N = 192</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.92</p>
+<p>0.88‐4.21</p>
+<p>N = 157</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.43</bold>
+<xref ref-type="fn" rid="vco12655-note-0007">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.29‐9.11</p>
+<p>N = 139</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.97</bold>
+<xref ref-type="fn" rid="vco12655-note-0006">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.21‐13.10</p>
+<p>N = 124</p>
+</td></tr></tbody></table><table-wrap-foot id="vco12655-ntgp-0002"><fn id="vco12655-note-0005"><p>
+<italic toggle="yes">Note</italic>: Odds ratios (OR) expressed with 95% confidence interval (95% CI).</p></fn><fn id="vco12655-note-0006"><label><sup>*</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .05.</p></fn><fn id="vco12655-note-0007"><label><sup>**</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .01.</p></fn><fn id="vco12655-note-0008"><label><sup>***</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .001.</p></fn></table-wrap-foot></table-wrap></sec><sec id="vco12655-sec-0012"><label>3.4</label><title>Characteristics of female cats with <styled-content style="fixed-case" toggle="no">MCs</styled-content>
+</title><p>Three hundred and forty‐two queens fulfilled the inclusion criteria (Table S<xref rid="vco12655-supitem-0005" ref-type="supplementary-material">3</xref>), with 297 Domestic Shorthair or Longhair cats (87%), 17 Siamese (5%), 6 Persian (2%) and 22 other pure‐breed or cross‐bred cats (6%). The median overall survival time post‐diagnosis was 11.8 months (mean 15.5 ± 13.4 months, range 0‐73.2 months). Detailed follow‐up is available as <xref rid="vco12655-supitem-0005" ref-type="supplementary-material">Supporting Information</xref>.</p><p>One hundred and seventy‐five (51%) cats died in the first year post‐diagnosis. At initial presentation, compared with queens that survived at least 1 year, cats that died within the first year of follow‐up had a MC of larger pathologic tumour size (<italic toggle="yes">P</italic> &lt; .001), more likely to be pN+ (<italic toggle="yes">P</italic> &lt; .0001) and/or LVI+ (<italic toggle="yes">P</italic> &lt; .0001), and thus of more advanced histological stage (<italic toggle="yes">P</italic> &lt; .0001), and also more likely to be grade III (<italic toggle="yes">P</italic> = .0168), with dermal infiltration (<italic toggle="yes">P</italic> &lt; .0001), cutaneous ulceration (<italic toggle="yes">P</italic> = .0025), and/or positive margins (<italic toggle="yes">P</italic> = .0309) (Table S<xref rid="vco12655-supitem-0005" ref-type="supplementary-material">3</xref>).</p></sec><sec id="vco12655-sec-0013"><label>3.5</label><title>One‐year conditional overall survival of cats with <styled-content style="fixed-case" toggle="no">MCs</styled-content>
+</title><p>The 1‐year conditional overall survival probabilities were stable from diagnosis (48 ± 3%) to 12 months of survival post‐diagnosis (52 ± 4%) (Figure <xref rid="vco12655-fig-0002" ref-type="fig">2A</xref>).</p><fig fig-type="FIGURE" xml:lang="en" id="vco12655-fig-0002" orientation="portrait" position="float"><label>FIGURE 2</label><caption><p>One‐year conditional survival of cats according to the number of months survived after diagnosis of an invasive mammary carcinoma. A, 1‐year conditional overall survival (COS). The probability of being alive 1 year later was stable from the time of diagnosis (t0, 48 ± 3%) to t0 + 12 months (52 ± 4%). B, 1‐year conditional cancer‐specific survival (CSS). Twelve‐month surviving cats had almost the same cancer‐specific survival probability (64 ± 4%) as at diagnosis (56 ± 3%)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="VCO-19-140-g002.jpg"/></fig><p>At diagnosis, seven parameters were significantly associated with higher probabilities for feline patients of being dead 1 year later: pT2 (OR = 3.35, <italic toggle="yes">P</italic> &lt; .001), pN1 (OR = 2.34, <italic toggle="yes">P</italic> &lt; .001), a histological stage III (OR = 2.72, <italic toggle="yes">P</italic> &lt; .001), a histological grade III (OR = 1.87, <italic toggle="yes">P</italic> &lt; .01), LVI+ (OR = 3.20, <italic toggle="yes">P</italic> &lt; .001), positive margins (OR = 1.80, <italic toggle="yes">P</italic> &lt; .01), and immunophenotype (OR = 4.19 for PR− ER+ and OR = 3.26 for PR− ER− MCs compared with PR+ MCs, <italic toggle="yes">P</italic> &lt; .05) (Table <xref rid="vco12655-tbl-0003" ref-type="table">3</xref> and Figure <xref rid="vco12655-supitem-0003" ref-type="supplementary-material">S3</xref>). However, with months of post‐diagnosis survival, these parameters lost their influence on COS: as early as the first month of survival for the immunophenotype (Figure <xref rid="vco12655-supitem-0003" ref-type="supplementary-material">S3</xref>G), after month 2 for the histological grade (Figure <xref rid="vco12655-supitem-0003" ref-type="supplementary-material">S3</xref>D), after month 6 for pT, the histological stage and LVI (Figure <xref rid="vco12655-supitem-0003" ref-type="supplementary-material">S3</xref>A,C,E) and after month 7 for surgical margins (Figure <xref rid="vco12655-supitem-0003" ref-type="supplementary-material">S3</xref>F). Only pN, the histological stage and LVI remained significant predictors of death within the subsequent year in 12‐month surviving cats (OR = 2.30 for pN1, OR = 1.91 for stage III, OR = 1.96 for LVI+, <italic toggle="yes">P</italic> &lt; .05, Table <xref rid="vco12655-tbl-0003" ref-type="table">3</xref> and Figure <xref rid="vco12655-supitem-0003" ref-type="supplementary-material">S3</xref>B,C,E).</p><table-wrap id="vco12655-tbl-0003" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 3</label><caption><p>Clinical‐pathologic parameters that influenced conditional overall survival of cats according to duration of survival (in months) after diagnosis</p></caption><table frame="hsides" rules="all"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Months after diagnosis</th><th align="left" valign="bottom" rowspan="1" colspan="1">0</th><th align="left" valign="bottom" rowspan="1" colspan="1">3</th><th align="left" valign="bottom" rowspan="1" colspan="1">6</th><th align="left" valign="bottom" rowspan="1" colspan="1">9</th><th align="left" valign="bottom" rowspan="1" colspan="1">12</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Pathologic tumour size (pT)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">pT1, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 188</td><td align="left" valign="top" rowspan="1" colspan="1">N = 170</td><td align="left" valign="top" rowspan="1" colspan="1">N = 153</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 115</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pT2, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.35</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.13‐5.25</p>
+<p>N = 151</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.79</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.72‐4.54</p>
+<p>N = 126</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.76</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.02‐3.05</p>
+<p>N = 85</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.49</p>
+<p>0.81‐2.73</p>
+<p>N = 64</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.05</p>
+<p>0.54‐2.05</p>
+<p>N = 49</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Pathological nodal stage (pN)</td><td align="left" valign="top" rowspan="1" colspan="1">pN0 or pNX, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 245</td><td align="left" valign="top" rowspan="1" colspan="1">N = 215</td><td align="left" valign="top" rowspan="1" colspan="1">N = 183</td><td align="left" valign="top" rowspan="1" colspan="1">N = 155</td><td align="left" valign="top" rowspan="1" colspan="1">N = 133</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pN1, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.34</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.43‐3.82</p>
+<p>N = 97</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.57</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.49‐4.42</p>
+<p>N = 84</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.07</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.12‐3.85</p>
+<p>N = 58</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.01</p>
+<p>0.98‐4.13</p>
+<p>N = 41</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.30</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.05‐5.02</p>
+<p>N = 34</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological stage</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stage I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 161</td><td align="left" valign="top" rowspan="1" colspan="1">N = 149</td><td align="left" valign="top" rowspan="1" colspan="1">N = 138</td><td align="left" valign="top" rowspan="1" colspan="1">N = 119</td><td align="left" valign="top" rowspan="1" colspan="1">N = 99</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Stage III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.72</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.75‐4.21</p>
+<p>N = 181</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.30</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.44‐3.67</p>
+<p>N = 150</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.65</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>0.99‐2.77</p>
+<p>N = 103</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.48</p>
+<p>0.83‐2.64</p>
+<p>N = 77</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.91</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.02‐3.56</p>
+<p>N = 68</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological grade</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Grade I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 182</td><td align="left" valign="top" rowspan="1" colspan="1">N = 168</td><td align="left" valign="top" rowspan="1" colspan="1">N = 136</td><td align="left" valign="top" rowspan="1" colspan="1">N = 120</td><td align="left" valign="top" rowspan="1" colspan="1">N = 102</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Grade III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.87</bold>
+<xref ref-type="fn" rid="vco12655-note-0011">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.22‐2.88</p>
+<p>N = 160</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.58</p>
+<p>0.99‐2.51</p>
+<p>N = 131</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.29</p>
+<p>0.78‐2.16</p>
+<p>N = 105</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.92</p>
+<p>0.52‐1.64</p>
+<p>N = 76</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.95</p>
+<p>0.51‐1.77</p>
+<p>N = 65</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Lymphovascular invasion</td><td align="left" valign="top" rowspan="1" colspan="1">LVI−, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 174</td><td align="left" valign="top" rowspan="1" colspan="1">N = 162</td><td align="left" valign="top" rowspan="1" colspan="1">N = 149</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 108</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>LVI+, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.20</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.05‐4.98</p>
+<p>N = 168</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.43</bold>
+<xref ref-type="fn" rid="vco12655-note-0012">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.52‐3.90</p>
+<p>N = 137</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.75</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.03‐2.97</p>
+<p>N = 92</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.55</p>
+<p>0.85‐2.83</p>
+<p>N = 67</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.96</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.03‐3.74</p>
+<p>N = 59</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Margin status</td><td align="left" valign="top" rowspan="1" colspan="1">Negative, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 169</td><td align="left" valign="top" rowspan="1" colspan="1">N = 151</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 108</td><td align="left" valign="top" rowspan="1" colspan="1">N = 93</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Positive, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.80</bold>
+<xref ref-type="fn" rid="vco12655-note-0011">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.17‐2.76</p>
+<p>N = 173</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.91</bold>
+<xref ref-type="fn" rid="vco12655-note-0011">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.20‐3.03</p>
+<p>N = 148</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.85</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.10‐3.09</p>
+<p>N = 112</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.62</p>
+<p>0.92‐2.85</p>
+<p>N = 88</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.65</p>
+<p>0.89‐3.05</p>
+<p>N = 74</p>
+</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Immunophenotype</td><td align="left" valign="top" rowspan="1" colspan="1">PR+ any ER, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 16</td><td align="left" valign="top" rowspan="1" colspan="1">N = 16</td><td align="left" valign="top" rowspan="1" colspan="1">N = 16</td><td align="left" valign="top" rowspan="1" colspan="1">N = 14</td><td align="left" valign="top" rowspan="1" colspan="1">N = 12</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>ER+ PR−, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>4.19</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.25‐14.09</p>
+<p>N = 84</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.18</p>
+<p>0.71‐6.70</p>
+<p>N = 67</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.69</p>
+<p>0.55‐5.17</p>
+<p>N = 58</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.97</p>
+<p>0.57‐6.85</p>
+<p>N = 44</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.48</p>
+<p>0.40‐5.51</p>
+<p>N = 37</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>ER− PR−, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.26</bold>
+<xref ref-type="fn" rid="vco12655-note-0010">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.02‐10.40</p>
+<p>N = 242</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.16</p>
+<p>0.76‐6.17</p>
+<p>N = 216</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.46</p>
+<p>0.52‐4.12</p>
+<p>N = 167</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.14</p>
+<p>0.68‐6.71</p>
+<p>N = 138</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.31</p>
+<p>0.39‐4.35</p>
+<p>N = 118</p>
+</td></tr></tbody></table><table-wrap-foot id="vco12655-ntgp-0003"><fn id="vco12655-note-0009"><p>
+<italic toggle="yes">Note</italic>: Odds ratios (OR) expressed with 95% confidence interval (95% CI).</p></fn><fn id="vco12655-note-0010"><label><sup>*</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .05.</p></fn><fn id="vco12655-note-0011"><label><sup>**</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .01.</p></fn><fn id="vco12655-note-0012"><label><sup>***</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .001.</p></fn></table-wrap-foot></table-wrap></sec><sec id="vco12655-sec-0014"><label>3.6</label><title>One‐year conditional specific survival of cats with <styled-content style="fixed-case" toggle="no">MCs</styled-content>
+</title><p>The 1‐year conditional CSS probabilities were also stable from diagnosis (56 ± 3%) to 12 months later (64 ± 4%) (Figure <xref rid="vco12655-fig-0002" ref-type="fig">2B</xref>).</p><p>At diagnosis, the same seven parameters associated with overall survival were significantly associated with the risk of dying from cancer during the subsequent year (Table <xref rid="vco12655-tbl-0004" ref-type="table">4</xref>): a larger pT (OR = 3.39, <italic toggle="yes">P</italic> &lt; .001), a positive pN (OR = 2.56, <italic toggle="yes">P</italic> &lt; .001), a histological stage III (OR = 2.65, <italic toggle="yes">P</italic> &lt; .001), a histological grade III (OR = 1.60, <italic toggle="yes">P</italic> &lt; .01), the presence of LVI (OR = 3.31, <italic toggle="yes">P</italic> &lt; .001), positive margins (OR = 1.82, <italic toggle="yes">P</italic> &lt; .01), and a PR‐negative phenotype (OR = 5.93 for PR− ER+ and OR = 5.05 for PR− ER− compared with PR+ MCs, <italic toggle="yes">P</italic> &lt; .05). However, as cats survived a few months post‐diagnosis, most of these parameters lost their significant influence on CSS: the histological grade after the second month (Figure <xref rid="vco12655-supitem-0004" ref-type="supplementary-material">S4</xref>D), the immunophenotype after month 4 (Figure <xref rid="vco12655-supitem-0004" ref-type="supplementary-material">S4</xref>G), pT and margin status after month 6 (Figure <xref rid="vco12655-supitem-0004" ref-type="supplementary-material">S4</xref>AF). Only pN, the histological stage and LVI remained significantly associated with CSS regardless of the number of months survived after diagnosis (OR = 2.72 for pN1, OR = 2.83 for stage III, and OR = 2.73 for LVI+ MCs in 12‐month survivors, <italic toggle="yes">P</italic> &lt; .01) (Table <xref rid="vco12655-tbl-0004" ref-type="table">4</xref> and Figure <xref rid="vco12655-supitem-0004" ref-type="supplementary-material">S4</xref>B,C,E).</p><table-wrap id="vco12655-tbl-0004" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 4</label><caption><p>Clinical‐pathologic parameters that influenced conditional specific survival of cats according to duration of survival (in months) after diagnosis</p></caption><table frame="hsides" rules="all"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th colspan="2" align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Months after diagnosis</th><th align="left" valign="bottom" rowspan="1" colspan="1">0</th><th align="left" valign="bottom" rowspan="1" colspan="1">3</th><th align="left" valign="bottom" rowspan="1" colspan="1">6</th><th align="left" valign="bottom" rowspan="1" colspan="1">9</th><th align="left" valign="bottom" rowspan="1" colspan="1">12</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Pathologic tumour size (pT)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">pT1, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 188</td><td align="left" valign="top" rowspan="1" colspan="1">N = 170</td><td align="left" valign="top" rowspan="1" colspan="1">N = 153</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 115</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pT2, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.39</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.16‐5.31</p>
+<p>N = 151</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.27</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.02‐5.29</p>
+<p>N = 126</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.23</bold>
+<xref ref-type="fn" rid="vco12655-note-0014">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.30‐3.82</p>
+<p>N = 85</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.26</p>
+<p>0.69‐2.32</p>
+<p>N = 64</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.72</p>
+<p>0.35‐1.46</p>
+<p>N = 49</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Pathological nodal stage (pN)</td><td align="left" valign="top" rowspan="1" colspan="1">pN0 or pNX, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 245</td><td align="left" valign="top" rowspan="1" colspan="1">N = 215</td><td align="left" valign="top" rowspan="1" colspan="1">N = 183</td><td align="left" valign="top" rowspan="1" colspan="1">N = 155</td><td align="left" valign="top" rowspan="1" colspan="1">N = 133</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>pN1, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.56</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.58‐4.15</p>
+<p>N = 97</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.85</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.68‐4.82</p>
+<p>N = 84</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.43</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.33‐4.44</p>
+<p>N = 58</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.04</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.49‐6.20</p>
+<p>N = 41</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.72</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.26‐5.86</p>
+<p>N = 34</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological stage</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stage I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 161</td><td align="left" valign="top" rowspan="1" colspan="1">N = 149</td><td align="left" valign="top" rowspan="1" colspan="1">N = 138</td><td align="left" valign="top" rowspan="1" colspan="1">N = 119</td><td align="left" valign="top" rowspan="1" colspan="1">N = 99</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Stage III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.65</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.70‐4.13</p>
+<p>N = 181</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.49</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.56‐3.97</p>
+<p>N = 150</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.90</bold>
+<xref ref-type="fn" rid="vco12655-note-0014">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.13‐3.20</p>
+<p>N = 103</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.30</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.27‐4.14</p>
+<p>N = 77</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.83</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.47‐5.44</p>
+<p>N = 68</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Histological grade</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Grade I‐II, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 182</td><td align="left" valign="top" rowspan="1" colspan="1">N = 168</td><td align="left" valign="top" rowspan="1" colspan="1">N = 136</td><td align="left" valign="top" rowspan="1" colspan="1">N = 120</td><td align="left" valign="top" rowspan="1" colspan="1">N = 102</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Grade III, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.60</bold>
+<xref ref-type="fn" rid="vco12655-note-0014">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.04‐2.46</p>
+<p>N = 160</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.52</p>
+<p>0.96‐2.41</p>
+<p>N = 131</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.30</p>
+<p>0.78‐2.18</p>
+<p>N = 105</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.99</p>
+<p>0.55‐1.78</p>
+<p>N = 76</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.98</p>
+<p>0.51‐1.88</p>
+<p>N = 65</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Lymphovascular invasion</td><td align="left" valign="top" rowspan="1" colspan="1">LVI−, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 174</td><td align="left" valign="top" rowspan="1" colspan="1">N = 162</td><td align="left" valign="top" rowspan="1" colspan="1">N = 149</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 108</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>LVI+, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.31</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>2.12‐5.17</p>
+<p>N = 168</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.78</bold>
+<xref ref-type="fn" rid="vco12655-note-0016">
+<bold>***</bold>
+</xref>
+</p>
+<p>1.74‐4.45</p>
+<p>N = 137</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.12</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.25‐3.59</p>
+<p>N = 92</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.32</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.27‐4.25</p>
+<p>N = 67</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.73</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.41‐5.29</p>
+<p>N = 59</p>
+</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Margin status</td><td align="left" valign="top" rowspan="1" colspan="1">Negative, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 169</td><td align="left" valign="top" rowspan="1" colspan="1">N = 151</td><td align="left" valign="top" rowspan="1" colspan="1">N = 129</td><td align="left" valign="top" rowspan="1" colspan="1">N = 108</td><td align="left" valign="top" rowspan="1" colspan="1">N = 93</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Positive, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.82</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.18‐2.80</p>
+<p>N = 173</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>2.02</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.27‐3.20</p>
+<p>N = 148</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>1.82</bold>
+<xref ref-type="fn" rid="vco12655-note-0014">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.09‐3.06</p>
+<p>N = 112</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.36</p>
+<p>0.77‐2.41</p>
+<p>N = 88</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.20</p>
+<p>0.64‐2.27</p>
+<p>N = 74</p>
+</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Immunophenotype</td><td align="left" valign="top" rowspan="1" colspan="1">PR+ any ER, OR = 1.00</td><td align="left" valign="top" rowspan="1" colspan="1">N = 16</td><td align="left" valign="top" rowspan="1" colspan="1">N = 16</td><td align="left" valign="top" rowspan="1" colspan="1">N = 16</td><td align="left" valign="top" rowspan="1" colspan="1">N = 14</td><td align="left" valign="top" rowspan="1" colspan="1">N = 12</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>ER+ PR−, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>5.93</bold>
+<xref ref-type="fn" rid="vco12655-note-0015">
+<bold>**</bold>
+</xref>
+</p>
+<p>1.34‐26.15</p>
+<p>N = 84</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.14</bold>
+<xref ref-type="fn" rid="vco12655-note-0014">
+<bold>*</bold>
+</xref>
+</p>
+<p>0.87‐11.30</p>
+<p>N = 67</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.11</p>
+<p>0.85‐11.37</p>
+<p>N = 58</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>4.49</p>
+<p>0.96‐21.03</p>
+<p>N = 44</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.87</p>
+<p>0.80‐18.68</p>
+<p>N = 37</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>ER− PR−, OR</p>
+<p>95% CI</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>5.05</bold>
+<xref ref-type="fn" rid="vco12655-note-0014">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.19‐21.38</p>
+<p>N = 242</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>3.49</bold>
+<xref ref-type="fn" rid="vco12655-note-0014">
+<bold>*</bold>
+</xref>
+</p>
+<p>1.03‐11.82</p>
+<p>N = 216</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.73</p>
+<p>0.80‐9.33</p>
+<p>N = 167</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.67</p>
+<p>0.85‐15.87</p>
+<p>N = 138</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.17</p>
+<p>0.49‐9.58</p>
+<p>N = 118</p>
+</td></tr></tbody></table><table-wrap-foot id="vco12655-ntgp-0004"><fn id="vco12655-note-0013"><p>
+<italic toggle="yes">Note</italic>: Odds ratios (OR) expressed with 95% confidence interval (95% CI).</p></fn><fn id="vco12655-note-0014"><label><sup>*</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .05.</p></fn><fn id="vco12655-note-0015"><label><sup>**</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .01.</p></fn><fn id="vco12655-note-0016"><label><sup>***</sup></label><p>
+<italic toggle="yes">P</italic> &lt; .001.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec id="vco12655-sec-0015"><label>4</label><title>DISCUSSION</title><p>This study evaluated the 1‐year absolute CS, regarding both all‐cause and cancer‐specific death, of a large cohort of 344 female dogs and 342 female cats according to the number of months survived after a diagnosis of stage I‐III invasive MC. To our knowledge, this is the first description of the concept of CS in veterinary oncology. However, previous studies in other fields of veterinary medicine mentioned a concept closely related to CS: Kass et al studied the 3‐day CS of dogs and cats after a cardiac arrest, the “condition” being that they had survived initial cardiopulmonary resuscitation,<xref rid="vco12655-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref> and Bonnett et al reported on the 2‐year CS of 8‐year‐old dogs, diseased or not, according to their breed.<xref rid="vco12655-bib-0035" ref-type="ref">
+<sup>35</sup>
+</xref> In human oncology and particularly in women with breast cancer, very few studies have dealt with absolute CS: most of the authors analyse relative CS, that is, the mortality rates of patients who have survived cancer relative to the mortality rates of age‐matched individuals of a reference population.</p><p>In this study, the 1‐year COS of cats with MC did not significantly improve over time, whereas in dogs, the 1‐year COS mildly increased with months already survived. Indeed, 12‐month surviving dogs had a +10% gain in their probability of being alive 1 year later (59 ± 4%) compared with the time of diagnosis (49 ± 3%). The same trend is observed in human breast cancer, although absolute data are not comparable because of far higher survival probabilities in humans than in animals. The 5‐year relative CS of breast cancer patients only marginally increases with years of survival, with a gain comprised between +3% and +5% in 5‐year survivors.<xref rid="vco12655-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref>, <xref rid="vco12655-bib-0039" ref-type="ref">
+<sup>39</sup>
+</xref>, <xref rid="vco12655-bib-0040" ref-type="ref">
+<sup>40</sup>
+</xref>, <xref rid="vco12655-bib-0041" ref-type="ref">
+<sup>41</sup>
+</xref>, <xref rid="vco12655-bib-0042" ref-type="ref">
+<sup>42</sup>
+</xref> In that respect, breast cancer markedly differs from lung, pancreatic or gastric cancer, characterized by relative CS gains comprised between +57% and +82% in 5 year‐survivors.<xref rid="vco12655-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref>, <xref rid="vco12655-bib-0040" ref-type="ref">
+<sup>40</sup>
+</xref> In the cats of the present study, the absence of COS improvement over time reflected the fact that dying during the first year post‐diagnosis was approximately as likely (175/342 cats, 51%) as dying during the second year (87/167 cats, 52%). It is possible, but not demonstrable in the present study with 2‐year follow‐up, that CS of cats with MC increases after 2 years of survival, as it increased in dogs of the present study after 1 year of survival, and as it does in human cancer patients after 5 years of survival.</p><p>Data on conditional overall survival carry the bias of patient age, because with increasing numbers of months survived, the patient is growing older, and thus has a growing probability of dying, regardless of the cause. Thus, cancer‐specific CS that focuses on cancer‐related deaths only, is probably more relevant than COS. In cats with MCs, the 1‐year CSS marginally increased, with a +8% gain in 12 months (from 56 ± 3% at diagnosis to 64 ± 4% in 12‐month survivors), whereas in dogs, the probability of dying from cancer in the subsequent year decreased 2‐fold in 12‐month survivors (20 ± 3%) compared with dogs at diagnosis (41 ± 3%). Actually, in dogs, most cancer‐related deaths occurred during the first year of follow‐up (72%, 130/181 cancer‐related deaths), whereas in cats, cancer‐related deaths were more common than in dogs, but less concentrated during the first year post‐diagnosis (63%, 142/226 cancer‐related deaths occurred within the first year). However, canine and feline MCs of the present study did not significantly differ by patient age or cancer stage at diagnosis, so early mortality in dogs could not be explained by an older age or higher extent of their mammary cancers compared with cats. One can suppose that the more common late deaths observed in cats compared with dogs could be related to species differences. This might be because of a higher proportion of feline patients with dormant micrometastases, susceptible to cancer resurgence at any time post‐diagnosis, or to a longer dormancy of micrometastases in cats than in dogs. Alternatively, the 1‐year surviving dogs might be those with effective antitumour immune control, for genetic and/or environmental reasons, explaining their low probabilities of cancer‐related death after 1 year of survival.</p><p>Multiple clinical‐pathologic parameters affected CS in the present study. In dogs, an older age at diagnosis was significantly associated with lower CSS from diagnosis to 12 months later (OR = 1.86‐3.31, <italic toggle="yes">P</italic> &lt; .01). On the contrary, both in cats of the present study and in women with breast cancer,<xref rid="vco12655-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref>, <xref rid="vco12655-bib-0042" ref-type="ref">
+<sup>42</sup>
+</xref>, <xref rid="vco12655-bib-0043" ref-type="ref">
+<sup>43</sup>
+</xref>, <xref rid="vco12655-bib-0044" ref-type="ref">
+<sup>44</sup>
+</xref>, <xref rid="vco12655-bib-0045" ref-type="ref">
+<sup>45</sup>
+</xref> patient age does not significantly influence CSS, except in the study by Janssen et al, in which better 5‐year CS in 5‐year survivors was achieved for women aged 45 to 64 years compared with younger and older women.<xref rid="vco12655-bib-0041" ref-type="ref">
+<sup>41</sup>
+</xref>
+</p><p>In canine and feline MCs, tumour size was a very strong prognosticator associated with specific survival at diagnosis, as previously reported in prognostic studies.<xref rid="vco12655-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="vco12655-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref>, <xref rid="vco12655-bib-0046" ref-type="ref">
+<sup>46</sup>
+</xref> However, our results indicate that pT was no longer prognostic in terms of SS in surviving patients, from the third month post‐diagnosis in dogs and from the sixth month in cats. In other words, most cancer‐related deaths because of large MCs occurred early, and &gt;6‐month survivors were dogs and cats that had escaped the early lethal effect of tumour size. The results were completely different with LVI and pN, which are both strong prognostic factors of canine and feline MCs at diagnosis,<xref rid="vco12655-bib-0013" ref-type="ref">
+<sup>13</sup>
+</xref>, <xref rid="vco12655-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="vco12655-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref>, <xref rid="vco12655-bib-0025" ref-type="ref">
+<sup>25</sup>
+</xref>, <xref rid="vco12655-bib-0047" ref-type="ref">
+<sup>47</sup>
+</xref>, <xref rid="vco12655-bib-0048" ref-type="ref">
+<sup>48</sup>
+</xref>, <xref rid="vco12655-bib-0049" ref-type="ref">
+<sup>49</sup>
+</xref>, <xref rid="vco12655-bib-0050" ref-type="ref">
+<sup>50</sup>
+</xref>, <xref rid="vco12655-bib-0051" ref-type="ref">
+<sup>51</sup>
+</xref>, <xref rid="vco12655-bib-0052" ref-type="ref">
+<sup>52</sup>
+</xref>, <xref rid="vco12655-bib-0053" ref-type="ref">
+<sup>53</sup>
+</xref>, <xref rid="vco12655-bib-0054" ref-type="ref">
+<sup>54</sup>
+</xref> but which were also strongly associated with CS in the present study, including in 12‐month survivors. As LVI and pN reflect the metastatic spread of cancer, one can hypothesize that even long‐term surviving cats and dogs remain at high risk of cancer‐related death because of distant metastases if their MC was LVI+ and/or pN+.</p><p>In dogs and cats, the histological stage of invasive MCs, derived from pT, pN and LVI,<xref rid="vco12655-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref>, <xref rid="vco12655-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref> was significantly associated with SS at diagnosis (we compared stage I‐II MCs: any pT, pN0‐pNX and LVI−, with stage III MCs: any pT, pN+ and/or LVI+). In both species, stage I to II MCs showed a relatively stable CSS probability over time (+5% gain in CSS in dogs and cats, from diagnosis to 12 months after). By comparison, stage III MCs were associated with a +27% gain in CSS in dogs from diagnosis to 12 months after, whereas in cats stage III MCs showed also a relatively stable CSS probability over time (+5% gain in CSS from diagnosis to 12 months after); in both species, cancer stage still impacted CSS in 12‐month survivors. These observations in dogs correlate with those reported in human breast cancer, in which lower stages do not significantly affect the relative CS, whereas women with higher‐stage breast cancers have a significant improvement of their relative CS if they have survived 5 years.<xref rid="vco12655-bib-0042" ref-type="ref">
+<sup>42</sup>
+</xref>, <xref rid="vco12655-bib-0043" ref-type="ref">
+<sup>43</sup>
+</xref>, <xref rid="vco12655-bib-0044" ref-type="ref">
+<sup>44</sup>
+</xref>, <xref rid="vco12655-bib-0045" ref-type="ref">
+<sup>45</sup>
+</xref>, <xref rid="vco12655-bib-0055" ref-type="ref">
+<sup>55</sup>
+</xref>, <xref rid="vco12655-bib-0056" ref-type="ref">
+<sup>56</sup>
+</xref> In other words, the more advanced stage at diagnosis, the more survival time means “good news” for the patient, that is, decreased probability of dying from cancer afterwards.</p><p>In our cohort as in human breast cancer,<xref rid="vco12655-bib-0045" ref-type="ref">
+<sup>45</sup>
+</xref> the histological grade was significantly associated with specific survival at diagnosis, but not in surviving patients. Grade I to II MCs showed a relatively stable CSS over time (+8% in dogs and +3% in cats within 12 months post‐diagnosis), whereas grade III MCs were associated with a +28% gain in CSS in dogs and +15% in cats during the first year of follow‐up. In women, the CSS improvement over time observed for high grade breast cancers could be related to more aggressive therapy and better response to treatment of grade III compared with grade I breast cancers.<xref rid="vco12655-bib-0045" ref-type="ref">
+<sup>45</sup>
+</xref> In the present cohort of animals that had surgery as a single therapy, this increase in CSS with survival time could be because of an earlier death of patients with higher grade MCs.</p><p>In dogs (but not cats) with MCs, the Ki‐67 proliferation index was significantly associated with CSS probabilities during the first 10 months post‐diagnosis (difference in CSS comprised between −15% and −25% for highly proliferative compared with slowly proliferative MCs). Afterwards, Ki‐67 was not significantly associated with CSS because there had been a +25% gain in CSS in 12 months for highly proliferative MCs. In women with breast cancer, the Ki‐67 proliferation index (at 14% cut‐off) is not significantly associated with relative CS of 5‐year surviving patients.<xref rid="vco12655-bib-0056" ref-type="ref">
+<sup>56</sup>
+</xref>
+</p><p>With respect to immunophenotype, PR positivity of feline MCs was a protecting factor during the first 4 months of follow‐up, and at months 9 and 10, with higher CSS probabilities associated with PR+ MCs than ER+ PR− and ER− PR− MCs. This is in agreement with the favourable prognostic value of PR in feline MCs.<xref rid="vco12655-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> In dogs, luminal (ER+ and/or PR+) MCs showed a late increase in 1‐year CSS, from 76 ± 5% at month 5 to 92 ± 4% at month 12 (+16% gain in CSS in 7 months): the probability for a dog of dying from a luminal MC during the subsequent year became negligible if the dog had survived 1 year. Human breast cancers behave differently, maybe because patients with luminal tumours benefit from 5 to 10 years of hormone therapy: ER‐positive breast cancers are associated with a cancer‐specific mortality peak at 4 years followed by a plateau, whereas ER‐negative breast cancers are associated with a mortality peak at 2 years post‐diagnosis.<xref rid="vco12655-bib-0057" ref-type="ref">
+<sup>57</sup>
+</xref>
+</p><p>As retrospective in nature, this study has limitations. Firstly, the minimal follow‐up period was 2 years, a duration not sufficient enough to identify at which time the MC has no more influence on life expectancy. In human oncology, when the 5‐year relative CSS probability exceeds 95%, one considers that the given cancer does not cause excess mortality anymore; this is achieved in patients who have survived 10 years after diagnosis of a gastric, colorectal, cervical or thyroid cancer, whereas this is not achieved for breast cancer,<xref rid="vco12655-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref> probably because of the late mortality peak observed 8 to 10 years after breast cancer diagnosis.<xref rid="vco12655-bib-0057" ref-type="ref">
+<sup>57</sup>
+</xref>, <xref rid="vco12655-bib-0058" ref-type="ref">
+<sup>58</sup>
+</xref>, <xref rid="vco12655-bib-0059" ref-type="ref">
+<sup>59</sup>
+</xref> Secondly, exclusion criteria of this study included the presence of distant metastases at diagnosis, but this parameter could play a role in the CS of dogs and cats, as it does in breast cancer,<xref rid="vco12655-bib-0043" ref-type="ref">
+<sup>43</sup>
+</xref>, <xref rid="vco12655-bib-0055" ref-type="ref">
+<sup>55</sup>
+</xref> and it would be interesting to analyse this parameter in a larger cohort. Thirdly, the lack of an age‐matched reference population of dogs and cats without invasive MCs makes it impossible to calculate the relative CS, the best indicator of the impact of invasive MCs on the life and death probabilities of patients. Finally, this retrospective study suffers from inter‐patient heterogeneity in the completeness of cancer staging at diagnosis and during follow‐up: 231/344 dogs (67%) and 219/342 cats (64%) did not have the regional lymph node sampled for histopathology, 119/344 dogs (35%) and 215/342 cats (63%) did not benefit from medical imaging for distant metastasis detection at diagnosis, thus leading to a certain degree of under‐staging. The other bias of retrospective cohorts such as the present one resides in the existence of deaths from unknown causes (65/344 dogs, 19%, and 54/342 cats, 16%), which precludes ideal calculation of CSS probabilities. For these reasons, an external validation of the present results in an independent cohort, with complete staging at diagnosis, regular re‐staging during follow‐up, and precise determination of the cause of deaths in all cases, is required before clinical applications of the present results are considered.</p></sec><sec id="vco12655-sec-0016"><label>5</label><title>CONCLUSION</title><p>CS appears as an interesting tool to refine the prognosis of dogs and cats with invasive MCs that have survived a few months after mastectomy. Twelve‐month surviving dogs had a 2‐fold decreased risk of dying from cancer in the subsequent year compared with their risk at diagnosis, whereas cats remained at the same high risk of dying from cancer even if they had already survived 1 year. Some prognosticators, such as lymphovascular invasion and nodal stage, durably affected the probability for canine and feline patients of living one further year, even in 12‐month survivors. By comparison, tumour size and histological grade were well associated with early cancer‐related death, but not significantly in surviving patients. This study thus highlights the differences between prognosis establishment at diagnosis, and 1 year later for survivors.</p></sec><sec sec-type="COI-statement" id="vco12655-sec-0018"><title>CONFLICT OF INTEREST</title><p>The authors declare no conflict of interest. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p></sec><sec id="vco12655-sec-0021"><title>ETHICS STATEMENT</title><p>The study design was reviewed and approved by the CERVO (Comité d'Ethique en Recherche clinique et épidémiologique Vétérinaire d'Oniris), the local ethical committee of Oniris, Nantes Atlantic College of Veterinary Medicine, Food Science and Engineering, Nantes, France. Written informed consent was obtained from the owners for the participation of their animals in this study.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" id="vco12655-supitem-0001" position="float" orientation="portrait"><caption><p>
+<bold>Figure S1</bold> Conditional overall survival (COS) of dogs with invasive mammary carcinomas according to various clinical‐pathological parameters. <bold>A.</bold> Age at diagnosis. At diagnosis as well as in patients that had survived 1 to 12 months post‐diagnosis, a younger age was associated with better overall survival probabilities. <bold>B.</bold> Pathologic tumour size. At diagnosis and in 1‐ to 11‐month surviving dogs, a smaller pathologic tumour size was associated with better COS. <bold>C.</bold> Pathologic nodal stage. At diagnosis as well as in dogs that had survived 1‐12 months, a positive nodal stage was significantly associated with poor overall survival. <bold>D.</bold> Histological stage. Even in dogs that had survived 12 months post‐diagnosis, a stage III mammary carcinoma was associated with lower probabilities of living one further year than a stage I or II mammary carcinoma. <bold>E.</bold> Lymphovascular invasion. At diagnosis but also in surviving dogs, the presence of lymphatic/venous emboli significantly lowered the probabilities for canine patients to be alive 1 year later. <bold>F.</bold> Margin status. An incomplete surgical excision with positive margins durably affected conditional overall survival in dogs with mammary carcinomas. <bold>G.</bold> Ki‐67 index. Mammary carcinomas with a high proliferation index were associated with low probabilities of living one further year, at diagnosis but also in dogs that had survived 1‐12 months. <bold>H.</bold> Immunophenotype. In dogs that had survived 1‐6 months, the fact that their mammary carcinoma was luminal or triple‐negative did not significantly impact conditional survival. However, in long‐term survivors, a luminal mammary carcinoma was associated with better probabilities of living one further year than triple‐negative mammary carcinomas. * P‐value&lt;0.05.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCO-19-140-s001.tif" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="vco12655-supitem-0002" position="float" orientation="portrait"><caption><p>
+<bold>Figure S2</bold> Conditional specific survival (CSS) of dogs with invasive mammary carcinomas according to various clinical‐pathological parameters. <bold>A.</bold> Age at diagnosis. Diagnosis of MC at an older age was associated with increased risk of dying from cancer, even in 1‐year survivors. <bold>B.</bold> Pathologic tumour size. In dogs that had survived at least 3 months, a larger tumour size was not a negative prognosticator any more. <bold>C.</bold> Pathologic nodal stage. The presence of nodal metastasis was associated with higher probabilities of cancer‐related death, at diagnosis as well as in 1‐12 month survivors. <bold>D.</bold> Histological stage. The negative impact of stage III on conditional specific survival was significant in 1‐ to 12‐month surviving dogs. <bold>E.</bold> Lymphovascular invasion. The probability of dying from cancer in the subsequent year was higher in LVI+ cases than LVI− cases, even in dogs that had already survived 1 year. <bold>F.</bold> Margin status. Positive margins had a negative impact on 1‐year CSS at most time points from 1 to 12 months of post‐diagnosis survival. <bold>G.</bold> Ki‐67 index. In dogs that had survived 11‐12 months, a high proliferation index of their MC was no longer significantly associated with the risk of dying from cancer in the following year. <bold>H.</bold> Immunophenotype. Although luminal and triple‐negative MCs were associated with similar probabilities of cancer‐related death from diagnosis to 6 months post‐diagnosis, the long‐term survivors showed better CSS if their MC was luminal rather than triple‐negative. *P‐value&lt;0.05</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCO-19-140-s002.tif" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="vco12655-supitem-0003" position="float" orientation="portrait"><caption><p>
+<bold>Figure S3</bold> Conditional overall survival (COS) of cats with invasive mammary carcinomas according to various clinical‐pathological parameters. <bold>A.</bold> Pathologic tumour size. The pathologic tumour size affected conditional overall survival only during the first 5 months post‐diagnosis. In cats that had survived at least 6 months, the probability of living one further year was not significantly different between those with smaller and those with larger mammary carcinomas. <bold>B.</bold> Pathologic nodal stage. The presence of nodal metastases had a negative influence on the probability of living one further year at almost any time from diagnosis to 12 months post‐diagnosis. <bold>C.</bold> Histological stage. Even in cats that had already survived 12 months after mammary carcinoma removal, a stage III MC was still associated with a lower probability of living one further year than a stage I or II MC. <bold>D.</bold> Histological grade. Grade III MCs were associated with poorer COS only during the first 2 months post‐diagnosis. <bold>E.</bold> Lymphovascular invasion. The presence of lymphatic/venous emboli was significantly associated with reduced conditional overall survival during the first 6 months; afterwards, the probability of living one further year did not significantly depend on LVI. <bold>F.</bold> Margin status. The negative impact of positive margins on conditional overall survival was only significant during the first 7 months post‐diagnosis. <bold>G.</bold> Immunophenotype. PR‐positive MCs were associated with better conditional survival than PR‐negative MCs, but only significantly during the first 2 months post‐diagnosis. <bold>H.</bold> Ki‐67 index. The proliferation index of feline mammary carcinomas did not significantly influence conditional overall survival. * P‐value&lt;0.05. ** <italic toggle="yes">P</italic> &lt; 0.01.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCO-19-140-s003.tif" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="vco12655-supitem-0004" position="float" orientation="portrait"><caption><p>
+<bold>Figure S4</bold> Conditional specific survival (CSS) of cats with invasive mammary carcinomas according to various clinical‐pathological parameters. <bold>A.</bold> Pathologic tumour size. The probability for a cat with MC of dying from cancer within the following year was greater if the MC was larger, at diagnosis and during the first 5 months post‐diagnosis; afterwards however, conditional specific survival did not significantly depend on tumour size in cats that had survived at least 6 months. <bold>B.</bold> Pathologic nodal stage. A positive nodal stage durably impacted the probability of dying from cancer within the following year, even in long‐term survivors. <bold>C.</bold> Histological stage. An advanced stage at diagnosis (III) was associated with poorer conditional specific survival. <bold>D.</bold> Histological grade. The effect of histological grade on conditional specific survival was low. <bold>E.</bold> Lymphovascular invasion. Even in cats that had survived 12 months, the presence of lymphovascular invasion remained a pejorative factor associated with higher probabilities of dying from cancer during the following year. <bold>F.</bold> Margins status. An incomplete surgical excision with positive margins was associated with higher probabilities of dying from cancer, at diagnosis, but also in cats that had survived 1‐6 months. <bold>G.</bold> Immunophenotype. PR‐positive mammary carcinomas were durably associated with a lower risk of dying from cancer during the following year than PR‐negative MCs. <bold>H.</bold> Ki‐67 index. The proliferation index of feline MCs did not significantly influence the probabilities of dying from cancer during the following year. * P‐value&lt;0.05. ** <italic toggle="yes">P</italic> &lt; 0.01.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCO-19-140-s004.tif" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="vco12655-supitem-0005" position="float" orientation="portrait"><caption><p>
+<bold>Appendix</bold>
+<bold>S1:</bold> Supporting information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VCO-19-140-s005.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="vco12655-sec-0017"><title>ACKNOWLEDGEMENTS</title><p>This work was supported by the French National Cancer Institute (INCa, Institut National du Cancer) with a grant for translational research (INCa‐DHOS 2010, Prof M. Campone) and one grant for PhD students on translational research (Grant No 201108; 2011); and by Roche Diagnostics GmbH, Germany, which provided financial and technical support for the immunohistochemical characterization of the carcinomas. The authors deeply acknowledge Prof Laura Peña (Department of Animal Medicine, Surgery and Pathology, Complutense University of Madrid, Spain) and Prof Adelina Gama (Animal and Veterinary Research Centre CECAV, University of Trásos‐Montes and Alto Douro [UTAD], Vila Real, Portugal) who participated in the histopathological and immunohistochemical evaluation of the canine mammary carcinomas included in this study; Prof Mario Campone (Integrated Center for Oncology Nantes/Angers, France) for his input in comparative oncology and funding acquisition; Dr Claire Hanzenne, Dr Ingrid Bemelmans, Dr Floriane Morio and Dr Clotilde de Brito, who helped in collecting the clinical and follow‐up data; Dr Laëtitia Jaillardon for her involvement in data analysis; Dr Jean‐Loïc Le Net, Dr Virginie Théau, Dr Pierre Lagourette, Dr Olivier Albaric and Dr Sophie Labrut, the veterinary pathologists who performed the initial diagnoses of canine and feline mammary carcinomas, as well as Mr Bernard Fernandez, Mrs Florence Lezin, and Mrs Catherine Guéreaud, the technicians in histopathology who made the slides. Finally, we thank the referring veterinarians and the owners of the animals included in this study, who gave us the clinical and follow‐up data.</p></ack><sec sec-type="data-availability" id="vco12655-sec-0020"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available on request from the corresponding author.</p></sec><ref-list id="vco12655-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="vco12655-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="vco12655-cit-0001">
+<string-name name-style="western">
+<surname>Merlo</surname>
+<given-names>DF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossi</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pellegrino</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Cancer incidence in pet dogs: findings of the Animal Tumor Registry of Genoa, Italy</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2008</year>;<volume>22</volume>(<issue>4</issue>):<fpage>976</fpage>‐<lpage>984</lpage>.<pub-id pub-id-type="pmid">18564221</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1939-1676.2008.0133.x</pub-id></mixed-citation></ref><ref id="vco12655-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="vco12655-cit-0002">
+<string-name name-style="western">
+<surname>Egenvall</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonnett</surname>
+<given-names>BN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Häggström</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ström Holst</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Möller</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nødtvedt</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Morbidity of insured Swedish cats during 1999‐2006 by age, breed, sex, and diagnosis</article-title>. <source xml:lang="en">J Feline Med Surg</source>. <year>2010</year>;<volume>12</volume>(<issue>12</issue>):<fpage>948</fpage>‐<lpage>959</lpage>.<pub-id pub-id-type="pmid">21055987</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jfms.2010.08.008</pub-id><pub-id pub-id-type="pmcid">PMC11135553</pub-id></mixed-citation></ref><ref id="vco12655-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="vco12655-cit-0003">
+<string-name name-style="western">
+<surname>Hayes</surname>
+<given-names>HM</given-names>
+<suffix>Jr</suffix>
+</string-name>, <string-name name-style="western">
+<surname>Milne</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandell</surname>
+<given-names>CP</given-names>
+</string-name>. <article-title>Epidemiological features of feline mammary carcinoma</article-title>. <source xml:lang="en">Vet Rec</source>. <year>1981</year>;<volume>108</volume>(<issue>22</issue>):<fpage>476</fpage>‐<lpage>479</lpage>.<pub-id pub-id-type="pmid">7257136</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.108.22.476</pub-id></mixed-citation></ref><ref id="vco12655-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="vco12655-cit-0004">
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>ML</given-names>
+</string-name>. <article-title>Prognostic factors associated with survival two years after surgery in dogs with malignant mammary tumors: 79 cases (1998‐2002)</article-title>. <source xml:lang="en">J Am Vet Med Assoc</source>. <year>2005</year>;<volume>227</volume>(<issue>10</issue>):<fpage>1625</fpage>‐<lpage>1629</lpage>.<pub-id pub-id-type="pmid">16313041</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.2005.227.1625</pub-id></mixed-citation></ref><ref id="vco12655-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="vco12655-cit-0005">
+<string-name name-style="western">
+<surname>Ito</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kadosawa</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mochizuki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matsunaga</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nishimura</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sasaki</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Prognosis of malignant mammary tumor in 53 cats</article-title>. <source xml:lang="en">J Vet Med Sci</source>. <year>1996</year>;<volume>58</volume>(<issue>8</issue>):<fpage>723</fpage>‐<lpage>726</lpage>.<pub-id pub-id-type="pmid">8877968</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.58.723</pub-id></mixed-citation></ref><ref id="vco12655-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="vco12655-cit-0006">
+<string-name name-style="western">
+<surname>Philibert</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snyder</surname>
+<given-names>PW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glickman</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glickman</surname>
+<given-names>LT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knapp</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waters</surname>
+<given-names>DJ</given-names>
+</string-name>. <article-title>Influence of host factors on survival in dogs with malignant mammary gland tumors</article-title>. <source xml:lang="en">J Vet Intern Med</source>. <year>2003</year>;<volume>17</volume>(<issue>1</issue>):<fpage>102</fpage>‐<lpage>106</lpage>.<pub-id pub-id-type="pmid">12564734</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1892/0891-6640(2003)017&lt;0102:iohfos&gt;2.3.co;2</pub-id></mixed-citation></ref><ref id="vco12655-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="vco12655-cit-0007">
+<string-name name-style="western">
+<surname>Seixas</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palmeira</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pires</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bento</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopes</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Grade is an independent prognostic factor for feline mammary carcinomas: a clinicopathological and survival analysis</article-title>. <source xml:lang="en">Vet J</source>. <year>2011</year>;<volume>187</volume>(<issue>1</issue>):<fpage>65</fpage>‐<lpage>71</lpage>.<pub-id pub-id-type="pmid">19955006</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2009.10.030</pub-id></mixed-citation></ref><ref id="vco12655-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="vco12655-cit-0008">
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peña</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ibisch</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Canine invasive mammary carcinomas as models of human breast cancer. Part 1: natural history and prognostic factors</article-title>. <source xml:lang="en">Breast Cancer Res Treat</source>. <year>2018</year>;<volume>167</volume>(<issue>3</issue>):<fpage>635</fpage>‐<lpage>648</lpage>.<pub-id pub-id-type="pmid">29086231</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10549-017-4548-2</pub-id><pub-id pub-id-type="pmcid">PMC5807494</pub-id></mixed-citation></ref><ref id="vco12655-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="vco12655-cit-0009">
+<string-name name-style="western">
+<surname>Castagnaro</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casalone</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bozzetta</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Maria</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biolatti</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caramelli</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Tumour grading and the one‐year post‐surgical prognosis in feline mammary carcinomas</article-title>. <source xml:lang="en">J Comp Pathol</source>. <year>1998</year>;<volume>119</volume>(<issue>3</issue>):<fpage>263</fpage>‐<lpage>275</lpage>.<pub-id pub-id-type="pmid">9807728</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0021-9975(98)80049-2</pub-id></mixed-citation></ref><ref id="vco12655-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="vco12655-cit-0010">
+<string-name name-style="western">
+<surname>Castagnaro</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casalone</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ru</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nervi</surname>
+<given-names>GC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bozzetta</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caramelli</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Argyrophilic nucleolar organiser regions (AgNORs) count as indicator of post‐surgical prognosis in feline mammary carcinomas</article-title>. <source xml:lang="en">Res Vet Sci</source>. <year>1998</year>;<volume>64</volume>(<issue>2</issue>):<fpage>97</fpage>‐<lpage>100</lpage>.<pub-id pub-id-type="pmid">9625463</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0034-5288(98)90002-9</pub-id></mixed-citation></ref><ref id="vco12655-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="vco12655-cit-0011">
+<string-name name-style="western">
+<surname>Castagnaro</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Maria</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bozzetta</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Ki‐67 index as indicator of the post‐surgical prognosis in feline mammary carcinomas</article-title>. <source xml:lang="en">Res Vet Sci</source>. <year>1998</year>;<volume>65</volume>(<issue>3</issue>):<fpage>223</fpage>‐<lpage>226</lpage>.<pub-id pub-id-type="pmid">9915147</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0034-5288(98)90147-3</pub-id></mixed-citation></ref><ref id="vco12655-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="vco12655-cit-0012">
+<string-name name-style="western">
+<surname>Rasotto</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berlato</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldschmidt</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zappulli</surname>
+<given-names>V</given-names>
+</string-name>. <article-title>Prognostic significance of canine mammary tumor histologic subtypes: an observational cohort study of 229 cases</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2017</year>;<volume>54</volume>(<issue>4</issue>):<fpage>571</fpage>‐<lpage>578</lpage>.<pub-id pub-id-type="pmid">28355108</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985817698208</pub-id></mixed-citation></ref><ref id="vco12655-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="vco12655-cit-0013">
+<string-name name-style="western">
+<surname>Weijer</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hart</surname>
+<given-names>AA</given-names>
+</string-name>. <article-title>Prognostic factors in feline mammary carcinoma</article-title>. <source xml:lang="en">J Natl Cancer Inst</source>. <year>1983</year>;<volume>70</volume>(<issue>4</issue>):<fpage>709</fpage>‐<lpage>716</lpage>.<pub-id pub-id-type="pmid">6572759</pub-id></mixed-citation></ref><ref id="vco12655-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="vco12655-cit-0014">
+<string-name name-style="western">
+<surname>Zappulli</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rasotto</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caliari</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Prognostic evaluation of feline mammary carcinomas: a review of the literature</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2015</year>;<volume>52</volume>(<issue>1</issue>):<fpage>46</fpage>‐<lpage>60</lpage>.<pub-id pub-id-type="pmid">24741029</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985814528221</pub-id></mixed-citation></ref><ref id="vco12655-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="vco12655-cit-0015">
+<string-name name-style="western">
+<surname>Dagher</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abadie</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loussouarn</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campone</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Feline invasive mammary carcinomas: prognostic value of histological grading</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2019</year>;<volume>56</volume>(<issue>5</issue>):<fpage>660</fpage>‐<lpage>670</lpage>.<pub-id pub-id-type="pmid">31113336</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985819846870</pub-id></mixed-citation></ref><ref id="vco12655-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="vco12655-cit-0016">
+<string-name name-style="western">
+<surname>Goldschmidt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peña</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rasotto</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zappulli</surname>
+<given-names>V</given-names>
+</string-name>. <article-title>Classification and grading of canine mammary tumors</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2011</year>;<volume>48</volume>(<issue>1</issue>):<fpage>117</fpage>‐<lpage>131</lpage>.<pub-id pub-id-type="pmid">21266722</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985810393258</pub-id></mixed-citation></ref><ref id="vco12655-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="vco12655-cit-0017">
+<string-name name-style="western">
+<surname>Hughes</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dobson</surname>
+<given-names>JM</given-names>
+</string-name>. <article-title>Prognostic histopathological and molecular markers in feline mammary neoplasia</article-title>. <source xml:lang="en">Vet J</source>. <year>2012</year>;<volume>194</volume>(<issue>1</issue>):<fpage>19</fpage>‐<lpage>26</lpage>.<pub-id pub-id-type="pmid">22841451</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2012.05.008</pub-id></mixed-citation></ref><ref id="vco12655-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="vco12655-cit-0018">
+<string-name name-style="western">
+<surname>Karayannopoulou</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaldrymidou</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Constantinidis</surname>
+<given-names>TC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dessiris</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Histological grading and prognosis in dogs with mammary carcinomas: application of a human grading method</article-title>. <source xml:lang="en">J Comp Pathol</source>. <year>2005</year>;<volume>133</volume>(<issue>4</issue>):<fpage>246</fpage>‐<lpage>252</lpage>.<pub-id pub-id-type="pmid">16202421</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2005.05.003</pub-id></mixed-citation></ref><ref id="vco12655-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="vco12655-cit-0019">
+<string-name name-style="western">
+<surname>Mills</surname>
+<given-names>SW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Musil</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>
+<given-names>JL</given-names>
+</string-name>, et al. <article-title>Prognostic value of histologic grading for feline mammary carcinoma: a retrospective survival analysis</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2015</year>;<volume>52</volume>(<issue>2</issue>):<fpage>238</fpage>‐<lpage>249</lpage>.<pub-id pub-id-type="pmid">25060990</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985814543198</pub-id></mixed-citation></ref><ref id="vco12655-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="vco12655-cit-0020">
+<string-name name-style="western">
+<surname>Santos</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Correia‐Gomes</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcos</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Value of the Nottingham histological grading parameters and Nottingham prognostic index in canine mammary carcinoma</article-title>. <source xml:lang="en">Anticancer Res</source>. <year>2015</year>;<volume>35</volume>(<issue>7</issue>):<fpage>4219</fpage>‐<lpage>4227</lpage>.<pub-id pub-id-type="pmid">26124382</pub-id></mixed-citation></ref><ref id="vco12655-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="vco12655-cit-0021">
+<string-name name-style="western">
+<surname>Chocteau</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abadie</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loussouarn</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Proposal for a histological staging system of mammary carcinomas in dogs and cats. Part 1: canine mammary carcinomas</article-title>. <source xml:lang="en">Front Vet Sci</source>. <year>2019</year>;<volume>6</volume>:<fpage>388</fpage>.<pub-id pub-id-type="pmid">31788485</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2019.00388</pub-id><pub-id pub-id-type="pmcid">PMC6854021</pub-id></mixed-citation></ref><ref id="vco12655-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="vco12655-cit-0022">
+<string-name name-style="western">
+<surname>Chocteau</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boulay</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Besnard</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valeau</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loussouarn</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Proposal for a histological staging system of mammary carcinomas in dogs and cats. Part 2: feline mammary carcinomas</article-title>. <source xml:lang="en">Front Vet Sci</source>. <year>2019</year>;<volume>6</volume>:<fpage>387</fpage>.<pub-id pub-id-type="pmid">31788484</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fvets.2019.00387</pub-id><pub-id pub-id-type="pmcid">PMC6856636</pub-id></mixed-citation></ref><ref id="vco12655-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="vco12655-cit-0023">
+<string-name name-style="western">
+<surname>Canadas</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>França</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vilaça</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vilhena</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tinoco</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Canine mammary tumors: comparison of classification and grading methods in a survival study</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2019</year>;<volume>56</volume>(<issue>2</issue>):<fpage>208</fpage>‐<lpage>219</lpage>.<pub-id pub-id-type="pmid">30381007</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985818806968</pub-id></mixed-citation></ref><ref id="vco12655-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="vco12655-cit-0024">
+<string-name name-style="western">
+<surname>Abadie</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loussouarn</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Canine invasive mammary carcinomas as models of human breast cancer. Part 2: immunophenotypes and prognostic significance</article-title>. <source xml:lang="en">Breast Cancer Res Treat</source>. <year>2018</year>;<volume>167</volume>(<issue>2</issue>):<fpage>459</fpage>‐<lpage>468</lpage>.<pub-id pub-id-type="pmid">29063312</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10549-017-4542-8</pub-id><pub-id pub-id-type="pmcid">PMC5790838</pub-id></mixed-citation></ref><ref id="vco12655-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="vco12655-cit-0025">
+<string-name name-style="western">
+<surname>Soares</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madeira</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Correia</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peleteiro</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cardoso</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferreira</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Molecular based subtyping of feline mammary carcinomas and clinicopathological characterization</article-title>. <source xml:lang="en">Breast</source>. <year>2016</year>;<volume>27</volume>:<fpage>44</fpage>‐<lpage>51</lpage>.<pub-id pub-id-type="pmid">27212699</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.breast.2016.02.016</pub-id></mixed-citation></ref><ref id="vco12655-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="vco12655-cit-0026">
+<string-name name-style="western">
+<surname>Blamey</surname>
+<given-names>RW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ellis</surname>
+<given-names>IO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pinder</surname>
+<given-names>SE</given-names>
+</string-name>, et al. <article-title>Survival of invasive breast cancer according to the Nottingham Prognostic Index in cases diagnosed in 1990‐1999</article-title>. <source xml:lang="en">Eur J Cancer</source>. <year>2007</year>;<volume>43</volume>(<issue>10</issue>):<fpage>1548</fpage>‐<lpage>1555</lpage>.<pub-id pub-id-type="pmid">17321736</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejca.2007.01.016</pub-id></mixed-citation></ref><ref id="vco12655-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="vco12655-cit-0027">
+<string-name name-style="western">
+<surname>Cianfrocca</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldstein</surname>
+<given-names>LJ</given-names>
+</string-name>. <article-title>Prognostic and predictive factors in early‐stage breast cancer</article-title>. <source xml:lang="en">Oncologist</source>. <year>2004</year>;<volume>9</volume>(<issue>6</issue>):<fpage>606</fpage>‐<lpage>616</lpage>.<pub-id pub-id-type="pmid">15561805</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1634/theoncologist.9-6-606</pub-id></mixed-citation></ref><ref id="vco12655-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="vco12655-cit-0028">
+<string-name name-style="western">
+<surname>D'Eredita</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giardina</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martellotta</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Natale</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrarese</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Prognostic factors in breast cancer: the predictive value of the Nottingham Prognostic Index in patients with a long‐term follow‐up that were treated in a single institution</article-title>. <source xml:lang="en">Eur J Cancer</source>. <year>2001</year>;<volume>37</volume>(<issue>5</issue>):<fpage>591</fpage>‐<lpage>596</lpage>.<pub-id pub-id-type="pmid">11290434</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0959-8049(00)00435-4</pub-id></mixed-citation></ref><ref id="vco12655-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="vco12655-cit-0029">
+<string-name name-style="western">
+<surname>Fitzgibbons</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Page</surname>
+<given-names>DL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weaver</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Prognostic factors in breast cancer. College of American Pathologists Consensus Statement 1999</article-title>. <source xml:lang="en">Arch Pathol Lab Med</source>. <year>2000</year>;<volume>124</volume>(<issue>7</issue>):<fpage>966</fpage>‐<lpage>978</lpage>.<pub-id pub-id-type="pmid">10888772</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.5858/2000-124-0966-PFIBC</pub-id></mixed-citation></ref><ref id="vco12655-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="vco12655-cit-0030">
+<string-name name-style="western">
+<surname>Green</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soria</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stephen</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Nottingham Prognostic Index Plus: validation of a clinical decision making tool in breast cancer in an independent series</article-title>. <source xml:lang="en">J Pathol Clin Res</source>. <year>2016</year>;<volume>2</volume>(<issue>1</issue>):<fpage>32</fpage>‐<lpage>40</lpage>.<pub-id pub-id-type="pmid">27499914</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cjp2.32</pub-id><pub-id pub-id-type="pmcid">PMC4858129</pub-id></mixed-citation></ref><ref id="vco12655-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="vco12655-cit-0031">
+<string-name name-style="western">
+<surname>Györffy</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hatzis</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanft</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hofstatter</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aktas</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pusztai</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Multigene prognostic tests in breast cancer: past, present, future</article-title>. <source xml:lang="en">Breast Cancer Res</source>. <year>2015</year>;<volume>17</volume>:<elocation-id>11</elocation-id>.<pub-id pub-id-type="pmid">25848861</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13058-015-0514-2</pub-id><pub-id pub-id-type="pmcid">PMC4307898</pub-id></mixed-citation></ref><ref id="vco12655-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="vco12655-cit-0032">
+<string-name name-style="western">
+<surname>Siegel</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>KD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jemal</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Cancer statistics, 2018</article-title>. <source xml:lang="en">CA Cancer J Clin</source>. <year>2018</year>;<volume>68</volume>(<issue>1</issue>):<fpage>7</fpage>‐<lpage>30</lpage>.<pub-id pub-id-type="pmid">29313949</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3322/caac.21442</pub-id></mixed-citation></ref><ref id="vco12655-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="vco12655-cit-0033">
+<string-name name-style="western">
+<surname>Baade</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Youlden</surname>
+<given-names>DR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chambers</surname>
+<given-names>SK</given-names>
+</string-name>. <article-title>When do I know I am cured? Using conditional estimates to provide better information about cancer survival prospects</article-title>. <source xml:lang="en">Med J Aust</source>. <year>2011</year>;<volume>194</volume>(<issue>2</issue>):<fpage>73</fpage>‐<lpage>77</lpage>. Erratum in: <italic toggle="yes">Med J Aust</italic> 2011;194(7):376.<pub-id pub-id-type="pmid">21241220</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.5694/j.1326-5377.2011.tb04171.x</pub-id></mixed-citation></ref><ref id="vco12655-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="vco12655-cit-0034">
+<string-name name-style="western">
+<surname>Hieke</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kleber</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>König</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Engelhardt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schumacher</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Conditional survival: a useful concept to provide information on how prognosis evolves over time</article-title>. <source xml:lang="en">Clin Cancer Res</source>. <year>2015</year>;<volume>21</volume>(<issue>7</issue>):<fpage>1530</fpage>‐<lpage>1536</lpage>.<pub-id pub-id-type="pmid">25833308</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/1078-0432.CCR-14-2154</pub-id></mixed-citation></ref><ref id="vco12655-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="vco12655-cit-0035">
+<string-name name-style="western">
+<surname>Bonnett</surname>
+<given-names>BN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Egenvall</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Age patterns of disease and death in insured Swedish dogs, cats and horses</article-title>. <source xml:lang="en">J Comp Pathol</source>. <year>2010</year>;<volume>142</volume>(<issue>Suppl 1</issue>):<fpage>S33</fpage>‐<lpage>S38</lpage>.<pub-id pub-id-type="pmid">19932895</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcpa.2009.10.008</pub-id></mixed-citation></ref><ref id="vco12655-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="vco12655-cit-0036">
+<string-name name-style="western">
+<surname>Kass</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haskins</surname>
+<given-names>SC</given-names>
+</string-name>. <article-title>Survival following cardiopulmonary resuscitation in dogs and cats</article-title>. <source xml:lang="en">J Vet Emerg Crit Care (San Antonio)</source>. <year>1992</year>;<volume>2</volume>(<issue>2</issue>):<fpage>57</fpage>‐<lpage>65</lpage>.</mixed-citation></ref><ref id="vco12655-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="vco12655-cit-0037">
+<string-name name-style="western">
+<surname>Dagher</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simbault</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abadie</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loussouarn</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campone</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Identification of an immune‐suppressed subtype of feline triple‐negative basal‐like invasive mammary carcinomas, spontaneous models of breast cancer</article-title>. <source xml:lang="en">Tumour Biol</source>. <year>2020</year>;<volume>42</volume>(<issue>1</issue>):<elocation-id>1010428319901052</elocation-id>.<pub-id pub-id-type="pmid">31959092</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1010428319901052</pub-id></mixed-citation></ref><ref id="vco12655-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="vco12655-cit-0038">
+<string-name name-style="western">
+<surname>Nielsen</surname>
+<given-names>TO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hsu</surname>
+<given-names>FD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jensen</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Immunohistochemical and clinical characterization of the basal‐like subtype of invasive breast carcinoma</article-title>. <source xml:lang="en">Clin Cancer Res</source>. <year>2004</year>;<volume>10</volume>(<issue>16</issue>):<fpage>5367</fpage>‐<lpage>5374</lpage>.<pub-id pub-id-type="pmid">15328174</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/1078-0432.CCR-04-0220</pub-id></mixed-citation></ref><ref id="vco12655-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="vco12655-cit-0039">
+<string-name name-style="western">
+<surname>Bryant</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lockwood</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahal</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ellison</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Conditional survival in Canada: adjusting patient prognosis over time</article-title>. <source xml:lang="en">Curr Oncol</source>. <year>2012</year>;<volume>19</volume>(<issue>4</issue>):<fpage>222</fpage>‐<lpage>224</lpage>.<pub-id pub-id-type="pmid">22876149</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3747/co.19.1148</pub-id><pub-id pub-id-type="pmcid">PMC3410832</pub-id></mixed-citation></ref><ref id="vco12655-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="vco12655-cit-0040">
+<string-name name-style="western">
+<surname>Ellison</surname>
+<given-names>LF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bryant</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lockwood</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shack</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Conditional survival analyses across cancer sites</article-title>. <source xml:lang="en">Health Rep</source>. <year>2011</year>;<volume>22</volume>(<issue>2</issue>):<fpage>21</fpage>‐<lpage>25</lpage>.<pub-id pub-id-type="pmid">21848129</pub-id></mixed-citation></ref><ref id="vco12655-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="vco12655-cit-0041">
+<string-name name-style="western">
+<surname>Janssen‐Heijnen</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gondos</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bray</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Clinical relevance of conditional survival of cancer patients in Europe: age‐specific analyses of 13 cancers</article-title>. <source xml:lang="en">J Clin Oncol</source>. <year>2010</year>;<volume>28</volume>(<issue>15</issue>):<fpage>2520</fpage>‐<lpage>2528</lpage>.<pub-id pub-id-type="pmid">20406936</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1200/JCO.2009.25.9697</pub-id></mixed-citation></ref><ref id="vco12655-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="vco12655-cit-0042">
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>XQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baade</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Connell</surname>
+<given-names>DL</given-names>
+</string-name>. <article-title>Conditional survival of cancer patients: an Australian perspective</article-title>. <source xml:lang="en">BMC Cancer</source>. <year>2012</year>;<volume>12</volume>:<elocation-id>460</elocation-id>.<pub-id pub-id-type="pmid">23043308</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2407-12-460</pub-id><pub-id pub-id-type="pmcid">PMC3519618</pub-id></mixed-citation></ref><ref id="vco12655-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="vco12655-cit-0043">
+<string-name name-style="western">
+<surname>Ito</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakayama</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miyashiro</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ioka</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsukuma</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Conditional survival for longer‐term survivors from 2000‐2004 using population‐based cancer registry data in Osaka, Japan</article-title>. <source xml:lang="en">BMC Cancer</source>. <year>2013</year>;<volume>13</volume>:<elocation-id>304</elocation-id>.<pub-id pub-id-type="pmid">23800306</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2407-13-304</pub-id><pub-id pub-id-type="pmcid">PMC3701478</pub-id></mixed-citation></ref><ref id="vco12655-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="vco12655-cit-0044">
+<string-name name-style="western">
+<surname>Janssen‐Heijnen</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houterman</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lemmens</surname>
+<given-names>VE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brenner</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steyerberg</surname>
+<given-names>EW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coebergh</surname>
+<given-names>JW</given-names>
+</string-name>. <article-title>Prognosis for long‐term survivors of cancer</article-title>. <source xml:lang="en">Ann Oncol</source>. <year>2007</year>;<volume>18</volume>(<issue>8</issue>):<fpage>1408</fpage>‐<lpage>1413</lpage>.<pub-id pub-id-type="pmid">17693654</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/annonc/mdm127</pub-id></mixed-citation></ref><ref id="vco12655-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="vco12655-cit-0045">
+<string-name name-style="western">
+<surname>Merrill</surname>
+<given-names>RM</given-names>
+</string-name>. <article-title>Conditional relative survival among female breast cancer patients in the United States</article-title>. <source xml:lang="en">Breast J</source>. <year>2018</year>;<volume>24</volume>(<issue>3</issue>):<fpage>435</fpage>‐<lpage>437</lpage>.<pub-id pub-id-type="pmid">29063648</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/tbj.12933</pub-id></mixed-citation></ref><ref id="vco12655-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="vco12655-cit-0046">
+<string-name name-style="western">
+<surname>Peña</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Andrés</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clemente</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cuesta</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pérez‐Alenza</surname>
+<given-names>MD</given-names>
+</string-name>. <article-title>Prognostic value of histological grading in noninflammatory canine mammary carcinomas in a prospective study with two‐year follow‐up: relationship with clinical and histological characteristics</article-title>. <source xml:lang="en">Vet Pathol</source>. <year>2013</year>;<volume>50</volume>(<issue>1</issue>):<fpage>94</fpage>‐<lpage>105</lpage>.<pub-id pub-id-type="pmid">22688585</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300985812447830</pub-id></mixed-citation></ref><ref id="vco12655-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="vco12655-cit-0047">
+<string-name name-style="western">
+<surname>Diessler</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castellano</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Portiansky</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burns</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Idiart</surname>
+<given-names>JR</given-names>
+</string-name>. <article-title>Canine mammary carcinomas: influence of histological grade, vascular invasion, proliferation, microvessel density and VEGFR2 expression on lymph node status and survival time</article-title>. <source xml:lang="en">Vet Comp Oncol</source>. <year>2017</year>;<volume>15</volume>(<issue>2</issue>):<fpage>450</fpage>‐<lpage>461</lpage>.<pub-id pub-id-type="pmid">26833549</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/vco.12189</pub-id></mixed-citation></ref><ref id="vco12655-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="vco12655-cit-0048">
+<string-name name-style="western">
+<surname>Matos</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faustino</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopes</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutteman</surname>
+<given-names>GR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gärtner</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Detection of lymph node micrometastases in malignant mammary tumours in dogs by cytokeratin immunostaining</article-title>. <source xml:lang="en">Vet Rec</source>. <year>2006</year>;<volume>158</volume>(<issue>18</issue>):<fpage>626</fpage>‐<lpage>630</lpage>.<pub-id pub-id-type="pmid">16679481</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.158.18.626</pub-id></mixed-citation></ref><ref id="vco12655-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="vco12655-cit-0049">
+<string-name name-style="western">
+<surname>Preziosi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarli</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benazzi</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandrioli</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcato</surname>
+<given-names>PS</given-names>
+</string-name>. <article-title>Multiparametric survival analysis of histological stage and proliferative activity in feline mammary carcinomas</article-title>. <source xml:lang="en">Res Vet Sci</source>. <year>2002</year>;<volume>73</volume>(<issue>1</issue>):<fpage>53</fpage>‐<lpage>60</lpage>.<pub-id pub-id-type="pmid">12208107</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0034-5288(02)00042-5</pub-id></mixed-citation></ref><ref id="vco12655-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="vco12655-cit-0050">
+<string-name name-style="western">
+<surname>Sarli</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Preziosi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benazzi</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bazzo</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandrioli</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcato</surname>
+<given-names>PS</given-names>
+</string-name>. <article-title>Rate of apoptosis in feline mammary tumors is not predictive of postsurgical survival</article-title>. <source xml:lang="en">J Vet Diagn Invest</source>. <year>2003</year>;<volume>15</volume>(<issue>2</issue>):<fpage>115</fpage>‐<lpage>122</lpage>.<pub-id pub-id-type="pmid">12661721</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/104063870301500205</pub-id></mixed-citation></ref><ref id="vco12655-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="vco12655-cit-0051">
+<string-name name-style="western">
+<surname>Sassi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benazzi</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castellani</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarli</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Molecular‐based tumour subtypes of canine mammary carcinomas assessed by immunohistochemistry</article-title>. <source xml:lang="en">BMC Vet Res</source>. <year>2010</year>;<volume>6</volume>:<fpage>5</fpage>.<pub-id pub-id-type="pmid">20109214</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1746-6148-6-5</pub-id><pub-id pub-id-type="pmcid">PMC2837647</pub-id></mixed-citation></ref><ref id="vco12655-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="vco12655-cit-0052">
+<string-name name-style="western">
+<surname>Szczubiał</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Łopuszynski</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Prognostic value of regional lymph node status in canine mammary carcinomas</article-title>. <source xml:lang="en">Vet Comp Oncol</source>. <year>2011</year>;<volume>9</volume>(<issue>4</issue>):<fpage>296</fpage>‐<lpage>303</lpage>.<pub-id pub-id-type="pmid">22077411</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-5829.2011.00268.x</pub-id></mixed-citation></ref><ref id="vco12655-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="vco12655-cit-0053">
+<string-name name-style="western">
+<surname>Tanabe</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakadai</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furuoka</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Expression of mRNA of chemokine receptor CXCR4 in feline mammary adenocarcinoma</article-title>. <source xml:lang="en">Vet Rec</source>. <year>2002</year>;<volume>151</volume>(<issue>24</issue>):<fpage>729</fpage>‐<lpage>733</lpage>.<pub-id pub-id-type="pmid">12509077</pub-id></mixed-citation></ref><ref id="vco12655-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="vco12655-cit-0054">
+<string-name name-style="western">
+<surname>Yamagami</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kobayashi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takahashi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sugiyama</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Prognosis for canine malignant mammary tumors based on TNM and histologic classification</article-title>. <source xml:lang="en">J Vet Med Sci</source>. <year>1996</year>;<volume>58</volume>(<issue>11</issue>):<fpage>1079</fpage>‐<lpage>1083</lpage>.<pub-id pub-id-type="pmid">8959655</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.58.11_1079</pub-id></mixed-citation></ref><ref id="vco12655-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="vco12655-cit-0055">
+<string-name name-style="western">
+<surname>Allemani</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minicozzi</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berrino</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Predictions of survival up to 10 years after diagnosis for European women with breast cancer in 2000‐2002</article-title>. <source xml:lang="en">Int J Cancer</source>. <year>2013</year>;<volume>132</volume>(<issue>10</issue>):<fpage>2404</fpage>‐<lpage>2412</lpage>.<pub-id pub-id-type="pmid">23047687</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ijc.27895</pub-id></mixed-citation></ref><ref id="vco12655-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="vco12655-cit-0056">
+<string-name name-style="western">
+<surname>Paik</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>SK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ryu</surname>
+<given-names>JM</given-names>
+</string-name>, et al. <article-title>Conditional disease‐free survival among patients with breast cancer</article-title>. <source xml:lang="en">Medicine (Baltimore)</source>. <year>2017</year>;<volume>96</volume>(<issue>1</issue>):<elocation-id>e5746</elocation-id>.<pub-id pub-id-type="pmid">28072715</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/MD.0000000000005746</pub-id><pub-id pub-id-type="pmcid">PMC5228675</pub-id></mixed-citation></ref><ref id="vco12655-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="vco12655-cit-0057">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shao</surname>
+<given-names>Z</given-names>
+</string-name>. <article-title>Breast cancer‐specific mortality pattern and its changing feature according to estrogen receptor status in two time periods</article-title>. <source xml:lang="en">PLoS One</source>. <year>2016</year>;<volume>11</volume>(<issue>6</issue>):<elocation-id>e0157322</elocation-id>.<pub-id pub-id-type="pmid">27299729</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0157322</pub-id><pub-id pub-id-type="pmcid">PMC4907475</pub-id></mixed-citation></ref><ref id="vco12655-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="vco12655-cit-0058">
+<string-name name-style="western">
+<surname>Demicheli</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valagussa</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonadonna</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Double‐peaked time distribution of mortality for breast cancer patients undergoing mastectomy</article-title>. <source xml:lang="en">Breast Cancer Res Treat</source>. <year>2002</year>;<volume>75</volume>(<issue>2</issue>):<fpage>127</fpage>‐<lpage>134</lpage>.<pub-id pub-id-type="pmid">12243505</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1023/a:1019659925311</pub-id></mixed-citation></ref><ref id="vco12655-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="vco12655-cit-0059">
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>
+<given-names>SB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Machin</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>NS</given-names>
+</string-name>. <article-title>Confirmation of double‐peaked time distribution of mortality among Asian breast cancer patients in a population‐based study</article-title>. <source xml:lang="en">Breast Cancer Res</source>. <year>2007</year>;<volume>9</volume>(<issue>2</issue>):<elocation-id>R21</elocation-id>.<pub-id pub-id-type="pmid">17341292</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/bcr1658</pub-id><pub-id pub-id-type="pmcid">PMC1868926</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,1240 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="crve8562619" xml:lang="en" article-type="case-study" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Case Rep Vet Med</journal-id><journal-id journal-id-type="iso-abbrev">Case Rep Vet Med</journal-id><journal-id journal-id-type="pmc-domain-id">3461</journal-id><journal-id journal-id-type="pmc-domain">crvm</journal-id><journal-id journal-id-type="nlm-id">101586276</journal-id><journal-id journal-id-type="publisher-id">CRVE</journal-id><journal-title-group><journal-title>Case Reports in Veterinary Medicine</journal-title></journal-title-group><issn pub-type="ppub">2090-7001</issn><issn pub-type="epub">2090-701X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13334134</article-id><article-id pub-id-type="pmcid-ver">PMC13334134.1</article-id><article-id pub-id-type="pmcaid">13334134</article-id><article-id pub-id-type="pmcaiid">13334134</article-id><article-id pub-id-type="pmid">42440906</article-id><article-id pub-id-type="doi">10.1155/crve/8562619</article-id><article-id pub-id-type="publisher-id">CRVE8562619</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Case Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Transient Myocardial Thickening in an 11‐Year‐Old Cat Infected With Feline Infectious Peritonitis and Treated With GS‐441524</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Dhunputh</surname><given-names initials="M">M.</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Petibon</surname><given-names initials="M">M.</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Avé</surname><given-names initials="A">A.</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Castro</surname><given-names initials="B">B.</given-names></name><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Besançon</surname><given-names initials="S">S.</given-names></name><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Verwaerde</surname><given-names initials="P">P.</given-names></name><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Saponaro</surname><given-names initials="V">V.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0483-2544</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>vittorio.saponaro@vet-alfort.fr</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0008" contrib-type="editor"><name name-style="western"><surname>Payan-Carreira</surname><given-names initials="R">Rita</given-names></name><address><email>rtpayan@uevora.pt</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Cardiology Department</named-content>, <named-content content-type="organisation-division">Teaching Hospital for Companion Animals</named-content>, <institution>National Veterinary School of Alfort</institution>, <city>Maisons-Alfort</city>, <country>France</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://vet-alfort.fr" ext-link-type="uri">vet-alfort.fr</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Internal Medicine Department</named-content>, <named-content content-type="organisation-division">Teaching Hospital for Companion Animals</named-content>, <institution>National Veterinary School of Alfort</institution>, <city>Maisons-Alfort</city>, <country>France</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://vet-alfort.fr" ext-link-type="uri">vet-alfort.fr</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Intensive Care Department</named-content>, <named-content content-type="organisation-division">Teaching Hospital for Companion Animals</named-content>, <institution>National Veterinary School of Alfort</institution>, <city>Maisons-Alfort</city>, <country>France</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://vet-alfort.fr" ext-link-type="uri">vet-alfort.fr</ext-link>
+</aff><pub-date pub-type="epub"><day>05</day><month>7</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">504377</issue-id><elocation-id>8562619</elocation-id><history><date date-type="rev-recd"><day>14</day><month>5</month><year>2026</year></date><date date-type="received"><day>19</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>04</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>07</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>07</day><month>07</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 19:26:24.720"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 M. Dhunputh et al. Case Reports in Veterinary Medicine published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CRVE-2026-8562619.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CRVE-2026-8562619.pdf"/><abstract><p>This case report provides a thorough description of the clinical assessment and management of an extremely rare case of transient myocardial thickening associated with feline infectious peritonitis (FIP) and highlights the overlap of clinical signs secondary to FIP or congestive heart failure. An 11‐year‐old male Norwegian cat was presented with a 3‐week history of weakness, dysorexia, tachypnea, dyspnea, and weight loss. Thoracic point‐of‐care ultrasound (POCUS) revealed severe bilateral pleural effusion without cardiac chamber enlargement. Blood work including serum protein electrophoresis (demonstrating polyclonal gammopathy) was suggestive of FIP. Analyses of pleural effusion consisted of real‐time PCR being positive for FCoV nucleic acids with a high viral load and slightly equivocal increased NT‐proBNP. Together with the noncardiogenic nature of the effusion, these findings were consistent with a diagnosis of FIP. Three days after the presentation, the cat exhibited progressive dyspnea secondary to newly collected pleural effusion with markedly increased NT‐proBNP. At that time, echocardiography revealed left ventricular wall thickening and left atrial enlargement, thus suggesting hypertrophic cardiomyopathy or myocarditis with left‐sided congestive heart failure. Cardiac troponin I concentration was increased. Nine days after admission, the patient was discharged on cardiac therapy and nucleoside analog GS‐441524. Fifteen days after initiation of GS treatment, echocardiography showed a decrease in left ventricular wall thickness. No long‐term complications or recurrences of FIP or myocardial hypertrophy were observed at the 1.5‐, 4‐, and 18‐month follow‐ups, with normalization of cardiac troponin I concentration and echocardiographic variables, thus supporting the hypothesis of FIP‐related transient myocardial thickening. To the authors′ knowledge, this is one of the rare reports of transient myocardial thickening in the FIP setting, following GS‐441524 treatment. Cardiac POCUS and NT‐proBNP dosage in pleural effusion should systematically be performed in order to unmask congestive heart failure.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">cardiac Troponin I</kwd><kwd id="kwd-0002">echocardiography</kwd><kwd id="kwd-0003">feline infectious peritonitis</kwd><kwd id="kwd-0004">myocarditis</kwd><kwd id="kwd-0005">pleural effusion</kwd></kwd-group><counts><fig-count count="4"/><table-count count="0"/><ref-count count="46"/><page-count count="7"/><word-count count="3617"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.2 mode:remove_FC converted:06.07.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="crve8562619-cit-2001">
+<string-name name-style="western">
+<surname>Dhunputh</surname>, <given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Petibon</surname>, <given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Avé</surname>, <given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Castro</surname>, <given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Besançon</surname>, <given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Verwaerde</surname>, <given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Saponaro</surname>, <given-names>V.</given-names>
+</string-name>, 
+<article-title>Transient Myocardial Thickening in an 11‐Year‐Old Cat Infected With Feline Infectious Peritonitis and Treated With GS‐441524</article-title>, 
+<source>Case Reports in Veterinary Medicine</source>, <volume>2026</volume>, <elocation-id>8562619</elocation-id>, 7 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/crve/8562619</pub-id>
+<pub-id pub-id-type="pmcid">PMC13334134</pub-id><pub-id pub-id-type="pmid">42440906</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Rita Payan‐Carreira</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>This report details the clinical assessment of a rare case of transient myocardial thickening associated with feline infectious peritonitis (FIP) and points out the importance of cardiac biomarkers for a correct therapeutic approach. Feline myocarditis is a form of myocardial disease characterized by the presence of myocardial necrosis or degeneration and inflammation [<xref rid="bib-0001" ref-type="bibr">1</xref>]. Two echocardiographic phenotypes are typically described: hypertrophic [<xref rid="bib-0002" ref-type="bibr">2</xref>–<xref rid="bib-0004" ref-type="bibr">4</xref>] and, less commonly, a dilated form [<xref rid="bib-0005" ref-type="bibr">5</xref>]. A particular variant of myocarditis is characterized by a transient hypertrophic phenotype [<xref rid="bib-0006" ref-type="bibr">6</xref>–<xref rid="bib-0009" ref-type="bibr">9</xref>]. A few cases of suspected coronavirus‐associated myocarditis have already been reported in the veterinary literature, both with SARS‐CoV‐2 [<xref rid="bib-0010" ref-type="bibr">10</xref>] and FIP [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>]. A recent study described the outcome of 40 cats diagnosed with FIP, including four with signs compatible with myocarditis and normalization of echocardiogram after the GS‐441524 treatment [<xref rid="bib-0013" ref-type="bibr">13</xref>]. However, in these cases, cardiac troponin I concentration (cTnI) was assessed only at presentation, and follow‐up was based solely on normalization of cardiac chamber dimensions. This report describes one of the rare cases of complete resolution of suspected FIP‐related myocarditis following GS‐441524 treatment, with a normal echocardiogram and cTnI at follow‐up.</p></sec><sec id="sec-0002"><title>2. Case Description</title><p>An 11‐year‐old intact male Norwegian cat weighing 6.2 kg was presented to the neurology service of the veterinary hospital for small animals of the National Veterinary School of Alfort, where he had been followed for idiopathic epilepsy for 4 months. He exhibited tachypnea, weakness, and weight loss and therefore was referred to the emergency unit for a full clinical assessment.</p><p>On physical examination, the cat presented with tachypnea and restrictive dyspnea. He also showed mild dehydration (6%) and slight hypothermia (37.2°C). Thoracic auscultation revealed bradycardia (90 bpm), muffled heart sounds, and moderate crackles. The cat was placed in an oxygen‐enriched cage and received furosemide (2 mg/kg IV) and butorphanol (0.2 mg/kg IV). Systemic blood pressure was measured at 100 mmHg by the Doppler method.</p><p>Severe pleural effusion on both thoracic sides was visualized on thoracic POCUS which did not show left atrial enlargement at this time (left atrial‐to‐aortic ratio [LA : Ao = 1.1]; upper limit = 1.6 [<xref rid="bib-0014" ref-type="bibr">14</xref>]). Thoracocentesis, performed on the right hemithorax, yielded approximately 100 mL of aseptic neutrophilic yellow exudate without any bacterial growth (cellularity = 16, 690/mm<sup>3</sup>; protein level = 85 g/L; specific gravity = 1.035). Evaluation of NT‐proBNP concentration in the pleural fluid showed a slight equivocal increase (209 pmol/L; RI &lt; 100 pmol/L) [<xref rid="bib-0015" ref-type="bibr">15</xref>]. Thoracic radiographs revealed an alveolar pattern in the cranial lung lobes, suggesting atelectasis or pneumonia (Figure <xref rid="fig-0001" ref-type="fig">1</xref>). Due to the absence of cardiac abnormalities, the cardiac cause of pleural effusion was ruled out. Abdominal ultrasound revealed a pancreatic‐duodenal and hepatic adenopathy along with splenomegaly.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Thoracic radiograph in the right lateral recumbency in an 11‐year‐old Norwegian male cat presented with dyspnea. Extended opacification of cranial lung lobes with an alveolar pattern, according to the presence of bronchograms, suggesting atelectasis or pneumonia.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CRVE-2026-8562619-g004.jpg"/></fig><p>Hematology and biochemistry revealed neutrophilia (13, 130/mm<sup>3</sup>; RI = 2300 − 10, 290/mm<sup>3</sup>), moderate nonregenerative, normocytic, normochromic anemia (26.9%; RI = 30.3<italic toggle="yes">%</italic> − 52.3<italic toggle="yes">%</italic>), marked hyperproteinemia (106 g/L; RI = 64 − 96 g/L), slight hypoalbuminemia (21 g/L; RI = 25 − 35 g/L), and severe hyperglobulinemia (85 g/L; RI = 28–51 g/L) with an albumin/globulin ratio of 0.2. Moderate hyperbilirubinemia and hypokalemia were also noted (17.7 mg/L; RI = 1.1 ± 3.7 mg/L and 3.4 mmol/L; RI = 3.6–5.5 mmol/L, respectively). Total thyroxine was 25 nmol/L (normal &lt; 50 nmol/L). Based on hyperproteinemia, hyperbilirubinemia, and the presence of noncardiogenic pleural effusion, FIP was considered the most likely diagnosis. In order to confirm this hypothesis, serum protein electrophoresis was performed and revealed polyclonal gammopathy with marked hypoalbuminemia (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). Furthermore, real‐time PCR for FCoV nucleic acids was performed on the pleural effusion and revealed a high viral load, thus strengthening the suspicion of FIP (2.74 × 10<sup>4</sup>).</p><fig position="float" fig-type="Figure" id="fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Serum protein electrophoresis performed at presentation in an 11‐year‐old Norwegian male cat exhibiting pleural effusion, slight hypoalbuminemia, severe hyperglobulinemia, and an albumin/globulin ratio of 0.2, in order to support the hypothesis of FIP infection. The electrophoresis revealed polyclonal gammopathy with marked hypoalbuminemia and was followed by a positive real‐time PCR result for FCoV nucleic acids, confirming the hypothesis.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CRVE-2026-8562619-g001.jpg"/></fig><p>At this time, the treatment consisted of sodium lactate solution (2 mL/kg/h) for rehydration, phenobarbital (6 mg/kg q24h PO) for the pre‐existing epilepsy, potassium gluconate (468 mg q12h PO), and mirtazapine pomade for improving the appetite.</p><p>Three days afterward, the cat was still tachypneic; thoracic POCUS confirmed pleural effusion and revealed, this time, a moderate left atrial enlargement. Fluid therapy was discontinued, and a second thoracocentesis was performed, removing 100 mL of pleural effusion with breathing improvement. At this time, NT‐proBNP concentration in pleural effusion was markedly increased (434 pmol/L), thus suggesting the onset of left congestive heart failure (CHF).</p><p>A complete cardiac assessment was then performed. Persistent bradycardia (HR: 110 bpm) was classified as sinus bradycardia, interrupted by periods of ventricular escape rhythm. Echocardiography revealed, on the right parasternal short‐axis view, a left ventricular wall thickening, with a free wall (LVFWd) and interventricular septum diastolic (IVSd) thickness measuring 6.6 and 6.2 mm, respectively (RI = 3.2–5.3 mm and RI = 3.1–5.4 mm, respectively) [<xref rid="bib-0016" ref-type="bibr">16</xref>]. Normal left ventricular dimensions in diastole that were slightly decreased in systole (left ventricular internal diameter in diastole = 16 mm, RI = 13.7–21.3 mm; and in systole = 5.1 mm, RI = 6.2 − 13.7 mm) along with a slightly increased shortening fraction (68%; RI = 28%–62%) were also observed [<xref rid="bib-0016" ref-type="bibr">16</xref>] (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B). Left atrial enlargement (LA mediolateral diameter [LAd] = 18.9 mm; RI  =  9.9  −  15.8 mm; LA : Ao  =  1.7) [<xref rid="bib-0016" ref-type="bibr">16</xref>] (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A,B) and thickening of the midseptum in the long axis (7.2 mm in diastole) were also appreciated, together with mild mitral regurgitation on color Doppler and mild pericardial effusion in the right parasternal view. All the mentioned findings were consistent with a hypertrophic phenotype in ACVIM Stage C [<xref rid="bib-0014" ref-type="bibr">14</xref>]. As FIP was just diagnosed, the hypothesis of myocarditis was considered likely; therefore, cTnI was tested revealing a concentration of 0.93 ng/mL (upper normal limit = 0.06 ng/mL). The treatment was adjusted by adding clopidogrel 18.75 mg q24h PO, furosemide 1.6 mg/kg q12h IV, and pimobendan 0.2 mg/kg q12h PO. Steroid therapy was added (dexamethasone 0.1 mg/kg q24h IV), for 4 days.</p><fig position="float" fig-type="Figure" id="fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>(A) Right parasternal short‐axis view (left ventricle with papillary muscles) in an 11‐year‐old Norwegian male cat diagnosed with FIP, 3 days after presentation. (B) M‐mode echocardiography in the same view, cat, and day as Figure <xref rid="fig-0003" ref-type="fig">3</xref>A. Left ventricular wall thickness was increased over the normal reference ranges: Free wall and interventricular septum thickness were 6.6 and 6.2 mm, respectively. (C, D) Same echocardiographic views obtained in the same cat as Figure <xref rid="fig-0003" ref-type="fig">3</xref>A,B, 1 month after discontinuation of antiviral treatment, showing normalization of left ventricular wall thickness (4.9 and 4 mm for the free wall and interventricular septum, respectively).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="CRVE-2026-8562619-g002.jpg"/></fig><fig position="float" fig-type="Figure" id="fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Two‐dimensional echocardiography in the same cat and on the same day as Figure <xref rid="fig-0003" ref-type="fig">3</xref>A,B. (A) Right parasternal long‐axis four‐chamber view showing the left atrial enlargement (left atrial lateromedial diameter = 18.9 mm). (B) Right parasternal short‐axis view at the level of the aortic valve, confirming the left atrial enlargement (LA : Ao = 1.7).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="CRVE-2026-8562619-g003.jpg"/></fig><p>The treatment adjustment allowed clinical improvement in 48 h consisting of regained appetite and sternal (versus lateral) recumbency, normalization of heart rate (160 bpm), blood pressure (130 mmHg), and breathing pattern, with resolution of pleural effusion. One short seizure episode occurred and was managed by midazolam administration (0.2 mg/kg IV), with no further seizure episodes reported afterward. On the 7th day of hospitalization, echocardiography revealed the improvement of left atrial dilation, and the furosemide dose was then progressively decreased to 0.8 mg/kg q12h. Nine days after admission, due to progressive general improvement, the cat was discharged on treatment for heart failure (pimobendan, furosemide, and clopidogrel at the last doses), phenobarbital for epilepsy, oral supplementation with potassium gluconate, and nucleoside analog GS‐441524, a specific treatment for FIP, for 84 days at the dose of 10 mg/kg q24h SC.</p><p>At 2‐week follow‐up, on antiviral treatment, the cat did not exhibit any clinical signs, and echocardiography revealed a decrease in left ventricular wall thickness, now falling within the reference intervals (LVFWd and IVSd = 5.1 and 4.6 mm, respectively) and normalization of left atrial size (LAd = 14.5 mm; LA : Ao = 1.2). Therefore, clopidogrel was discontinued, and furosemide and pimobendan doses were further decreased to 0.8 and 0.2 mg/kg q24h PO, respectively.</p><p>At 1.5‐month follow‐up, still on antiviral treatment, biochemistry and hematology revealed a normal neutrophil count and normalization of proteinemia (globulin and albumin). A new cTnI dosage showed a concentration within the normal range (0.02 ng/mL). Abdominal ultrasounds showed resolution of adenopathy.</p><p>At 4‐month follow‐up, 1 month after antiviral treatment discontinuation, echocardiography did not show any cardiac abnormalities: LVFWd and IVSd measuring 4.9 and 4 mm, respectively (Figure <xref rid="fig-0003" ref-type="fig">3</xref>D). Therefore, furosemide and pimobendan were definitively discontinued. At the time of writing, 1 and a half years after the first presentation, the cat is still alive with no clinical signs of FIP or of heart failure.</p></sec><sec id="sec-0003"><title>3. Discussion</title><p>The outcome illustrated here resembles the one described in the cases of transient myocardial thickening, which is often associated with increased cTnI concentrations [<xref rid="bib-0006" ref-type="bibr">6</xref>–<xref rid="bib-0010" ref-type="bibr">10</xref>]. It usually occurs in young cats and is often preceded by recent events such as neutering surgery or other kinds of stress [<xref rid="bib-0006" ref-type="bibr">6</xref>–<xref rid="bib-0009" ref-type="bibr">9</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>], while some cases have also been described in infectious settings [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>–<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0017" ref-type="bibr">17</xref>]. It has already been compared to Takotsubo cardiomyopathy in humans, an acute/fulminant stress–induced deformation of a failing heart [<xref rid="bib-0019" ref-type="bibr">19</xref>–<xref rid="bib-0024" ref-type="bibr">24</xref>]. Hence, it is possible that transient myocardial thickening is a reversible form of feline myocarditis.</p><p>Myocarditis in cats on echocardiography is usually characterized by symmetrical thickening of the myocardium, with the left (and potentially the right) ventricle involved [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0025" ref-type="bibr">25</xref>]. Rarely, a restrictive phenotype can be observed, as in humans, and less frequently, a hypokinetic/dilated phenotype has been reported [<xref rid="bib-0026" ref-type="bibr">26</xref>]; the latter represents the most common myocarditis‐associated phenotype in humans and dogs [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0027" ref-type="bibr">27</xref>]. Due to this variety of echocardiographic phenotypes, the diagnosis of myocarditis cannot be based only on echocardiography but should be confirmed by other tests. Currently, cTnI appears to be a useful test to support the diagnosis of myocarditis in cats, as being often severely increased in the case of this condition [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0028" ref-type="bibr">28</xref>]. Cardiac troponin I is also severely increased in the case of decompensated hypertrophic cardiomyopathy [<xref rid="bib-0029" ref-type="bibr">29</xref>]. In the cat of the present report, the cTnI value was not as high as mostly reported in cats suffering from myocarditis, thus not enough to differentiate myocarditis from HCM. However, the resolution of the hypertrophy and left CHF, as well as the decrease in cTnI value after starting the antiviral treatment, allows to hypothesize that the acute myocardial injury was simultaneous with FIP; although a previous echocardiogram was not available for comparison. In humans, cardiac magnetic resonance imaging and endomyocardial biopsy are useful to confirm myocarditis, the second being the gold standard [<xref rid="bib-0026" ref-type="bibr">26</xref>, <xref rid="bib-0027" ref-type="bibr">27</xref>], but those tests were not proposed to the owner in the present report due to the clinical improvement of his cat during the hospitalization and the final risk–benefit analysis. Moreover, biopsies are not routinely performed in cats [<xref rid="bib-0030" ref-type="bibr">30</xref>, <xref rid="bib-0031" ref-type="bibr">31</xref>].</p><p>The distinction between primary HCM and myocarditis is difficult. In vivo, some useful diagnostic criteria for myocarditis are “absence of any previous history of heart disease, the per‐acute onset of clinical signs characterized by lethargy, inappetence […], tachypnea/dyspnea secondary to the presence of congestive heart failure […], elevation of cardiac troponin‐I […], evidence of myocardial disease on echocardiography” [<xref rid="bib-0010" ref-type="bibr">10</xref>]. In the present report, all the criteria of myocarditis were met, and HCM was definitely ruled out based on normalization of wall thickness and troponin concentration after antiviral treatment and the lack of left CHF relapse without therapy, during all the follow‐up period (1.5 years).</p><p>Various infectious pathogens are described in association with myocarditis in feline medicine: <italic toggle="yes">Toxoplasma gondii</italic> [<xref rid="bib-0003" ref-type="bibr">3</xref>, <xref rid="bib-0006" ref-type="bibr">6</xref>], <italic toggle="yes">Salmonella typhimurium</italic> [<xref rid="bib-0032" ref-type="bibr">32</xref>], <italic toggle="yes">Bartonella</italic> spp. [<xref rid="bib-0033" ref-type="bibr">33</xref>–<xref rid="bib-0037" ref-type="bibr">37</xref>], <italic toggle="yes">Proteus mirabilis</italic> [<xref rid="bib-0038" ref-type="bibr">38</xref>], <italic toggle="yes">Streptococcus</italic> spp. [<xref rid="bib-0028" ref-type="bibr">28</xref>, <xref rid="bib-0039" ref-type="bibr">39</xref>], feline immunodeficiency virus [<xref rid="bib-0025" ref-type="bibr">25</xref>], parvovirus [<xref rid="bib-0040" ref-type="bibr">40</xref>, <xref rid="bib-0041" ref-type="bibr">41</xref>], and coronavirus [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>, <xref rid="bib-0042" ref-type="bibr">42</xref>]. A limitation of the present report is represented by the lack of differential diagnostic tests for other infectious agents.</p><p>However, remission of infectious myocarditis is rare in veterinary literature, in the absence of a specific therapy [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0012" ref-type="bibr">12</xref>, <xref rid="bib-0042" ref-type="bibr">42</xref>]; some cases describe disappearance of echocardiographic and biological alterations after treatment [<xref rid="bib-0006" ref-type="bibr">6</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0010" ref-type="bibr">10</xref>]. The same is for untreated FIP‐related myocarditis. Interestingly, in two recent studies, cats infected with FIP and having received the antiviral treatment seemed to show a reversible myocarditis. The latter was strongly suspected based on hypertrophy or troponin concentration increase at presentation, along with a favorable outcome after antiviral treatment [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0043" ref-type="bibr">43</xref>]. These two recent studies suggest that the antiviral treatment can cure FIP‐related myocarditis if combined with the left CHF therapy; however, they lack a clinical key point of a reversible feline myocarditis : the transient myocardial thickening. Indeed, the study from Cerna et al., (published only as an abstract at time of the final revision of the present paper), described a mild elevation in cTnI, returning to normal value after treatment in six cats but nothing about an echocardiographic follow‐up. The study by Buchta et al. reports a cTnI increase at presentation in four infected cats, but only equivocal myocardial hypertrophy upon echocardiography [<xref rid="bib-0013" ref-type="bibr">13</xref>]. Moreover, in these four cats, pleural effusion cannot clearly be considered secondary to left CHF due to the lack of NT‐proBNP dosage in contrast to the present report. Indeed, NT‐proBNP dosage, especially if sampled in pleural effusion, can be a very useful and simple‐to‐perform ancillary test to confirm CHF in the FIP setting. In this particular context, its usefulness consists of permitting a differential pathophysiological diagnosis of pleural effusion [<xref rid="bib-0015" ref-type="bibr">15</xref>]. In the present report, the significant increase of this biomarker, 3 days after presentation, indicated that pleural effusion was not only the consequence of FIP exudation but also the consequence of CHF due to an extremely increased myocardial wall stress, thus justifying the use of inodilators and diuretics along with antiviral treatment. This is even more important since the kidney is a target organ of the FIP virus; therefore, improper use of nephrotoxic drugs as diuretics could worsen the renal status of the patient. Another interesting finding in this case was the initially persisting sinus bradycardia. Due to its appearance before left atrial dilation and disappearance after resolution of cardiogenic pleural effusion, bradycardia was probably related to mixed causes: myocarditis and heart failure. Bradycardia is not infrequent in cats suffering from myocarditis and/or transient myocardial thickening and is considered related to the decompensatory shock [<xref rid="bib-0006" ref-type="bibr">6</xref>]. In humans, myocarditis can be associated with symptomatic bradycardia [<xref rid="bib-0044" ref-type="bibr">44</xref>]. Another possible cause could have been hypoxia, resulting from pleural effusion [<xref rid="bib-0045" ref-type="bibr">45</xref>]. Concerning the high antiviral dose used for the cat of the present report, it was chosen as a seizure episode occurred during hospitalization, and neurological FIP was not completely ruled out at this time, even if the cat was known to suffer from the idiopathic form [<xref rid="bib-0046" ref-type="bibr">46</xref>].</p><p>The present case is the first clearly describing the involvement of CHF associated with transient myocardial thickening that, along with transient cTnI elevation, was most probably the manifestations of FIP‐related myocarditis.</p></sec><sec id="sec-0004"><title>4. Conclusions</title><p>This report confirms that specific antiviral treatment can lead to a full recovery of FIP‐related myocarditis and suggests that NT‐proBNP should be routinely performed in this setting, to confirm CHF and justify the use of diuretics. At the time of writing, the cat was still alive without any FIP‐ or CHF‐related clinical signs and had a normal echocardiogram.</p></sec><sec id="sec-0005"><title>Author Contributions</title><p>Investigation: M.D., M.P., A.A., V.S., B.C., S.B., and P.V.; supervision: V.S. and P.V.; writing—original draft: M.D., V.S., M.P., and B.C.; writing—review and editing: V.S., M.D., M.P., S.B., A.A., B.C., and P.V.</p></sec><sec id="sec-0007"><title>Funding</title><p>No funding was received for this manuscript.</p></sec><sec id="sec-0008"><title>Ethics Statement</title><p>The work described in this manuscript involved the use of nonexperimental (owned or unowned) animals. Established internationally recognized high standards (“best practice”) of veterinary clinical care for the individual patient were always followed.</p></sec><sec id="sec-0009"><title>Consent</title><p>Informed consent (verbal) was obtained from the owner of the patient described in this work for all procedures undertaken. For any people individually identifiable within this publication, informed consent (verbal or written) for their use in the publication was obtained from the people involved.</p></sec><sec sec-type="COI-statement" id="sec-0010"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="sec-0006"><title>Acknowledgments</title><p>The authors would like to thank all the involved clinicians, students, and nurses of the National Veterinary School of Alfort for taking care of the cat and also the Diagnostic Imaging Department for providing the radiographic cliché of the present report.</p></ack><sec sec-type="data-availability" id="sec-0012"><title>Data Availability Statement</title><p>The authors declare they wish to share the data concerning this case report and that all data are available in the medical records of the hospital where the case was managed.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="book" id="cit-0001">
+<string-name name-style="western">
+<surname>Ettinger</surname>
+<given-names>S. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feldman</surname>
+<given-names>E. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Côté</surname>
+<given-names>E.</given-names>
+</string-name>, <source>Textbook of Veterinary Internal Medicine</source>, <year>2017</year>, <edition>8th edition</edition>, <publisher-name>Elsevier</publisher-name>.</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Ernandes</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cantoni</surname>
+<given-names>A. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Armando</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corradi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ressel</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tamborini</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Feline Coronavirus-Associated Myocarditis in a Domestic Longhair Cat</article-title>, <source>Journal of Feline Medicine and Surgery Open Reports</source>. (<year>2019</year>) <volume>5</volume>, no. 2, <elocation-id>205511691987925</elocation-id>, <pub-id pub-id-type="doi">10.1177/2055116919879256</pub-id>.<pub-id pub-id-type="pmcid">PMC6787879</pub-id><pub-id pub-id-type="pmid">31636915</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Simpson</surname>
+<given-names>K. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Devine</surname>
+<given-names>B. C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gunn-Moore</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Suspected Toxoplasma—Associated Myocarditis in a Cat</article-title>, <source>Journal of Feline Medicine and Surgery</source>. (<year>2005</year>) <volume>7</volume>, no. 3, <fpage>203</fpage>–<lpage>208</lpage>, <pub-id pub-id-type="doi">10.1016/j.jfms.2004.08.004</pub-id>, 15922227.<pub-id pub-id-type="pmid">15922227</pub-id>
+<pub-id pub-id-type="pmcid">PMC10832732</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Oxford</surname>
+<given-names>E. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Giacomazzi</surname>
+<given-names>F. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moïse</surname>
+<given-names>N. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Santilli</surname>
+<given-names>R. A.</given-names>
+</string-name>, <article-title>Clinical and Electrocardiographic Presentations of Transient Trifascicular Block in Three Cats</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2018</year>) <volume>20</volume>, no. 3, <fpage>204</fpage>–<lpage>212</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2018.02.002</pub-id>, 29572123.<pub-id pub-id-type="pmid">29572123</pub-id>
+</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Yoshida</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ichikawa</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Koike</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hirokawa</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sasaoka</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Machida</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Taguchi</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Two Feline Cases of Dilated Cardiomyopathy-Like Disease Caused by Feline Infectious Peritonitis Virus</article-title>, <source>Journal of Animal Clinical Medicine</source>. (<year>2016</year>) <volume>25</volume>, no. 4, <fpage>148</fpage>–<lpage>152</lpage>.</mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Romito</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fracassi</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cipone</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Transient Myocardial Thickening Associated With Acute Myocardial Injury and Congestive Heart Failure in twoToxoplasma gondii-positive Cats</article-title>, <source>Journal of Feline Medicine and Surgery Open Reports</source>. (<year>2022</year>) <volume>8</volume>, no. 2, <elocation-id>205511692211312</elocation-id>, <pub-id pub-id-type="doi">10.1177/20551169221131266</pub-id>.<pub-id pub-id-type="pmcid">PMC9629561</pub-id><pub-id pub-id-type="pmid">36339325</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Romito</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Elmi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guglielmini</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Poser</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Valente</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Castagna</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mazzoldi</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cipone</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Transient Myocardial Thickening: A Retrospective Analysis on Etiological, Clinical, Laboratory, Therapeutic, and Outcome Findings in 27 Cats</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2023</year>) <volume>50</volume>, <fpage>51</fpage>–<lpage>62</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2023.09.001</pub-id>, 37924558.<pub-id pub-id-type="pmid">37924558</pub-id>
+</mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Seo</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Transient Myocardial Thickening After Routine Ovariohysterectomy in a 15-Month-Old Ragdoll Cat</article-title>, <source>Journal of Small Animal Practice</source>. (<year>2024</year>) <volume>65</volume>, no. 8, <fpage>648</fpage>–<lpage>652</lpage>, <pub-id pub-id-type="doi">10.1111/jsap.13722</pub-id>, 38444263.<pub-id pub-id-type="pmid">38444263</pub-id>
+</mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Vollmar</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mitropoulou</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hassdenteufel</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hildebrandt</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Schneider</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Arterial Thromboembolism in a Cat With Transient Myocardial Thickening</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2024</year>) <volume>52</volume>, <fpage>14</fpage>–<lpage>18</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2024.01.002</pub-id>, 38342049.<pub-id pub-id-type="pmid">38342049</pub-id>
+</mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Ferasin</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fritz</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ferasin</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Becquart</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corbet</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ar Gouilh</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Legros</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Leroy</surname>
+<given-names>E. M.</given-names>
+</string-name>, <article-title>Infection With SARS-CoV-2 Variant B.1.1.7 Detected in a Group of Dogs and Cats With Suspected Myocarditis</article-title>, <source>Veterinary Record</source>. (<year>2021</year>) <volume>189</volume>, no. 9, <elocation-id>e944</elocation-id>, <pub-id pub-id-type="doi">10.1002/vetr.944</pub-id>, 34738231.<pub-id pub-id-type="pmid">34738231</pub-id>
+<pub-id pub-id-type="pmcid">PMC8661638</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Stephenson</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Swift</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moeller</surname>
+<given-names>R. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Worth</surname>
+<given-names>S. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Foley</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Feline Infectious Peritonitis in a Mountain Lion (Puma concolor), California, USA</article-title>, <source>Journal of Wildlife Diseases</source>. (<year>2013</year>) <volume>49</volume>, no. 2, <fpage>408</fpage>–<lpage>412</lpage>, <pub-id pub-id-type="doi">10.7589/2012-08-210</pub-id>, 23568918.<pub-id pub-id-type="pmid">23568918</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Guarnieri</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bertola</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ferrari</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Quintavalla</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Corradi</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Di Lecce</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Myocarditis in an FIP-Diseased Cat With FCoV M1058L Mutation: Clinical and Pathological Changes</article-title>, <source>Animals</source>. (<year>2024</year>) <volume>14</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/ani14111673</pub-id>, 38891720.<pub-id pub-id-type="pmcid">PMC11171033</pub-id><pub-id pub-id-type="pmid">38891720</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Buchta</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Friederich</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zuzzi-Krebitz</surname>
+<given-names>A. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schöbel</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Eberhard</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zwicklbauer</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Spiri</surname>
+<given-names>A. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hofmann-Lehmann</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wess</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Myocarditis in Cats With Feline Infectious Peritonitis Can Be Cured With GS-441524 and Symptomatic Cardiovascular Treatment</article-title>, <source>Animals</source>. (<year>2025</year>) <volume>15</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/ani15111660</pub-id>, 40509126.<pub-id pub-id-type="pmcid">PMC12153921</pub-id><pub-id pub-id-type="pmid">40509126</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Luis Fuentes</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abbott</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chetboul</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Côté</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fox</surname>
+<given-names>P. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Häggström</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kittleson</surname>
+<given-names>M. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schober</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Stern</surname>
+<given-names>J. A.</given-names>
+</string-name>, <article-title>ACVIM Consensus Statement Guidelines for the Classification, Diagnosis, and Management of Cardiomyopathies in Cats</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2020</year>) <volume>34</volume>, no. 3, <fpage>1062</fpage>–<lpage>1077</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15745</pub-id>, 32243654.<pub-id pub-id-type="pmid">32243654</pub-id>
+<pub-id pub-id-type="pmcid">PMC7255676</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Humm</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hezzell</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sargent</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Connolly</surname>
+<given-names>D. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Boswood</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Differentiating Between Feline Pleural Effusions of Cardiac and Non-Cardiac Origin Using Pleural Fluid NT-proBNP Concentrations</article-title>, <source>Journal of Small Animal Practice</source>. (<year>2013</year>) <volume>54</volume>, no. 12, <fpage>656</fpage>–<lpage>661</lpage>, <pub-id pub-id-type="doi">10.1111/jsap.12152</pub-id>, 24283418.<pub-id pub-id-type="pmid">24283418</pub-id>
+</mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Häggström</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ohlsson</surname>
+<given-names>Å.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Falk</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wess</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Friederich</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olsson</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nilsfors</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kresken</surname>
+<given-names>J. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Högström</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beijerink</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rishniw</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tidholm</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ljungvall</surname>
+<given-names>I.</given-names>
+</string-name>, <article-title>Influence of Signalment Variables on Body Weight-Normalized Echocardiographic Measurements of Heart Size in 56 169 Adult Unsedated Normal Pure-Bred Cats</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2025</year>) <volume>39</volume>, no. 4, <elocation-id>e70146</elocation-id>, <pub-id pub-id-type="doi">10.1111/jvim.70146</pub-id>, 40447458.<pub-id pub-id-type="pmid">40447458</pub-id>
+<pub-id pub-id-type="pmcid">PMC12124920</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Novo Matos</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pereira</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Glaus</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilkie</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Borgeat</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Loureiro</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Silva</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Law</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kranjc</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Connolly</surname>
+<given-names>D. J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Luis Fuentes</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Transient Myocardial Thickening in Cats Associated With Heart Failure</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2018</year>) <volume>32</volume>, no. 1, <fpage>48</fpage>–<lpage>56</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.14897</pub-id>, 29243322.<pub-id pub-id-type="pmid">29243322</pub-id>
+<pub-id pub-id-type="pmcid">PMC5787177</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Pouzot-Nevoret</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hocine</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Allaouchiche</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Her</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Use of High-Flow Oxygen Therapy in a Cat With Cardiogenic Pulmonary Edema</article-title>, <source>Journal of Feline Medicine and Surgery Open Reports</source>. (<year>2023</year>) <volume>9</volume>, no. 2, <elocation-id>20551169231195767</elocation-id>, <pub-id pub-id-type="doi">10.1177/20551169231195767</pub-id>, 37810576.<pub-id pub-id-type="pmid">37810576</pub-id>
+<pub-id pub-id-type="pmcid">PMC10559714</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Hiramitsu</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morimoto</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kato</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uemura</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kubo</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kimura</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sugiura</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Itoh</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hishida</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Transient Ventricular Wall Thickening in Acute Myocarditis. A Serial Echocardiographic and Histopathologic Study</article-title>, <source>Japanese Circulation Society</source>. (<year>2001</year>) <volume>65</volume>, no. 10, <fpage>863</fpage>–<lpage>866</lpage>, <pub-id pub-id-type="doi">10.1253/jcj.65.863</pub-id>, 11665789.<pub-id pub-id-type="pmid">11665789</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Kosutic</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Severe Transient Left Ventricular Hypertrophy in an Infant With Acute Myocarditis and Heart Failure</article-title>, <source>Pediatric Cardiology</source>. (<year>2004</year>) <volume>25</volume>, no. 6, <fpage>677</fpage>–<lpage>680</lpage>, <pub-id pub-id-type="doi">10.1007/s00246-003-0617-x</pub-id>, 15185048.<pub-id pub-id-type="pmid">15185048</pub-id>
+</mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Madias</surname>
+<given-names>J. E.</given-names>
+</string-name>, <article-title>Transient Apical Pseudohypertophy due to Myocardial Edema in Patients With Takotsubo Syndrome</article-title>, <source>Heart &amp; Lung</source>. (<year>2016</year>) <volume>45</volume>, no. 1, <pub-id pub-id-type="doi">10.1016/j.hrtlng.2015.09.002</pub-id>, 26442465.<pub-id pub-id-type="pmid">26442465</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Madias</surname>
+<given-names>J. E.</given-names>
+</string-name>, <article-title>Two Cases of Reversible Left Ventricular Hypertrophy During Recovery From Takotsubo Cardiomyopathy: Hypertrophy or Myocardial Edema After an Attack of Takotsubo Syndrome?</article-title>, <source>Echocardiography</source>. (<year>2013</year>) <volume>30</volume>, no. 8, <fpage>989</fpage>–<lpage>989</lpage>, <pub-id pub-id-type="doi">10.1111/echo.12249</pub-id>, 24028165.<pub-id pub-id-type="pmid">24028165</pub-id>
+</mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Hwang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Byun</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sohn</surname>
+<given-names>I. S.</given-names>
+</string-name>, <article-title>Evolutionary Change Mimicking Apical Hypertrophic Cardiomyopathy in a Patient With Takotsubo Cardiomyopathy</article-title>, <source>Echocardiography</source>. (<year>2014</year>) <volume>31</volume>, no. 10, <fpage>e293</fpage>–<lpage>e295</lpage>, <pub-id pub-id-type="doi">10.1111/echo.12722</pub-id>, 25109833.<pub-id pub-id-type="pmid">25109833</pub-id>
+</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Kudo</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Funabashi</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uehara</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murayama</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yajima</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hayakawa</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ueda</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Takaoka</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Komuro</surname>
+<given-names>I.</given-names>
+</string-name>, <article-title>Reversible Left Ventricular Wall Thickening During Recovery Procedure in Takotsubo Cardiomyopathy Demonstrated by Multislice Computed Tomography</article-title>, <source>International Journal of Cardiology</source>. (<year>2011</year>) <volume>149</volume>, no. 3, <fpage>e97</fpage>–<lpage>e99</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijcard.2009.05.037</pub-id>, 19524309.<pub-id pub-id-type="pmid">19524309</pub-id>
+</mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Rolim</surname>
+<given-names>V. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Casagrande</surname>
+<given-names>R. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wouters</surname>
+<given-names>A. T. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Driemeier</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pavarini</surname>
+<given-names>S. P.</given-names>
+</string-name>, <article-title>Myocarditis Caused by Feline Immunodeficiency Virus in Five Cats With Hypertrophic Cardiomyopathy</article-title>, <source>Journal of Comparative Pathology</source>. (<year>2016</year>) <volume>154</volume>, no. 1, <fpage>3</fpage>–<lpage>8</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcpa.2015.10.180</pub-id>, 26797583.<pub-id pub-id-type="pmid">26797583</pub-id>
+<pub-id pub-id-type="pmcid">PMC7094316</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Szaluś-Jordanow</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stabińska-Smolarz</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Czopowicz</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moroz</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mickiewicz</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Łobaczewski</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chrobak-Chmiel</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kizerwetter-Świda</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rzewuska</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sapierzyński</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Grzegorczyk</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Świerk</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Frymus</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Focused Cardiac Ultrasound Examination as a Tool for Diagnosis of Infective Endocarditis and Myocarditis in Dogs and Cats</article-title>, <source>Animals</source>. (<year>2021</year>) <volume>11</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/ani11113162</pub-id>, 34827894.<pub-id pub-id-type="pmcid">PMC8614417</pub-id><pub-id pub-id-type="pmid">34827894</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Caforio</surname>
+<given-names>A. L. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pankuweit</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arbustini</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Basso</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gimeno-Blanes</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Felix</surname>
+<given-names>S. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Heliö</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Heymans</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jahns</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Klingel</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Linhart</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maisch</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McKenna</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mogensen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pinto</surname>
+<given-names>Y. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ristic</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schultheiss</surname>
+<given-names>H. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Seggewiss</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tavazzi</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thiene</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yilmaz</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Charron</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Elliott</surname>
+<given-names>P. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>European Society of Cardiology Working Group on Myocardial and Pericardial Diseases</surname>
+</string-name>, <article-title>Current State of Knowledge on Aetiology, Diagnosis, Management, and Therapy of Myocarditis: A Position Statement of the European Society of Cardiology Working Group on Myocardial and Pericardial Diseases</article-title>, <source>European Heart Journal</source>. (<year>2013</year>) <volume>34</volume>, no. 33, <fpage>2636</fpage>–<lpage>2648</lpage>, <pub-id pub-id-type="doi">10.1093/eurheartj/eht210</pub-id>, 23824828.<pub-id pub-id-type="pmid">23824828</pub-id>
+</mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Wood</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Reagan</surname>
+<given-names>K. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gunther-Harrington</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sykes</surname>
+<given-names>J. E.</given-names>
+</string-name>, <article-title>Identification ofStreptococcus suisin a Cat With Endomyocarditis</article-title>, <source>Journal of Feline Medicine and Surgery Open Reports</source>. (<year>2021</year>) <volume>7</volume>, no. 1, <elocation-id>205511692110123</elocation-id>, <pub-id pub-id-type="doi">10.1177/20551169211012346</pub-id>.<pub-id pub-id-type="pmcid">PMC8120542</pub-id><pub-id pub-id-type="pmid">34026243</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Hori</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iguchi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Heishima</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yamashita</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nakamura</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hirakawa</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kitade</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ibaragi</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Katagi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sawada</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuki</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kanno</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Inaba</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Isayama</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Onodera</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Iwasa</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kino</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Narukawa</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Uchida</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Diagnostic Utility of Cardiac Troponin I in Cats With Hypertrophic Cardiomyopathy</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2018</year>) <volume>32</volume>, no. 3, <fpage>922</fpage>–<lpage>929</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15131</pub-id>, 29660794.<pub-id pub-id-type="pmid">29660794</pub-id>
+<pub-id pub-id-type="pmcid">PMC5980312</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Beaumier</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Batista Linhares</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rush</surname>
+<given-names>J. E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Piedra-Mora</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Hypereosinophilic Syndrome With Cardiac Infiltration and Congestive Heart Failure in a Cat</article-title>, <source>Journal of Veterinary Cardiology</source>. (<year>2022</year>) <volume>41</volume>, <fpage>11</fpage>–<lpage>17</lpage>, <pub-id pub-id-type="doi">10.1016/j.jvc.2021.12.009</pub-id>, 35123345.<pub-id pub-id-type="pmid">35123345</pub-id>
+</mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Rush</surname>
+<given-names>J. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Keene</surname>
+<given-names>B. W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Eicker</surname>
+<given-names>S. W.</given-names>
+</string-name>, <article-title>Endomyocardial Biopsy in Cats</article-title>, <source>American Journal of Veterinary Research</source>. (<year>1990</year>) <volume>51</volume>, no. 11, <fpage>1765</fpage>–<lpage>1768</lpage>, <pub-id pub-id-type="doi">10.2460/ajvr.1990.51.11.1765</pub-id>, 2240803.<pub-id pub-id-type="pmid">2240803</pub-id>
+</mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Vercelli</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lo Cicero</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pazzini</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Salmonella typhimuriumEndocarditis and Myocarditis in a Cat</article-title>, <source>Case Reports in Veterinary Medicine</source>. (<year>2019</year>) <volume>2019</volume>, <elocation-id>7390530</elocation-id>, <pub-id pub-id-type="doi">10.1155/2019/7390530</pub-id>.<pub-id pub-id-type="pmid">31886018</pub-id>
+<pub-id pub-id-type="pmcid">PMC6925778</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Mazurek</surname>
+<given-names>Ł.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Winiarczyk</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Adaszek</surname>
+<given-names>Ł.</given-names>
+</string-name>, <article-title>Feline Bartonellosis Key Issues and Possible Vectors</article-title>, <source>Annals of Parasitology</source>. (<year>2018</year>) <volume>64</volume>, no. 4, <fpage>309</fpage>–<lpage>315</lpage>, <pub-id pub-id-type="doi">10.17420/ap6404.165</pub-id>, 30720968.<pub-id pub-id-type="pmid">30720968</pub-id>
+</mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Breitschwerdt</surname>
+<given-names>E. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maggi</surname>
+<given-names>R. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chomel</surname>
+<given-names>B. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lappin</surname>
+<given-names>M. R.</given-names>
+</string-name>, <article-title>Bartonellosis: An Emerging Infectious Disease of Zoonotic Importance to Animals and Human Beings</article-title>, <source>Journal of Veterinary Emergency and Critical Care</source>. (<year>2010</year>) <volume>20</volume>, no. 1, <fpage>8</fpage>–<lpage>30</lpage>, <pub-id pub-id-type="doi">10.1111/j.1476-4431.2009.00496.x</pub-id>, 20230432.<pub-id pub-id-type="pmid">20230432</pub-id>
+</mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Donovan</surname>
+<given-names>T. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Balakrishnan</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Carvalho Barbosa</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>McCoy</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Breitschwerdt</surname>
+<given-names>E. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fox</surname>
+<given-names>P. R.</given-names>
+</string-name>, <article-title>Bartonella spp. as a Possible Cause or Cofactor of Feline Endomyocarditis–Left Ventricular Endocardial Fibrosis Complex</article-title>, <source>Journal of Comparative Pathology</source>. (<year>2018</year>) <volume>162</volume>, <fpage>29</fpage>–<lpage>42</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcpa.2018.05.002</pub-id>.<pub-id pub-id-type="pmid">30060840</pub-id>
+</mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Varanat</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Broadhurst</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Linder</surname>
+<given-names>K. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maggi</surname>
+<given-names>R. G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Breitschwerdt</surname>
+<given-names>E. B.</given-names>
+</string-name>, <article-title>Identification of Bartonella henselae in 2 Cats With Pyogranulomatous Myocarditis and Diaphragmatic Myositis</article-title>, <source>Veterinary Pathology</source>. (<year>2012</year>) <volume>49</volume>, no. 4, <fpage>608</fpage>–<lpage>611</lpage>, <pub-id pub-id-type="doi">10.1177/0300985811404709</pub-id>, 21490304.<pub-id pub-id-type="pmid">21490304</pub-id>
+</mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Kordick</surname>
+<given-names>D. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brown</surname>
+<given-names>T. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shin</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Breitschwerdt</surname>
+<given-names>E. B.</given-names>
+</string-name>, <article-title>Clinical and Pathologic Evaluation of Chronic Bartonella henselae or Bartonella clarridgeiae Infection in Cats</article-title>, <source>Journal of Clinical Microbiology</source>. (<year>1999</year>) <volume>37</volume>, no. 5, <fpage>1536</fpage>–<lpage>1547</lpage>, <pub-id pub-id-type="doi">10.1128/JCM.37.5.1536-1547.1999</pub-id>, 10203518.<pub-id pub-id-type="pmid">10203518</pub-id>
+<pub-id pub-id-type="pmcid">PMC84823</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Sinzinger</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Reversible linksventrikuläre Muskelhypertrophie und Herzversagen durch vermutete Myokarditis bei einer Katze im Zuge einer FLUTD</article-title>, <source>Tierärztl Prax Ausg K Kleintiere Heimtiere</source>. (<year>2021</year>) <volume>49</volume>, no. 3, <fpage>220</fpage>–<lpage>227</lpage>, <pub-id pub-id-type="doi">10.1055/a-1483-3342</pub-id>.<pub-id pub-id-type="pmid">34157764</pub-id>
+</mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Matsuu</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kanda</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sugiyama</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murase</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hikasa</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Mitral Stenosis With Bacterial Myocarditis in a Cat</article-title>, <source>Journal of Veterinary Medical Science</source>. (<year>2007</year>) <volume>69</volume>, no. 11, <fpage>1171</fpage>–<lpage>1174</lpage>, <pub-id pub-id-type="doi">10.1292/jvms.69.1171</pub-id>, 18057833.<pub-id pub-id-type="pmid">18057833</pub-id>
+</mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Meurs</surname>
+<given-names>K. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fox</surname>
+<given-names>P. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Magnon</surname>
+<given-names>A. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>S. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Towbin</surname>
+<given-names>J. A.</given-names>
+</string-name>, <article-title>Molecular Screening by Polymerase Chain Reaction Detects Panleukopenia Virus DNA in Formalin-Fixed Hearts From Cats With Idiopathic Cardiomyopathy and Myocarditis</article-title>, <source>Cardiovascular Pathology</source>. (<year>2000</year>) <volume>9</volume>, no. 2, <fpage>119</fpage>–<lpage>126</lpage>, <pub-id pub-id-type="doi">10.1016/S1054-8807(00)00031-4</pub-id>, 10867362.<pub-id pub-id-type="pmid">10867362</pub-id>
+<pub-id pub-id-type="pmcid">PMC7129092</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Bestetti</surname>
+<given-names>G.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Zwahlen</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Generalized Parvovirus Infection With Inclusion-Body Myocarditis in Two Kittens</article-title>, <source>Journal of Comparative Pathology</source>. (<year>1985</year>) <volume>95</volume>, no. 3, <fpage>393</fpage>–<lpage>397</lpage>, <pub-id pub-id-type="doi">10.1016/0021-9975(85)90043-X</pub-id>, 2993376.<pub-id pub-id-type="pmid">2993376</pub-id>
+</mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Kotsyumbas</surname>
+<given-names>G. I.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Khalaniia</surname>
+<given-names>M. R.</given-names>
+</string-name>, <article-title>Pathomorphology of Cats With Myocardial Infectious Peritonitis</article-title>, <source>Scientific Messenger of LNU of Veterinary Medicine and Biotechnology</source>. (<year>2019</year>) <volume>21</volume>, no. 96, <fpage>177</fpage>–<lpage>184</lpage>, <pub-id pub-id-type="doi">10.32718/nvlvet9631</pub-id>.</mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Cerna</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ross</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Willis</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Visser</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hawley</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lappin</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Descriptive Assessment of Cardiac Changes in Cats With Feline Infectious Peritonitis</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2026</year>) <volume>40</volume>, no. 3, <elocation-id>aalag083</elocation-id>, <pub-id pub-id-type="doi">10.1093/jvimsj/aalag083</pub-id>.<pub-id pub-id-type="pmid">42139320</pub-id>
+<pub-id pub-id-type="pmcid">PMC13178460</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Ammirati</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Brambatti</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Friedrich</surname>
+<given-names>M. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Frigerio</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adler</surname>
+<given-names>E. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Basso</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Birnie</surname>
+<given-names>D. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Klingel</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lehtonen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moslehi</surname>
+<given-names>J. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pedrotti</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rimoldi</surname>
+<given-names>O. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Camici</surname>
+<given-names>P. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schultheiss</surname>
+<given-names>H. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tschöpe</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>L. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Camici</surname>
+<given-names>P. G.</given-names>
+</string-name>, <article-title>Management of Acute Myocarditis and Chronic Inflammatory Cardiomyopathy</article-title>, <source>Circulation: Heart Failure</source>. (<year>2020</year>) <volume>13</volume>, no. 11, <elocation-id>e007405</elocation-id>, <pub-id pub-id-type="doi">10.1161/CIRCHEARTFAILURE.120.007405</pub-id>.<pub-id pub-id-type="pmid">33176455</pub-id>
+<pub-id pub-id-type="pmcid">PMC7673642</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>William</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Regulation of Heart Rate in Vertebrates During Hypoxia: A Comparative Overview</article-title>, <source>Acta Physiologica</source>. (<year>2022</year>) <volume>234</volume>, no. 3, <elocation-id>e13779</elocation-id>, <pub-id pub-id-type="doi">10.1111/apha.13779</pub-id>.<pub-id pub-id-type="pmid">34995393</pub-id>
+</mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Dickinson</surname>
+<given-names>P. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bannasch</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thomasy</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murthy</surname>
+<given-names>V. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vernau</surname>
+<given-names>K. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liepnieks</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Montgomery</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Knickelbein</surname>
+<given-names>K. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Murphy</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>N. C.</given-names>
+</string-name>, <article-title>Antiviral Treatment Using the Adenosine Nucleoside Analogue GS-441524 in Cats With Clinically Diagnosed Neurological Feline Infectious Peritonitis</article-title>, <source>Journal of Veterinary Internal Medicine</source>. (<year>2020</year>) <volume>34</volume>, no. 4, <fpage>1587</fpage>–<lpage>1593</lpage>, <pub-id pub-id-type="doi">10.1111/jvim.15780</pub-id>.<pub-id pub-id-type="pmid">32441826</pub-id>
+<pub-id pub-id-type="pmcid">PMC7379040</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,934 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="vms371171" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Vet Med Sci</journal-id><journal-id journal-id-type="iso-abbrev">Vet Med Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3144</journal-id><journal-id journal-id-type="pmc-domain">vetmedsci</journal-id><journal-id journal-id-type="nlm-id">101678837</journal-id><journal-id journal-id-type="publisher-id">VMS3</journal-id><journal-title-group><journal-title>Veterinary Medicine and Science</journal-title></journal-title-group><issn pub-type="epub">2053-1095</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13460260</article-id><article-id pub-id-type="pmcid-ver">PMC13460260.1</article-id><article-id pub-id-type="pmcaid">13460260</article-id><article-id pub-id-type="pmcaiid">13460260</article-id><article-id pub-id-type="pmid">42579313</article-id><article-id pub-id-type="doi">10.1002/vms3.71171</article-id><article-id pub-id-type="publisher-id">VMS371171</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject><subj-group subj-group-type="heading"><subject>Dogs</subject></subj-group></subj-group></article-categories><title-group><article-title>Characterization of Phylogroups, Virulence Factors and Antimicrobial Resistance in Canine Pyometra‐associated <italic toggle="yes">Escherichia coli</italic>
+</article-title></title-group><contrib-group><contrib id="vms371171-cr-0001" contrib-type="author"><name name-style="western"><surname>Müştak</surname><given-names initials="İB">İnci Başak</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9180-5768</contrib-id><xref rid="vms371171-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371171-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Yazlık</surname><given-names initials="MO">Murat Onur</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0039-5597</contrib-id><xref rid="vms371171-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>yazlik@ankara.edu.tr</email></address></contrib><contrib id="vms371171-cr-0003" contrib-type="author"><name name-style="western"><surname>Şitvan</surname><given-names initials="BN">Beyza Nur</given-names></name><xref rid="vms371171-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371171-cr-0004" contrib-type="author"><name name-style="western"><surname>Müştak</surname><given-names initials="HK">Hamit Kaan</given-names></name><xref rid="vms371171-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="vms371171-cr-0005" contrib-type="author"><name name-style="western"><surname>Kaya</surname><given-names initials="U">Ufuk</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4805-0993</contrib-id><xref rid="vms371171-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib></contrib-group><aff id="vms371171-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine, Department of Microbiology</named-content>
+<institution>Ankara University</institution>
+<city>Ankara</city>
+<country country="TR">Turkey</country>
+</aff><aff id="vms371171-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine, Department of Obstetrics and Gynecology</named-content>
+<institution>Ankara University</institution>
+<city>Ankara</city>
+<country country="TR">Turkey</country>
+</aff><aff id="vms371171-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Veterinary Medicine, Department of Biostatistics</named-content>
+<institution>Hatay Mustafa Kemal University</institution>
+<city>Hatay</city>
+<country country="TR">Turkey</country>
+</aff><pub-date pub-type="epub"><day>11</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2026</year></pub-date><volume>12</volume><issue seq="420">5</issue><issue-id pub-id-type="pmc-issue-id">518660</issue-id><issue-id pub-id-type="doi">10.1002/vms3.v12.5</issue-id><elocation-id>e71171</elocation-id><history><date date-type="rev-recd"><day>13</day><month>10</month><year>2025</year></date><date date-type="received"><day>12</day><month>5</month><year>2025</year></date><date date-type="accepted"><day>30</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>11</day><month>08</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>12</day><month>08</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-12 12:25:20.010"><day>12</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Veterinary Medicine and Science</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="VMS3-12-e71171.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:VMS3-12-e71171.pdf"/><abstract><title>ABSTRACT</title><p>The presence of multidrug‐resistant extraintestinal pathogenic <italic toggle="yes">Escherichia coli</italic> (ExPEC) in pets poses a significant threat to animal health and represents a potential source of antimicrobial resistance with zoonotic transmission to humans. A total of 56 pyometra swab samples from dogs were analysed for the presence of <italic toggle="yes">E. coli</italic> using standard microbiological procedures. Phylogrouping of the <italic toggle="yes">E. coli</italic> isolates was performed using the quadruplex, and 12 virulence genes were detected by single polymerase chain reaction (PCR) method. Antimicrobial susceptibility testing was conducted against 12 antimicrobial agents in five different classes using the Kirby–Bauer disc diffusion method. <italic toggle="yes">E. coli</italic> was isolated from all 56 swab samples of pyometra cases using 5% ovine blood agar and MacConkey agar, and identified with Eosin Methylene Blue agar, Methyl Red and Voges–Proskauer tests. <italic toggle="yes">fimH</italic> was found in all strains. The most common virulence genes were <italic toggle="yes">fyuA</italic> (96.4%), <italic toggle="yes">usp</italic> (83.9%), <italic toggle="yes">sfa</italic> (73.2%), <italic toggle="yes">hlyA</italic> (69.6%), <italic toggle="yes">cnf1</italic> (69.6%), <italic toggle="yes">pap</italic>GIII (64.2%), and <italic toggle="yes">papC</italic> (58.9%). The least common virulence gene was <italic toggle="yes">iucD</italic>,while none of the strains carried <italic toggle="yes">afa</italic> and <italic toggle="yes">pap</italic>G allelic variants (<italic toggle="yes">pap</italic>GI and II). A total of 83.9% of isolates belonged to phylogenetic group B2. All isolates were resistant to amoxicillin/clavulanic acid, ampicillin and lincomycin but sensitive to amikacin. The multidrug resistance (MDR) rate was 58.9% (33/56 isolates). MDR and multiple antibiotic resistance index (MARI) scores were similar between the groups (<italic toggle="yes">p</italic> &gt; 0.05). The phylogenetic analysis revealed that resistant isolates were found across all detected phylogroups, with strains from different phylogroups sharing the same virulence genes. <italic toggle="yes">E. coli</italic> from pyometra cases in companion animals is largely associated with resistance and possesses virulence genes enabling efficient colonization and carriage.</p></abstract><abstract id="vms371171-abs-0001" abstract-type="graphical"><p>This study characterized 56 <italic toggle="yes">Escherichia coli</italic> isolates obtained from canine pyometra, which predominantly belonged to phylogroup B2 and harboured multiple virulence genes, with high multidrug resistance rates indicating potential clinical and zoonotic risks.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="VMS3-12-e71171-g001.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="vms371171-kwd-0001">antibiotic resistance</kwd><kwd id="vms371171-kwd-0002">dog</kwd><kwd id="vms371171-kwd-0003"><italic toggle="yes">Escherichia coli</italic></kwd><kwd id="vms371171-kwd-0004">phylogenetic group</kwd><kwd id="vms371171-kwd-0005">pyometra</kwd><kwd id="vms371171-kwd-0006">virulence factors</kwd></kwd-group><counts><fig-count count="3"/><table-count count="2"/><page-count count="8"/><word-count count="6383"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.5 mode:remove_FC converted:11.08.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><def-list list-content="abbreviations" id="vms371171-dl-0001"><title>Abbreviations</title><def-item><term>ExPEC</term><def><p>extraintestinal pathogenic <italic toggle="yes">Escherichia coli</italic>
+</p></def></def-item><def-item><term>MARI</term><def><p>multiple antibiotic resistance index</p></def></def-item><def-item><term>MDR</term><def><p>multidrug resistance</p></def></def-item><def-item><term>PCR</term><def><p>polymerase chain reaction</p></def></def-item><def-item><term>UPEC</term><def><p>uropathogenic <italic toggle="yes">Escherichia coli</italic>
+</p></def></def-item><def-item><term>UTIs</term><def><p>urinary tract infections</p></def></def-item><def-item><term>UV</term><def><p>ultraviolet</p></def></def-item><def-item><term>VF</term><def><p>virulence factor</p></def></def-item></def-list><sec id="vms371171-sec-0010"><label>1</label><title>Introduction</title><p>Pyometra is a common disease in female dogs. It is characterized by endometrial hyperplasia, uterine inflammation and accumulation of purulent exudate (Hagman <xref rid="vms371171-bib-0025" ref-type="bibr">2018</xref>; Woźna‐Wysocka et al. <xref rid="vms371171-bib-0064" ref-type="bibr">2021</xref>; Xavier et al. <xref rid="vms371171-bib-0067" ref-type="bibr">2023</xref>). If left untreated, pyometra can have consequences ranging from endotoxemia, sepsis and septic shock to death (Hagman <xref rid="vms371171-bib-0026" ref-type="bibr">2022</xref>). The disease occurs in the luteal phase of the oestrous cycle, when increased progesterone levels play an important role in infections by encouraging opportunistic pathogens (Hagman <xref rid="vms371171-bib-0025" ref-type="bibr">2018</xref>). Under the influence of progesterone, the uterine local cellular immune system becomes suppressed, and together with increased age, subacute/chronic degenerative changes in uterine tissue enable bacteria to adhere, colonize, grow and release toxins (Chen et al. <xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>; Ishiguro et al. <xref rid="vms371171-bib-0031" ref-type="bibr">2007</xref>; Leitner et al. <xref rid="vms371171-bib-0040" ref-type="bibr">2003</xref>; Pretzer <xref rid="vms371171-bib-0055" ref-type="bibr">2008</xref>). The aetiology of pyometra is complex with hormonal and bacterial origins (De Cock et al. <xref rid="vms371171-bib-0012" ref-type="bibr">1997</xref>; Dhaliwal et al. <xref rid="vms371171-bib-0014" ref-type="bibr">1999</xref>; Hagman <xref rid="vms371171-bib-0025" ref-type="bibr">2018</xref>; Xavier et al. <xref rid="vms371171-bib-0066" ref-type="bibr">2024</xref>). Of the many bacteria associated with pyometra, <italic toggle="yes">Escherichia coli</italic>is the most frequently isolated (Lopes et al. <xref rid="vms371171-bib-0043" ref-type="bibr">2020</xref>; Rocha et al. <xref rid="vms371171-bib-0058" ref-type="bibr">2022</xref>). The prevalence of canine pyometra changes according to the location. In United Kingdon, between 2006 and 2011, the prevalence of canine pyometra was 2.2% (Gibson et al. <xref rid="vms371171-bib-0022" ref-type="bibr">2013</xref>). On the other hand, in India, this prevalence is 7.5% (Pitroda et al. <xref rid="vms371171-bib-0054" ref-type="bibr">2025</xref>) and in Sweeden 20% (Jitpean et al. <xref rid="vms371171-bib-0033" ref-type="bibr">2012</xref>).</p><p>In most animals, <italic toggle="yes">E. coli</italic> is part of the normal intestinal flora. <italic toggle="yes">E. coli</italic> is genetically divided into three main groups: commensal, pathogenic (enteric or diarrheagenic) and extraintestinal pathogenic (ExPEC) (Da Silva and Mendonca <xref rid="vms371171-bib-0011" ref-type="bibr">2012</xref>), of which ExPEC <italic toggle="yes">E. coli</italic> is the most common pathogen isolated in canine pyometra (Sroithongkham et al. <xref rid="vms371171-bib-0062" ref-type="bibr">2024</xref>; Xavier et al. <xref rid="vms371171-bib-0065" ref-type="bibr">2022</xref>). <italic toggle="yes">E. coli</italic> strains isolated from canine pyometra show similarities with urinary tract infections (UTIs), probably because both infections are caused by intestinal flora or agents ascending from the vaginal canal (Hagman <xref rid="vms371171-bib-0026" ref-type="bibr">2022</xref>). Although <italic toggle="yes">E. coli</italic> resident in the canine intestine are associated with pyometra, uropathogenic <italic toggle="yes">E</italic>. <italic toggle="yes">coli</italic> (UPEC) strains differ from commensal intestinal bacteria in terms of their specific virulence factors (VFs) (Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>).</p><p>Phylogenetic analyses have revealed that <italic toggle="yes">E. coli</italic> strains are divided into four main phylogenetic groups (A, B1, B2 and D) (Clermont et al. <xref rid="vms371171-bib-0006" ref-type="bibr">2000</xref>), which differ in phenotypic characteristics, such as the ability to metabolize different sugars, antibiotic resistance profiles and growth rate–temperature relationship. Virulent extra‐intestinal strains fall mainly in group B2 but also in group D, whereas most commensal strains are in groups A and B1 (Clermont et al. <xref rid="vms371171-bib-0006" ref-type="bibr">2000</xref>, <xref rid="vms371171-bib-0007" ref-type="bibr">2013</xref>). These studies have also led to a better understanding of how pathogenic strains acquire virulence genes (Bingen et al. <xref rid="vms371171-bib-0002" ref-type="bibr">1998</xref>; Clermont et al. <xref rid="vms371171-bib-0006" ref-type="bibr">2000</xref>).</p><p>The four main phylogroups of <italic toggle="yes">E</italic>. <italic toggle="yes">coli</italic> strains (A, B1, B2 and D) have been differentiated by triplex polymerase chain reaction (PCR) targeting <italic toggle="yes">chuA</italic>, <italic toggle="yes">yjaA</italic> and <italic toggle="yes">TspE4.C2</italic> genes. A new quadruplex PCR, adding the <italic toggle="yes">arpA</italic> gene, enabled identification of eight phylogroups (A, B1, B2, C, D, E, F and <italic toggle="yes">E. coli</italic> clade I) (Clermont et al. <xref rid="vms371171-bib-0007" ref-type="bibr">2013</xref>). This simple, inexpensive and frequently used method provides information about the phenotypic and genotypic characters, ecological roles and disease‐causing abilities of the strains separated into phylogroups. Knowledge of these features can facilitate the prevention, control and treatment of diseases (Clermont et al. <xref rid="vms371171-bib-0007" ref-type="bibr">2013</xref>). In canine pyometra, for example, <italic toggle="yes">E. coli</italic> strains are commonly associated with phylogroup B2 (Henriques et al. <xref rid="vms371171-bib-0029" ref-type="bibr">2014</xref>; Liu et al. <xref rid="vms371171-bib-0041" ref-type="bibr">2017</xref>; Mateus et al. <xref rid="vms371171-bib-0046" ref-type="bibr">2013</xref>; Xavier et al. <xref rid="vms371171-bib-0065" ref-type="bibr">2022</xref>).</p><p>
+<italic toggle="yes">E. coli</italic> strains produce a variety of factors to colonize the host, such as siderophores, adhesins, extracellular products and toxins (Flores‐Mireles et al. <xref rid="vms371171-bib-0020" ref-type="bibr">2015</xref>; Hagman and Kuhn <xref rid="vms371171-bib-0028" ref-type="bibr">2002</xref>). Previous studies have detected several important virulence genes, including P fimbria encoded by pap (<italic toggle="yes">papC/G</italic> and three allelic variants of <italic toggle="yes">pap</italic>G), toxins (<italic toggle="yes">hlyA</italic>, <italic toggle="yes">cnf1</italic>), adhesins (<italic toggle="yes">fimH</italic>, <italic toggle="yes">sfa</italic>), afimbrial adhesion (<italic toggle="yes">afa</italic>), aerobactin sidherephore (<italic toggle="yes">iucD</italic>), iron uptake (<italic toggle="yes">fyuA</italic>) and uropathogenic‐specific protein (<italic toggle="yes">usp</italic>) (Liu et al. <xref rid="vms371171-bib-0041" ref-type="bibr">2017</xref>; Mojaz‐Dalfardi et al. <xref rid="vms371171-bib-0048" ref-type="bibr">2020</xref>; Osugui et al. <xref rid="vms371171-bib-0051" ref-type="bibr">2014</xref>; Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>).</p><p>Cross transmission of ExPEC between animals and humans has been widely reported (Guardabassi <xref rid="vms371171-bib-0023" ref-type="bibr">2004</xref>; Sidjabat et al. <xref rid="vms371171-bib-0060" ref-type="bibr">2009</xref>; Sroithongkham et al. <xref rid="vms371171-bib-0062" ref-type="bibr">2024</xref>), while antimicrobial resistance (AMR) is another concern. Today, drug‐resistant <italic toggle="yes">E. coli</italic> strains are considered one of the most significant clinical challenges affecting both human and animal health (De Oliveira et al. <xref rid="vms371171-bib-0013" ref-type="bibr">2020</xref>). AMR is a global health concern that threatens the effectiveness of antibiotics and complicates the treatment of infectious diseases (Blair et al. <xref rid="vms371171-bib-0003" ref-type="bibr">2015</xref>). Importantly, resistance genes may also be present in non‐pathogenic bacteria, such as commensals, and can be transferred to pathogenic bacteria, making healthy animals potential carriers of AMR genes (Djordjevic et al. <xref rid="vms371171-bib-0016" ref-type="bibr">2024</xref>). In the context of canine pyometra, this highlights the importance of monitoring resistance patterns of isolated bacteria in the infection. Despite the high prevalence of pyometra in companion animals, limited data exist from our region regarding the phylogenetic background, VFs and AMR profiles of <italic toggle="yes">E. coli</italic> isolates. Therefore, we aimed to characterize <italic toggle="yes">E. coli</italic> strains isolated from pyometra of dogs in terms of phylogroup, virulence genes and resistance to the antimicrobials used in the clinic, and investigate the relationship between these factors.</p></sec><sec id="vms371171-sec-0020"><label>2</label><title>Materials and Methods</title><sec id="vms371171-sec-0030"><label>2.1</label><title>Bacterial Isolation</title><p>The <italic toggle="yes">E</italic>. <italic toggle="yes">coli</italic> isolates used in this study were obtained from swab samples taken from the contents of open and closed canine pyometra sent to the Department of Microbiology at Ankara University, Faculty of Veterinary Medicine. A total of 56 pyometra cases from pet dogs were included in the study, consisting of 27 open cervix and 29 closed cervix cases.</p><p>Animals with pyometra separated into two groups according to the cervical patency status as open and closed cervix pyometra. The surgical treatment was performed for soflurane‐ and propofol‐based general anaesthesia and total ovariohysterectomy by the ventral midline incision were performed as previously described by Yazlık et al. (<xref rid="vms371171-bib-0069" ref-type="bibr">2022</xref>). Following surgery, the removed uterine tissues were transferred to the sampling room. Uterine horns washed with sterile saline and disinfected with iodine solution. The serosa of uterine tissue was incised with a scalpel and aseptic, and sterile cotton swabs were passed through the incision to collect samples from the uterine content, following the protocol of Yazlık et al. (<xref rid="vms371171-bib-0069" ref-type="bibr">2022</xref>).</p><p>All samples were inoculated on 5% ovine blood agar and MacConkey agar (Oxoid) and incubated at 37°C for 24 h. Suspected <italic toggle="yes">E. coli</italic> colonies were further subcultured on Eosin Methylene Blue Agar (Oxoid) at 37°C for 24 h and the colonies were then subjected to morphological examination and biochemical tests including Methyl Red‐Voges Proskauer Medium (MR‐VP Oxoid) for identification <italic toggle="yes">E. coli</italic>. Colonies showing red coloration in MR (pH ≤ 4.4) and yellow coloration in VP tests were considered MR‐positive and VP‐negative, which are typical characteristics of <italic toggle="yes">E. coli</italic>. The strains then were stored in trypticase soy broth (TSB, Merck) with 30% glycerol at −20°C until use.</p></sec><sec id="vms371171-sec-0040"><label>2.2</label><title>Detection of Virulence Genes and Phylogenetic Grouping for <italic toggle="yes">E. coli</italic>
+</title><p>Nucleic acid extraction was conducted using the boiling method (Millemann et al. <xref rid="vms371171-bib-0047" ref-type="bibr">2000</xref>), followed by phylogrouping of the <italic toggle="yes">E. coli</italic> strains using the quadruplex PCR method (Clermont et al. <xref rid="vms371171-bib-0007" ref-type="bibr">2013</xref>).</p><p>PCR analysis was conducted to detect 12 virulence genes: <italic toggle="yes">papC/G</italic>; three allelic variants of <italic toggle="yes">pap</italic>G and <italic toggle="yes">afa</italic>, <italic toggle="yes">sfa</italic>, <italic toggle="yes">hlyA</italic>, <italic toggle="yes">iucD</italic>, <italic toggle="yes">cnf1</italic>, <italic toggle="yes">fimH</italic>, <italic toggle="yes">usp</italic> and <italic toggle="yes">fyuA</italic>. The PCR reaction performed in a total volume of 25 µL containing 0.2 µM of each primer (Table <xref rid="vms371171-tbl-0001" ref-type="table">1</xref>), 200 µM dNTP, 2.5µl PCR reaction buffer, 3mM MgCl<sub>2</sub>, 2U Taq DNA Polymerase (Thermo Scientific; EP0402) and 2µL of template DNA. The PCR was performed with an initial denaturation at 94°C for 3 min, followed by 30 cycles of 1 min at 94°C, 60 s at 55°C (35°C for <italic toggle="yes">cnf1</italic> gene), 1 min at 72°C, and a final extension for 7 min at 72°C. The PCR products were analysed by electrophoresis on 1.5% agarose gel (Promega Corporation, USA) and visualized under a ultraviolet (UV) transilluminator.</p><table-wrap position="float" id="vms371171-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Primers used for identification of virulence genes.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Target</th><th align="center" rowspan="1" colspan="1">Primer sequences (5′–3′)</th><th align="center" rowspan="1" colspan="1">Amplicon size (bp)</th><th align="center" rowspan="1" colspan="1">Reference</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">papC</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: GAC GGC TGT ACT GCA GGG TGT GGC G</p>
+<p>R: ATA TCC TTT CTG CAG GGA TGC AAT A</p>
+</td><td align="center" rowspan="1" colspan="1">328</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">pap</italic>GI</td><td align="center" rowspan="1" colspan="1">
+<p>F: CAA CCT GCT CTC AAT CTT TAC TG</p>
+<p>R: CAT GGC TGG TTG TTC CTA AAC AT</p>
+</td><td align="center" rowspan="1" colspan="1">692</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">pap</italic>GII</td><td align="center" rowspan="1" colspan="1">
+<p>F: GGA ATG TGG TGA TTA CTC AAA GG</p>
+<p>R: TCC AGA GAC TGT TCA AGA AGG AC</p>
+</td><td align="center" rowspan="1" colspan="1">562</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">pap</italic>GIII</td><td align="center" rowspan="1" colspan="1">
+<p>F: CAT GGC TGG TTG TTC CTA AAC AT</p>
+<p>R: TCC AGA GAC TGT GCA GAA GGA</p>
+</td><td align="center" rowspan="1" colspan="1">421</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">afa</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: GGC AGA GGG CCG GCA ACA GGC</p>
+<p>R: CCC GTA ACG CGC CAG CAT CTC</p>
+</td><td align="center" rowspan="1" colspan="1">559</td><td align="center" rowspan="1" colspan="1">(Johnson and Stell <xref rid="vms371171-bib-0034" ref-type="bibr">2000</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">sfa</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: CGG AGG AGT AAT TAC AAA CCT GGC A</p>
+<p>R: CTC CGG AGA ACT GGG TGC ATC TTA C</p>
+</td><td align="center" rowspan="1" colspan="1">410</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">hlyA</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: AAC AAG GAT AAG CAC TGT TCT GGC T</p>
+<p>R: ACC ATA TAA GCG GTC ATT CCC GTC A</p>
+</td><td align="center" rowspan="1" colspan="1">1117</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">iucD</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: TAC CGG ATT GTC ATA TGC AGA CCG T</p>
+<p>R: AAT ATC TTC CTC CAG TCC GGA GAA G</p>
+</td><td align="center" rowspan="1" colspan="1">602</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">cnf1</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: GAA CTT ATT AAG GAT AGT</p>
+<p>R: CAT TAT TTA TAA CGC TG</p>
+</td><td align="center" rowspan="1" colspan="1">533</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">fimH</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: TGC AGA ACG GAT AAG CCG TGG</p>
+<p>R: GCA GTC ACC TGC CCT CCG GTA</p>
+</td><td align="center" rowspan="1" colspan="1">508</td><td align="center" rowspan="1" colspan="1">(Johnson and Stell <xref rid="vms371171-bib-0034" ref-type="bibr">2000</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">usp</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: ATG CTA CTG TTT CCG GGT AGT GTG T</p>
+<p>R: CAT CAT GTA GTC GGG GCG TAA CAA T</p>
+</td><td align="center" rowspan="1" colspan="1">1000</td><td align="center" rowspan="1" colspan="1">(Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>)</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">fyuA</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<p>F: TGA TTA ACC CCG CGA CGG GAA</p>
+<p>R: CGC AGT AGG CAC GAT GTT GTA</p>
+</td><td align="center" rowspan="1" colspan="1">880</td><td align="center" rowspan="1" colspan="1">(Johnson and Stell <xref rid="vms371171-bib-0034" ref-type="bibr">2000</xref>)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="vms371171-sec-0050"><label>2.3</label><title>Antimicrobial Susceptibility Test and MAR Index</title><p>The antimicrobial susceptibility test was performed with 12 antimicrobial agents: β‐lactams (ampicillin [10 µg], amoxicillin/clavulanic acid [20 + 10 µg], cefotaxime [30 µg] and cefoperazone [30 µg]), sulfonamides (trimethoprim/sulfamethoxazole [5 µg]), quinolone/fluoroquinolones (nalidixic acid [30 µg] and ciprofloxacin [5 µg]), aminoglycosides (gentamicin [10 µg], streptomycin [10 µg], kanamycin [30 µg] and amikacin [30 µg]) and lincosamide (lincomycin [15 µg]). The test was conducted using the Kirby–Bauer disc diffusion method according to the Clinical and Laboratory Standards Institute's guidelines (CLSI <xref rid="vms371171-bib-0008" ref-type="bibr">2022</xref>). <italic toggle="yes">E. coli</italic> ATCC 25922 was used for quality control.</p><p>The antimicrobial agents tested in this study were selected based on their frequent use in the treatment of canine uterine infections in clinics together with sepsis or not following the previously described articles (Fieni et al. <xref rid="vms371171-bib-0018" ref-type="bibr">2014</xref>; Figueiredo et al. <xref rid="vms371171-bib-0019" ref-type="bibr">2017</xref>; Yazlık et al. <xref rid="vms371171-bib-0069" ref-type="bibr">2022</xref>). Isolates showing resistance to three or more antimicrobial classes were assessed as multidrug resistant strains (Magiorakos et al. <xref rid="vms371171-bib-0044" ref-type="bibr">2012</xref>).</p><p>The multiple antibiotic resistance (MAR) index is determined by dividing the number of antibiotics to which a given isolate shows resistance (<italic toggle="yes">a</italic>) by the total number of antibiotics tested against that isolate (<italic toggle="yes">b</italic>). Thus, MAR = <italic toggle="yes">a</italic>/<italic toggle="yes">b</italic>. A MAR index value of 0.2 or higher is generally indicative of isolates originating from environments with intensive antibiotic application and considered high‐risk contamination sources (Ejiofor et al. <xref rid="vms371171-bib-0017" ref-type="bibr">2016</xref>; Sandhu et al. <xref rid="vms371171-bib-0059" ref-type="bibr">2016</xref>).</p></sec><sec id="vms371171-sec-0060"><label>2.4</label><title>Statistical Analysis</title><p>All analyses were conducted using the Stata/SE 15.1 software. Results were considered statistically significant at <italic toggle="yes">p</italic> &lt; 0.05. The associations among phylogroup (B2, B1 and Clade I), VF (positive/negative), antibiotic resistance, multidrug resistance (MDR) index and group (open and closed cervix pyometra) were determined using the chi‐square and Fisher's exact tests. The Student's <italic toggle="yes">t</italic>‐test was used to compare the MAR index between open and closed cervix pyometra groups.</p></sec></sec><sec id="vms371171-sec-0070"><label>3</label><title>Results</title><sec id="vms371171-sec-0080"><label>3.1</label><title>Antimicrobial Susceptibility Testing and MAR Index of Isolates</title><p>The antibiotic susceptibility test results indicated that all isolates were resistant to amoxicillin/clavulanic acid, ampicillin (β‐lactams) and lincomycin (lincosamide), but sensitive to amikacin (aminoglycoside). The highest resistance rate was against cefotaxime (50%), followed by kanamycin (32.14%), nalidixic acid (30.35%), cefoperazone (21.42%), streptomycin (17.85%), trimethoprim/sulfamethoxazole (17.85%), ciprofloxacin (12.5%) and gentamicin (5.35%). All isolates showed resistance against at least one antibacterial agent (Table <xref rid="vms371171-tbl-0002" ref-type="table">2</xref>). As a result, 33 of the 56 isolates (58.9%) were multidrug resistant (Table <xref rid="vms371171-supinfo-0001" ref-type="">S1</xref>).</p><table-wrap position="float" id="vms371171-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Resistance rates of <italic toggle="yes">E. coli</italic> isolates from dogs with open and closed cervix pyometra.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Antimicrobial drug</th><th align="center" rowspan="1" colspan="1">Open cervix pyometra (no. of isolates)</th><th align="center" rowspan="1" colspan="1">Closed cervix pyometra (no. of isolates)</th><th align="center" rowspan="1" colspan="1">Total</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Ampicillin</td><td align="center" rowspan="1" colspan="1">27 (100%)</td><td align="center" rowspan="1" colspan="1">29 (100%)</td><td align="center" rowspan="1" colspan="1">56 (100%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Amoxicillin/clavulanic acid</td><td align="center" rowspan="1" colspan="1">27 (100%)</td><td align="center" rowspan="1" colspan="1">29 (100%)</td><td align="center" rowspan="1" colspan="1">56 (100%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Amikacin</td><td align="center" rowspan="1" colspan="1">0 (0%)</td><td align="center" rowspan="1" colspan="1">0 (0%)</td><td align="center" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Cefotaxime</td><td align="center" rowspan="1" colspan="1">15 (55.5%)</td><td align="center" rowspan="1" colspan="1">13 (44.8%)</td><td align="center" rowspan="1" colspan="1">28 (50%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Cefoperazone</td><td align="center" rowspan="1" colspan="1">6 (22.2.%)</td><td align="center" rowspan="1" colspan="1">6 (20.68%)</td><td align="center" rowspan="1" colspan="1">12 (21.42%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Ciprofloxacin</td><td align="center" rowspan="1" colspan="1">3 (11.1%)</td><td align="center" rowspan="1" colspan="1">4 (13.7%)</td><td align="center" rowspan="1" colspan="1">7 (12.5%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Gentamicin</td><td align="center" rowspan="1" colspan="1">3 (11.1%)</td><td align="center" rowspan="1" colspan="1">0 (0%)</td><td align="center" rowspan="1" colspan="1">3 (5.35%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Kanamycin</td><td align="center" rowspan="1" colspan="1">9 (33.3%)</td><td align="center" rowspan="1" colspan="1">9 (31.0%)</td><td align="center" rowspan="1" colspan="1">18 (32.1%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Lincomycin</td><td align="center" rowspan="1" colspan="1">27 (100%)</td><td align="center" rowspan="1" colspan="1">29 (100%)</td><td align="center" rowspan="1" colspan="1">56 (100%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Nalidixic acid</td><td align="center" rowspan="1" colspan="1">10 (37.0%)</td><td align="center" rowspan="1" colspan="1">7 (24.1%)</td><td align="center" rowspan="1" colspan="1">17 (30.3%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Streptomycin</td><td align="center" rowspan="1" colspan="1">8 (29.6%)</td><td align="center" rowspan="1" colspan="1">2 (6.89%)</td><td align="center" rowspan="1" colspan="1">10 (17.8%)</td></tr><tr><td align="left" rowspan="1" colspan="1">Trimethoprim/sulfamethoxazole</td><td align="center" rowspan="1" colspan="1">3 (11.1%)</td><td align="center" rowspan="1" colspan="1">7 (24.1%)</td><td align="center" rowspan="1" colspan="1">10 (17.8%)</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Despite the different clinical forms, high levels of resistance were observed in both groups. Figure <xref rid="vms371171-fig-0001" ref-type="fig">1</xref> shows the mean MAR index distribution, in open and closed cervix pyometra.</p><fig position="float" fig-type="FIGURE" id="vms371171-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Mean distribution of MAR index of isolates between open and closed cervix pyometra cases.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="VMS3-12-e71171-g003.jpg"/></fig></sec><sec id="vms371171-sec-0090"><label>3.2</label><title>Phylogenic Groups of the Isolates</title><p>The PCR assay revealed that the 56 <italic toggle="yes">E. coli</italic> isolates from canine pyometra fell into three phylogenetic groups: 47 (83.9%) to B2, 5 (8.9%) to B1 and 4 (7.1%) to Clade‐1. None of the other phylogroups (A, C, D and E) were identified (Figure <xref rid="vms371171-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="FIGURE" id="vms371171-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Distribution of <italic toggle="yes">E. coli</italic> phylogroups in canine pyometra isolates by MDR status.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="VMS3-12-e71171-g002.jpg"/></fig><p>Regarding the relationship between the phylogenetic analysis and the isolates’ antibiotic resistance, antibiotic resistant isolates were distributed across all three detected phylogroups (Table <xref rid="vms371171-supinfo-0001" ref-type="">S1</xref>). Regarding MDR, 84.8% (28/33) of B2 phylogroup strains, 15.1% (5/33) B1 and 0% (0/33) Clade‐1 were MDR. Note that 40.4% (19/47) of B2 phylogroup strains did not have an MDR profile (Figure <xref rid="vms371171-fig-0002" ref-type="fig">2</xref>).</p></sec><sec id="vms371171-sec-0100"><label>3.3</label><title>Virulence Genotyping</title><p>Genotypic virulence characterization of the isolates showed that all strains had at least one gene encoding a VF. Virulence genes associated with adhesion (<italic toggle="yes">fimH</italic>, 100%; <italic toggle="yes">sfa</italic>, 73.2%; <italic toggle="yes">papC</italic>, 58.9% and <italic toggle="yes">pap</italic>GIII 64.2%) were detected in most isolates, whereas afimbrial adhesion (<italic toggle="yes">afa</italic>) and <italic toggle="yes">pap</italic>G allelic variants (<italic toggle="yes">pap</italic>GI and II) were not. The most common virulence genes were <italic toggle="yes">fyuA</italic> (96.4% of isolates) and <italic toggle="yes">usp</italic> (83.9%), which are responsible for iron uptake and uropathogenic‐specific protein, respectively. Thirty‐nine isolates (69.6%) harboured both toxins (<italic toggle="yes">hlyA</italic> and <italic toggle="yes">cnf1)</italic>. The least common virulence gene was <italic toggle="yes">iucD</italic>, which is responsible for aerobactin siderophore VF. This gene was detected in only three isolates.</p><p>Seven different combinations of virulence genes were detected. The most prevalent (58.9%) combination pattern was <italic toggle="yes">papC‐pap</italic>GIII<italic toggle="yes">‐sfa‐hlyA‐cnf1‐fimH‐usp‐fyuA</italic> (Table <xref rid="vms371171-supinfo-0001" ref-type="">S1</xref>). Isolates with this pattern fell into the B2, B1 and Clade‐1 phylogroups.</p></sec><sec id="vms371171-sec-0110"><label>3.4</label><title>Descriptive Statistics</title><p>There were no statistically significant differences among groups in terms of phylogroups. The presence of virulence genes was similar between open and closed cervix pyometra (<italic toggle="yes">p</italic> &gt; 0.05). MDR and multiple antibiotic resistance index (MARI) scores were also similar between the groups (<italic toggle="yes">p</italic> &gt; 0.05) Except for streptomycin, antibiotic resistance rates were similar between the groups. However, a statistically significant association was found between the <italic toggle="yes">papC</italic> gene and MDR in closed cervix pyometra samples (<italic toggle="yes">p</italic> &lt; 0.05).</p></sec></sec><sec id="vms371171-sec-0120"><label>4</label><title>Discussion</title><p>In the present study, <italic toggle="yes">E. coli</italic> was isolated from all canine pyometra samples, highlighting its predominant role in this infection. The results were consistent with previous studies showing that E. <italic toggle="yes">coli</italic> is one of the important bacteria involved in pyometra pathogenesis (Castillo et al. <xref rid="vms371171-bib-0004" ref-type="bibr">2018</xref>; Chen et al. <xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>; Lopes et al. <xref rid="vms371171-bib-0042" ref-type="bibr">2021</xref>; Rainey et al. <xref rid="vms371171-bib-0056" ref-type="bibr">2018</xref>; Xavier et al. <xref rid="vms371171-bib-0065" ref-type="bibr">2022</xref>). The isolation rate in our study is higher than that reported in companion animals. For example, Lopes et al. (<xref rid="vms371171-bib-0042" ref-type="bibr">2021</xref>) reported a 57.7% isolation rate among 30 companion animals with pyometra, which underscores the significant role of <italic toggle="yes">E. coli</italic> in the study region. This finding also aligns with reports from different animal species and settings: Castillo et al. (<xref rid="vms371171-bib-0004" ref-type="bibr">2018</xref>) reported <italic toggle="yes">E. coli</italic> isolation in a pyometra case in sheep, Chen et al. (<xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>) identified <italic toggle="yes">E. coli</italic> in 23 canine pyometra cases, and Xavier et al. (<xref rid="vms371171-bib-0065" ref-type="bibr">2022</xref>) reported <italic toggle="yes">E. coli</italic> in 40 of 72 pyometral dogs. Even in exotic species, such as the Bengal tiger, Rainey et al. (<xref rid="vms371171-bib-0056" ref-type="bibr">2018</xref>) detected <italic toggle="yes">E. coli</italic> in a pyometral case.</p><p>The 56 <italic toggle="yes">E. coli</italic> strains isolated from pets with confirmed pyometra were characterized for presence of specific VFs, phylogenetic group, and sensitivity to <italic toggle="yes">E. coli</italic> antimicrobials. The most prevalent virulence genes were <italic toggle="yes">fimH</italic> (100%) and <italic toggle="yes">fyuA</italic> (96.4%). Many other studies have reported that <italic toggle="yes">fyuA</italic> gene is a common gene in both intestinal or extraintestinal <italic toggle="yes">E. coli</italic> isolates (Habibi et al. <xref rid="vms371171-bib-0024" ref-type="bibr">2017</xref>; Mojaz‐Dalfardi et al. <xref rid="vms371171-bib-0048" ref-type="bibr">2020</xref>; Yun et al. <xref rid="vms371171-bib-0070" ref-type="bibr">2014</xref>). In our study, <italic toggle="yes">usp</italic> gene prevalence was 83.9%, which is higher than that recorded for pyometra cases in other studies, specifically 69.2% (Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>), 67% (Lopes et al. <xref rid="vms371171-bib-0043" ref-type="bibr">2020</xref>), 39.1% (Maluta et al. <xref rid="vms371171-bib-0045" ref-type="bibr">2014</xref>) and 17.1% (Agostinho et al. <xref rid="vms371171-bib-0001" ref-type="bibr">2014</xref>). On the other hand, the <italic toggle="yes">usp</italic> gene has also been detected in 80% of <italic toggle="yes">E. coli</italic> isolates from human cystitis (Kurazono et al. <xref rid="vms371171-bib-0038" ref-type="bibr">2003</xref>, <xref rid="vms371171-bib-0039" ref-type="bibr">2000</xref>). Kurazono et al. (<xref rid="vms371171-bib-0038" ref-type="bibr">2003</xref>) and Parret and De Mot (<xref rid="vms371171-bib-0052" ref-type="bibr">2002</xref>) argue that <italic toggle="yes">usp</italic> plays a role in <italic toggle="yes">E. coli</italic> infectivity and can act as a colicin.</p><p>We detected the S fimbriae encoding gene (<italic toggle="yes">sfa</italic>) in 73.2%, which is a similar prevalence to that reported by Chen et al. (<xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>) and Mateus et al. (<xref rid="vms371171-bib-0046" ref-type="bibr">2013</xref>), but higher than that reported by Siqueira et al. (<xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>). Like previous studies (Chen et al. <xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>; Maluta et al. <xref rid="vms371171-bib-0045" ref-type="bibr">2014</xref>; Mateus et al. <xref rid="vms371171-bib-0046" ref-type="bibr">2013</xref>; Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>), we did not detect the <italic toggle="yes">afa</italic> gene. Mulvey (<xref rid="vms371171-bib-0050" ref-type="bibr">2002</xref>) reported that the <italic toggle="yes">afa</italic> gene is involved in nephritis in humans and detected in low incidence in canine isolates. These Dr adhesins know receptors on human erythrocytes, which may explain the lower incidence in canine isolates (Mulvey <xref rid="vms371171-bib-0050" ref-type="bibr">2002</xref>).</p><p>We detected the <italic toggle="yes">cnf1</italic> gene at a higher prevalence than previous studies (Chen et al. <xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>; Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>). However, all our isolates with the <italic toggle="yes">cnf1</italic> gene were also positive for <italic toggle="yes">hlyA</italic>, as reported in other studies of different infections in both humans (Starčič et al. <xref rid="vms371171-bib-0063" ref-type="bibr">2002</xref>) and cattle (Khalifeh and Obaidat <xref rid="vms371171-bib-0036" ref-type="bibr">2022</xref>). As genes coding for toxin secretion, <italic toggle="yes">cnf1</italic> and <italic toggle="yes">hlyA</italic> work together to damage the cell and increase infection severity (Diabate et al. <xref rid="vms371171-bib-0015" ref-type="bibr">2015</xref>; Jahandeh et al. <xref rid="vms371171-bib-0032" ref-type="bibr">2015</xref>).</p><p>We detected a very low prevalence (5.3%) of <italic toggle="yes">iucD</italic>, the gene responsible for aerobactin siderophore VF. Other studies have reported 8% (Chen et al. <xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>), 17.3% (Siqueira et al. <xref rid="vms371171-bib-0061" ref-type="bibr">2009</xref>) and 17.4% (Maluta et al. <xref rid="vms371171-bib-0045" ref-type="bibr">2014</xref>) prevalences in pyometra isolates. According to Chen et al. (<xref rid="vms371171-bib-0005" ref-type="bibr">2003</xref>), canine <italic toggle="yes">E. coli</italic> isolates may be using a different iron acquisition system then humans and other animals.</p><p>We detected a high percentage of isolates with MDR profiles, which is concerning given that the MDR profile of <italic toggle="yes">E. coli</italic> poses a significant risk for both animal and human health (Costa et al. <xref rid="vms371171-bib-0010" ref-type="bibr">2008</xref>; Pitout <xref rid="vms371171-bib-0053" ref-type="bibr">2012</xref>; Sidjabat et al. <xref rid="vms371171-bib-0060" ref-type="bibr">2009</xref>). All isolates were resistant to amoxicillin/clavulanic acid, ampicillin, and lincomycin. These antimicrobials are widely used in clinical treatment in dogs. Hagman and Greko (<xref rid="vms371171-bib-0027" ref-type="bibr">2005</xref>) reported that <italic toggle="yes">E. coli</italic> isolates obtained from canine pyometra showed low resistance to ampicillin and intermediate resistance to amoxicillin/clavulanic acid, while Costa et al. (<xref rid="vms371171-bib-0010" ref-type="bibr">2008</xref>) reported 15% resistance to ampicillin in <italic toggle="yes">E. coli</italic> isolates from faecal samples in healthy dogs and cats. Ghanbarpour and Akhtardanesh (<xref rid="vms371171-bib-0021" ref-type="bibr">2012</xref>) detected 10.71% and 3.57% resistance to ampicillin and amoxicillin/clavulanic acid, respectively, in <italic toggle="yes">E. coli</italic> isolates from canine pyometra.</p><p>The high antibiotic resistance in <italic toggle="yes">E. coli</italic>, detected in our study complicates treatment options for infections in both humans and animals. This is particularly concerning as infections caused by <italic toggle="yes">E. coli</italic> in humans who have contact with pets may not respond to these antibiotics, necessitating the use of alternative antibiotic therapies. Since most of the antibiotics used in companion animals are also employed in human medicine, this resistance poses a significant public health. Several factors may contribute to increased antibacterial resistance, such as the misuse of antimicrobials in veterinary practices and cross‐resistance within the same class of antimicrobials or even between different classes of these medications. Monitoring AMR is essential to guide effective treatment strategies in both veterinary and human medicine. For this purpose, antimicrobial susceptibility testing plays a crucial role in identifying the resistance of pathogens, and informs the choice of effective treatment. Although previous studies have reported a relationship between virulence genes and MDR (Cooke et al. <xref rid="vms371171-bib-0009" ref-type="bibr">2010</xref>; Liu et al. <xref rid="vms371171-bib-0041" ref-type="bibr">2017</xref>; Moreno et al. <xref rid="vms371171-bib-0049" ref-type="bibr">2005</xref>; Osugui et al. <xref rid="vms371171-bib-0051" ref-type="bibr">2014</xref>; Rijavec et al. <xref rid="vms371171-bib-0057" ref-type="bibr">2008</xref>), a statistically significant association between the <italic toggle="yes">papC</italic> gene and MDR was observed only in closed cervix pyometra samples in the present study. As noted in previous studies, there may be many reasons for this, including virulence gene diversity, animal species, the geographical region where the study was conducted and the antimicrobials tested (Koczura et al. <xref rid="vms371171-bib-0037" ref-type="bibr">2013</xref>; Liu et al. <xref rid="vms371171-bib-0041" ref-type="bibr">2017</xref>).</p><p>The most frequent phylogroup of the <italic toggle="yes">E. coli</italic> isolates in the present study was B2, in line with previous studies (Henriques et al. <xref rid="vms371171-bib-0030" ref-type="bibr">2016</xref>; Lopes et al. <xref rid="vms371171-bib-0042" ref-type="bibr">2021</xref>; Mateus et al. <xref rid="vms371171-bib-0046" ref-type="bibr">2013</xref>; Xavier et al. <xref rid="vms371171-bib-0066" ref-type="bibr">2024</xref>). Previous studies have found that ExPEC isolates, which usually belong to the B2 and D groups, harbour more virulence genes (Kawamura‐Sato et al. <xref rid="vms371171-bib-0035" ref-type="bibr">2010</xref>; Moreno et al. <xref rid="vms371171-bib-0049" ref-type="bibr">2005</xref>; Rijavec et al. <xref rid="vms371171-bib-0057" ref-type="bibr">2008</xref>). However, we did not find such an association among phylogroup and virulence genes. Instead, the strains from phylogenetic groups B2, B1 and Clade‐1 had both low and high virulence potential.</p></sec><sec id="vms371171-sec-0130"><label>5</label><title>Conclusion</title><p>We investigated the virulence genes, resistance to antimicrobials and the phylogroups of <italic toggle="yes">E. coli</italic> isolates in canine pyometra. The majority of <italic toggle="yes">E. coli</italic> isolates were assigned to phylogroup B2. Multidrug‐resistant isolates were more often found in this phylogroup and in general in our study compared with other studies. In this study, most of the VFs found in <italic toggle="yes">E. coli</italic> strains isolated from dogs were also identified in <italic toggle="yes">E. coli</italic> strains causing human infections. These findings support the notion that dogs could serve as reservoirs for <italic toggle="yes">E. coli</italic> pathogenic to humans, due to the close contact between humans and dogs. In this regard, there is a need for more epidemiological studies investigating transmission rates and zoonotic risks. In addition, the high level of AMR observed in present study highlights the necessity for appropriate use of antibiotics in veterinary medicine. Routine microbiological tests and antimicrobial susceptibility assessment should become standard practice to improve effective treatment and prevent the misuse of antibiotics, which leads to increasing resistance. This study was limited by the number of adequate isolates and the lack of genome analysis, which could provide deeper insights into resistance and virulence gene mobilization. However, future studies focusing on molecular mechanisms of resistance and virulence gene transfer will further enhance our understanding of <italic toggle="yes">E. coli</italic> pathogenicity in pyometra and its potential impact on public health.</p></sec><sec id="vms371171-sec-0140"><title>Author Contributions</title><p>
+<bold>İnci Başak Müştak</bold>: conceptualization, investigation, writing – original draft, methodology, data curation, formal analysis. <bold>Murat Onur Yazlık</bold>: investigation, writing – review and editing, resources, conceptualization. <bold>Beyza Nur Şitvan</bold>: investigation, data curation, methodology, formal analysis. <bold>Hamit Kaan Müştak</bold>: formal analysis, supervision, writing –review and editing, conceptualization. <bold>Ufuk Kaya</bold>: data curation, formal analysis.</p></sec><sec id="vms371171-sec-0160"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="vms371171-sec-0170"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="vms371171-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="vms371171-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting information</bold>: vms371171‐sup‐0001‐TableS1.xlsx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="VMS3-12-e71171-s001.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="vms371171-sec-0150"><title>Acknowledgements</title><p>The authors have nothing to report.</p></ack><sec sec-type="data-availability" id="vms371171-sec-0190"><title>Data Availability Statement</title><p>The data that supports the findings of this study are available in the Supporting Information of this article.</p></sec><ref-list id="vms371171-bibl-0001"><title>References</title><ref id="vms371171-bib-0001"><mixed-citation publication-type="journal" id="vms371171-cite-0001">
+<string-name name-style="western">
+<surname>Agostinho</surname>, <given-names>J. M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>De Souza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Schocken‐Iturrino</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>
+<italic toggle="yes">Escherichia coli</italic> Strains Isolated From the Uteri Horn, Mouth, and Rectum of Bitches Suffering From Pyometra: Virulence Factors, Antimicrobial Susceptibilities, and Clonal Relationships Among Strains</article-title>.” <source>International Journal of Microbiology</source>
+<volume>2014</volume>: <fpage>1</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2014/979584</pub-id><pub-id pub-id-type="pmcid">PMC3966421</pub-id><pub-id pub-id-type="pmid">24734047</pub-id></mixed-citation></ref><ref id="vms371171-bib-0002"><mixed-citation publication-type="journal" id="vms371171-cite-0002">
+<string-name name-style="western">
+<surname>Bingen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Picard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Brahimi</surname>
+</string-name>, et al. <year>1998</year>. “<article-title>Phylogenetic Analysis of <italic toggle="yes">Escherichia coli</italic> Strains Causing Neonatal Meningitis Suggests Horizontal Gene Transfer From a Predominant Pool of Highly Virulent B2 Group Strains</article-title>.” <source>Journal of Infectious Diseases</source>
+<volume>177</volume>: <fpage>642</fpage>–<lpage>650</lpage>.<pub-id pub-id-type="pmid">9498443</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/514217</pub-id></mixed-citation></ref><ref id="vms371171-bib-0003"><mixed-citation publication-type="journal" id="vms371171-cite-0003">
+<string-name name-style="western">
+<surname>Blair</surname>, <given-names>J. M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Webber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Baylay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. O.</given-names>
+<surname>Ogbolu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. J. V.</given-names>
+<surname>Piddock</surname>
+</string-name>. <year>2015</year>. “<article-title>Molecular Mechanisms of Antibiotic Resistance</article-title>.” <source>Nature Reviews Microbiology</source>
+<volume>13</volume>: <fpage>42</fpage>–<lpage>51</lpage>.<pub-id pub-id-type="pmid">25435309</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrmicro3380</pub-id></mixed-citation></ref><ref id="vms371171-bib-0004"><mixed-citation publication-type="journal" id="vms371171-cite-0004">
+<string-name name-style="western">
+<surname>Castillo</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Dockweiler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Cheong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Diel de Amorim</surname>
+</string-name>. <year>2018</year>. “<article-title>Pyometra and Unilateral Uterine Horn Torsion in a Sheep</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>53</volume>: <fpage>274</fpage>–<lpage>277</lpage>.<pub-id pub-id-type="pmid">29110345</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/rda.13101</pub-id></mixed-citation></ref><ref id="vms371171-bib-0005"><mixed-citation publication-type="journal" id="vms371171-cite-0005">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Y.</given-names>
+</string-name>
+<year>2003</year>. “<article-title>Uropathogenic Virulence Factors in Isolates of <italic toggle="yes">Escherichia coli</italic> From Clinical Cases of Canine Pyometra and Feces of Healthy Bitches</article-title>.” <source>Veterinary Microbiology</source>
+<volume>94</volume>: <fpage>57</fpage>–<lpage>69</lpage>.<pub-id pub-id-type="pmid">12742716</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0378-1135(03)00063-4</pub-id></mixed-citation></ref><ref id="vms371171-bib-0006"><mixed-citation publication-type="journal" id="vms371171-cite-0006">
+<string-name name-style="western">
+<surname>Clermont</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bonacorsi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bingen</surname>
+</string-name>. <year>2000</year>. “<article-title>Rapid and Simple Determination of the <italic toggle="yes">Escherichia coli</italic> Phylogenetic Group</article-title>.” <source>Applied and Environmental Microbiology</source>
+<volume>66</volume>: <fpage>4555</fpage>–<lpage>4558</lpage>.<pub-id pub-id-type="pmid">11010916</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/aem.66.10.4555-4558.2000</pub-id><pub-id pub-id-type="pmcid">PMC92342</pub-id></mixed-citation></ref><ref id="vms371171-bib-0007"><mixed-citation publication-type="journal" id="vms371171-cite-0007">
+<string-name name-style="western">
+<surname>Clermont</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Christenson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Denamur</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Gordon</surname>
+</string-name>. <year>2013</year>. “<article-title>The Clermont <italic toggle="yes">Escherichia coli</italic> Phylo‐Typing Method Revisited: Improvement of Specificity and Detection of New Phylo‐Groups</article-title>.” <source>Environmental Microbiology Reports</source>
+<volume>5</volume>: <fpage>58</fpage>–<lpage>65</lpage>.<pub-id pub-id-type="pmid">23757131</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/1758-2229.12019</pub-id></mixed-citation></ref><ref id="vms371171-bib-0008"><mixed-citation publication-type="book" id="vms371171-cite-0008">
+<collab collab-type="authors">CLSI</collab>
+. <year>2022</year>. <source>Performance Standards for Antimicrobial Susceptibility Testing, USA</source>. CLSI.</mixed-citation></ref><ref id="vms371171-bib-0009"><mixed-citation publication-type="journal" id="vms371171-cite-0009">
+<string-name name-style="western">
+<surname>Cooke</surname>, <given-names>N. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kelleher</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. R.</given-names>
+<surname>Rogers</surname>
+</string-name>. <year>2010</year>. “<article-title>Major Differences Exist in Frequencies of Virulence Factors and Multidrug Resistance Between Community and Nosocomial <italic toggle="yes">Escherichia coli</italic> Bloodstream Isolates</article-title>.” <source>Journal of Clinical Microbiology</source>
+<volume>48</volume>: <fpage>1099</fpage>–<lpage>1104</lpage>.<pub-id pub-id-type="pmid">20107091</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JCM.02017-09</pub-id><pub-id pub-id-type="pmcid">PMC2849620</pub-id></mixed-citation></ref><ref id="vms371171-bib-0010"><mixed-citation publication-type="journal" id="vms371171-cite-0010">
+<string-name name-style="western">
+<surname>Costa</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Poeta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sáenz</surname>
+</string-name>, et al. <year>2008</year>. “<article-title>Prevalence of Antimicrobial Resistance and Resistance Genes in Faecal <italic toggle="yes">Escherichia coli</italic> Isolates Recovered From Healthy Pets</article-title>.” <source>Veterinary Microbiology</source>
+<volume>127</volume>: <fpage>97</fpage>–<lpage>105</lpage>.<pub-id pub-id-type="pmid">17870255</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetmic.2007.08.004</pub-id></mixed-citation></ref><ref id="vms371171-bib-0011"><mixed-citation publication-type="journal" id="vms371171-cite-0011">
+<string-name name-style="western">
+<surname>Da Silva</surname>, <given-names>G. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Mendonca</surname>
+</string-name>. <year>2012</year>. “<article-title>Association Between Antimicrobial Resistance and Virulence in <italic toggle="yes">Escherichia coli</italic>
+</article-title>.” <source>Virulence</source>
+<volume>3</volume>: <fpage>18</fpage>–<lpage>28</lpage>.<pub-id pub-id-type="pmid">22286707</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4161/viru.3.1.18382</pub-id></mixed-citation></ref><ref id="vms371171-bib-0012"><mixed-citation publication-type="journal" id="vms371171-cite-0012">
+<string-name name-style="western">
+<surname>De Cock</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Vermeirsch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ducatelle</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>De Schepper</surname>
+</string-name>. <year>1997</year>. “<article-title>Immunohistochemical Analysis of Estrogen Receptors in Cystic‐Endometritis‐Pyometra Complex in the Bitch</article-title>.” <source>Theriogenology</source>
+<volume>48</volume>, no. <issue>6</issue>: <fpage>1035</fpage>–<lpage>1047</lpage>.<pub-id pub-id-type="pmid">16728193</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0093-691x(97)00330-0</pub-id></mixed-citation></ref><ref id="vms371171-bib-0013"><mixed-citation publication-type="journal" id="vms371171-cite-0013">
+<string-name name-style="western">
+<surname>De Oliveira</surname>, <given-names>D. M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Forde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Kidd</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Antimicrobial Resistance in ESKAPE Pathogens</article-title>.” <source>Clinical Microbiology Reviews</source>
+<volume>33</volume>: e00181–<elocation-id>19</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/CMR.00181-19</pub-id><pub-id pub-id-type="pmcid">PMC7227449</pub-id><pub-id pub-id-type="pmid">32404435</pub-id></mixed-citation></ref><ref id="vms371171-bib-0014"><mixed-citation publication-type="journal" id="vms371171-cite-0014">
+<string-name name-style="western">
+<surname>Dhaliwal</surname>, <given-names>G. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. C. W.</given-names>
+<surname>England</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Noakes</surname>
+</string-name>. <year>1999</year>. “<article-title>Oestrogen and Progesterone Receptors in the Uterine Wall of Bitches With Cystic Endometrial Hyperplasia/Pyometra</article-title>.” <source>Veterinary Record</source>
+<volume>145</volume>, no. <issue>16</issue>: <fpage>455</fpage>–<lpage>457</lpage>.<pub-id pub-id-type="pmid">10576279</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.145.16.455</pub-id></mixed-citation></ref><ref id="vms371171-bib-0015"><mixed-citation publication-type="journal" id="vms371171-cite-0015">
+<string-name name-style="western">
+<surname>Diabate</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Munro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Garcia</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>
+<italic toggle="yes">Escherichia coli</italic> α‐Hemolysin Counteracts the Anti‐Virulence Innate Immune Response Triggered by the Rho GTPase Activating Toxin CNF1 During Bacteremia</article-title>.” <source>PLOS Pathogens</source>
+<volume>11</volume>: <elocation-id>e1004732</elocation-id>.<pub-id pub-id-type="pmid">25781937</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.ppat.1004732</pub-id><pub-id pub-id-type="pmcid">PMC4363529</pub-id></mixed-citation></ref><ref id="vms371171-bib-0016"><mixed-citation publication-type="journal" id="vms371171-cite-0016">
+<string-name name-style="western">
+<surname>Djordjevic</surname>, <given-names>S. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Jarocki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Seemann</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Genomic Surveillance for Antimicrobial Resistance—A One Health Perspective</article-title>.” <source>Nature Reviews Genetics</source>
+<volume>25</volume>: <fpage>142</fpage>–<lpage>157</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41576-023-00649-y</pub-id><pub-id pub-id-type="pmid">37749210</pub-id></mixed-citation></ref><ref id="vms371171-bib-0017"><mixed-citation publication-type="journal" id="vms371171-cite-0017">
+<string-name name-style="western">
+<surname>Ejiofor</surname>, <given-names>S. O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Edeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Ezeudu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Gugu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Oli</surname>
+</string-name>. <year>2016</year>. “<article-title>Multi‐Drug Resistant Acute Otitis Media Amongst Children Attending Out‐Patient Clinic in Chukwuemeka Odumegwu Ojukwu University Teaching Hospital, Awka, South‐East Nigeria</article-title>.” <source>Advances in Microbiology</source>
+<volume>6</volume>: <fpage>495</fpage>–<lpage>501</lpage>.</mixed-citation></ref><ref id="vms371171-bib-0018"><mixed-citation publication-type="journal" id="vms371171-cite-0018">
+<string-name name-style="western">
+<surname>Fieni</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Topie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gogny</surname>
+</string-name>. <year>2014</year>. “<article-title>Medical Treatment for Pyometra in Dogs</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>49</volume>, no. <issue>2</issue>: <fpage>28</fpage>–<lpage>32</lpage>.<pub-id pub-id-type="pmid">24947858</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/rda.12302</pub-id></mixed-citation></ref><ref id="vms371171-bib-0019"><mixed-citation publication-type="journal" id="vms371171-cite-0019">
+<string-name name-style="western">
+<surname>Figueiredo</surname>, <given-names>M. D. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Malm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Mamã</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Renal Injury in Female Dogs With Pyometra</article-title>.” <source>Ciência Rural</source>
+<volume>47</volume>, no. <issue>5</issue>: <elocation-id>e20160325</elocation-id>.</mixed-citation></ref><ref id="vms371171-bib-0020"><mixed-citation publication-type="journal" id="vms371171-cite-0020">
+<string-name name-style="western">
+<surname>Flores‐Mireles</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. N.</given-names>
+<surname>Walker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Caparon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Hultgren</surname>
+</string-name>. <year>2015</year>. “<article-title>Urinary Tract Infections: Epidemiology, Mechanisms of Infection and Treatment Options</article-title>.” <source>Nature Reviews Microbiology</source>
+<volume>13</volume>: <fpage>269</fpage>–<lpage>284</lpage>.<pub-id pub-id-type="pmid">25853778</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrmicro3432</pub-id><pub-id pub-id-type="pmcid">PMC4457377</pub-id></mixed-citation></ref><ref id="vms371171-bib-0021"><mixed-citation publication-type="journal" id="vms371171-cite-0021">
+<string-name name-style="western">
+<surname>Ghanbarpour</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Akhtardanesh</surname>
+</string-name>. <year>2012</year>. “<article-title>Genotype and Antibiotic Resistance Profile of <italic toggle="yes">Escherichia coli</italic> Strains Involved in Canine Pyometra</article-title>.” <source>Comparative Clinical Pathology</source>
+<volume>21</volume>: <fpage>737</fpage>–<lpage>744</lpage>.</mixed-citation></ref><ref id="vms371171-bib-0022"><mixed-citation publication-type="journal" id="vms371171-cite-0022">
+<string-name name-style="western">
+<surname>Gibson</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dean</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Yates</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Stavisky</surname>
+</string-name>. <year>2013</year>. “<article-title>A Retrospective Study of Pyometra at Five RSPCA Hospitals in the UK: 1728 Cases From 2006 to 2011</article-title>.” <source>Veterinary Record</source>
+<volume>173</volume>, no. <issue>16</issue>: <fpage>396</fpage>.<pub-id pub-id-type="pmid">24114733</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.101514</pub-id><pub-id pub-id-type="pmcid">PMC3812855</pub-id></mixed-citation></ref><ref id="vms371171-bib-0023"><mixed-citation publication-type="journal" id="vms371171-cite-0023">
+<string-name name-style="western">
+<surname>Guardabassi</surname>, <given-names>L.</given-names>
+</string-name>
+<year>2004</year>. “<article-title>Pet Animals as Reservoirs of Antimicrobial‐Resistant Bacteria: Review</article-title>.” <source>Journal of Antimicrobial Chemotherapy</source>
+<volume>54</volume>: <fpage>321</fpage>–<lpage>332</lpage>.<pub-id pub-id-type="pmid">15254022</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jac/dkh332</pub-id></mixed-citation></ref><ref id="vms371171-bib-0024"><mixed-citation publication-type="journal" id="vms371171-cite-0024">
+<string-name name-style="western">
+<surname>Habibi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Asadi Karam</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bouzari</surname>
+</string-name>. <year>2017</year>. “<article-title>Evaluation of Prevalence, Immunogenicity and Efficacy of FyuA Iron Receptor in Uropathogenic <italic toggle="yes">Escherichia coli</italic> Isolates as a Vaccine Target Against Urinary Tract Infection</article-title>.” <source>Microbial Pathogenesis</source>
+<volume>110</volume>: <fpage>477</fpage>–<lpage>483</lpage>.<pub-id pub-id-type="pmid">28754265</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.micpath.2017.07.037</pub-id></mixed-citation></ref><ref id="vms371171-bib-0025"><mixed-citation publication-type="journal" id="vms371171-cite-0025">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>
+<year>2018</year>. “<article-title>Pyometra in Small Animals</article-title>.” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>48</volume>: <fpage>639</fpage>–<lpage>661</lpage>.<pub-id pub-id-type="pmid">29933767</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2018.03.001</pub-id></mixed-citation></ref><ref id="vms371171-bib-0026"><mixed-citation publication-type="journal" id="vms371171-cite-0026">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>Pyometra in Small Animals 2.0</article-title>.” <source>Veterinary Clinics of North America: Small Animal Practice</source>
+<volume>52</volume>: <fpage>631</fpage>–<lpage>657</lpage>.<pub-id pub-id-type="pmid">35465903</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2022.01.004</pub-id></mixed-citation></ref><ref id="vms371171-bib-0027"><mixed-citation publication-type="journal" id="vms371171-cite-0027">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Greko</surname>
+</string-name>. <year>2005</year>. “<article-title>Antimicrobial Resistance in <italic toggle="yes">Escherichia coli</italic> Isolated From Bitches With Pyometra and From Urine Samples From Other Dogs</article-title>.” <source>Veterinary Record</source>
+<volume>157</volume>: <fpage>193</fpage>–<lpage>197</lpage>.<pub-id pub-id-type="pmid">16100369</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/vr.157.7.193</pub-id></mixed-citation></ref><ref id="vms371171-bib-0028"><mixed-citation publication-type="journal" id="vms371171-cite-0028">
+<string-name name-style="western">
+<surname>Hagman</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kühn</surname>
+</string-name>. <year>2002</year>. “<article-title>
+<italic toggle="yes">Escherichia coli</italic> Strains Isolated From the Uterus and Urinary Bladder of Bitches Suffering From Pyometra: Comparison by Restriction Enzyme Digestion and Pulsed‐Field Gel Electrophoresis</article-title>.” <source>Veterinary Microbiology</source>
+<volume>84</volume>: <fpage>143</fpage>–<lpage>153</lpage>.<pub-id pub-id-type="pmid">11731167</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0378-1135(01)00449-7</pub-id></mixed-citation></ref><ref id="vms371171-bib-0029"><mixed-citation publication-type="journal" id="vms371171-cite-0029">
+<string-name name-style="western">
+<surname>Henriques</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Silva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lemsaddek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Lopes‐da‐Costa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Mateus</surname>
+</string-name>. <year>2014</year>. “<article-title>Genotypic and Phenotypic Comparison of <italic toggle="yes">Escherichia coli</italic> From Uterine Infections With Different Outcomes: Clinical Metritis in the Cow and Pyometra in the Bitch</article-title>.” <source>Veterinary Microbiology</source>
+<volume>170</volume>: <fpage>109</fpage>–<lpage>116</lpage>.<pub-id pub-id-type="pmid">24598134</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetmic.2014.01.021</pub-id></mixed-citation></ref><ref id="vms371171-bib-0030"><mixed-citation publication-type="journal" id="vms371171-cite-0030">
+<string-name name-style="western">
+<surname>Henriques</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Silva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Silva</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Immunomodulation in the Canine Endometrium by Uteropathogenic <italic toggle="yes">Escherichia coli</italic>
+</article-title>.” <source>Veterinary Research</source>
+<volume>47</volume>: <fpage>114</fpage>.<pub-id pub-id-type="pmid">27829462</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13567-016-0396-z</pub-id><pub-id pub-id-type="pmcid">PMC5103487</pub-id></mixed-citation></ref><ref id="vms371171-bib-0031"><mixed-citation publication-type="journal" id="vms371171-cite-0031">
+<string-name name-style="western">
+<surname>Ishiguro</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Baba</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Torii</surname>
+</string-name>, et al. <year>2007</year>. “<article-title>Reduction of Mucin‐1 Gene Expression Associated With Increased <italic toggle="yes">Escherichia coli</italic> Adherence in the Canine Uterus in the Early Stage of Dioestrus</article-title>.” <source>Veterinary Journal</source>
+<volume>173</volume>, no. <issue>2</issue>: <fpage>325</fpage>–<lpage>332</lpage>.<pub-id pub-id-type="pmid">16413213</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2005.11.009</pub-id></mixed-citation></ref><ref id="vms371171-bib-0032"><mixed-citation publication-type="journal" id="vms371171-cite-0032">
+<string-name name-style="western">
+<surname>Jahandeh</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ranjbar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Behzadi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Behzadi</surname>
+</string-name>. <year>2015</year>. “<article-title>Uropathogenic <italic toggle="yes">Escherichia coli</italic> Virulence Genes: Invaluable Approaches for Designing DNA Microarray Probes</article-title>.” <source>Central European Journal of Urology</source>
+<volume>68</volume>: <fpage>452</fpage>–<lpage>458</lpage>.<pub-id pub-id-type="pmid">26855801</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5173/ceju.2015.625</pub-id><pub-id pub-id-type="pmcid">PMC4742438</pub-id></mixed-citation></ref><ref id="vms371171-bib-0033"><mixed-citation publication-type="journal" id="vms371171-cite-0033">
+<string-name name-style="western">
+<surname>Jitpean</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hagman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ström Holst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. V.</given-names>
+<surname>Höglund</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pettersson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Egenvall</surname>
+</string-name>. <year>2012</year>. “<article-title>Breed Variations in the Incidence of Pyometra and Mammary Tumours in Swedish Dogs</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>6</volume>: <fpage>347</fpage>–<lpage>350</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/rda.12103</pub-id><pub-id pub-id-type="pmid">23279535</pub-id></mixed-citation></ref><ref id="vms371171-bib-0034"><mixed-citation publication-type="journal" id="vms371171-cite-0034">
+<string-name name-style="western">
+<surname>Johnson</surname>, <given-names>J. R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Stell</surname>
+</string-name>. <year>2000</year>. “<article-title>Extended Virulence Genotypes of <italic toggle="yes">Escherichia coli</italic> Strains From Patients With Urosepsis in Relation to Phylogeny and Host Compromise</article-title>.” <source>Journal of Infectious Diseases</source>
+<volume>181</volume>: <fpage>261</fpage>–<lpage>272</lpage>.<pub-id pub-id-type="pmid">10608775</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/315217</pub-id></mixed-citation></ref><ref id="vms371171-bib-0035"><mixed-citation publication-type="journal" id="vms371171-cite-0035">
+<string-name name-style="western">
+<surname>Kawamura‐Sato</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Yoshida</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shibayama</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ohta</surname>
+</string-name>. <year>2010</year>. “<article-title>Virulence Genes, Quinolone and Fluoroquinolone Resistance, and Phylogenetic Background of Uropathogenic <italic toggle="yes">Escherichia coli</italic> Strains Isolated in Japan</article-title>.” <source>Japanese Journal of Infectious Diseases</source>
+<volume>63</volume>: <fpage>113</fpage>–<lpage>115</lpage>.<pub-id pub-id-type="pmid">20332573</pub-id>
+</mixed-citation></ref><ref id="vms371171-bib-0036"><mixed-citation publication-type="journal" id="vms371171-cite-0036">
+<string-name name-style="western">
+<surname>Khalifeh</surname>, <given-names>O. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Obaidat</surname>
+</string-name>. <year>2022</year>. “<article-title>Urinary Tract Virulence Genes in Extended‐Spectrum Beta‐Lactamase <italic toggle="yes">E. coli</italic> From Dairy Cows, Beef Cattle, and Small Ruminants</article-title>.” <source>Acta Tropica</source>
+<volume>234</volume>: <elocation-id>106611</elocation-id>.<pub-id pub-id-type="pmid">35850234</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.actatropica.2022.106611</pub-id></mixed-citation></ref><ref id="vms371171-bib-0037"><mixed-citation publication-type="journal" id="vms371171-cite-0037">
+<string-name name-style="western">
+<surname>Koczura</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mokracka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barczak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Krysiak</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kaznowski</surname>
+</string-name>. <year>2013</year>. “<article-title>Association Between the Presence of Class 1 Integrons, Virulence Genes, and Phylogenetic Groups of <italic toggle="yes">Escherichia coli</italic> Isolates From River Water</article-title>.” <source>Microbial Ecology</source>
+<volume>65</volume>: <fpage>84</fpage>–<lpage>90</lpage>.<pub-id pub-id-type="pmid">22903163</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00248-012-0101-3</pub-id><pub-id pub-id-type="pmcid">PMC3541932</pub-id></mixed-citation></ref><ref id="vms371171-bib-0038"><mixed-citation publication-type="journal" id="vms371171-cite-0038">
+<string-name name-style="western">
+<surname>Kurazono</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nakano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, et al. <year>2003</year>. “<article-title>Distribution of the Usp Gene in Uropathogenic <italic toggle="yes">Escherichia coli</italic> Isolated From Companion Animals and Correlation With Serotypes and Size‐Variations of the Pathogenicity Island</article-title>.” <source>Microbiology and Immunology</source>
+<volume>47</volume>: <fpage>797</fpage>–<lpage>802</lpage>.<pub-id pub-id-type="pmid">14605446</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1348-0421.2003.tb03437.x</pub-id></mixed-citation></ref><ref id="vms371171-bib-0039"><mixed-citation publication-type="journal" id="vms371171-cite-0039">
+<string-name name-style="western">
+<surname>Kurazono</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nakano</surname>
+</string-name>, et al. <year>2000</year>. “<article-title>Characterization of a Putative Virulence Island in the Chromosome of Uropathogenic Possessing a Gene Encoding a Uropathogenic‐Specific Protein</article-title>.” <source>Microbial Pathogenesis</source>
+<volume>28</volume>: <fpage>183</fpage>–<lpage>189</lpage>.<pub-id pub-id-type="pmid">10702359</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/mpat.1999.0331</pub-id></mixed-citation></ref><ref id="vms371171-bib-0040"><mixed-citation publication-type="journal" id="vms371171-cite-0040">
+<string-name name-style="western">
+<surname>Leitner</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Aurich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Galabova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Aurich</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Walter</surname>
+</string-name>. <year>2003</year>. “<article-title>Lectin Binding Patterns in Normal Canine Endometrium and in Bitches With Pyometra and Cystic Endometrial Hyperplasia</article-title>.” <source>Histology and Histopathology</source>
+<volume>18</volume>, no. <issue>3</issue>: <fpage>787</fpage>–<lpage>795</lpage>.<pub-id pub-id-type="pmid">12792891</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.14670/HH-18.787</pub-id></mixed-citation></ref><ref id="vms371171-bib-0041"><mixed-citation publication-type="journal" id="vms371171-cite-0041">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>X. Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Q.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Hao</surname>
+</string-name>. <year>2017</year>. “<article-title>Association Between Virulence Profile and Fluoroquinolone Resistance in <italic toggle="yes">Escherichia coli</italic> Isolated From Dogs and Cats in China</article-title>.” <source>Journal of Infection in Developing Countries</source>
+<volume>11</volume>: <fpage>306</fpage>–<lpage>313</lpage>.<pub-id pub-id-type="pmid">28459221</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3855/jidc.8583</pub-id></mixed-citation></ref><ref id="vms371171-bib-0042"><mixed-citation publication-type="journal" id="vms371171-cite-0042">
+<string-name name-style="western">
+<surname>Lopes</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Carli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. I.</given-names>
+<surname>Riboldi</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Pet Pyometra: Correlating Bacteria Pathogenicity to Endometrial Histological Changes</article-title>.” <source>Pathogens</source>
+<volume>10</volume> (<issue>7</issue>): <fpage>833</fpage>.<pub-id pub-id-type="pmid">34357983</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/pathogens10070833</pub-id><pub-id pub-id-type="pmcid">PMC8308915</pub-id></mixed-citation></ref><ref id="vms371171-bib-0043"><mixed-citation publication-type="journal" id="vms371171-cite-0043">
+<string-name name-style="western">
+<surname>Lopes</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>De Carli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Weber</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Insights on the Genetic Features of Endometrial Pathogenic <italic toggle="yes">Escherichia coli</italic> Strains From Pyometra in Companion Animals: Improving the Knowledge About Pathogenesis</article-title>.” <source>Infection, Genetics and Evolution</source>
+<volume>85</volume>: <elocation-id>104453</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.meegid.2020.104453</pub-id><pub-id pub-id-type="pmid">32649994</pub-id></mixed-citation></ref><ref id="vms371171-bib-0044"><mixed-citation publication-type="journal" id="vms371171-cite-0044">
+<string-name name-style="western">
+<surname>Magiorakos</surname>, <given-names>A. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Srinivasan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Carey</surname>
+</string-name>, et al. <year>2012</year>. “<article-title>Multidrug‐Resistant, Extensively Drug‐Resistant and Pandrug‐Resistant Bacteria: An International Expert Proposal for Interim Standard Definitions for Acquired Resistance</article-title>.” <source>Clinical Microbiology and Infection</source>
+<volume>18</volume>: <fpage>268</fpage>–<lpage>281</lpage>.<pub-id pub-id-type="pmid">21793988</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-0691.2011.03570.x</pub-id></mixed-citation></ref><ref id="vms371171-bib-0045"><mixed-citation publication-type="journal" id="vms371171-cite-0045">
+<string-name name-style="western">
+<surname>Maluta</surname>, <given-names>R. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Borges</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Beraldo</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>Frequencies of Virulence Genes and Pulse Field Gel Electrophoresis Fingerprints in <italic toggle="yes">Escherichia coli</italic> Isolates From Canine Pyometra</article-title>.” <source>Veterinary Journal</source>
+<volume>202</volume>: <fpage>393</fpage>–<lpage>395</lpage>.<pub-id pub-id-type="pmid">25201253</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2014.08.016</pub-id></mixed-citation></ref><ref id="vms371171-bib-0046"><mixed-citation publication-type="journal" id="vms371171-cite-0046">
+<string-name name-style="western">
+<surname>Mateus</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Henriques</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Merino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Pomba</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Lopes da Costa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Silva</surname>
+</string-name>. <year>2013</year>. “<article-title>Virulence Genotypes of <italic toggle="yes">Escherichia coli</italic> Canine Isolates From Pyometra, Cystitis and Fecal Origin</article-title>.” <source>Veterinary Microbiology</source>
+<volume>166</volume>: <fpage>590</fpage>–<lpage>594</lpage>.<pub-id pub-id-type="pmid">23953028</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetmic.2013.07.018</pub-id></mixed-citation></ref><ref id="vms371171-bib-0047"><mixed-citation publication-type="journal" id="vms371171-cite-0047">
+<string-name name-style="western">
+<surname>Millemann</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gaubert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Remy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Colmin</surname>
+</string-name>. <year>2000</year>. “<article-title>Evaluation of IS200‐PCR and Comparison With Other Molecular Markers to Trace <italic toggle="yes">Salmonella enterica</italic> subsp. <italic toggle="yes">enterica</italic> Serotype Typhimurium Bovine Isolates From Farm to Meat</article-title>.” <source>Journal of Clinical Microbiology</source>
+<volume>38</volume>: <fpage>2204</fpage>–<lpage>2209</lpage>.<pub-id pub-id-type="pmid">10834977</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/jcm.38.6.2204-2209.2000</pub-id><pub-id pub-id-type="pmcid">PMC86765</pub-id></mixed-citation></ref><ref id="vms371171-bib-0048"><mixed-citation publication-type="journal" id="vms371171-cite-0048">
+<string-name name-style="western">
+<surname>Mojaz‐Dalfardi</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kalantar‐Neyestanaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Hashemizadeh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mansouri</surname>
+</string-name>. <year>2020</year>. “<article-title>Comparison of Virulence Genes and Phylogenetic Groups of <italic toggle="yes">Escherichia coli</italic> Isolates From Urinary Tract Infections and Normal Fecal Flora</article-title>.” <source>Gene Reports</source>
+<volume>20</volume>: <elocation-id>100709</elocation-id>.</mixed-citation></ref><ref id="vms371171-bib-0049"><mixed-citation publication-type="journal" id="vms371171-cite-0049">
+<string-name name-style="western">
+<surname>Moreno</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Planells</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Prats</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Planes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Moreno</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Andreu</surname>
+</string-name>. <year>2005</year>. “<article-title>Comparative Study of <italic toggle="yes">Escherichia coli</italic> Virulence Determinants in Strains Causing Urinary Tract Bacteremia versus Strains Causing Pyelonephritis and Other Sources of Bacteremia</article-title>.” <source>Diagnostic Microbiology and Infectious Disease</source>
+<volume>53</volume>: <fpage>93</fpage>–<lpage>99</lpage>.<pub-id pub-id-type="pmid">16168618</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.diagmicrobio.2005.05.015</pub-id></mixed-citation></ref><ref id="vms371171-bib-0050"><mixed-citation publication-type="journal" id="vms371171-cite-0050">
+<string-name name-style="western">
+<surname>Mulvey</surname>, <given-names>M. A.</given-names>
+</string-name>
+<year>2002</year>. “<article-title>Adhesion and Entry of Uropathogenic <italic toggle="yes">Escherichia coli</italic>
+</article-title>.” <source>Cellular Microbiology</source>
+<volume>4</volume>: <fpage>257</fpage>–<lpage>271</lpage>.<pub-id pub-id-type="pmid">12027955</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1462-5822.2002.00193.x</pub-id></mixed-citation></ref><ref id="vms371171-bib-0051"><mixed-citation publication-type="journal" id="vms371171-cite-0051">
+<string-name name-style="western">
+<surname>Osugui</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>Pestana De Castro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Iovine</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Irino</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Carvalho</surname>
+</string-name>. <year>2014</year>. “<article-title>Virulence Genotypes, Antibiotic Resistance and the Phylogenetic Background of Extraintestinal Pathogenic <italic toggle="yes">Escherichia coli</italic> Isolated From Urinary Tract Infections of Dogs and Cats in Brazil</article-title>.” <source>Veterinary Microbiology</source>
+<volume>171</volume>: <fpage>242</fpage>–<lpage>247</lpage>.<pub-id pub-id-type="pmid">24742952</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.vetmic.2014.03.027</pub-id></mixed-citation></ref><ref id="vms371171-bib-0052"><mixed-citation publication-type="journal" id="vms371171-cite-0052">
+<string-name name-style="western">
+<surname>Parret</surname>, <given-names>A. H. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>De Mot</surname>
+</string-name>. <year>2002</year>. “<article-title>
+<italic toggle="yes">Escherichia coli's</italic> Uropathogenic‐Specific Protein: A Bacteriocin Promoting Infectivity?</article-title>.” <source>Microbiology</source>
+<volume>148</volume>: <fpage>1604</fpage>–<lpage>1606</lpage>.<pub-id pub-id-type="pmid">12055281</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1099/00221287-148-6-1604</pub-id></mixed-citation></ref><ref id="vms371171-bib-0053"><mixed-citation publication-type="journal" id="vms371171-cite-0053">
+<string-name name-style="western">
+<surname>Pitout</surname>, <given-names>J. D.</given-names>
+</string-name>
+<year>2012</year>. “<article-title>Extraintestinal Pathogenic <italic toggle="yes">Escherichia coli</italic>: A Combination of Virulence With Antibiotic Resistance</article-title>.” <source>Frontiers in Microbiology</source>
+<volume>3</volume>: <fpage>9</fpage>.<pub-id pub-id-type="pmid">22294983</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmicb.2012.00009</pub-id><pub-id pub-id-type="pmcid">PMC3261549</pub-id></mixed-citation></ref><ref id="vms371171-bib-0054"><mixed-citation publication-type="journal" id="vms371171-cite-0054">
+<string-name name-style="western">
+<surname>Pitroda</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kumar Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Honparkhe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Singh Randhawa</surname>
+</string-name>. <year>2025</year>. “<article-title>A Retrospective Study of Pyometra in Canines</article-title>.” <source>Indian Journal of Animal Reproduction</source>
+<volume>46</volume>, no. <issue>2</issue>: <fpage>84</fpage>–<lpage>91</lpage>.</mixed-citation></ref><ref id="vms371171-bib-0055"><mixed-citation publication-type="journal" id="vms371171-cite-0055">
+<string-name name-style="western">
+<surname>Pretzer</surname>, <given-names>S. D.</given-names>
+</string-name>
+<year>2008</year>. “<article-title>Clinical Presentation of Canine Pyometra and Mucometra: A Review</article-title>.” <source>Theriogenology</source>
+<volume>70</volume>, no. <issue>3</issue>: <fpage>359</fpage>–<lpage>363</lpage>.<pub-id pub-id-type="pmid">18513791</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.theriogenology.2008.04.028</pub-id></mixed-citation></ref><ref id="vms371171-bib-0056"><mixed-citation publication-type="journal" id="vms371171-cite-0056">
+<string-name name-style="western">
+<surname>Rainey</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Valverde</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Laparoscopic‐Assisted Ovariohysterectomy for the Treatment of Pyometra in a Bengal Tiger (<italic toggle="yes">Panthera tigris tigris</italic>)</article-title>.” <source>Canadian Veterinary Journal</source>
+<volume>59</volume>: <fpage>895</fpage>–<lpage>898</lpage>.<pub-id pub-id-type="pmcid">PMC6049330</pub-id><pub-id pub-id-type="pmid">30104782</pub-id></mixed-citation></ref><ref id="vms371171-bib-0057"><mixed-citation publication-type="journal" id="vms371171-cite-0057">
+<string-name name-style="western">
+<surname>Rijavec</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Müller‐Premru</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zakotnik</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Žgur‐Bertok</surname>
+</string-name>. <year>2008</year>. “<article-title>Virulence Factors and Biofilm Production Among <italic toggle="yes">Escherichia coli</italic> Strains Causing Bacteraemia of Urinary Tract Origin</article-title>.” <source>Journal of Medical Microbiology</source>
+<volume>57</volume>: <fpage>1329</fpage>–<lpage>1334</lpage>.<pub-id pub-id-type="pmid">18927408</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1099/jmm.0.2008/002543-0</pub-id></mixed-citation></ref><ref id="vms371171-bib-0058"><mixed-citation publication-type="journal" id="vms371171-cite-0058">
+<string-name name-style="western">
+<surname>Rocha</surname>, <given-names>M. F. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. D. Q.</given-names>
+<surname>Paiva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. R.</given-names>
+<surname>Amando</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Antimicrobial Susceptibility and Production of Virulence Factors by Bacteria Recovered From Bitches With Pyometra</article-title>.” <source>Reproduction in Domestic Animals</source>
+<volume>57</volume>, no. <issue>9</issue>: <fpage>1063</fpage>–<lpage>1073</lpage>.<pub-id pub-id-type="pmid">35696284</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/rda.14181</pub-id></mixed-citation></ref><ref id="vms371171-bib-0059"><mixed-citation publication-type="journal" id="vms371171-cite-0059">
+<string-name name-style="western">
+<surname>Sandhu</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dahiya</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Sayal</surname>
+</string-name>. <year>2016</year>. “<article-title>Evaluation of Multiple Antibiotic Resistance (MAR) Index and Doxycycline Susceptibility of Acinetobacter Species Among Inpatients</article-title>.” <source>IJRM</source>
+<volume>3</volume>: <fpage>299</fpage>–<lpage>304</lpage>.</mixed-citation></ref><ref id="vms371171-bib-0060"><mixed-citation publication-type="journal" id="vms371171-cite-0060">
+<string-name name-style="western">
+<surname>Sidjabat</surname>, <given-names>H. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Chin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Chapman</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>Colonisation Dynamics and Virulence of Two Clonal Groups of Multidrug‐Resistant <italic toggle="yes">Escherichia coli</italic> Isolated From Dogs</article-title>.” <source>Microbes and Infection</source>
+<volume>11</volume>: <fpage>100</fpage>–<lpage>107</lpage>.<pub-id pub-id-type="pmid">19049900</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.micinf.2008.10.014</pub-id></mixed-citation></ref><ref id="vms371171-bib-0061"><mixed-citation publication-type="journal" id="vms371171-cite-0061">
+<string-name name-style="western">
+<surname>Siqueira</surname>, <given-names>A. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Ribeiro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. D. S.</given-names>
+<surname>Leite</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>Virulence Factors in <italic toggle="yes">Escherichia coli</italic> Strains Isolated From Urinary Tract Infection and Pyometra Cases and From Feces of Healthy Dogs</article-title>.” <source>Research in Veterinary Science</source>
+<volume>86</volume>: <fpage>206</fpage>–<lpage>210</lpage>.<pub-id pub-id-type="pmid">18783807</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rvsc.2008.07.018</pub-id></mixed-citation></ref><ref id="vms371171-bib-0062"><mixed-citation publication-type="journal" id="vms371171-cite-0062">
+<string-name name-style="western">
+<surname>Sroithongkham</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Nittayasut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yindee</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Multidrug‐Resistant <italic toggle="yes">Escherichia coli</italic> Causing Canine Pyometra and Urinary Tract Infections Are Genetically Related but Distinct From Those Causing Prostatic Abscesses</article-title>.” <source>Scientific Reports</source>
+<volume>14</volume>: <elocation-id>11848</elocation-id>.<pub-id pub-id-type="pmid">38782931</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-024-62028-9</pub-id><pub-id pub-id-type="pmcid">PMC11116460</pub-id></mixed-citation></ref><ref id="vms371171-bib-0063"><mixed-citation publication-type="journal" id="vms371171-cite-0063">
+<string-name name-style="western">
+<surname>Starčič</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Stell</surname>
+</string-name>, et al. <year>2002</year>. “<article-title>Haemolytic <italic toggle="yes">Escherichia coli</italic> Isolated From Dogs With Diarrhea Have Characteristics of Both Uropathogenic and Necrotoxigenic Strains</article-title>.” <source>Veterinary Microbiology</source>
+<volume>85</volume>: <fpage>361</fpage>–<lpage>377</lpage>.<pub-id pub-id-type="pmid">11856586</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0378-1135(02)00003-2</pub-id></mixed-citation></ref><ref id="vms371171-bib-0064"><mixed-citation publication-type="journal" id="vms371171-cite-0064">
+<string-name name-style="western">
+<surname>Woźna‐Wysocka</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Rybska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Błaszak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Jaśkowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kulus</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Jaśkowski</surname>
+</string-name>. <year>2021</year>. “<article-title>Morphological Changes in Bitches Endometrium Affected by Cystic Endometrial Hyperplasia—Pyometra Complex—The Value of Histopathological Examination</article-title>.” <source>BMC Veterinary Research</source>
+<volume>17</volume>, no. <issue>1</issue>: <fpage>174</fpage>.<pub-id pub-id-type="pmid">33902588</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12917-021-02875-0</pub-id><pub-id pub-id-type="pmcid">PMC8077759</pub-id></mixed-citation></ref><ref id="vms371171-bib-0065"><mixed-citation publication-type="journal" id="vms371171-cite-0065">
+<string-name name-style="western">
+<surname>Xavier</surname>, <given-names>R. G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. H. S.</given-names>
+<surname>da Silva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. D.</given-names>
+<surname>Trindade</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Characterization of <italic toggle="yes">Escherichia coli</italic> in Dogs With Pyometra and the Influence of Diet on the Intestinal Colonization of Extraintestinal Pathogenic <italic toggle="yes">E. coli</italic> (ExPEC)</article-title>.” <source>Veterinary Sciences</source>
+<volume>9</volume>: <fpage>245</fpage>.<pub-id pub-id-type="pmid">35622773</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/vetsci9050245</pub-id><pub-id pub-id-type="pmcid">PMC9144190</pub-id></mixed-citation></ref><ref id="vms371171-bib-0066"><mixed-citation publication-type="journal" id="vms371171-cite-0066">
+<string-name name-style="western">
+<surname>Xavier</surname>, <given-names>R. G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Santana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. H. S.</given-names>
+<surname>da Silva</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Association Between Bacterial Pathogenicity, Endometrial Histological Changes and Clinical Prognosis in Canine Pyometra</article-title>.” <source>Theriogenology</source>
+<volume>214</volume>: <fpage>118</fpage>–<lpage>123</lpage>.<pub-id pub-id-type="pmid">37865019</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.theriogenology.2023.10.007</pub-id></mixed-citation></ref><ref id="vms371171-bib-0067"><mixed-citation publication-type="journal" id="vms371171-cite-0067">
+<string-name name-style="western">
+<surname>Xavier</surname>, <given-names>R. G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Santana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>de Castro</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Canine Pyometra: A Short Review of Current Advances</article-title>.” <source>Animals</source>
+<volume>13</volume>, no. <issue>21</issue>: <fpage>3310</fpage>.<pub-id pub-id-type="pmid">37958065</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ani13213310</pub-id><pub-id pub-id-type="pmcid">PMC10647846</pub-id></mixed-citation></ref><ref id="vms371171-bib-0068"><mixed-citation publication-type="journal" id="vms371171-cite-0068">
+<string-name name-style="western">
+<surname>Yazlık</surname>, <given-names>M. O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>İ. B.</given-names>
+<surname>Müştak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Ünal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Kaya</surname>
+</string-name>. <year>2022</year>. “<article-title>The Association of Intrauterine Antimicrobial Resistant Trueperella Pyogenes With Cytological Endometrial Inflammation Status in Repeat Breeder Cows</article-title>.” <source>Pakistan Journal of Zoology</source>
+<volume>54</volume> (<issue>1</issue>): 115–121.</mixed-citation></ref><ref id="vms371171-bib-0069"><mixed-citation publication-type="journal" id="vms371171-cite-0069">
+<string-name name-style="western">
+<surname>Yazlık</surname>, <given-names>M. O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>İ.</given-names>
+<surname>Mutluer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yıldırım</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Kaya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. E.</given-names>
+<surname>Çolakoğlu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Vural</surname>
+</string-name>. <year>2022</year>. “<article-title>The Evaluation of SIRS Status With Hemato‐Biochemical Indices in Bitches Affected From Pyometra and the Usefulness of these Indices as a Potential Diagnostic Tool</article-title>.” <source>Theriogenology</source>
+<volume>193</volume>: <fpage>120</fpage>–<lpage>127</lpage>.<pub-id pub-id-type="pmid">36156424</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.theriogenology.2022.09.015</pub-id></mixed-citation></ref><ref id="vms371171-bib-0070"><mixed-citation publication-type="journal" id="vms371171-cite-0070">
+<string-name name-style="western">
+<surname>Yun</surname>, <given-names>K. W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. Y.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. K.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Kim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>Lim</surname>
+</string-name>. <year>2014</year>. “<article-title>Virulence Factors of Uropathogenic <italic toggle="yes">Escherichia coli</italic> of Urinary Tract Infections and Asymptomatic Bacteriuria in Children</article-title>.” <source>Journal of Microbiology, Immunology and Infection</source>
+<volume>47</volume>: <fpage>455</fpage>–<lpage>461</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmii.2013.07.010</pub-id><pub-id pub-id-type="pmid">24064288</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

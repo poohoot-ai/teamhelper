@@ -1,0 +1,736 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jvim17157" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Vet Intern Med</journal-id><journal-id journal-id-type="iso-abbrev">J Vet Intern Med</journal-id><journal-id journal-id-type="pmc-domain-id">2684</journal-id><journal-id journal-id-type="pmc-domain">jvim</journal-id><journal-id journal-id-type="nlm-id">8708660</journal-id><journal-id journal-id-type="publisher-id">JVIM</journal-id><journal-title-group><journal-title>Journal of Veterinary Internal Medicine</journal-title></journal-title-group><issn pub-type="ppub">0891-6640</issn><issn pub-type="epub">1939-1676</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11586547</article-id><article-id pub-id-type="pmcid-ver">PMC11586547.1</article-id><article-id pub-id-type="pmcaid">11586547</article-id><article-id pub-id-type="pmcaiid">11586547</article-id><article-id pub-id-type="pmid">39529599</article-id><article-id pub-id-type="doi">10.1111/jvim.17157</article-id><article-id pub-id-type="publisher-id">JVIM17157</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Standard Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SMALL ANIMAL</subject><subj-group subj-group-type="heading"><subject>Standard Article</subject><subj-group subj-group-type="heading"><subject>Genetics</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>Comprehensive gene expression analysis in gallbladder mucosal epithelial cells of dogs with gallbladder mucocele</article-title><alt-title alt-title-type="left-running-head">Nagao et al.</alt-title></title-group><contrib-group><contrib id="jvim17157-cr-0001" contrib-type="author"><name name-style="western"><surname>Nagao</surname><given-names initials="I">Itsuma</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4706-0249</contrib-id><xref rid="jvim17157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim17157-cr-0002" contrib-type="author"><name name-style="western"><surname>Motegi</surname><given-names initials="T">Tomoki</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6811-0973</contrib-id><xref rid="jvim17157-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jvim17157-cr-0003" contrib-type="author"><name name-style="western"><surname>Goto‐Koshino</surname><given-names initials="Y">Yuko</given-names></name><xref rid="jvim17157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jvim17157-cr-0004" contrib-type="author"><name name-style="western"><surname>Tsuboi</surname><given-names initials="M">Masaya</given-names></name><xref rid="jvim17157-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim17157-cr-0005" contrib-type="author"><name name-style="western"><surname>Takahashi</surname><given-names initials="N">Naohiro</given-names></name><xref rid="jvim17157-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim17157-cr-0006" contrib-type="author"><name name-style="western"><surname>Chambers</surname><given-names initials="JK">James K.</given-names></name><xref rid="jvim17157-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim17157-cr-0007" contrib-type="author"><name name-style="western"><surname>Uchida</surname><given-names initials="K">Kazuyuki</given-names></name><xref rid="jvim17157-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jvim17157-cr-0008" contrib-type="author"><name name-style="western"><surname>Baba</surname><given-names initials="K">Kenji</given-names></name><xref rid="jvim17157-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jvim17157-cr-0009" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tomiyasu</surname><given-names initials="H">Hirotaka</given-names></name><xref rid="jvim17157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>atomi@g.ecc.u-tokyo.ac.jp</email></address></contrib><contrib id="jvim17157-cr-0010" contrib-type="author"><name name-style="western"><surname>Okuda</surname><given-names initials="M">Masaru</given-names></name><xref rid="jvim17157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="jvim17157-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Veterinary Internal Medicine, Department of Veterinary Medical Sciences, Graduate School of Agricultural and Sciences</named-content>
+<institution>The University of Tokyo</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="jvim17157-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, Division of Computational Biomedicine</named-content>
+<institution>Boston University Chobanian &amp; Avedisian School of Medicine</institution>
+<city>Boston</city>
+<named-content content-type="country-part">Massachusetts</named-content>
+<country country="US">USA</country>
+</aff><aff id="jvim17157-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Veterinary Pathology, Graduate School of Agricultural and Life Sciences</named-content>
+<institution>The University of Tokyo</institution>
+<city>Tokyo</city>
+<country country="JP">Japan</country>
+</aff><aff id="jvim17157-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Veterinary Internal Medicine, Joint Faculty of Veterinary Medicine</named-content>
+<institution>Yamaguchi University</institution>
+<city>Yamaguchi</city>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Hirotaka Tomiyasu, Department of Veterinary Internal Medicine, Graduate School of Agricultural and Sciences, The University of Tokyo, 1‐1‐1 Yayoi, Bunkyo‐ku 113‐8657, Tokyo, Japan.<break/>
+Email: <email>atomi@g.ecc.u-tokyo.ac.jp</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>12</day><month>11</month><year>2024</year></pub-date><pub-date pub-type="collection"><season>Nov-Dec</season><year>2024</year></pub-date><volume>38</volume><issue seq="80">6</issue><issue-id pub-id-type="pmc-issue-id">475687</issue-id><issue-id pub-id-type="doi">10.1111/jvim.v38.6</issue-id><fpage>3031</fpage><lpage>3037</lpage><history><date date-type="received"><day>22</day><month>4</month><year>2024</year></date><date date-type="accepted"><day>18</day><month>7</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>12</day><month>11</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>26</day><month>11</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-05 16:25:12.903"><day>05</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Journal of Veterinary Internal Medicine</italic> published by Wiley Periodicals LLC on behalf of American College of Veterinary Internal Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JVIM-38-3031.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JVIM-38-3031.pdf"/><abstract><title>Abstract</title><sec id="jvim17157-sec-0001"><title>Background</title><p>Gallbladder mucocele (GBM) is a common disease in the canine gallbladder. Although the pathogenesis of GBM remains unclear, we recently reported that the excessive accumulation of mucin in the gallbladder is not a result of overproduction by gallbladder epithelial cells (GBECs).</p></sec><sec id="jvim17157-sec-0002"><title>Hypothesis/Objectives</title><p>Changes in the function of GBECs other than the production of mucin are associated with the pathogenesis of GBM. We performed an RNA sequencing (RNA‐seq) analysis to comprehensively search for abnormalities in gene expression profiles of GBECs in dogs with GBM.</p></sec><sec id="jvim17157-sec-0003"><title>Animals</title><p>Fifteen dogs with GBM and 8 dogs euthanized for reasons other than gallbladder disease were included.</p></sec><sec id="jvim17157-sec-0004"><title>Methods</title><p>The GBECs were isolated from gallbladder tissues to extract RNA. The RNA‐seq analysis was performed using the samples from 3 GBM cases and 3 dogs with normal gallbladders, and the gene expression profiles were compared between the 2 groups. Differences in mRNA expression levels of the extracted differentially expressed genes (DEGs) were validated by quantitative reverse transcription polymerase chain reaction (RT‐qPCR) using samples of 15 GBM cases and 8 dogs with normal gallbladders.</p></sec><sec id="jvim17157-sec-0005"><title>Results</title><p>Comparison of gene expression profiles by RNA‐seq extracted 367 DEGs, including <italic toggle="no">ANO1</italic>, a chloride channel associated with changes in mucin morphology, and <italic toggle="no">HTR4</italic>, which regulates the function of chloride channels. The <italic toggle="no">ANO1</italic> and <italic toggle="no">HTR4</italic> genes were confirmed to be downregulated in the GBM group by RT‐qPCR.</p></sec><sec id="jvim17157-sec-0006"><title>Conclusions and Clinical Importance</title><p>Our results suggest that GBM may be associated with decreased function of chloride channels expressed in GBECs.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jvim17157-kwd-0001">ANO1</kwd><kwd id="jvim17157-kwd-0002">gallbladder epithelial cells</kwd><kwd id="jvim17157-kwd-0003">HTR4</kwd><kwd id="jvim17157-kwd-0004">RNA‐seq</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Japan Society for the Promotion of Science
+</institution><institution-id institution-id-type="doi">10.13039/501100001691</institution-id></institution-wrap></funding-source><award-id>24KJ0651</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="1"/><page-count count="7"/><word-count count="4900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November/December 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.1 mode:remove_FC converted:25.11.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jvim17157-cit-9001">
+<string-name name-style="western">
+<surname>Nagao</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Motegi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goto‐Koshino</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Comprehensive gene expression analysis in gallbladder mucosal epithelial cells of dogs with gallbladder mucocele</article-title>. <source>J Vet Intern Med</source>. <year>2024</year>;<volume>38</volume>(<issue>6</issue>):<fpage>3031</fpage>‐<lpage>3037</lpage>. doi:<pub-id pub-id-type="doi">10.1111/jvim.17157</pub-id>
+<pub-id pub-id-type="pmcid">PMC11586547</pub-id><pub-id pub-id-type="pmid">39529599</pub-id></mixed-citation>
+</p></notes></front><body id="jvim17157-body-0001"><def-list list-content="abbreviations" id="jvim17157-dl-0001"><title>Abbreviations</title><def-item><term id="jvim17157-li-0001">CF</term><def id="jvim17157-li-0002"><p>cystic fibrosis</p></def></def-item><def-item><term id="jvim17157-li-0003">CFTR</term><def id="jvim17157-li-0004"><p>cystic fibrosis transmembrane conductance regulator</p></def></def-item><def-item><term id="jvim17157-li-0005">DAVID</term><def id="jvim17157-li-0006"><p>Database for Annotation, Visualization, and Integrated Discovery</p></def></def-item><def-item><term id="jvim17157-li-0007">DEGs</term><def id="jvim17157-li-0008"><p>differentially expressed genes</p></def></def-item><def-item><term id="jvim17157-li-0009">FDR</term><def id="jvim17157-li-0010"><p>false discovery rate</p></def></def-item><def-item><term id="jvim17157-li-0011">GBECs</term><def id="jvim17157-li-0012"><p>gallbladder epithelial cells</p></def></def-item><def-item><term id="jvim17157-li-0013">GBM</term><def id="jvim17157-li-0014"><p>gallbladder mucocele</p></def></def-item><def-item><term id="jvim17157-li-0015">GO</term><def id="jvim17157-li-0016"><p>gene ontology</p></def></def-item><def-item><term id="jvim17157-li-0017">IP3</term><def id="jvim17157-li-0018"><p>inositol 1,4,5‐triphosphate</p></def></def-item><def-item><term id="jvim17157-li-0019">KEGG</term><def id="jvim17157-li-0020"><p>Kyoto Encyclopedia of Genes and Genomes</p></def></def-item><def-item><term id="jvim17157-li-0021">PLC</term><def id="jvim17157-li-0022"><p>phospholipase C</p></def></def-item><def-item><term id="jvim17157-li-0023">RIN</term><def id="jvim17157-li-0024"><p>RNA integrity number</p></def></def-item><def-item><term id="jvim17157-li-0025">RNA‐seq</term><def id="jvim17157-li-0026"><p>RNA sequencing</p></def></def-item></def-list><sec id="jvim17157-sec-0007"><label>1</label><title>INTRODUCTION</title><p>Gallbladder mucocele (GBM) is a common gallbladder disease in dogs.<xref rid="jvim17157-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> It is characterized by excessive accumulation of mucus, mainly mucin, in the gallbladder and can cause bile duct obstruction and rupture of the gallbladder.<xref rid="jvim17157-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="jvim17157-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> The only treatment available is surgery, which has a high perioperative mortality rate of approximately 20%.<xref rid="jvim17157-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="jvim17157-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="jvim17157-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Several epidemiologic studies have reported that several breeds such as Shetland Sheepdogs, American Cocker Spaniels, Chihuahuas, Pomeranians, Miniature Schnauzers, and Border Terriers<xref rid="jvim17157-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="jvim17157-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="jvim17157-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jvim17157-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> were predisposed to develop GBM. Also, endocrinopathies such as hyperadrenocorticism, hypothyroidism, and hyperlipidemia<xref rid="jvim17157-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="jvim17157-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> are reported to be risk factors for the development of GBM, but the pathogenesis of GBM has not yet been elucidated.</p><p>In the gallbladder, mucins are secreted by the gallbladder epithelial cells (GBECs) to protect the mucosa from the surfactant effects of bile.<xref rid="jvim17157-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="jvim17157-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> It has been reported that the gallbladder expresses MUC1, MUC2, MUC3, MUC4, MUC5AC, MUC5B, and MUC6 in dogs, mice, and humans.<xref rid="jvim17157-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="jvim17157-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="jvim17157-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="jvim17157-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="jvim17157-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Furthermore, a study using mass spectrometry confirmed that MUC5AC and MUC5B are the most abundant mucin subtypes in the mucus of GBM cases and reported that MUC5AC concentrations increased compared with healthy dogs.<xref rid="jvim17157-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> However, we previously reported that the expression levels of MUC5AC and MUC5B were not increased in the GBECs at both the gene and protein levels,<xref rid="jvim17157-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> indicating that excess mucus accumulation might be a result of impaired mucus excretion rather than excessive production. Hence, it is necessary to investigate factors that cause abnormalities in mucus excretion.</p><p>Mucin, a large molecule consisting of a heavily glycosylated core protein, is stored within the secretory granules in a highly folded compact form before secretion (ie, packed mucins). As they are secreted into the gallbladder lumen, the packed mucins are gradually unpacked into a linear form and excreted from the gallbladder. In a previous study analyzing the molecular structure of mucin in the gallbladder of dogs, mucin from healthy dogs had a linear molecular morphology, whereas mucin from GBM had a compact morphology with many intramolecular cross‐links,<xref rid="jvim17157-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> suggesting abnormalities in the unpacking process of mucins in GBM cases. Combined with the fact that GBECs not only secrete mucin but also are involved in the unpacking process of mucin by regulating the ionic composition of bile and water content,<xref rid="jvim17157-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> their functions may be involved in the changes in mucin morphology observed in the mucus of the GBM. We aimed to identify candidate proteins responsible for the accumulation of mucus in GBM by comprehensively analyzing gene expression profiles in GBECs, which produce mucin and have a role in regulating mucin properties.</p></sec><sec sec-type="materials-and-methods" id="jvim17157-sec-0008"><label>2</label><title>MATERIALS AND METHODS</title><sec id="jvim17157-sec-0009"><label>2.1</label><title>Animals</title><p>Dogs that underwent cholecystectomy at the Veterinary Medical Center of the University of Tokyo and were histopathologically diagnosed with GBM at the Laboratory of Veterinary Pathology at the University of Tokyo were included in the study. The diagnosis of GBM was made based on gross examination and light microscopy of gallbladder, as in previous studies,<xref rid="jvim17157-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="jvim17157-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="jvim17157-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> which identified abundant mucus accumulation in the lumen, hyperplasia of the mucosal epithelial cells, and their elongation into a columnar shape in all cases included in the present study. All owners provided written informed consent for the use of gallbladder tissues. Normal canine gallbladders were obtained from research animals maintained at Yamaguchi University that were euthanized for other experimental purposes approved by the Yamaguchi University Ethics Committee (Approval No. 209). The age of these healthy dogs ranged from 6 to 8 years. The experimental procedures and animal care were conducted in conformity with the Yamaguchi University Animal Care and Use guidelines.</p></sec><sec id="jvim17157-sec-0010"><label>2.2</label><title>Collection of <styled-content style="fixed-case" toggle="no">GBECs</styled-content>
+</title><p>Isolation of GBECs was performed as previously reported.<xref rid="jvim17157-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Gallbladder tissues were obtained during surgical cholecystectomy from GBM cases or collected from research dogs immediately after euthanasia. The gallbladder was cut open and washed with ice‐cold phosphate‐buffered saline (PBS). Any remaining mucus gel was removed using forceps. Then, gallbladder tissues were digested using 0.25% w/v trypsin (Fujifilm Wako, Osaka, Japan) or 2000 U/mL of dispase (Goudou Shusei, Tokyo, Japan) at 37°C for 45 minutes to collect GBECs. After inactivation of trypsin by adding 10% fetal bovine serum, remaining debris was removed by passing through a 100‐μm cell strainer, followed by centrifugation at 1500 rpm for 5 minutes. After another wash with PBS, the pelleted cells were stored at −80°C until utilized. The viability of GBECs was confirmed to be &gt;95% using the trypan blue exclusion test.</p></sec><sec id="jvim17157-sec-0011"><label>2.3</label><title>
+<styled-content style="fixed-case" toggle="no">RNA</styled-content> sequencing analysis</title><p>Total RNA was extracted from GBECs using RNeasy mini kit (Qiagen, Hilden, Germany) following the manufacturer's protocol. The RNA integrity number (RIN) was assessed using an Agilent 2100 Bioanalyzer (Agilent Technologies, Santa Clara, California, USA), and RNA with an RIN &gt;7 was used for RNA sequencing (RNA‐seq). Sequencing libraries were prepared with the total RNA using NEBNext UltraTM ll Directional RNA Library Prep Kit (NEW ENGLAND Biolabs, Ipswich, Massachusetts, USA). RNA‐seq (150 bp paired‐end) was conducted using a NovaSeq 6000 (Illumina, San Diego, California, USA).</p><p>Quality controls and adaptor trimmings of the obtained fastq files were conducted using Fastp. Trimmed fastq data were mapped to canine genomes (CanFam3.1) by STAR 2.7.3a,<xref rid="jvim17157-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> and transcript abundance was estimated using RSEM v.1.3.3<xref rid="jvim17157-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> with gene transfer file for Ensembl (CanFam3.1.98, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ensembl.org" ext-link-type="uri">https://www.ensembl.org</ext-link>). These gene count data were used to normalize and extract differential gene expressions with an R package (DEseq2 V.1.32.0). Differentially expressed genes (DEGs) were identified by comparison between the 2 groups, normal and GBM, at a false discovery rate (FDR) &lt; 0.2. To understand the underlying biological mechanisms and pathways associated with the identified DEGs, we performed gene ontology (GO) enrichment analysis and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway analysis using all DEGs, which were extracted from the comparison between the 2 groups by the Database for Annotation, Visualization, and Integrated Discovery (DAVID). The analysis using DAVID was conducted with the background gene list of standard option. To correct for multiple comparisons, the <italic toggle="yes">P</italic>‐values were adjusted by employing the Benjamini‐Hochberg procedure with a threshold of FDR &lt; 0.05.</p><p>The datasets used and analyzed are available at the DDBJ Sequenced Read Archive repository with accession number PRJDB17836.</p></sec><sec id="jvim17157-sec-0012"><label>2.4</label><title>Quantitative reverse transcription polymerase chain reaction</title><p>Extracted total RNA was reverse transcribed using ReverTra Ace (TOYOBO, Osaka, Japan). The quantitative reverse transcription polymerase chain reaction (RT‐qPCR) was performed using StepOnePlus (Applied Biosystems, Waltham, Massachusetts, USA) with PowerUP SYBR Green Master Mix (Applied Biosystems). Relative mRNA amounts for each gene were calculated by standard curves and normalization was conducted by dividing them by the relative mRNA amount of <italic toggle="yes">GAPDH</italic> as the internal control. Each PCR reaction was performed in duplicate. The primers used are listed in Table <xref rid="jvim17157-supitem-0002" ref-type="supplementary-material">S1</xref>.</p></sec><sec id="jvim17157-sec-0013"><label>2.5</label><title>Statistical analysis</title><p>Statistical analysis was performed using R v4.1.0 (R core team, Vienna, Austria). The Wilcoxon rank‐sum test with the exact test option was used for the comparison of relative amounts of mRNAs between the 2 groups. A <italic toggle="yes">P</italic>‐value of &lt; .05 was considered significant.</p></sec></sec><sec sec-type="results" id="jvim17157-sec-0014"><label>3</label><title>RESULTS</title><sec id="jvim17157-sec-0015"><label>3.1</label><title>Animals</title><p>Fifteen dogs with GBM and 8 normal dogs were included (Table <xref rid="jvim17157-supitem-0003" ref-type="supplementary-material">S2</xref>). All of the cases included were diagnosed as GBM by pathological examination, in which 14 were also clinically diagnosed as GBM by ultrasound examination (Figure <xref rid="jvim17157-supitem-0001" ref-type="supplementary-material">S1</xref>), but 1 case was clinically diagnosed as gallbladder sludge before histopathological examination. The GBM cases included 5 intact males, 1 intact female, 4 neutered males, and 5 spayed females. There were 5 Toy Poodles, 2 Chihuahuas, 2 Shetland Sheepdogs, 2 Papillons, 1 Miniature Schnauzer, 1 Beagle, 1 Maltese, and 1 Parson Russell terrier. In all cases, there was no rupture of the gallbladder, and no necrosis of the gallbladder wall was observed in histopathological examination. Normal gallbladders were collected from 8 beagles, which included 6 intact females and 2 intact males.</p></sec><sec id="jvim17157-sec-0016"><label>3.2</label><title>Extractions of <styled-content style="fixed-case" toggle="no">DEGs</styled-content> in <styled-content style="fixed-case" toggle="no">GBM</styled-content> and enrichment analysis</title><p>The RNA‐seq analysis generated at least 27.93 million total raw reads for each paired end, with a mapping rate of at least 95.17% (Table <xref rid="jvim17157-supitem-0004" ref-type="supplementary-material">S3</xref>). In a comparison between the 2 groups, normal and GBM, 367 DEGs were extracted at FDR &lt; 0.2, of which 192 genes were upregulated and 175 genes were downregulated in the GBM group (Figure <xref rid="jvim17157-fig-0001" ref-type="fig">1</xref> and Table <xref rid="jvim17157-supitem-0005" ref-type="supplementary-material">S4</xref>). Based on q‐values, the top 5 upregulated genes were <italic toggle="yes">RIPPLY1</italic>, <italic toggle="yes">CCKAR</italic>, <italic toggle="yes">BICC1</italic>, <italic toggle="yes">PLK2</italic>, and <italic toggle="yes">MNDA</italic>, whereas the top 5 downregulated genes were <italic toggle="yes">CLEC3A</italic>, <italic toggle="yes">MT1E</italic>, <italic toggle="yes">ZDHHC7</italic>, <italic toggle="yes">TSPAN5</italic>, and <italic toggle="yes">HIF3A</italic>. The expression levels of mucins were not different between the 2 groups except for <italic toggle="yes">MUC1</italic>, which was consistent with our previous study.<xref rid="jvim17157-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="jvim17157-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>M‐A plot of differentially expressed genes (DEGs). Differentially expressed genes extracted from the comparison of 2 groups, dogs with gallbladder mucocele (GBM) and normal gallbladder, are plotted by M‐A plot. DEGs with false discovery rate (FDR) &lt;0.2 are plotted in magenta.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JVIM-38-3031-g002.jpg"/></fig><p>The GO enrichment analysis using all DEGs was performed to investigate the associated biological functions according to 3 categories: biological process, cellular component, and molecular function (Table <xref rid="jvim17157-tbl-0001" ref-type="table">1</xref>). Two and 8 significant terms were extracted for the biological process and cellular component, respectively, whereas no significant term was extracted for the molecular function. “Cholesterol biosynthetic process” and “Sterol biosynthetic process” were enriched in the biological process, but terms related to mucus or mucin were not enriched. In the KEGG pathway analysis, only the pathway “Steroid biosynthesis” was extracted (Gene count, 7; FDR = 0.00018).</p><table-wrap position="float" id="jvim17157-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Results of gene ontology analysis using differentially expressed genes.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Category</th><th align="left" valign="bottom" rowspan="1" colspan="1">Term</th><th align="left" valign="bottom" rowspan="1" colspan="1">Count</th><th align="left" valign="bottom" rowspan="1" colspan="1">FDR</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Biological process</td><td align="left" valign="top" rowspan="1" colspan="1">Cholesterol biosynthetic process</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">6.16E−06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Biological process</td><td align="left" valign="top" rowspan="1" colspan="1">Sterol biosynthetic process</td><td align="left" valign="top" rowspan="1" colspan="1">7</td><td align="left" valign="top" rowspan="1" colspan="1">2.20E−04</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Apical plasma membrane</td><td align="left" valign="top" rowspan="1" colspan="1">23</td><td align="left" valign="top" rowspan="1" colspan="1">5.54E−05</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Endoplasmic reticulum</td><td align="left" valign="top" rowspan="1" colspan="1">40</td><td align="left" valign="top" rowspan="1" colspan="1">2.40E−04</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Endoplasmic reticulum membrane</td><td align="left" valign="top" rowspan="1" colspan="1">35</td><td align="left" valign="top" rowspan="1" colspan="1">6.40E−03</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Cytoplasm</td><td align="left" valign="top" rowspan="1" colspan="1">116</td><td align="left" valign="top" rowspan="1" colspan="1">6.49E−03</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Cytosol</td><td align="left" valign="top" rowspan="1" colspan="1">113</td><td align="left" valign="top" rowspan="1" colspan="1">6.49E−03</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Extracellular exosome</td><td align="left" valign="top" rowspan="1" colspan="1">53</td><td align="left" valign="top" rowspan="1" colspan="1">2.35E−02</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Basolateral plasma membrane</td><td align="left" valign="top" rowspan="1" colspan="1">13</td><td align="left" valign="top" rowspan="1" colspan="1">2.35E−02</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cellular component</td><td align="left" valign="top" rowspan="1" colspan="1">Integral component of plasma membrane</td><td align="left" valign="top" rowspan="1" colspan="1">38</td><td align="left" valign="top" rowspan="1" colspan="1">2.98E−02</td></tr></tbody></table><table-wrap-foot id="jvim17157-ntgp-0001"><fn id="jvim17157-note-0001"><p>Abbreviation: FDR, false discovery rate.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jvim17157-sec-0017"><label>3.3</label><title>Validations of expression levels of <styled-content style="fixed-case" toggle="no">DEGs</styled-content> using <styled-content style="fixed-case" toggle="no">RT</styled-content>‐<styled-content style="fixed-case" toggle="no">qPCR</styled-content>
+</title><p>Because no pathways involving mucus or mucin were extracted in the enrichment analysis, we focused on DEGs included in “mucus secretion” in the biological process of the GO term, although it was not included in the terms significantly enriched with DEGs. Among the DEGs, 3 genes were included in “mucus secretion”: <italic toggle="yes">AGR2</italic>, <italic toggle="yes">ANO1</italic>, and <italic toggle="yes">HTR4</italic>, and their mRNA expression levels were compared using RT‐qPCR between the 2 groups: normal and GBM groups. Although no difference was found in <italic toggle="yes">AGR2</italic> mRNA expression between the 2 groups (<italic toggle="yes">P</italic> = .19), <italic toggle="yes">ANO1</italic> and <italic toggle="yes">HTR4</italic> mRNA expression was significantly decreased in the GBM group (<italic toggle="yes">P</italic> = .04, and <italic toggle="yes">P</italic> &lt; .01, respectively; Figure <xref rid="jvim17157-fig-0002" ref-type="fig">2</xref>), consistent with the RNA‐seq results.</p><fig position="float" fig-type="FIGURE" id="jvim17157-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Comparison of the gene expression levels of differentially expressed genes using quantitative reverse transcription polymerase chain reaction (RT‐qPCR). Among differentially expressed genes extracted by RNA‐seq, gene expression levels of <italic toggle="yes">ANO1</italic> (A), <italic toggle="yes">HTR4</italic> (B), and <italic toggle="yes">AGR2</italic> (C), which were included in the term “mucus secretion” in gene ontology, were quantified by RT‐qPCR using 8 normal dogs and 15 gallbladder mucocele (GBM) cases.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JVIM-38-3031-g001.jpg"/></fig></sec></sec><sec sec-type="discussion" id="jvim17157-sec-0018"><label>4</label><title>DISCUSSION</title><p>Gallbladder mucocele is characterized by excessive mucus accumulation in the gallbladder, substantially impacting its function. To identify the cause of excessive mucin accumulation in GBM cases, we performed a comprehensive analysis of gene expression profiles in GBECs of GBM cases and healthy dogs, that secrete mucin and are responsible for promoting its morphological changes. In a comparison between GBM cases and normal dogs, 367 genes were extracted as DEGs, which included genes involved in mucus secretion, such as <italic toggle="yes">ANO1</italic>, <italic toggle="yes">HTR4</italic>, and <italic toggle="yes">AGR2</italic>. In the validation using RT‐qPCR, expression levels of <italic toggle="yes">ANO1</italic> and <italic toggle="yes">HTR4</italic> were confirmed to be downregulated in dogs with GBM compared with normal dogs.</p><p>Anoctamin 1, encoded by <italic toggle="yes">ANO1</italic>, is a Ca<sup>2+</sup>‐activated chloride channel, which is an ion channel that secretes anions such as chloride and bicarbonate from the intracellular to the extracellular space upon an increase of intracellular calcium ion concentration.<xref rid="jvim17157-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Because Anoctamin 1 is responsible for anion secretion in epithelial cells,<xref rid="jvim17157-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="jvim17157-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> decreased expression of <italic toggle="yes">ANO1</italic> may lead to decreased anion secretion from GBECs. Mucin is packed in a folded structure in intracellular secretory granules with the calcium ions cross‐linking between the sugar chains of mucin.<xref rid="jvim17157-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> As mucin is secreted, calcium ions are replaced by sodium ions and chelated by bicarbonate ions in bile, transforming the packed mucins into linear‐formed fluid mucins with cleaved cross‐links.<xref rid="jvim17157-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> It has been reported that dysfunction of the cystic fibrosis transmembrane conductance regulator (CFTR), another major chloride channel, causes insufficient anion secretion and defects in the unpacking process of mucin, resulting in mucus accumulation in the gastrointestinal tract and airways in humans with cystic fibrosis (CF).<xref rid="jvim17157-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Dysfunction of CFTR or decreased expression in the gallbladder has not been reported in GBM before, and the expression level of <italic toggle="yes">CFTR</italic> was not different between GBM and normal canine gallbladder in our study. However, our results suggest that similar changes as observed in CF patients also may have occurred in the gallbladder of GBM cases because of decreased expression of <italic toggle="yes">ANO1</italic>. Furthermore, a report analyzing the mucus secreted from the gallbladder showed that linear‐formed fluid mucin constitutes the majority in healthy dogs, whereas granular mucin with a compact morphology accounts for the majority of the mucin in GBM patients,<xref rid="jvim17157-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> which indicates defects in the unpacking process of mucin. Hence, a decrease in <italic toggle="yes">ANO1</italic> expression may cause a reduction in chloride ion concentrations in the bile, leading to abnormalities in the process of mucin unpacking.</p><p>5‐hydroxytryptamine receptor 4 (HTR4), which is encoded by <italic toggle="yes">HTR4</italic>, is the G protein‐coupled receptor (GPCR) that stimulates cAMP production in response to serotonin binding.<xref rid="jvim17157-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> Because our study showed a decrease in <italic toggle="yes">HTR4</italic> expression, a concomitant decrease in intracellular cAMP concentration can be inferred, which is consistent with the significantly decreased cAMP concentration in bile of dogs with GBM compared with healthy dogs in a study that analyzed the metabolites in bile of dogs with GBM.<xref rid="jvim17157-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> It has been reported that cAMP produced by HTR4 activates CFTR, a cAMP‐activated chloride channel, promoting anion secretion.<xref rid="jvim17157-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="jvim17157-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> In addition, GPCR induces the release of calcium from the endoplasmic reticulum through phospholipase C (PLC)/inositol 1,4,5‐triphosphate (IP3) signaling, which increases intracellular calcium concentration and evokes activation of anoctamin 1.<xref rid="jvim17157-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="jvim17157-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Therefore, decreased expression of HTR4 may suppress cAMP‐mediated activation of CFTR and PLC/IP3 pathway‐mediated activation of anoctamin 1, resulting in decreased anion secretion into the bile.</p><p>Several studies have pointed out the similarity between GBM and CF, where decreased anion secretion caused by abnormal CFTR function results in excessive mucus accumulation. It has been reported that <italic toggle="yes">CFTR</italic>‐knock‐out models in pigs and ferrets, similar to GBM, show mucus accumulation in the gallbladder and characteristic papillary elongation of the mucosal epithelium on pathological examination.<xref rid="jvim17157-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="jvim17157-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> However, because CF is a disease caused by congenital genetic mutations, it often develops at a young age, but GBM develops at a middle to older age.<xref rid="jvim17157-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="jvim17157-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Furthermore, it is known that people with CF do not show enlargement of the gallbladder associated with mucus retention as in GBM. Rather, microgallbladders with an accumulation of highly gelled mucus often are observed.<xref rid="jvim17157-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="jvim17157-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> Our results suggest that GBM could be caused by abnormal ion secretory function, which is similar to CF in humans, but it is necessary to investigate GBM‐specific mechanisms considering these differences between CF and GBM.</p><p>In our study, the number of DEGs extracted by RNA‐seq analysis was 367 at FDR &lt;0.2. This result indicated that the gene expression profiles did not change markedly despite the severe pathological changes in the gallbladder tissues when compared with the results of other studies that performed RNA‐seq in dogs with various diseases and in healthy dogs.<xref rid="jvim17157-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="jvim17157-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="jvim17157-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Possible causes of this result include a large variation in gene expression profiles of the GBECs among the cases, which masks GBM‐specific changes in gene expression. Although GBM cases included in the present RNA‐seq analysis did not have any concomitant diseases, it is possible that diet and medications, which are reported to affect the composition of bile,<xref rid="jvim17157-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="jvim17157-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, <xref rid="jvim17157-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="jvim17157-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> might have changed gene expression in GBECs through alterations in the composition of the bile. It also might be possible that alterations related to GBM pathogenesis cause little change in the gene expression profiles of GBECs. An RNA‐seq analysis using GBECs of <italic toggle="yes">CFTR</italic> knockout pigs has reported only 163 DEGs.<xref rid="jvim17157-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> In this previous study, pathways involving <italic toggle="yes">CFTR</italic> gene were not extracted in the gene enrichment analysis, suggesting little impact of the knocked‐out of <italic toggle="yes">CFTR</italic> gene expression on comprehensive gene expression profiles although alteration of ion exchange procedures occurred.<xref rid="jvim17157-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> Because <italic toggle="yes">ANO1</italic>, detected as a DEG in our study, is also a gene involved in anion exchange as is <italic toggle="yes">CFTR</italic>, changes in <italic toggle="yes">ANO1</italic> expression may have as little effect on the expression profiles of other genes as in <italic toggle="yes">CFTR</italic> knock‐out pigs.</p><p>In our study, RNA‐seq was performed on 3 dogs with GBM and 3 healthy dogs, and qPCR validation also was conducted on 15 dogs with GBM and 8 healthy dogs. All healthy dogs were Beagles, whereas the dogs with GBM consisted of 8 different breeds. Because the predicted pathogenesis of the disease was based on only 8 breeds in our study, a limitation of the study is that breed‐specific factors might have been masked because of the different genetic backgrounds of the breeds. Therefore, a larger number of GBM cases should be studied and breed‐specific analysis should be conducted in the future.</p><p>In conclusion, we found that expression of genes involved in anion channel function, such as <italic toggle="yes">ANO1</italic> and <italic toggle="yes">HTR4</italic>, were downregulated in GBM cases, suggesting that decreased anion secretion may lead to an abnormal mucin unpacking process and mucus accumulation. Ion channel function should be further evaluated using a cell culture system to confirm that anion secretion is decreased in GBM cases.</p></sec><sec sec-type="COI-statement" id="jvim17157-sec-0020"><title>CONFLICT OF INTEREST DECLARATION</title><p>Authors declare no conflict of interest.</p></sec><sec id="jvim17157-sec-0021"><title>OFF‐LABEL ANTIMICROBIAL DECLARATION</title><p>Authors declare no off‐label use of antimicrobials.</p></sec><sec id="jvim17157-sec-0022"><title>INSTITUTIONAL ANIMAL CARE AND USE COMMITTEE (IACUC) OR OTHER APPROVAL DECLARATION</title><p>Approved by the IACUC of Yamaguchi University (Approval Number 209).</p></sec><sec id="jvim17157-sec-0023"><title>HUMAN ETHICS APPROVAL DECLARATION</title><p>Authors declare human ethics approval was not needed for this study.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jvim17157-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1.</bold> Representative images of ultrasound and histopathological examinations of GBM cases included in the present study. Results of ultrasound and histopathological examinations of the gallbladders of GBM2, GBM5, and GBM14.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-38-3031-s003.tiff" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jvim17157-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> Primer pairs used in RT‐qPCR for the 4 genes.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-38-3031-s002.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jvim17157-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S2.</bold> Signalment of the cases with gallbladder mucocele included in the present study. Abbreviation: GBM, gallbladder mucocele.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-38-3031-s001.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jvim17157-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S3.</bold> Total read counts and Mapping rate obtained by RNA sequencing.</p><p>Abbreviations: GBM, gallbladder mucocele.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-38-3031-s004.xlsx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="jvim17157-supitem-0005" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S4.</bold> Differentially expressed genes extracted by comparison between gallbladder mucocele cases and healthy dogs. Abbreviation: FDR, false discovery rate.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JVIM-38-3031-s005.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="jvim17157-sec-0019"><title>ACKNOWLEDGMENTS</title><p>Funding was provided by the Ministry of Education, Culture, Sports, Science and Technology, Japan Society for the Promotion of Science (24KJ0651). We are grateful to Dr. Ryohei Nishimura, Dr. Takayuki Nakagawa, Dr. Yosuke Takahashi, and Dr. Yuko Hahsimoto for sample collection at the University of Tokyo. Computations were partially performed on the NIG supercomputer at ROIS National Institute of Genetics.</p></ack><ref-list id="jvim17157-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="jvim17157-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jvim17157-cit-0001">
+<string-name name-style="western">
+<surname>Crews</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feeney</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jessen</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rose</surname>
+<given-names>ND</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matise</surname>
+<given-names>I</given-names>
+</string-name>. <article-title>Clinical, ultrasonographic, and laboratory findings associated with gallbladder disease and rupture in dogs: 45 cases (1997–2007)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2009</year>;<volume>234</volume>(<issue>3</issue>):<fpage>359</fpage>‐<lpage>366</lpage>.<pub-id pub-id-type="pmid">19210257</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.234.3.359</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jvim17157-cit-0002">
+<string-name name-style="western">
+<surname>Mizutani</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Torisu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaneko</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naganobu</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Retrospective analysis of canine gallbladder contents in biliary sludge and gallbladder mucoceles</article-title>. <source>J Vet Med Sci</source>. <year>2017</year>;<volume>79</volume>(<issue>2</issue>):<fpage>366</fpage>‐<lpage>374</lpage>.<pub-id pub-id-type="pmid">27990011</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.16-0562</pub-id><pub-id pub-id-type="pmcid">PMC5326943</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jvim17157-cit-0003">
+<string-name name-style="western">
+<surname>Center</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Diseases of the gallbladder and biliary tree</article-title>. <source>Vet Clin North Am Small Anim Pract</source>. <year>2009</year>;<volume>39</volume>(<issue>3</issue>):<fpage>543</fpage>‐<lpage>598</lpage>.<pub-id pub-id-type="pmid">19524793</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cvsm.2009.01.004</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jvim17157-cit-0004">
+<string-name name-style="western">
+<surname>Jaffey</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graham</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>VanEerde</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Gallbladder mucocele: variables associated with outcome and the utility of ultrasonography to identify gallbladder rupture in 219 dogs (2007–2016)</article-title>. <source>J Vet Intern Med</source>. <year>2018</year>;<volume>32</volume>(<issue>1</issue>):<fpage>195</fpage>‐<lpage>200</lpage>.<pub-id pub-id-type="pmid">29205503</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.14898</pub-id><pub-id pub-id-type="pmcid">PMC5787181</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jvim17157-cit-0005">
+<string-name name-style="western">
+<surname>Parkanzky</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grimes</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmiedt</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Secrest</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bugbee</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Long‐term survival of dogs treated for gallbladder mucocele by cholecystectomy, medical management, or both</article-title>. <source>J Vet Intern Med</source>. <year>2019</year>;<volume>33</volume>(<issue>5</issue>):<fpage>2057</fpage>‐<lpage>2066</lpage>.<pub-id pub-id-type="pmid">31490022</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15611</pub-id><pub-id pub-id-type="pmcid">PMC6766501</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jvim17157-cit-0006">
+<string-name name-style="western">
+<surname>Galley</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitchell</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fletcher</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Factors affecting survival in 516 dogs that underwent cholecystectomy for the treatment of gallbladder mucocele</article-title>. <source>Can Vet J</source>. <year>2022</year>;<volume>63</volume>(<issue>1</issue>):<fpage>63</fpage>‐<lpage>66</lpage>.<pub-id pub-id-type="pmid">34975169</pub-id>
+<pub-id pub-id-type="pmcid">PMC8682924</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jvim17157-cit-0007">
+<string-name name-style="western">
+<surname>Allerton</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barker</surname>
+<given-names>FSL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kathrani</surname>
+<given-names>VBA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kent</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tivers</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Gall bladder mucoceles in Border terriers</article-title>. <source>J Vet Intern Med</source>. <year>2018</year>;<volume>32</volume>(<issue>5</issue>):<fpage>1618</fpage>‐<lpage>1628</lpage>.<pub-id pub-id-type="pmid">30079451</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jvim.15249</pub-id><pub-id pub-id-type="pmcid">PMC6189338</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jvim17157-cit-0008">
+<string-name name-style="western">
+<surname>Jaffey</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pavlick</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Webster</surname>
+<given-names>CR</given-names>
+</string-name>, et al. <article-title>Effect of clinical signs, endocrinopathies, timing of surgery, hyperlipidemia, and hyperbilirubinemia on outcome in dogs with gallbladder mucocele</article-title>. <source>Vet J</source>. <year>2019</year>;<volume>251</volume>:<elocation-id>105350</elocation-id>.<pub-id pub-id-type="pmid">31492387</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tvjl.2019.105350</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jvim17157-cit-0009">
+<string-name name-style="western">
+<surname>Kutsunai</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kanemoto</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fukushima</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fujino</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohno</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsujimoto</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>The association between gall bladder mucoceles and hyperlipidaemia in dogs: a retrospective case control study</article-title>. <source>Vet J</source>. <year>2014</year>;<volume>199</volume>(<issue>1</issue>):<fpage>76</fpage>‐<lpage>79</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.tvjl.2013.10.019</pub-id>
+<pub-id pub-id-type="pmid">24268484</pub-id>
+</mixed-citation></ref><ref id="jvim17157-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jvim17157-cit-0010">
+<string-name name-style="western">
+<surname>Aguirre</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yeager</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keegan</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harvey</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Erb</surname>
+<given-names>HN</given-names>
+</string-name>. <article-title>Gallbladder disease in Shetland sheepdogs: 38 cases (1995–2005)</article-title>. <source>J Am Vet Med Assoc</source>. <year>2005</year>;<volume>231</volume>(<issue>1</issue>):<fpage>79</fpage>‐<lpage>88</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/javma.231.1.79</pub-id><pub-id pub-id-type="pmid">17605668</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jvim17157-cit-0011">
+<string-name name-style="western">
+<surname>Mesich</surname>
+<given-names>MLL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mayhew</surname>
+<given-names>PD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paek</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holt</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Gall bladder mucoceles and their association with endocrinopathies in dogs: a retrospective case‐control study</article-title>. <source>J Small Anim Pract</source>. <year>2009</year>;<volume>50</volume>(<issue>12</issue>):<fpage>630</fpage>‐<lpage>635</lpage>.<pub-id pub-id-type="pmid">19954439</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1748-5827.2009.00811.x</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jvim17157-cit-0012">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scott</surname>
+<given-names>AJ</given-names>
+</string-name>. <article-title>Dihydrocholesterol‐induced gallstones in the rabbit: evidence that bile acids cause gallbladder epithelial injury</article-title>. <source>Br J Exp Pathol</source>. <year>1979</year>;<volume>60</volume>(<issue>3</issue>):<fpage>231</fpage>‐<lpage>238</lpage>.<pub-id pub-id-type="pmid">383127</pub-id>
+<pub-id pub-id-type="pmcid">PMC2041470</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jvim17157-cit-0013">
+<string-name name-style="western">
+<surname>Kesimer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cullen</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Excess secretion of gel‐forming mucins and associated innate defense proteins with defective mucin un‐packaging underpin gallbladder mucocele formation in dogs</article-title>. <source>PLoS One</source>. <year>2015</year>;<volume>10</volume>(<issue>9</issue>):<fpage>1</fpage>‐<lpage>20</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0138988</pub-id><pub-id pub-id-type="pmcid">PMC4586375</pub-id><pub-id pub-id-type="pmid">26414376</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jvim17157-cit-0014">
+<string-name name-style="western">
+<surname>Buisine</surname>
+<given-names>M p</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devisme</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Degand</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Developmental mucin gene expression in the gastroduodenal tract and accessory digestive glands. II. Duodenum and liver, gallbladder, and pancreas</article-title>. <source>J Histochem Cytochem</source>. <year>2000</year>;<volume>48</volume>(<issue>12</issue>):<fpage>1667</fpage>‐<lpage>1676</lpage>.<pub-id pub-id-type="pmid">11101635</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/002215540004801210</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jvim17157-cit-0015">
+<string-name name-style="western">
+<surname>Moniaux</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buisine</surname>
+<given-names>M p</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Debailleul</surname>
+<given-names>V</given-names>
+</string-name>, et al. <article-title>Mucin gene expression in biliary epithelial cells</article-title>. <source>J Hepatol</source>. <year>1997</year>;<volume>27</volume>(<issue>6</issue>):<fpage>1057</fpage>‐<lpage>1066</lpage>.<pub-id pub-id-type="pmid">9453432</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0168-8278(97)80150-x</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jvim17157-cit-0016">
+<string-name name-style="western">
+<surname>Yoo</surname>
+<given-names>K s</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>
+<given-names>HS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jun</surname>
+<given-names>DW</given-names>
+</string-name>, et al. <article-title>MUC expression in gallbladder epithelial tissues in cholesterol‐associated gallbladder disease</article-title>. <source>Gut Liver</source>. <year>2016</year>;<volume>10</volume>(<issue>5</issue>):<fpage>851</fpage>‐<lpage>858</lpage>.<pub-id pub-id-type="pmid">27563024</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5009/gnl15600</pub-id><pub-id pub-id-type="pmcid">PMC5003211</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jvim17157-cit-0017">
+<string-name name-style="western">
+<surname>Demouveaux</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gouyer</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gottrand</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narita</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Desseyn</surname>
+<given-names>JL</given-names>
+</string-name>. <article-title>Gel‐forming mucin interactome drives mucus viscoelasticity</article-title>. <source>Adv Colloid Interface Sci</source>. <year>2018</year>;<volume>252</volume>:<fpage>69</fpage>‐<lpage>82</lpage>.<pub-id pub-id-type="pmid">29329667</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cis.2017.12.005</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jvim17157-cit-0018">
+<string-name name-style="western">
+<surname>Nagao</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsuji</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goto‐Koshino</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>MUC5AC and MUC5B expression in canine gallbladder mucocele epithelial cells</article-title>. <source>J Vet Med Sci</source>. <year>2023</year>;<volume>85</volume>(<issue>12</issue>):<fpage>1269</fpage>‐<lpage>1276</lpage>.<pub-id pub-id-type="pmid">37899236</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.23-0174</pub-id><pub-id pub-id-type="pmcid">PMC10788179</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jvim17157-cit-0019">
+<string-name name-style="western">
+<surname>Malek</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sinclair</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hosgood</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Clinical findings and prognostic factors for dogs undergoing cholecystectomy for gall bladder mucocele</article-title>. <source>Vet Surg</source>. <year>2013</year>;<volume>42</volume>:<fpage>418</fpage>‐<lpage>426</lpage>.<pub-id pub-id-type="pmid">23330871</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1532-950X.2012.01072.x</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jvim17157-cit-0020">
+<string-name name-style="western">
+<surname>Dobin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schlesinger</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>STAR: ultrafast universal RNA‐seq aligner</article-title>. <source>Bioinformatics</source>. <year>2013</year>;<volume>29</volume>(<issue>1</issue>):<fpage>15</fpage>‐<lpage>21</lpage>.<pub-id pub-id-type="pmid">23104886</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/bts635</pub-id><pub-id pub-id-type="pmcid">PMC3530905</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jvim17157-cit-0021">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dewey</surname>
+<given-names>CN</given-names>
+</string-name>. <article-title>RSEM: accurate transcript quantification from RNA‐Seq data with or without a reference genome</article-title>. <source>BMC Bioinformatics</source>. <year>2011</year>;<volume>12</volume>:<fpage>323</fpage>.<pub-id pub-id-type="pmid">21816040</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2105-12-323</pub-id><pub-id pub-id-type="pmcid">PMC3163565</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jvim17157-cit-0022">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>KW</given-names>
+</string-name>. <article-title>The Ca2+‐activated chloride channel ANO1/TMEM16A: an emerging therapeutic target for epithelium‐originated diseases?</article-title>
+<source>Acta Pharm Sin B</source>. <year>2021</year>;<volume>11</volume>(<issue>6</issue>):<fpage>1412</fpage>‐<lpage>1433</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.apsb.2020.12.003</pub-id>
+<pub-id pub-id-type="pmid">34221860</pub-id>
+<pub-id pub-id-type="pmcid">PMC8245819</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jvim17157-cit-0023">
+<string-name name-style="western">
+<surname>Gorrieri</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scudieri</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caci</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Goblet cell hyperplasia requires high bicarbonate transport to support mucin release</article-title>. <source>Sci Rep</source>. <year>2016</year>;<volume>6</volume>(<issue>October</issue>):<fpage>1</fpage>‐<lpage>15</lpage>.<pub-id pub-id-type="pmid">27786259</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep36016</pub-id><pub-id pub-id-type="pmcid">PMC5081536</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jvim17157-cit-0024">
+<string-name name-style="western">
+<surname>Jung</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>MG</given-names>
+</string-name>. <article-title>Role of calcium signaling in epithelial bicarbonate secretion</article-title>. <source>Cell Calcium</source>. <year>2014</year>;<volume>55</volume>(<issue>6</issue>):<fpage>376</fpage>‐<lpage>384</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ceca.2014.02.002</pub-id>
+<pub-id pub-id-type="pmid">24598807</pub-id>
+</mixed-citation></ref><ref id="jvim17157-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jvim17157-cit-0025">
+<string-name name-style="western">
+<surname>Kesimer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makhov</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffith</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Verdugo</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheehan</surname>
+<given-names>JK</given-names>
+</string-name>. <article-title>Unpacking a gel‐forming mucin: a view of MUC5B organization after granular release</article-title>. <source>Am J Physiol Lung Cell Mol Physiol</source>. <year>2010</year>;<volume>298</volume>(<issue>1</issue>):<fpage>15</fpage>‐<lpage>22</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajplung.00194.2009</pub-id><pub-id pub-id-type="pmcid">PMC2806194</pub-id><pub-id pub-id-type="pmid">19783639</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jvim17157-cit-0026">
+<string-name name-style="western">
+<surname>Riordan</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rommens</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kerem</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Identification of the cystic fibrosis gene: cloning and characterization of complementary DNA</article-title>. <source>Science</source>. <year>1989</year>;<volume>245</volume>(<issue>4922</issue>):<fpage>1066</fpage>‐<lpage>1073</lpage>.<pub-id pub-id-type="pmid">2475911</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.2475911</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jvim17157-cit-0027">
+<string-name name-style="western">
+<surname>Yoshikawa</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DuPont</surname>
+<given-names>BR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leach</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Detera‐Wadleigh</surname>
+<given-names>SD</given-names>
+</string-name>. <article-title>New variants of the human and rat nuclear hormone receptor, TR4: expression and chromosomal localization of the human gene</article-title>. <source>Genomics</source>. <year>1996</year>;<volume>35</volume>(<issue>2</issue>):<fpage>361</fpage>‐<lpage>366</lpage>.<pub-id pub-id-type="pmid">8661150</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/geno.1996.0368</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jvim17157-cit-0028">
+<string-name name-style="western">
+<surname>Gookin</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathews</surname>
+<given-names>KG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cullen</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seiler</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Qualitative metabolomics profiling of serum and bile from dogs with gallbladder mucocele formation</article-title>. <source>PLoS One</source>. <year>2018</year>;<volume>13</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>31</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0191076</pub-id><pub-id pub-id-type="pmcid">PMC5764353</pub-id><pub-id pub-id-type="pmid">29324798</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jvim17157-cit-0029">
+<string-name name-style="western">
+<surname>Bhattarai</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>BB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Battaglioli</surname>
+<given-names>EJ</given-names>
+</string-name>, et al. <article-title>Gut microbiota‐produced tryptamine activates an epithelial G‐protein‐coupled receptor to increase colonic secretion</article-title>. <source>Cell Host Microbe</source>. <year>2018</year>;<volume>23</volume>(<issue>6</issue>):<fpage>775</fpage>‐<lpage>785.e5</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.chom.2018.05.004</pub-id>
+<pub-id pub-id-type="pmid">29902441</pub-id>
+<pub-id pub-id-type="pmcid">PMC6055526</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jvim17157-cit-0030">
+<string-name name-style="western">
+<surname>Moran</surname>
+<given-names>O</given-names>
+</string-name>. <article-title>Model of the cAMP activation of chloride transport by CFTR channel and the mechanism of potentiators</article-title>. <source>J Theor Biol</source>. <year>2010</year>;<volume>262</volume>(<issue>1</issue>):<fpage>73</fpage>‐<lpage>79</lpage>.<pub-id pub-id-type="pmid">19766125</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jtbi.2009.08.032</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jvim17157-cit-0031">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Inflammatory mediators mediate airway smooth muscle contraction through a G protein‐coupled receptor–transmembrane protein 16A–voltage‐dependent Ca2+ channel axis and contribute to bronchial hyperresponsiveness in asthma</article-title>. <source>J Allergy Clin Immunol</source>. <year>2018</year>;<volume>141</volume>(<issue>4</issue>):<fpage>1259</fpage>‐<lpage>1268.e11</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.jaci.2017.05.053</pub-id>
+<pub-id pub-id-type="pmid">28754608</pub-id>
+</mixed-citation></ref><ref id="jvim17157-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jvim17157-cit-0032">
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olivier</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yi</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Gastrointestinal pathology in juvenile and adult CFTR‐knockout ferrets</article-title>. <source>Am J Pathol</source>. <year>2014</year>;<volume>184</volume>(<issue>5</issue>):<fpage>1309</fpage>‐<lpage>1322</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajpath.2014.01.035</pub-id>
+<pub-id pub-id-type="pmid">24637292</pub-id>
+<pub-id pub-id-type="pmcid">PMC4005986</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jvim17157-cit-0033">
+<string-name name-style="western">
+<surname>Meyerholz</surname>
+<given-names>DK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoltz</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pezzulo</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Welsh</surname>
+<given-names>MJ</given-names>
+</string-name>. <article-title>Pathology of gastrointestinal organs in a porcine model of cystic fibrosis</article-title>. <source>Am J Pathol</source>. <year>2010</year>;<volume>176</volume>(<issue>3</issue>):<fpage>1377</fpage>‐<lpage>1389</lpage>.<pub-id pub-id-type="pmid">20110417</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2353/ajpath.2010.090849</pub-id><pub-id pub-id-type="pmcid">PMC2832157</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jvim17157-cit-0034">
+<string-name name-style="western">
+<surname>Nasr</surname>
+<given-names>SZ</given-names>
+</string-name>. <article-title>Cystic fibrosis in adolescents and young adults</article-title>. <source>Adolesc Med</source>. <year>2000</year>;<volume>11</volume>(<issue>3</issue>):<fpage>589</fpage>‐<lpage>603</lpage>.<pub-id pub-id-type="pmid">11060556</pub-id>
+</mixed-citation></ref><ref id="jvim17157-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jvim17157-cit-0035">
+<string-name name-style="western">
+<surname>Nagel</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Westaby</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Javaid</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Liver disease and bile duct abnormalities in adults with cystic fibrosis</article-title>. <source>Lancet (London, England)</source>. <year>1989</year>;<volume>2</volume>(<issue>8677</issue>):<fpage>1422</fpage>‐<lpage>1425</lpage>.<pub-id pub-id-type="pmid">2574362</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0140-6736(89)92035-7</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jvim17157-cit-0036">
+<string-name name-style="western">
+<surname>Rovsing</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sloth</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Micro‐gallbladder and biliary calculi in mucoviscidosis</article-title>. <source>Acta Radiol Diagn (Stockh)</source>. <year>1973</year>;<volume>14</volume>(<issue>5</issue>):<fpage>588</fpage>‐<lpage>592</lpage>.<pub-id pub-id-type="pmid">4763572</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/028418517301400512</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jvim17157-cit-0037">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neill</surname>
+<given-names>SG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Newman</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>The genomic profiling and MAMLD1 expression in human and canines with Cushing's disease</article-title>. <source>BMC Endocr Disord</source>. <year>2021</year>;<volume>21</volume>(<issue>1</issue>):<fpage>185</fpage>.<pub-id pub-id-type="pmid">34517852</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12902-021-00845-z</pub-id><pub-id pub-id-type="pmcid">PMC8438999</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jvim17157-cit-0038">
+<string-name name-style="western">
+<surname>Bannoehr</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balmer</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoffel</surname>
+<given-names>MH</given-names>
+</string-name>, et al. <article-title>Abnormal keratinocyte differentiation in the nasal planum of labrador retrievers with hereditary nasal parakeratosis (HNPK)</article-title>. <source>PLoS One</source>. <year>2020</year>;<volume>15</volume>(<issue>3</issue>):<elocation-id>e0225901</elocation-id>.<pub-id pub-id-type="pmid">32119674</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0225901</pub-id><pub-id pub-id-type="pmcid">PMC7051081</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jvim17157-cit-0039">
+<string-name name-style="western">
+<surname>Maeda</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomiyasu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsuboi</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Comprehensive gene expression analysis of canine invasive urothelial bladder carcinoma by RNA‐Seq</article-title>. <source>BMC Cancer</source>. <year>2018</year>;<volume>18</volume>(<issue>1</issue>):<fpage>472</fpage>.<pub-id pub-id-type="pmid">29699519</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12885-018-4409-3</pub-id><pub-id pub-id-type="pmcid">PMC5921755</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="jvim17157-cit-0040">
+<string-name name-style="western">
+<surname>Shikano</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohno</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagahara</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Effects of proportions of carbohydrates and fats in diets on mucin concentration and bile composition in gallbladder of dogs</article-title>. <source>J Vet Med Sci</source>. <year>2022</year>;<volume>84</volume>(<issue>11</issue>):<fpage>1465</fpage>‐<lpage>1468</lpage>.<pub-id pub-id-type="pmid">36070935</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1292/jvms.22-0126</pub-id><pub-id pub-id-type="pmcid">PMC9705808</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="jvim17157-cit-0041">
+<string-name name-style="western">
+<surname>Nagahara</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohno</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kanemoto</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Effect of prednisolone administration on gallbladder emptying rate and gallbladder bile composition in dogs</article-title>. <source>Am J Vet Res</source>. <year>2018</year>;<volume>79</volume>(<issue>10</issue>):<fpage>1050</fpage>‐<lpage>1056</lpage>.<pub-id pub-id-type="pmid">30256139</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.79.10.1050</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="jvim17157-cit-0042">
+<string-name name-style="western">
+<surname>Kook</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schellenberg</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rentsch</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reusch</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glaus</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Effect of twice‐daily oral administration of hydrocortisone on the bile acids composition of gallbladder bile in dogs</article-title>. <source>Am J Vet Res</source>. <year>2011</year>;<volume>72</volume>(<issue>12</issue>):<fpage>1607</fpage>‐<lpage>1612</lpage>.<pub-id pub-id-type="pmid">22126688</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.72.12.1607</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="jvim17157-cit-0043">
+<string-name name-style="western">
+<surname>Kakimoto</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kanemoto</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fukushima</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohno</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsujimoto</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Effect of a high‐fat‐high‐cholesterol diet on gallbladder bile acid composition and gallbladder motility in dogs</article-title>. <source>Am J Vet Res</source>. <year>2017</year>;<volume>78</volume>(<issue>12</issue>):<fpage>1406</fpage>‐<lpage>1413</lpage>.<pub-id pub-id-type="pmid">29182389</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2460/ajvr.78.12.1406</pub-id></mixed-citation></ref><ref id="jvim17157-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="jvim17157-cit-0044">
+<string-name name-style="western">
+<surname>Zarei</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stroik</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gansemer</surname>
+<given-names>ND</given-names>
+</string-name>, et al. <article-title>Early pathogenesis of cystic fibrosis gallbladder disease in a porcine model</article-title>. <source>Lab Investig</source>. <year>2020</year>;<volume>100</volume>(<issue>11</issue>):<fpage>1388</fpage>‐<lpage>1399</lpage>. doi:<pub-id pub-id-type="doi">10.1038/s41374-020-0474-8</pub-id>
+<pub-id pub-id-type="pmid">32719544</pub-id>
+<pub-id pub-id-type="pmcid">PMC7578062</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>
