@@ -58,7 +58,7 @@ class Analysis:
             if intent in _HANDOFF:
                 self.questions.append(_HANDOFF[intent])
         self.questions = list(dict.fromkeys(self.questions))
-        self.warning = bool(self.record.question and self.record.question.ate)
+        self.warning = any(item.ate for item in self.record.questions)
 
 
 def _activity(item: Activity, text: str, today: date) -> ExtractedActivity:

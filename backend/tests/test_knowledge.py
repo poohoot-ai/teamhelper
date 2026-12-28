@@ -167,3 +167,34 @@ def test_search_failure_still_warns_and_saves_records(member: Member, db: Sessio
     assert _count(db, Activity, member) == 1
     assert [card["kind"] for card in _cards(asked)] == ["notice"]
     assert {event.evidence_status for event in _events(db, member)} == {"error"}
+
+
+@pytest.mark.parametrize(("text", "foods", "notes"), [
+    ("포도랑 초콜릿 먹었어", ["포도", "초콜릿"], 2),
+    ("마늘이랑 포도와 초콜렛과 초콜릿을 먹었어", ["마늘", "포도", "초콜릿"], 3),
+    ("양파랑 포도 먹은 것 같아", ["양파", "포도"], 0),
+    ("포도는 안 먹었고 초콜릿만 먹었어", ["초콜릿"], 1),
+    ("옆집 개가 포도를 먹었고 우리 개가 마늘을 먹었어", ["마늘"], 1),
+])
+def test_each_ingested_or_suspected_food_warns_once(
+    member: Member, db: Session, text: str, foods: list[str], notes: int,
+) -> None:
+    talk = member.talk()
+    warnings = [card for card in _cards(member.say(talk, text)) if card["kind"] == "warning"]
+    assert [card["details"][0]["value"] for card in warnings] == foods
+    assert _count(db, HealthNote, member) == notes
+    # 이슈 216에서는 팀의 같은 날·같은 음식 중복 제한을 바꾸지 않는다.
+    assert all(card["kind"] != "warning" for card in _cards(member.say(talk, text)))
+    assert len(_events(db, member)) == len(foods)
+
+
+def test_each_food_question_gets_its_own_reference_without_an_intake(member: Member, db: Session) -> None:
+    for food in ("포도", "초콜릿"):
+        _add(db, food)
+    reply = member.say(member.talk(), "포도랑 초콜릿 먹어도 돼?")
+    assert [card["kind"] for card in _cards(reply)] == ["answer", "answer"]
+    assert [s["title"] for s in reply["assistant_message"]["sources"]] == [
+        "[시험] 포도 자료", "[시험] 초콜릿 자료",
+    ]
+    assert _count(db, Activity, member) == _count(db, HealthNote, member) == 0
+    assert [event.event_type for event in _events(db, member)] == ["food_answer", "food_answer"]

@@ -138,7 +138,7 @@ def test_mention_or_prescription_is_not_a_rag_query(category: str, text: str, su
     wire.pending += [_plan(category, tool="route_request")]
     ctx = RecordContext(today=date(2026, 12, 21), pet_name="해피", species="cat")
     view = GPTRecordExtractor("offline-only").analyze(text, ctx)
-    assert not view.record.question and not view.warning and view.questions
+    assert not view.record.questions and not view.warning and view.questions
 
 
 @pytest.mark.parametrize("text", ["사료 10g 줬어", "약물 용량 10g", "몸무게 목표 10kg"])
@@ -332,7 +332,7 @@ def test_public_model_has_no_extra_schedule_fields(wire: _Wire) -> None:
     report = get_ai_services().record_extractor.analyze("산책했어. 몸무게 4.6kg. 내일 병원 예약", _context())
     assert isinstance(report.record, RecordExtraction)
     assert set(report.record.model_dump()) == {
-        "activities", "health_notes", "weight", "question", "answers_open_question"
+        "activities", "health_notes", "weight", "questions", "answers_open_question"
     }
     assert len(report.record.activities) == 1 and report.record.weight.unit == "kg"
     assert len(report.questions) == 1 and "일정" in report.questions[0]
@@ -367,6 +367,7 @@ def test_vet_claim_is_independently_checked(text: str, expected: list[str], wire
 def test_distinct_risk_subjects(text: str, subjects: tuple[str, ...], notes: int, wire: _Wire) -> None:
     report = get_ai_services().record_extractor.analyze(text, _context())
     assert report.subjects == subjects and report.warning
+    assert tuple(q.subject for q in report.record.questions if q.ate) == subjects
     assert len(report.record.health_notes) == notes and not wire.calls and not wire.embeddings
 
 
@@ -543,10 +544,10 @@ def test_new_food_evidence_after_uncertain_prior_negation(
     ("개인 약을 처방해줘. 강아지 당뇨 증상은? 고양이 당뇨 증상은?", None),
 ])
 def test_only_a_separate_general_question_may_be_retrieved(text: str, expected: str | None) -> None:
-    from app.ai.extraction import question
+    from app.ai.extraction import questions
 
-    asked = question(text, ["food", "disease", "out_of_scope"])
-    assert (asked.subject if asked else None) == expected
+    asked = questions(text, ["food", "disease", "out_of_scope"])
+    assert [item.subject for item in asked] == ([expected] if expected else [])
 
 
 @pytest.mark.parametrize(("text", "expected"), [

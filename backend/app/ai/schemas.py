@@ -60,7 +60,7 @@ class RecordExtraction(BaseModel):
     activities: list[ExtractedActivity] = Field(default_factory=list)
     health_notes: list[ExtractedHealthNote] = Field(default_factory=list)
     weight: ExtractedWeight | None = None
-    question: KnowledgeQuestion | None = None
+    questions: list[KnowledgeQuestion] = Field(default_factory=list)
     answers_open_question: bool = False
 
 

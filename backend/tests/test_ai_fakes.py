@@ -30,7 +30,7 @@ def test_records_are_split():
 
 def test_food_question_is_not_a_record():
     result = ai.record_extractor.extract("강아지가 포도 먹어도 돼?", CONTEXT)
-    assert result.question is not None and result.question.subject == "포도"
+    assert [(q.subject, q.ate) for q in result.questions] == [("포도", False)]
     assert not result.activities and not result.health_notes
 
 
@@ -68,8 +68,8 @@ def test_embeddings_have_the_db_size_and_similar_words_are_close():
 
 def test_pet_name_is_not_a_food():
     context = CONTEXT.model_copy(update={"pet_name": "포도"})
-    assert ai.record_extractor.extract("포도랑 산책했어", context).question is None
-    assert ai.record_extractor.extract("포도가 초콜릿 먹었어", context).question.subject == "초콜릿"
+    assert ai.record_extractor.extract("포도랑 산책했어", context).questions == []
+    assert [q.subject for q in ai.record_extractor.extract("포도가 초콜릿 먹었어", context).questions] == ["초콜릿"]
 
 
 def test_number_without_unit_is_not_guessed():
