@@ -1,5 +1,7 @@
 -- Crumbie | DB design v1.5 | Planning v3.0.6 | PostgreSQL 16 + pgvector
--- Reference snapshot for an empty database: Alembic 0001 + 0002.
+-- Target design for an empty database. Alembic 0001 + 0002 still create three items removed here:
+-- weight_measurements.source_message_id, weight_measurements.raw_text and the guidance_events table.
+-- A later migration (planned 2027-01-07, WBS 2.10) drops them. The design was updated first (2026-12-28).
 -- Use Alembic for upgrades. This snapshot is not an incremental migration.
 -- v1.5: immediate album download; real-time transcription without audio attachments.
 
@@ -318,9 +320,7 @@ CREATE TABLE weight_measurements (
   measured_on date NOT NULL,
   weight_kg numeric(5,2) NOT NULL,
   source varchar(10) NOT NULL,
-  raw_text varchar(200),
   medical_visit_id uuid,
-  source_message_id uuid,
   created_at timestamptz DEFAULT now() NOT NULL,
   updated_at timestamptz DEFAULT now() NOT NULL,
   CONSTRAINT pk_weight_measurements PRIMARY KEY (id),
@@ -532,23 +532,6 @@ CREATE TABLE knowledge.knowledge_chunks (
   CONSTRAINT uq_knowledge_chunks_document_index UNIQUE (document_id, chunk_index)
 );
 
-CREATE TABLE guidance_events (
-  id uuid NOT NULL,
-  user_id uuid NOT NULL,
-  pet_id uuid NOT NULL,
-  event_type varchar(20) NOT NULL,
-  evidence_status varchar(10) NOT NULL,
-  message_id uuid,
-  knowledge_document_id uuid,
-  dedupe_key varchar(200),
-  created_at timestamptz DEFAULT now() NOT NULL,
-  CONSTRAINT pk_guidance_events PRIMARY KEY (id),
-  CONSTRAINT uq_guidance_events_dedupe UNIQUE (pet_id, dedupe_key),
-  CONSTRAINT ck_guidance_events_evidence CHECK (evidence_status IN ('found', 'not_found', 'error')),
-  CONSTRAINT ck_guidance_events_type CHECK (event_type IN ('food_warning', 'food_answer', 'disease_answer', 'life_stage_card')),
-  CONSTRAINT ck_guidance_events_dedupe CHECK (event_type NOT IN ('food_warning', 'life_stage_card') OR dedupe_key IS NOT NULL)
-);
-
 CREATE TABLE jobs (
   id uuid NOT NULL,
   job_type varchar(50) NOT NULL,
@@ -705,13 +688,9 @@ ALTER TABLE weight_measurements ADD CONSTRAINT fk_weight_measurements_pet_id FOR
 
 ALTER TABLE weight_measurements ADD CONSTRAINT fk_weight_measurements_medical_visit_id FOREIGN KEY (medical_visit_id) REFERENCES medical_visits (id) ON DELETE SET NULL;
 
-ALTER TABLE weight_measurements ADD CONSTRAINT fk_weight_measurements_source_message_id FOREIGN KEY (source_message_id) REFERENCES messages (id) ON DELETE SET NULL;
-
 ALTER TABLE weight_measurements ADD CONSTRAINT fk_weight_measurements_created_by FOREIGN KEY (created_by) REFERENCES users (id) ON DELETE SET NULL;
 
 CREATE INDEX ix_weight_measurements_medical_visit_id ON weight_measurements (medical_visit_id);
-
-CREATE INDEX ix_weight_measurements_source_message_id ON weight_measurements (source_message_id);
 
 CREATE TRIGGER trg_weight_measurements_updated_at BEFORE UPDATE ON weight_measurements FOR EACH ROW EXECUTE FUNCTION set_updated_at();
 
@@ -814,16 +793,6 @@ CREATE INDEX ix_knowledge_documents_lookup ON knowledge.knowledge_documents (cat
 CREATE TRIGGER trg_knowledge_documents_updated_at BEFORE UPDATE ON knowledge.knowledge_documents FOR EACH ROW EXECUTE FUNCTION set_updated_at();
 
 ALTER TABLE knowledge.knowledge_chunks ADD CONSTRAINT fk_knowledge_chunks_document_id FOREIGN KEY (document_id) REFERENCES knowledge.knowledge_documents (id) ON DELETE CASCADE;
-
-ALTER TABLE guidance_events ADD CONSTRAINT fk_guidance_events_pet_id FOREIGN KEY (pet_id, user_id) REFERENCES pets (id, user_id) ON DELETE CASCADE;
-
-ALTER TABLE guidance_events ADD CONSTRAINT fk_guidance_events_message_id FOREIGN KEY (message_id) REFERENCES messages (id) ON DELETE SET NULL;
-
-ALTER TABLE guidance_events ADD CONSTRAINT fk_guidance_events_knowledge_document_id FOREIGN KEY (knowledge_document_id) REFERENCES knowledge.knowledge_documents (id) ON DELETE SET NULL;
-
-CREATE INDEX ix_guidance_events_message_id ON guidance_events (message_id);
-
-CREATE INDEX ix_guidance_events_knowledge_document_id ON guidance_events (knowledge_document_id);
 
 CREATE INDEX ix_jobs_run_after ON jobs (run_after) WHERE status IN ('queued', 'running');
 
