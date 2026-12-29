@@ -16,6 +16,7 @@ from app.feed.router import router as feed_router
 from app.health.router import router as health_records_router
 from app.home.router import router as home_router
 from app.pets.router import router as pets_router
+from app.schedules.router import router as schedules_router
 from app.stats.router import router as stats_router
 from app.worker import Worker
 
@@ -55,4 +56,5 @@ app.include_router(chat_router)
 app.include_router(activities_router)
 app.include_router(feed_router)
 app.include_router(health_records_router)
+app.include_router(schedules_router)
 app.include_router(stats_router)

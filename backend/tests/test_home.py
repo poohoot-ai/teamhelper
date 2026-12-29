@@ -32,7 +32,7 @@ def _owner(db: Session, member: Member) -> dict[str, uuid.UUID]:
 def _plan(
     db: Session, member: Member, title: str, *days: date, status: str = "planned", **values: Any
 ) -> None:
-    """일정 등록 API(#77)가 아직 없어 DB에 바로 넣는다."""
+    """챗봇 등록을 거치지 않고 DB에 바로 넣는다."""
     schedule = Schedule(
         **_owner(db, member),
         title=title,
@@ -131,6 +131,7 @@ def test_upcoming_plans(member: Member, db: Session):
         ("이번만 바꾼 이름", after[3].isoformat(), None),
     ]
     assert [plan["is_recurring"] for plan in plans] == [False, False, True]
+    assert plans[2]["recurrence_text"].startswith("매월")
 
 
 def test_only_own_records(
