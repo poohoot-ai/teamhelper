@@ -3,6 +3,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
+from app.activities.router import router as activities_router
 from app.auth.router import me_router
 from app.auth.router import router as auth_router
 from app.chat.router import router as chat_router
@@ -49,6 +50,7 @@ app.include_router(auth_router)
 app.include_router(me_router)
 app.include_router(pets_router)
 app.include_router(chat_router)
+app.include_router(activities_router)
 app.include_router(feed_router)
 app.include_router(health_records_router)
 app.include_router(stats_router)
