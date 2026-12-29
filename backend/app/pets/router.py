@@ -1,4 +1,4 @@
-"""반려동물 API (API-016, 017)."""
+"""반려동물 API (API-016, 017, 018)."""
 
 from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse
@@ -7,11 +7,11 @@ from app.core.db import SessionDep
 from app.core.errors import error_responses
 from app.core.idempotency import IdempotencyKeyHeader, hash_request, run_once
 from app.core.schemas import Page
-from app.core.security import CurrentUser
+from app.core.security import CurrentUser, OwnedPet
 from app.core.stub import example
 from app.pets import service
 from app.pets.examples import PET, PETS
-from app.pets.schemas import Pet, PetCreate
+from app.pets.schemas import Pet, PetCreate, PetUpdate
 
 router = APIRouter(prefix="/api/v1/pets", tags=["pets"])
 
@@ -57,3 +57,16 @@ def create_pet(
         request_hash,
         lambda tx: (201, service.create_pet(tx, user, body)),
     ).to_response()
+
+
+@router.patch(
+    "/{pet_id}",
+    response_model=Pet,
+    summary="반려동물 수정 (API-018)",
+    responses={
+        200: example(PET),
+        **error_responses("age_birth_mismatch", access="OWNER", writes=True),
+    },
+)
+def update_pet(pet: OwnedPet, body: PetUpdate, session: SessionDep) -> Pet:
+    return service.update_pet(session, pet, body)
