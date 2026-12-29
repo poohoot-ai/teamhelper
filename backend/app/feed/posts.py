@@ -3,7 +3,7 @@
 import uuid
 from datetime import date
 
-from sqlalchemy import delete, select, tuple_
+from sqlalchemy import delete, func, select, tuple_
 from sqlalchemy.orm import Session
 
 from app.activities.models import Activity
@@ -41,6 +41,22 @@ def list_feed(
         if has_more
         else None,
     )
+
+
+def list_months(session: Session, pet: Pet) -> list[schemas.FeedMonth]:
+    """활동일 기준으로 기록이 있는 달만 최신순으로 준다."""
+    month = func.to_char(FeedPost.activity_date, "YYYY-MM").label("month")
+    rows = session.execute(
+        select(month, func.count(FeedPost.id.distinct()), func.count(Photo.id))
+        .outerjoin(Photo, Photo.post_id == FeedPost.id)
+        .where(FeedPost.pet_id == pet.id)
+        .group_by(month)
+        .order_by(month.desc())
+    )
+    return [
+        schemas.FeedMonth(month=name, post_count=post_count, photo_count=photo_count)
+        for name, post_count, photo_count in rows
+    ]
 
 
 def _owned_post(session: Session, pet: Pet, post_id: uuid.UUID, *, lock: bool = False) -> FeedPost:
@@ -127,6 +143,29 @@ def _is_still_used(session: Session, activity_id: uuid.UUID) -> bool:
         session.scalar(select(model.id).where(model.activity_id == activity_id).limit(1))
         for model in (FeedPost, MedicalVisit)
     )
+
+
+def link_activity(
+    session: Session, pet: Pet, post_id: uuid.UUID, activity_id: uuid.UUID
+) -> schemas.FeedPost:
+    """활동 횟수는 늘지 않고, 게시물의 활동일도 그대로 둔다."""
+    post = _owned_post(session, pet, post_id, lock=True)
+    found = session.scalar(  # 연결하는 동안 활동이 지워지지 않게 잠근다.
+        select(Activity.id)
+        .where(Activity.id == activity_id, Activity.pet_id == pet.id)
+        .with_for_update(read=True)
+    )
+    if found is None:
+        raise ApiError("not_found")
+    post.activity_id = found
+    session.commit()
+    return post_views(session, [post])[0]
+
+
+def unlink_activity(session: Session, pet: Pet, post_id: uuid.UUID) -> None:
+    """게시물과 활동은 모두 남는다."""
+    _owned_post(session, pet, post_id, lock=True).activity_id = None
+    session.commit()
 
 
 def photo_file_key(session: Session, pet: Pet, photo_id: uuid.UUID, *, thumbnail: bool) -> str:

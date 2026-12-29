@@ -25,7 +25,7 @@ from app.core.ids import uuid7
 from app.core.jobs import JobContext
 from app.core.models import Job
 from app.core.storage import LocalStorage
-from app.feed import images
+from app.feed import examples, images, schemas
 from app.feed.models import FeedPost, Photo, UploadBatch
 from app.feed.uploads import delete_expired
 from app.health.models import HealthNote, WeightMeasurement
@@ -638,3 +638,168 @@ def test_message_shows_photos_in_the_order_they_were_sent(member: Member):
     sent = [photo["id"] for photo in _read(member, upload_id)["photos"]]
     message = member.get(f"/conversations/{talk}/messages").json()["items"][1]
     assert message["photo_ids"] == sent
+
+
+# --- 사진 1장, 월별 개수, 활동 연결 ---
+
+
+@pytest.fixture
+def trio(member: Member, work: Callable[..., int]) -> dict[str, Any]:
+    """사진 3장과 글이 있는 게시물"""
+    _send(member, [PARK] * 3, "공원에서 산책했어")
+    work()
+    return _feed(member)["items"][0]
+
+
+def _photo_path(member: Member, photo: dict[str, Any]) -> str:
+    return f"/pets/{member.pet_id}/photos/{photo['id']}"
+
+
+def test_examples_match_schemas():
+    for model, value in (
+        (schemas.Photo, examples.PHOTO),
+        (schemas.Photo, examples.UPDATED_PHOTO),
+        (schemas.FeedMonth, examples.FEED_MONTHS["items"][0]),
+    ):
+        assert model.model_validate(value).model_dump(mode="json") == value
+
+
+def test_photo_list_is_paged_without_unconfirmed(trio: dict[str, Any], member: Member):
+    path = f"/pets/{member.pet_id}/photos"
+    waiting = _upload(member, [PARK]).json()["photos"][0]
+    first = member.get(path, limit=2).json()
+    rest = member.get(path, limit=2, cursor=first["next_cursor"]).json()
+    assert rest["next_cursor"] is None
+    assert first["items"] + rest["items"] == trio["photos"][::-1]
+    assert member.get(_photo_path(member, trio["photos"][0])).json() == trio["photos"][0]
+    assert member.get(path, cursor=trio["id"]).status_code == 400
+    # 확인 전 사진은 볼 수만 있고, 지우려면 업로드를 취소한다.
+    assert member.get(_photo_path(member, waiting)).json()["post_id"] is None
+    assert member.send("DELETE", _photo_path(member, waiting)).status_code == 404
+
+
+def test_edit_photo_keeps_activity_date(trio: dict[str, Any], member: Member):
+    before = trio["photos"][1]
+    path = _photo_path(member, before)
+    edited = member.send("PATCH", path, json={"taken_on": "2026-01-02"}).json()
+    assert edited == before | {"taken_on": "2026-01-02", "taken_source": "user"}
+    commented = member.send("PATCH", path, json={"comment": " 첫눈 "}).json()
+    assert commented == edited | {"comment": "첫눈"}
+    post = member.get(_post_path(member, trio)).json()
+    assert post == trio | {"photos": [trio["photos"][0], commented, trio["photos"][2]]}
+    cleared = member.send("PATCH", path, json={"taken_on": None, "comment": None}).json()
+    assert cleared == before
+    future = (today_kst() + timedelta(days=1)).isoformat()
+    for wrong in ({"taken_on": future}, {"comment": "가" * 201}):
+        assert member.send("PATCH", path, json=wrong).status_code == 400
+
+
+def test_delete_photos_one_by_one(
+    trio: dict[str, Any], member: Member, work: Callable[..., int], db: Session, tmp_path: Path
+):
+    first, second, third = trio["photos"]
+    assert member.send("DELETE", _photo_path(member, first)).status_code == 204
+    assert member.get(_photo_path(member, first)).status_code == 404
+    left = member.get(_post_path(member, trio)).json()
+    assert left["photos"] == [second | {"position": 1}, third | {"position": 2}]
+    work()
+    assert _files(tmp_path) == 4  # 남은 사진 2장의 원본과 썸네일
+    for photo in (second, third):
+        assert member.send("DELETE", _photo_path(member, photo)).status_code == 204
+    # 글이 있으면 글 게시물로 남고 활동도 그대로이다.
+    assert member.get(_post_path(member, trio)).json() == trio | {"photos": []}
+    assert _count(db, Activity, member) == 1
+
+
+def test_last_photo_without_text_deletes_post(trio: dict[str, Any], member: Member, db: Session):
+    member.send("PATCH", _post_path(member, trio), json={"content": None})
+    with ThreadPoolExecutor(3) as pool:  # 동시에 지워도 빈 게시물이 남지 않는다.
+        results = pool.map(
+            lambda photo: member.send("DELETE", _photo_path(member, photo)).status_code,
+            trio["photos"],
+        )
+    assert list(results) == [204] * 3
+    assert (_count(db, FeedPost, member), _count(db, Activity, member)) == (0, 1)
+
+
+def test_months_count_posts_and_photos(trio: dict[str, Any], member: Member):
+    path = f"/pets/{member.pet_id}/feed/months"
+    this_month = trio["activity_date"][:7]
+    member.say(member.talk(), "미용했어")
+    assert member.get(path).json() == {
+        "items": [{"month": this_month, "post_count": 2, "photo_count": 3}],
+        "next_cursor": None,
+    }
+    body = {"activity_date": "2025-01-31", "update_linked_activity": False}
+    member.send("PATCH", _post_path(member, trio), json=body)
+    assert member.get(path).json()["items"] == [
+        {"month": this_month, "post_count": 1, "photo_count": 0},
+        {"month": "2025-01", "post_count": 1, "photo_count": 3},
+    ]
+
+
+def test_link_and_unlink_activity(
+    trio: dict[str, Any], member: Member, new_member: Callable[..., Member], db: Session
+):
+    path = f"{_post_path(member, trio)}/activity"
+    member.say(member.talk(), "어제 미용했어")
+    grooming = _feed(member)["items"][1]["activity"]
+    linked = member.send("PUT", path, json={"activity_id": grooming["id"]}).json()
+    assert linked == trio | {"activity": grooming}  # 게시물의 활동일은 그대로이다.
+    for _ in range(2):
+        assert member.send("DELETE", path).status_code == 204
+    assert member.get(_post_path(member, trio)).json() == trio | {"activity": None}
+    assert _count(db, Activity, member) == 2
+
+    other = new_member()
+    other.say(other.talk(), "산책했어")
+    foreign = _feed(other)["items"][0]["activity"]["id"]
+    assert member.send("PUT", path, json={"activity_id": foreign}).status_code == 404
+    assert member.send("PUT", path, json={}).status_code == 400
+
+
+def _taken_at(value: Any) -> bytes:
+    exif = Image.Exif()
+    exif.get_ifd(0x8769)[0x9003] = value
+    return _image(exif=exif)
+
+
+def test_taken_date_is_read_from_photo(member: Member, work: Callable[..., int]):
+    future = f"{today_kst() + timedelta(days=2):%Y:%m:%d} 10:00:00"
+    files = [_taken_at("2026:01:02 23:59:59"), _taken_at("0000:00:00 00:00:00")]
+    files += [_taken_at(future), PARK]
+    taken = [
+        (photo["taken_on"], photo["taken_source"])
+        for photo in _upload(member, files).json()["photos"]
+    ]
+    assert taken == [("2026-01-02", "exif")] + [(None, None)] * 3
+    chosen = _upload(member, files[:1], taken_on="2026-02-03").json()["photos"][0]
+    assert (chosen["taken_on"], chosen["taken_source"]) == ("2026-02-03", "user")
+
+    _send(member, files[:1], "산책했어")
+    work()
+    post = _feed(member)["items"][0]
+    assert (post["photos"][0]["taken_on"], post["activity_date"]) == (
+        "2026-01-02",
+        today_kst().isoformat(),
+    )
+
+
+def test_other_member_cannot_touch_photo(
+    trio: dict[str, Any], member: Member, new_member: Callable[..., Member]
+):
+    other, photo = new_member(), trio["photos"][0]["id"]
+    for pet_id in (member.pet_id, other.pet_id):
+        for method in ("GET", "PATCH", "DELETE"):
+            path = f"/pets/{pet_id}/photos/{photo}"
+            assert other.send(method, path, json={}).status_code == 404
+        link = f"/pets/{pet_id}/feed-posts/{trio['id']}/activity"
+        body = {"activity_id": trio["activity"]["id"]}
+        assert other.send("PUT", link, json=body).status_code == 404
+        assert other.send("DELETE", link).status_code == 404
+    for path in ("photos", "feed/months"):
+        assert other.get(f"/pets/{member.pet_id}/{path}").status_code == 404
+    assert (
+        member.client.delete(f"/api/v1{_photo_path(member, trio['photos'][0])}").status_code == 403
+    )
+    assert member.get(_post_path(member, trio)).json() == trio

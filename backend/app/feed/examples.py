@@ -132,6 +132,27 @@ FEED_POST: dict[str, Any] = {
     },
 }
 
+# API-034 응답
+PHOTO: dict[str, Any] = FEED_POST["photos"][0]
+
+# API-033 응답
+PHOTOS: dict[str, Any] = {"items": [PHOTO], "next_cursor": None}
+
+# API-036 요청
+PHOTO_UPDATE: dict[str, Any] = {"comment": "첫눈 오는 날", "taken_on": "2026-12-17"}
+
+# API-036 응답
+UPDATED_PHOTO: dict[str, Any] = PHOTO | PHOTO_UPDATE | {"taken_source": "user"}
+
+# API-084 응답
+FEED_MONTHS: dict[str, Any] = {
+    "items": [{"month": "2026-12", "post_count": 12, "photo_count": 31}],
+    "next_cursor": None,
+}
+
+# API-038 요청
+ACTIVITY_LINK: dict[str, Any] = {"activity_id": "0193a1b2-0051-7000-8000-000000000051"}
+
 # API-086 요청
 FEED_POST_UPDATE: dict[str, Any] = {
     "content": "첫눈 오는 날 공원",
