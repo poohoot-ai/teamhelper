@@ -37,6 +37,9 @@ export type FeedPostUpdate = {
   update_linked_activity?: boolean;
 };
 
+/** 월별 개수 (6.29). 기록이 있는 달만 최신순으로 온다 */
+export type FeedMonth = { month: string; post_count: number; photo_count: number };
+
 type FeedPage = { items: FeedPost[]; next_cursor: string | null };
 
 const PAGE_SIZE = 12; // 4열·3열 그리드에서 모두 줄이 맞는 수
@@ -52,6 +55,9 @@ export function fetchFeed(petId: string, month: string, cursor: string | null) {
   if (cursor) query.set("cursor", cursor);
   return api<FeedPage>(`/pets/${petId}/feed?${query}`);
 }
+
+/** 피드 월별 개수 (API-084) */
+export const fetchMonths = (petId: string) => api<{ items: FeedMonth[]; next_cursor: null }>(`/pets/${petId}/feed/months`);
 
 /** 게시물 1개 (API-085) */
 export const fetchPost = (petId: string, postId: string) =>
@@ -70,6 +76,18 @@ export const deletePost = (petId: string, postId: string, deleteActivity: boolea
   api<void>(`/pets/${petId}/feed-posts/${postId}${deleteActivity === null ? "" : `?delete_activity=${deleteActivity}`}`, {
     method: "DELETE",
   });
+
+/** 사진 촬영일 수정 (API-036). null이면 지운다. 활동일은 바뀌지 않는다 */
+export const updateTakenOn = (petId: string, photoId: string, takenOn: string | null) =>
+  api<Photo>(`/pets/${petId}/photos/${photoId}`, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ taken_on: takenOn }),
+  });
+
+/** 사진 1장 삭제 (API-037). 마지막 사진이고 글도 없으면 서버가 게시물을 함께 지운다 */
+export const deletePhoto = (petId: string, photoId: string) =>
+  api<void>(`/pets/${petId}/photos/${photoId}`, { method: "DELETE" });
 
 /** 같은 게시물은 새 값으로 바꾸고 서버와 같은 순서(활동일 최신순, 같으면 나중에 저장한 것 먼저)로 둔다 */
 export function mergePosts(posts: FeedPost[], incoming: FeedPost[]) {

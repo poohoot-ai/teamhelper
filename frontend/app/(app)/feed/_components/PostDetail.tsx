@@ -7,10 +7,10 @@ import { Tag } from "../../../_components/ui";
 import { useSession } from "../../../_lib/session";
 import { calendarHref, fmtDate } from "../../../_mock/data";
 import styles from "../feed.module.css";
-import { deletePost, errorText, isNotFound, kstDate, updatePost, type FeedPost, type FeedPostUpdate } from "../_lib/feed";
+import { deletePhoto, deletePost, errorText, fetchPost, isNotFound, kstDate, updatePost, updateTakenOn, type FeedPost, type FeedPostUpdate } from "../_lib/feed";
 import { PhotoCarousel } from "./PhotoCarousel";
 
-export type View = "detail" | "edit" | "date" | "delete";
+export type View = "detail" | "edit" | "date" | "photo" | "delete";
 
 const MAX_TEXT = 2000;
 const MAX_TAGS = 10;
@@ -35,13 +35,14 @@ type Props = {
   onClose: () => void;
 };
 
-/** 게시물 상세: 왼쪽에 사진, 오른쪽에 글과 기록 정보. 조회, 글·태그·활동일 수정, 게시물 삭제 (FR-029, FR-031~FR-034) */
+/** 게시물 상세: 왼쪽에 사진, 오른쪽에 글과 기록 정보. 조회, 글·태그·활동일·촬영일 수정, 사진 1장과 게시물 삭제 (FR-029, FR-031~FR-034) */
 export function PostDetail({ post, petName, view, setView, onChanged, onDeleted, onClose }: Props) {
   const petId = useSession().me.pet_id!; // 미등록 계정은 AppShell이 먼저 걸러 준다
   const [index, setIndex] = useState(0);
   const [text, setText] = useState("");
   const [tags, setTags] = useState("");
   const [date, setDate] = useState("");
+  const [takenOn, setTakenOn] = useState("");
   const [removeActivity, setRemoveActivity] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
@@ -49,6 +50,7 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
 
   const { activity, photos } = post;
   const photo = photos.at(index);
+  const onlyPhoto = photos.length === 1 && !post.content; // 지우면 빈 게시물이 되므로 게시물 삭제만 제공한다
 
   const go = (next: View) => {
     setError("");
@@ -59,6 +61,7 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
     setText(post.content ?? "");
     setTags(post.tags.join(", "));
     setDate(post.activity_date);
+    setTakenOn(photo?.taken_on ?? "");
     go("edit");
   };
 
@@ -75,17 +78,51 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
     if (nextTags.join() !== post.tags.join()) changes.tags = nextTags;
     if (dateChanged) changes.activity_date = date;
     if (withActivity !== null) changes.update_linked_activity = withActivity;
-    if (Object.keys(changes).length === 0) return go("detail");
+    const postChanged = Object.keys(changes).length > 0;
+    const takenChanged = photo !== undefined && takenOn !== (photo.taken_on ?? "");
+    if (!postChanged && !takenChanged) return go("detail");
 
     setBusy(true);
     setError("");
+    let saved = post; // 촬영일만 저장되고 게시물 수정이 실패해도 저장된 값은 화면에 반영한다
     try {
-      onChanged(await updatePost(petId, post.id, changes));
+      if (takenChanged) {
+        const updated = await updateTakenOn(petId, photo.id, takenOn || null);
+        saved = { ...post, photos: photos.map((p) => (p.id === updated.id ? updated : p)) };
+      }
+      if (postChanged) saved = await updatePost(petId, post.id, changes);
       setMessage(
         withActivity ? "게시물과 활동 날짜를 함께 바꿨어요." : withActivity === false ? "게시물 날짜만 바꿨어요. 활동 날짜는 그대로예요." : "수정했어요.",
       );
       go("detail");
     } catch (e) {
+      setError(saved === post ? errorText(e) : `촬영일은 바꿨지만 나머지는 저장하지 못했어요. ${errorText(e)}`);
+    } finally {
+      if (saved !== post) onChanged(saved);
+      setBusy(false);
+    }
+  };
+
+  const removePhoto = async () => {
+    if (!photo) return;
+    setBusy(true);
+    setError("");
+    try {
+      await deletePhoto(petId, photo.id).catch((e) => {
+        if (!isNotFound(e)) throw e; // 다른 탭에서 이미 지웠을 수 있어 아래에서 확인한다
+      });
+      // 다른 탭에서 글이나 사진을 바꿨을 수 있으므로 남은 내용은 서버에서 다시 받는다
+      const fresh = await fetchPost(petId, post.id);
+      if (fresh.photos.some((p) => p.id === photo.id)) {
+        setError("사진을 삭제하지 못했어요. 잠시 뒤 다시 시도해 주세요.");
+        return;
+      }
+      setIndex(Math.max(0, Math.min(index, fresh.photos.length - 1)));
+      onChanged(fresh);
+      setMessage("사진 1장을 삭제했어요.");
+      go("detail");
+    } catch (e) {
+      if (isNotFound(e)) return onDeleted(post.id); // 빈 게시물이 되어 함께 지워졌다
       setError(errorText(e));
     } finally {
       setBusy(false);
@@ -182,6 +219,13 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
                 <label htmlFor="post-date">활동일</label>
                 <input id="post-date" className="input" type="date" required max={kstDate()} value={date} onChange={(e) => setDate(e.target.value)} />
               </div>
+              {photo && (
+                <div className="field">
+                  <label htmlFor="photo-taken-on">{photos.length > 1 ? `${index + 1}번째 사진의 촬영일` : "촬영일"} (선택)</label>
+                  <input id="photo-taken-on" className="input" type="date" max={kstDate()} value={takenOn} onChange={(e) => setTakenOn(e.target.value)} />
+                  <span className="help">참고값이에요. 촬영일을 바꿔도 활동일은 그대로예요.</span>
+                </div>
+              )}
               <div className="row">
                 <button className="btn btn-primary" type="submit" disabled={!canSave}>
                   {busy ? "저장하는 중" : "저장하기"}
@@ -215,7 +259,7 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
             </div>
           )}
 
-          {(view === "detail" || view === "delete") && (
+          {(view === "detail" || view === "photo" || view === "delete") && (
             <>
               {/* 글만 있는 게시물은 왼쪽 종이에 이미 글이 보인다 */}
               {photo &&
@@ -271,6 +315,25 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
             </>
           )}
 
+          {view === "photo" && (
+            <div className="notice">
+              <Icon name="info" />
+              <div className="stack" style={{ gap: "var(--space-2)" }}>
+                <span>
+                  {photos.length > 1 ? `${index + 1}번째 사진을` : "이 사진을"} 삭제할까요? 글, 다른 사진, 연결된 활동과 건강 기록은 그대로 남아요. 이미 내려받은 앨범 파일은 지울 수 없어요.
+                </span>
+                <div className="row">
+                  <button className="btn btn-danger is-filled btn-sm" type="button" disabled={busy} onClick={removePhoto}>
+                    {busy ? "삭제하는 중" : "사진 삭제하기"}
+                  </button>
+                  <button className="btn btn-ghost btn-sm" type="button" disabled={busy} onClick={() => go("detail")}>
+                    취소
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
           {view === "delete" && (
             <div className="notice">
               <Icon name="info" />
@@ -311,6 +374,11 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
             <button className="btn btn-secondary btn-sm" type="button" onClick={openEdit}>
               <Icon name="pencil" size={16} /> 수정하기
             </button>
+            {photo && !onlyPhoto && (
+              <button className="btn btn-outline btn-sm" type="button" onClick={() => go("photo")}>
+                이 사진 삭제
+              </button>
+            )}
             <button
               className="btn btn-danger btn-sm"
               type="button"

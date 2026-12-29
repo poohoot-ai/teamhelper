@@ -10,7 +10,9 @@ import { fetchPet } from "../account/pets/_lib/pets";
 import { PostTile, tileId } from "./_components/PostTile";
 import { PostViewer } from "./_components/PostViewer";
 import styles from "./feed.module.css";
-import { errorText, fetchFeed, fetchPost, isNotFound, kstDate, mergePosts, type FeedPost } from "./_lib/feed";
+import { errorText, fetchFeed, fetchMonths, fetchPost, isNotFound, kstDate, mergePosts, type FeedMonth, type FeedPost } from "./_lib/feed";
+
+const monthLabel = (month: string) => `${month.slice(0, 4)}년 ${Number(month.slice(5))}월`;
 
 /** 통합 피드: 사진과 기록을 최신순 그리드로 보고, 누르면 상세 창이 열린다 (FR-028~FR-038) */
 export default function FeedPage({ searchParams }: { searchParams: SearchParams }) {
@@ -18,6 +20,7 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
   const petId = useSession().me.pet_id!; // 미등록 계정은 AppShell이 먼저 걸러 준다
   const [petName, setPetName] = useState<string | null>(null);
   const [month, setMonth] = useState(""); // 빈 값 = 전체 기간
+  const [months, setMonths] = useState<FeedMonth[] | null>(null); // null = 개수를 모른다. 달을 직접 고르게 한다
   const [posts, setPosts] = useState<FeedPost[] | null>(null); // null = 불러오는 중
   const [cursor, setCursor] = useState<string | null>(null);
   const [loadingMore, setLoadingMore] = useState(false);
@@ -43,6 +46,15 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
   }, [petId, month]);
 
   useEffect(load, [load]);
+
+  const loadMonths = useCallback(() => {
+    fetchMonths(petId).then(
+      (page) => setMonths(page.items),
+      () => setMonths(null), // 개수가 없어도 피드는 볼 수 있다
+    );
+  }, [petId]);
+
+  useEffect(loadMonths, [loadMonths]);
 
   useEffect(() => {
     fetchPet().then(
@@ -97,11 +109,19 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
     setOpen((prev) => (prev?.id === post.id ? post : prev));
     // 활동일이 고른 달을 벗어나면 목록에서 뺀다
     setPosts((prev) => prev && mergePosts(prev, [post]).filter((p) => p.activity_date.startsWith(month)));
+    loadMonths();
   };
 
   const deleted = (id: string) => {
     setOpen((prev) => (prev?.id === id ? null : prev));
     setPosts((prev) => prev && prev.filter((p) => p.id !== id));
+    loadMonths();
+  };
+
+  const total = months?.filter((m) => m.month.startsWith(month)).reduce((sum, m) => sum + m.post_count, 0);
+  const countText = (shown: number) => {
+    if (!cursor) return `게시물 ${shown}개`;
+    return total === undefined ? `게시물 ${shown}개까지 보는 중` : `게시물 ${total}개 중 ${shown}개`;
   };
 
   return (
@@ -125,21 +145,34 @@ export default function FeedPage({ searchParams }: { searchParams: SearchParams 
 
       <div className="row between" style={{ marginBottom: "var(--space-3)" }}>
         <span className="muted small num" role="status">
-          {posts ? `최신순 · 게시물 ${posts.length}개${cursor ? "까지 보는 중" : ""}` : error ? "" : "불러오는 중이에요"}
+          {posts ? `최신순 · ${countText(posts.length)}` : error ? "" : "불러오는 중이에요"}
         </span>
         <div className="row">
           <label htmlFor="feed-month" className="small">
             기간
           </label>
-          <input
-            id="feed-month"
-            className="input"
-            style={{ width: "auto" }}
-            type="month"
-            max={kstDate().slice(0, 7)}
-            value={month}
-            onChange={(e) => setMonth(e.target.value)}
-          />
+          {months ? (
+            <select id="feed-month" className="input" style={{ width: "auto" }} value={month} onChange={(e) => setMonth(e.target.value)}>
+              <option value="">전체 기간</option>
+              {/* 보던 달의 마지막 게시물을 지우거나 옮겨도 고른 달은 남겨 둔다 */}
+              {month && !months.some((m) => m.month === month) && <option value={month}>{monthLabel(month)} (0개)</option>}
+              {months.map((m) => (
+                <option key={m.month} value={m.month}>
+                  {monthLabel(m.month)} ({m.post_count}개)
+                </option>
+              ))}
+            </select>
+          ) : (
+            <input
+              id="feed-month"
+              className="input"
+              style={{ width: "auto" }}
+              type="month"
+              max={kstDate().slice(0, 7)}
+              value={month}
+              onChange={(e) => setMonth(e.target.value)}
+            />
+          )}
           {month && (
             <button className="btn btn-ghost btn-sm" type="button" onClick={() => setMonth("")}>
               전체 기간
