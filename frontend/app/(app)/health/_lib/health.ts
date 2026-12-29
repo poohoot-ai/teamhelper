@@ -103,12 +103,6 @@ export const noteTypeLabel: Record<NoteType, string> = { symptom: "증상", medi
 export const itemLabel: Record<MedicalItem["category"], string> = { test: "검사", prescription: "처방", vaccination: "접종", finding: "소견" };
 export const entryMethodLabel: Record<MedicalVisit["entry_method"], string> = { extracted: "문서에서 읽음", manual: "직접 입력" };
 
-/**
- * 건강 프로필 조회·저장(API-041, 042)과 몸무게·건강 메모·진료 기록의 수정·삭제(API-044, 045, 047, 048, 050, 051)가
- * 아직 백엔드에 없다. 그동안 화면에서 숨기고, dev에 들어오면 이 값과 쓰는 곳의 조건을 지운다.
- */
-export const EDIT_API_READY: boolean = false;
-
 type Page<T> = { items: T[]; next_cursor: string | null };
 
 const json = { "Content-Type": "application/json" };
@@ -116,6 +110,7 @@ const send = <T>(method: "PUT" | "PATCH", path: string, body: object) =>
   api<T>(path, { method, headers: json, body: JSON.stringify(body) });
 const remove = (path: string) => api<void>(path, { method: "DELETE" });
 
+/** 건강 프로필 (API-041). 저장한 적이 없으면 모든 값이 null이다 */
 export const fetchProfile = (petId: string) => api<HealthProfile>(`/pets/${petId}/health-profile`);
 /** 건강 프로필 전체를 저장한다 (API-042) */
 export const saveProfile = (petId: string, profile: HealthProfile) => send<HealthProfile>("PUT", `/pets/${petId}/health-profile`, profile);

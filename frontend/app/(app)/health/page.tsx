@@ -14,7 +14,6 @@ import {
   deleteNote,
   deleteVisit,
   deleteWeight,
-  EDIT_API_READY,
   entryMethodLabel,
   fetchNotes,
   fetchProfile,
@@ -40,7 +39,7 @@ type Records = {
   notes: HealthNote[]; // 최신순
   notesCursor: string | null;
   visits: MedicalVisit[]; // 최신순
-  profile: HealthProfile | null; // null = 프로필 API가 아직 없음
+  profile: HealthProfile;
 };
 type Editing = { title: string; fields: Field[]; save: (v: Record<string, string>) => Promise<void> };
 type Deleting = { what: string; note: string; run: () => Promise<void> };
@@ -65,7 +64,7 @@ async function fetchRecords(petId: string): Promise<Records> {
     fetchWeights(petId),
     fetchNotes(petId, null),
     fetchVisits(petId),
-    EDIT_API_READY ? fetchProfile(petId) : null,
+    fetchProfile(petId),
   ]);
   return { weights, notes: notes.items, notesCursor: notes.next_cursor, visits, profile };
 }
@@ -117,13 +116,6 @@ export default function HealthPage() {
         </p>
       ) : (
         <div className="stack-lg">
-          {!EDIT_API_READY && (
-            <div className="notice">
-              <Icon name="info" />
-              <span>건강 프로필과 기록 수정·삭제는 준비 중이에요. 지금은 저장한 기록을 볼 수 있어요.</span>
-            </div>
-          )}
-
           <WeightSection
             weights={records.weights}
             visits={records.visits}
@@ -152,21 +144,19 @@ export default function HealthPage() {
             }
           />
 
-          {records.profile && (
-            <ProfileSection
-              profile={records.profile}
-              onEdit={(profile) =>
-                setEditing({
-                  title: "건강 프로필 수정",
-                  fields: profileFields(profile),
-                  save: async (v) => {
-                    const next = await saveProfile(petId, toProfile(v));
-                    change(() => ({ profile: next }));
-                  },
-                })
-              }
-            />
-          )}
+          <ProfileSection
+            profile={records.profile}
+            onEdit={(profile) =>
+              setEditing({
+                title: "건강 프로필 수정",
+                fields: profileFields(profile),
+                save: async (v) => {
+                  const next = await saveProfile(petId, toProfile(v));
+                  change(() => ({ profile: next }));
+                },
+              })
+            }
+          />
 
           <section className="card">
             <div className="seg" role="group" aria-label="기록 종류" style={{ marginBottom: "var(--space-3)" }}>
@@ -270,7 +260,6 @@ export default function HealthPage() {
 }
 
 function RowActions({ what, onEdit, onDelete }: { what: string; onEdit: () => void; onDelete: () => void }) {
-  if (!EDIT_API_READY) return null;
   return (
     <div className="row" style={{ flexWrap: "nowrap", gap: 0, justifyContent: "flex-end" }}>
       <button className="icon-btn" type="button" aria-label={`${what} 수정`} onClick={onEdit}>
@@ -340,11 +329,9 @@ function WeightSection({
                 <th>측정일</th>
                 <th>몸무게</th>
                 <th>입력 출처</th>
-                {EDIT_API_READY && (
-                  <th>
-                    <span className="sr-only">관리</span>
-                  </th>
-                )}
+                <th>
+                  <span className="sr-only">관리</span>
+                </th>
               </tr>
             </thead>
             <tbody>
@@ -353,11 +340,9 @@ function WeightSection({
                   <td>{fmtDate(w.measured_on, true)}</td>
                   <td className="num">{w.weight_kg} kg</td>
                   <td className="muted small">{sourceLabel(w)}</td>
-                  {EDIT_API_READY && (
-                    <td>
-                      <RowActions what={`${fmtDate(w.measured_on)} 몸무게`} onEdit={() => onEdit(w)} onDelete={() => onDelete(w)} />
-                    </td>
-                  )}
+                  <td>
+                    <RowActions what={`${fmtDate(w.measured_on)} 몸무게`} onEdit={() => onEdit(w)} onDelete={() => onDelete(w)} />
+                  </td>
                 </tr>
               ))}
             </tbody>
