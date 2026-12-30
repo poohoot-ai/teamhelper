@@ -278,3 +278,24 @@ def test_too_many_messages(member: Member, monkeypatch: pytest.MonkeyPatch):
     response = member.post(f"/conversations/{talk}/messages", body)
     assert response.status_code == 429
     assert response.headers["Retry-After"] == "60"
+
+
+@pytest.mark.parametrize(("text", "duration"), [
+    ("오늘 저녁에 40분 산책했어", "40분"),
+    ("어제 산책을 1시간 20분 했어", "1시간 20분"),
+    ("오늘 저녁에 산책했어", None),
+    ("오늘 저녁 6시 40분 산책했어", None),
+    ("40분 전에 산책했어", None),
+    ("병원에서 40분 기다렸어. 산책했어", None),
+])
+def test_walk_duration_only_when_given(text: str, duration: str | None, member: Member, db: Session) -> None:
+    reply = member.say(member.talk(), text)
+    walk, = [a for a in _rows(db, Activity, member) if a.activity_type == "walk"]
+    assert walk.description == duration
+    assert ("follow_up" in _kinds(reply)) == (duration is None)
+
+
+@pytest.mark.parametrize("text", ["40분 산책 안 했어", "내일 40분 산책할 거야", "옆집 개가 40분 산책했어"])
+def test_duration_does_not_make_a_walk_true(text: str, member: Member, db: Session) -> None:
+    member.say(member.talk(), text)
+    assert not _rows(db, Activity, member)

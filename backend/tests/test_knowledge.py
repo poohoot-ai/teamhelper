@@ -13,7 +13,7 @@ from app.ai.errors import AiUnavailableError
 from app.ai.fakes import FakeEmbedder, fake_ai_services
 from app.ai.provider import get_ai_services
 from app.chat.models import GuidanceEvent
-from app.health.models import HealthNote
+from app.health.models import HealthNote, WeightMeasurement
 from app.knowledge.models import KnowledgeChunk, KnowledgeDocument
 from app.main import app
 from tests.conftest import Member
@@ -167,3 +167,187 @@ def test_search_failure_still_warns_and_saves_records(member: Member, db: Sessio
     assert _count(db, Activity, member) == 1
     assert [card["kind"] for card in _cards(asked)] == ["notice"]
     assert {event.evidence_status for event in _events(db, member)} == {"error"}
+
+
+@pytest.mark.parametrize(("text", "foods", "notes"), [
+    ("포도랑 초콜릿 먹었어", ["포도", "초콜릿"], 2),
+    ("마늘이랑 포도와 초콜렛과 초콜릿을 먹었어", ["마늘", "포도", "초콜릿"], 3),
+    ("양파랑 포도 먹은 것 같아", ["양파", "포도"], 0),
+    ("포도는 안 먹었고 초콜릿만 먹었어", ["초콜릿"], 1),
+    ("옆집 개가 포도를 먹었고 우리 개가 마늘을 먹었어", ["마늘"], 1),
+])
+def test_each_ingested_or_suspected_food_warns_once(
+    member: Member, db: Session, text: str, foods: list[str], notes: int,
+) -> None:
+    talk = member.talk()
+    warnings = [card for card in _cards(member.say(talk, text)) if card["kind"] == "warning"]
+    assert [card["details"][0]["value"] for card in warnings] == foods
+    assert _count(db, HealthNote, member) == notes
+    # 이슈 216에서는 팀의 같은 날·같은 음식 중복 제한을 바꾸지 않는다.
+    assert all(card["kind"] != "warning" for card in _cards(member.say(talk, text)))
+    assert len(_events(db, member)) == len(foods)
+
+
+def test_each_food_question_gets_its_own_reference_without_an_intake(member: Member, db: Session) -> None:
+    for food in ("포도", "초콜릿"):
+        _add(db, food)
+    reply = member.say(member.talk(), "포도랑 초콜릿 먹어도 돼?")
+    assert [card["kind"] for card in _cards(reply)] == ["answer", "answer"]
+    assert [s["title"] for s in reply["assistant_message"]["sources"]] == [
+        "[시험] 포도 자료", "[시험] 초콜릿 자료",
+    ]
+    assert _count(db, Activity, member) == _count(db, HealthNote, member) == 0
+    assert [event.event_type for event in _events(db, member)] == ["food_answer", "food_answer"]
+
+
+@pytest.mark.parametrize(("text", "expected", "notes"), [
+    ("마늘이랑 포도 먹여도 돼?", ["마늘", "포도"], 0),
+    ("포도랑 초콜릿 먹어도 돼?", ["포도", "초콜릿"], 0),
+    ("포도랑 초콜릿을 먹었어", ["포도", "초콜릿"], 2),
+    ("초콜릿과 포도를 먹은 것 같아", ["초콜릿", "포도"], 0),
+])
+def test_each_builtin_food_reference_matches_its_card(
+    member: Member, db: Session, text: str, expected: list[str], notes: int,
+) -> None:
+    from uuid import uuid4
+
+    talk = member.talk()
+    key = uuid4()
+    reply = member.say(talk, text, key)
+    assert member.say(talk, text, key) == reply
+    message = reply["assistant_message"]
+    items = [c for c in _cards(reply) if c["kind"] in ("warning", "answer")]
+    assert len(items) == len(expected)
+    for subject, item in zip(expected, items, strict=True):
+        details = {entry["label"]: entry["value"] for entry in item["details"]}
+        assert subject in item["title"] or details["먹은 것"] == subject
+        assert details["출처 기관"] == "ASPCA"
+        assert details["출처 주소"].startswith("https://www.aspca.org/")
+        assert {
+            "source_url": details["출처 주소"], "title": details["출처 제목"],
+            "source_updated_on": details["자료 기준일"], "source_org": details["출처 기관"],
+        } in message["sources"]
+        if subject == "포도":
+            assert "신장" in item["body"] and details["원문 날짜"] == "미표기"
+        if subject == "초콜릿":
+            assert "초콜릿" in item["body"]
+            assert details["원문 날짜"] == details["자료 기준일"] == "2022-01-10"
+    assert _count(db, HealthNote, member) == notes
+    assert _count(db, Activity, member) == 0
+    assert len(_events(db, member)) == len(expected)
+    fetched = member.get(f"/conversations/{talk}/messages").json()["items"][0]
+    assert fetched["cards"] == message["cards"] and fetched["sources"] == message["sources"]
+
+
+def test_disease_explained_but_not_diagnosed(member: Member, db: Session) -> None:
+    talk = member.talk()
+    message = member.say(talk, "슬개골 탈구가 뭐야?")["assistant_message"]
+    answer, = message["cards"]
+    source, = message["sources"]
+    details = {entry["label"]: entry["value"] for entry in answer["details"]}
+    assert "무릎뼈" in answer["body"]
+    assert source["source_org"] == details["출처 기관"] == "American College of Veterinary Surgeons"
+    assert source["source_url"] == "https://www.acvs.org/small-animal/patellar-luxations/"
+    assert details["원문 날짜"] == "미표기" and details["자료 기준일"] == "2026-12-28"
+    advice = member.say(talk, "우리 개가 그 병이야?")["assistant_message"]
+    assert not advice["sources"] and any("수의사" in card["title"] for card in advice["cards"])
+    assert _count(db, Activity, member) == _count(db, HealthNote, member) == 0
+
+
+def test_source_failure_keeps_warning_or_walk(
+    member: Member, db: Session, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from app.knowledge import public_sources as public
+
+    def broken(*args: object) -> None:
+        raise ValueError("unavailable")
+
+    monkeypatch.setattr(public, "lookup", broken)
+    talk = member.talk()
+    for text, expected in (("초코가 포도를 먹은 것 같아", "warning"), ("산책했어. 당뇨 증상은?", "notice")):
+        message = member.say(talk, text)["assistant_message"]
+        assert any(card["kind"] == expected for card in message["cards"])
+        assert not message["sources"]
+    assert _count(db, Activity, member) == 1 and _count(db, HealthNote, member) == 0
+
+
+def test_medication_chat_replay_and_time_change(
+    member: Member, db: Session,
+) -> None:
+    from datetime import time
+    from uuid import uuid4
+
+    from app.schedules.models import Schedule
+
+    talk = member.talk()
+    for text, expected in (
+        ("초코가 약을 처방받았어", time(6)),
+        ("초코 약 알림을 오후 7시 30분으로 바꿔줘", time(19, 30)),
+        ("초코 약 알림을 13시 75분으로 바꿔줘", time(19, 30)),
+    ):
+        key = uuid4()
+        reply = member.say(talk, text, key)
+        assert member.say(talk, text, key) == reply
+        assert [card["kind"] for card in _cards(reply)] == ["notice"]
+        db.expire_all()
+        row, = db.scalars(select(Schedule).where(Schedule.pet_id == member.pet_id))
+        assert row.start_time == expected and row.rrule == "FREQ=DAILY"
+        assert _count(db, HealthNote, member) == 0
+
+
+@pytest.mark.parametrize(("text", "notice"), [
+    ("우리 개가 슬개골 탈구야?", "수의사와 상담"),
+    ("우리 강아지도 당뇨인가요?", "수의사와 상담"),
+    ("강아지 아토피 증상은 뭐야?", "검토 자료"),
+    ("고양이의 호흡기 질환을 알려줘", "검토 자료"),
+])
+def test_diagnosis_and_unknown_topic_do_not_create_records(
+    member: Member, db: Session, text: str, notice: str,
+) -> None:
+    message = member.say(member.talk(), text)["assistant_message"]
+    card, = message["cards"]
+    assert card["kind"] == "notice" and notice in card["title"] and not message["sources"]
+    assert _count(db, HealthNote, member) == _count(db, Activity, member) == 0
+
+
+@pytest.mark.parametrize("text", [
+    "초코 약 먹어야 하는 건가요",
+    "우리 강아지 약 먹여야 하는 걸까",
+    "초코에게 투약이 필요한지 궁금해",
+    "초코 약 먹었는지 알고 싶어",
+    "초코 복약 알림을 오후 7시로 설정하지 마",
+    "초코 약 먹어야 하는지 궁금해. 기침했어.",
+    "오늘 병원 다녀왔어. 초코 약 먹어야 하는 건가요",
+])
+def test_medication_questions_are_not_doses(
+    member: Member, db: Session, text: str,
+) -> None:
+    from app.schedules.models import Schedule
+    from uuid import uuid4
+
+    talk, key = member.talk(), uuid4()
+    first = member.say(talk, text, key)
+    assert member.say(talk, text, key) == first
+    db.expire_all()
+    notes = db.scalars(select(HealthNote).where(HealthNote.pet_id == member.pet_id)).all()
+    assert [row.note_type for row in notes] == (["symptom"] if "기침" in text else [])
+    assert _count(db, Activity, member) == int("다녀왔어" in text)
+    assert _count(db, Schedule, member) == 0
+    if text == "초코 약 먹어야 하는 건가요":
+        assert any("수의사" in c["title"] for c in _cards(first))
+
+
+@pytest.mark.parametrize("text", [
+    "초코 약 먹었어", "초코 약 먹였어", "초코 투약 완료",
+    "초코 약 먹였고 몸무게는 4.2kg이야.",
+])
+def test_explicit_dose_remains_a_note(member: Member, db: Session, text: str) -> None:
+    from app.schedules.models import Schedule
+
+    member.say(member.talk(), text)
+    db.expire_all()
+    notes = db.scalars(select(HealthNote).where(HealthNote.pet_id == member.pet_id)).all()
+    assert [row.note_type for row in notes] == ["medication"]
+    assert _count(db, Schedule, member) == 0
+    measurements = db.scalars(select(WeightMeasurement).where(WeightMeasurement.pet_id == member.pet_id))
+    assert [str(row.weight_kg) for row in measurements] == (["4.20"] if "몸무게" in text else [])

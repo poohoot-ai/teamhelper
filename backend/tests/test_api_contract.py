@@ -9,11 +9,19 @@ client = TestClient(app, follow_redirects=False)
 
 def test_openapi_matches_contract():
     schema = client.get("/openapi.json").json()
+    base = "/api/v1/notifications/medication"
+    medication = {
+        (path, method) for path, methods in schema["paths"].items()
+        if path == base or path.startswith(base + "/")
+        for method in methods
+    }
+    assert medication == {(base, "get"), (base + "/{id}/read", "patch"), (base + "/{id}", "delete")}
     operations = [
         operation
         for path, methods in schema["paths"].items()
         if path.startswith("/api/v1")
-        for operation in methods.values()
+        for method, operation in methods.items()
+        if (path, method) not in medication
     ]
     expected = {"003", "004", "005", "006", "007", "016", "017", "020", "024", "025"}
     expected |= {"032", "035", "043", "046", "075", "083", "085", "086", "087", "092", "093"}
@@ -21,6 +29,6 @@ def test_openapi_matches_contract():
     assert len(operations) == len(expected)
     for api_id in expected:
         assert any(f"(API-{api_id})" in operation["summary"] for operation in operations)
-    for operation in operations:
+    for operation in operations + [schema["paths"][p][m] for p, m in medication]:
         assert not operation["summary"].startswith("[stub]")
         assert "422" not in operation["responses"]

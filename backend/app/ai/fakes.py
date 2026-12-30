@@ -12,6 +12,8 @@ from typing import Literal
 
 from PIL import Image
 
+from app.ai.extraction import emergency, questions
+from app.ai.extraction.safety import examine
 from app.ai.interfaces import EMBEDDING_DIMENSIONS, PHOTOS_PER_REVIEW, AiServices
 from app.ai.schemas import (
     ActivityType,
@@ -19,7 +21,6 @@ from app.ai.schemas import (
     ExtractedHealthNote,
     ExtractedMedicalItem,
     ExtractedWeight,
-    KnowledgeQuestion,
     MaskedDocumentImage,
     MaskingResult,
     MedicalExtraction,
@@ -47,7 +48,6 @@ _NOTES: dict[str, Literal["symptom", "medication"]] = {
     "투약": "medication",
 }
 _TIMES: dict[str, TimeOfDay] = {"아침": "morning", "오후": "afternoon", "저녁": "evening"}
-_FOODS = ("포도", "초콜릿", "양파")
 _NUMBER = r"(\d+(?:\.\d+)?)"
 _WEIGHT = re.compile(_NUMBER + r"\s*(kg|킬로|키로|그램|g)", re.IGNORECASE)
 _BARE_NUMBER = re.compile(_NUMBER + r"(?![\d.]*\s*(?:분|시간|시|번|마리|살|개월|일|월|년|장))")
@@ -67,6 +67,25 @@ def _weight(text: str, pet_name: str, day: date | None) -> ExtractedWeight | Non
     return None
 
 
+_DURATION = re.compile(r"[1-9]\d?\s*시간(?:\s*[1-5]?\d\s*분)?|[1-9]\d{0,2}\s*분")
+
+
+def _walk_duration(text: str) -> str | None:
+    """명시된 산책 소요 시간만 남긴다. 6시 40분과 40분 전은 소요 시간이 아니다."""
+    found = []
+    for match in _DURATION.finditer(text):
+        before, after = text[:match.start()], text[match.end():]
+        if re.search(r"(?:\d\s*시|[:\d.])\s*$", before):
+            continue
+        if re.match(r"\s*(?:전|뒤|후|에|쯤에|마다)", after):
+            continue
+        if re.match(r"\s*(?:동안|가량|정도|간|쯤)?\s*산책", after) or re.search(
+            r"산책(?:을|은|도|만)?\s*$", before
+        ):
+            found.append(match[0])
+    return found[0] if len(found) == 1 else None
+
+
 class FakeRecordExtractor:
     def extract(self, text: str, context: RecordContext) -> RecordExtraction:
         day = None
@@ -75,22 +94,20 @@ class FakeRecordExtractor:
         elif "내일" in text:
             day = context.today + timedelta(days=1)
 
-        # 반려동물 이름이 음식 이름과 같아도 이름은 음식으로 보지 않는다("포도랑 산책했어").
-        without_name = text.replace(context.pet_name, "") if context.pet_name else text
-        food = next((word for word in _FOODS if word in without_name), None)
-        ate = food is not None and "먹었" in text
-        question = None
-        if food and (ate or "?" in text):
-            question = KnowledgeQuestion(category="food", subject=food, ate=ate)
-        if question and not ate:
-            return RecordExtraction(question=question)
+        # 가짜 공급자를 직접 주입한 시험도 동일한 섭취·의심·부정 판정기를 사용한다.
+        exam = examine(text, context.pet_name)
+        if exam.findings:
+            return emergency(exam, text, context).record
+        without_name = re.sub(re.escape(context.pet_name) + r"(?=이|가|은|는|랑|와)", "", text)
+        topics = questions(without_name, ["food", "disease"])
 
         time_of_day = next((value for word, value in _TIMES.items() if word in text), None)
         note_type = next((kind for word, kind in _NOTES.items() if word in text), None)
         result = RecordExtraction(
             activities=[
                 ExtractedActivity(
-                    activity_type=kind, title=title, occurred_on=day, time_of_day=time_of_day
+                    activity_type=kind, title=title, occurred_on=day, time_of_day=time_of_day,
+                    description=_walk_duration(text) if kind == "walk" else None,
                 )
                 for word, (kind, title) in _ACTIVITIES.items()
                 if word in text
@@ -99,12 +116,8 @@ class FakeRecordExtractor:
             if note_type
             else [],
             weight=_weight(text, context.pet_name, day),
-            question=question,
+            questions=topics,
         )
-        if ate:
-            result.health_notes.append(
-                ExtractedHealthNote(note_type="other", content=text, noted_on=day)
-            )
         has_record = bool(result.activities or result.health_notes or result.weight)
         says_how_long = re.search(r"\d+\s*(분|시간)", text) is not None
         result.answers_open_question = context.open_question is not None and (

@@ -14,6 +14,9 @@ from sqlalchemy.orm import Session
 
 from app.activities import service as activities
 from app.activities.models import Activity
+from app.ai.extraction import questions
+from app.ai.extraction.safety import examine
+from app.ai.intent import protected_input
 from app.ai.interfaces import AiServices
 from app.ai.schemas import ExtractedActivity, RecordContext, RecordExtraction
 from app.auth.models import User
@@ -28,6 +31,7 @@ from app.feed import uploads
 from app.feed.models import UploadBatch
 from app.health import service as health
 from app.pets.models import Pet
+from app.schedules.medication import medicate
 
 _UNIT_ANSWER = re.compile(
     r"\s*(?P<unit>kg|킬로그램|킬로|키로|g|그램)\s*(?:이야|이에요|예요|야|요|입니다)?\s*[.!]?\s*",
@@ -41,6 +45,33 @@ class Recorded:
     cards: list[Card] = field(default_factory=list)
     intents: list[str] = field(default_factory=list)
     sources: list[Source] = field(default_factory=list)
+
+
+def _medical_boundary(text: str, pet_name: str) -> str | None:
+    """진료 여부를 묻는 한 문장과 자료 밖의 일반 질문만 따로 안내한다."""
+    value = re.sub(r"\s+", "", text).rstrip("？?.")
+    if re.search(r"[?!。？,.]|산책|미용|다녀왔|처방받|몸무게|체중|먹었|삼켰", value):
+        return None
+    if re.search(r"(?:약(?:을|도)?(?:먹|복용|투여)|투약|복약|복용)", value) and re.search(
+        r"어야|여야|해야|해도|먹어도|될까|건가|는지|궁금|해줄까|하냐|맞아|맞는지", value
+    ):
+        return "투약 기록이나 복약 알림을 만들지 않았어요. 복약이 필요한지는 수의사와 상담해 주세요."
+    if re.search(r"(?:약|복용).*알[람림]", value) and re.search(
+        r"지(?:는|도)?(?:마|말|않)|는지|여부|궁금|냐고|건가|일까|바꾸면안", value
+    ):
+        return "복약 알림은 바꾸지 않았어요. 받은 알림에서 다음 예정 시각을 확인해 주세요."
+    patient = rf"(?:(?:우리|저희|내|제)(?:집)?)?(?:개|강아지|고양이|반려견|반려묘|아이|애|{re.escape(pet_name)})"
+    disease = r"(?:[이그저]병|[가-힣]{0,12}(?:질환|탈구|당뇨병?|염|감기|증후군|질병))"
+    if re.fullmatch(
+        rf"(?:{patient}(?:이|가|는|도|은)?)?(?:혹시)?{disease}"
+        r"(?:에걸린걸까|이야|야|인가요|일까|인가|맞아|이에요|예요|같아|인지알려줘)", value,
+    ) or re.search(r"진단해|처방해|약추천|약(?:을)?얼마나|투약량|약용량", value):
+        return "개별 진단이나 처방, 약의 양은 동물병원에서 수의사와 상담해 주세요."
+    if (re.search(r"증상|질병|질환|질환명|병명|증후군|예방법|증세|징후", value)
+            and re.search(r"[?？]|알려|뭐|무엇|정보|궁금|어떤|설명", text)
+            and not questions(text, ["food", "disease"])):
+        return "이 질문에 맞는 검토 자료를 찾지 못했어요. 증상이 걱정되시면 수의사와 상담해 주세요."
+    return None
 
 
 class Recorder:
@@ -87,15 +118,31 @@ class Recorder:
                 return self._result
 
         target = self._follow_up_target(follow_up)
-        extraction = ai.record_extractor.extract(
-            self._message.content,
-            RecordContext(
-                today=self._today,
-                pet_name=self._pet.name,
-                species=self._pet.species,
-                open_question=follow_up["question"] if follow_up and target else None,
-            ),
+        context = RecordContext(
+            today=self._today,
+            pet_name=self._pet.name,
+            species=self._pet.species,
+            open_question=follow_up["question"] if follow_up and target else None,
         )
+        text = self._message.content
+        # 급한 섭취 경고를 알림 등록이나 질문 안내로 대체하지 않는다.
+        if not examine(text, self._pet.name).findings:
+            reminders = []
+            if re.search(r"약|복용", text):
+                protected_input(text, context)
+                reminders = medicate(
+                    self._session, user=self._user, pet=self._pet, message=self._message,
+                    today=self._today, now=self._now,
+                )
+                self._result.cards.extend(reminders)
+                if reminders and not re.search(
+                    r"산책|병원|미용|체중|몸무게|기침|설사|구토|재채기|먹었|먹였|줬|투약했|복용했|[?？]", text
+                ):
+                    return self._result
+            if not reminders and (advice := _medical_boundary(text, self._pet.name)):
+                self._notice(advice)
+                return self._result
+        extraction = ai.record_extractor.extract(text, context)
         if target and extraction.answers_open_question:
             self._answer_follow_up(target, extraction)
         self._save(extraction, ai)
@@ -157,14 +204,15 @@ class Recorder:
                     is_default_day=weight.measured_on is None,
                     raw_text=self._message.content,
                 )
-        if extraction.question:
+        if extraction.questions:
             self._result.intents.append("question")
+        for topic in extraction.questions:
             guidance = guide(
                 self._session,
                 ai.embedder,
                 pet=self._pet,
                 message=self._message,
-                question=extraction.question,
+                question=topic,
                 today=self._today,
             )
             self._result.cards += guidance.cards

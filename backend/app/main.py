@@ -13,6 +13,7 @@ from app.core.openapi import use_crumbie_openapi
 from app.core.request_log import RequestLogMiddleware, configure_logging
 from app.feed.router import router as feed_router
 from app.health.router import router as health_records_router
+from app.notifications.medication import router as medication_router
 from app.pets.router import router as pets_router
 from app.stats.router import router as stats_router
 from app.worker import Worker
@@ -52,3 +53,4 @@ app.include_router(chat_router)
 app.include_router(feed_router)
 app.include_router(health_records_router)
 app.include_router(stats_router)
+app.include_router(medication_router)

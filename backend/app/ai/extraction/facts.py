@@ -28,7 +28,7 @@ _SPLIT = re.compile(
     r"[,，;\n!。]|(?<!\d)\.|\.(?!\d)|(?<=[?？])|"
     r"\s*(?:그리고|그러나|하지만|그런데|근데|반면에?|반대로)\s*|"
     r"(?<=지만)|(?<=는데)|(?<=같은데)|(?<=갔다가)|(?<=왔다가)|(?<=했다가)|(?<=받았다가)|"
-    r"(?<=[했었았켰갔왔않줬]고)|(?<=먹고)(?!\s*(?:싶|있))|(?<=삼키고)(?!\s*(?:싶|있))|"
+    r"(?<=[했었았켰갔왔않줬]고)|(?<=먹였고)|(?<=먹고)(?!\s*(?:싶|있))|(?<=삼키고)(?!\s*(?:싶|있))|"
     r"(?<=하고나서)|(?<=않고)|(?<=말고)|(?<=아니라)|(?<=아니고)|(?<=같고)|(?<=모르겠고)|"
     r"(?<=[왔갔했]어)\s+(?=아니(?:요|야)?\s)|(?<=[왔갔했]어)\s+(?![가-힣]*\s*아니)|(?<=다녀왔지)\s+"
 )
@@ -59,7 +59,13 @@ _ACTIVITY = re.compile(
 )
 _NOTE = {
     "symptom": re.compile(r"기침|구토|토했|설사|재채기|콧물|발열|열이|혈변|통증|아파|절뚝|긁|식욕|무기력|가려|핥"),
-    "medication": re.compile(r"투약|복약|복용|약(?:을|도)?(?:먹|줬|줌|주|발랐|투여)"),
+    # 약 수령·처방·필요성·알림 요청에는 투약 기록을 남기지 않는다.
+    # 같은 절에서 약과 직접 연결된 완료 진술만 모의·실제 추출 공통으로 인정한다.
+    "medication": re.compile(
+        r"(?:(?:투약|복약|복용|약(?:을|도)?투여)(?:을|도)?(?:했|함|완료)"
+        r"|약(?:을|도|은)?(?:잘|다|방금|직접|벌써|이미){0,3}(?:먹었|먹였|줬|주었|발랐|먹음|먹임|줌))"
+        r"(?:어|어요|다|습니다|음|네|네요|지|고|는데)?[.!~…]*$"
+    ),
     "other": re.compile(r"컨디션|수면|수분|식욕|활력|식사량|음수량|배변|배뇨|기분|건강메모"),
 }
 _PRE = r"(?:[은는을를이가에엔로도만랑와과서]|까지|에서|으로|같이|함께|직접|방금|벌써|이미|무사히|잘|오늘|어제|오전|오후|저녁|아침|점심|조금|한번|두번|[0-9]+(?:분|시간|시|번|km)){0,8}"
@@ -388,9 +394,14 @@ def ground(
         else:
             held = True
     result.health_notes = notes
-    if result.question and result.question.ate and result.question.subject not in (warning_foods or actual_foods):
-        result.question = None
-        held = True
+    warnings = actual_foods if warning_foods is None else warning_foods
+    kept = []
+    for item in result.questions:
+        if item.ate and (item.category != "food" or item.subject not in warnings):
+            held = True
+        elif item not in kept:
+            kept.append(item)
+    result.questions = kept
     if weight := result.weight:
         sources = [part for part in statements if any(
             weight.value == number for number in _numbers(compact(part))

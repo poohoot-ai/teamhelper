@@ -1,6 +1,6 @@
 """#48 · 한 발화에서 분류를 공유하고 필요한 사실만 추출한다.
 
-팀의 RecordExtractor.extract 요청 및 응답은 그대로 둔다.
+기록 후보와 음식별 안내 대상을 분리한다.
 DB·저장·경고 카드와 분리해 동일한 판정기를 사용한다.
 """
 
@@ -28,26 +28,29 @@ _TOPICS = {
 _ASKING = re.compile(r"[?？]|궁금|알려|뭐|어떤|먹어도|먹여도|괜찮|위험|정보|나요|될까|해도돼|증상은")
 
 
-def question(text: str, intents: list[str]) -> KnowledgeQuestion | None:
-    """임베딩에는 이름, 원문, 동적 생성어를 사용하지 않는다."""
+def questions(text: str, intents: list[str]) -> list[KnowledgeQuestion]:
+    """원문 순서대로 정해진 검색어만 반환한다. 질병 주제의 모호성은 그대로 보류한다."""
     phrase = compact(knowledge_span(text) or "")
     if not _ASKING.search(phrase):
-        return None
-    matches = {
-        (category, word.replace("초콜렛", "초콜릿"))
+        return []
+    matches = sorted(
+        (match.start(), category, match[0].replace("초콜렛", "초콜릿"))
         for category, subjects in _TOPICS.items() if category in intents
-        for word in subjects.findall(phrase)
-    }
-    if len(matches) != 1:
-        return None
-    kind, subject = matches.pop()
-    return KnowledgeQuestion(category=kind, subject=subject)
+        for match in subjects.finditer(phrase)
+    )
+    topics = dict.fromkeys((category, word) for _, category, word in matches)
+    if len(topics) > 1 and any(category != "food" for category, _ in topics):
+        return []
+    return [KnowledgeQuestion(category=kind, subject=word) for kind, word in topics]
 
 
 def emergency(exam: Exam, text: str, context: RecordContext) -> Analysis:
     """개별 섭취는 각각 구분한다. 의심 표현 자체를 건강 기록으로 확정하지 않는다."""
     result = Analysis(["food"], subjects=tuple(item.subject for item in exam.findings))
-    result.record.question = KnowledgeQuestion(category="food", subject=result.subjects[0], ate=True)
+    result.record.questions = [
+        KnowledgeQuestion(category="food", subject=subject, ate=True)
+        for subject in result.subjects
+    ]
     actual = {item.subject for item in exam.findings if item.level == "actual"}
     result.record.health_notes = [
         ExtractedHealthNote(note_type="other", content=f"{subject} 섭취")
@@ -110,8 +113,8 @@ class GPTRecordExtractor:
             if ground(result.record, safe, "반려동물", context.today, actual_foods=set()):
                 result.questions.append("누구의 일인지, 실제로 한 일인지 확인해 주세요.")
         if {"food", "disease"}.intersection(plan.intents):
-            result.record.question = question(safe, plan.intents)
-            if not result.record.question:
+            result.record.questions = questions(safe, plan.intents)
+            if not result.record.questions:
                 result.questions.append("일반적인 음식이나 질병 정보를 보려면 주제를 하나만 알려 주세요.")
         if "follow_up" in plan.intents:
             result.questions.append("어떤 활동에 관한 답인지 조금 더 알려 주세요.")
