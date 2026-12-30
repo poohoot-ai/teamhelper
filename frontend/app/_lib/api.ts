@@ -14,6 +14,8 @@ export class ApiError extends Error {
     readonly status: number,
     readonly code: string,
     message: string,
+    /** 어떤 값이 문제인지. 고를 수 있는 후보의 ID가 담겨 오기도 한다 (API 설계서 2.8) */
+    readonly details: { field: string; reason: string }[] = [],
   ) {
     super(message);
   }
@@ -31,11 +33,12 @@ function send(path: string, init: RequestInit) {
 }
 
 async function toError(res: Response) {
-  const body = (await res.json().catch(() => null)) as { error?: { code: string; message: string } } | null;
+  const body = (await res.json().catch(() => null)) as { error?: { code: string; message: string; details?: ApiError["details"] } } | null;
   return new ApiError(
     res.status,
     body?.error?.code ?? "internal_error",
     body?.error?.message ?? "문제가 생겼어요. 잠시 뒤 다시 시도해 주세요.",
+    body?.error?.details,
   );
 }
 
