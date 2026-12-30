@@ -171,6 +171,11 @@ def test_search_failure_still_warns_and_saves_records(member: Member, db: Sessio
 
 @pytest.mark.parametrize(("text", "foods", "notes"), [
     ("포도랑 초콜릿 먹었어", ["포도", "초콜릿"], 2),
+    ("포도, 초콜릿 먹었어", ["포도", "초콜릿"], 2),
+    ("초콜릿, 양파, 마늘 먹었어", ["초콜릿", "양파", "마늘"], 3),
+    ("포도 그리고 초콜릿 먹었어", ["포도", "초콜릿"], 2),
+    ("포도, 초콜릿 먹은 것 같아", ["포도", "초콜릿"], 0),
+    ("포도는 안 먹었고, 초콜릿만 먹었어", ["초콜릿"], 1),
     ("마늘이랑 포도와 초콜렛과 초콜릿을 먹었어", ["마늘", "포도", "초콜릿"], 3),
     ("양파랑 포도 먹은 것 같아", ["양파", "포도"], 0),
     ("포도는 안 먹었고 초콜릿만 먹었어", ["초콜릿"], 1),
@@ -188,10 +193,13 @@ def test_each_ingested_or_suspected_food_warns_once(
     assert len(_events(db, member)) == len(foods)
 
 
-def test_each_food_question_gets_its_own_reference_without_an_intake(member: Member, db: Session) -> None:
+@pytest.mark.parametrize("text", ["포도랑 초콜릿 먹어도 돼?", "포도, 초콜릿 먹어도 돼?", "포도 그리고 초콜릿 먹어도 돼?"])
+def test_each_food_question_gets_its_own_reference_without_an_intake(
+    member: Member, db: Session, text: str,
+) -> None:
     for food in ("포도", "초콜릿"):
         _add(db, food)
-    reply = member.say(member.talk(), "포도랑 초콜릿 먹어도 돼?")
+    reply = member.say(member.talk(), text)
     assert [card["kind"] for card in _cards(reply)] == ["answer", "answer"]
     assert [s["title"] for s in reply["assistant_message"]["sources"]] == [
         "[시험] 포도 자료", "[시험] 초콜릿 자료",
