@@ -164,3 +164,33 @@ MEDICAL_VISIT_CREATE: dict[str, Any] = {
     "activity_id": "0193a1b2-0053-7000-8000-000000000053",
     "document_id": "0193a1b2-0075-7000-8000-000000000075",
 }
+
+# API-041 응답, API-042 요청과 응답
+HEALTH_PROFILE: dict[str, Any] = {
+    "is_neutered": True,
+    "allergy_status": "exists",
+    "allergy_note": "닭고기",
+    "condition_status": None,
+    "condition_note": None,
+}
+
+# API-044 요청
+WEIGHT_UPDATE: dict[str, Any] = {"measured_on": "2026-12-17", "weight_kg": 4.25}
+
+# API-044 응답
+WEIGHT: dict[str, Any] = WEIGHTS["items"][0] | WEIGHT_UPDATE
+
+# API-047 요청
+HEALTH_NOTE_UPDATE: dict[str, Any] = {
+    "content": "산책 후 기침을 세 번 했어요.",
+    "medical_visit_id": "0193a1b2-0071-7000-8000-000000000071",
+}
+
+# API-047 응답
+HEALTH_NOTE: dict[str, Any] = HEALTH_NOTES["items"][0] | HEALTH_NOTE_UPDATE
+
+# API-050 요청
+MEDICAL_VISIT_UPDATE: dict[str, Any] = {
+    "hospital_name": "튼튼동물병원",
+    "summary": "종합백신 2차 접종, 이상 반응 없음",
+}
