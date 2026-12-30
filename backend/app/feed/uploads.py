@@ -66,8 +66,8 @@ def create_upload(
                 width=image.width,
                 height=image.height,
                 size_bytes=len(image.original),
-                taken_on=taken_on,
-                taken_source="user" if taken_on else None,
+                taken_on=taken_on or image.taken_on,
+                taken_source="user" if taken_on else "exif" if image.taken_on else None,
                 posted_at=now,
             )
         )

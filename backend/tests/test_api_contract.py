@@ -20,6 +20,7 @@ def test_openapi_matches_contract():
     expected |= {"019", "028", "029", "030", "031", "070", "071", "072", "073", "074", "089"}
     expected |= {"094", "049", "052", "053", "054", "055", "056", "095"}
     expected |= {"041", "042", "044", "045", "047", "048", "050", "051"}
+    expected |= {"033", "034", "036", "037", "038", "039", "084"}
     assert len(operations) == len(expected)
     for api_id in expected:
         assert any(f"(API-{api_id})" in operation["summary"] for operation in operations)

@@ -8,7 +8,7 @@ from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_vali
 
 from app.core.errors import field_error
 from app.core.schemas import ActivityType, PastDate, Ref, Tags
-from app.feed.examples import CONFIRMATION, FEED_POST_UPDATE
+from app.feed.examples import ACTIVITY_LINK, CONFIRMATION, FEED_POST_UPDATE, PHOTO_UPDATE
 
 PostContent = Annotated[str, StringConstraints(strip_whitespace=True, max_length=2000)]
 
@@ -109,3 +109,28 @@ class FeedPostUpdate(BaseModel):
         if "activity_date" in self.model_fields_set and self.activity_date is None:
             raise field_error("activity_date", "활동일은 비울 수 없어요.")
         return self
+
+
+class FeedMonth(BaseModel):
+    """월별 개수 (6.29)"""
+
+    month: str = Field(description="YYYY-MM")
+    post_count: int
+    photo_count: int
+
+
+class PhotoUpdate(BaseModel):
+    """사진 정보 수정 요청 (API-036). 보낸 필드만 바꾸며 null이면 지운다."""
+
+    model_config = ConfigDict(json_schema_extra={"example": PHOTO_UPDATE})
+
+    comment: Annotated[str, StringConstraints(strip_whitespace=True, max_length=200)] | None = None
+    taken_on: PastDate | None = None
+
+
+class ActivityLink(BaseModel):
+    """활동 연결 요청 (API-038)"""
+
+    model_config = ConfigDict(json_schema_extra={"example": ACTIVITY_LINK})
+
+    activity_id: uuid.UUID
