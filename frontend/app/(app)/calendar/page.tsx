@@ -1,22 +1,29 @@
 "use client";
 
 import Link from "next/link";
-import { use, useState } from "react";
+import { use, useCallback, useEffect, useRef, useState } from "react";
 import { Icon } from "../../_components/Icon";
-import { useMockState } from "../../_components/MockState";
 import { PageHeader } from "../../_components/ui";
-import { TODAY, categories, firstParam, fmtDate, schedules, toDate, toIso, type Category, type SearchParams } from "../../_mock/data";
+import { useSession } from "../../_lib/session";
+import { categories, firstParam, fmtDate, toDate, toIso, type SearchParams } from "../../_mock/data";
+import { errorText, kstDate } from "../feed/_lib/feed";
 import { DayDetail } from "./_components/DayDetail";
+import { USE_MOCK, calendarApi, categoryOf, type CalendarDay } from "./_lib/calendar";
 
+/** 캘린더: 지난 활동과 앞으로의 일정을 월 단위로 본다 (FR-064~FR-068) */
 export default function CalendarPage({ searchParams }: { searchParams: SearchParams }) {
   const params = use(searchParams);
   const date = firstParam(params.date);
-  const initialDate = date && /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : TODAY;
+  const petId = useSession().me.pet_id!; // 미등록 계정은 AppShell이 먼저 걸러 준다
+  const today = kstDate();
+  // 2026-02-31처럼 없는 날짜는 오늘로 본다
+  const initialDate = date && /^\d{4}-\d{2}-\d{2}$/.test(date) && toIso(toDate(date)) === date ? date : today;
 
   const [selected, setSelected] = useState(initialDate);
   const [ym, setYm] = useState(() => ({ y: Number(initialDate.slice(0, 4)), m: Number(initialDate.slice(5, 7)) - 1 }));
-  const { activities: acts, setActivities: setActs } = useMockState();
-  const [plans, setPlans] = useState(schedules);
+  const [days, setDays] = useState<Map<string, CalendarDay> | null>(null); // null = 불러오는 중
+  const [error, setError] = useState("");
+  const request = useRef(0); // 달을 바꾼 뒤 늦게 온 이전 응답을 버린다
 
   const first = new Date(ym.y, ym.m, 1);
   const offset = first.getDay();
@@ -26,6 +33,24 @@ export default function CalendarPage({ searchParams }: { searchParams: SearchPar
     return { date: toIso(d), day: d.getDate(), out: d.getMonth() !== ym.m };
   });
   const monthLabel = `${ym.y}년 ${ym.m + 1}월`;
+  // 앞뒤 달 날짜도 함께 보이므로 달력에 걸친 달을 모두 불러온다
+  const months = [...new Set(cells.map((c) => c.date.slice(0, 7)))].join();
+
+  const load = useCallback(async () => {
+    const id = ++request.current;
+    setError("");
+    try {
+      const loaded = await Promise.all(months.split(",").map((month) => calendarApi.fetchMonth(petId, month)));
+      if (id === request.current) setDays(new Map(loaded.flat().map((d) => [d.date, d])));
+    } catch (e) {
+      if (id === request.current) setError(errorText(e));
+    }
+  }, [petId, months]);
+
+  useEffect(() => {
+    setDays(null);
+    load();
+  }, [load]);
 
   const moveMonth = (by: number) => {
     const d = new Date(ym.y, ym.m + by, 1);
@@ -73,29 +98,44 @@ export default function CalendarPage({ searchParams }: { searchParams: SearchPar
         </div>
       </div>
 
+      {USE_MOCK && (
+        <div className="notice" style={{ marginBottom: "var(--space-3)" }}>
+          <Icon name="info" />
+          <span>일정 서버를 준비하고 있어 예시 데이터를 보여드려요. 여기서 바꾼 내용은 저장되지 않아요.</span>
+        </div>
+      )}
+      {error && (
+        <div className="notice is-danger" role="alert" style={{ marginBottom: "var(--space-3)" }}>
+          <Icon name="info" />
+          <span className="grow">{error}</span>
+          <button className="btn btn-outline btn-sm" type="button" onClick={load}>
+            다시 시도
+          </button>
+        </div>
+      )}
+
       <div className="grid-main">
         <div className="card" style={{ padding: 0, overflow: "hidden" }}>
-          <div className="cal" aria-label={monthLabel}>
+          <div className="cal" aria-label={monthLabel} aria-busy={!days && !error}>
             {"일월화수목금토".split("").map((w) => (
               <div key={w} className="cal-wd">
                 {w}
               </div>
             ))}
             {cells.map((c) => {
-              const done = acts.filter((a) => a.date === c.date);
-              const planned = plans.filter((s) => s.date === c.date);
+              const { activities = [], occurrences = [] } = days?.get(c.date) ?? {};
               const evs = [
-                ...done.map((a) => ({ id: a.id, title: a.title, category: a.category as Category, planned: false })),
-                ...planned.map((s) => ({ id: s.id, title: s.title, category: s.category, planned: true })),
+                ...activities.map((a) => ({ id: a.id, title: a.title, category: categoryOf[a.activity_type], planned: false })),
+                ...occurrences.map((o) => ({ id: o.id, title: o.title, category: categoryOf[o.schedule_type], planned: true })),
               ];
               return (
                 <button
                   key={c.date}
                   type="button"
-                  className={`cal-cell${c.out ? " is-out" : ""}${c.date === TODAY ? " is-today" : ""}${c.date === selected ? " is-selected" : ""}`}
+                  className={`cal-cell${c.out ? " is-out" : ""}${c.date === today ? " is-today" : ""}${c.date === selected ? " is-selected" : ""}`}
                   onClick={() => setSelected(c.date)}
                   aria-pressed={c.date === selected}
-                  aria-label={`${fmtDate(c.date)} 활동 ${done.length}건, 일정 ${planned.length}건`}
+                  aria-label={days ? `${fmtDate(c.date)} 활동 ${activities.length}건, 일정 ${occurrences.length}건` : fmtDate(c.date)}
                 >
                   <span className="cal-num num">{c.day}</span>
                   {evs.slice(0, 3).map((e) => (
@@ -118,12 +158,15 @@ export default function CalendarPage({ searchParams }: { searchParams: SearchPar
 
         <DayDetail
           key={selected}
+          petId={petId}
           date={selected}
-          focusId={selected === toIso(toDate(initialDate)) ? firstParam(params.item) : undefined}
-          activities={acts.filter((a) => a.date === selected)}
-          schedules={plans.filter((s) => s.date === selected)}
-          onActivities={setActs}
-          onSchedules={setPlans}
+          today={today}
+          focusId={selected === initialDate ? firstParam(params.item) : undefined}
+          loaded={!!days}
+          failed={!!error}
+          activities={days?.get(selected)?.activities ?? []}
+          occurrences={days?.get(selected)?.occurrences ?? []}
+          onChanged={load}
         />
       </div>
     </>
