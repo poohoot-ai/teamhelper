@@ -388,9 +388,14 @@ def ground(
         else:
             held = True
     result.health_notes = notes
-    if result.question and result.question.ate and result.question.subject not in (warning_foods or actual_foods):
-        result.question = None
-        held = True
+    warnings = actual_foods if warning_foods is None else warning_foods
+    kept = []
+    for item in result.questions:
+        if item.ate and (item.category != "food" or item.subject not in warnings):
+            held = True
+        elif item not in kept:
+            kept.append(item)
+    result.questions = kept
     if weight := result.weight:
         sources = [part for part in statements if any(
             weight.value == number for number in _numbers(compact(part))

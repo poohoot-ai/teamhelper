@@ -138,7 +138,7 @@ def test_mention_or_prescription_is_not_a_rag_query(category: str, text: str, su
     wire.pending += [_plan(category, tool="route_request")]
     ctx = RecordContext(today=date(2026, 12, 21), pet_name="해피", species="cat")
     view = GPTRecordExtractor("offline-only").analyze(text, ctx)
-    assert not view.record.question and not view.warning and view.questions
+    assert not view.record.questions and not view.warning and view.questions
 
 
 @pytest.mark.parametrize("text", ["사료 10g 줬어", "약물 용량 10g", "몸무게 목표 10kg"])
@@ -332,7 +332,7 @@ def test_public_model_has_no_extra_schedule_fields(wire: _Wire) -> None:
     report = get_ai_services().record_extractor.analyze("산책했어. 몸무게 4.6kg. 내일 병원 예약", _context())
     assert isinstance(report.record, RecordExtraction)
     assert set(report.record.model_dump()) == {
-        "activities", "health_notes", "weight", "question", "answers_open_question"
+        "activities", "health_notes", "weight", "questions", "answers_open_question"
     }
     assert len(report.record.activities) == 1 and report.record.weight.unit == "kg"
     assert len(report.questions) == 1 and "일정" in report.questions[0]
@@ -359,6 +359,27 @@ def test_vet_claim_is_independently_checked(text: str, expected: list[str], wire
 
 @pytest.mark.parametrize("text,subjects,notes", [
     ("포도와 양파를 먹었어", ("포도", "양파"), 2),
+    ("포도, 초콜릿 먹었어", ("포도", "초콜릿"), 2),
+    ("초콜릿, 양파, 마늘 먹었어", ("초콜릿", "양파", "마늘"), 3),
+    ("포도 그리고 초콜릿 먹었어", ("포도", "초콜릿"), 2),
+    ("포도,초콜렛, 그리고 초콜릿을 먹었어", ("포도", "초콜릿"), 2),
+    ("양파，마늘과 포도를 삼켰어", ("양파", "마늘", "포도"), 3),
+    ("포도·양파 및 마늘 먹었어", ("포도", "양파", "마늘"), 3),
+    ("포도 두 알, 초콜릿 1조각, 마늘 한 쪽 먹었어", ("포도", "초콜릿", "마늘"), 3),
+    ("포도 10g 그리고 양파 먹었어", ("포도", "양파"), 2),
+    ("마카다미아, 마늘 먹었어", ("마카다미아", "마늘"), 2),
+    ("아마 마카다미아, 마늘 먹었어", ("마카다미아", "마늘"), 0),
+    ("포도、초콜릿 또 양파 먹었어", ("포도", "초콜릿", "양파"), 3),
+    ("포도/초콜릿 먹었어", ("포도", "초콜릿"), 2),
+    ("포도, 초콜릿 말고 마늘 먹었어", ("마늘",), 1),
+    ("포도, 초콜릿 먹었어. 정정, 포도는 안 먹었어", ("초콜릿",), 1),
+    ("건포도랑 양파, 마늘 먹은 것 같아", ("건포도", "양파", "마늘"), 0),
+    ("포도는 안 먹었고, 초콜릿만 먹었어", ("초콜릿",), 1),
+    ("포도, 초콜릿만 먹었어", ("초콜릿",), 1),
+    ("포도, 양파는 안 먹고 마늘을 먹었어", ("마늘",), 1),
+    ("포도 먹었고, 양파, 마늘은 먹지 않았어", ("포도",), 1),
+    ("포도. 초콜릿 먹었어", ("초콜릿",), 1),
+    ("옆집 개가 포도, 양파 먹었고 우리 개가 마늘을 먹었어", ("마늘",), 1),
     ("포도와 포도를 먹었어", ("포도",), 1),
     ("오늘 초콜렛과 초콜릿을 먹은 듯해", ("초콜릿",), 0),
     ("우리 개가 마늘을 삼켰을지도 몰라", ("마늘",), 0),
@@ -367,6 +388,7 @@ def test_vet_claim_is_independently_checked(text: str, expected: list[str], wire
 def test_distinct_risk_subjects(text: str, subjects: tuple[str, ...], notes: int, wire: _Wire) -> None:
     report = get_ai_services().record_extractor.analyze(text, _context())
     assert report.subjects == subjects and report.warning
+    assert tuple(q.subject for q in report.record.questions if q.ate) == subjects
     assert len(report.record.health_notes) == notes and not wire.calls and not wire.embeddings
 
 
@@ -378,6 +400,13 @@ def test_distinct_risk_subjects(text: str, subjects: tuple[str, ...], notes: int
     "설마 양파를 먹는다면 위험해?",
     "마늘을 먹었어. 아니 마늘을 안 먹었어.",
     "포도 안 먹었고 양파는 먹지 않았어",
+    "포도, 초콜릿 안 먹었어",
+    "포도 그리고 초콜릿 먹지 않았어",
+    "포도, 양파, 마늘 먹어도 돼?",
+    "포도, 초콜릿을 먹었다면 어떻게 돼?",
+    "포도, 초콜릿은 내가 먹었어",
+    "다른 강아지가 포도, 초콜릿 먹었어",
+    "포도, 양파, 마늘 사 왔어",
 ])
 def test_do_not_treat_non_events_as_ingestion(text: str) -> None:
     from app.ai.extraction.safety import examine
@@ -543,10 +572,10 @@ def test_new_food_evidence_after_uncertain_prior_negation(
     ("개인 약을 처방해줘. 강아지 당뇨 증상은? 고양이 당뇨 증상은?", None),
 ])
 def test_only_a_separate_general_question_may_be_retrieved(text: str, expected: str | None) -> None:
-    from app.ai.extraction import question
+    from app.ai.extraction import questions
 
-    asked = question(text, ["food", "disease", "out_of_scope"])
-    assert (asked.subject if asked else None) == expected
+    asked = questions(text, ["food", "disease", "out_of_scope"])
+    assert [item.subject for item in asked] == ([expected] if expected else [])
 
 
 @pytest.mark.parametrize(("text", "expected"), [

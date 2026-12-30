@@ -87,6 +87,12 @@ def when(phrase: str, today: date, *, past: bool = True) -> tuple[date | None, t
 
 _FOODS = ("초콜릿", "초콜렛", "건포도", "청포도", "포도", "양파", "마늘", "자일리톨", "마카다미아", "카페인")
 _FOOD = re.compile("|".join(_FOODS))
+# 음식 이름 사이의 나열 구분자만 묶는다. 동사·부정·새 주체가 끼면 절 경계를 유지한다.
+_FOOD_LIST = re.compile(
+    rf"((?:{_FOOD.pattern})(?:[ \t]*(?:한|두|세|네|\d+)[ \t]*(?:알|개|쪽|조각|그램|g))?)"
+    r"[ \t]*(?:[,、][ \t]*(?:그리고|및|또)?|그리고|및|또)[ \t]*"
+    rf"(?=(?:{_FOOD.pattern})(?!만|뿐|(?:이|가|은|는)?(?:말고|빼고|제외|아니)))"
+)
 _ATE = re.compile(
     r"먹(?:는(?:것|걸|중)|었|은|어버|는중|는것같|고있|고$|음|인)|먹였|"
     r"삼(?:켰|킨|킴|키는중|키는것같|키고있|키고$)|섭취(?:했|한|함|중|해|하였|\s*의심)|핥(?:았|은|아\s*먹)"
@@ -224,7 +230,8 @@ def examine(text: str, name: str) -> Exam:
     correcting = False
     pieces: list[str] = []
     for section in re.split(r"(?<=알았으나)|(?<=생각했으나)|(?<=같았으나)", text):
-        for part in fragments(section):
+        # 공백 제거 후에도 '마카다미아, 마늘'의 경계가 '아마'라는 추측 표현이 되지 않게 한다.
+        for part in fragments(_FOOD_LIST.sub(r"\1·", section)):
             # ‘마늘을 먹었는지 양파를 안 먹었는지’는 한 사건의 찬반이 아니다.
             trimmed = re.sub(r"\s+", "", part)
             options = list(_OPTION.finditer(trimmed))

@@ -157,14 +157,15 @@ class Recorder:
                     is_default_day=weight.measured_on is None,
                     raw_text=self._message.content,
                 )
-        if extraction.question:
+        if extraction.questions:
             self._result.intents.append("question")
+        for topic in extraction.questions:
             guidance = guide(
                 self._session,
                 ai.embedder,
                 pet=self._pet,
                 message=self._message,
-                question=extraction.question,
+                question=topic,
                 today=self._today,
             )
             self._result.cards += guidance.cards
