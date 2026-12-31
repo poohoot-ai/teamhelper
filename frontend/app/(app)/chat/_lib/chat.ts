@@ -54,8 +54,27 @@ export const MAX_LENGTH = 2000;
 
 const json = { "Content-Type": "application/json" };
 
-/** 대화 시작 (API-020) */
-export const createConversation = () => api<{ id: string }>("/conversations", { method: "POST" });
+const opening = new Map<string, Promise<string>>();
+
+/**
+ * 이 탭의 대화 ID. 없으면 새 대화를 시작한다 (API-020). 서버는 이때 첫인사를 첫 메시지로 남긴다.
+ * 화면이 다시 그려지며 거의 동시에 불러도 대화를 하나만 만든다.
+ */
+export function openConversation(storageKey: string): Promise<string> {
+  const saved = sessionStorage.getItem(storageKey);
+  if (saved) return Promise.resolve(saved);
+  let request = opening.get(storageKey);
+  if (!request) {
+    request = api<{ id: string }>("/conversations", { method: "POST" })
+      .then(({ id }) => {
+        sessionStorage.setItem(storageKey, id);
+        return id;
+      })
+      .finally(() => opening.delete(storageKey));
+    opening.set(storageKey, request);
+  }
+  return request;
+}
 
 /** 최근 메시지 100개를 오래된 순으로 (API-024). 서버는 최신순으로 준다 */
 export const fetchMessages = (conversationId: string) =>

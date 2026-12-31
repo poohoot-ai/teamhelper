@@ -8,7 +8,7 @@ import { useSession } from "../../_lib/session";
 import { AiMessage, FailedCard, MessageView, UserMessage } from "./_components/parts";
 import { Welcome } from "./_components/Welcome";
 import { LocalPhotos } from "./_components/LocalPhotos";
-import { createConversation, fetchMessages, isRejected, MAX_LENGTH, mergeMessages, sendMessage, type Message } from "./_lib/chat";
+import { fetchMessages, isRejected, MAX_LENGTH, mergeMessages, openConversation, sendMessage, type Message } from "./_lib/chat";
 import { addPhotos, cancelUpload, MAX_PHOTOS, PHOTO_TYPES, uploadPhotos } from "./_lib/photos";
 
 /**
@@ -42,18 +42,28 @@ export default function ChatPage() {
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
 
-  const load = useCallback(() => {
+  const load = useCallback(async () => {
     setLoadFailed(false);
-    const id = sessionStorage.getItem(storageKey);
-    if (!id) return setMessages([]);
-    fetchMessages(id).then(setMessages, (error) => {
-      if (!isGone(error)) return setLoadFailed(true);
-      sessionStorage.removeItem(storageKey);
-      setMessages([]);
-    });
+    const show = (latest: Message[]) => setMessages((prev) => mergeMessages(prev ?? [], latest));
+    const saved = sessionStorage.getItem(storageKey);
+    if (saved) {
+      try {
+        return show(await fetchMessages(saved));
+      } catch (error) {
+        if (!isGone(error)) return setLoadFailed(true);
+        if (sessionStorage.getItem(storageKey) === saved) sessionStorage.removeItem(storageKey);
+      }
+    }
+    try {
+      show(await fetchMessages(await openConversation(storageKey)));
+    } catch {
+      show([]); // 첫인사를 받지 못해도 기본 인사를 보여주고 바로 쓸 수 있게 한다
+    }
   }, [storageKey]);
 
-  useEffect(load, [load]);
+  useEffect(() => {
+    load();
+  }, [load]);
 
   /** 사진 저장이 끝나면 서버가 결과 메시지를 덧붙이므로 다시 불러와 합친다 */
   const reload = useCallback(() => {
@@ -65,6 +75,9 @@ export default function ChatPage() {
     );
   }, [storageKey]);
 
+  // 챗봇이 먼저 건넨 인사만 있으면 아직 새 대화다
+  const isNew = !pending && messages !== null && messages.every((m) => m.role === "assistant");
+
   useEffect(() => {
     if (messages?.length || pending) endRef.current?.scrollIntoView({ block: "end" });
   }, [messages, pending]);
@@ -73,11 +86,7 @@ export default function ChatPage() {
     let current: Pending = { ...draft, failed: undefined };
     setPending(current);
     try {
-      let id = sessionStorage.getItem(storageKey);
-      if (!id) {
-        id = (await createConversation()).id;
-        sessionStorage.setItem(storageKey, id);
-      }
+      const id = await openConversation(storageKey);
       if (current.files.length > 0 && !current.uploadId) {
         current = { ...current, uploadId: (await uploadPhotos(petId, current.files, current.uploadKey)).id };
       }
@@ -141,8 +150,11 @@ export default function ChatPage() {
             <p className="muted" role="status">
               불러오는 중이에요
             </p>
-          ) : messages.length === 0 && !pending ? (
-            <Welcome onPick={fillInput} />
+          ) : isNew ? (
+            <Welcome onPick={fillInput}>
+              {messages.length > 0 &&
+                messages.map((m) => <MessageView key={m.id} message={m} petId={petId} isLast={false} onSettled={reload} />)}
+            </Welcome>
           ) : (
             <div className="chat-inner" role="log" aria-label="대화">
               {messages.map((m, i) => (
