@@ -75,12 +75,11 @@ export function MessageView({
       <AiMessage>{message.content}</AiMessage>
       {message.cards.map((card, i) =>
         card.kind === "saved" ? (
-          <SavedCard key={i} card={card} />
+          <SavedCard key={i} card={card} said={message.content} />
         ) : card.kind === "photo_review" && card.photo_upload_id ? (
           <PhotoReview key={i} petId={petId} uploadId={card.photo_upload_id} isLast={isLast} onSettled={onSettled} />
         ) : (
-          // 제목은 말풍선에 이미 있으므로 덧붙일 내용이 있을 때만 카드를 보여준다
-          (card.body || card.details.length > 0) && <InfoCard key={i} card={card} />
+          <InfoCard key={i} card={card} said={message.content} />
         ),
       )}
     </>
@@ -106,25 +105,38 @@ function Details({ card }: { card: Card }) {
 
 const plainCard = { borderStyle: "solid", borderColor: "var(--color-border)" };
 
-function InfoCard({ card }: { card: Card }) {
+/** 저장 카드의 이름. 저장했다는 말은 말풍선과 배지가 하므로 "산책 기록을 저장했어요"에서 "산책 기록"만 쓴다 */
+const savedName = (title: string) => title.split(/[을를에] /)[0];
+
+/** 제목을 숨긴 답변이 무엇에 대한 것인지. "포도 관련 자료를 찾았어요"에서 "포도"만 쓴다 */
+const answerTopic = (title: string) => title.match(/^(.+?)(?: 관련|에 대한) /)?.[1];
+
+/** 질문과 안내. 말풍선(said)에 이미 나온 문장은 빼고, 남는 내용이 없으면 카드를 만들지 않는다 (FR-024) */
+function InfoCard({ card, said }: { card: Card; said: string }) {
+  const repeated = said.includes(card.title);
+  const body = card.body && !said.includes(card.body) ? card.body : null;
+  if (repeated && !body && card.details.length === 0) return null;
+  const heading = !repeated ? card.title : card.kind === "warning" ? "주의" : card.kind === "answer" ? answerTopic(card.title) : null;
   return (
     <div className="proposal" style={plainCard} role={card.kind === "warning" ? "alert" : undefined}>
-      <strong className="row">
-        {card.kind === "warning" && <Icon name="alert" />}
-        {card.title}
-      </strong>
-      {card.body && <p className="small">{card.body}</p>}
+      {heading && (
+        <strong className="row">
+          {card.kind === "warning" && <Icon name="alert" />}
+          {heading}
+        </strong>
+      )}
+      {body && <p className="small">{body}</p>}
       <Details card={card} />
     </div>
   );
 }
 
 /** 자동 저장 결과. 저장한 기록을 보고 수정·삭제할 화면으로 연결한다 (FR-045) */
-function SavedCard({ card }: { card: Card }) {
+function SavedCard({ card, said }: { card: Card; said: string }) {
   return (
     <div className={`proposal${card.target_deleted ? "" : " is-saved"}`} style={card.target_deleted ? plainCard : undefined}>
       <div className="row between">
-        <strong>{card.title}</strong>
+        <strong>{savedName(card.title)}</strong>
         {card.target_deleted ? (
           <span className="badge">삭제됨</span>
         ) : (
@@ -137,7 +149,7 @@ function SavedCard({ card }: { card: Card }) {
         <p className="help">저장한 뒤 삭제한 기록이에요.</p>
       ) : (
         <>
-          {card.body && <p className="small">{card.body}</p>}
+          {card.body && !said.includes(card.body) && <p className="small">{card.body}</p>}
           <Details card={card} />
           {card.target && <RecordLink target={card.target} />}
         </>

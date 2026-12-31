@@ -1,4 +1,4 @@
-import { Mascot } from "../../../_components/ui";
+import { AiMessage } from "./parts";
 
 /**
  * 시작 안내의 입력 예시 (FR-018). P1인 사진 찾기·앨범 만들기는 P1을 시작할 때 넣는다.
@@ -14,11 +14,11 @@ const examples: { icon: string; title: string; text: string; fill?: string; soon
   { icon: "🗓️", title: "일정 등록", text: "다음 주 화요일 오후 3시에 발톱 정리 예약", soon: true }, // #77
 ];
 
-export function Welcome({ onPick }: { onPick: (text: string) => void }) {
+/** 새 대화의 첫 화면. children은 서버가 만든 첫인사이고, 받지 못했으면 기본 인사를 보여준다 (FR-018) */
+export function Welcome({ onPick, children }: { onPick: (text: string) => void; children?: React.ReactNode }) {
   return (
-    <div className="chat-welcome">
-      <Mascot size={64} />
-      <h2>무엇을 도와드릴까요?</h2>
+    <div className="chat-inner">
+      {children || <AiMessage>안녕하세요! 오늘 있었던 일을 들려주시면 기록해 드릴게요.</AiMessage>}
       <p className="muted small">글이나 사진으로 알려주시면 기록해요. 여러 상황이 섞인 사진은 확인받고 저장해요.</p>
       <div className="suggest-grid">
         {examples.map((x) => (
