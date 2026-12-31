@@ -10,6 +10,7 @@ import pytest
 from sqlalchemy import Engine, update
 from sqlalchemy.orm import Session
 
+from app import worker
 from app.ai.fakes import FakeMedicalDocumentExtractor, FakePrivacyChecker, fake_ai_services
 from app.ai.schemas import MaskedDocumentImage, MedicalExtraction
 from app.core import jobs
@@ -77,9 +78,57 @@ def test_temp_link_does_not_reach_other_files(storage: LocalStorage, root: Path)
     storage.save("photos/u1/keep.jpg", b"data")
     os.utime(root / "photos/u1/keep.jpg", (0, 0))
     (root / "temp").mkdir()
-    (root / "temp" / "link").symlink_to(root / "photos", target_is_directory=True)
+    try:
+        (root / "temp" / "link").symlink_to(root / "photos", target_is_directory=True)
+    except OSError:
+        pytest.skip("일반 권한의 Windows에서는 심볼릭 링크를 만들 수 없다")
     storage.delete_temp_before(CUTOFF)
     assert _files(root, "photos") == ["keep.jpg"]
+
+
+def test_one_stuck_file_does_not_stop_the_cleanup(
+    storage: LocalStorage,
+    root: Path,
+    put: Callable[[str, int], None],
+    monkeypatch: pytest.MonkeyPatch,
+    caplog: pytest.LogCaptureFixture,
+):
+    for name in ("a", "stuck", "z"):
+        put(f"temp/u1/{name}.jpg", 60)
+    unlink = Path.unlink
+
+    def refuse(path: Path, missing_ok: bool = False) -> None:
+        if path.name == "stuck.jpg":
+            raise PermissionError(13, "denied", str(path))
+        unlink(path, missing_ok=missing_ok)
+
+    with monkeypatch.context() as patch:
+        patch.setattr(Path, "unlink", refuse)
+        assert storage.delete_temp_before(CUTOFF) == 2
+    assert _files(root) == ["stuck.jpg"]
+    assert "PermissionError" in caplog.text and "stuck" not in caplog.text
+    assert storage.delete_temp_before(CUTOFF) == 1  # 다음 정리 때 다시 지운다.
+
+
+def test_worker_cleans_temp_files_even_without_database(
+    storage: LocalStorage, root: Path, monkeypatch: pytest.MonkeyPatch
+):
+    now = datetime.now(UTC)
+    for name, minutes in (("old", 51), ("new", 45)):
+        storage.save(f"temp/u1/{name}.jpg", b"data")
+        saved_at = (now - timedelta(minutes=minutes)).timestamp()
+        os.utime(root / f"temp/u1/{name}.jpg", (saved_at, saved_at))
+    monkeypatch.setattr(worker, "get_storage", lambda: storage)
+
+    def no_database() -> Engine:
+        raise RuntimeError("down")
+
+    monkeypatch.setattr(worker, "get_engine", no_database)
+    cleaner = worker.Worker(threads=0)
+    waits = iter([False, True])  # 한 번만 정리하고 멈춘다.
+    monkeypatch.setattr(cleaner._stop, "wait", lambda seconds: next(waits))
+    cleaner._clean()
+    assert _files(root) == ["new.jpg"]
 
 
 # --- 진료 문서 ---
