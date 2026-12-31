@@ -1,4 +1,5 @@
 import { api, ApiError } from "../../../_lib/api";
+import type { Activity } from "../../calendar/_lib/calendar";
 
 /** 사진 (API 명세서 6.16) */
 export type Photo = {
@@ -44,8 +45,8 @@ type FeedPage = { items: FeedPost[]; next_cursor: string | null };
 
 const PAGE_SIZE = 12; // 4열·3열 그리드에서 모두 줄이 맞는 수
 
-/** 통합 피드 (API-083). month(YYYY-MM)가 비어 있으면 전체 기간 */
-export function fetchFeed(petId: string, month: string, cursor: string | null) {
+/** month(YYYY-MM)가 비어 있으면 전체 기간 */
+function pageQuery(month: string, cursor: string | null) {
   const query = new URLSearchParams({ limit: String(PAGE_SIZE) });
   if (month) {
     const [y, m] = month.split("-").map(Number);
@@ -53,8 +54,16 @@ export function fetchFeed(petId: string, month: string, cursor: string | null) {
     query.set("date_to", `${month}-${new Date(y, m, 0).getDate()}`);
   }
   if (cursor) query.set("cursor", cursor);
-  return api<FeedPage>(`/pets/${petId}/feed?${query}`);
+  return query;
 }
+
+/** 통합 피드 (API-083) */
+export const fetchFeed = (petId: string, month: string, cursor: string | null) =>
+  api<FeedPage>(`/pets/${petId}/feed?${pageQuery(month, cursor)}`);
+
+/** 활동 목록 (API-028). 활동일 최신순 */
+export const fetchActivities = (petId: string, month: string, cursor: string | null) =>
+  api<{ items: Activity[]; next_cursor: string | null }>(`/pets/${petId}/activities?${pageQuery(month, cursor)}`);
 
 /** 피드 월별 개수 (API-084) */
 export const fetchMonths = (petId: string) => api<{ items: FeedMonth[]; next_cursor: null }>(`/pets/${petId}/feed/months`);
@@ -76,6 +85,18 @@ export const deletePost = (petId: string, postId: string, deleteActivity: boolea
   api<void>(`/pets/${petId}/feed-posts/${postId}${deleteActivity === null ? "" : `?delete_activity=${deleteActivity}`}`, {
     method: "DELETE",
   });
+
+/** 게시물에 활동 연결 (API-038). 활동 횟수와 게시물의 활동일은 바뀌지 않는다 */
+export const linkActivity = (petId: string, postId: string, activityId: string) =>
+  api<FeedPost>(`/pets/${petId}/feed-posts/${postId}/activity`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ activity_id: activityId }),
+  });
+
+/** 활동 연결 해제 (API-039). 게시물과 활동은 모두 남는다 */
+export const unlinkActivity = (petId: string, postId: string) =>
+  api<void>(`/pets/${petId}/feed-posts/${postId}/activity`, { method: "DELETE" });
 
 /** 사진 촬영일 수정 (API-036). null이면 지운다. 활동일은 바뀌지 않는다 */
 export const updateTakenOn = (petId: string, photoId: string, takenOn: string | null) =>
