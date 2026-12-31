@@ -29,8 +29,8 @@ export default async function LoginPage({ searchParams }: { searchParams: Search
         </h1>
         <ul className="stack" style={{ gap: "var(--space-2)" }}>
           <li>📷 사진 한 장과 한 줄이면 기록 끝</li>
-          <li>🎙️ 글·사진·음성, 편한 방법으로 알려주면 크럼비가 정리</li>
-          <li>🩺 진료 문서와 몸무게도 확인하고 차곡차곡 정리</li>
+          <li>💬 글이나 사진으로 편하게 알려주면 크럼비가 정리</li>
+          <li>🩺 건강 메모와 몸무게도 차곡차곡 정리</li>
         </ul>
       </section>
 
