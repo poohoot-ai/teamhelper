@@ -3,6 +3,7 @@
 import logging
 import threading
 from collections.abc import Mapping
+from datetime import UTC, datetime
 
 from sqlalchemy import Engine
 
@@ -69,6 +70,8 @@ class Worker:
     def _clean(self) -> None:
         while not self._stop.wait(CLEANUP_SECONDS):
             try:
+                # DB에 경로가 없는 임시 파일도 지운다. DB가 꺼져 있어도 지우도록 먼저 한다.
+                get_storage().delete_temp_before(datetime.now(UTC) - documents.KEEP_FOR)
                 delete_expired(get_engine())
                 documents.expire(get_engine(), get_storage())
             except Exception as exc:
