@@ -8,7 +8,7 @@ import { useSession } from "../../_lib/session";
 import { categories, firstParam, fmtDate, toDate, toIso, type SearchParams } from "../../_mock/data";
 import { errorText, kstDate } from "../feed/_lib/feed";
 import { DayDetail } from "./_components/DayDetail";
-import { USE_MOCK, calendarApi, categoryOf, type CalendarDay } from "./_lib/calendar";
+import { calendarApi, categoryOf, type CalendarDay } from "./_lib/calendar";
 
 /** 캘린더: 지난 활동과 앞으로의 일정을 월 단위로 본다 (FR-064~FR-068) */
 export default function CalendarPage({ searchParams }: { searchParams: SearchParams }) {
@@ -98,12 +98,6 @@ export default function CalendarPage({ searchParams }: { searchParams: SearchPar
         </div>
       </div>
 
-      {USE_MOCK && (
-        <div className="notice" style={{ marginBottom: "var(--space-3)" }}>
-          <Icon name="info" />
-          <span>일정 서버를 준비하고 있어 예시 데이터를 보여드려요. 여기서 바꾼 내용은 저장되지 않아요.</span>
-        </div>
-      )}
       {error && (
         <div className="notice is-danger" role="alert" style={{ marginBottom: "var(--space-3)" }}>
           <Icon name="info" />
