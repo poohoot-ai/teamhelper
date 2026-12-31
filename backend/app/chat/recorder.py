@@ -98,7 +98,7 @@ class Recorder:
         if isinstance(extractor, MessageAnalyzer):
             analysis = extractor.analyze(self._message.content, context)
             extraction = analysis.record
-            notices = analysis.questions
+            notices = analysis.notices_for_upload() if self._batch else analysis.questions
         else:
             # 기존 RecordExtractor 대역과 호환한다. 장애를 잡아 모의 추출로 바꾸지 않는다.
             extraction = extractor.extract(self._message.content, context)

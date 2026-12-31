@@ -53,6 +53,11 @@ class Analysis:
     warning: bool = False
     engine: str = "local"
 
+    def notices_for_upload(self) -> list[str]:
+        """사진 검토가 이미 시작된 경우 첨부 요청과 일반 재질문만 생략한다."""
+        redundant = {_HANDOFF[k] for k in ("photo_post", "unknown") if k in self.intents}
+        return [notice for notice in self.questions if notice not in redundant]
+
     def collect(self) -> None:
         for intent in self.intents:
             if intent in _HANDOFF:

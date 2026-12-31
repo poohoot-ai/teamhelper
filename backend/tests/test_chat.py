@@ -326,3 +326,60 @@ def test_knowledge_only_does_not_create_an_activity(member: Member, db: Session)
     assert _kinds(answer) == ["answer"]
     for model in (Activity, FeedPost, HealthNote, WeightMeasurement):
         assert not _rows(db, model, member)
+
+
+@pytest.mark.parametrize(("text", "walks", "limited"), [
+    ("날씨 좋아서 산책했어", 1, False),
+    ("우리 강아지 산책했어. 피부염이야", 1, True),
+    ("산책했는데 약 추천해줘", 1, True),
+    ("산책 안 했어. 약 추천해줘", 0, True),
+    ("다른 강아지가 산책했어. 약 추천해줘", 0, True),
+    ("날씨가 좋아도 산책 안 했어", 0, False),
+    ("날씨 알려줘", 0, True),
+    ("내일 날씨 알려줘", 0, True),
+    ("산책했어. 내일 날씨 알려줘", 1, True),
+    ("기침 진단해 줘", 0, True),
+    ("산책했어. 기침 약 4g 처방해줘", 1, True),
+])
+def test_mixed_mock_records_keep_independent_restrictions(
+    text: str, walks: int, limited: bool, member: Member, db: Session,
+) -> None:
+    reply = member.say(member.talk(), text)
+    assert [row.activity_type for row in _rows(db, Activity, member)] == ["walk"] * walks
+    assert len(_rows(db, FeedPost, member)) == walks
+    assert not _rows(db, HealthNote, member)
+    assert not _rows(db, WeightMeasurement, member)
+    assert "일정" not in reply["assistant_message"]["content"]
+    assert _kinds(reply).count("saved") == walks
+    assert ("수의사" in reply["assistant_message"]["content"]) == limited
+
+
+@pytest.mark.parametrize(("text", "intents", "remaining"), [
+    ("피드에 올려줘", ["photo_post"], ""),
+    ("우리 초코 귀엽지", None, ""),
+    ("피드에 올려줘. 내일 병원 예약해 줘", ["photo_post", "schedule"], "일정"),
+    ("피드에 올려줘. 진단서도 처리해줘", ["photo_post", "medical_document"], "진료 문서"),
+])
+def test_upload_keeps_only_independent_notices(
+    text: str, intents: list[str] | None, remaining: str, member: Member, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from app.ai.extraction import GPTRecordExtractor
+    from app.ai.intent import Plan, Planner
+    from tests.test_feed import PARK, _upload
+
+    if intents:
+        monkeypatch.setattr(Planner, "from_input", lambda *_: Plan("route_request", intents))
+        ai = replace(fake_ai_services(), record_extractor=GPTRecordExtractor("unused"))
+        monkeypatch.setitem(app.dependency_overrides, get_ai_services, lambda: ai)
+    upload = _upload(member, [PARK])
+    assert upload.status_code == 202
+    body = {"content": text, "input_source": "text", "photo_upload_id": upload.json()["id"]}
+    result = member.post(f"/conversations/{member.talk()}/messages", body)
+    assert result.status_code == 200
+    reply = result.json()
+    assert _kinds(reply) == ["photo_review"] + (["notice"] if remaining else [])
+    assert remaining in reply["assistant_message"]["content"]
+    if intents == ["photo_post"]:
+        plain = member.say(member.talk(), text)
+        assert _kinds(plain) == ["notice"]
+        assert "첨부" in plain["assistant_message"]["content"]
