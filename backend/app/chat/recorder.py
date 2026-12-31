@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session
 
 from app.activities import service as activities
 from app.activities.models import Activity
-from app.ai.interfaces import AiServices
+from app.ai.interfaces import AiServices, MessageAnalyzer
 from app.ai.schemas import ExtractedActivity, RecordContext, RecordExtraction
 from app.auth.models import User
 from app.chat import cards
@@ -87,18 +87,28 @@ class Recorder:
                 return self._result
 
         target = self._follow_up_target(follow_up)
-        extraction = ai.record_extractor.extract(
-            self._message.content,
-            RecordContext(
-                today=self._today,
-                pet_name=self._pet.name,
-                species=self._pet.species,
-                open_question=follow_up["question"] if follow_up and target else None,
-            ),
+        context = RecordContext(
+            today=self._today,
+            pet_name=self._pet.name,
+            species=self._pet.species,
+            open_question=follow_up["question"] if follow_up and target else None,
         )
+        extractor = ai.record_extractor
+        notices: list[str] = []
+        if isinstance(extractor, MessageAnalyzer):
+            analysis = extractor.analyze(self._message.content, context)
+            extraction = analysis.record
+            notices = analysis.questions
+        else:
+            # 기존 RecordExtractor 대역과 호환한다. 장애를 잡아 모의 추출로 바꾸지 않는다.
+            extraction = extractor.extract(self._message.content, context)
         if target and extraction.answers_open_question:
             self._answer_follow_up(target, extraction)
         self._save(extraction, ai)
+        for notice in notices:
+            if extraction.weight and not extraction.weight.unit and "단위" in notice:
+                continue  # 상태와 함께 발행한 단위 질문을 중복하지 않는다.
+            self._notice(notice)
         if not self._result.cards:
             self._notice("산책, 병원, 미용, 건강 메모, 몸무게를 글로 남길 수 있어요.")
         return self._result

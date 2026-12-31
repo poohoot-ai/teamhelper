@@ -12,8 +12,9 @@ from typing import Literal
 
 from PIL import Image
 
-from app.ai.extraction import emergency, questions
-from app.ai.extraction.safety import examine
+from app.ai.extraction import Analysis, local_answer, questions
+from app.ai.extraction.facts import compact, ground
+from app.ai.intent import Plan
 from app.ai.interfaces import EMBEDDING_DIMENSIONS, PHOTOS_PER_REVIEW, AiServices
 from app.ai.schemas import (
     ActivityType,
@@ -62,47 +63,84 @@ def _weight(text: str, pet_name: str, day: date | None) -> ExtractedWeight | Non
         unit = "g" if match[2].lower() in {"g", "그램"} else "kg"
         return ExtractedWeight(value=Decimal(match[1]), unit=unit, measured_on=day)
     # "초코 4.5", "몸무게 4.5"처럼 단위가 없으면 추측하지 않고 비워 둔다.
-    if ("몸무게" in text or text.startswith(pet_name)) and (match := _BARE_NUMBER.search(text)):
+    if ("몸무게" in text or "체중" in text or (pet_name and text.startswith(pet_name))) and (match := _BARE_NUMBER.search(text)):
         return ExtractedWeight(value=Decimal(match[1]), unit=None, measured_on=day)
     return None
 
 
+class FakeIntentClassifier:
+    """무키 개발용 결정적 분류 대역. 실제 분류와 같은 도구 계약을 지킨다."""
+
+    def plan(self, text: str, context: RecordContext) -> Plan:
+        value = compact(text)
+        intents: list[str] = []
+        topics = list(dict.fromkeys(q.category for q in questions(text, ["food", "disease"])))
+        patient = r"우리(?:집)?(?:개|강아지|고양이|아이)|반려동물"
+        if re.search(rf"(?:{patient}).*(?:병|염|탈구|당뇨)(?:인걸까|인가요|일까|이야|야|맞아)", value):
+            return Plan("route_request", ["out_of_scope"])
+        if re.search(r"확정진단|진단해|약추천|처방해|처방받아야|약처방|약용량|투약량|맛집|날씨", value):
+            return Plan("route_request", ["out_of_scope"] + topics)
+        if re.search(r"사진.*(?:찾|검색|보여)", value):
+            intents.append("photo_search")
+        if "앨범" in value:
+            intents.append("album")
+        if re.search(r"진료서|진단서|영수증|의무기록", value):
+            intents.append("medical_document")
+        if re.search(r"예약|예정|일정|내일|모레|다음주", value):
+            intents.append("schedule")
+        intents.extend(topics)
+        if _first_activity(text):
+            intents.append("activity")
+        if _weight(text, context.pet_name, None):
+            intents.append("weight")
+        if any(marker in text for marker in _NOTES):
+            intents.append("health_note")
+        if not intents:
+            if re.search(r"안녕|반가워|고마워|심심해|농담", value):
+                return Plan("route_request", ["out_of_scope"])
+            return Plan("ask_clarification", ["unknown"])
+        tool = "extract_record" if {"weight", "activity", "health_note"}.intersection(intents) else "route_request"
+        return Plan(tool, intents)
+
+
 class FakeRecordExtractor:
+    def __init__(self) -> None:
+        self.classifier = FakeIntentClassifier()
+
     def extract(self, text: str, context: RecordContext) -> RecordExtraction:
-        day = None
-        if "어제" in text:
-            day = context.today - timedelta(days=1)
-        elif "내일" in text:
-            day = context.today + timedelta(days=1)
+        return self.analyze(text, context).record
 
-        # 가짜 공급자를 직접 주입한 시험도 동일한 섭취·의심·부정 판정기를 사용한다.
-        exam = examine(text, context.pet_name)
-        if exam.findings:
-            return emergency(exam, text, context).record
-        without_name = re.sub(re.escape(context.pet_name) + r"(?=이|가|은|는|랑|와)", "", text)
-        topics = questions(without_name, ["food"])
-
-        time_of_day = next((value for word, value in _TIMES.items() if word in text), None)
-        note_type = next((kind for word, kind in _NOTES.items() if word in text), None)
-        result = RecordExtraction(
-            activities=[
-                ExtractedActivity(
-                    activity_type=kind, title=title, occurred_on=day, time_of_day=time_of_day
-                )
-                for word, (kind, title) in _ACTIVITIES.items()
-                if word in text
-            ],
-            health_notes=[ExtractedHealthNote(note_type=note_type, content=text, noted_on=day)]
-            if note_type
-            else [],
-            weight=_weight(text, context.pet_name, day),
-            questions=topics,
-        )
-        has_record = bool(result.activities or result.health_notes or result.weight)
-        says_how_long = re.search(r"\d+\s*(분|시간)", text) is not None
-        result.answers_open_question = context.open_question is not None and (
-            says_how_long or not (has_record or "?" in text)
-        )
+    def analyze(self, text: str, context: RecordContext) -> Analysis:
+        if local := local_answer(text, context):
+            return local
+        safe = re.sub(re.escape(context.pet_name) + r"(?=이|가|은|는|랑|와)", "반려동물", text) if context.pet_name else text
+        plan = self.classifier.plan(safe, context)
+        plan.check(context)
+        result = Analysis(list(plan.intents), engine="fake")
+        record = result.record
+        if {"food", "disease"}.intersection(plan.intents):
+            record.questions = questions(safe, plan.intents)
+        if plan.tool == "extract_record":
+            day = context.today - timedelta(days=1) if "어제" in text else None
+            period = next((time for word, time in _TIMES.items() if word in text), None)
+            record.activities = [
+                ExtractedActivity(activity_type=kind, title=title, occurred_on=day, time_of_day=period)
+                for word, (kind, title) in _ACTIVITIES.items() if word in text
+            ]
+            kinds = dict.fromkeys(kind for word, kind in _NOTES.items() if word in text)
+            record.health_notes = [
+                ExtractedHealthNote(note_type=kind, content=text, noted_on=day) for kind in kinds
+            ]
+            record.weight = _weight(text, context.pet_name, day)
+            ground(record, text, context.pet_name, context.today, actual_foods=set())
+        # 이관할 요청에 실제로 수행하지 않은 기록 동작을 표시하지 않는다.
+        if not record.activities and "schedule" in result.intents:
+            result.intents = [kind for kind in result.intents if kind != "activity"]
+        if not record.model_dump(exclude_defaults=True) and not set(plan.intents) & {
+            "out_of_scope", "unknown", "schedule", "photo_search", "album", "medical_document"
+        }:
+            result.intents = ["no_record"]
+        result.collect()
         return result
 
 

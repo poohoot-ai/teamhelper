@@ -76,3 +76,54 @@ def test_number_without_unit_is_not_guessed():
     weight = ai.record_extractor.extract("초코 4.5", CONTEXT).weight
     assert weight is not None and weight.unit is None
     assert ai.record_extractor.extract("초코 30분 산책했어", CONTEXT).weight is None
+
+
+@pytest.mark.parametrize("text,route", [
+    ("부탁할게", "clarify"),
+    ("앨범 만들어줘", "unsupported"),
+    ("사진을 찾아줘", "unsupported"),
+    ("진단해 줘", "out_of_scope"),
+    ("약 처방해 줘", "out_of_scope"),
+    ("안녕", "out_of_scope"),
+    ("내일 병원 예약", "unsupported"),
+])
+def test_development_routes_do_not_produce_a_record(text: str, route: str) -> None:
+    from app.ai.fakes import FakeRecordExtractor
+
+    outcome = FakeRecordExtractor().analyze(text, CONTEXT)
+    assert not outcome.record.model_dump(exclude_defaults=True)
+    if route == "unsupported":
+        assert any("아직" in line for line in outcome.questions)
+    elif route == "out_of_scope":
+        assert any("일반 정보" in line for line in outcome.questions)
+    else:
+        assert any("알려" in line for line in outcome.questions)
+
+
+@pytest.mark.parametrize("text", [
+    "옆집 강아지가 병원에 갔어",
+    "산책했어. 아니, 산책을 안 했어",
+    "사료 30g 먹였어",
+    "기침을 안 했어",
+    "병원에 가야 하는데",
+    "미용했으면 좋겠어",
+])
+def test_nonfacts_do_not_become_records_in_mock_mode(text: str) -> None:
+    result = ai.record_extractor.extract(text, CONTEXT)
+    assert not result.activities and not result.health_notes and not result.weight
+
+
+@pytest.mark.parametrize(("text", "routes", "subject"), [
+    ("당뇨 약 처방해줘", ["out_of_scope"], None),
+    ("당뇨 약 처방해줘. 일반적인 강아지 당뇨 증상은?", ["out_of_scope", "disease"], "당뇨"),
+    ("모레 미용 예약해 줘", ["schedule"], None),
+    ("오늘 산책했어. 내일 병원 예약해 줘", ["schedule", "activity"], None),
+])
+def test_dev_clarification_and_route_separation(
+    text: str, routes: list[str], subject: str | None
+) -> None:
+    from app.ai.fakes import FakeRecordExtractor
+
+    outcome = FakeRecordExtractor().analyze(text, CONTEXT)
+    assert outcome.intents == routes
+    assert (outcome.record.questions[0].subject if outcome.record.questions else None) == subject

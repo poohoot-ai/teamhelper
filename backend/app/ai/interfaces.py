@@ -5,7 +5,10 @@
 
 from collections.abc import Sequence
 from dataclasses import dataclass
-from typing import Protocol
+from typing import TYPE_CHECKING, Protocol, runtime_checkable
+
+if TYPE_CHECKING:
+    from app.ai.extraction.project import Analysis
 
 from app.ai.schemas import (
     MaskedDocumentImage,
@@ -27,6 +30,14 @@ EMBEDDING_DIMENSIONS = 1536  # knowledge_chunks.embedding과 같아야 한다.
 class RecordExtractor(Protocol):
     def extract(self, text: str, context: RecordContext) -> RecordExtraction:
         """글에서 활동, 건강 메모, 몸무게, 질문을 나눠 뽑는다."""
+        ...
+
+
+@runtime_checkable
+class MessageAnalyzer(RecordExtractor, Protocol):
+    """한 번 분류한 의도와 근거를 같은 메시지의 호출자에게 돌려준다."""
+
+    def analyze(self, text: str, context: RecordContext) -> "Analysis":
         ...
 
 

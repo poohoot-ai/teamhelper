@@ -278,3 +278,51 @@ def test_too_many_messages(member: Member, monkeypatch: pytest.MonkeyPatch):
     response = member.post(f"/conversations/{talk}/messages", body)
     assert response.status_code == 429
     assert response.headers["Retry-After"] == "60"
+
+
+@pytest.mark.parametrize(("text", "marker"), [
+    ("그걸 해 줘.", "알려"),
+    ("내일 병원에 갈 거야", "일정"),
+    ("사진 찾아줘", "지원"),
+    ("앨범 만들어줘", "지원"),
+    ("안녕", "일반 정보"),
+    ("증상을 진단해 줘", "수의사"),
+    ("우리 개가 그 병이야?", "수의사"),
+    ("초코가 슬개골 탈구야?", "수의사"),
+    ("처방해 줘", "수의사"),
+])
+def test_non_record_branches(text: str, marker: str, member: Member, db: Session) -> None:
+    result = member.say(member.talk(), text)
+    assert marker in result["assistant_message"]["content"]
+    assert _kinds(result) == ["notice"]
+    for model in (Activity, FeedPost, HealthNote, WeightMeasurement):
+        assert not _rows(db, model, member)
+
+
+def test_one_analysis_shared_for_a_compound_request(
+    member: Member, db: Session, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from app.ai.fakes import FakeIntentClassifier
+
+    original = FakeIntentClassifier.plan
+    classifications: list[bool] = []
+
+    def count(*args: object, **kwargs: object) -> object:
+        classifications.append(True)
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(FakeIntentClassifier, "plan", count)
+    talk, key = member.talk(), uuid7()
+    text = "병원 다녀왔고 몸무게 4.5kg"
+    first = member.say(talk, text, key)
+    assert member.say(talk, text, key) == first
+    assert len(classifications) == 1 and _kinds(first).count("saved") == 2
+    assert [item.activity_type for item in _rows(db, Activity, member)] == ["vet"]
+    assert [item.weight_kg for item in _rows(db, WeightMeasurement, member)] == [Decimal("4.50")]
+
+
+def test_knowledge_only_does_not_create_an_activity(member: Member, db: Session) -> None:
+    answer = member.say(member.talk(), "포도 먹어도 돼?")
+    assert _kinds(answer) == ["answer"]
+    for model in (Activity, FeedPost, HealthNote, WeightMeasurement):
+        assert not _rows(db, model, member)
