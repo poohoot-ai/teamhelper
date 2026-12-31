@@ -2,15 +2,31 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { NOTIFICATIONS_ENABLED } from "../../_components/AppShell";
 import { Icon } from "../../_components/Icon";
 import { useMockState } from "../../_components/MockState";
-import { Modal, P1Badge, PageHeader } from "../../_components/ui";
+import { EmptyState, Modal, P1Badge, PageHeader } from "../../_components/ui";
 import { NOTIFICATION_DAYS, type MailStatus } from "../../_mock/data";
 
 const mailLabel: Record<MailStatus, string> = { sent: "이메일 발송됨", failed: "이메일 발송 실패", none: "이메일 미발송" };
 
 /** 받은 알림: 상단 우측 첫 번째 아이콘에서 들어온다 (FR-070, FR-071, FR-077). P1 알림 유형은 FR-072 */
 export default function NotificationsPage() {
+  if (NOTIFICATIONS_ENABLED) return <Notifications />;
+  return (
+    <EmptyState
+      title="받은 알림은 준비 중이에요"
+      desc="등록한 일정은 캘린더에서 확인할 수 있어요."
+      action={
+        <Link href="/calendar" className="btn btn-primary">
+          캘린더 보기
+        </Link>
+      }
+    />
+  );
+}
+
+function Notifications() {
   const { notifyEmail, notifications, setNotifications } = useMockState();
   const [clearing, setClearing] = useState(false);
   const unread = notifications.filter((n) => !n.read).length;

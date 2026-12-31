@@ -25,6 +25,9 @@ const tabNav = [
   { href: "/calendar", label: "캘린더", icon: "calendar" },
 ];
 
+/** 받은 알림은 아직 예시 데이터라 숨긴다. 알림 API를 연결할 때 켠다 (#83, FR-071, FR-077) */
+export const NOTIFICATIONS_ENABLED = false;
+
 /** 반려동물이 없어도 열 수 있는 화면 */
 const petFreePaths = ["/notifications", "/account"];
 
@@ -128,19 +131,21 @@ function Shell({ children }: { children: React.ReactNode }) {
           </Link>
           {/* 첫 번째 알림, 두 번째 프로필 (FR-077, FR-003) */}
           <div className="topbar-actions">
-            <Link
-              href="/notifications"
-              className="icon-btn"
-              aria-label={unread ? `받은 알림, 읽지 않은 알림 ${unread}개` : "받은 알림"}
-              title="받은 알림"
-            >
-              <Icon name="bell" size={22} />
-              {unread > 0 && (
-                <span className="topbar-count num" aria-hidden="true">
-                  {unread}
-                </span>
-              )}
-            </Link>
+            {NOTIFICATIONS_ENABLED && (
+              <Link
+                href="/notifications"
+                className="icon-btn"
+                aria-label={unread ? `받은 알림, 읽지 않은 알림 ${unread}개` : "받은 알림"}
+                title="받은 알림"
+              >
+                <Icon name="bell" size={22} />
+                {unread > 0 && (
+                  <span className="topbar-count num" aria-hidden="true">
+                    {unread}
+                  </span>
+                )}
+              </Link>
+            )}
             <Link href="/account" className="icon-btn" aria-label="내 계정" title="내 계정">
               <span className="profile-avatar">
                 <Icon name="user" size={20} />
