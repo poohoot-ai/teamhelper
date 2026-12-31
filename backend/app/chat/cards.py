@@ -146,11 +146,3 @@ def food_warning(subject: str, top: KnowledgeHit | None) -> Card:
     if top:
         details += _evidence(top)
     return _card("warning", "바로 동물병원에 연락해 주세요", body=body, details=details)
-
-
-def already_warned(subject: str) -> Card:
-    return _card(
-        "notice",
-        f"오늘 {subject} 안내는 앞에서 했어요",
-        body="걱정되면 바로 동물병원에 연락해 주세요.",
-    )

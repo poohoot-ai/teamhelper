@@ -64,14 +64,61 @@ def test_upgrade_downgrade_upgrade(
         " WHERE table_schema IN ('public', 'knowledge') AND table_name <> 'alembic_version'"
     )
     for action, revision, tables, triggers in [
-        ("upgrade", "head", 33, 22),
+        ("upgrade", "head", 32, 22),
         ("downgrade", "base", 0, 0),
-        ("upgrade", "head", 33, 22),
+        ("upgrade", "head", 32, 22),
     ]:
         run_alembic(url, action, revision)
         with engine.connect() as connection:
             assert connection.scalar(count) == tables
             assert connection.scalar(text(TRIGGERS)) == triggers
+    engine.dispose()
+
+
+def test_removing_unused_columns_keeps_weights(
+    new_database: Callable[[], str], run_alembic: Callable[[str, str, str], None]
+):
+    """기존 기록이 있는 DB에서 0003을 적용하고 되돌려도 남은 몸무게 값이 그대로이다."""
+    url, ids = new_database(), {name: uuid7() for name in ("user", "pet", "talk", "message", "id")}
+    run_alembic(url, "upgrade", "0002")
+    before = _catalog(url)
+    engine = create_engine(url)
+    with engine.begin() as connection:
+        for sql in (
+            "INSERT INTO users (id) VALUES (:user)",
+            "INSERT INTO pets (id, user_id, name, species, age_value, age_unit, age_reference_date)"
+            " VALUES (:pet, :user, '초코', 'dog', 3, 'year', '2026-12-01')",
+            "INSERT INTO conversations (id, user_id, pet_id) VALUES (:talk, :user, :pet)",
+            "INSERT INTO messages (id, conversation_id, role, content, input_source)"
+            " VALUES (:message, :talk, 'user', '4.5kg', 'text')",
+            "INSERT INTO weight_measurements (id, user_id, pet_id, created_by, measured_on,"
+            " weight_kg, source, raw_text, source_message_id)"
+            " VALUES (:id, :user, :pet, :user, '2026-12-01', 4.5, 'chat', '4.5kg', :message)",
+            "INSERT INTO guidance_events (id, user_id, pet_id, event_type, evidence_status,"
+            " message_id, dedupe_key)"
+            " VALUES (:id, :user, :pet, 'food_warning', 'found', :message, 'food:포도')",
+        ):
+            connection.execute(text(sql), ids)
+
+    kept = text(
+        "SELECT id, user_id, pet_id, created_by, measured_on, weight_kg, source,"
+        " medical_visit_id, created_at, updated_at FROM weight_measurements"
+    )
+    with engine.connect() as connection:
+        rows = connection.execute(kept).all()
+    assert len(rows) == 1
+    for action, revision in (("upgrade", "0003"), ("downgrade", "0002"), ("upgrade", "0003")):
+        run_alembic(url, action, revision)
+        with engine.connect() as connection:
+            assert connection.execute(kept).all() == rows
+        if action == "downgrade":
+            restored = _catalog(url)
+            # 되살린 컬럼은 맨 뒤에 붙으므로 순서(마지막 값)는 비교하지 않는다.
+            assert {row[:-1] for row in restored["columns"]} == {
+                row[:-1] for row in before["columns"]
+            }
+            assert restored["constraints"] == before["constraints"]
+            assert restored["indexes"] == before["indexes"]
     engine.dispose()
 
 

@@ -12,7 +12,8 @@ from app.activities.models import Activity
 from app.ai.errors import AiUnavailableError
 from app.ai.fakes import FakeEmbedder, fake_ai_services
 from app.ai.provider import get_ai_services
-from app.chat.models import GuidanceEvent
+from app.chat.models import Message
+from app.core.ids import uuid7
 from app.health.models import HealthNote
 from app.knowledge.models import KnowledgeChunk, KnowledgeDocument
 from app.main import app
@@ -73,11 +74,6 @@ def _cards(reply: dict) -> list[dict]:
     return reply["assistant_message"]["cards"]
 
 
-def _events(db: Session, member: Member) -> list[GuidanceEvent]:
-    db.expire_all()
-    return list(db.scalars(select(GuidanceEvent).where(GuidanceEvent.pet_id == member.pet_id)))
-
-
 def _count(db: Session, model: type, member: Member) -> int:
     db.expire_all()
     return len(db.scalars(select(model).where(model.pet_id == member.pet_id)).all())
@@ -98,12 +94,6 @@ def test_question_gets_an_answer_with_sources_and_saves_no_record(member: Member
         }
     ]
     assert _count(db, HealthNote, member) == _count(db, Activity, member) == 0
-    [event] = _events(db, member)
-    assert (event.event_type, event.evidence_status, event.dedupe_key) == (
-        "food_answer",
-        "found",
-        None,
-    )
 
 
 def test_sources_are_kept_in_message_history(member: Member, db: Session):
@@ -121,7 +111,6 @@ def test_unreviewed_and_other_species_documents_are_not_used(member: Member, db:
     [card] = _cards(reply)
     assert card["kind"] == "answer" and "확인된 자료가 없어요" in card["title"]
     assert reply["assistant_message"]["sources"] == []
-    assert _events(db, member)[0].evidence_status == "not_found"
 
 
 def test_alias_and_close_vectors_are_found_but_far_ones_are_not(member: Member, db: Session):
@@ -133,7 +122,7 @@ def test_alias_and_close_vectors_are_found_but_far_ones_are_not(member: Member, 
     assert titles == ["[시험] 건포도 자료", "[시험] 청포도 주스 자료"]
 
 
-def test_eating_warns_once_per_day_and_keeps_the_record(member: Member, db: Session):
+def test_eating_warns_every_time_and_keeps_the_record(member: Member, db: Session):
     _add(db, "초콜릿")
     talk = member.talk()
     first = member.say(talk, "초코가 초콜릿을 먹었어")
@@ -144,9 +133,22 @@ def test_eating_warns_once_per_day_and_keeps_the_record(member: Member, db: Sess
     assert _count(db, HealthNote, member) == 1
 
     again = member.say(talk, "초콜릿 먹었어")
-    assert [card["kind"] for card in _cards(again)] == ["saved", "notice"]
-    assert "동물병원" in _cards(again)[1]["body"]
-    assert [event.event_type for event in _events(db, member)] == ["food_warning"]
+    assert _cards(again)[1] == card  # 같은 날 같은 음식을 다시 말해도 전체 경고가 나온다.
+    assert again["assistant_message"]["sources"] == first["assistant_message"]["sources"]
+    assert _count(db, HealthNote, member) == 2
+
+
+def test_same_request_does_not_add_a_warning(member: Member, db: Session):
+    """NFR-024: 같은 요청을 다시 처리해도 경고 메시지는 하나이다."""
+    talk, key = member.talk(), uuid7()
+    first = member.say(talk, "초콜릿 먹었어", key)
+    assert member.say(talk, "초콜릿 먹었어", key) == first
+    assert [card["kind"] for card in _cards(first)] == ["saved", "warning"]
+    answers = db.scalars(
+        select(Message).where(Message.conversation_id == talk, Message.role == "assistant")
+    ).all()
+    assert len(answers) == 1
+    assert _count(db, HealthNote, member) == 1
 
 
 def test_search_failure_still_warns_and_saves_records(member: Member, db: Session):
@@ -166,7 +168,6 @@ def test_search_failure_still_warns_and_saves_records(member: Member, db: Sessio
     assert {card["kind"] for card in _cards(warned)} >= {"saved", "warning"}
     assert _count(db, Activity, member) == 1
     assert [card["kind"] for card in _cards(asked)] == ["notice"]
-    assert {event.evidence_status for event in _events(db, member)} == {"error"}
 
 
 @pytest.mark.parametrize(("text", "foods", "notes"), [
@@ -188,9 +189,8 @@ def test_each_ingested_or_suspected_food_warns_once(
     warnings = [card for card in _cards(member.say(talk, text)) if card["kind"] == "warning"]
     assert [card["details"][0]["value"] for card in warnings] == foods
     assert _count(db, HealthNote, member) == notes
-    # 이슈 216에서는 팀의 같은 날·같은 음식 중복 제한을 바꾸지 않는다.
-    assert all(card["kind"] != "warning" for card in _cards(member.say(talk, text)))
-    assert len(_events(db, member)) == len(foods)
+    again = [card for card in _cards(member.say(talk, text)) if card["kind"] == "warning"]
+    assert again == warnings  # 같은 날 다시 말해도 음식마다 전체 경고가 나온다.
 
 
 @pytest.mark.parametrize("text", ["포도랑 초콜릿 먹어도 돼?", "포도, 초콜릿 먹어도 돼?", "포도 그리고 초콜릿 먹어도 돼?"])
@@ -205,4 +205,3 @@ def test_each_food_question_gets_its_own_reference_without_an_intake(
         "[시험] 포도 자료", "[시험] 초콜릿 자료",
     ]
     assert _count(db, Activity, member) == _count(db, HealthNote, member) == 0
-    assert [event.event_type for event in _events(db, member)] == ["food_answer", "food_answer"]

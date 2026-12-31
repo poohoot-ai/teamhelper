@@ -1,6 +1,5 @@
 """몸무게와 건강 메모의 저장과 조회."""
 
-import uuid
 from dataclasses import dataclass
 from datetime import date
 from decimal import Decimal
@@ -42,8 +41,6 @@ def save_weight_from_chat(
     pet: Pet,
     weight_kg: Decimal,
     measured_on: date,
-    raw_text: str,
-    source_message_id: uuid.UUID,
 ) -> SavedWeight:
     """하루 1건만 둔다. 같은 날 다시 말하면 그날 값을 바꾼다."""
     # 같은 반려동물의 몸무게를 동시에 저장하지 못하게 잠근다.
@@ -60,9 +57,7 @@ def save_weight_from_chat(
     row.created_by = user.id
     row.weight_kg = weight_kg
     row.source = "chat"
-    row.raw_text = raw_text[:200]
     row.medical_visit_id = None
-    row.source_message_id = source_message_id
     session.flush()
     return SavedWeight(row, replaced)
 
