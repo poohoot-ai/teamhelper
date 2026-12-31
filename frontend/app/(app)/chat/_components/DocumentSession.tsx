@@ -36,18 +36,21 @@ const endText: Partial<Record<MedicalDocument["status"], string>> = {
  *
  * documentId가 null이면 문서 없이 직접 입력한다. 가리기·동의·올리기는 이 카드를 띄우기 전에 끝낸다 (#59).
  * onRemask는 전송이 보류됐을 때 다시 가리는 화면을 연다. 가린 이미지를 다시 보낸 뒤에는 key를 바꿔 이 카드를 새로 띄운다.
- * onSettled는 저장·취소가 끝나 대화를 다시 불러와야 할 때 부른다.
+ * onActive는 아직 처리하거나 입력하는 중인지 알린다.
+ * onSettled는 저장·취소가 끝나 대화를 다시 불러와야 할 때 부른다. 저장했으면 진료 기록 ID를 준다.
  */
 export function DocumentSession({
   petId,
   documentId,
   onRemask,
+  onActive,
   onSettled,
 }: {
   petId: string;
   documentId: string | null;
   onRemask?: () => void;
-  onSettled: () => void;
+  onActive: (active: boolean) => void;
+  onSettled: (visitId?: string) => void;
 }) {
   const [doc, setDoc] = useState<MedicalDocument | null>(null);
   const [gone, setGone] = useState(false);
@@ -87,6 +90,9 @@ export function DocumentSession({
       clearTimeout(timer);
     };
   }, [polling, refresh]);
+
+  const active = !saved && !closed && (manual || (!gone && (!doc || isOpen(doc))));
+  useEffect(() => onActive(active), [active, onActive]);
 
   const cancel = async () => {
     if (!documentId || !doc || !isOpen(doc)) return setClosed(true);
@@ -152,7 +158,7 @@ export function DocumentSession({
         cancelError={errorNotice}
         onSaved={(visit) => {
           setSaved(visit);
-          onSettled();
+          onSettled(visit.id);
         }}
       />
     );
