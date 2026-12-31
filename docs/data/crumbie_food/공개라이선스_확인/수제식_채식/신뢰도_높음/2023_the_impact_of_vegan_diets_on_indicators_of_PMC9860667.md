@@ -5,7 +5,7 @@ species: both
 source_org: "Veterinary Sciences"
 source_url: https://doi.org/10.3390/vetsci10010052
 license_note: CC BY
-source_updated_on: 2023
+source_updated_on: 2023-01-12
 review_status: pending
 ---
 

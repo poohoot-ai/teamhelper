@@ -5,7 +5,7 @@ species: dog
 source_org: "Clinical Case Reports"
 source_url: https://doi.org/10.1002/ccr3.71406
 license_note: CC BY
-source_updated_on: 2025
+source_updated_on: 2025-11-03
 review_status: pending
 ---
 

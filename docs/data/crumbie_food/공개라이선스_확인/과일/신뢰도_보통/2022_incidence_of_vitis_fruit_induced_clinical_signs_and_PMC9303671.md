@@ -5,7 +5,7 @@ species: both
 source_org: "The Journal of Small Animal Practice"
 source_url: https://doi.org/10.1111/jsap.13483
 license_note: CC BY-NC(비상업 이용)
-source_updated_on: 2022
+source_updated_on: 2022-02-08
 review_status: pending
 ---
 

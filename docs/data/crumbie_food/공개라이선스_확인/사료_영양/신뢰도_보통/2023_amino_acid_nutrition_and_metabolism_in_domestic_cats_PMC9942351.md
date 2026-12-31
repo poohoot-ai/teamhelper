@@ -5,7 +5,7 @@ species: both
 source_org: "Journal of Animal Science and Biotechnology"
 source_url: https://doi.org/10.1186/s40104-022-00827-8
 license_note: CC BY
-source_updated_on: 2023
+source_updated_on: 2023-02-21
 review_status: pending
 ---
 

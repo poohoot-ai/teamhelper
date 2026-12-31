@@ -5,7 +5,7 @@ species: both
 source_org: "Journal of Nutritional Science"
 source_url: https://doi.org/10.1017/jns.2017.31
 license_note: CC BY
-source_updated_on: 2017
+source_updated_on: 2017-07-03
 review_status: pending
 ---
 

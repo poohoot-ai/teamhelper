@@ -5,7 +5,7 @@ species: cat
 source_org: "BMC Veterinary Research"
 source_url: https://doi.org/10.1186/s12917-017-1143-z
 license_note: CC BY
-source_updated_on: 2017
+source_updated_on: 2017-07-24
 review_status: pending
 ---
 

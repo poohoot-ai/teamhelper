@@ -5,7 +5,7 @@ species: both
 source_org: "BMC Veterinary Research"
 source_url: https://doi.org/10.1186/s12917-021-03068-5
 license_note: CC BY
-source_updated_on: 2021
+source_updated_on: 2021-11-20
 review_status: pending
 ---
 

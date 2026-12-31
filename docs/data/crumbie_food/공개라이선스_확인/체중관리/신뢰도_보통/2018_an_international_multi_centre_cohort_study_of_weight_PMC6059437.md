@@ -5,7 +5,7 @@ species: cat
 source_org: "PLoS ONE"
 source_url: https://doi.org/10.1371/journal.pone.0200414
 license_note: CC BY
-source_updated_on: 2018
+source_updated_on: 2018-07-25
 review_status: pending
 ---
 

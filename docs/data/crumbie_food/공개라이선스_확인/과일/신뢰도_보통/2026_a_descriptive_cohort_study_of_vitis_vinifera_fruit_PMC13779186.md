@@ -5,7 +5,7 @@ species: dog
 source_org: "Veterinary Record Open"
 source_url: https://doi.org/10.1002/vro2.70052
 license_note: CC BY
-source_updated_on: 2026
+source_updated_on: 2026-11-18
 review_status: pending
 ---
 

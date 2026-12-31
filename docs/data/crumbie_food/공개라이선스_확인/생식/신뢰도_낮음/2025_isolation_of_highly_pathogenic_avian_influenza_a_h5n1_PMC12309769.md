@@ -5,7 +5,7 @@ species: cat
 source_org: "Emerging Infectious Diseases"
 source_url: https://doi.org/10.3201/eid3108.250309
 license_note: CC BY
-source_updated_on: 2025
+source_updated_on: 2025-07-16
 review_status: pending
 ---
 

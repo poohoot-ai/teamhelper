@@ -5,7 +5,7 @@ species: dog
 source_org: "PLoS ONE"
 source_url: https://doi.org/10.1371/journal.pone.0228146
 license_note: CC BY
-source_updated_on: 2020
+source_updated_on: 2020-02-13
 review_status: pending
 ---
 

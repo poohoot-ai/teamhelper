@@ -5,7 +5,7 @@ species: both
 source_org: "Frontiers in Veterinary Science"
 source_url: https://doi.org/10.3389/fvets.2026.1812885
 license_note: CC BY
-source_updated_on: 2026
+source_updated_on: 2026-08-19
 review_status: pending
 ---
 

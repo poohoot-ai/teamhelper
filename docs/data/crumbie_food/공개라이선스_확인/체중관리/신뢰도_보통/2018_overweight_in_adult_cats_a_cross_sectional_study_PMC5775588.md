@@ -5,7 +5,7 @@ species: cat
 source_org: "Acta Veterinaria Scandinavica"
 source_url: https://doi.org/10.1186/s13028-018-0359-7
 license_note: CC BY
-source_updated_on: 2018
+source_updated_on: 2018-01-19
 review_status: pending
 ---
 

@@ -5,7 +5,7 @@ species: both
 source_org: "Frontiers in Microbiology"
 source_url: https://doi.org/10.3389/fmicb.2020.01266
 license_note: CC BY
-source_updated_on: 2020
+source_updated_on: 2020-06-25
 review_status: pending
 ---
 

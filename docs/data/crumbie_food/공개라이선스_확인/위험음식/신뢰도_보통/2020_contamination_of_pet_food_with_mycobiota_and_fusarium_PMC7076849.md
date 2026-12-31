@@ -5,7 +5,7 @@ species: both
 source_org: "Toxins"
 source_url: https://doi.org/10.3390/toxins12020130
 license_note: CC BY
-source_updated_on: 2020
+source_updated_on: 2020-02-19
 review_status: pending
 ---
 

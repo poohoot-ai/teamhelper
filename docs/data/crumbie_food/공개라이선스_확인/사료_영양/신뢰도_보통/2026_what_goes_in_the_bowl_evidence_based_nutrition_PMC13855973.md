@@ -5,7 +5,7 @@ species: cat
 source_org: "Journal of Feline Medicine and Surgery"
 source_url: https://doi.org/10.1177/1098612X261491120
 license_note: CC BY
-source_updated_on: 2026
+source_updated_on: 2026-09-11
 review_status: pending
 ---
 

@@ -1,11 +1,11 @@
 ---
-title: Scoping review: Vitis vinifera (grape) toxicity in dogs
+title: "Scoping review: Vitis vinifera (grape) toxicity in dogs"
 category: food
 species: dog
 source_org: Veterinary Record
 source_url: https://doi.org/10.1002/vetr.4536
 license_note: CC BY
-source_updated_on: 2024
+source_updated_on: 2024-08-25
 review_status: pending
 ---
 

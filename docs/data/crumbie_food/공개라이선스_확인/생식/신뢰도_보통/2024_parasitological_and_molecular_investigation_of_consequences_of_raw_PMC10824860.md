@@ -5,7 +5,7 @@ species: both
 source_org: "Parasitology Research"
 source_url: https://doi.org/10.1007/s00436-024-08124-1
 license_note: CC BY
-source_updated_on: 2024
+source_updated_on: 2024-01-29
 review_status: pending
 ---
 

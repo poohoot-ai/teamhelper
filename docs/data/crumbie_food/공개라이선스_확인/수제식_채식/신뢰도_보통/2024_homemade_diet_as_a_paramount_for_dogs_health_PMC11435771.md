@@ -5,7 +5,7 @@ species: dog
 source_org: "Veterinary Sciences"
 source_url: https://doi.org/10.3390/vetsci11090438
 license_note: CC BY
-source_updated_on: 2024
+source_updated_on: 2024-09-17
 review_status: pending
 ---
 
