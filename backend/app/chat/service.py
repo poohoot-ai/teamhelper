@@ -12,6 +12,7 @@ from app.ai.interfaces import AiServices
 from app.albums.models import Album
 from app.auth.models import User
 from app.chat import schemas
+from app.chat.greeting import add_greeting
 from app.chat.models import Conversation, Message, MessageAttachment
 from app.chat.recorder import Recorder
 from app.chat.replies import add_reply
@@ -42,11 +43,13 @@ _CARD_TARGETS = {
 
 
 def create_conversation(session: Session, user: User) -> schemas.Conversation:
-    pet_id = session.scalar(select(Pet.id).where(Pet.user_id == user.id))
-    if pet_id is None:
+    pet = session.scalar(select(Pet).where(Pet.user_id == user.id))
+    if pet is None:
         raise ApiError("pet_required")
-    conversation = Conversation(user_id=user.id, pet_id=pet_id, created_by=user.id)
+    conversation = Conversation(user_id=user.id, pet_id=pet.id, created_by=user.id)
     session.add(conversation)
+    session.flush()
+    add_greeting(session, conversation, pet, datetime.now(UTC))
     session.commit()
     return schemas.Conversation.model_validate(conversation, from_attributes=True)
 

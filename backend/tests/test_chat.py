@@ -1,11 +1,14 @@
 """챗봇 기록 저장, 되묻기, 후속 질문, 접근 제한 테스트."""
 
+import re
 import uuid
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
-from datetime import timedelta
+from datetime import date, timedelta
 from decimal import Decimal
+from itertools import pairwise
+from typing import Any
 
 import pytest
 from sqlalchemy import delete, func, select
@@ -15,13 +18,16 @@ from app.activities.models import Activity
 from app.ai.errors import AiTimeoutError
 from app.ai.fakes import fake_ai_services
 from app.ai.provider import get_ai_services
-from app.chat import service
+from app.chat import greeting, replies, service
 from app.chat.models import Conversation, Message
+from app.chat.replies import Saved, record_reply, talk_reply
 from app.core.clock import today_kst
 from app.core.ids import uuid7
 from app.feed.models import FeedPost
 from app.health.models import HealthNote, WeightMeasurement
 from app.main import app
+from app.pets.models import Pet
+from app.schedules.models import Schedule, ScheduleOccurrence
 from tests.conftest import Member
 
 
@@ -200,7 +206,7 @@ def test_ai_failure_saves_nothing_and_can_be_retried(member: Member, db: Session
     )
     failed = member.post(path, body, key)
     assert (failed.status_code, failed.json()["error"]["code"]) == (504, "ai_timeout")
-    assert member.get(path).json()["items"] == []
+    assert [item["role"] for item in member.get(path).json()["items"]] == ["assistant"]  # 첫인사
     del app.dependency_overrides[get_ai_services]
     assert member.post(path, body, key).status_code == 200
     assert len(_rows(db, Activity, member)) == 1
@@ -214,13 +220,13 @@ def test_messages_are_paged_newest_first(member: Member):
     for text in ("산책했어", "기침했어", "안녕"):
         member.say(talk, text)
     seen, cursor = [], None
-    for _ in range(3):
+    for _ in range(4):
         params = {"limit": 2} | ({"cursor": cursor} if cursor else {})
         page = member.get(f"/conversations/{talk}/messages", **params).json()
         seen += page["items"]
         cursor = page["next_cursor"]
     assert cursor is None
-    assert [item["role"] for item in seen] == ["assistant", "user"] * 3
+    assert [item["role"] for item in seen] == ["assistant", "user"] * 3 + ["assistant"]
     assert [item["content"] for item in seen if item["role"] == "user"] == [
         "안녕",
         "기침했어",
@@ -252,7 +258,7 @@ def test_other_member_gets_404(member: Member, new_member: Callable[..., Member]
         other.get(f"/pets/{member.pet_id}/stats", period="week"),
     ]
     assert {response.status_code for response in responses} == {404}
-    assert db.scalar(select(func.count()).where(Message.conversation_id == talk)) == 0
+    assert db.scalar(select(func.count()).where(Message.conversation_id == talk)) == 1  # 첫인사
 
 
 @pytest.mark.parametrize("content", [" ", "가" * 2001])
@@ -278,3 +284,207 @@ def test_too_many_messages(member: Member, monkeypatch: pytest.MonkeyPatch):
     response = member.post(f"/conversations/{talk}/messages", body)
     assert response.status_code == 429
     assert response.headers["Retry-After"] == "60"
+
+
+# --- 새 대화의 첫인사 ---
+
+
+def _greeting(member: Member) -> str:
+    items = member.get(f"/conversations/{member.talk()}/messages").json()["items"]
+    assert [(item["role"], item["cards"]) for item in items] == [("assistant", [])]
+    return items[0]["content"]
+
+
+def _pet(db: Session, member: Member) -> Pet:
+    return db.scalars(select(Pet).where(Pet.id == uuid.UUID(member.pet_id))).one()
+
+
+def _plan(db: Session, member: Member, kind: str, day: date, status: str = "planned") -> Schedule:
+    pet = _pet(db, member)
+    schedule = Schedule(
+        pet_id=pet.id,
+        user_id=pet.user_id,
+        title="비밀 일정 이름",
+        schedule_type=kind,
+        starts_on=day,
+        generated_until=day,
+    )
+    db.add(schedule)
+    db.flush()
+    db.add(
+        ScheduleOccurrence(schedule_id=schedule.id, original_date=day, occurs_on=day, status=status)
+    )
+    db.commit()
+    return schedule
+
+
+def _note(db: Session, member: Member, kind: str, content: str, day: date) -> None:
+    pet = _pet(db, member)
+    db.add(
+        HealthNote(
+            pet_id=pet.id, user_id=pet.user_id, note_type=kind, content=content, noted_on=day
+        )
+    )
+    db.commit()
+
+
+def test_greeting_without_records_guides(member: Member):
+    text = _greeting(member)
+    assert text in replies.filled(greeting.HELLO, "초코")
+    assert "없" not in text
+
+
+def test_greeting_picks_one_by_priority(member: Member, db: Session):
+    today = today_kst()
+    member.say(member.talk(), "어제 산책했어")
+    _note(db, member, "symptom", "기침을 두 번 했어", today - timedelta(days=2))
+    _note(db, member, "medication", "심장사상충 약", today - timedelta(days=30))
+    schedule = _plan(db, member, "grooming", today + timedelta(days=1))
+
+    text = _greeting(member)
+    assert "내일" in text and "미용 일정" in text
+    assert "비밀" not in text and text.count("?") == 1
+    row = db.scalars(
+        select(ScheduleOccurrence).where(ScheduleOccurrence.schedule_id == schedule.id)
+    ).one()
+    db.refresh(row)
+    assert (row.status, row.activity_id) == ("planned", None)
+
+    db.delete(schedule)
+    db.commit()
+    day = today - timedelta(days=30)
+    assert _greeting(member) == (
+        f"{day.month}월 {day.day}일에 초코의 투약을 기록하셨어요. 새로 남길 내용이 있나요?"
+    )
+    db.execute(delete(HealthNote).where(HealthNote.note_type == "medication"))
+    db.commit()
+    assert _greeting(member) == (
+        "그제 초코의 건강 메모에 “기침을 두 번 했어”라고 남기셨어요. 새로 남길 내용이 있나요?"
+    )
+    db.execute(delete(HealthNote).where(HealthNote.pet_id == uuid.UUID(member.pet_id)))
+    db.commit()
+    assert _greeting(member).startswith("어제 초코와 산책하셨네요. ")
+
+
+def test_greeting_skips_old_and_finished(member: Member, db: Session):
+    today = today_kst()
+    _plan(db, member, "vet", today, status="done")
+    _plan(db, member, "vet", today + timedelta(days=greeting.SCHEDULE_DAYS + 1))
+    _note(db, member, "medication", "약", today - timedelta(days=greeting.MEDICATION_DAYS + 1))
+    _note(db, member, "symptom", "기침", today - timedelta(days=greeting.SYMPTOM_DAYS + 1))
+    assert _greeting(member) in replies.filled(greeting.HELLO, "초코")
+
+
+def test_greeting_survives_a_broken_source(
+    member: Member, db: Session, monkeypatch: pytest.MonkeyPatch
+):
+    def broken(*args: Any) -> None:
+        raise LookupError
+
+    _note(db, member, "medication", "약", today_kst())
+    monkeypatch.setattr(greeting.schedules, "upcoming", broken)
+    assert _greeting(member).startswith("오늘 초코의 투약을 기록하셨어요.")
+
+
+def test_greeting_appears_once_and_uses_only_my_pet(
+    member: Member, new_member: Callable[..., Member], db: Session
+):
+    other = new_member()
+    _note(db, other, "symptom", "남의 기록", today_kst())
+    talk = member.talk()
+    member.say(talk, "산책했어")
+    items = member.get(f"/conversations/{talk}/messages").json()["items"]
+    assert [item["role"] for item in items] == ["assistant", "user", "assistant"]
+    assert "남의 기록" not in items[-1]["content"]
+
+
+def test_greeting_is_not_repeated_in_a_row(member: Member):
+    texts = [_greeting(member) for _ in range(8)]
+    assert all(a != b for a, b in pairwise(texts))
+
+
+# --- 받아주는 말 ---
+
+
+def test_every_daily_situation_has_three_sentences():
+    groups = [
+        replies.WALK_TIMED,
+        *replies.OPENINGS.values(),
+        *replies.SUGGESTIONS.values(),
+        *replies.TALK.values(),
+        replies.GUIDES,
+        greeting.HELLO,
+        greeting.SCHEDULE,
+        greeting.ACTIVITY_QUESTIONS,
+    ]
+    assert all(len(set(group)) >= 3 for group in groups)
+
+
+def test_walk_reply_uses_only_what_was_said():
+    text = record_reply([Saved("walk", time_of_day="evening")], "오늘 저녁에 40분 산책했어", "초코")
+    assert "저녁에 40분이나" in text and "산책을 남겼어요." in text
+    plain = record_reply([Saved("walk")], "산책했어", "봄")
+    assert "산책을 남겼어요." in plain and not re.search(r"\d|(?:아침|오후|저녁)에", plain)
+    twice = record_reply([Saved("walk"), Saved("walk")], "30분 산책하고 또 산책했어", "초코")
+    assert "30분" not in twice
+
+
+def test_replies_do_not_repeat_in_a_row():
+    previous = ""
+    for _ in range(30):
+        text = record_reply([Saved("grooming")], "미용했어", "초코", previous=previous)
+        opening = text.split("! ")[0] + "!"
+        assert opening not in previous
+        previous = text
+
+
+@pytest.mark.parametrize(
+    ("saved", "text", "expected"),
+    [
+        (
+            [Saved("symptom")],
+            "기침을 두 번 했어",
+            "건강 메모에 남겼어요. 걱정되면 동물병원에 상담해 주세요.",
+        ),
+        ([Saved("medication")], "약 먹였어", "건강 메모에 남겼어요."),
+        (
+            [Saved("walk")],
+            "산책하다 다쳤어",
+            "초코의 산책을 남겼어요. 걱정되면 동물병원에 상담해 주세요.",
+        ),
+        (
+            [Saved("vet")],
+            "병원 다녀왔어",
+            "병원에 다녀오셨군요. 초코의 병원 방문을 남겼어요.",
+        ),
+    ],
+)
+def test_health_replies_are_fixed(saved: list[Saved], text: str, expected: str):
+    assert {record_reply(saved, text, "초코") for _ in range(10)} == {expected}
+
+
+def test_question_replaces_the_suggestion():
+    question = "산책은 얼마나 했어요?"
+    text = record_reply([Saved("walk"), Saved("weight", "4.5kg")], "", "초코", question=question)
+    assert text.endswith(f"산책, 몸무게(4.5kg)를 남겼어요. {question}")
+
+
+def test_talk_reply_guides_in_two_sentences():
+    for kind in replies.TALK:
+        text = talk_reply(kind, "초코")
+        assert text.startswith(replies.TALK[kind]) and "초코" in text
+
+
+@pytest.mark.parametrize(
+    ("text", "question"),
+    [
+        ("산책했어", "산책은 얼마나 했어요?"),
+        ("40분 산책했어", "산책은 어디로 다녀왔어요?"),
+        ("공원에서 산책했어", "산책은 얼마나 했어요?"),
+    ],
+)
+def test_follow_up_skips_what_was_said(text: str, question: str, member: Member):
+    cards = member.say(member.talk(), text)["assistant_message"]["cards"]
+    asked = [card["title"] for card in cards if card["kind"] == "follow_up"]
+    assert asked in ([question], [])  # 추출기가 내용을 채웠으면 묻지 않는다.
+    assert asked or "40분" in text
