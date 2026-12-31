@@ -354,7 +354,7 @@ def test_greeting_picks_one_by_priority(member: Member, db: Session):
     db.commit()
     day = today - timedelta(days=30)
     assert _greeting(member) == (
-        f"초코 보호자님, 안녕하세요! {day.month}월 {day.day}일에 초코의 투약을 기록하셨어요. 새로 남길 내용이 있나요?"
+        f"초코 보호자님, 안녕하세요. {day.month}월 {day.day}일에 초코의 투약을 기록하셨어요. 새로 남길 내용이 있나요?"
     )
     db.execute(delete(HealthNote).where(HealthNote.note_type == "medication"))
     db.commit()
@@ -364,7 +364,7 @@ def test_greeting_picks_one_by_priority(member: Member, db: Session):
     )
     db.execute(delete(HealthNote).where(HealthNote.pet_id == uuid.UUID(member.pet_id)))
     db.commit()
-    assert _greeting(member).startswith("초코 보호자님, 반가워요! 어제 초코와 산책하신")
+    assert _greeting(member).startswith("초코 보호자님, 어서 오세요. 어제 초코와 산책하신")
 
 
 def test_greeting_skips_old_and_finished(member: Member, db: Session):
@@ -423,9 +423,9 @@ def test_every_daily_situation_has_three_sentences():
 
 def test_walk_reply_uses_only_what_was_said():
     text = record_reply([Saved("walk", time_of_day="evening")], "오늘 저녁에 40분 산책했어", "초코")
-    assert "저녁에 40분이나" in text and "산책 이야기를 남겨 뒀어요." in text
+    assert "저녁에 40분이나" in text and "산책 이야기를 잘 남겨 뒀어요." in text
     plain = record_reply([Saved("walk")], "산책했어", "봄")
-    assert "산책 이야기를 남겨 뒀어요." in plain and not re.search(
+    assert "산책 이야기를 잘 남겨 뒀어요." in plain and not re.search(
         r"\d|(?:아침|오후|저녁)에", plain
     )
     twice = record_reply([Saved("walk"), Saved("walk")], "30분 산책하고 또 산책했어", "초코")
@@ -433,10 +433,10 @@ def test_walk_reply_uses_only_what_was_said():
 
 
 def test_replies_do_not_repeat_in_a_row():
-    previous = ""
+    previous, openings = "", replies.filled(replies.OPENINGS["grooming"], "초코")
     for _ in range(30):
         text = record_reply([Saved("grooming")], "미용했어", "초코", previous=previous)
-        opening = text.split("! ")[0] + "!"
+        opening = next(line for line in openings if text.startswith(line))
         assert opening not in previous
         previous = text
 
@@ -453,12 +453,12 @@ def test_replies_do_not_repeat_in_a_row():
         (
             [Saved("walk")],
             "산책하다 다쳤어",
-            "초코의 산책 이야기를 남겨 뒀어요. 걱정되면 동물병원에 상담해 주세요.",
+            "초코의 산책 이야기를 잘 남겨 뒀어요. 걱정되면 동물병원에 상담해 주세요.",
         ),
         (
             [Saved("vet")],
             "병원 다녀왔어",
-            "병원에 다녀오시느라 고생 많으셨어요. 초코의 병원 이야기를 남겨 뒀어요.",
+            "병원에 다녀오시느라 애쓰셨어요. 초코의 병원 이야기를 잘 남겨 뒀어요.",
         ),
     ],
 )
@@ -469,7 +469,7 @@ def test_health_replies_are_fixed(saved: list[Saved], text: str, expected: str):
 def test_question_replaces_the_suggestion():
     question = "산책은 얼마나 하고 오셨어요?"
     text = record_reply([Saved("walk"), Saved("weight", "4.5kg")], "", "초코", question=question)
-    assert text.endswith(f"산책 이야기, 몸무게(4.5kg)를 남겨 뒀어요. {question}")
+    assert text.endswith(f"산책 이야기, 몸무게(4.5kg)를 잘 남겨 뒀어요. {question}")
 
 
 def test_talk_reply_guides_in_two_sentences():
