@@ -122,7 +122,6 @@ class Recorder:
             "g" if unit in _GRAM else "kg",
             date.fromisoformat(fields["measured_on"]),
             is_default_day=fields["is_default_day"],
-            raw_text=f"{fields['raw_text']} → {self._message.content}",
         )
 
     def _follow_up_target(self, follow_up: dict | None) -> Activity | None:
@@ -165,7 +164,6 @@ class Recorder:
                     weight.unit,
                     day,
                     is_default_day=weight.measured_on is None,
-                    raw_text=self._message.content,
                 )
         if extraction.questions:
             self._result.intents.append("question")
@@ -174,9 +172,7 @@ class Recorder:
                 self._session,
                 ai.embedder,
                 pet=self._pet,
-                message=self._message,
                 question=topic,
-                today=self._today,
             )
             self._result.cards += guidance.cards
             self._result.sources += guidance.sources
@@ -232,9 +228,7 @@ class Recorder:
             if "health_note" not in self._result.intents:
                 self._result.intents.append("health_note")
 
-    def _save_weight(
-        self, value: Decimal, unit: str, day: date, *, is_default_day: bool, raw_text: str
-    ) -> None:
+    def _save_weight(self, value: Decimal, unit: str, day: date, *, is_default_day: bool) -> None:
         if "weight" not in self._result.intents:
             self._result.intents.append("weight")
         weight_kg = health.to_kg(value, unit)
@@ -247,8 +241,6 @@ class Recorder:
             pet=self._pet,
             weight_kg=weight_kg,
             measured_on=day,
-            raw_text=raw_text,
-            source_message_id=self._message.id,
         )
         self._result.cards.append(cards.saved_weight(saved, is_default_day))
 
@@ -262,7 +254,6 @@ class Recorder:
                 "value": str(value),
                 "measured_on": day.isoformat(),
                 "is_default_day": is_default_day,
-                "raw_text": self._message.content[:150],
             },
             "missing": ["unit"],
             "source_message_id": str(self._message.id),

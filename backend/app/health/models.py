@@ -91,19 +91,12 @@ class WeightMeasurement(Base):
             ondelete="SET NULL",
         ),
         ForeignKeyConstraint(
-            ["source_message_id"],
-            ["messages.id"],
-            name="fk_weight_measurements_source_message_id",
-            ondelete="SET NULL",
-        ),
-        ForeignKeyConstraint(
             ["created_by"],
             ["users.id"],
             name="fk_weight_measurements_created_by",
             ondelete="SET NULL",
         ),
         Index("ix_weight_measurements_medical_visit_id", "medical_visit_id"),
-        Index("ix_weight_measurements_source_message_id", "source_message_id"),
     )
 
     id: Mapped[uuid.UUID] = mapped_column(Uuid, default=uuid7)
@@ -113,9 +106,7 @@ class WeightMeasurement(Base):
     measured_on: Mapped[date] = mapped_column(Date)
     weight_kg: Mapped[Decimal] = mapped_column(Numeric(5, 2))
     source: Mapped[str] = mapped_column(String(10))
-    raw_text: Mapped[str | None] = mapped_column(String(200))
     medical_visit_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
-    source_message_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=text("now()")
     )

@@ -13,7 +13,6 @@ from sqlalchemy import (
     PrimaryKeyConstraint,
     String,
     Text,
-    UniqueConstraint,
     Uuid,
     text,
 )
@@ -168,56 +167,4 @@ class PhotoSearchState(Base):
     )
     updated_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=text("now()"), server_onupdate=FetchedValue()
-    )
-
-
-class GuidanceEvent(Base):
-    __tablename__ = "guidance_events"
-    __table_args__ = (
-        PrimaryKeyConstraint("id", name="pk_guidance_events"),
-        UniqueConstraint("pet_id", "dedupe_key", name="uq_guidance_events_dedupe"),
-        CheckConstraint(
-            "evidence_status IN ('found', 'not_found', 'error')",
-            name="ck_guidance_events_evidence",
-        ),
-        CheckConstraint(
-            "event_type IN ('food_warning', 'food_answer', 'disease_answer', 'life_stage_card')",
-            name="ck_guidance_events_type",
-        ),
-        CheckConstraint(
-            "event_type NOT IN ('food_warning', 'life_stage_card') OR dedupe_key IS NOT NULL",
-            name="ck_guidance_events_dedupe",
-        ),
-        ForeignKeyConstraint(
-            ["pet_id", "user_id"],
-            ["pets.id", "pets.user_id"],
-            name="fk_guidance_events_pet_id",
-            ondelete="CASCADE",
-        ),
-        ForeignKeyConstraint(
-            ["message_id"],
-            ["messages.id"],
-            name="fk_guidance_events_message_id",
-            ondelete="SET NULL",
-        ),
-        ForeignKeyConstraint(
-            ["knowledge_document_id"],
-            ["knowledge.knowledge_documents.id"],
-            name="fk_guidance_events_knowledge_document_id",
-            ondelete="SET NULL",
-        ),
-        Index("ix_guidance_events_message_id", "message_id"),
-        Index("ix_guidance_events_knowledge_document_id", "knowledge_document_id"),
-    )
-
-    id: Mapped[uuid.UUID] = mapped_column(Uuid, default=uuid7)
-    user_id: Mapped[uuid.UUID] = mapped_column(Uuid)
-    pet_id: Mapped[uuid.UUID] = mapped_column(Uuid)
-    event_type: Mapped[str] = mapped_column(String(20))
-    evidence_status: Mapped[str] = mapped_column(String(10))
-    message_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
-    knowledge_document_id: Mapped[uuid.UUID | None] = mapped_column(Uuid)
-    dedupe_key: Mapped[str | None] = mapped_column(String(200))
-    created_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default=text("now()")
     )

@@ -1,21 +1,18 @@
 """음식·질병 질문 답변과 섭취 경고 (API-025 처리 규칙, FR-073~075, NFR-021, NFR-024).
 
 - 검수한 자료로만 답하고 출처를 함께 준다. 질문과 답변은 건강 기록으로 저장하지 않는다.
-- 먹었거나 먹은 것으로 의심되면 검색이 실패해도 동물병원 연락을 권한다. 같은 날 같은 음식은 한 번만.
+- 먹었거나 먹은 것으로 의심되면 검색이 실패해도 동물병원 연락을 권한다. 말할 때마다 전체 경고를 준다.
 - 진단·처방·용량은 말하지 않는다. 검색이 실패해도 다른 기록 저장은 막지 않는다.
 """
 
 from dataclasses import dataclass, field
-from datetime import date
 
-from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.ai.errors import AiError
 from app.ai.interfaces import Embedder
 from app.ai.schemas import KnowledgeHit, KnowledgeQuery, KnowledgeQuestion
 from app.chat import cards
-from app.chat.models import GuidanceEvent, Message
 from app.chat.schemas import Card, Source
 from app.core.config import get_settings
 from app.knowledge import search
@@ -35,22 +32,11 @@ def guide(
     embedder: Embedder,
     *,
     pet: Pet,
-    message: Message,
     question: KnowledgeQuestion,
-    today: date,
 ) -> Guidance:
     hits, status = _search(session, embedder, pet, question)
     sources = [_source(hit) for hit in hits]
     top = hits[0] if hits else None
-    if question.ate:
-        event = "food_warning"
-        dedupe_key = f"{question.category}:{question.subject}:{today.isoformat()}"
-    else:
-        event = f"{question.category}_answer"
-        dedupe_key = None
-
-    if not _record(session, pet, message, event, status, top, dedupe_key):
-        return Guidance([cards.already_warned(question.subject)])
     if question.ate:
         return Guidance([cards.food_warning(question.subject, top)], sources)
     if status == "error":
@@ -73,33 +59,6 @@ def _search(
     except AiError:
         return [], "error"
     return hits, "found" if hits else "not_found"
-
-
-def _record(
-    session: Session,
-    pet: Pet,
-    message: Message,
-    event: str,
-    status: str,
-    top: KnowledgeHit | None,
-    dedupe_key: str | None,
-) -> bool:
-    """안내 이력을 남긴다. 같은 섭취 사건의 경고가 이미 있으면 False."""
-    inserted = session.execute(
-        insert(GuidanceEvent)
-        .values(
-            user_id=pet.user_id,
-            pet_id=pet.id,
-            event_type=event,
-            evidence_status=status,
-            message_id=message.id,
-            knowledge_document_id=top.document_id if top else None,
-            dedupe_key=dedupe_key,
-        )
-        .on_conflict_do_nothing(constraint="uq_guidance_events_dedupe")
-        .returning(GuidanceEvent.id)
-    ).first()
-    return inserted is not None
 
 
 def _source(hit: KnowledgeHit) -> Source:

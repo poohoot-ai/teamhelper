@@ -113,8 +113,6 @@ def _save_weight(
     row.created_by = user.id
     row.weight_kg = body.weight_kg
     row.source = "document"
-    row.raw_text = None
-    row.source_message_id = None
     row.medical_visit_id = visit.id
 
 

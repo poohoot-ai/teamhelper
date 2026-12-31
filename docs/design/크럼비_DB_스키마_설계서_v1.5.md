@@ -27,7 +27,7 @@
 
 **대조 기준** · 2026.12.28 수정한 설계 SQL 기준으로 테이블 32개, 컬럼 338개, 외래 키 54개를 정리했다. 배포 DB의 적용 여부는 별도 확인이 필요하다. 기획서 11장의 P0·P1 기능 71개는 테이블 정의서 ‘요구사항 추적’에서 FR 번호로 찾고, 데이터 보호와 중복 방지 등의 NFR은 8~11장에서 확인한다. [API 명세서](크럼비_API_명세서.xlsx)의 ‘비기능 검증 기준’은 NFR 44개를 API·DB 및 화면·운영 검토 위치와 연결한다.
 
-**DB 반영 예정** · `guidance_events` 테이블과 `weight_measurements`의 `source_message_id`, `raw_text`는 설계에서 먼저 삭제했다. 마이그레이션 0002까지 적용한 DB와 현재 코드에는 남아 있으며, 2027.01.07(WBS 2.10)에 별도 마이그레이션으로 삭제한다.
+**DB 반영 예정** · 없음. 설계에서 먼저 삭제한 `guidance_events` 테이블과 `weight_measurements`의 `source_message_id`, `raw_text`는 [마이그레이션 0003](../../backend/migrations/versions/0003_remove_guidance_events.py)(WBS 2.10)으로 DB와 코드에서도 삭제했다. 0003까지 적용한 DB는 설계 SQL과 같다. 배포 DB의 적용 여부는 별도 확인이 필요하다.
 
 ## 2. 한눈에 보기
 
