@@ -111,7 +111,7 @@ export function PetForm({
         <label htmlFor="pet-birth">생년월일 (선택)</label>
         <input id="pet-birth" className="input" type="date" max={today} value={birth} onChange={(e) => setBirth(e.target.value)} aria-describedby="birth-help" />
         <span id="birth-help" className="help">
-          생일 알림에도 써요 (P1). 나이만 입력하면 생일 알림은 보내지 않아요.
+          입력하면 생년월일로 나이를 계산해서 보여줘요.
         </span>
         {mismatch && (
           <span className="help is-error" role="alert">
@@ -133,7 +133,7 @@ export function PetForm({
           aria-describedby="adoption-help"
         />
         <span id="adoption-help" className="help">
-          가족이 된 날이에요. 기념일 알림에 써요 (P1). 나이 계산에는 쓰지 않아요.
+          가족이 된 날이에요. 나이 계산에는 쓰지 않아요.
         </span>
       </div>
       {error && (
