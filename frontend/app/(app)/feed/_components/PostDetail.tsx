@@ -7,10 +7,24 @@ import { Tag } from "../../../_components/ui";
 import { useSession } from "../../../_lib/session";
 import { calendarHref, fmtDate } from "../../../_mock/data";
 import styles from "../feed.module.css";
-import { deletePhoto, deletePost, errorText, fetchPost, isNotFound, kstDate, updatePost, updateTakenOn, type FeedPost, type FeedPostUpdate } from "../_lib/feed";
+import {
+  deletePhoto,
+  deletePost,
+  errorText,
+  fetchPost,
+  isNotFound,
+  kstDate,
+  linkActivity,
+  unlinkActivity,
+  updatePost,
+  updateTakenOn,
+  type FeedPost,
+  type FeedPostUpdate,
+} from "../_lib/feed";
+import { ActivityPicker } from "./ActivityPicker";
 import { PhotoCarousel } from "./PhotoCarousel";
 
-export type View = "detail" | "edit" | "date" | "photo" | "delete";
+export type View = "detail" | "edit" | "date" | "link" | "photo" | "delete";
 
 const MAX_TEXT = 2000;
 const MAX_TAGS = 10;
@@ -35,7 +49,7 @@ type Props = {
   onClose: () => void;
 };
 
-/** 게시물 상세: 왼쪽에 사진, 오른쪽에 글과 기록 정보. 조회, 글·태그·활동일·촬영일 수정, 사진 1장과 게시물 삭제 (FR-029, FR-031~FR-034) */
+/** 게시물 상세: 왼쪽에 사진, 오른쪽에 글과 기록 정보. 조회, 글·태그·활동일·촬영일 수정, 활동 연결·해제, 사진 1장과 게시물 삭제 (FR-029, FR-031~FR-034, FR-040) */
 export function PostDetail({ post, petName, view, setView, onChanged, onDeleted, onClose }: Props) {
   const petId = useSession().me.pet_id!; // 미등록 계정은 AppShell이 먼저 걸러 준다
   const [index, setIndex] = useState(0);
@@ -103,6 +117,33 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
     }
   };
 
+  /** activityId가 null이면 연결을 푼다. 어느 쪽이든 활동 횟수는 그대로다 */
+  const changeLink = async (activityId: string | null) => {
+    setBusy(true);
+    setError("");
+    try {
+      if (activityId) onChanged(await linkActivity(petId, post.id, activityId));
+      else {
+        await unlinkActivity(petId, post.id);
+        onChanged({ ...post, activity: null });
+      }
+      setMessage(activityId ? "활동에 연결했어요. 활동 횟수는 그대로예요." : "연결만 풀었어요. 활동 기록과 횟수는 그대로예요.");
+      go("detail");
+    } catch (e) {
+      if (!isNotFound(e)) return setError(errorText(e));
+      // 다른 탭에서 게시물이나 활동을 지웠을 수 있다. 게시물이 남아 있으면 활동이 없어진 것이다
+      await fetchPost(petId, post.id).then(
+        (fresh) => {
+          onChanged(fresh);
+          setError("이미 삭제한 활동이에요. 다른 활동을 골라 주세요.");
+        },
+        (failed) => (isNotFound(failed) ? onDeleted(post.id) : setError(errorText(failed))),
+      );
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const removePhoto = async () => {
     if (!photo) return;
     setBusy(true);
@@ -154,7 +195,7 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
       <div className={styles.panel}>
         <div className={styles.panelHead}>
           <div className={styles.panelTitle}>
-            <h2>{view === "edit" || view === "date" ? "게시물 수정" : (petName ?? "게시물")}</h2>
+            <h2>{view === "edit" || view === "date" ? "게시물 수정" : view === "link" ? "활동 연결" : (petName ?? "게시물")}</h2>
             <p className="muted small num">{fmtDate(post.activity_date, true)}</p>
           </div>
           <button className="icon-btn" type="button" aria-label="닫기" onClick={onClose}>
@@ -259,6 +300,10 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
             </div>
           )}
 
+          {view === "link" && (
+            <ActivityPicker petId={petId} initialMonth={post.activity_date.slice(0, 7)} busy={busy} onPick={(a) => changeLink(a.id)} onCancel={() => go("detail")} />
+          )}
+
           {(view === "detail" || view === "photo" || view === "delete") && (
             <>
               {/* 글만 있는 게시물은 왼쪽 종이에 이미 글이 보인다 */}
@@ -303,9 +348,20 @@ export function PostDetail({ post, petName, view, setView, onChanged, onDeleted,
                 <div className="row between small">
                   <span className="muted">연결된 활동</span>
                   {activity ? (
-                    <Link className="link" href={calendarHref({ id: activity.id, date: activity.date ?? post.activity_date })}>
-                      {fmtDate(activity.date ?? post.activity_date)} 활동 보기
-                    </Link>
+                    <span className="row" style={{ gap: 6 }}>
+                      <Link className="link" href={calendarHref({ id: activity.id, date: activity.date ?? post.activity_date })}>
+                        {fmtDate(activity.date ?? post.activity_date)} 활동 보기
+                      </Link>
+                      {view === "detail" && (
+                        <button className="btn btn-ghost btn-sm" type="button" disabled={busy} onClick={() => changeLink(null)}>
+                          연결 해제
+                        </button>
+                      )}
+                    </span>
+                  ) : view === "detail" ? (
+                    <button className="btn btn-ghost btn-sm" type="button" onClick={() => go("link")}>
+                      <Icon name="link" size={14} /> 기존 활동에 연결
+                    </button>
                   ) : (
                     <span className="muted">없음</span>
                   )}
