@@ -5,7 +5,7 @@ species: both
 source_org: "Acta Veterinaria Scandinavica"
 source_url: https://doi.org/10.1186/s13028-016-0238-z
 license_note: CC BY
-source_updated_on: 2016
+source_updated_on: 2016-10-20
 review_status: pending
 ---
 

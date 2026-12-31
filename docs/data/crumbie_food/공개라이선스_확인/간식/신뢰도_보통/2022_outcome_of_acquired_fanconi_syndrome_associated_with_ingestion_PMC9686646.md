@@ -5,7 +5,7 @@ species: dog
 source_org: "Animals : an Open Access Journal from MDPI"
 source_url: https://doi.org/10.3390/ani12223192
 license_note: CC BY
-source_updated_on: 2022
+source_updated_on: 2022-11-18
 review_status: pending
 ---
 

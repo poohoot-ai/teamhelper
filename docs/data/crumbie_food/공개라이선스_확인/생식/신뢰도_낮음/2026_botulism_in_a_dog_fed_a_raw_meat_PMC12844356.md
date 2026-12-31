@@ -5,7 +5,7 @@ species: dog
 source_org: "Microorganisms"
 source_url: https://doi.org/10.3390/microorganisms14010192
 license_note: CC BY
-source_updated_on: 2026
+source_updated_on: 2026-01-15
 review_status: pending
 ---
 

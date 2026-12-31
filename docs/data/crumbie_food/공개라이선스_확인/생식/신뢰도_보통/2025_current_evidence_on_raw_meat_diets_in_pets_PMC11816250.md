@@ -5,7 +5,7 @@ species: both
 source_org: "Animals : an Open Access Journal from MDPI"
 source_url: https://doi.org/10.3390/ani15030293
 license_note: CC BY
-source_updated_on: 2025
+source_updated_on: 2025-01-21
 review_status: pending
 ---
 

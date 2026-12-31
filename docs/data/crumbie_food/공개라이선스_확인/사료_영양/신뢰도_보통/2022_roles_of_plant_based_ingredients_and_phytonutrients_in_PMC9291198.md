@@ -5,7 +5,7 @@ species: dog
 source_org: "Journal of Animal Physiology and Animal Nutrition"
 source_url: https://doi.org/10.1111/jpn.13626
 license_note: CC BY
-source_updated_on: 2022
+source_updated_on: 2021-09-08
 review_status: pending
 ---
 

@@ -5,7 +5,7 @@ species: both
 source_org: "Eurosurveillance"
 source_url: https://doi.org/10.2807/1560-7917.ES.2024.29.18.2300561
 license_note: CC BY
-source_updated_on: 2024
+source_updated_on: 2024-05-02
 review_status: pending
 ---
 

@@ -5,7 +5,7 @@ species: cat
 source_org: "Journal of Veterinary Internal Medicine"
 source_url: https://doi.org/10.1111/jvim.16952
 license_note: CC BY
-source_updated_on: 2024
+source_updated_on: 2023-12-12
 review_status: pending
 ---
 

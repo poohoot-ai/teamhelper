@@ -5,7 +5,7 @@ species: cat
 source_org: "Veterinary World"
 source_url: https://doi.org/10.14202/vetworld.2023.1940-1951
 license_note: CC BY
-source_updated_on: 2023
+source_updated_on: 2023-09-23
 review_status: pending
 ---
 

@@ -5,7 +5,7 @@ species: dog
 source_org: "The Journal of Small Animal Practice"
 source_url: https://doi.org/10.1111/jsap.13488
 license_note: CC BY
-source_updated_on: 2022
+source_updated_on: 2022-02-21
 review_status: pending
 ---
 
