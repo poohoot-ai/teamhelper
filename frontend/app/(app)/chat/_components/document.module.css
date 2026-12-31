@@ -1,0 +1,36 @@
+.card {
+  max-width: none;
+}
+.stage {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-muted);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+.stage canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mask,
+.crop {
+  position: absolute;
+  cursor: move;
+}
+.mask {
+  z-index: 1; /* 자르기 바깥쪽을 흐리게 덮어도 가린 곳은 또렷하게 보인다 */
+  background: black; /* 테마와 상관없이 실제로 보내는 이미지와 같은 색으로 보여준다 */
+}
+.crop {
+  outline: 2px dashed var(--color-primary-400);
+  box-shadow: 0 0 0 9999px color-mix(in srgb, var(--color-surface) 82%, transparent);
+}
+.mask:focus-visible,
+.crop:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
