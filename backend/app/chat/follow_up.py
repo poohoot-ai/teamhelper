@@ -14,12 +14,12 @@ _LENGTH = re.compile(r"\d+\s*(?:분|시간)|한\s*시간|반\s*시간")
 _PLACE = re.compile(r"[가-힣]에서|공원|동네|한강|숲|바다")
 _QUESTIONS: dict[str, tuple[tuple[str, re.Pattern[str] | None], ...]] = {
     "walk": (
-        ("산책은 얼마나 했어요?", _LENGTH),
-        ("산책은 어디로 다녀왔어요?", _PLACE),
-        ("산책하면서 기억에 남는 일이 있었나요?", None),
+        ("산책은 얼마나 하고 오셨어요?", _LENGTH),
+        ("산책은 어디로 다녀오셨어요?", _PLACE),
+        ("산책하면서 기억에 남는 순간이 있었나요?", None),
     ),
-    "vet": (("병원에서 무엇을 했어요?", None),),
-    "grooming": (("어떤 미용을 했어요?", None),),
+    "vet": (("병원에서는 무엇을 하고 오셨어요?", None),),
+    "grooming": (("이번에는 어떤 미용을 했어요?", None),),
     "other": (("그때 이야기를 조금 더 들려주시겠어요?", None),),
 }
 
