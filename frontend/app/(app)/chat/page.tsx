@@ -27,6 +27,9 @@ type Pending = {
 
 const isGone = (error: unknown) => error instanceof ApiError && error.code === "not_found";
 
+/** 진료 문서 첨부는 아직 예시 값을 읽어 숨긴다. 문서 읽기와 개인정보 확인을 연결한 뒤 켠다 (#75, #76, FR-048) */
+const DOCUMENT_ENABLED = false;
+
 /** AI 챗봇: 글, 사진, 진료 문서로 기록하고 저장 결과를 확인한다 (FR-018, FR-028, FR-035, FR-045, FR-048) */
 export default function ChatPage() {
   const { me } = useSession();
@@ -70,7 +73,7 @@ export default function ChatPage() {
   }, [load]);
 
   useEffect(() => {
-    const documentId = sessionStorage.getItem(documentKey);
+    const documentId = DOCUMENT_ENABLED && sessionStorage.getItem(documentKey);
     if (documentId) setFlow({ key: Date.now(), documentId, active: true });
   }, [documentKey]);
 
@@ -268,16 +271,18 @@ export default function ChatPage() {
               >
                 <Icon name="camera" />
               </button>
-              <button
-                className="icon-btn"
-                type="button"
-                aria-label="진료 문서 첨부"
-                title={flow?.active ? "진행 중인 진료 문서를 먼저 마쳐 주세요" : "진료 문서 첨부 (진단서·검사결과지·처방전)"}
-                disabled={messages === null || pending !== null || !!flow?.active}
-                onClick={() => setFlow({ key: Date.now(), documentId: null, active: true })}
-              >
-                <Icon name="file" />
-              </button>
+              {DOCUMENT_ENABLED && (
+                <button
+                  className="icon-btn"
+                  type="button"
+                  aria-label="진료 문서 첨부"
+                  title={flow?.active ? "진행 중인 진료 문서를 먼저 마쳐 주세요" : "진료 문서 첨부 (진단서·검사결과지·처방전)"}
+                  disabled={messages === null || pending !== null || !!flow?.active}
+                  onClick={() => setFlow({ key: Date.now(), documentId: null, active: true })}
+                >
+                  <Icon name="file" />
+                </button>
+              )}
               <label className="sr-only" htmlFor="chat-input">
                 메시지 입력
               </label>
@@ -302,8 +307,8 @@ export default function ChatPage() {
               </button>
             </div>
             <p className="help" id="chat-help">
-              Enter로 보내고 Shift+Enter로 줄을 바꿔요. 사진은 한 번에 {MAX_PHOTOS}장까지 보낼 수 있어요. 진료 문서 이미지는 처리한 뒤 폐기해요. 음성
-              입력은 준비 중이에요.
+              Enter로 보내고 Shift+Enter로 줄을 바꿔요. 사진은 한 번에 {MAX_PHOTOS}장까지 보낼 수 있어요.{" "}
+              {DOCUMENT_ENABLED && "진료 문서 이미지는 처리한 뒤 폐기해요. "}음성 입력은 준비 중이에요.
             </p>
           </form>
         </div>

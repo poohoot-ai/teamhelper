@@ -4,16 +4,34 @@ import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "../../../_components/Icon";
 import { useMockState, usePet } from "../../../_components/MockState";
-import { P1Badge, PageHeader, PhotoThumb } from "../../../_components/ui";
+import { EmptyState, P1Badge, PageHeader, PhotoThumb } from "../../../_components/ui";
 import { TODAY, albumPages, shortDate, type Album } from "../../../_mock/data";
 import { AlbumPreview } from "./_components/AlbumPreview";
 import styles from "./album.module.css";
+
+/** 앨범은 P1이고 아직 예시 데이터라 숨긴다. 앨범 API를 연결할 때 켠다 (#74) */
+const ALBUM_ENABLED = false;
 
 /** 목업 기준값. 실제 사진 수 한도는 프로토타입 실측으로 정한다 (기획서 6.2) */
 const LARGE_ALBUM = 20;
 
 /** 앨범 만들기 (P1 잠정, FR-058~FR-063). 고르기부터 PDF까지 이 화면에서 끝나고, 벗어나면 남지 않는다 */
 export default function AlbumPage() {
+  if (ALBUM_ENABLED) return <AlbumMaker />;
+  return (
+    <EmptyState
+      title="앨범 만들기는 준비 중이에요"
+      desc="저장한 사진과 기록은 통합 피드에서 볼 수 있어요."
+      action={
+        <Link href="/feed" className="btn btn-primary">
+          통합 피드 보기
+        </Link>
+      }
+    />
+  );
+}
+
+function AlbumMaker() {
   const [album, setAlbum] = useState<Album | null>(null);
   return (
     <div className="stack-lg">

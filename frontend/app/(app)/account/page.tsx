@@ -13,6 +13,9 @@ import { fetchPet } from "./pets/_lib/pets";
 /** 회원 탈퇴는 P1이다. 탈퇴 API를 연결할 때 켠다 (FR-003, FR-009) */
 const WITHDRAW_ENABLED = false;
 
+/** 알림용 이메일은 아직 저장되지 않아 숨긴다. 등록·확인 API를 연결할 때 켠다 (#113, FR-007) */
+const NOTIFY_EMAIL_ENABLED = false;
+
 /** 내 계정: 상단 우측 프로필에서 들어온다 (FR-003, FR-007, FR-008, FR-009). 반려동물 관리 진입점도 여기에 둔다 (FR-010) */
 export default function AccountPage() {
   const [petSummary, setPetSummary] = useState("불러오는 중이에요");
@@ -28,7 +31,7 @@ export default function AccountPage() {
 
   return (
     <>
-      <PageHeader title="내 계정" desc="반려동물과 계정 정보, 알림용 이메일을 관리해요." />
+      <PageHeader title="내 계정" desc={NOTIFY_EMAIL_ENABLED ? "반려동물과 계정 정보, 알림용 이메일을 관리해요." : "반려동물과 계정 정보를 관리해요."} />
 
       <div className="stack-lg" style={{ maxWidth: 720 }}>
         <Link href="/account/pets" className="card row" style={{ flexWrap: "nowrap", gap: "var(--space-3)" }}>
@@ -65,7 +68,7 @@ export default function AccountPage() {
           </div>
         </section>
 
-        <NotifyEmailCard />
+        {NOTIFY_EMAIL_ENABLED && <NotifyEmailCard />}
 
         {WITHDRAW_ENABLED && <WithdrawCard />}
       </div>
